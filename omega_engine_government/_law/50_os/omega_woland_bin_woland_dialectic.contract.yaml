@@ -1,0 +1,23 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_woland:bin_woland_dialectic:v1.0.0
+title: 'Stdin command, stdout local-profile JSON receipt plus LF. AuthorityEffect: None.'
+kind: rust_file_contract
+status: active
+crate: omega_woland
+file: crates_rs/omega_woland/src/bin/woland_dialectic.rs
+module: bin::woland_dialectic
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_woland
+  module: bin::woland_dialectic
+  file: crates_rs/omega_woland/src/bin/woland_dialectic.rs
+symbols: []
+owns:
+- bin_woland_dialectic
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

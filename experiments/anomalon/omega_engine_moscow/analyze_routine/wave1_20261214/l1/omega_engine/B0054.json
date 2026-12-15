@@ -1,0 +1,3510 @@
+{
+  "batch_id": "B0054",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0054-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Governance enforcement and diagnostic functors.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This module defines the categorical structure of governance enforcement:.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-03",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod: An orthogonal enforcement functor (NOT a council, NOT a voting participant).",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-04",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Maps governance findings to defensive enforcement actions.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-05",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Woland: An adversarial diagnostic functor.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-06",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Inspects artifacts for obstruction findings and recommends (but CANNOT enforce) actions.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-07",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No offensive, retaliatory, or real-world coercive actions are representable in this type system by design.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-08",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod's model is lawful defensive governance enforcement only.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-09",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Which bureau signed a proposal.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            27,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The only bureau that may mint a ticket.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            30,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refusal from an enforcement batch.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            36,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-12",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A finding id was repeated.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            39,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Finding ids that Blackrod may enforce.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            58,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "proposals are (bureau, finding id).",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            66,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Woland proposals that were not minted.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            95,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-16",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that a repeated blackrod finding is refused.",
+      "scope": "omega_contracts/src/enforcement_governance.rs a_repeated_blackrod_finding_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            110,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/enforcement_governance.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+          "sha256": "45ab6508ee04061cbe68c04c8568dcbdc21b5a344c97275572e27aea403c812d",
+          "lines": [
+            47,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod is NOT a council.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-19",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod is NOT a voting participant.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod is an orthogonal enforcement category/functor.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-21",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No offensive, retaliatory, or real-world coercive actions are representable in this type system by design.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod's model is lawful defensive governance enforcement only.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-23",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Maps governance findings to enforcement actions via a categorical functor.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            19,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-24",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The functor preserves the defensive-only semantics of the governance model.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            19,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-25",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Map a governance finding to an enforcement action.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs map_enforcement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            29,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-26",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "INVARIANT: Only defensive actions are representable in the output type.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs map_enforcement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            29,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-27",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod enforcement actions - lawful defensive governance only.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            39,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-28",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Block an artifact or actor from further processing.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            45,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-29",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Quarantine an artifact for review.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            52,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-30",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Rollback to a prior state.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            66,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-31",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Strip \"done\" credit from an artifact (mark as incomplete).",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            73,
+            73
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-32",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Escalate a finding to a council for review.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            80,
+            80
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-33",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Defensive halt - stop processing in a scope.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            87,
+            87
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-34",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Governance findings that Blackrod acts upon.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            99,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-35",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Authority boundary crossed without permission.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            108,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-36",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Fake or inadequate tests detected.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            117,
+            117
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-37",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Actor operated outside declared scope.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            126,
+            126
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-38",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Action taken without proper license.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            129,
+            129
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-39",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A decision was re-opened by the staleness trigger (D-c); each reason is code:detail.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            138,
+            138
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-40",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A supporting seat cites no evidence, or an undeclared item (D-b).",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            144,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-41",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The supporting separations are below the declared redundancy floor (D-a).",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            150,
+            150
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-42",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Witness record for Blackrod meeting observation.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            162,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-43",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Blackrod may witness any meeting but is never counted in quorum and does not vote.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            162,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-44",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Optional enforcement review emitted during observation.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            172,
+            172
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-45",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Enforcement review emitted during meeting observation.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            176,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-46",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Record of an enforcement action taken.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            191,
+            191
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-47",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Unique identifier for this record.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            194,
+            194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-48",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The finding that triggered enforcement.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            196,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-49",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod is NOT a council member.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            210,
+            214
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-50",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Log of enforcement actions taken.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            219,
+            219
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-51",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Create a new Blackrod instance.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            320,
+            320
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-52",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Blackrod CANNOT waive evidence requirements.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            332,
+            335
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-53",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Evidence requirements are structural invariants.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            332,
+            335
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-54",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Self-certification is a fundamental governance violation.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            342,
+            344
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-55",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Blackrod CANNOT accept fake tests.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            351,
+            353
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-56",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Attempting to cast a vote is an authority violation.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            367,
+            369
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-57",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blackrod may witness any meeting.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            380,
+            383
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-58",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Blackrod is never counted in quorum and does not vote.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            380,
+            383
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-59",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No offensive, retaliatory, or real-world coercive action is possible through this method.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            396,
+            399
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-60",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Execute enforcement for a finding.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            417,
+            419
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-61",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Largest carrier of an evidence basis.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            470,
+            470
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-62",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Largest number of member tables.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            472,
+            472
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-63",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Largest number of declared evidence items.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            474,
+            474
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-64",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Status of a defended record and of a re-check.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            477,
+            477
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-65",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A decision that fails a defense.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            479,
+            479
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-66",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No trigger: the stored decision stands, no re-check ran.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            481,
+            481
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-67",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A trigger fired and the exact re-check still supports the decision.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            483,
+            483
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-68",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A trigger fired and the exact re-check no longer supports the decision.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            485,
+            485
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-69",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A typed refusal of the defenses; code and detail equal the Python error.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            488,
+            488
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-70",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Stable code, identical to the Python DomainInvariantError.code.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            491,
+            491
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-71",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The seat, item or table the refusal names; empty when there is none.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            493,
+            493
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-72",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "One seat's observation table over the carrier, with the evidence items it cites.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            512,
+            512
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-73",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "One value per carrier point.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            517,
+            517
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-74",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Cited item ids (sorted and deduplicated on admission).",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            519,
+            519
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-75",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A declared evidence item: an id and an opaque digest.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            523,
+            523
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-76",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Digest text, compared for equality only.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            528,
+            528
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-77",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Finite carrier, question q, member tables, declared items and an optional target t.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            532,
+            532
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-78",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Admit a basis; the refusals are those of the Python constructor, in its order.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            543,
+            543
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-79",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The member table of a seat, if any.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            610,
+            610
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-80",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A typed reason a decision is not supported or was re-opened.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            616,
+            616
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-81",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Detail text, identical to the Python record.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            621,
+            621
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-82",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The decision record after the defenses.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            634,
+            634
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-83",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The vote outcome under standard-proposal-v1.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            637,
+            637
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-84",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Why the status is NOT_SUPPORTED; empty when supported.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            641,
+            641
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-85",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Each supporting seat and the items it cites.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            643,
+            643
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-86",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The pivotal seats of the vote, from StandardDecision::pivotal_seats.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            645,
+            645
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-87",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Least redundancy over question-distinct pairs; None if there are none.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            647,
+            647
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-88",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Whether a truth target was present and compared.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            651,
+            651
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-89",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Apply D-a, D-b, D-e and the target check to a decision.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            689,
+            694
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-90",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Only a vote outcome of SUPPORTED_PROPOSAL is examined further; any other outcome is NOT_SUPPORTED with the reason VOTE_NOT_SUPPORTED.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            689,
+            694
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-91",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An uncited support is refused by seat name (UNCITED_SUPPORT), an undeclared citation by seat:item (UNKNOWN_EVIDENCE_ITEM).",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            689,
+            694
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-92",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The forces that turn prior into current, sorted.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            792,
+            797
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-93",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Whether a named force triggers a re-check: every force except F2 and a declared item.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            896,
+            896
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-94",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The forces that triggered the re-check, in the same order.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            908,
+            908
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-95",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Whether the exact re-check ran.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            910,
+            910
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-96",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Why the decision was re-opened; empty otherwise.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            912,
+            912
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-97",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The re-checked record, if the re-check was not refused.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            914,
+            914
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-98",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Decide whether a stored decision stands on current; see the trigger rule above.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            918,
+            921
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-99",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Turn a defense outcome into a defensive finding, if it calls for one.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            971,
+            975
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-100",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The finding for a refusal raised by [defend_decision], if it is a defense refusal.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            993,
+            993
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-101",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The finding for a record below the redundancy floor, if it is one.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1009,
+            1009
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-102",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Maps governance findings to enforcement actions.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            228,
+            230
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-103",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "INVARIANT: Only defensive actions are representable.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            228,
+            230
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-104",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "TODO: Implement finding-to-action mapping logic.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            228,
+            230
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-105",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Blackrod is never counted in quorum.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            385,
+            388
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-106",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "TODO: Implement witness logic with timestamp generation.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            385,
+            388
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-107",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "============================================================================ OEGOV003 decision defenses (D-a, D-b, D-c, D-e) ============================================================================ The Rust counterpart of omega_engine_governance/domain/council_deliberation/decision_defenses.py; held equal to it by tests/omega_contracts/council_standard_decision_parity.rs.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            436,
+            462
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-108",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The vote rule and the pivotal seats are crate::council_standard_decision, reused and not restated.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            436,
+            462
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-109",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The evidence table is separate from the ballots.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            436,
+            462
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-110",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The supporting members are the seats that cast AYE.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            436,
+            462
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-111",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A smaller floor absorbs the loss: confirmed, not re-opened.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1336,
+            1336
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-112",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that uncited support is refused by seat name.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs uncited_support_is_refused_by_seat_name",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1278,
+            1278
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-113",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that undeclared citation is refused by seat and item.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs undeclared_citation_is_refused_by_seat_and_item",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1291,
+            1291
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-114",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1425,
+            1425
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-115",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/enforcement_governance_blackrod.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+          "sha256": "f6a98124d2ecd78eb4e13017f3823e1c2503be9802db347647a2aa3cff310a74",
+          "lines": [
+            1028,
+            1029
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-116",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Governance error types for Blackrod and Woland functors.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-117",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "All governance errors are defensive in nature.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-118",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No error type encodes offensive, retaliatory, or real-world coercive semantics.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-119",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Result type alias for governance operations.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            8,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-120",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "These errors describe failures in the governance enforcement/diagnostic pipeline.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            11,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-121",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Unique identifier for a trace record.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            57,
+            57
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-122",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Create a new trace identifier.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            62,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-123",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Get the trace ID as a string slice.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            67,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-124",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Unique identifier for a council.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            85,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-125",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Create a new council identifier.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            90,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-126",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Get the council ID as a string slice.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            95,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-127",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Unique identifier for a license.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            113,
+            113
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-128",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Create a new license identifier.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            118,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-129",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Get the license ID as a string slice.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            123,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-130",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Admission reads a static code and a locus from the error.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            162,
+            163
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-131",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Either string being empty is a refusal.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            162,
+            163
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-132",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admission keeps a nonempty code and locus.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs admission_keeps_a_nonempty_code_and_locus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            275,
+            275
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-133",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admission refuses an empty locus.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs admission_refuses_an_empty_locus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            296,
+            296
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-134",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Evidence missing: artifact id requires evidence type.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            22,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0054-135",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/enforcement_governance_errors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+          "sha256": "e3d272d3721be764c824403297fc74ee85643f7edaf725453cb399551a4cdb52",
+          "lines": [
+            242,
+            243
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+      "lines": [
+        45,
+        45
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+      "lines": [
+        46,
+        46
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+      "lines": [
+        48,
+        48
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance.rs",
+      "lines": [
+        99,
+        99
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+      "lines": [
+        1031,
+        1115
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+      "lines": [
+        1026,
+        1026
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+      "lines": [
+        1027,
+        1027
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+      "lines": [
+        1029,
+        1029
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+      "lines": [
+        1182,
+        1182
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs",
+      "lines": [
+        1421,
+        1421
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+      "lines": [
+        240,
+        240
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+      "lines": [
+        241,
+        241
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+      "lines": [
+        243,
+        243
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/enforcement_governance_errors.rs",
+      "lines": [
+        244,
+        244
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

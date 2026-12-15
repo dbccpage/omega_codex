@@ -6,8 +6,8 @@
 **Zenodo Record:** <https://zenodo.org/records/23025087>  
 **DOI:** [10.5281/zenodo.23025087](https://doi.org/10.5281/zenodo.23025087)  
 
-Start with [the manuscript](coda_foc.md), [claim ledger](coda_foc_claim_ledger.md),
-and [formal claim map](docs/lean_claim_map.md).
+Start with [the manuscript](../../../../../../ANA-108-CODA-FOC/coda_foc.md), [claim ledger](coda_foc_claim_ledger.md),
+and [formal claim map](../../../../../../ANA-108-CODA-FOC/docs/lean_claim_map.md).
 
 ## Reproduce the finite computations
 

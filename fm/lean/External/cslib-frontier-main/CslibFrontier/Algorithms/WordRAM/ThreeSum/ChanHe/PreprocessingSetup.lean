@@ -1,0 +1,179 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Algorithms.WordRAM.ThreeSum.ChanHe.PreprocessingProgram
+public import CslibFrontier.Algorithms.WordRAM.ThreeSum.ChanHe.PreprocessingLayout
+import CslibFrontier.Algorithms.WordRAM.ThreeSum.ChanHe.PreprocessingReserve
+import CslibFrontier.Computability.WordRAM.SymbolicExec.CanonicalCall
+import CslibFrontier.Computability.WordRAM.SymbolicExec.StructFrame
+
+/-!
+# Initialization stage contracts for native preprocessing
+
+The controller saves the computed frontend metadata, builds the shared prime bitmap, delivers
+the traversal arguments and reserves space for the forest. These stage contracts keep the
+computed metadata and exact instruction costs together so catalogue and visitor initialization
+can compose them directly.
+
+## Main definitions
+
+* `Saved`: computed frontend and parameter metadata retained in the outer register bank.
+
+## Main results
+
+* `snapshot_exec`: saves computed frontend and parameter scalars without modifying memory.
+* `primes_exec`: builds the shared prime bitmap while preserving `Saved` and lower memory.
+* `setupTraversal_exec`: prepares traversal control registers and explicit-stack reservations.
+* `finish_exec`: computes root output-table reservations and the initial fresh heap frontier.
+
+The native ABI, layout and composition proofs are original.
+-/
+
+public section
+
+namespace Cslib.Algorithms.WordRAM.ThreeSum.ChanHe.Preprocessing
+
+open Cslib.WordRAM
+
+/-- Exact computed metadata retained outside the root program's register bank. -/
+structure Saved (κ n : ℕ) (x : Data 128) : Prop where
+  /-- Descriptor table and count produced by the frontend. -/
+  base : x.regs descriptors = (Frontend.layout κ n).descriptors
+  count : x.regs roots = (Frontend.layout κ n).count
+  /-- Exact numeric parameter outputs. -/
+  fuel : x.regs levels = Cslib.Algorithms.ThreeSum.ChanHe.fuel n
+  magnitude : x.regs inputMagnitude = (n + 2) ^ κ
+  limit : x.regs candidateLimit = Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ)
+  digits : x.regs labels = (Frontend.layout κ n).digits
+  length : x.regs packedLength =
+    8 * Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ) ^ 2
+  endpoint : x.regs firstFree = (Frontend.layout κ n).endpoint
+  /-- Actual index and small constants. -/
+  index : x.regs current = 0
+  stride : x.regs stride = 6
+  one : x.regs one = 1
+  zero : x.regs zero = 0
+  four : x.regs four = 4
+
+/-- Programs restricted to lower registers retain all computed outer metadata. -/
+theorem Saved.congr {κ n : ℕ} {x y : Data 128} (h : Saved κ n x)
+    (hr : ∀ i : Fin 128, 109 ≤ i.val → (i.val ≤ 120 ∨ i.val = 126) →
+      y.regs i = x.regs i) : Saved κ n y := by
+  struct_frame h
+
+/-- Saving computed scalars and initializing the outer constants changes no memory. -/
+theorem snapshot_exec {κ n w : ℕ} (x : Data 128)
+    (hp : Parameters.Output n ((n + 2) ^ κ) (x.comap Frontend.parameterRegisters))
+    (hb : x.regs Frontend.descriptorBase = (Frontend.layout κ n).descriptors)
+    (hc : x.regs Frontend.descriptorCount = (Frontend.layout κ n).count)
+    (he : x.regs Frontend.heapEnd = (Frontend.layout κ n).endpoint)
+    (h6 : Fits w 6) : ∃ y, Exec w snapshot x y 13 ∧ Saved κ n y ∧ y.mem = x.mem := by
+  refine WP.Exact.exists_exec ?_
+  wram_exec * [snapshot, hp.fuel, hp.magnitude, hp.primeBound, hp.digits, hp.packedLen]
+  exact ⟨by constructor <;> wram_simp [Frontend.layout], by wram_simp⟩
+
+/-- Compute the actual shared bitmap from the already computed frontend and numeric parameters. -/
+theorem primes_exec {κ n w : ℕ} (x : Data 128) (hs : Saved κ n x)
+    (hfit : Fits w ((Frontend.layout κ n).endpoint +
+      Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ) + 4)) :
+    let m := Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ)
+    let base := (Frontend.layout κ n).endpoint
+    ∃ y, ExecWithin w (.seq preparePrimes (PrimeTable.program.rename primeRegisters)) x y
+        (2 + ((m + 1) * (7 * m + 15) + 8)) ∧
+      Saved κ n y ∧ y.mem = PrimeTable.memory x.mem base (m + 1) ∧
+      y.regs (primeRegisters PrimeTable.count) = (Nat.primesLE m).card ∧
+      (∀ q ≤ m, y.mem (base + q) = if q.Prime then 1 else 0) ∧
+      ∀ p < base, y.mem p = x.mem p := by
+  let m := Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ)
+  let base := (Frontend.layout κ n).endpoint
+  have hpi : Function.Injective primeRegisters :=
+    fun _ _ hij => Fin.ext (congrArg (fun k : Fin 128 => k.val) hij)
+  have hh : ∀ i : Fin 128, 109 ≤ i.val →
+      (Code.seq preparePrimes (PrimeTable.program.rename primeRegisters)).Preserves i := by decide
+  obtain ⟨y, he, hmemory, hcount⟩ : ∃ y,
+      ExecWithin w (.seq preparePrimes (PrimeTable.program.rename primeRegisters)) x y
+        (2 + ((m + 1) * (7 * m + 15) + 8)) ∧
+      y.mem = PrimeTable.memory x.mem base (m + 1) ∧
+      y.regs (primeRegisters PrimeTable.count) = (Nat.primesLE m).card := by
+    wram_exec * [preparePrimes, hs.limit, hs.endpoint]
+    wram_call (PrimeTable.exec _
+      (by wram_simp [primeRegisters]; fits) (by wram_simp [primeRegisters]; fits))
+      canonical hpi with z ⟨hmem, hcount, _, _⟩
+    exact ⟨by wram_simp [primeRegisters]; dsimp only [m]; omega,
+      by wram_simp [primeRegisters, hmem, m, base],
+      by wram_simp [primeRegisters, hcount, m]⟩
+  refine ⟨y, he, hs.congr (fun i hi _ => he.regs_eq (hh i hi)), hmemory, hcount, ?_, ?_⟩
+  · intro q hq
+    rw [hmemory]
+    simp only [PrimeTable.memory, base]
+    rw [ite_eq_left (by omega), Nat.add_sub_cancel_left]
+  · intro q hq
+    rw [hmemory]
+    simp only [PrimeTable.memory, base]
+    exact ite_eq_right (by omega)
+
+/-- Execute all shared traversal arguments, constants and explicit-stack reservations. -/
+theorem setupTraversal_exec {κ n w : ℕ} (x : Data 128) (hs : Saved κ n x)
+    (hc : x.regs (primeRegisters PrimeTable.count) =
+      (Nat.primesLE (Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ))).card)
+    (hfit : Fits w ((arena κ n x.mem).floor + (arena κ n x.mem).U +
+      (arena κ n x.mem).N + (arena κ n x.mem).fuel + 16)) :
+    ∃ y, Exec w setupTraversal x y 19 ∧ Saved κ n y ∧
+      (arena κ n x.mem).Controls y ∧ y.regs Traversal.outputCount = 0 ∧
+      y.regs power = 1 ∧
+      y.regs remaining = Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 1 ∧
+      y.regs scalar = 3 ∧ y.mem = x.mem := by
+  have hfloor : (Frontend.layout κ n).endpoint +
+      Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ) + 1 +
+      7 * (2 * Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 1) ≤ (arena κ n x.mem).floor := by
+    dsimp only [arena]; omega
+  change Fits w ((arena κ n x.mem).floor + 2 * (n + 2) ^ κ +
+    2 * Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ) ^ 2 +
+    Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 16) at hfit
+  have hdiv : 8 * Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ) ^ 2 / 4 =
+      2 * Cslib.Algorithms.ThreeSum.ChanHe.mPar n (2 * (n + 2) ^ κ) ^ 2 := by omega
+  have hc' := hc
+  dsimp only [primeRegisters, PrimeTable.count] at hc'
+  refine WP.Exact.exists_exec ?_
+  wram_exec * [setupTraversal, hs.limit, hs.digits, hs.magnitude, hs.length, hs.endpoint, hs.fuel,
+    hs.one, hs.four, hc', hdiv]
+  refine ⟨by struct_frame hs, ?_, by wram_simp, by wram_simp, by wram_simp, by wram_simp,
+    by wram_simp⟩
+  · refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+    all_goals wram_simp [arena]
+    all_goals omega
+
+/-- Compute all root reservations and the actual first fresh heap address by native code. -/
+theorem finish_exec {κ n w : ℕ} (x : Data 128) (hs : Saved κ n x)
+    (hc : (arena κ n x.mem).Controls x) (hcount : x.regs Traversal.outputCount = 0)
+    (hp : x.regs power = 1)
+    (hr : x.regs remaining = Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 1)
+    (hscalar : x.regs scalar = 3)
+    (hpow : Fits w (3 ^ (Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 1)))
+    (hfloor : Fits w (arena κ n x.mem).floor) :
+    ∃ y, ExecWithin w (.seq reserve finishLayout) x y
+        (4 * (Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 1) + 5) ∧
+      Saved κ n y ∧ (arena κ n x.mem).Controls y ∧
+      y.regs Traversal.outputCount = 0 ∧ y.regs Traversal.heap = (arena κ n x.mem).floor ∧
+      y.regs outputCapacity = (arena κ n x.mem).outputCapacity ∧
+      y.regs heapFloor = (arena κ n x.mem).floor ∧ y.mem = x.mem := by
+  have hcap : Fits w ((Frontend.layout κ n).count *
+      3 ^ (Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 1)) :=
+    hfloor.of_le (by dsimp only [arena]; omega)
+  have hfl_eq : (arena κ n x.mem).table + (Frontend.layout κ n).count *
+      3 ^ (Cslib.Algorithms.ThreeSum.ChanHe.fuel n + 1) = (arena κ n x.mem).floor := rfl
+  refine WP.exists_execWithin ?_
+  wram_call (reserve_exec x hp hr hs.zero hs.one hscalar hpow) with p ⟨hpower, _, hmem, hregs⟩
+  have hout : p.regs Traversal.outputs = (arena κ n x.mem).table := by
+    have := hc.2.2.2.2.2.2.1; regs_frame
+  wram_exec * [finishLayout, hs.count, hpower, hout, hfl_eq]
+  exact ⟨by struct_frame hs, by struct_frame hc, by regs_frame, by wram_simp,
+    by wram_simp [arena], by wram_simp, by wram_simp [hmem]⟩
+
+end Cslib.Algorithms.WordRAM.ThreeSum.ChanHe.Preprocessing

@@ -1,0 +1,199 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Classes.WPP
+public import CslibFrontier.Computability.Complexity.Classes.SharpP.Aggregation
+import CslibFrontier.Computability.Complexity.Classes.SharpP.Products
+import CslibFrontier.Foundations.Data.List.OfFn
+import CslibFrontier.Tactic.PolyTime
+import Mathlib.Algebra.BigOperators.Fin
+
+/-!
+# Polynomial-family robustness of WPP and LWPP
+
+Uniform polynomial-time lists of nonzero binary integers may replace the single accepting
+target in WPP and LWPP. The accepting index is existential, with no computability assumption.
+For LWPP the list depends only on unary input length. List output size charges both the number
+of targets and their bit lengths; fixed finite lists are only a special case.
+
+The interpolation product follows [Hemaspaandra et al., Theorems 3.1 and 3.7]
+[HemaspaandraEtAl2018], and its uniform `GapP` membership follows directly from
+`GapP.prod_range_mem`. The two-sided acceptance/rejection-target generalization is proved in
+`WPP.TwoSided`. Oracle lowness is a separate result.
+
+The polynomial-time interfaces use `Turing.MultiTapeTM.ComputableInPolyTime`.
+
+## Main results
+
+* `GapP.prod_sub_mem`: uniform interpolation products are GapP.
+* `mem_WPP_iff_exists_polyTime_targets`, `mem_LWPP_iff_exists_polyTime_targets`:
+  full one-sided polynomial-family robustness, stated with target lists.
+* `mem_WPP_of_polyTime_targets`, `mem_LWPP_of_polyTime_targets`: list constructors.
+* `polyTime_indexedTargets`: plain computability of an indexed target list.
+* `mem_WPP_of_indexed_targets`, `mem_LWPP_of_indexed_targets`: indexed-family forms.
+
+## References
+
+* [E. Hemaspaandra, L. A. Hemaspaandra, H. Spakowski, O. Watanabe,
+  *The Robustness of LWPP and WPP, with an Application to Graph Reconstruction*]
+  [HemaspaandraEtAl2018], Theorems 3.1 and 3.7.
+* [S. Fenner, L. Fortnow, S. Kurtz, *Gap-definable counting classes*][FennerFortnowKurtz1994].
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity
+
+open Finset Turing.MultiTapeTM
+
+/-- A product of differences between a uniformly computed list of binary FP targets and one GapP
+value is GapP. The list length and its total encoded size may depend polynomially on the input. -/
+theorem GapP.prod_sub_mem {α : Type} {enc : α ↪ List Bool}
+    {f : α → List ℤ} {g : α → ℤ}
+    (hf : ComputableInPolyTime f enc (encList encIntBin)) (hg : g ∈ GapP enc) :
+    (fun a => ((f a).map (fun z => z - g a)).prod) ∈ GapP enc := by
+  have hterm : (fun x : α × ℕ => (f x.1).getD x.2 0 - g x.1) ∈
+      GapP (encProd enc encUnary) :=
+    GapP.sub_mem' (mem_GapP_of_polyTime (by polytime)) (GapP.comp_mem hg (.fst enc encUnary))
+  convert GapP.prod_range_mem hterm
+    (by fun_prop : ComputableInPolyTime (fun a => (f a).length) enc encUnary) using 1
+  ext a
+  rw [← List.ofFn_getElem_eq_map (f a) (fun z => z - g a), List.prod_ofFn,
+    ← Fin.prod_univ_eq_prod_range]
+  exact prod_congr rfl fun i _ => by simp [List.getD, i.isLt]
+
+private theorem targetWitness {α : Type} {enc : α ↪ List Bool} {A : Set α}
+    {g : α → ℤ} {f : α → List ℤ} (hg : g ∈ GapP enc)
+    (hf : ComputableInPolyTime f enc (encList encIntBin))
+    (hn : ∀ a, (0 : ℤ) ∉ f a)
+    (hy : ∀ a, a ∈ A → g a ∈ f a) (hno : ∀ a, a ∉ A → g a = 0) :
+    ∃ G ∈ GapP enc, (∀ a, G a = 0 ∨ G a = (f a).prod) ∧
+      ∀ a, a ∈ A ↔ G a = (f a).prod := by
+  let F : α → ℤ := fun a => (f a).prod
+  let P : α → ℤ := fun a => ((f a).map (fun z => z - g a)).prod
+  have hyes (a : α) (ha : a ∈ A) : P a = 0 :=
+    List.prod_eq_zero_iff.mpr (List.mem_map.mpr ⟨g a, hy a ha, sub_self _⟩)
+  have hnon (a : α) (ha : a ∉ A) : P a = F a := by simp [P, F, hno a ha]
+  refine ⟨F - P, GapP.sub_mem' (mem_GapP_of_polyTime (ComputableInPolyTime.intBin_prod.comp hf))
+    (GapP.prod_sub_mem hf hg), fun a => ?_, fun a => ?_⟩
+  · by_cases ha : a ∈ A <;> simp [F, Pi.sub_apply, hyes, hnon, ha]
+  · by_cases ha : a ∈ A <;>
+      simp [F, ha, Pi.sub_apply, hyes, hnon, Ne.symm (List.prod_ne_zero (hn a))]
+
+
+/-- **Polynomial-family robustness of WPP.** A GapP value which is zero on nonmembers and
+belongs to a uniformly computed list of nonzero binary integer targets on members witnesses WPP.
+The accepting target index need not be computable; the list length may vary with the input. -/
+theorem mem_WPP_of_polyTime_targets {α : Type} {enc : α ↪ List Bool} {A : Set α}
+    {g : α → ℤ} {f : α → List ℤ} (hg : g ∈ GapP enc)
+    (hf : ComputableInPolyTime f enc (encList encIntBin))
+    (hn : ∀ a, (0 : ℤ) ∉ f a)
+    (hy : ∀ a, a ∈ A → g a ∈ f a) (hno : ∀ a, a ∉ A → g a = 0) :
+    A ∈ WPP enc := by
+  obtain ⟨G, hG, hR, hA⟩ := targetWitness hg hf hn hy hno
+  exact ⟨G, hG, _, ComputableInPolyTime.intBin_prod.comp hf,
+    fun a => List.prod_ne_zero (hn a), hR, hA⟩
+
+/-- **Polynomial-family robustness of LWPP.** The target list is uniformly computed from unary
+input length. Its length may grow polynomially, and the accepting index is only existential. -/
+theorem mem_LWPP_of_polyTime_targets {α : Type} {enc : α ↪ List Bool} {A : Set α}
+    {g : α → ℤ} {f : ℕ → List ℤ} (hg : g ∈ GapP enc)
+    (hf : ComputableInPolyTime f encUnary (encList encIntBin))
+    (hn : ∀ n, (0 : ℤ) ∉ f n)
+    (hy : ∀ a, a ∈ A → g a ∈ f (enc a).length) (hno : ∀ a, a ∉ A → g a = 0) :
+    A ∈ LWPP enc := by
+  obtain ⟨G, hG, hR, hA⟩ := targetWitness hg (hf.comp (.encoding_length enc))
+    (fun a => hn (enc a).length) hy hno
+  exact ⟨G, hG, fun n => (f n).prod,
+    ComputableInPolyTime.intBin_prod.comp hf,
+    fun n => List.prod_ne_zero (hn n), hR, hA⟩
+
+/-- The list of targets `f (a, 0), ..., f (a, r a - 1)` for an indexed target family. -/
+def indexedTargets {α : Type} (f : α × ℕ → ℤ) (r : α → ℕ) (a : α) : List ℤ :=
+  (List.range (r a)).map fun i => f (a, i)
+
+/-- Uniformly indexed binary integer targets over a unary-computable range form a polynomial-time
+target list. -/
+theorem polyTime_indexedTargets {α : Type} {enc : α ↪ List Bool} {f : α × ℕ → ℤ}
+    {r : α → ℕ} (hf : ComputableInPolyTime f (encProd enc encUnary) encIntBin)
+    (hr : ComputableInPolyTime r enc encUnary) :
+    ComputableInPolyTime (indexedTargets f r) enc (encList encIntBin) :=
+  ComputableInPolyTime.mapWithInput (ComputableInPolyTime.range.comp hr) hf
+
+/-- A value matching `f (a, i)` for some `i < r a` belongs to `indexedTargets f r a`. -/
+theorem mem_indexedTargets {α : Type} {f : α × ℕ → ℤ} {r : α → ℕ}
+    {a : α} {z : ℤ} (h : ∃ i < r a, z = f (a, i)) : z ∈ indexedTargets f r a := by
+  obtain ⟨i, hi, he⟩ := h
+  exact List.mem_map.mpr ⟨i, List.mem_range.mpr hi, he.symm⟩
+
+/-- Indexed polynomial-family WPP robustness, with a uniform binary-integer target function and
+a unary-computable number of targets. Indices run from zero to `r a - 1`; no procedure for
+selecting an accepting index is assumed. This includes [Hemaspaandra et al., Theorem 3.7]
+[HemaspaandraEtAl2018] by taking `r a` to be a polynomial in encoded input length. -/
+theorem mem_WPP_of_indexed_targets {α : Type} {enc : α ↪ List Bool} {A : Set α}
+    {g : α → ℤ} {f : α × ℕ → ℤ} {r : α → ℕ} (hg : g ∈ GapP enc)
+    (hf : ComputableInPolyTime f (encProd enc encUnary) encIntBin)
+    (hr : ComputableInPolyTime r enc encUnary)
+    (hn : ∀ a i, i < r a → f (a, i) ≠ 0)
+    (hy : ∀ a, a ∈ A → ∃ i < r a, g a = f (a, i))
+    (hno : ∀ a, a ∉ A → g a = 0) : A ∈ WPP enc := by
+  refine mem_WPP_of_polyTime_targets hg (polyTime_indexedTargets hf hr) (fun a hz => ?_)
+    (fun a ha => mem_indexedTargets (hy a ha)) hno
+  obtain ⟨i, hi, he⟩ := List.mem_map.mp hz
+  exact hn a i (List.mem_range.mp hi) he
+
+/-- Indexed polynomial-family LWPP robustness: both the target family and its size depend only
+on unary input length. Zero-based indexing translates the one-based family in
+[Hemaspaandra et al., Theorem 3.1][HemaspaandraEtAl2018]. -/
+theorem mem_LWPP_of_indexed_targets {α : Type} {enc : α ↪ List Bool} {A : Set α}
+    {g : α → ℤ} {f : ℕ × ℕ → ℤ} {r : ℕ → ℕ} (hg : g ∈ GapP enc)
+    (hf : ComputableInPolyTime f (encProd encUnary encUnary) encIntBin)
+    (hr : ComputableInPolyTime r encUnary encUnary)
+    (hn : ∀ n i, i < r n → f (n, i) ≠ 0)
+    (hy : ∀ a, a ∈ A → ∃ i < r (enc a).length, g a = f ((enc a).length, i))
+    (hno : ∀ a, a ∉ A → g a = 0) : A ∈ LWPP enc := by
+  refine mem_LWPP_of_polyTime_targets hg (polyTime_indexedTargets hf hr) (fun n hz => ?_)
+    (fun a ha => mem_indexedTargets (hy a ha)) hno
+  obtain ⟨i, hi, he⟩ := List.mem_map.mp hz
+  exact hn n i (List.mem_range.mp hi) he
+
+/-- **Poly-WPP = WPP**, stated through uniformly computed lists of nonzero binary integer targets.
+A polynomial number of targets of polynomial bit length can be computed as one such list,
+and a singleton list gives the converse. This is the verifier-based form of
+[Hemaspaandra et al., Theorem 3.7][HemaspaandraEtAl2018]. -/
+theorem mem_WPP_iff_exists_polyTime_targets {α : Type} {enc : α ↪ List Bool} {A : Set α} :
+    A ∈ WPP enc ↔ ∃ g ∈ GapP enc, ∃ f : α → List ℤ,
+      ComputableInPolyTime f enc (encList encIntBin) ∧
+      (∀ a, (0 : ℤ) ∉ f a) ∧ (∀ a, a ∈ A → g a ∈ f a) ∧
+      ∀ a, a ∉ A → g a = 0 := by
+  refine ⟨?_, fun ⟨g, hg, f, hf, hn, hy, hno⟩ => mem_WPP_of_polyTime_targets hg hf hn hy hno⟩
+  rw [mem_WPP]
+  rintro ⟨g, hg, f, hf, hn, hr, hA⟩
+  exact ⟨g, hg, fun a => [f a], by fun_prop,
+    fun a => by simpa only [List.mem_singleton] using Ne.symm (hn a),
+    fun a ha => by simpa only [List.mem_singleton] using (hA a).mp ha,
+    fun a ha => (hr a).resolve_right fun h => ha ((hA a).mpr h)⟩
+
+/-- **Poly-LWPP = LWPP**, with the target list computed from unary input length. This is the
+verifier-based form of [Hemaspaandra et al., Theorem 3.1][HemaspaandraEtAl2018]; the accepting
+index is not required to be computable. -/
+theorem mem_LWPP_iff_exists_polyTime_targets {α : Type} {enc : α ↪ List Bool} {A : Set α} :
+    A ∈ LWPP enc ↔ ∃ g ∈ GapP enc, ∃ f : ℕ → List ℤ,
+      ComputableInPolyTime f encUnary (encList encIntBin) ∧
+      (∀ n, (0 : ℤ) ∉ f n) ∧ (∀ a, a ∈ A → g a ∈ f (enc a).length) ∧
+      ∀ a, a ∉ A → g a = 0 := by
+  refine ⟨?_, fun ⟨g, hg, f, hf, hn, hy, hno⟩ => mem_LWPP_of_polyTime_targets hg hf hn hy hno⟩
+  rw [mem_LWPP]
+  rintro ⟨g, hg, f, hf, hn, hr, hA⟩
+  exact ⟨g, hg, fun n => [f n], by fun_prop,
+    fun n => by simpa only [List.mem_singleton] using Ne.symm (hn n),
+    fun a ha => by simpa only [List.mem_singleton] using (hA a).mp ha,
+    fun a ha => (hr a).resolve_right fun h => ha ((hA a).mpr h)⟩
+
+end Cslib.Complexity

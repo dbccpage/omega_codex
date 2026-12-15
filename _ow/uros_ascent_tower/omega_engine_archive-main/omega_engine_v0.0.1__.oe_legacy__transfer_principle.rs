@@ -1,0 +1,49 @@
+
+use crate::ascent::algebra::lambdas::l301::purity_judge::GovernanceVerdict;
+use serde::{Deserialize, Serialize};
+
+#[derive(Debug, Clone)]
+pub struct TransferProfile {
+    pub transferred_correctly: usize,
+    pub transfer_failures: usize,
+    pub natural: bool,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct TransferVerdict {
+    pub success_rate: f64,
+    pub verdict: GovernanceVerdict,
+}
+
+pub fn judge_transfer(profile: &TransferProfile) -> TransferVerdict {
+    let total = (profile.transferred_correctly + profile.transfer_failures).max(1);
+    let rate = profile.transferred_correctly as f64 / total as f64;
+
+    let verdict = if rate >= 0.9 && profile.natural {
+        GovernanceVerdict::Pass
+    } else if rate >= 0.7 {
+        GovernanceVerdict::Warn
+    } else {
+        GovernanceVerdict::Halt
+    };
+
+    TransferVerdict {
+        success_rate: rate,
+        verdict,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_good_transfer() {
+        let p = TransferProfile {
+            transferred_correctly: 19,
+            transfer_failures: 1,
+            natural: true,
+        };
+        assert_eq!(judge_transfer(&p).verdict, GovernanceVerdict::Pass);
+    }
+}

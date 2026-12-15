@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:idempotent:v0.1.0
+title: Idempotent
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: idempotent_element
+  symbol: e * e = e
+  ascii_symbol: idempotent
+  notation: e * e = e
+  domain:
+  - 'element: element in carrier'
+  - 'operation: binary operation (multiplication or composition)'
+  - 'equality: equality relation on carrier'
+  codomain:
+    description: Element e in a carrier set with an associative binary operation
+requirements:
+  required_structures:
+  - e * e must equal e under the declared operation
+  - Element must belong to the declared carrier
+  - The operation must be closed on the carrier
+  - Equality relation must be consistent with the carrier
+  - All hashes must be valid and consistent
+laws:
+- e * e = e under the declared operation
+- e must be an element of the declared carrier
+- The operation must be associative
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Deterministic multiplication algorithm
+  - Deterministic equality comparison
+relationships:
+- urn:math:contract:BinaryOperation:v1.0.0 serves as Provides multiplication/composition operation
+- urn:math:contract:EqualityRelation:v1.0.0 serves as Provides equality comparison
+negative_tests:
+- Reject element not in carrier
+- Reject missing multiplication/composition operation
+- Reject e * e != e
+- Reject equality relation mismatch
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: Idempotent records the property e * e = e for a declared element or operator in a declared algebraic structure.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize
+  - Does not produce customer-facing claims
+wip:
+- Decide whether idempotent splitting gets a separate contract
+- Define approximate idempotence only through a separate tolerance contract
+- Contract focuses on recording mathematical property only
+- Optional endomorphism_hash when idempotent is an operator
+- Basis/carrier/schema hashes needed when represented by a matrix

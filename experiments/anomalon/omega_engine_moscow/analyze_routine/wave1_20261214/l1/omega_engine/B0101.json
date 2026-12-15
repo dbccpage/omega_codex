@@ -1,0 +1,1252 @@
+{
+  "batch_id": "B0101",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0101-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Tool members MCP defines that the digest does not pin.",
+      "scope": "omega_mcp_client::listing::UNPINNED_MEMBERS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            24,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "They are named in the report; any other member is refused.",
+      "scope": "omega_mcp_client::listing::UNPINNED_MEMBERS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            24,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The strict JSON screen of ENV-01 over bytes from a server: an object root, no decimal or exponent number, no duplicate key, no BOM, at most 1 MiB and depth.",
+      "scope": "omega_mcp_client::listing::admit_json",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            58,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "One tool as listed, with the MCP members the digest does not pin.",
+      "scope": "omega_mcp_client::listing::ListedTool",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            67,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-05",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "What the client decided about one listed tool.",
+      "scope": "omega_mcp_client::listing::Verdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            194,
+            197
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The whole session: which tools a model may be shown, and why the rest are not.",
+      "scope": "omega_mcp_client::listing::SessionReport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            243,
+            246
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One server's listing as the session received it.",
+      "scope": "omega_mcp_client::listing::ServerListing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            280,
+            282
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "When a server's listing must be fetched and checked again (N16): after notifications/tools/list_changed, after ttlMs, and before every use when the server gave no ttlMs.",
+      "scope": "omega_mcp_client::listing::ListingCache",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+          "sha256": "e5c81a5af17bdeb2ea7b3891a6320ace0e0317b2f52ddc8e0098cb78fe8cff46",
+          "lines": [
+            517,
+            521
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It does initialize, notifications/initialized and paged tools/list, nothing else; it never calls a tool.",
+      "scope": "omega_mcp_client::stdio",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An unknown protocol version in the server's answer is refused, never downgraded to (OWASP ASI07).",
+      "scope": "omega_mcp_client::stdio",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The protocol versions this client speaks, newest first.",
+      "scope": "omega_mcp_client::stdio::SUPPORTED_PROTOCOLS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            19,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Longest line accepted from a server; the JSON screen caps it again.",
+      "scope": "omega_mcp_client::stdio::MAX_LINE",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            21,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Most unrelated messages skipped while waiting for one response.",
+      "scope": "omega_mcp_client::stdio::MAX_SKIPPED",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            25,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Whether the server sent notifications/tools/list_changed since the last call; reading clears it.",
+      "scope": "omega_mcp_client::stdio::take_list_changed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            141,
+            143
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A server that refuses a version with a JSON-RPC error is offered the next; an answer naming any version outside SUPPORTED_PROTOCOLS is refused.",
+      "scope": "omega_mcp_client::stdio::initialize",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            239,
+            242
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A repeated cursor, more than MAX_PAGES pages or more than MAX_TOOLS tools is refused.",
+      "scope": "omega_mcp_client::stdio::list_tools",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+          "sha256": "24b03c7b5fec957b7fa60d5cc9d8658463516000acc4a5cf0986a8365ff6620d",
+          "lines": [
+            283,
+            286
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact affine calibration composition and declared deterministic error bounds.",
+      "scope": "omega_measurement::affine_calibration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "These are algebraic enclosures conditional on the supplied bounds.",
+      "scope": "omega_measurement::affine_calibration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An exact interval centered at a declared nominal reading.",
+      "scope": "omega_measurement::affine_calibration::BoundedReading",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            64,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Private fields make negative radii unrepresentable through the public API.",
+      "scope": "omega_measurement::affine_calibration::BoundedReading",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            64,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Realized calibration y=(a+da)t+b+db+e, with |da|<=alpha, |db|<=beta and |e|<=eta.",
+      "scope": "omega_measurement::affine_calibration::AffineCalibration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            95,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "If |t-x|<=r, then subtracting ax+b from the realized result gives ad+dax+da*d+db+e.",
+      "scope": "omega_measurement::affine_calibration::propagate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            152,
+            156
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Errors can be adversarially correlated, both within and across stages.",
+      "scope": "omega_measurement::affine_calibration::propagate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            152,
+            156
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Full interval image for independently ranging declared bounds.",
+      "scope": "omega_measurement::affine_calibration::interval_image",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+          "sha256": "8cb4e50cef7b2559aad203c50bc739e93036e577e46ed09cf965ab61bdd5f9af",
+          "lines": [
+            166,
+            169
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Finite documentary calibration graphs and exact declared additive bounds.",
+      "scope": "omega_measurement::documentary_traceability",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+          "sha256": "e71032be947f848452a0bf9b741ab418490ce2e8a89c04e87ee82c4593945aca",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-26",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It never verifies the documents, laboratory standards, instruments, signatures, or physical uncertainty claims.",
+      "scope": "omega_measurement::documentary_traceability",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+          "sha256": "e71032be947f848452a0bf9b741ab418490ce2e8a89c04e87ee82c4593945aca",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Checked structural/documentary graph data only; no physical-authenticity bit.",
+      "scope": "omega_measurement::documentary_traceability::DocumentaryTraceabilityReport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+          "sha256": "e71032be947f848452a0bf9b741ab418490ce2e8a89c04e87ee82c4593945aca",
+          "lines": [
+            83,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-28",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Self-consistent candidate graph data cannot replace the actual bound problem.",
+      "scope": "omega_measurement::documentary_traceability::verify_documentary_traceability",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+          "sha256": "e71032be947f848452a0bf9b741ab418490ce2e8a89c04e87ee82c4593945aca",
+          "lines": [
+            249,
+            251
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The occurrence chain, coupling, reference durations, positive calibration, readouts and edge budgets are declared data.",
+      "scope": "omega_measurement::finite_chain_clock",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Summation and telescoping prove interval bounds and endpoint-preserving coarsening/refinement stability.",
+      "scope": "omega_measurement::finite_chain_clock",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-31",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Every edge has a positive declared reference duration.",
+      "scope": "omega_measurement::finite_chain_clock::ChainClock",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            123,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Readout differences may be nonpositive when the corresponding discrepancy fits the declared budget; monotonic readout is not an unstated extra hypothesis.",
+      "scope": "omega_measurement::finite_chain_clock::ChainClock",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            123,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-33",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Construct an exact readout representation of an already declared finite duration chain: r_(i+1)=r_i+d_i/kappa, with zero error budgets.",
+      "scope": "omega_measurement::finite_chain_clock::exact_from_durations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            204,
+            209
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-34",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This conditional construction does not infer durations, occurrence order or physical coupling.",
+      "scope": "omega_measurement::finite_chain_clock::exact_from_durations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            204,
+            209
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-35",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Readings telescope, and |sum e_i| <= sum |e_i| <= sum budget_i.",
+      "scope": "omega_measurement::finite_chain_clock::interval_bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            247,
+            250
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-36",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Empty intervals have zero reference/readout duration, discrepancy and error budget.",
+      "scope": "omega_measurement::finite_chain_clock::interval_bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+          "sha256": "c77f77e0812ab13e9800be395bbcae86babb2e199ca74bd225d20531b6e205d3",
+          "lines": [
+            247,
+            250
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-37",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Deterministic interval propagation through a central second difference.",
+      "scope": "omega_measurement::finite_response",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+          "sha256": "56d4bf286e58a4dd82572c8525fa1862fcf40f8a4cfc2f7a0329d09dcf4608ae",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-38",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A supplied third-derivative bound is a conditional premise, not certification.",
+      "scope": "omega_measurement::finite_response",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+          "sha256": "56d4bf286e58a4dd82572c8525fa1862fcf40f8a4cfc2f7a0329d09dcf4608ae",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-39",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Requires the three readings to enclose the declared common target values.",
+      "scope": "omega_measurement::finite_response::central_second_difference",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+          "sha256": "56d4bf286e58a4dd82572c8525fa1862fcf40f8a4cfc2f7a0329d09dcf4608ae",
+          "lines": [
+            34,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0101-40",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Conditional on |p'''|<=bound on [x-eps,x+eps], widens the finite response by bound*eps/3 to enclose p''(x).",
+      "scope": "omega_measurement::finite_response::with_declared_third_derivative_bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+          "sha256": "56d4bf286e58a4dd82572c8525fa1862fcf40f8a4cfc2f7a0329d09dcf4608ae",
+          "lines": [
+            51,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/listing.rs",
+      "lines": [
+        8,
+        12
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/stdio.rs",
+      "lines": [
+        10,
+        17
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+      "lines": [
+        33,
+        37
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+      "lines": [
+        234,
+        234
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+      "lines": [
+        235,
+        235
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+      "lines": [
+        236,
+        236
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+      "lines": [
+        237,
+        237
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/affine_calibration.rs",
+      "lines": [
+        238,
+        238
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+      "lines": [
+        35,
+        40
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+      "lines": [
+        258,
+        258
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+      "lines": [
+        259,
+        259
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+      "lines": [
+        260,
+        260
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+      "lines": [
+        261,
+        261
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/documentary_traceability.rs",
+      "lines": [
+        262,
+        262
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+      "lines": [
+        34,
+        37
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+      "lines": [
+        338,
+        338
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+      "lines": [
+        339,
+        339
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+      "lines": [
+        340,
+        340
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+      "lines": [
+        341,
+        341
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_chain_clock.rs",
+      "lines": [
+        342,
+        342
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+      "lines": [
+        4,
+        7
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+      "lines": [
+        70,
+        70
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+      "lines": [
+        71,
+        71
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+      "lines": [
+        72,
+        72
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+      "lines": [
+        73,
+        73
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+      "lines": [
+        74,
+        74
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_measurement/src/finite_response.rs",
+      "lines": [
+        76,
+        85
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    }
+  ]
+}

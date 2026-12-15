@@ -1,0 +1,301 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Classes.LogSpace.Randomized.ConfigurationMatrix
+public import CslibFrontier.Computability.Complexity.Classes.P
+import CslibFrontier.Computability.Complexity.Classes.LogSpace.Randomized.Amplification
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.Reachability
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Configuration
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat.Binary
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.Space
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.NatLength
+import CslibFrontier.Computability.Machines.Turing.MultiTape.ResourceBounds.Polynomial.Automation
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# Randomized logarithmic space is within polynomial time
+
+The number of accepting coin strings of length `t` from a view satisfies a recursion over the
+two coin successors (`Turing.MultiTapePTM.viewAcceptCount`), and it is the entry of the power of
+the configuration matrix (`Turing.MultiTapePTM.configMatrix_pow_mulVec_acceptVec`). A
+deterministic algorithm evaluates it exactly: breadth-first search lists the reachable views
+(`Turing.MultiTapeNTM.exists_computableInPolyTime_search`), and `t` rounds update a table of
+binary counts, one per view, by adding the counts of the two coin successors. Under a logarithmic
+space bound there are polynomially many views, and every count of round `t` has at most `t + 1`
+bits, so the evaluation runs in polynomial time for any horizon computed in unary in polynomial
+time (`Turing.MultiTapePTM.computableInPolyTime_acceptCoins`). Comparing the count at the
+polynomial clock with `2 / 3` of the `2 ^ t` coin strings decides a `BPL` language, so `BPL ⊆ P`
+(`Cslib.Complexity.BPL_subset_P`), and with `Cslib.Complexity.RL_subset_BPL` also `RL ⊆ P`. This
+is a sequential exact evaluation of the configuration matrix, whose powers Borodin, Cook and
+Pippenger evaluate in parallel [Borodin, Cook and Pippenger][BorodinCookPippenger1983].
+
+The certificates use only the plain polynomial-time calculus.
+
+## Main definitions
+
+* `Turing.MultiTapePTM.viewAcceptCount`: the accepting coin strings of a given length from a view.
+
+## Main results
+
+* `Turing.MultiTapePTM.computableInPolyTime_viewCoinStep`: coin steps of views are
+  polynomial-time.
+* `Turing.MultiTapePTM.configMatrix_pow_mulVec_acceptVec`: the count is an entry of the power of
+  the configuration matrix.
+* `Turing.MultiTapePTM.acceptCoins_eq_viewAcceptCount`: the count from the initial view is the
+  number of accepting coin strings.
+* `Turing.MultiTapePTM.computableInPolyTime_acceptCoins`: under a logarithmic space bound, the
+  number of accepting coin strings is polynomial-time at any horizon computed in unary in
+  polynomial time.
+* `Cslib.Complexity.BPL_subset_P`, `Cslib.Complexity.RL_subset_P`: randomized logarithmic space is
+  within polynomial time.
+
+## References
+
+* [A. Borodin, S. Cook, N. Pippenger, *Parallel computation for well-endowed rings and
+  space-bounded probabilistic machines*][BorodinCookPippenger1983]
+-/
+
+@[expose] public section
+
+open Cslib.Turing
+
+namespace Turing.MultiTapePTM
+
+open MultiTapeTM Matrix
+
+variable {k : ℕ} {State : Type} (machine : MultiTapePTM k Bool State)
+
+open scoped Classical in
+/-- **The accepting coin strings from a view**: the number of coin strings of length `t` whose
+replay from the view ends in a halted view with output `[true]`, by recursion over the two coin
+successors. -/
+noncomputable def viewAcceptCount : ℕ → FiniteCfg k Bool State → ℕ
+  | 0, finite => if decide (finite.state = none) && decide (finite.output = [true]) then 1 else 0
+  | t + 1, finite => viewAcceptCount t (machine.viewCoinStep finite false) +
+      viewAcceptCount t (machine.viewCoinStep finite true)
+
+variable {machine}
+
+/-- At most all coin strings are accepted. -/
+theorem viewAcceptCount_le (t : ℕ) (finite : FiniteCfg k Bool State) :
+    machine.viewAcceptCount t finite ≤ 2 ^ t := by
+  fun_induction viewAcceptCount machine t finite <;> simp only [pow_succ, pow_zero] at * <;> omega
+
+open scoped Classical in
+/-- **The count is an entry of the power of the configuration matrix** on any set of views
+closed under coin steps. -/
+theorem configMatrix_pow_mulVec_acceptVec {V : Finset (FiniteCfg k Bool State)}
+    (hV : ∀ finite ∈ V, ∀ bit, machine.viewCoinStep finite bit ∈ V) (t : ℕ) (x : V) :
+    (machine.configMatrix ℕ V ^ t *ᵥ FiniteCfg.acceptVec ℕ V) x =
+      machine.viewAcceptCount t x := by
+  induction t generalizing x with
+  | zero =>
+    simp only [pow_zero, one_mulVec, FiniteCfg.acceptVec, viewAcceptCount, Bool.and_eq_true,
+      decide_eq_true_eq]
+  | succ t ih =>
+    rw [pow_succ', ← mulVec_mulVec, configMatrix, coinStepMatrix_mulVec hV, Fintype.sum_bool,
+      ← configMatrix, ih, ih, viewAcceptCount, add_comm]
+
+open scoped Classical in
+/-- **The count from the initial view is the number of accepting coin strings.** -/
+theorem acceptCoins_eq_viewAcceptCount {input : List Bool} {V : Finset (FiniteCfg k Bool State)}
+    (hV : ∀ finite ∈ V, ∀ bit, machine.viewCoinStep finite bit ∈ V)
+    (hinit : machine.toNTM.initView input ∈ V) (t : ℕ) :
+    machine.acceptCoins input t = machine.viewAcceptCount t (machine.toNTM.initView input) := by
+  simpa only [Nat.cast_id, configMatrix_pow_mulVec_acceptVec hV] using
+    acceptCoins_eq_configMatrix_pow_mulVec ℕ hV hinit t
+
+variable [Finite State]
+
+/-- **Coin steps of views are polynomial-time.** -/
+@[local fun_prop]
+theorem computableInPolyTime_viewCoinStep (machine : MultiTapePTM k Bool State) (bit : Bool) :
+    ComputableInPolyTime (machine.viewCoinStep · bit) encFiniteCfg encFiniteCfg := by
+  classical
+  let branch (tag : Option State × Option Bool × (Fin k → Option Bool))
+      (finite : FiniteCfg k Bool State) : FiniteCfg k Bool State :=
+    match tag.1 with
+    | none => finite
+    | some state =>
+      (finite.step ((machine.withCoin bit).toTM.tr state tag.2.1 tag.2.2)).summarizeOutput
+  change ComputableInPolyTime
+    (fun finite => branch (finite.state, finite.inputSymbol, finite.workTapeSymbols) finite) _ _
+  refine ComputableInPolyTime.finite_cases
+    (tagEncoding := encProd (encFinite _) (encProd (encFinEnum _) (encFinEnum _))) (by polytime)
+    fun ⟨opt, _, _⟩ => ?_
+  cases opt
+  · exact .id'
+  · polytime
+
+end Turing.MultiTapePTM
+
+/-! ### Evaluation of the counts on a table of views -/
+
+namespace Turing.MultiTapePTM
+
+open MultiTapeTM
+
+variable {k : ℕ} {State : Type}
+
+open scoped Classical in
+/-- The count stored for a view in a table of views and counts, `0` when it is absent. -/
+private noncomputable def lookupCount (table : List (FiniteCfg k Bool State × ℕ))
+    (finite : FiniteCfg k Bool State) : ℕ :=
+  ((table.filter fun entry => decide (entry.1 = finite)).map Prod.snd).headD 0
+
+/-- One round of evaluation: each view's count becomes the sum of its coin successors' counts. -/
+private noncomputable def countRound (M : MultiTapePTM k Bool State)
+    (table : List (FiniteCfg k Bool State × ℕ)) : List (FiniteCfg k Bool State × ℕ) :=
+  table.map fun entry => (entry.1, lookupCount table (M.viewCoinStep entry.1 false) +
+    lookupCount table (M.viewCoinStep entry.1 true))
+
+/-- A table listing every view with its value returns that value for every listed view. -/
+private theorem lookupCount_map {views : List (FiniteCfg k Bool State)}
+    {value : FiniteCfg k Bool State → ℕ} {finite : FiniteCfg k Bool State}
+    (h : finite ∈ views) :
+    lookupCount (views.map fun view => (view, value view)) finite = value finite := by
+  classical
+  unfold lookupCount
+  have hmem : (finite, value finite) ∈
+      (views.map fun view => (view, value view)).filter fun entry => decide (entry.1 = finite) :=
+    List.mem_filter.mpr ⟨List.mem_map.mpr ⟨finite, h, rfl⟩, by simp⟩
+  obtain ⟨entry, rest, hcons⟩ := List.exists_cons_of_ne_nil (List.ne_nil_of_mem hmem)
+  obtain ⟨hentry, hfirst⟩ := List.mem_filter.mp (hcons ▸ List.mem_cons_self)
+  obtain ⟨view, -, rfl⟩ := List.mem_map.mp hentry
+  have hview : view = finite := of_decide_eq_true hfirst
+  rw [hcons]
+  simp [hview]
+
+/-- **Rounds of evaluation compute the counts** on a list of views closed under coin steps. -/
+private theorem countRound_iterate (M : MultiTapePTM k Bool State)
+    {views : List (FiniteCfg k Bool State)}
+    (hclosed : ∀ finite ∈ views, ∀ bit, M.viewCoinStep finite bit ∈ views) (t : ℕ) :
+    (countRound M)^[t] (views.map fun view => (view, M.viewAcceptCount 0 view)) =
+      views.map fun view => (view, M.viewAcceptCount t view) := by
+  induction t with
+  | zero => rfl
+  | succ t ih =>
+    rw [Function.iterate_succ_apply', ih, countRound, List.map_map]
+    refine List.map_congr_left fun view hview => ?_
+    simp only [Function.comp_apply, lookupCount_map (hclosed view hview false),
+      lookupCount_map (hclosed view hview true), MultiTapePTM.viewAcceptCount]
+
+attribute [local fun_prop] computableInPolyTime_viewCoinStep
+
+open scoped Classical in
+/-- The table lookup is polynomial-time. -/
+@[local fun_prop]
+private theorem computableInPolyTime_lookupCount [Finite State] :
+    ComputableInPolyTime (fun p : List (FiniteCfg k Bool State × ℕ) × FiniteCfg k Bool State =>
+      lookupCount p.1 p.2) (encProd (encList (encProd encFiniteCfg encNat)) encFiniteCfg)
+      encNat := by
+  fun_prop [lookupCount]
+
+/-- A round of evaluation is polynomial-time. -/
+private theorem computableInPolyTime_countRound [Finite State] (M : MultiTapePTM k Bool State) :
+    ComputableInPolyTime (countRound M) (encList (encProd encFiniteCfg encNat))
+      (encList (encProd encFiniteCfg encNat)) := by
+  fun_prop [countRound]
+
+open scoped Classical in
+/-- **Accepting coin strings are counted in polynomial time** under a logarithmic space bound:
+breadth-first search lists the polynomially many reachable views, and `T a` rounds of the count
+recursion over a table of binary counts evaluate `acceptCoins (enc a) (T a)` exactly, for any
+horizon `T` computed in unary in polynomial time. Halting is not needed. -/
+theorem computableInPolyTime_acceptCoins [Finite State] {α : Type} {enc : α ↪ List Bool} {c : ℕ}
+    (M : MultiTapePTM k Bool State)
+    (hs : ∀ a, M.toNTM.RunsInSpace (enc a) (c * (Nat.log2 (enc a).length + 1)))
+    {T : α → ℕ} (hT : ComputableInPolyTime T enc encUnary) :
+    ComputableInPolyTime (fun a => M.acceptCoins (enc a) (T a)) enc encNat := by
+  obtain ⟨rounds, hrounds, hsearch⟩ :=
+    MultiTapeNTM.exists_computableInPolyTime_search (ntm := M.toNTM) hs
+  set views : α → List (FiniteCfg k Bool State) := fun a =>
+    Cslib.Reachability.search M.toNTM.viewSucc (rounds a) (M.toNTM.initView (enc a))
+  have hmem (a : α) (finite : FiniteCfg k Bool State) : finite ∈ views a ↔
+      Relation.ReflTransGen M.toNTM.ViewStep (M.toNTM.initView (enc a)) finite :=
+    MultiTapeNTM.mem_search_iff (hs a) (hrounds a)
+  have hclosed (a : α) : ∀ finite ∈ views a, ∀ bit, M.viewCoinStep finite bit ∈ views a :=
+    fun finite hf bit => (hmem a _).mpr (((hmem a _).mp hf).tail
+      (viewStep_toNTM_iff.mpr ⟨bit, rfl⟩))
+  have hinitMem (a : α) : M.toNTM.initView (enc a) ∈ views a := (hmem a _).mpr .refl
+  -- the computed count at the horizon is the number of accepting coin strings
+  set table : α → List (FiniteCfg k Bool State × ℕ) := fun a =>
+    (countRound M)^[T a] ((views a).map fun view => (view, M.viewAcceptCount 0 view))
+  have hvalue (a : α) : lookupCount (table a) (M.toNTM.initView (enc a)) =
+      M.acceptCoins (enc a) (T a) := by
+    simp only [table]
+    rw [countRound_iterate M (hclosed a), lookupCount_map (hinitMem a),
+      acceptCoins_eq_viewAcceptCount (V := (views a).toFinset)
+        (fun finite hf bit => List.mem_toFinset.mpr (hclosed a finite
+          (List.mem_toFinset.mp hf) bit)) (List.mem_toFinset.mpr (hinitMem a))]
+  -- certificates
+  have hcount0 : ComputableInPolyTime (M.viewAcceptCount 0) encFiniteCfg encNat :=
+    MultiTapeNTM.computableInPolyTime_acceptingView.ite (.const 1) (.const 0)
+  have htable0 : ComputableInPolyTime
+      (fun a => (views a).map fun view => (view, M.viewAcceptCount 0 view)) enc
+      (encList (encProd encFiniteCfg encNat)) := by polytime
+  -- every table has polynomially many entries of polynomial length
+  set D := MultiTapeNTM.logSpaceClockExponent k State c
+  set viewBound : α → ℕ := fun a =>
+    MultiTapeNTM.viewLengthBound k State (enc a).length (c * (Nat.log2 (enc a).length + 1))
+  set bound : α → ℕ := fun a =>
+    polyClock D (enc a).length * (2 * (2 * viewBound a + 1 + (T a + 1)) + 1)
+  have hbound : PolyBounded (fun a => (enc a).length) bound := by
+    simp only [bound, viewBound, polyClock, MultiTapeNTM.viewLengthBound, Nat.log2_eq_log_two]
+    growth_poly
+  have hstates (a : α) (i : ℕ) (hi : i ≤ T a) : (encList (encProd encFiniteCfg encNat)
+      ((countRound M)^[i] ((views a).map fun view => (view, M.viewAcceptCount 0 view)))).length
+        ≤ bound a := by
+    rw [countRound_iterate M (hclosed a)]
+    have hreach (finite) (hf : finite ∈ views a) := (hmem a finite).mp hf
+    refine (length_encList_le _ _ (b := 2 * viewBound a + 1 + (T a + 1)) (fun _ hentry => ?_)).trans
+      (by
+        rw [List.length_map]
+        exact Nat.mul_le_mul_right _ ((MultiTapeNTM.length_le_of_nodup_reachable (hs a)
+          (Cslib.Reachability.nodup_search _ _) hreach).trans
+          (MultiTapeNTM.viewCountBound_log_le_polyClock k State c _)))
+    obtain ⟨view, hview, rfl⟩ := List.mem_map.mp hentry
+    have hv := MultiTapeNTM.length_encFiniteCfg_le (hs a) (hreach view hview)
+    have hn : (encNat (M.viewAcceptCount i view)).length ≤ i + 1 := by
+      simpa only [Nat.log2_two_pow] using length_encNat_le_log2 (viewAcceptCount_le i view)
+    rw [length_encProd]
+    dsimp only [viewBound]; omega
+  simpa only [Function.comp_def, ← hvalue, table] using computableInPolyTime_lookupCount.comp
+    ((ComputableInPolyTime.iterate hT htable0 (computableInPolyTime_countRound M) hbound
+      hstates).prod (MultiTapeNTM.computableInPolyTime_initView (ntm := M.toNTM) enc))
+
+end Turing.MultiTapePTM
+
+namespace Cslib.Complexity
+
+open _root_.Turing _root_.Turing.MultiTapeTM
+
+variable {α : Type} {enc : α ↪ List Bool} {A : Set α}
+
+/-- **Randomized logarithmic space with two-sided error is within polynomial time**: the number of
+accepting coin strings at the polynomial clock is computed exactly
+(`Turing.MultiTapePTM.computableInPolyTime_acceptCoins`) and compared with two thirds of all coin
+strings. -/
+theorem BPL_subset_P : BPL enc ⊆ P enc := fun A h => by
+  obtain ⟨k, State, hfin, M, c, d, hM, herr⟩ := exists_polyClock_of_mem_BPL h
+  set T : α → ℕ := fun a => polyClock d (enc a).length
+  have hT : ComputableInPolyTime T enc encUnary := by polytime [T, polyClock]
+  have := M.computableInPolyTime_acceptCoins hM.runsInSpace hT
+  refine ⟨fun a => decide (2 * 2 ^ T a ≤ 3 * M.acceptCoins (enc a) (T a)), by polytime,
+    fun a => ?_⟩
+  simp only [decide_eq_true_eq]
+  refine ⟨(herr a).1, fun hle => by_contra fun ha => ?_⟩
+  have := (herr a).2 ha
+  have := Nat.two_pow_pos (T a)
+  dsimp only [T] at *; omega
+
+/-- **Randomized logarithmic space with one-sided error is within polynomial time.** -/
+theorem RL_subset_P : RL enc ⊆ P enc := fun _ h => BPL_subset_P (RL_subset_BPL h)
+
+end Cslib.Complexity

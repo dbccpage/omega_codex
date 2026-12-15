@@ -1,3 +1,0 @@
-# Preserve byte-level review hashes on every checkout.
-*.json -text
-/codex_bridge_derivations.json whitespace=cr-at-eol

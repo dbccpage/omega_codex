@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/Combinatorics/LinkCensus.lean",
       "kind": "lean_decl",
       "module": "LinkCensus",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/link_census_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_link_census_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "22783de5bacce3e9df58390730a3b91c72461191794339c2cc4a6fe4ab7bbec0",
       "theorems": [
@@ -52,7 +52,7 @@
     {
       "content_sha256": "66f4c7706c62550471a3424582ce439ac4671671b33a238617a8cf6c73140969",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md",
       "role": "document_reference"
     }
   ],

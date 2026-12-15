@@ -1,0 +1,155 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Computational.Pseudoentropy.Basic
+public import CslibFrontier.Languages.Probabilistic.Selection
+import CslibFrontier.Computability.Probabilistic.Selection
+import CslibFrontier.Crypto.Negligible.Basic
+import CslibFrontier.Languages.Probabilistic.Norm
+import CslibFrontier.Probability.PMF.Bool
+import CslibFrontier.Tactic.RealizePPT
+
+/-!
+# Uniform bounds for indexed predictors
+
+An efficient sampler supplies fresh labeled examples for empirical predictor selection. A single
+uniform predictor then performs almost as well as every candidate in a polynomial-size family.
+Consequently a pseudoentropy gap bounds all candidates simultaneously, with any prescribed
+inverse-polynomial slack. The bound allows the best candidate to vary arbitrarily with the
+security parameter; that choice is never supplied to the algorithm.
+
+## Main definitions
+
+* `selectPredictor`: validate candidates on fresh examples before predicting the challenge.
+
+## Main results
+
+* `selectPredictor_error_le`: compare with every candidate, charging validation error.
+* `isPPTOn_selectPredictor`: empirical selection is strict PPT.
+* `SamplablePair.HasGapWithAdvice.eventually_indexed_error_ge`: one threshold for all candidate
+  indices.
+
+## References
+
+* Thomas Holenstein, *Pseudorandom Generators from One-Way Functions: A Simple Construction for
+  Any Hardness*, TCC 2006, Section 5, final proof of Theorem 1.
+  [Holenstein2006].
+  This empirical selection step prepares the uniform treatment of the entropy guesses in that
+  proof. Its quantitative bound uses the shared concentration and candidate-selection rules.
+
+Adapted from the cslib `crypto` branch at
+`5ff69ca93402e7c947208dc56396d6d86203ccd8`.
+-/
+
+@[expose] public section
+
+namespace Cslib.Crypto.Pseudoentropy
+
+open Probability Filter Turing.MultiTapeTM
+
+open scoped NNReal
+
+/-- Compare predictors on fresh labeled samples, then use the chosen predictor on the challenge.
+The challenge's hidden label is never an input to this program. -/
+def selectPredictor (count trials : ℕ) (source : ProbComp (List Bool × Bool))
+    (predict : ℕ → List Bool → ProbComp Bool) (observation : List Bool) : ProbComp Bool := do
+  let chosen ← OracleComp.selectBest count trials (fun i => do
+    let sample ← source
+    (fun answer => answer == sample.2) <$> predict i sample.1)
+  predict chosen observation
+
+/-- Empirical prediction is strict PPT when the sampler, indexed predictors, and counts are
+efficient. All callbacks may capture the original input. -/
+theorem isPPTOn_selectPredictor {α : Type} {input : α ↪ List Bool}
+    {count trials : α → ℕ} {source : α → ProbComp (List Bool × Bool)}
+    {predict : α → ℕ → List Bool → ProbComp Bool} {observation : α → List Bool}
+    (hcount : ComputableInPolyTime count input encUnary)
+    (htrials : ComputableInPolyTime trials input encUnary)
+    (hsource : IsPPTOn input (encProd encBits encBool) source)
+    (hpredict : IsPPTOn (encProd (encProd input encUnary) encBits)
+      encBool (fun x => predict x.1.1 x.1.2 x.2))
+    (hobservation : ComputableInPolyTime observation input encBits) :
+    IsPPTOn input encBool (fun a =>
+      selectPredictor (count a) (trials a) (source a) (predict a) (observation a)) := by
+  realize_ppt [selectPredictor]
+
+attribute [program_certificate] isPPTOn_selectPredictor
+
+/-- Selection is independent of the challenge, so its final correctness game is a fresh trial
+of the selected candidate. -/
+theorem eval_predictionGame_selectPredictor (sample : ℕ → ProbComp (List Bool × Bool))
+    (predict : ℕ → ℕ → List Bool → ProbComp Bool) (count trials : ℕ → ℕ) (n : ℕ) :
+    ProbComp.eval (predictionGame sample (fun n =>
+      selectPredictor (count n) (trials n) (sample n) (predict n)) n) =
+      ProbComp.eval (OracleComp.selectBest (count n) (trials n)
+        (fun i => predictionGame sample (fun n => predict n i) n) >>=
+          fun i => predictionGame sample (fun n => predict n i) n) := by
+  simp only [pmf_norm, predictionGame, predictionExperiment, selectPredictor, bind_pure_comp]
+  rw [PMF.bind_comm (ProbComp.eval (sample n))]
+
+/-- The selected predictor's error is bounded by every candidate's error plus estimation and
+selection losses, with the challenge sampled independently of all validation samples. -/
+theorem selectPredictor_error_le (sample : ℕ → ProbComp (List Bool × Bool))
+    (predict : ℕ → ℕ → List Bool → ProbComp Bool) (count confidence inverseTolerance : ℕ → ℕ)
+    (n i : ℕ) (hi : i < count n) (htolerance : 0 < inverseTolerance n) :
+    (ProbComp.eval (predictionGame sample (fun n => selectPredictor (count n)
+      ((confidence n + 1) * inverseTolerance n ^ 2) (sample n) (predict n)) n) false).toReal ≤
+        (ProbComp.eval (predictionGame sample (fun n => predict n i) n) false).toReal +
+          2 / inverseTolerance n + count n * (1 / 2 : ℝ) ^ confidence n := by
+  rw [eval_predictionGame_selectPredictor]
+  exact ProbComp.selectBest_test_error_le (count n) (confidence n) (inverseTolerance n)
+    htolerance (fun i => predictionGame sample (fun n => predict n i) n) i hi
+
+namespace SamplablePair
+
+/-- A pseudoentropy gap relative to fixed advice bounds every member of a uniformly efficient
+polynomial-size family at once, allowing any efficient inverse-polynomial slack. No computable
+choice of index is assumed, and the eventual threshold is common to all indices at each
+parameter. -/
+theorem HasGapWithAdvice.eventually_indexed_error_ge {pair : SamplablePair} {gap : ℕ → ℝ}
+    {advice : ℕ → List Bool} (hgap : pair.HasGapWithAdvice gap advice)
+    (predict : ℕ × List Bool → ℕ → List Bool → ProbComp Bool)
+    (hpredict : IsPPTOn
+      (encProd (encProd (encProd encUnary encBits) encUnary) encBits) encBool
+      (fun ((a, i), word) => predict a i word))
+    {count inverseTolerance : ℕ → ℕ}
+    (hcount : ComputableInPolyTime count encUnary encUnary)
+    (htolerance : ComputableInPolyTime inverseTolerance encUnary encUnary)
+    (hpos : ∀ n, 0 < inverseTolerance n) :
+    ∀ᶠ n in atTop, ∀ i < count n,
+      (PMF.conditionalEntropy (pair.joint n) + gap n) / 2 ≤
+        (ProbComp.eval
+          (predictionGame pair.sample (fun n => predict (n, advice n) i) n) false).toReal +
+          1 / inverseTolerance n := by
+  have hefficient : IsPPTOn encAdvisedInput encBool
+      (fun ((n, word), observation) => selectPredictor (count n)
+        ((n + 1) * (4 * inverseTolerance n) ^ 2) (pair.sample n)
+        (predict (n, word)) observation) := by
+    have _ := pair.efficient
+    realize_ppt
+  have hselected := SamplablePair.hasGapWithAdvice_iff_word.mp hgap _ hefficient
+  have hdecay := (negligible_geometric (ratio := (1 / 2 : ℝ≥0)) (by norm_num))
+    |>.polynomiallyBounded_mul hcount.polynomiallyBounded
+  have hsmall := hdecay.eventually_le_inv_polynomial
+    ((PolynomiallyBounded.const 2).mul htolerance.polynomiallyBounded)
+    (fun n => Nat.mul_pos (by decide) (hpos n))
+  filter_upwards [hselected, hsmall] with n hn hsmall
+  rw [PMF.toReal_true_eq_one_sub] at hn
+  intro i hi
+  have herror := selectPredictor_error_le pair.sample (fun n => predict (n, advice n)) count id
+    (fun n => 4 * inverseTolerance n) n i hi (by have := hpos n; positivity)
+  simp only [NNReal.coe_mul, NNReal.coe_natCast, NNReal.coe_pow, NNReal.coe_div,
+    NNReal.coe_one, NNReal.coe_ofNat, Nat.cast_mul, Nat.cast_ofNat] at hsmall herror
+  dsimp only [id_eq] at herror
+  linarith [show 2 / (4 * (inverseTolerance n : ℝ)) +
+    1 / (2 * inverseTolerance n) = 1 / inverseTolerance n by ring]
+
+end SamplablePair
+
+end Cslib.Crypto.Pseudoentropy

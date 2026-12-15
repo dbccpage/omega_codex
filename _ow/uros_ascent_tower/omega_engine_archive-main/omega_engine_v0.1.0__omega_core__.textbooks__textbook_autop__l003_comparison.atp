@@ -1,0 +1,52 @@
+// L003: Comparison
+// Domain: Series Analysis — direct and limit comparison, bounds
+// Dependency: L001, L002
+//
+// Mapping:
+//   sheaf BoundedSequences     -> sequences bounded by other sequences
+//   morphism direct_comparison -> logical implication of convergence
+//   morphism limit_comparison  -> asymptotic equivalence scaling
+//   adjunction AsymptoticBound -> left/right bounds form an adjunction
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Bounded Sequences Sheaf
+// ////////////////////////////////////////////////////////////////////////////
+manifold BoundedSequences : Dim(1) where
+  section majorant : BoundedSequences
+  section minorant : BoundedSequences
+  proof positivity : forall n, a_n >= 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Direct Comparison Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism direct_comparison : BoundedSequences -> BoundedSequences where
+  direct_comparison(minorant) = majorant
+  proof direct_converge : forall a b, a <= b and converges(b) implies converges(a)
+  proof direct_diverge : forall a b, a >= b and diverges(b) implies diverges(a)
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Limit Comparison Morphism
+// ////////////////////////////////////////////////////////////////////////////
+morphism limit_comparison : BoundedSequences -> BoundedSequences where
+  limit_comparison(a) = b
+  proof limit_equivalence : forall a b, lim(a/b) = c > 0 implies (converges(a) iff converges(b))
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Asymptotic Bounds Category and Adjunction
+// ////////////////////////////////////////////////////////////////////////////
+category AsymptoticSpace where
+  object BigO
+  object LittleO
+  proof transitivity : forall f g h, O(f) <= O(g) and O(g) <= O(h) implies O(f) <= O(h)
+
+functor LimitInf : AsymptoticSpace -> AsymptoticSpace where
+  object BigO -> LittleO
+
+functor LimitSup : AsymptoticSpace -> AsymptoticSpace where
+  object LittleO -> BigO
+
+adjunction AsymptoticBound where
+  left LimitInf : AsymptoticSpace -> AsymptoticSpace
+  right LimitSup : AsymptoticSpace -> AsymptoticSpace
+  unit : ok
+  counit : ok

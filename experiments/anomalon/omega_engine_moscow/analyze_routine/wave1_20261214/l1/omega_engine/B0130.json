@@ -1,0 +1,562 @@
+{
+  "batch_id": "B0130",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0130-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The answer to exists H : ||L_H||_{1,w} <= tau.",
+      "scope": "omega_solvers::solver_cohomology_splitting::DistortionVerdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+          "sha256": "ee1e38f3a7c506dfaeaf5a96e2c91f59dcc8c2c89e5cf080d60148db7ef9e5b3",
+          "lines": [
+            73,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Builds B, E, F, N and S^{-1} for d0 (m x k, row-wise).",
+      "scope": "omega_solvers::solver_cohomology_splitting::try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+          "sha256": "ee1e38f3a7c506dfaeaf5a96e2c91f59dcc8c2c89e5cf080d60148db7ef9e5b3",
+          "lines": [
+            160,
+            161
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The full certificate for parameter h, before replay.",
+      "scope": "omega_solvers::solver_cohomology_splitting::certificate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+          "sha256": "ee1e38f3a7c506dfaeaf5a96e2c91f59dcc8c2c89e5cf080d60148db7ef9e5b3",
+          "lines": [
+            196,
+            197
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "LP4 for the bound tau; unknowns are H (row-major) then t (row-major).",
+      "scope": "omega_solvers::solver_cohomology_splitting::distortion_system",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+          "sha256": "ee1e38f3a7c506dfaeaf5a96e2c91f59dcc8c2c89e5cf080d60148db7ef9e5b3",
+          "lines": [
+            245,
+            246
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Decides whether some complement of im d0 has distortion at most tau.",
+      "scope": "omega_solvers::solver_cohomology_splitting::decide_distortion_at_most",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+          "sha256": "ee1e38f3a7c506dfaeaf5a96e2c91f59dcc8c2c89e5cf080d60148db7ef9e5b3",
+          "lines": [
+            299,
+            300
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses d0 has rows for weights; d0 row has entries, expected; the distortion bound is negative; the completed basis is not invertible; the proposed splitting exceeds the bound after replay.",
+      "scope": "omega_solvers::solver_cohomology_splitting::ContractiveComplementError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+          "sha256": "ee1e38f3a7c506dfaeaf5a96e2c91f59dcc8c2c89e5cf080d60148db7ef9e5b3",
+          "lines": [
+            36,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Why a claimed Farkas certificate does not certify infeasibility.",
+      "scope": "omega_solvers::solver_convex_farkas_feasibility::FarkasDefect",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_farkas_feasibility.rs",
+          "sha256": "a6c6a39803d0f25855d36b0a45ab2d4915a3b7d7f7330b488575992995bf9315",
+          "lines": [
+            43,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The two exclusive outcomes, each with its replayable witness.",
+      "scope": "omega_solvers::solver_convex_farkas_feasibility::FeasibilityVerdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_farkas_feasibility.rs",
+          "sha256": "a6c6a39803d0f25855d36b0a45ab2d4915a3b7d7f7330b488575992995bf9315",
+          "lines": [
+            56,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Decides feasibility and returns a replayed witness for the answer.",
+      "scope": "omega_solvers::solver_convex_farkas_feasibility::decide",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_farkas_feasibility.rs",
+          "sha256": "a6c6a39803d0f25855d36b0a45ab2d4915a3b7d7f7330b488575992995bf9315",
+          "lines": [
+            194,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A declared finite family of coordinate vectors of one length.",
+      "scope": "omega_solvers::solver_convex_finite_hull::DeclaredFamily",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+          "sha256": "1868b22e8b44c804f8b88af04f2868e67186ff09c8690169f8e0e719e3a07b72",
+          "lines": [
+            91,
+            93
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Check lambda >= 0, sum lambda = 1 and sum_k lambda_k P_k = w exactly.",
+      "scope": "omega_solvers::solver_convex_finite_hull::verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+          "sha256": "1868b22e8b44c804f8b88af04f2868e67186ff09c8690169f8e0e719e3a07b72",
+          "lines": [
+            161,
+            162
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A linear functional phi and a threshold t.",
+      "scope": "omega_solvers::solver_convex_finite_hull::SeparatingWitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+          "sha256": "1868b22e8b44c804f8b88af04f2868e67186ff09c8690169f8e0e719e3a07b72",
+          "lines": [
+            193,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Check phi(P_k) >= t for every member and phi(w) < t; return the gap t - phi(w) >.",
+      "scope": "omega_solvers::solver_convex_finite_hull::verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+          "sha256": "1868b22e8b44c804f8b88af04f2868e67186ff09c8690169f8e0e719e3a07b72",
+          "lines": [
+            233,
+            234
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Decide w in conv(P) exactly, returning a verified certificate or refusing when the finite default pivot budget is exhausted.",
+      "scope": "omega_solvers::solver_convex_finite_hull::decide_membership",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+          "sha256": "1868b22e8b44c804f8b88af04f2868e67186ff09c8690169f8e0e719e3a07b72",
+          "lines": [
+            283,
+            285
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Every image M P_k is decided against target.",
+      "scope": "omega_solvers::solver_convex_finite_hull::accumulate_transported_member",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+          "sha256": "1868b22e8b44c804f8b88af04f2868e67186ff09c8690169f8e0e719e3a07b72",
+          "lines": [
+            342,
+            348
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0130-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "If one lies outside conv(target) the transport is refused, naming that member.",
+      "scope": "omega_solvers::solver_convex_finite_hull::accumulate_transported_member",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+          "sha256": "1868b22e8b44c804f8b88af04f2868e67186ff09c8690169f8e0e719e3a07b72",
+          "lines": [
+            342,
+            348
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+      "lines": [
+        23,
+        28
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+      "lines": [
+        1,
+        1
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+      "lines": [
+        346,
+        346
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+      "lines": [
+        347,
+        347
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+      "lines": [
+        348,
+        348
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+      "lines": [
+        349,
+        349
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_cohomology_splitting.rs",
+      "lines": [
+        350,
+        350
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_farkas_feasibility.rs",
+      "lines": [
+        17,
+        20
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_farkas_feasibility.rs",
+      "lines": [
+        1,
+        1
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_farkas_feasibility.rs",
+      "lines": [
+        254,
+        254
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "lines": [
+        35,
+        41
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "lines": [
+        1,
+        1
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "lines": [
+        400,
+        400
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "lines": [
+        401,
+        401
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "lines": [
+        402,
+        402
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "lines": [
+        403,
+        403
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "lines": [
+        404,
+        404
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

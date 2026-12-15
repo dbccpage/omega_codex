@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:structure_artifact:v0.1.0
+title: StructureArtifact Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: structure_wrapper
+  symbol: StructureArtifact(contract_id, version, schema_hash, bytes, hash_algo)
+  ascii_symbol: structure_artifact
+  notation: StructureArtifact(contract_id, version, schema_hash, bytes, hash_algo)
+  domain:
+  - 'contract_id: ContractId artifact or canonical id'
+  - 'version: Version artifact or canonical version'
+  - 'descriptor_schema_hash: Hash of descriptor schema'
+  - 'descriptor_canonical_bytes: Canonical byte representation'
+  - 'artifact_hash_algorithm_id: Hash algorithm identifier'
+  codomain:
+    description: 'A structure wrapper containing contract identity, version, descriptor schema hash, canonical bytes, and artifact hash algorithm identifier.
+
+      '
+requirements:
+  required_structures:
+  - ContractId must be valid and match descriptor schema
+  - Version must be valid and present
+  - Descriptor schema hash must be valid
+  - Canonical bytes must match descriptor and hash correctly
+  - Artifact hash must be recomputable from descriptor
+laws:
+- StructureArtifact wraps descriptor with verifiable hashes
+- Artifact hash must be verifiable from canonical bytes
+- Descriptor must satisfy its contract schema
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Same descriptor, contract_id, version, schema, and encoding must produce identical artifact hash
+relationships:
+- urn:math:contract:ContractId:v0.1.0 serves as Contract identity binding
+- urn:math:contract:Version:v0.1.0 serves as Version tracking
+negative_tests:
+- Reject descriptor that fails schema validation
+- Reject mismatched ContractId and descriptor schema
+- Reject artifact hash recomputation mismatch
+- Reject missing version
+- Reject artifact attempting to include authority or policy outcome fields
+doctrine:
+  summary: StructureArtifact is the canonical wrapper for a finite mathematical structure descriptor and its content hash.
+  non_role:
+  - Admissibility classification
+  - Policy decision emission
+  - Certificate production
+  - Terminalizing structures
+  - Customer-facing claims
+wip:
+- Decide whether artifact hash includes witness hashes or only structure
+- Define generic descriptor enum versus typed per-contract descriptors
+- Contract currently in WIP status, pending resolution of artifact hash scope
+- Schema validation mechanism needs integration with contract registry
+- Consider whether to separate StructureArtifact into multiple specialized artifacts

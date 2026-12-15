@@ -1,0 +1,265 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Circuit.Frontier.TensorNetwork.VertexDesc
+public import CslibFrontier.Computability.Circuit.Frontier.TensorNetwork.DescribedContraction
+import Mathlib.Data.List.GetD
+
+/-!
+# The entries of the child networks from their descriptors
+
+A child network of the contraction recursion of [OpenAI2026ETH] (`ModeSplitting.child`, §D.4.6,
+p. 63) is carried natively as a network of vertex descriptors (`VertexDesc T`) with port lists. This
+file proves that such a network has the contraction of the child, once each descriptor reads its
+ports in the right order.
+
+* **Port lists** (`DescribedNetwork.contraction_eq_of_ports`). Number the vertices and the edges of
+  a Boolean tensor network `N`, and give each vertex any list of edges as its ports and a
+  descriptor. If the evaluator at the descriptor of `v`, read at the bits of an assignment on its
+  ports, is the tensor of `v` at that assignment, the described network has the contraction of
+  `N`.
+* **Retained vertices** (`ModeSplitting.child_tensor_inl_eq_tensor`). A vertex of group `g` keeps
+  its tensor in the child of group `g`: a row reads its row ports and a column its column ports.
+  So a retained vertex keeps its descriptor, and its ports are its parent ports, in the same
+  order, renumbered as child edges.
+* **Packet vertices** (`TensorNetwork.map_val_entry_child_inr`). Let the ports of the packet
+  vertex `q` be the child edges of packet `q` in any order without repetition, and let its
+  descriptor tag each port with whether it is a row port and with its slot, in the same order. Then
+  along any ring map from `A_p` to the coefficient ring of the child, the descriptor's entry at the
+  bits on its ports is the child's entry (`child_tensor_inr_cauchyModeSplitting`), for the
+  packet's context matching the node `(t, ζ)`, the group `g`, the symbols of `q` and the exponents
+  `β`. The tags are computed from the port list itself, so tags and bits align by construction
+  (`NativePacket.sidePorts_map`).
+
+## Main results
+
+* `Cslib.Circuits.Frontier.DescribedNetwork.contraction_eq_of_ports`: a described network with
+  port lists has the contraction of the network it describes.
+* `Cslib.Circuits.Frontier.NativePacket.sidePorts_map`: the ports of one side of a tagged list.
+* `Cslib.Circuits.Frontier.TensorNetwork.ModeSplitting.child_tensor_inl_eq_tensor`: the entries
+  of the retained vertices of a child.
+* `Cslib.Circuits.Frontier.TensorNetwork.map_val_entry_child_inr`: the entries of the packet
+  vertices of a Cauchy child, from their descriptors.
+
+## References
+
+* [OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH], §D.4.6, p. 63.
+-/
+
+public section
+
+namespace Cslib.Circuits.Frontier
+
+open Finset GaloisRingArith NativePacket
+open scoped TensorNetwork
+
+/-! ### Port lists -/
+
+namespace DescribedNetwork
+
+variable {T : Type} {R : Type*} [CommSemiring R] {V E : Type*} [Fintype V] [Fintype E]
+  [DecidableEq E]
+
+/-- **A described network with port lists has the contraction of the network it describes.**
+Number the vertices of `N` by `ev` and its edges by `ee`, and give each vertex `v` a list of edges
+`ports v` and a descriptor `desc v`. If the evaluator at `desc v`, read at the bits of every
+assignment on `ports v`, is the tensor of `v` at that assignment, the described network with the
+numbered ports and the descriptors has the contraction of `N`. -/
+theorem contraction_eq_of_ports {k l : ℕ} (N : TensorNetwork R Bool V E) (ev : V ≃ Fin k)
+    (ee : E ≃ Fin l) (ports : V → List E) (desc : V → T) (eval : T → List Bool → R)
+    (h : ∀ v (x : E → Bool), eval (desc v) ((ports v).map x) = N.tensor v x) :
+    (⟨l, List.ofFn fun i => ((ports (ev.symm i)).map fun e => (ee e : ℕ), desc (ev.symm i))⟩ :
+      DescribedNetwork T).contraction eval = N.contraction := by
+  simp only [contraction, TensorNetwork.contraction, List.map_ofFn, List.prod_ofFn]
+  rw [← (ee.arrowCongr (Equiv.refl Bool)).symm.sum_comp]
+  refine sum_congr rfl fun x _ => ?_
+  rw [← ev.symm.prod_comp]
+  refine prod_congr rfl fun v _ =>
+    (congrArg (eval (desc (ev.symm v))) ?_).trans (h (ev.symm v) _)
+  rw [wordBits, List.map_map]
+  refine List.map_congr_left fun e _ => ?_
+  simp only [Function.comp_apply, Equiv.arrowCongr_symm, Equiv.arrowCongr_apply,
+    Equiv.symm_symm, Equiv.refl_symm, Equiv.coe_refl, id_eq]
+  rw [List.getD_eq_getElem _ _ (by simp), List.getElem_ofFn]
+
+end DescribedNetwork
+
+/-! ### The ports of one side of a tagged list -/
+
+namespace NativePacket
+
+/-- **The ports of one side of a tagged list.** If the ports of a vertex are tagged, in their
+order, by whether they are row ports and by their slots, and the bits are read in the same order,
+the ports of one side are the ports with that tag, with their slots and bits, in order. -/
+theorem sidePorts_map {α : Type*} (cs : List α) (tag : α → Bool) (sl : α → ℕ) (y : α → Bool)
+    (side : Bool) :
+    sidePorts (cs.map fun c => (tag c, sl c)) (cs.map y) side =
+      (cs.filter fun c => tag c == side).map fun c => (sl c, y c) := by
+  induction cs with
+  | nil => rfl
+  | cons c cs ih =>
+    simp only [sidePorts, List.length_map] at ih
+    simp only [sidePorts, List.map_cons, List.length_cons, List.length_map,
+      List.range_succ_eq_map, List.filter_cons, List.filter_map, List.getD_cons_zero,
+      Function.comp_def, List.getD_cons_succ]
+    split_ifs <;> simp only [List.map_cons, List.map_map] <;> rw [← ih] <;> rfl
+
+end NativePacket
+
+namespace TensorNetwork
+
+/-! ### Retained vertices -/
+
+namespace ModeSplitting
+
+variable {R V E G P M : Type*} [CommRing R] [Fintype M] [DecidableEq V] [Fintype E]
+  [DecidableEq E] [DecidableEq P] [DecidableEq G] [DecidableEq M] {N : TensorNetwork R Bool V E}
+  {W : Matrix E E R} (S : ModeSplitting N W G P M)
+
+/-- **The retained vertices of a child**: a vertex of group `g` keeps its tensor in the child of
+group `g`, reading at each of its edges the child edge of that edge: a row its row ports and a
+column its column ports. -/
+theorem child_tensor_inl_eq_tensor (β : M → ℕ) (g : G) (v : {v // S.group v = g})
+    (y : {e // S.group (N.src e) = g} ⊕ {e // S.group (N.tgt e) = g} → Bool) :
+    (S.child β g).tensor (.inl v) y = N.tensor v.val fun e =>
+      if S.side v.val then (if h : S.group (N.src e) = g then y (.inl ⟨e, h⟩) else false)
+      else (if h : S.group (N.tgt e) = g then y (.inr ⟨e, h⟩) else false) := by
+  cases hv : S.side v.val
+  · simp only [child, hv, Bool.false_eq_true, ↓reduceIte]
+    refine N.tensor_congr _ _ _ fun e he => ?_
+    by_cases ht : N.tgt e = v.val
+    · rw [dite_eq_left ht, dite_eq_left (ht ▸ v.property)]
+    · exact absurd (he.resolve_right ht ▸ S.side_src e) (hv ▸ Bool.noConfusion)
+  · simp only [child, hv, ↓reduceIte]
+    refine N.tensor_congr _ _ _ fun e he => ?_
+    by_cases hs : N.src e = v.val
+    · rw [dite_eq_left hs, dite_eq_left (hs ▸ v.property)]
+    · exact absurd (he.resolve_left hs ▸ S.side_tgt e) (hv ▸ Bool.noConfusion)
+
+end ModeSplitting
+
+/-! ### Packet vertices -/
+
+section Ports
+
+/-- Ports of one side (`get?`/`inj`) of a list of tagged child edges, with their slots and bits. -/
+private theorem filter_side_map {γ E : Type*} {P : E → Prop} [DecidablePred P]
+    (slot : E → ℕ) (edge : γ → E) (flag : γ → Bool)
+    (get? : γ → Option {e // P e}) (inj : {e // P e} → γ)
+    (hget : ∀ c a, get? c = some a ↔ c = inj a) (hedge : ∀ a, edge (inj a) = a.val)
+    (hflag : ∀ c, flag c = (get? c).isSome) (cs : List γ) (y : γ → Bool) :
+    (cs.filter flag).map (fun c => (slot (edge c), y c)) =
+      ((cs.filterMap get?).map Subtype.val).map fun e =>
+        (slot e, if h : P e then y (inj ⟨e, h⟩) else false) := by
+  induction cs with
+  | nil => rfl
+  | cons c cs ih =>
+    cases hg : get? c with
+    | none =>
+      rw [List.filter_cons_of_neg (by simp [hflag, hg]), List.filterMap_cons_none hg, ih]
+    | some a =>
+      obtain rfl := (hget c a).mp hg
+      rw [List.filter_cons_of_pos (by simp [hflag, hg]), List.filterMap_cons_some hg,
+        List.map_cons, List.map_cons, List.map_cons, ih, hedge, dite_eq_left a.property]
+
+/-- Distinctness and membership of the edges extracted from one side (`get?`/`inj`) of a packet's
+child-edge list. -/
+private theorem nodup_and_mem_filterMap_val {γ E P_ty : Type*} {P : E → Prop}
+    (edge : γ → E) (packet : E → P_ty) (q : P_ty)
+    (get? : γ → Option {e // P e}) (inj : {e // P e} → γ)
+    (hget : ∀ c a, get? c = some a ↔ c = inj a) (hedge : ∀ a, edge (inj a) = a.val)
+    {cs : List γ} (hcs : cs.Nodup) (hcs' : ∀ c, c ∈ cs ↔ packet (edge c) = q) :
+    ((cs.filterMap get?).map Subtype.val).Nodup ∧
+      ∀ e, e ∈ (cs.filterMap get?).map Subtype.val ↔ packet e = q ∧ P e := by
+  refine ⟨(hcs.filterMap fun _ _ _ h₁ h₂ =>
+    ((hget _ _).mp h₁).trans ((hget _ _).mp h₂).symm).map Subtype.val_injective, fun e => ?_⟩
+  simp only [List.mem_map, List.mem_filterMap, hget]
+  refine ⟨?_, fun ⟨hq, hP⟩ => ⟨⟨e, hP⟩, ⟨inj ⟨e, hP⟩, (hcs' _).2 (by rwa [hedge]), rfl⟩, rfl⟩⟩
+  rintro ⟨a, ⟨_, hc, rfl⟩, rfl⟩
+  exact ⟨by simpa [hedge] using (hcs' _).1 hc, a.property⟩
+
+end Ports
+
+section Cauchy
+
+variable {R V E G P : Type*} [CommRing R] [Fintype E] [DecidableEq E] [Fintype P] [DecidableEq G]
+  [DecidableEq P] {N : TensorNetwork R Bool V E} {group : V → G} {packet : E → P} {slot : E → ℕ}
+  {sym : P → G × G} {i : ℕ}
+  (side : V → Bool) (hsrc : ∀ e, side (N.src e) = true)
+  (htgt : ∀ e, side (N.tgt e) = false)
+  (horient : ∀ e, (group (N.src e), group (N.tgt e)) =
+    if (slot e).testBit i then (sym (packet e)).swap else sym (packet e))
+  {a : ℕ} (hslot : ∀ e, slot e < 2 ^ a) (hia : i < a) (κ : ℤ₍₂₎ →+* R) (ζ : R) {p : ℕ}
+  (hp : (2 : R) ^ p = 0) {t : ℤ} (ht : t ∈ cauchyGrid (2 ^ a)) (hti : (2 : ℤ) ^ i ∣ t)
+  (hti' : ¬ (2 : ℤ) ^ (i + 1) ∣ t)
+
+/-- **The packet vertices of a Cauchy child, from their descriptors.** Let the ports of the
+packet vertex `q` in the child of group `g` be the child edges of packet `q`, listed without
+repetition in any order, and let the descriptor's ports tag each of them, in the same order, with
+whether it is a row port and with its slot. Let the packet's context have the node `t` of
+valuation `i < a`, `L = 2 ^ a` slots, `2 ^ (i + 1)` tiles and `p` exponents per tile, the symbols
+of `q` against `g`, an interpolation value mapping to `ζ`, and the dense exponents of `β` at `q`.
+Then along a ring map `ψ` from `A_p`, at the packet's precision, to `R`, the descriptor's entry at
+the bits on its ports is the child's entry. -/
+theorem map_val_entry_child_inr [DecidableEq V] {T : Type} {ev : T → List Bool → List ℕ}
+    (β : CauchyMode P (2 ^ (i + 1)) p → ℕ) (g : G)
+    (q : P)
+    (cs : List ({e // (cauchyModeSplitting side hsrc htgt horient hslot hia κ ζ hp ht hti
+        hti').group (N.src e) = g} ⊕
+      {e // (cauchyModeSplitting side hsrc htgt horient hslot hia κ ζ hp ht hti hti').group
+        (N.tgt e) = g}))
+    (hcs : cs.Nodup) (hcs' : ∀ c, c ∈ cs ↔ packet (Sum.elim Subtype.val Subtype.val c) = q)
+    (c : PacketCtx) (βd : List ℕ) (ψ : Ring c.p c.fl →+* R) (hζ : ψ (val c.p c.fl c.ζ) = ζ)
+    (ha : c.a = a) (hL : c.L = 2 ^ a) (hi : c.i = i) (htiles : c.tiles = 2 ^ (i + 1))
+    (ht' : c.t = t) (hnb : c.nb = p) (he₁ : c.e₁ = decide ((sym q).1 = g))
+    (he₂ : c.e₂ = decide ((sym q).2 = g)) (hdiffer : c.differ = decide ((sym q).1 ≠ (sym q).2))
+    (hβ : ∀ Z : Fin (2 ^ (i + 1)) × Fin p, βd.getD (finProdFinEquiv Z) 0 = β ⟨q, Z.1, Z.2⟩)
+    (y : {e // (cauchyModeSplitting side hsrc htgt horient hslot hia κ ζ hp ht hti hti').group
+        (N.src e) = g} ⊕
+      {e // (cauchyModeSplitting side hsrc htgt horient hslot hia κ ζ hp ht hti hti').group
+        (N.tgt e) = g} → Bool) :
+    ψ (val c.p c.fl (VertexDesc.entry ev
+        (.inr ⟨c, cs.map fun e => (e.isLeft, slot (Sum.elim Subtype.val Subtype.val e)), βd⟩)
+        (cs.map y))) =
+      ((cauchyModeSplitting side hsrc htgt horient hslot hia κ ζ hp ht hti hti').child β g).tensor
+        (.inr q) y := by
+  subst ha hi ht' hnb
+  have key := VertexDesc.map_val_entry_inr ev
+    ⟨c, cs.map fun e => (e.isLeft, slot (Sum.elim Subtype.val Subtype.val e)), βd⟩ (cs.map y)
+    ψ hp κ hL hia htiles ht hti hti' fun _ hx => by
+      obtain ⟨e, -, rfl⟩ := List.mem_map.mp hx
+      exact hslot _
+  have hgoal : ψ (val c.p c.fl (VertexDesc.entry ev (.inr ⟨c, cs.map fun e => (e.isLeft,
+    slot (Sum.elim Subtype.val Subtype.val e)), βd⟩) (cs.map y))) = _ := key
+  rw [hgoal]
+  dsimp only
+  obtain ⟨hrows, hrows'⟩ := nodup_and_mem_filterMap_val
+    (Sum.elim Subtype.val Subtype.val) packet q Sum.getLeft? Sum.inl
+    (fun _ _ => Sum.getLeft?_eq_some_iff) (fun _ => rfl) hcs hcs'
+  obtain ⟨hcols, hcols'⟩ := nodup_and_mem_filterMap_val
+    (Sum.elim Subtype.val Subtype.val) packet q Sum.getRight? Sum.inr
+    (fun _ _ => Sum.getRight?_eq_some_iff) (fun _ => rfl) hcs hcs'
+  have hfiltL := filter_side_map slot (Sum.elim Subtype.val Subtype.val)
+    (fun c => c.isLeft == true) Sum.getLeft? Sum.inl (fun _ _ => Sum.getLeft?_eq_some_iff)
+    (fun _ => rfl) (fun c => by cases c <;> rfl) cs y
+  have hfiltR := filter_side_map slot (Sum.elim Subtype.val Subtype.val)
+    (fun c => c.isLeft == false) Sum.getRight? Sum.inr (fun _ _ => Sum.getRight?_eq_some_iff)
+    (fun _ => rfl) (fun c => by cases c <;> rfl) cs y
+  simp only [cauchyModeSplitting_group] at hrows' hcols'
+  rw [child_tensor_inr_cauchyModeSplitting side hsrc htgt horient hslot hia κ _ hp ht hti hti' β
+    g q y hrows hrows' hcols hcols', sidePorts_map, sidePorts_map, hfiltL, hfiltR,
+    hζ, he₁, he₂, hdiffer]
+  congr 1 with Z : 1
+  exact hβ Z
+
+end Cauchy
+
+end TensorNetwork
+
+end Cslib.Circuits.Frontier

@@ -1,0 +1,24 @@
+$ ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+$ ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean Owe200ForkPricing.lean
+'Owe200Fork.weakBoolComp_iff' does not depend on any axioms
+'Owe200Fork.boolComp_of_em_weakBoolComp' does not depend on any axioms
+'Owe200Fork.not_emFork' does not depend on any axioms
+'Owe200Fork.not_wlemFork' does not depend on any axioms
+'Owe200Fork.not_boolCompFork' does not depend on any axioms
+'Owe200Fork.uniqueChoiceFork_iff' does not depend on any axioms
+'Owe200Fork.uniqueChoiceBoolFork_iff' does not depend on any axioms
+'Owe200Fork.fork_separation_of_uniqueChoice' does not depend on any axioms
+exit:0
+$ ~/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean --version
+Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+$ ~/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean Owe200ForkPricing.lean
+'Owe200Fork.weakBoolComp_iff' does not depend on any axioms
+'Owe200Fork.boolComp_of_em_weakBoolComp' does not depend on any axioms
+'Owe200Fork.not_emFork' does not depend on any axioms
+'Owe200Fork.not_wlemFork' does not depend on any axioms
+'Owe200Fork.not_boolCompFork' does not depend on any axioms
+'Owe200Fork.uniqueChoiceFork_iff' does not depend on any axioms
+'Owe200Fork.uniqueChoiceBoolFork_iff' does not depend on any axioms
+'Owe200Fork.fork_separation_of_uniqueChoice' does not depend on any axioms
+exit:0

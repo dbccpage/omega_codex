@@ -1,0 +1,35 @@
+
+running 12 tests
+test ic_routing_required_output_field_refuses_before_any_writes ... ok
+test ic_routing_native_rejects_caller_selected_namespace_without_activation ... ok
+test ic_routing_native_refuses_stale_legacy_path_after_activation ... ok
+test ic_routing_missing_inventory_is_not_unactivated ... ok
+test ic_routing_duplicate_json_key_and_noncanonical_inventory_refuse ... ok
+test ic_routing_corrupt_activation_never_falls_back_to_legacy ... ok
+test ic_routing_activation_identity_malformed_and_transplant_controls ... ok
+test ic_routing_windows_junction_in_output_parent_refuses ... FAILED
+test ic_routing_inventory_raw_bytes_and_identity_are_bound ... ok
+test ic_routing_shared_unicode_casefold_and_size_agency_controls ... ok
+test ic_routing_inventory_shape_and_row_controls_refuse_with_matching_raw_digest ... ok
+test ic_routing_legacy_and_activated_bouts_keep_one_five_file_bundle ... FAILED
+
+failures:
+
+---- ic_routing_windows_junction_in_output_parent_refuses stdout ----
+
+thread 'ic_routing_windows_junction_in_output_parent_refuses' (18336) panicked at omega_symbol_game\tests\woland_ic_routing.rs:316:5:
+junction fixture unavailable: Output { status: ExitStatus(ExitStatus(1)), stdout: "", stderr: "Parameter format not correct - \"darpa\".\r\n" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- ic_routing_legacy_and_activated_bouts_keep_one_five_file_bundle stdout ----
+
+thread 'ic_routing_legacy_and_activated_bouts_keep_one_five_file_bundle' (9536) panicked at omega_symbol_game\tests\woland_ic_routing.rs:107:9:
+assertion failed: expected.join("sgt_packets.jsonl").is_file()
+
+
+failures:
+    ic_routing_legacy_and_activated_bouts_keep_one_five_file_bundle
+    ic_routing_windows_junction_in_output_parent_refuses
+
+test result: FAILED. 10 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.39s
+

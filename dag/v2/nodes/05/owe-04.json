@@ -11,25 +11,25 @@
     {
       "content_sha256": "e9d65e0a6fee74360938857d3d6698e3d4c0aaf433ed116361d2ff364c39f6c2",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_priced_containers.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "0c480c4ee125ee067027dd474b49467c35932ae05a01a980e76b27f2e59d89b0",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_6_minimal_chain.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "59d7c5d8ea936bf673a37c8877e9a22dd9a0032cbd2b3ec91587028c31894012",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py",
       "role": "legacy_audit_script_archived"
     },
     {
       "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],

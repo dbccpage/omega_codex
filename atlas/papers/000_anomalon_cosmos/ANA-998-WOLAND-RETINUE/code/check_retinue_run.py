@@ -5,8 +5,10 @@ AuthorityEffect: None. This script does not open a socket and does not call a mo
 
 from __future__ import annotations
 
+import hashlib
 import importlib.util
 import json
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -88,6 +90,129 @@ def _load(name: str, path: Path):
 
 def _refuse_http(*_args, **_kwargs):
     raise AssertionError("HTTP call occurred")
+
+
+def _git_bytes(args: list[str]) -> bytes:
+    return subprocess.check_output(["git", *args], cwd=REPO_ROOT)
+
+
+def _git_text(args: list[str]) -> str:
+    return _git_bytes(args).decode("utf-8").strip()
+
+
+def receipt_binding_failures(receipt: dict, *, command_exit: int | None = None) -> list[str]:
+    """Accept a clean or dirty receipt. Refuse a certificate.
+
+    A clean receipt is valid when `w_run_certificate` is not true and the bound
+    commit, file digests, and command exit match this tree. `git_commit` is the
+    tested commit. It is an ancestor of HEAD, including HEAD. The commit id
+    cannot sit inside its own tree, so equality with HEAD is not required when
+    a later commit adds this receipt.
+    """
+    failures: list[str] = []
+
+    def bad(name: str) -> None:
+        failures.append(name)
+
+    if receipt.get("authority_effect") != "None":
+        bad("receipt_authority_none")
+    if receipt.get("w_run_certificate") is True:
+        bad("receipt_not_certificate")
+
+    dirty = receipt.get("dirty_worktree")
+    if not isinstance(dirty, bool):
+        bad("dirty_worktree_bool")
+
+    commit = receipt.get("git_commit")
+    commit_ok = (
+        isinstance(commit, str)
+        and len(commit) == 40
+        and all(ch in "0123456789abcdef" for ch in commit)
+    )
+    if not commit_ok:
+        bad("git_commit_sha")
+        commit = None
+    else:
+        try:
+            kind = _git_text(["cat-file", "-t", commit])
+        except subprocess.CalledProcessError:
+            kind = ""
+        if kind != "commit":
+            bad("bound_commit_exists")
+            commit = None
+        elif subprocess.call(
+            ["git", "merge-base", "--is-ancestor", commit, "HEAD"],
+            cwd=REPO_ROOT,
+        ):
+            bad("bound_commit_ancestor")
+
+    try:
+        status = _git_text(["status", "--porcelain"])
+    except subprocess.CalledProcessError:
+        status = "status-failed"
+        bad("worktree_status")
+    if isinstance(dirty, bool) and status != "status-failed":
+        if dirty is False and status != "":
+            bad("clean_receipt_on_dirty_tree")
+        if dirty is True and status == "":
+            bad("dirty_receipt_on_clean_tree")
+
+    digests = receipt.get("dependency_digests")
+    if not isinstance(digests, dict) or not digests:
+        bad("dependency_digests")
+    else:
+        for path, digest in digests.items():
+            if (
+                not isinstance(path, str)
+                or path.startswith("worktree-not-in-git:")
+                or not isinstance(digest, str)
+            ):
+                bad(f"tracked_digest:{path}")
+                continue
+            if commit is None:
+                bad(f"digest_commit:{path}")
+                continue
+            try:
+                blob = _git_bytes(["cat-file", "blob", f"{commit}:{path}"])
+            except subprocess.CalledProcessError:
+                bad(f"digest_blob_missing:{path}")
+                continue
+            if hashlib.sha256(blob).hexdigest() != digest:
+                bad(f"digest_commit:{path}")
+            if subprocess.call(
+                ["git", "diff", "--quiet", commit, "--", path],
+                cwd=REPO_ROOT,
+            ):
+                bad(f"digest_checkout:{path}")
+
+    registry = receipt.get("test_registry_digest")
+    registry_rel = (
+        "experiments/anomalon/omega_engine_moscow/analyze_routine/"
+        "WOLAND_RETINUE_TEST_PLAN.json"
+    )
+    if not isinstance(registry, str) or commit is None:
+        bad("test_registry_digest")
+    else:
+        try:
+            registry_blob = _git_bytes(["cat-file", "blob", f"{commit}:{registry_rel}"])
+        except subprocess.CalledProcessError:
+            registry_blob = b""
+        if hashlib.sha256(registry_blob).hexdigest() != registry:
+            bad("test_registry_digest")
+
+    command = receipt.get("command")
+    exit_code = receipt.get("exit_code")
+    if not isinstance(command, str) or not command.strip():
+        bad("command_present")
+        command = None
+    if isinstance(exit_code, bool) or not isinstance(exit_code, int):
+        bad("exit_code_int")
+    elif command is not None:
+        if command_exit is None:
+            command_exit = subprocess.run(command, cwd=REPO_ROOT, shell=True).returncode
+        if command_exit != exit_code:
+            bad("exit_matches_command")
+    return failures
 
 
 def main() -> int:
@@ -180,9 +305,9 @@ def main() -> int:
         check(f"ledger_key:{key}", key in record)
     check("ledger_archive_false", record.get("archive_authorized") == "false")
     check("ledger_allow_empty", record.get("w_run_allowed_archive") == "[]")
+    check("ledger_required_tests_complete", record.get("required_tests_complete") == "true")
+    check("ledger_offline_scope_complete", record.get("offline_scope_complete") == "true")
     for key in (
-        "required_tests_complete",
-        "offline_scope_complete",
         "live_scope_authorized",
         "live_scope_complete",
     ):
@@ -211,9 +336,8 @@ def main() -> int:
     check("paper_local_execution", LOCAL_EXECUTION in paper)
     receipt_path = REPO_ROOT / "src" / "omega_engine" / "woland" / "receipts" / "w-run-closure.json"
     receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-    check("dirty_worktree", receipt.get("dirty_worktree") is True)
-    check("receipt_authority_none", receipt.get("authority_effect") == "None")
-    check("receipt_not_certificate", receipt.get("w_run_certificate") is not True)
+    for name in receipt_binding_failures(receipt):
+        check(name, False)
 
     if failures:
         print("FAIL")

@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:lie_groupoid:v0.1.0
+title: Lie Groupoid Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: groupoid
+  symbol: G ⇉ M
+  ascii_symbol: lie_groupoid
+  notation: G ⇉ M
+  domain:
+  - 'objects_manifold: M (smooth manifold)'
+  - 'morphisms_manifold: G (smooth manifold)'
+  - 'source_map: s: G → M (submersion)'
+  - 'target_map: t: G → M (submersion)'
+  - 'composition_map: m: G ×_M G → G (smooth)'
+  - 'unit_map: u: M → G (smooth)'
+  - 'inverse_map: i: G → G (smooth)'
+  codomain:
+    description: 'A pair of smooth manifolds (G, M) where G is the morphism space and M is the object space, equipped with smooth structure maps.
+
+      '
+requirements:
+  required_structures:
+  - G and M must be smooth manifolds
+  - Source and target maps must be submersions
+  - Composition map must be smooth and associative
+  - Unit map must be smooth and provide two-sided units
+  - Inverse map must be smooth and provide two-sided inverses
+laws:
+- G and M are smooth manifolds
+- 'Source and target maps s, t: G → M are submersions'
+- 'Composition is associative: m(m(g,h),k) = m(g,m(h,k))'
+- 'u provides two-sided units: m(u(x),g) = g = m(g,u(y)) for s(g)=x, t(g)=y'
+- 'i provides two-sided inverses: m(g,i(g)) = u(s(g)), m(i(g),g) = u(t(g))'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validator functions are content-addressed
+relationships:
+- urn:math:contract:SmoothManifold:v0.1.0 serves as Provides smooth manifold structure for G and M
+- urn:math:contract:Submersion:v0.1.0 serves as Validates that source and target maps are submersions
+negative_tests:
+- G or M not smooth
+- s or t fail submersion test
+- Composition map not smooth
+- Composition fails associativity
+- Unit map not smooth or fails unit axiom
+- Inverse map not smooth or fails inverse axiom
+doctrine:
+  summary: A Lie groupoid is a groupoid internal to smooth manifolds, with smooth source/target maps, smooth composition, and smooth inversion.  Lie groupoids encode smooth symmetries and are the global objects integrating Lie algebroids.
+  non_role:
+  - Not a contract for general groupoids (non-smooth)
+  - Does not handle infinite-dimensional manifolds
+  - Does not address stacky or derived aspects
+wip:
+- 'Lie algebroid: infinitesimal version'
+- 'Integration: Lie algebroid → Lie groupoid (when source-simply-connected)'
+- Morita equivalence of Lie groupoids
+- Contract extracted from markdown format
+- Validators need implementation in omega-topology crate
+- Example constructions (pair groupoid, action groupoid) should be added as tests

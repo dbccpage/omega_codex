@@ -1,0 +1,1080 @@
+{
+  "batch_id": "B0369",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0369-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One Anthropic call builds the body, quotes the worst case, refuses over the ceiling, sends, persists the raw reply, then parses it.",
+      "scope": "anthropic send order",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            1,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A zero cost ceiling refuses PAID_DISPATCH_DISABLED as NotSent before any quote or socket.",
+      "scope": "paid dispatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            6,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            273,
+            278
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-03",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A worst-case quote above the reserved ceiling refuses BUDGET_CEILING_EXCEEDED as NotSent.",
+      "scope": "send budget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            280,
+            288
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "PROVIDER_RELAY_NOT_PFP is NotSent. Any other transport failure is OutcomeUnknown and the reservation stays charged.",
+      "scope": "send outcome",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            9,
+            10
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            241,
+            249
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Raw reply bytes are persisted before parsing. A name conflict is stored under a content-addressed sibling; persist failure is OutcomeUnknown.",
+      "scope": "reply persistence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            11,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            250,
+            306
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A truncated reply is persisted, then refused ANTHROPIC_REPLY_TRUNCATED. Success is parsed; other statuses use the error envelope.",
+      "scope": "reply decode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            308,
+            323
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Metered cost is returned only for plain input and output. Cache, advisor, code execution, or unknown blocks leave the quote unsettled.",
+      "scope": "usage metering",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            77,
+            79
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            327,
+            348
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            407,
+            428
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Worst-case input is body bytes plus 4096. Cache writes double that rate, and code execution adds the caller-declared charge.",
+      "scope": "worst-case quote",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            110,
+            162
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The Anthropic transport fence denies authority promotion outside declared finite bounds.",
+      "scope": "anthropic transport fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+          "sha256": "e9f62545e4b17eb705ee467626ebf82b1a2459dd249939ab8d2e56c58d2beed2",
+          "lines": [
+            41,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Provider quotes are integer micro-USD amounts bound to effective, observed, and expiring price evidence.",
+      "scope": "price evidence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            9,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A pricing observation requires effective <= observed < stale, schema omega.provider.model-pricing-observation.v1, authority_effect None, and a sha256 digest.",
+      "scope": "pricing observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            93,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A zero token-price product costs nothing. Any positive product rounds up by the next million micro-USD.",
+      "scope": "leg cost",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            143,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Quote keeps the latest observation already effective, observed, and not stale. Missing, future, unobserved, and stale rows refuse by code.",
+      "scope": "price selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            176,
+            208
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Budget construction refuses a negative or overspent state. A debit past the limit refuses BUDGET_EXCEEDED before spent changes.",
+      "scope": "budget controller",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            217,
+            240
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A charge refuses a model that differs from the observation and returns a receipt whose authority_effect is None.",
+      "scope": "budget receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            242,
+            255
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Settle refuses a precharge above reserved spend, releases that precharge, then debits the billed amount.",
+      "scope": "budget settle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            317,
+            328
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Select ignores token arguments and returns the canonical observation before any leg is priced.",
+      "scope": "price select",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            387,
+            399
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-18",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Exact boundary spend is admitted. One micro-USD over, a negative cost, and an overspent initial state are refused without changing spent.",
+      "scope": "budget negative controls",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            547,
+            583
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The budget fence denies authority promotion outside declared finite bounds.",
+      "scope": "budget fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+          "sha256": "1d0d7886e6408813a0b7e919b4cc315af9e4f971dc13881b63dbafa6fb8cc82b",
+          "lines": [
+            421,
+            422
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Credential lookup reads an explicit file first and the inherited environment second, with no directory search or environment writes.",
+      "scope": "credential sources",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+          "sha256": "789489d19708bb0502b915f98be7ad136a34e654b87e0dfaddd2de8bf67d498e",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing OpenRouter key refuses OPENROUTER_KEY_MISSING. A non-UTF-8 env file refuses ENV_FILE_UNREADABLE. ApiKey is neither Debug nor Serialize.",
+      "scope": "openrouter key",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+          "sha256": "789489d19708bb0502b915f98be7ad136a34e654b87e0dfaddd2de8bf67d498e",
+          "lines": [
+            11,
+            11
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+          "sha256": "789489d19708bb0502b915f98be7ad136a34e654b87e0dfaddd2de8bf67d498e",
+          "lines": [
+            18,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+          "sha256": "789489d19708bb0502b915f98be7ad136a34e654b87e0dfaddd2de8bf67d498e",
+          "lines": [
+            39,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A named-key refusal names the missing variable and never a secret value.",
+      "scope": "named key",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+          "sha256": "789489d19708bb0502b915f98be7ad136a34e654b87e0dfaddd2de8bf67d498e",
+          "lines": [
+            105,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The Anthropic key is read only from the launching environment. There is no file argument and no directory search.",
+      "scope": "anthropic key",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+          "sha256": "789489d19708bb0502b915f98be7ad136a34e654b87e0dfaddd2de8bf67d498e",
+          "lines": [
+            136,
+            159
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The credentials fence denies authority promotion outside declared finite bounds.",
+      "scope": "credentials fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+          "sha256": "789489d19708bb0502b915f98be7ad136a34e654b87e0dfaddd2de8bf67d498e",
+          "lines": [
+            174,
+            175
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Direct chat transport omits OpenRouter usage, provider, and grammar fields, sends max_completion_tokens, and refuses a request it cannot express.",
+      "scope": "direct transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/direct.rs",
+          "sha256": "a1c1e78ff69981f927cf43adb646b0aac2aaf0b57bdc4b31985df682063bf0ac",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-26",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A router id other than openai, groq, or cerebras refuses ROUTER_UNKNOWN.",
+      "scope": "direct router id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/direct.rs",
+          "sha256": "a1c1e78ff69981f927cf43adb646b0aac2aaf0b57bdc4b31985df682063bf0ac",
+          "lines": [
+            47,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Direct bodies require a model and max_completion_tokens at least 1. Grammar and an unknown reasoning_effort are refused.",
+      "scope": "direct body",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/direct.rs",
+          "sha256": "a1c1e78ff69981f927cf43adb646b0aac2aaf0b57bdc4b31985df682063bf0ac",
+          "lines": [
+            60,
+            60
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/direct.rs",
+          "sha256": "a1c1e78ff69981f927cf43adb646b0aac2aaf0b57bdc4b31985df682063bf0ac",
+          "lines": [
+            64,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-28",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None for the direct transport. An inexpressible request is refused and never silently reduced.",
+      "scope": "direct fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/direct.rs",
+          "sha256": "a1c1e78ff69981f927cf43adb646b0aac2aaf0b57bdc4b31985df682063bf0ac",
+          "lines": [
+            3,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The providers module exposes credentials and bounded transport. AuthorityEffect is None.",
+      "scope": "providers module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/mod.rs",
+          "sha256": "b7cd4bdd95cde44b553f4adef1612308fb5f76f13ed1a268cd5e1d0554cdc1b2",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "admit_microusd_quote refuses an empty token count and uses checked multiplication and addition for micro-USD totals.",
+      "scope": "micro-USD quote",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/mod.rs",
+          "sha256": "b7cd4bdd95cde44b553f4adef1612308fb5f76f13ed1a268cd5e1d0554cdc1b2",
+          "lines": [
+            26,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-31",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Token prices 3*5 plus 2*7 equal 29. A quote with zero input and zero output tokens is refused PROVIDER_CONFIG_INVALID.",
+      "scope": "quote tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/mod.rs",
+          "sha256": "b7cd4bdd95cde44b553f4adef1612308fb5f76f13ed1a268cd5e1d0554cdc1b2",
+          "lines": [
+            145,
+            161
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-32",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The providers fence denies authority promotion outside declared finite bounds.",
+      "scope": "providers fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/mod.rs",
+          "sha256": "b7cd4bdd95cde44b553f4adef1612308fb5f76f13ed1a268cd5e1d0554cdc1b2",
+          "lines": [
+            52,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-33",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A chat message refuses an empty role. Deserialization requires string content and denies unknown fields.",
+      "scope": "chat message",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/request.rs",
+          "sha256": "4fbd514e0eba06cffc9e4cad89291ed9db54615d779e7fdeb3a1bb98024c3442",
+          "lines": [
+            12,
+            20
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/request.rs",
+          "sha256": "4fbd514e0eba06cffc9e4cad89291ed9db54615d779e7fdeb3a1bb98024c3442",
+          "lines": [
+            34,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The OpenRouter body sends max_tokens, usage.include, and provider fallback flags. reasoning_effort is left for direct routers.",
+      "scope": "openrouter body",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/request.rs",
+          "sha256": "4fbd514e0eba06cffc9e4cad89291ed9db54615d779e7fdeb3a1bb98024c3442",
+          "lines": [
+            63,
+            65
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/request.rs",
+          "sha256": "4fbd514e0eba06cffc9e4cad89291ed9db54615d779e7fdeb3a1bb98024c3442",
+          "lines": [
+            98,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0369-35",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The provider-request fence denies authority promotion outside declared finite bounds.",
+      "scope": "provider request fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/request.rs",
+          "sha256": "4fbd514e0eba06cffc9e4cad89291ed9db54615d779e7fdeb3a1bb98024c3442",
+          "lines": [
+            147,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+      "lines": [
+        39,
+        39
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+      "lines": [
+        431,
+        431
+      ],
+      "kind": "hype",
+      "note": "Mutation-accounting stamp on the Anthropic transport."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/anthropic/transport.rs",
+      "lines": [
+        433,
+        442
+      ],
+      "kind": "hype",
+      "note": "Dummy mutant test asserts Ok(1) and Err without a domain refusal."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+      "lines": [
+        419,
+        419
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/budget.rs",
+      "lines": [
+        424,
+        535
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord96a4f658 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+      "lines": [
+        172,
+        172
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/credentials.rs",
+      "lines": [
+        177,
+        294
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecorddc55a386 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/mod.rs",
+      "lines": [
+        50,
+        50
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/mod.rs",
+      "lines": [
+        55,
+        139
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordb0e6d0b5 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/mod.rs",
+      "lines": [
+        164,
+        189
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary admit/overflow test for BoundaryRecordb0e6d0b5."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/request.rs",
+      "lines": [
+        145,
+        145
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/providers/request.rs",
+      "lines": [
+        150,
+        261
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord82caf94e capacity scaffold."
+    }
+  ]
+}

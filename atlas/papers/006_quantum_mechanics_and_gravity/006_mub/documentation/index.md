@@ -1,5 +1,7 @@
 # Knowledge Index
 
+The Jaswal and Cárdenes Wuttig–Tindall reading editions, checks, and evidence are in [mub6_classification](mub6_classification/1_README.md). The stored papers are in [literature](literature/).
+
 ## Failed Approach Categories (158 entries in 8 categories)
 | Pattern | Count | Summary | File |
 |---------|-------|---------|------|

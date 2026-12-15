@@ -288,13 +288,14 @@ impl ObservationInstance {
 }
 
 /// Canonical rational text: `p` or `p/q`, matching Python `str(Fraction)`.
+///
+/// Reduces first, then delegates to the single owner
+/// [`crate::types::rational_text`]. The reduction is load-bearing for
+/// exact preservation: unlike the former `genesis_guarded_history` /
+/// `ddc::parser` copies, this one canonicalized even a
+/// `BigRational::new_raw` value that violates the normalized invariant.
 pub fn rational_text(value: &BigRational) -> String {
-    let reduced = value.reduced();
-    if reduced.denom() == &BigInt::from(1) {
-        reduced.numer().to_string()
-    } else {
-        format!("{}/{}", reduced.numer(), reduced.denom())
-    }
+    crate::types::rational_text(&value.reduced())
 }
 
 /// Propose complete `2^m` subset and `2^n` Bellman tables.

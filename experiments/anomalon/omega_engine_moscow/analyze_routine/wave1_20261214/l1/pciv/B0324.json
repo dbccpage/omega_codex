@@ -1,0 +1,263 @@
+{
+  "batch_id": "B0324",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0324-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Fact extraction does not understand language. procurement_compare.v1 needs complete patterns or a bounded whole-USD comparison request. Cents, ranges, and numbers in words are not extracted.",
+      "scope": "extract module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [1, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A procurement option needs a whole-dollar price and a delivery time in days. A repeated supplier keeps the first reading. Quantity is positive and at most one billion. A budget with cents is not extracted.",
+      "scope": "extract_procurement",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [165, 172]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [298, 467]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Complete quantity plus at least two priced options selects procurement_compare.v1. The comparison fallback preserves that contract without supplying checkable facts. Forced procurement otherwise is FAMILY_NOT_APPLICABLE.",
+      "scope": "choose_family",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [538, 652]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Directive detection masks fenced lines, block quotes, and quoted spans. A quoted instruction is not treated as the task.",
+      "scope": "directive_text",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [484, 513]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Tax, shipping, stock, and delivery-guarantee probes stay unresolved unless every matching clause is a supported assertion. The purchase-authorization probe has no cue and stays unresolved.",
+      "scope": "probes",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [655, 710]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [755, 786]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-06",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A later unconfirmed tax mention keeps tax unresolved even after an inclusion sentence. A mixed sentence can supply tax while leaving shipping unresolved.",
+      "scope": "extract probe tests",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/extract.rs",
+          "sha256": "f20e39eacf0d49cf0ecbdbfc47eb6870449e4618d1cd7dbf1bfc792603c6ea42",
+          "lines": [823, 833]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The workbench core is pure: no clock, environment, network, or provider. Every refusal body carries authority_effect None. Seeds are limited to 16 KiB and replies to 64 KiB.",
+      "scope": "omega_prompt_workbench lib",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/lib.rs",
+          "sha256": "cf76b43c4522b47d8ac28a7162dc6bfc58de159ab1f95c65e61551cd240ae7f0",
+          "lines": [1, 66]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A supplied record must name schema omega.pfp.workbench-run.v1 or omega.pfp.workbench-package.v1 under schema_version or schema. Any other name, or none, is SCHEMA_VERSION_MISMATCH.",
+      "scope": "check_schema_version",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/lib.rs",
+          "sha256": "cf76b43c4522b47d8ac28a7162dc6bfc58de159ab1f95c65e61551cd240ae7f0",
+          "lines": [44, 90]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The operator catalogue refuses unknown fields, a non-None authority effect, empty operations, duplicate ids, a status other than PROPOSED, and an evidence status other than host_checked or prompt_only.",
+      "scope": "OpsCatalog.parse",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/ops.rs",
+          "sha256": "a328a99d0c23d70a2908146fc5ddf14ddbbb1b0ca1a0f0b8fac9886ed0d38634",
+          "lines": [1, 114]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An id outside both catalogues is OP_UNKNOWN and is never executed. Duplicate requested ids are skipped. An explicit op that does not list the family is OP_NOT_APPLICABLE.",
+      "scope": "resolve_ids and select_for_family",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/ops.rs",
+          "sha256": "a328a99d0c23d70a2908146fc5ddf14ddbbb1b0ca1a0f0b8fac9886ed0d38634",
+          "lines": [173, 240]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "package builds a deterministic ZIP. Any secret-shaped string in a file or the manifest is PACKAGE_SECRET_REFUSED and the package is not built. AuthorityEffect is None.",
+      "scope": "package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/package.rs",
+          "sha256": "5573567f1a531ec9fc02cd04faa507351e49be2d141924a97c5cf83e83c8830f",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/package.rs",
+          "sha256": "5573567f1a531ec9fc02cd04faa507351e49be2d141924a97c5cf83e83c8830f",
+          "lines": [173, 270]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0324-12",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A null quantum field is stored as status NOT_COMPUTED with authority_effect None. The manifest lists every archive file except manifest.json and is sorted by file name.",
+      "scope": "package file set",
+      "assumptions": [],
+      "dependencies": ["pciv-B0324-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/package.rs",
+          "sha256": "5573567f1a531ec9fc02cd04faa507351e49be2d141924a97c5cf83e83c8830f",
+          "lines": [201, 253]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

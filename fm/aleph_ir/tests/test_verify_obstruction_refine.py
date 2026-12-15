@@ -22,8 +22,8 @@ from aleph_ir.obstruction import (  # noqa: E402
     exhaustive_function_check, find_obstructions, llr_append_example,
     partition_word)
 from aleph_ir.refine import (  # noqa: E402
-    distinguishing_word, is_stable, llr_append_refinement, refine_partition,
-    refines)
+    distinguishing_word, is_stable, llr_append_refinement, refine_endomorphisms,
+    refine_partition, refines, require_split)
 from aleph_ir.verify import (  # noqa: E402
     CandidatePair, CheckSpec, LeanEnv, validate_name, verify_pairs)
 
@@ -444,6 +444,140 @@ class TestRefine(unittest.TestCase):
                             transitions[name][right]
                     self.assertNotEqual(initial_index[left],
                                         initial_index[right])
+
+
+class TestEndomorphismRefinement(unittest.TestCase):
+    def _reports(self, packet, report):
+        self.assertTrue(packet["certificate"]["stable"])
+        self.assertTrue(packet["certificate"]["coarse"])
+        self.assertEqual(packet["certificate"]["status"], "CHECKED")
+        for row in packet["projection"]:
+            self.assertEqual(row["report"], report(row["element"]))
+
+    def test_empty_carrier(self):
+        packet = refine_endomorphisms([], lambda x: x, [])
+        self.assertEqual(packet["partition"], [])
+        self.assertEqual(packet["projection"], [])
+        self.assertEqual(packet["quotient_transitions"], {})
+        self.assertEqual(packet["certificate"]["words"], [])
+        self._reports(packet, lambda x: x)
+
+    def test_empty_generators(self):
+        carrier = [0, 1, 2]
+        report = lambda x: x % 2
+        packet = refine_endomorphisms(carrier, report, [])
+        self._reports(packet, report)
+        self.assertEqual(packet["quotient_transitions"], {})
+        self.assertEqual(packet["certificate"]["words"], [])
+        self.assertEqual(as_block_set(packet["partition"]),
+                         {frozenset({0, 2}), frozenset({1})})
+
+    def test_callables_snapshotted_once_in_carrier_order(self):
+        carrier = [0, 1, 2]
+        seen_report, seen_step = [], []
+        def report(x):
+            if x in seen_report:
+                self.fail("report evaluated twice")
+            seen_report.append(x)
+            return x % 2
+        def step(x):
+            if x in seen_step:
+                self.fail("generator evaluated twice")
+            seen_step.append(x)
+            return (x + 1) % 3
+        packet = refine_endomorphisms(carrier, report, [("step", step)])
+        self.assertEqual(seen_report, carrier)
+        self.assertEqual(seen_step, carrier)
+        self.assertEqual(packet["projection"],
+                         [{"element": x, "report": x % 2} for x in carrier])
+        require_split(packet, 0, 2)
+        self.assertTrue(packet["certificate"]["stable"])
+
+    def test_redundant_operation(self):
+        carrier = [0, 1]
+        report = lambda x: 0
+        ident = lambda x: x
+        packet = refine_endomorphisms(
+            carrier, report, [("t", ident), ("t_copy", ident)])
+        self._reports(packet, report)
+        self.assertEqual(packet["splits"], [])
+        self.assertEqual(len(packet["partition"]), 1)
+        self.assertEqual(packet["quotient_transitions"]["t"],
+                         [{"block": 0, "successor": 0}])
+        self.assertEqual(packet["quotient_transitions"]["t_copy"],
+                         [{"block": 0, "successor": 0}])
+
+    def test_two_step_witness(self):
+        carrier = ["a", "b", "a1", "b1", "c", "d"]
+        report = {"a": 0, "b": 0, "a1": 0, "b1": 0, "c": 1, "d": 2}.__getitem__
+        step = {"a": "a1", "b": "b1", "a1": "c", "b1": "d",
+                "c": "c", "d": "d"}.__getitem__
+        packet = refine_endomorphisms(carrier, report, [("f", step)])
+        self._reports(packet, report)
+        require_split(packet, "a", "b")
+        words = [item["word"] for item in packet["certificate"]["words"]
+                 if {item["left"], item["right"]} == {"a", "b"}]
+        self.assertTrue(words)
+        self.assertTrue(all(len(word) == 2 for word in words))
+        for word in words:
+            left, right = "a", "b"
+            for name in word:
+                self.assertEqual(name, "f")
+                left, right = step(left), step(right)
+            self.assertEqual(report(left), report("c"))
+            self.assertNotEqual(report(left), report(right))
+
+    def test_incremental_operation_forces_split(self):
+        carrier = [0, 1, 2, 3]
+        report = {0: 0, 1: 0, 2: 1, 3: 2}.__getitem__
+        stay = lambda x: x
+        push = {0: 2, 1: 3, 2: 2, 3: 3}.__getitem__
+        held = refine_endomorphisms(carrier, report, [("stay", stay)])
+        self._reports(held, report)
+        with self.assertRaises(ValueError):
+            require_split(held, 0, 1)
+        forced = refine_endomorphisms(
+            carrier, report, [("stay", stay), ("push", push)])
+        self._reports(forced, report)
+        require_split(forced, 0, 1)
+        words = [tuple(item["word"]) for item in
+                 forced["certificate"]["words"]]
+        self.assertIn(("push",), words)
+
+    def test_erasing_distinction_breaks_descent(self):
+        carrier = ["a", "b", "a1", "b1", "c", "d"]
+        report = {"a": 0, "b": 0, "a1": 0, "b1": 0, "c": 1, "d": 2}.__getitem__
+        step = {"a": "a1", "b": "b1", "a1": "c", "b1": "d",
+                "c": "c", "d": "d"}.__getitem__
+        full = refine_endomorphisms(carrier, report, [("f", step)])
+        require_split(full, "a", "b")
+        erased = refine_endomorphisms(carrier, report, [])
+        self._reports(erased, report)
+        with self.assertRaises(ValueError):
+            require_split(erased, "a", "b")
+
+    def test_append_seven_eight_quantifiers_stay_separate(self):
+        from aleph_ir.obstruction import partition_word
+        self.assertEqual(partition_word((7,)), partition_word((8,)))
+        self.assertNotEqual(partition_word((7, 7)), partition_word((8, 7)))
+        pre = [(7,), (8,)]
+        post = [(7, 7), (8, 7)]
+        carrier = pre + post
+        report = partition_word
+        def append7(seq):
+            return seq + (7,) if len(seq) == 1 else seq
+        packet = refine_endomorphisms(
+            carrier, report, [("append_7", append7)])
+        self._reports(packet, report)
+        require_split(packet, (7,), (8,))
+        words = [item["word"] for item in packet["certificate"]["words"]
+                 if {item["left"], item["right"]} == {(7,), (8,)}]
+        self.assertEqual(words, [["append_7"]])
+        self.assertEqual(
+            packet["certificate"]["quantifier"],
+            "declared finite carrier only")
+        with self.assertRaises(ValueError):
+            refine_endomorphisms(pre, report, [("append_7", lambda seq: seq + (7,))])
 
 
 if __name__ == "__main__":

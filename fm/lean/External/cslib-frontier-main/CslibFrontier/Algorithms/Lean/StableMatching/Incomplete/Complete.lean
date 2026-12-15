@@ -1,0 +1,81 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Algorithms.Lean.StableMatching.DeferredAcceptance
+import CslibFrontier.Tactic.FinsetCard
+import Mathlib.Data.Finset.Card
+
+/-!
+# Complete preference lists as a special case
+
+A market `I : Instance n` with strict complete preferences is the market
+`I.toIncompleteInstance : IncompleteInstance n n` in which every agent lists all agents of the
+other side, in its order of preference. Every stable matching of `I.toIncompleteInstance` is
+perfect. The complete-list deferred-acceptance module establishes correspondence of ranks,
+stability of perfect matchings, and proposer-proposing deferred acceptance.
+
+## Main results
+
+* `Instance.isStable_toIncompleteInstance_iff_exists`: the stable matchings of
+  `I.toIncompleteInstance` are exactly the `μ.toPEquiv` for stable perfect matchings `μ` of `I`;
+  in particular they match every agent.
+* `Instance.receiverDeferredAcceptance_toIncompleteInstance`: receiver-proposing deferred
+  acceptance agrees with the complete-list version.
+-/
+
+public section
+
+namespace Cslib.Algorithms.Lean.StableMatching
+
+namespace Instance
+
+variable {n : ℕ} (I : Instance n)
+
+/-- In the complete-list market every stable partial matching matches every proposer. -/
+theorem isSome_of_isStable_toIncompleteInstance {ν : PartialMatching n n}
+    (hν : I.toIncompleteInstance.IsStable ν) (p : Fin n) : (ν p).isSome := by
+  by_contra hp
+  rw [Option.not_isSome_iff_eq_none] at hp
+  obtain ⟨r, hr⟩ : ∃ r, r ∉ PartialMatching.matchedReceivers ν := by
+    finset_card [PartialMatching.card_matchedReceivers ν,
+      show p ∉ PartialMatching.matchedProposers ν by
+        simp [PartialMatching.mem_matchedProposers, hp]]
+  rw [PartialMatching.mem_matchedReceivers, Option.not_isSome_iff_eq_none] at hr
+  refine hν.2 p r ⟨?_, ?_⟩
+  · rw [hp, toIncompleteInstance_propRank_some, toIncompleteInstance_propRank_none]
+    exact (I.propRank p r).isLt
+  · rw [hr, toIncompleteInstance_recvRank_some, toIncompleteInstance_recvRank_none]
+    exact (I.recvRank r p).isLt
+
+/-- The stable matchings of the complete-list market viewed with incomplete lists are exactly the
+stable perfect matchings of the complete-list market. -/
+theorem isStable_toIncompleteInstance_iff_exists (ν : PartialMatching n n) :
+    I.toIncompleteInstance.IsStable ν ↔ ∃ μ : Matching n, I.IsStable μ ∧ μ.toPEquiv = ν := by
+  constructor
+  · intro hν
+    have hsome := I.isSome_of_isStable_toIncompleteInstance hν
+    let f : Fin n → Fin n := fun p => (ν p).get (hsome p)
+    have hf : Function.Injective f := fun p q h =>
+      ν.inj (b := f p) (Option.get_mem _) (h ▸ Option.get_mem _)
+    have heq : (permOfInjective f hf).toPEquiv = ν :=
+      PEquiv.ext fun p => Option.some_get (hsome p)
+    exact ⟨permOfInjective f hf, (I.isStable_toIncompleteInstance_iff _).1 (heq.symm ▸ hν), heq⟩
+  · rintro ⟨μ, hμ, rfl⟩
+    exact (I.isStable_toIncompleteInstance_iff μ).2 hμ
+
+/-- Receiver-proposing deferred acceptance for incomplete lists agrees with the complete-list
+version. -/
+theorem receiverDeferredAcceptance_toIncompleteInstance :
+    I.toIncompleteInstance.receiverDeferredAcceptance = I.receiverDeferredAcceptance.toPEquiv := by
+  rw [IncompleteInstance.receiverDeferredAcceptance, ← toIncompleteInstance_swap,
+    deferredAcceptance_toIncompleteInstance, receiverDeferredAcceptance, Equiv.toPEquiv_symm]
+
+end Instance
+
+end Cslib.Algorithms.Lean.StableMatching

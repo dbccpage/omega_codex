@@ -26,8 +26,8 @@ From `fm/lean`, build the actual Lean target and run the benchmark.
 
 ```sh
 lake build Aleph
-python3 verification/benchmark_finite_reports.py --fit
-python3 verification/benchmark_finite_reports.py --score verification/finite_report_benchmark.json
+python3 ../code/benchmark_finite_reports.py --fit
+python3 ../code/benchmark_finite_reports.py --score verification/finite_report_benchmark.json
 ```
 
 The scorer recomputes training and validation and requires agreement with the recorded selection before constructing the held-out split. It runs the native Lean checker, the existing Python finite-report checker and the Rust `normal_forms` example. The Rust readout envelope uses `aleph.finite-report.readouts.v1`. Each request contains the original ordered row type, a certificate and one supplied demand value per position. Verified answers include SHA-256 of the compact JSON array containing the readout format, original fiber implementation Git blob, rows, certificate and need. The independent scorer rechecks that binding and records the request and answer byte counts. The Rust adapter reconstructs last-occurrence ranks by a reverse pass, rejects malformed inputs and certificates, then calls the existing functional dependency kernel on both the original reports and the reconstructed ranks. The tested demands are the original value, its zero status, the source identifier, and the row position. The last demand can distinguish two occurrences of one source. The pair oracle reads the original rows directly. The Lean results apply at their quantified types. Agreement of the executable entry points is measured on the recorded cases.

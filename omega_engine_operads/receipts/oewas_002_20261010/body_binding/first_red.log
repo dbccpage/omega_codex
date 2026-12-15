@@ -1,0 +1,211 @@
+FFFFFFF                                                                  [100%]
+================================== FAILURES ===================================
+_ test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[0-False] _
+
+effectful = False, changed_index = 0
+
+    @pytest.mark.parametrize("effectful", [False, True])
+    @pytest.mark.parametrize("changed_index", [0, 1])
+    def test_equal_length_instruction_transplant_changes_plan_and_workflow_digest(
+        effectful,
+        changed_index,
+    ):
+        original_bodies = ("Check claim A.", "Check claim B.")
+        bodies = list(original_bodies)
+        bodies[changed_index] = "Check claim C."
+        before_documents = _documents(original_bodies, effectful=effectful)
+        changed_documents = _documents(tuple(bodies), effectful=effectful)
+        workflow = _workflow(before_documents)
+        before = _compile(before_documents, workflow, effectful=effectful)
+        changed = _compile(changed_documents, workflow, effectful=effectful)
+    
+        assert _workflow(changed_documents) == workflow  # All source/operation pins unchanged.
+        assert before.plan.source_digests == changed.plan.source_digests
+        assert before.plan.instruction_bytes == changed.plan.instruction_bytes
+        assert before.plan.ordered_operand_bodies == tuple(reversed(original_bodies))
+        assert changed.plan.ordered_operand_bodies == tuple(reversed(bodies))
+>       assert changed.plan.plan_digest != before.plan.plan_digest
+E       AssertionError: assert 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' != 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6'
+E        +  where 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+E        +  and   'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+
+omega_engine_workflows_agents_skills\tests\unit\test_candidate_instruction_body_binding.py:131: AssertionError
+_ test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[0-True] _
+
+effectful = True, changed_index = 0
+
+    @pytest.mark.parametrize("effectful", [False, True])
+    @pytest.mark.parametrize("changed_index", [0, 1])
+    def test_equal_length_instruction_transplant_changes_plan_and_workflow_digest(
+        effectful,
+        changed_index,
+    ):
+        original_bodies = ("Check claim A.", "Check claim B.")
+        bodies = list(original_bodies)
+        bodies[changed_index] = "Check claim C."
+        before_documents = _documents(original_bodies, effectful=effectful)
+        changed_documents = _documents(tuple(bodies), effectful=effectful)
+        workflow = _workflow(before_documents)
+        before = _compile(before_documents, workflow, effectful=effectful)
+        changed = _compile(changed_documents, workflow, effectful=effectful)
+    
+        assert _workflow(changed_documents) == workflow  # All source/operation pins unchanged.
+        assert before.plan.source_digests == changed.plan.source_digests
+        assert before.plan.instruction_bytes == changed.plan.instruction_bytes
+        assert before.plan.ordered_operand_bodies == tuple(reversed(original_bodies))
+        assert changed.plan.ordered_operand_bodies == tuple(reversed(bodies))
+>       assert changed.plan.plan_digest != before.plan.plan_digest
+E       AssertionError: assert 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' != 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696'
+E        +  where 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+E        +  and   'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+
+omega_engine_workflows_agents_skills\tests\unit\test_candidate_instruction_body_binding.py:131: AssertionError
+_ test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[1-False] _
+
+effectful = False, changed_index = 1
+
+    @pytest.mark.parametrize("effectful", [False, True])
+    @pytest.mark.parametrize("changed_index", [0, 1])
+    def test_equal_length_instruction_transplant_changes_plan_and_workflow_digest(
+        effectful,
+        changed_index,
+    ):
+        original_bodies = ("Check claim A.", "Check claim B.")
+        bodies = list(original_bodies)
+        bodies[changed_index] = "Check claim C."
+        before_documents = _documents(original_bodies, effectful=effectful)
+        changed_documents = _documents(tuple(bodies), effectful=effectful)
+        workflow = _workflow(before_documents)
+        before = _compile(before_documents, workflow, effectful=effectful)
+        changed = _compile(changed_documents, workflow, effectful=effectful)
+    
+        assert _workflow(changed_documents) == workflow  # All source/operation pins unchanged.
+        assert before.plan.source_digests == changed.plan.source_digests
+        assert before.plan.instruction_bytes == changed.plan.instruction_bytes
+        assert before.plan.ordered_operand_bodies == tuple(reversed(original_bodies))
+        assert changed.plan.ordered_operand_bodies == tuple(reversed(bodies))
+>       assert changed.plan.plan_digest != before.plan.plan_digest
+E       AssertionError: assert 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' != 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6'
+E        +  where 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+E        +  and   'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+
+omega_engine_workflows_agents_skills\tests\unit\test_candidate_instruction_body_binding.py:131: AssertionError
+_ test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[1-True] _
+
+effectful = True, changed_index = 1
+
+    @pytest.mark.parametrize("effectful", [False, True])
+    @pytest.mark.parametrize("changed_index", [0, 1])
+    def test_equal_length_instruction_transplant_changes_plan_and_workflow_digest(
+        effectful,
+        changed_index,
+    ):
+        original_bodies = ("Check claim A.", "Check claim B.")
+        bodies = list(original_bodies)
+        bodies[changed_index] = "Check claim C."
+        before_documents = _documents(original_bodies, effectful=effectful)
+        changed_documents = _documents(tuple(bodies), effectful=effectful)
+        workflow = _workflow(before_documents)
+        before = _compile(before_documents, workflow, effectful=effectful)
+        changed = _compile(changed_documents, workflow, effectful=effectful)
+    
+        assert _workflow(changed_documents) == workflow  # All source/operation pins unchanged.
+        assert before.plan.source_digests == changed.plan.source_digests
+        assert before.plan.instruction_bytes == changed.plan.instruction_bytes
+        assert before.plan.ordered_operand_bodies == tuple(reversed(original_bodies))
+        assert changed.plan.ordered_operand_bodies == tuple(reversed(bodies))
+>       assert changed.plan.plan_digest != before.plan.plan_digest
+E       AssertionError: assert 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' != 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696'
+E        +  where 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+E        +  and   'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+
+omega_engine_workflows_agents_skills\tests\unit\test_candidate_instruction_body_binding.py:131: AssertionError
+__ test_swapped_equal_length_instruction_bodies_do_not_keep_a_digest[False] ___
+
+effectful = False
+
+    @pytest.mark.parametrize("effectful", [False, True])
+    def test_swapped_equal_length_instruction_bodies_do_not_keep_a_digest(effectful):
+        original = ("Check claim A.", "Check claim B.")
+        before_documents = _documents(original, effectful=effectful)
+        swapped_documents = _documents(tuple(reversed(original)), effectful=effectful)
+        workflow = _workflow(before_documents)
+        before = _compile(before_documents, workflow, effectful=effectful)
+        swapped = _compile(swapped_documents, workflow, effectful=effectful)
+    
+        assert _workflow(swapped_documents) == workflow
+        assert before.plan.source_digests == swapped.plan.source_digests
+        assert before.plan.instruction_bytes == swapped.plan.instruction_bytes
+        assert sorted(before.plan.ordered_operand_bodies) == sorted(swapped.plan.ordered_operand_bodies)
+        assert before.plan.ordered_operand_bodies != swapped.plan.ordered_operand_bodies
+>       assert before.plan.plan_digest != swapped.plan.plan_digest
+E       AssertionError: assert 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' != 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6'
+E        +  where 'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+E        +  and   'sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:0d22892826d61b157f60311ffb09f534123299133fff1eb6a6016522c7cf56f6', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+
+omega_engine_workflows_agents_skills\tests\unit\test_candidate_instruction_body_binding.py:150: AssertionError
+___ test_swapped_equal_length_instruction_bodies_do_not_keep_a_digest[True] ___
+
+effectful = True
+
+    @pytest.mark.parametrize("effectful", [False, True])
+    def test_swapped_equal_length_instruction_bodies_do_not_keep_a_digest(effectful):
+        original = ("Check claim A.", "Check claim B.")
+        before_documents = _documents(original, effectful=effectful)
+        swapped_documents = _documents(tuple(reversed(original)), effectful=effectful)
+        workflow = _workflow(before_documents)
+        before = _compile(before_documents, workflow, effectful=effectful)
+        swapped = _compile(swapped_documents, workflow, effectful=effectful)
+    
+        assert _workflow(swapped_documents) == workflow
+        assert before.plan.source_digests == swapped.plan.source_digests
+        assert before.plan.instruction_bytes == swapped.plan.instruction_bytes
+        assert sorted(before.plan.ordered_operand_bodies) == sorted(swapped.plan.ordered_operand_bodies)
+        assert before.plan.ordered_operand_bodies != swapped.plan.ordered_operand_bodies
+>       assert before.plan.plan_digest != swapped.plan.plan_digest
+E       AssertionError: assert 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' != 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696'
+E        +  where 'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+E        +  and   'sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...ytes=28, plan_digest='sha256:7cf9b886ea47b6c9e1875e6dec5ccc390bebf34ab404864212dda5e38a853696', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+
+omega_engine_workflows_agents_skills\tests\unit\test_candidate_instruction_body_binding.py:150: AssertionError
+_ test_body_boundaries_are_self_delimiting_and_document_order_is_not_body_order _
+
+    def test_body_boundaries_are_self_delimiting_and_document_order_is_not_body_order():
+        before_documents = _documents(("ab", "c"))
+        changed_documents = _documents(("a", "bc"))
+        workflow = _workflow(before_documents)
+        before = _compile(before_documents, workflow)
+        changed = _compile(changed_documents, workflow)
+    
+        assert before.plan.ordered_operand_bodies == ("c", "ab")
+        assert changed.plan.ordered_operand_bodies == ("bc", "a")
+        assert before.plan.instruction_bytes == changed.plan.instruction_bytes == 3
+>       assert before.plan.plan_digest != changed.plan.plan_digest
+E       AssertionError: assert 'sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712' != 'sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712'
+E        +  where 'sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...bytes=3, plan_digest='sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...bytes=3, plan_digest='sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+E        +  and   'sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712' = CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...bytes=3, plan_digest='sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712', admission='Unadmitted').plan_digest
+E        +    where CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='subject', colour_id=Colou...bytes=3, plan_digest='sha256:939246857f25ec96bdcd86c7c30fe5cb5ee0b5ffaeada71993252be3f3b50712', admission='Unadmitted') = CompiledWorkflowV1(plan=CandidateInstructionPlanV01(root_operation_id='woland-claim-audit', inputs=(PortSpecV3(name='s...es=(), topological_order=('falsifier', 'audit'), execution_stages=(('falsifier',), ('audit',)), duplicate_node_ids=())).plan
+
+omega_engine_workflows_agents_skills\tests\unit\test_candidate_instruction_body_binding.py:165: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_candidate_instruction_body_binding.py::test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[0-False]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_candidate_instruction_body_binding.py::test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[0-True]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_candidate_instruction_body_binding.py::test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[1-False]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_candidate_instruction_body_binding.py::test_equal_length_instruction_transplant_changes_plan_and_workflow_digest[1-True]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_candidate_instruction_body_binding.py::test_swapped_equal_length_instruction_bodies_do_not_keep_a_digest[False]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_candidate_instruction_body_binding.py::test_swapped_equal_length_instruction_bodies_do_not_keep_a_digest[True]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_candidate_instruction_body_binding.py::test_body_boundaries_are_self_delimiting_and_document_order_is_not_body_order
+7 failed in 4.56s

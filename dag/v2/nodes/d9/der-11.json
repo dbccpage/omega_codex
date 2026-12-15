@@ -44,13 +44,13 @@
     {
       "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_8_open.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
       "role": "document_reference"
     },
     {
@@ -104,7 +104,7 @@
     {
       "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_11_oq05_to_oq08_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],

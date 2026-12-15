@@ -1,0 +1,219 @@
+/-
+Copyright (c) 2026 Bolton Bailey, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Bolton Bailey, Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.PCP.Encoded.Preprocess
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# Rotation and constraint programs for preprocessing
+
+The edge-list construction and random-walk algorithms use the same numbered half-edges.
+These programs expose the complete rotation, including the return label, without rebuilding
+the preprocessed edge list for each call. Cloud search, numerical family rotation, constraint
+lookup and every copied runtime graph are charged by the joint certificates.
+
+## Main definitions
+
+* `Cslib.PCP.Encoded.Graph.preprocessRotation`: rotate on a numbered half-edge.
+* `Cslib.PCP.Encoded.Graph.preprocessRelation`: evaluate the constraint on a dart.
+
+## Main results
+
+* `Cslib.PCP.Encoded.Graph.preprocessRotation_eq`: exact mathematical rotation and return label.
+* `Cslib.PCP.Encoded.Graph.preprocessRelation_eq_true`: exact mathematical constraint.
+* `Cslib.PCP.Encoded.Graph.isPolyTime_preprocessRotation`: uniform joint rotation certificate.
+* `Cslib.PCP.Encoded.Graph.isPolyTime_preprocessRelation`: uniform evaluation certificate.
+
+## References
+
+* [I. Dinur, *The PCP theorem by gap amplification*][Dinur2007]
+-/
+
+@[expose] public section
+
+namespace Cslib.PCP.Encoded.Graph
+
+open Turing.MultiTapeTM ConstraintGraph
+
+variable {C α D : Type}
+
+/-- Decode a numbered half-edge into its edge index and endpoint bit. -/
+def halfEdgeOfNumber (n : ℕ) : ℕ × Bool :=
+  (n / 2, decide (n % 2 = 1))
+
+/-- Numbering retains both the edge identity and its endpoint. -/
+@[simp]
+theorem halfEdgeOfNumber_halfEdgeNumber (p : ℕ × Bool) :
+    halfEdgeOfNumber (halfEdgeNumber p) = p := by
+  rcases p with ⟨n, b⟩
+  cases b <;> simp [halfEdgeOfNumber, halfEdgeNumber, Nat.add_div, Nat.add_mod]
+
+/-- The executable inverse agrees with the finite half-edge numbering. -/
+private theorem halfEdgeOfNumber_eq (edges : ℕ) (v : Fin (2 * edges)) :
+    halfEdgeOfNumber v.val = ((halfEdgeEquiv edges).symm v |>.1.val,
+      ((halfEdgeEquiv edges).symm v).2) := by
+  rw [← Equiv.apply_symm_apply (halfEdgeEquiv edges) v, halfEdgeEquiv_val,
+    halfEdgeOfNumber_halfEdgeNumber]
+  simp
+
+/-- Dividing by two and reading the low bit are polynomial-time in the unary vertex name. -/
+@[fun_prop]
+theorem isPolyTime_halfEdgeOfNumber : ComputableInPolyTime halfEdgeOfNumber
+    encUnary (encProd encUnary encBool) := by
+  unfold halfEdgeOfNumber
+  fun_prop
+
+/-- Rotate on one of the four kinds of preprocessed darts, retaining its return label. -/
+def preprocessRotation (fallback : C) (rotate : ℕ × (ℕ × D) → ℕ × D)
+    (g : Graph C) : (ℕ × Bool) × PreprocessLabel D → (ℕ × Bool) × PreprocessLabel D
+  | (halfEdge, .inl (.inl (.inl u))) => ((halfEdge.1, !halfEdge.2), .inl (.inl (.inl u)))
+  | (halfEdge, .inl (.inl (.inr d))) =>
+    let next := g.cloudRotation fallback rotate (halfEdge, d)
+    (next.1, .inl (.inl (.inr next.2)))
+  | (halfEdge, .inl (.inr d)) =>
+    let next := rotate (2 * g.edges.length, halfEdgeNumber halfEdge, d)
+    (halfEdgeOfNumber next.1, .inl (.inr next.2))
+  | (halfEdge, .inr u) => (halfEdge, .inr u)
+
+/-- Original edges retain their orientation, cloud edges check equality, and new edges accept. -/
+def preprocessRelation [DecidableEq α] (eval : C → α → α → Bool) (fallback : C)
+    (g : Graph C) : (ℕ × Bool) × PreprocessLabel D → α → α → Bool
+  | (halfEdge, .inl (.inl (.inl _))), a, b =>
+    let constraint := (g.edgeAt fallback halfEdge.1).constraint
+    if halfEdge.2 then eval constraint b a else eval constraint a b
+  | (_, .inl (.inl (.inr _))), a, b => decide (a = b)
+  | (_, .inl (.inr _)), _, _ => true
+  | (_, .inr _), _, _ => true
+
+/-- Exact agreement on the existing half-edges needs no claim about malformed vertex names. -/
+theorem preprocessRotation_eq (g : Graph C) (eval : C → α → α → Bool) (fallback : C)
+    (family : (n : ℕ) → RotationMap (Fin n) D) (rotate : ℕ × (ℕ × D) → ℕ × D)
+    (hrotate : ∀ n (v : Fin n) d, rotate (n, v.val, d) =
+      (((family n).rot (v, d)).1.val, ((family n).rot (v, d)).2))
+    (v : Fin g.edges.length × Bool) (d : PreprocessLabel D) :
+    g.preprocessRotation fallback rotate ((v.1.val, v.2), d) =
+      let next := (g.regularPreprocess eval fallback family).graph.rot (v, d)
+      (Prod.map Fin.val id next.1, next.2) := by
+  rcases d with ((u | d) | d) | u
+  · rfl
+  · exact congrArg (fun p => (p.1, Sum.inl (Sum.inl (Sum.inr p.2))))
+      (g.cloudRotation_eq eval fallback family rotate hrotate
+        ((g.toGraph eval).endpoint v) ⟨v, rfl⟩ d)
+  · simp only [preprocessRotation, ← halfEdgeEquiv_val, hrotate, halfEdgeOfNumber_eq]
+    rfl
+  · rfl
+
+/-- The executable constraint is the existing mathematical preprocessing constraint. -/
+theorem preprocessRelation_eq_true [DecidableEq α] (g : Graph C)
+    (eval : C → α → α → Bool) (fallback : C) (family : (n : ℕ) → RotationMap (Fin n) D)
+    (v : Fin g.edges.length × Bool) (d : PreprocessLabel D) (a b : α) :
+    g.preprocessRelation eval fallback ((v.1.val, v.2), d) a b = true ↔
+      (g.regularPreprocess eval fallback family).rel (v, d) a b := by
+  rcases d with ((_ | _) | _) | _
+  · rcases v with ⟨v, _ | _⟩ <;>
+      simp [preprocessRelation, regularPreprocess, ConstraintGraph.degreeReduce,
+        RegularConstraintGraph.addLoops, RegularConstraintGraph.addTrivial,
+        RegularConstraintGraph.union, edgeAt, toGraph, Function.flip_def]
+  all_goals
+    simp [preprocessRelation, regularPreprocess, ConstraintGraph.degreeReduce,
+      RegularConstraintGraph.addLoops, RegularConstraintGraph.addTrivial,
+      RegularConstraintGraph.union, RegularConstraintGraph.unconstrained]
+
+variable {enc : C ↪ List Bool} {labelEncoding : D ↪ List Bool}
+  {dartEncoding : PreprocessLabel D ↪ List Bool}
+
+/-- A fixed finite dart label selects a branch; each branch charges the runtime graph and vertex.
+The numerical rotation certificate is joint in size, vertex and edge label. -/
+private theorem polytime_preprocessRotation [Finite D] (fallback : C)
+    (rotate : ℕ × (ℕ × D) → ℕ × D)
+    (hrotate : ComputableInPolyTime rotate
+      (encProd encUnary (encProd encUnary labelEncoding)) (encProd encUnary labelEncoding)) :
+    ComputableInPolyTime
+      (fun p : Graph C × ((ℕ × Bool) × PreprocessLabel D) =>
+        p.1.preprocessRotation fallback rotate p.2)
+      (encProd (encoding enc) (encProd (encProd encUnary encBool) dartEncoding))
+      (encProd (encProd encUnary encBool) dartEncoding) := by
+  have hbranch (d : PreprocessLabel D) : ComputableInPolyTime
+      (fun p : Graph C × ((ℕ × Bool) × PreprocessLabel D) =>
+        p.1.preprocessRotation fallback rotate (p.2.1, d))
+      (encProd (encoding enc) (encProd (encProd encUnary encBool) dartEncoding))
+      (encProd (encProd encUnary encBool) dartEncoding) := by
+    rcases d with ((_ | d) | d) | _
+    · simp only [preprocessRotation]
+      polytime
+    · simp only [preprocessRotation]
+      have := @isPolyTime_cloudRotation
+      have : ComputableInPolyTime (fun d : D => (Sum.inl (Sum.inl (Sum.inr d)) : PreprocessLabel D))
+          labelEncoding dartEncoding := .of_finite _
+      polytime
+    · simp only [preprocessRotation]
+      have : ComputableInPolyTime (fun d : D => (Sum.inl (Sum.inr d) : PreprocessLabel D))
+          labelEncoding dartEncoding := .of_finite _
+      polytime
+    · simp only [preprocessRotation]
+      polytime
+  exact ((ComputableInPolyTime.snd _ _).snd').finite_cases hbranch
+
+/-- Constraint evaluation charges the original descriptor and both endpoint labels. -/
+private theorem polytime_preprocessRelation [Finite D] [DecidableEq α]
+    {alphabet : α ↪ List Bool} (eval : C → α → α → Bool) (fallback : C)
+    (heval : ComputableInPolyTime (fun p : C × (α × α) => eval p.1 p.2.1 p.2.2)
+      (encProd enc (encProd alphabet alphabet)) encBool) :
+    ComputableInPolyTime
+      (fun p : Graph C × (((ℕ × Bool) × PreprocessLabel D) × (α × α)) =>
+        p.1.preprocessRelation eval fallback p.2.1 p.2.2.1 p.2.2.2)
+      (encProd (encoding enc)
+        (encProd (encProd (encProd encUnary encBool) dartEncoding) (encProd alphabet alphabet)))
+      encBool := by
+  have hbranch (d : PreprocessLabel D) : ComputableInPolyTime
+      (fun p : Graph C × (((ℕ × Bool) × PreprocessLabel D) × (α × α)) =>
+        p.1.preprocessRelation eval fallback (p.2.1.1, d) p.2.2.1 p.2.2.2)
+      (encProd (encoding enc)
+        (encProd (encProd (encProd encUnary encBool) dartEncoding) (encProd alphabet alphabet)))
+      encBool := by
+    rcases d with ((_ | _) | _) | _ <;> polytime [preprocessRelation]
+  exact ((ComputableInPolyTime.snd _ _).fst'.snd').finite_cases hbranch
+
+/-- Computed graph and dart arguments determine their encodings before composition. -/
+@[fun_prop]
+theorem isPolyTime_preprocessRotation [Finite D] {Input : Type} {input : Input ↪ List Bool}
+    {graph : Input → Graph C} {dart : Input → (ℕ × Bool) × PreprocessLabel D}
+    {rotate : ℕ × (ℕ × D) → ℕ × D}
+    (hgraph : ComputableInPolyTime graph input (encoding enc))
+    (hdart : ComputableInPolyTime dart input
+      (encProd (encProd encUnary encBool) dartEncoding))
+    (hrotate : ComputableInPolyTime rotate
+      (encProd encUnary (encProd encUnary labelEncoding)) (encProd encUnary labelEncoding))
+    (fallback : C) : ComputableInPolyTime
+      (fun x => (graph x).preprocessRotation fallback rotate (dart x))
+      input (encProd (encProd encUnary encBool) dartEncoding) := by
+  simpa only [Function.comp_def] using
+    (polytime_preprocessRotation (enc := enc) (dartEncoding := dartEncoding)
+      fallback rotate hrotate).comp (hgraph.prod hdart)
+
+/-- Computed constraints and labels use the same evaluator under any fixed label encoding. -/
+@[fun_prop]
+theorem isPolyTime_preprocessRelation [Finite D] [DecidableEq α]
+    {Input : Type} {input : Input ↪ List Bool} {alphabet : α ↪ List Bool}
+    {graph : Input → Graph C} {dart : Input → (ℕ × Bool) × PreprocessLabel D}
+    {left right : Input → α} {eval : C → α → α → Bool}
+    (hgraph : ComputableInPolyTime graph input (encoding enc))
+    (hdart : ComputableInPolyTime dart input
+      (encProd (encProd encUnary encBool) dartEncoding))
+    (heval : ComputableInPolyTime (fun p : C × (α × α) => eval p.1 p.2.1 p.2.2)
+      (encProd enc (encProd alphabet alphabet)) encBool)
+    (hleft : ComputableInPolyTime left input alphabet)
+    (hright : ComputableInPolyTime right input alphabet) (fallback : C) :
+    ComputableInPolyTime
+      (fun x => (graph x).preprocessRelation eval fallback (dart x) (left x) (right x))
+      input encBool :=
+  (polytime_preprocessRelation (dartEncoding := dartEncoding) eval fallback heval).comp
+    (hgraph.prod (hdart.prod (hleft.prod hright)))
+
+end Cslib.PCP.Encoded.Graph

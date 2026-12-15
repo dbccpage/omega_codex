@@ -3,7 +3,7 @@
     {
       "content_sha256": "66f4c7706c62550471a3424582ce439ac4671671b33a238617a8cf6c73140969",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md",
       "role": "document_reference"
     }
   ],

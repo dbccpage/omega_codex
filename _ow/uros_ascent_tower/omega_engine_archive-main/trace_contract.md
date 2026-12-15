@@ -1,0 +1,2 @@
+"# Trace Contract\n\n## Definition\n\n> A TraceArtifact is an immutable, schema-bound record of execution, decision, routing, validation, or failure events, with explicit provenance, boundary context, and outcome status, forming a causally ordered, append-
+<truncated 12176 bytes>

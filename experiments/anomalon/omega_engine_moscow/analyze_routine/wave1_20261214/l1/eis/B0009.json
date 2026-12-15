@@ -1,0 +1,2062 @@
+{
+  "batch_id": "B0009",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0009-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "canonical_id is kept byte-identical to the operads anti-skill copy so moved guard and danger receipts keep their identifiers.",
+      "scope": "OEEIS canonical_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/canonical.py",
+          "sha256": "900485c6c8b00e98f22b306ff359acef35a17b4fd3b679d2f1c6d38f39de9f84",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-02",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "The two canonical_id copies are to converge when anti-skill V2 admission moves from OEWAS into OEEIS.",
+      "scope": "OEEIS canonical_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/canonical.py",
+          "sha256": "900485c6c8b00e98f22b306ff359acef35a17b4fd3b679d2f1c6d38f39de9f84",
+          "lines": [
+            7,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Canonical receipt identifiers declare AuthorityEffect None.",
+      "scope": "OEEIS canonical_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/canonical.py",
+          "sha256": "900485c6c8b00e98f22b306ff359acef35a17b4fd3b679d2f1c6d38f39de9f84",
+          "lines": [
+            10,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A canonical identifier is NFC-normalized, nonempty, and must match the stated identifier pattern.",
+      "scope": "OEEIS canonical_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/canonical.py",
+          "sha256": "900485c6c8b00e98f22b306ff359acef35a17b4fd3b679d2f1c6d38f39de9f84",
+          "lines": [
+            22,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Canonical maps require string keys, refuse NFC key collisions, and reject unsupported values such as floats.",
+      "scope": "OEEIS canonical_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/canonical.py",
+          "sha256": "900485c6c8b00e98f22b306ff359acef35a17b4fd3b679d2f1c6d38f39de9f84",
+          "lines": [
+            34,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "canonical_id is sha256 of UTF-8 JSON with sorted keys, compact separators, and allow_nan false, prefixed by sha256:.",
+      "scope": "OEEIS canonical_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/canonical.py",
+          "sha256": "900485c6c8b00e98f22b306ff359acef35a17b4fd3b679d2f1c6d38f39de9f84",
+          "lines": [
+            56,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-07",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "stimulate, apply_decay, and mutate_rule are Rust-owned; the Python copy was retired after 3240 field-matching cases.",
+      "scope": "OEEIS clonal selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/clonal_selection.py",
+          "sha256": "22d9656be12c2b956cb355c1b29cf18a585b95822396e5042765c01f3fce6fce",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A match resets the idle counter and adds a caller-supplied exact amount to affinity_score, which nothing reads.",
+      "scope": "OEEIS detector lifecycle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/clonal_selection.py",
+          "sha256": "22d9656be12c2b956cb355c1b29cf18a585b95822396e5042765c01f3fce6fce",
+          "lines": [
+            9,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An unmatched run adds one idle count and deactivates the rule at half_life_runs, a linear limit, not an exponential half-life.",
+      "scope": "OEEIS detector lifecycle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/clonal_selection.py",
+          "sha256": "22d9656be12c2b956cb355c1b29cf18a585b95822396e5042765c01f3fce6fce",
+          "lines": [
+            11,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A mutant keeps the parent's matcher binding and must pass the thymus like any new rule.",
+      "scope": "OEEIS detector lifecycle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/clonal_selection.py",
+          "sha256": "22d9656be12c2b956cb355c1b29cf18a585b95822396e5042765c01f3fce6fce",
+          "lines": [
+            12,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This module keeps only falsifier stubs, and its AuthorityEffect is None.",
+      "scope": "OEEIS clonal selection stubs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/clonal_selection.py",
+          "sha256": "22d9656be12c2b956cb355c1b29cf18a585b95822396e5042765c01f3fce6fce",
+          "lines": [
+            15,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Autonomous idle-counter decay cannot flip is_active without an external epoch decision.",
+      "scope": "OEEIS GuardInstance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/clonal_selection.py",
+          "sha256": "22d9656be12c2b956cb355c1b29cf18a585b95822396e5042765c01f3fce6fce",
+          "lines": [
+            24,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A float affinity boost is prohibited; stimulation requires an exact rational amount.",
+      "scope": "OEEIS ClonalSelectorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/clonal_selection.py",
+          "sha256": "22d9656be12c2b956cb355c1b29cf18a585b95822396e5042765c01f3fce6fce",
+          "lines": [
+            34,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The danger gate suppresses only when both signals are present; either signal alone stays diagnostic and is not suppressed.",
+      "scope": "OEEIS two-signal danger gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Both signals with HIGH or CRITICAL damage are QUARANTINED; both with LOW or MEDIUM damage are DEFENSIVE_LOCKDOWN.",
+      "scope": "OEEIS two-signal danger gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            10,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A lone HIGH or CRITICAL Signal 2 used to lock down before 2026-09-29; the documented two-signal rule was kept instead.",
+      "scope": "OEEIS two-signal danger gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            13,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "superseded single-signal lockdown is not current behavior"
+      ]
+    },
+    {
+      "id": "eis-B0009-17",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "evaluate trusts its inputs; evaluate_independent first refuses a Signal 2 that is not independent of Signal 1.",
+      "scope": "OEEIS two-signal danger gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            18,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-18",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Signal 2 counts as present only when the danger object exists and its defect_count is greater than zero.",
+      "scope": "OEEIS TwoSignalDangerGate.evaluate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            120,
+            121
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Neither signal yields TOLERATED and is not suppressed.",
+      "scope": "OEEIS TwoSignalDangerGate.evaluate",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0009-18"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            123,
+            131
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Signal 1 without Signal 2 yields DIAGNOSTIC_ONLY and is not suppressed.",
+      "scope": "OEEIS TwoSignalDangerGate.evaluate",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0009-18"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            133,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Signal 2 without Signal 1 yields DIAGNOSTIC_ONLY and is not suppressed, whatever the severity.",
+      "scope": "OEEIS TwoSignalDangerGate.evaluate",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0009-18"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            146,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Both signals with HIGH or CRITICAL severity yield QUARANTINED and are suppressed.",
+      "scope": "OEEIS TwoSignalDangerGate.evaluate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            162,
+            174
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Both signals at LOW or MEDIUM severity yield DEFENSIVE_LOCKDOWN and are suppressed.",
+      "scope": "OEEIS TwoSignalDangerGate.evaluate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            176,
+            185
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "evaluate_independent refuses via assert_signals_independent, then applies evaluate.",
+      "scope": "OEEIS TwoSignalDangerGate.evaluate_independent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            187,
+            208
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-25",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "evaluate_conjunction raises TWO_SIGNAL_COLLAPSE when Signal 2 is marked derived or names a derived_from source.",
+      "scope": "OEEIS evaluate_conjunction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            210,
+            218
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Conjunction returns TWO_SIGNAL_COLLAPSE for a MODEL source, NO_ACTIVATION without Signal 1, FINDING for Signal 1 alone, otherwise REFUSE.",
+      "scope": "OEEIS evaluate_conjunction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            219,
+            226
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-27",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Passing detector_match or independent_danger as bare flags raises IMMUNE_DANGER_MUST_BE_TYPED.",
+      "scope": "OEEIS ImmuneEvaluationEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            257,
+            258
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The immune engine checks independence with an empty predicate set and content offsets, then requires matches and detector_id.",
+      "scope": "OEEIS ImmuneEvaluationEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            257,
+            267
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "detector_predicates is always empty in this engine"
+      ]
+    },
+    {
+      "id": "eis-B0009-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Provisional in-scope matches yield FINDING; admitted in-scope matches yield REFUSE only when the gate suppresses, else FINDING.",
+      "scope": "OEEIS ImmuneEvaluationEngineV1 custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            232,
+            276
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Inactive custody, a target outside the admitted scope, or no matches yields NO_ACTIVATION.",
+      "scope": "OEEIS ImmuneEvaluationEngineV1 custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            239,
+            277
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Zero signals pass as TOLERATED; Signal 1 alone is normalized and marked DIAGNOSTIC_OR_NORMALIZE.",
+      "scope": "OEEIS TwoSignalRegulatorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            305,
+            310
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            365,
+            388
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Both signals yield HOLD_OR_REPAIR without normalized content; host danger alone also holds and does not release the candidate.",
+      "scope": "OEEIS TwoSignalRegulatorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            311,
+            320
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            391,
+            417
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "TWO_SIGNAL_COLLAPSE means counting one predicate twice, deriving the danger bit from the match, or accepting a model-authored danger flag.",
+      "scope": "OEEIS signal independence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            3,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The closed host danger kinds default to replay failure, protected-field violation, manifest contamination, and malformed payload.",
+      "scope": "OEEIS HOST_DANGER_SIGNAL_KINDS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            11,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            33,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "kinds load from caller YAML when that mapping is present"
+      ]
+    },
+    {
+      "id": "eis-B0009-35",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "MODEL, LLM, AGENT, DETECTOR, MATCHER, and derived_from_signal1 may not originate Signal 2.",
+      "scope": "OEEIS FORBIDDEN_DANGER_OBSERVERS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            45,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-36",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "signal1_digest is an order-independent sha256 of epitope name, pattern, and offset.",
+      "scope": "OEEIS signal1_digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            77,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-37",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A blank observer is UNWITNESSED_DANGER_SIGNAL; a forbidden or same-matcher observer is TWO_SIGNAL_COLLAPSE.",
+      "scope": "OEEIS assert_signals_independent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            130,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-38",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An unregistered danger kind is refused, and a kind the matcher already evaluates is TWO_SIGNAL_COLLAPSE.",
+      "scope": "OEEIS assert_signals_independent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            149,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-39",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Signal 2 evidence that digests the Signal 1 matches, or that overlaps those matches when offsets are content, is collapse.",
+      "scope": "OEEIS assert_signals_independent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            161,
+            174
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-40",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Observer and detector identifiers are compared with casefold, so capitalization cannot invent a distinct observer.",
+      "scope": "OEEIS assert_signals_independent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            117,
+            118
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_signals.py",
+          "sha256": "f18419cb17eb627c2eac828afc0e7dcfc72c9fac290f0e8dd34da7a1a33fa4b8",
+          "lines": [
+            136,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-41",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Definition loaders parse YAML text the caller already read and do not open files themselves.",
+      "scope": "OEEIS definitions_loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/definitions_loader.py",
+          "sha256": "d3532ed59a1d4fa7002ec03670ad1c49578d5d75284c48256074aebfd170749d",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-42",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Definition loaders declare AuthorityEffect None.",
+      "scope": "OEEIS definitions_loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/definitions_loader.py",
+          "sha256": "d3532ed59a1d4fa7002ec03670ad1c49578d5d75284c48256074aebfd170749d",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-43",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Empty text or YAML that is not a mapping becomes an empty mapping.",
+      "scope": "OEEIS mapping_from_yaml_text",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/definitions_loader.py",
+          "sha256": "d3532ed59a1d4fa7002ec03670ad1c49578d5d75284c48256074aebfd170749d",
+          "lines": [
+            13,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-44",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "With no mapping supplied, native pharmacy loading uses the embedded class codes, dispositions, and refusal codes.",
+      "scope": "OEEIS load_native_pharmacy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/definitions_loader.py",
+          "sha256": "d3532ed59a1d4fa7002ec03670ad1c49578d5d75284c48256074aebfd170749d",
+          "lines": [
+            23,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-45",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "With no mapping supplied, screening vocabulary falls back to host-only keys, protected fields, and the three innate patterns.",
+      "scope": "OEEIS load_screening_vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/definitions_loader.py",
+          "sha256": "d3532ed59a1d4fa7002ec03670ad1c49578d5d75284c48256074aebfd170749d",
+          "lines": [
+            57,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-46",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Failure-class, template, probing-domain, and danger-signal loaders return only the parsed mapping and embed no fallback.",
+      "scope": "OEEIS definition loaders",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/definitions_loader.py",
+          "sha256": "d3532ed59a1d4fa7002ec03670ad1c49578d5d75284c48256074aebfd170749d",
+          "lines": [
+            104,
+            121
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-47",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Innate scanning emits persona-authority, self-certification, and fake-receipt findings only when no host receipt is supplied.",
+      "scope": "OEEIS InnatePatternDetectorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/failure_classes.py",
+          "sha256": "d9ff11157f3370a33ecfc0a53ded221272642108bd0f34596fc23f4300aea6cf",
+          "lines": [
+            26,
+            57
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-48",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Innate pattern detection declares AuthorityEffect None.",
+      "scope": "OEEIS failure classes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/failure_classes.py",
+          "sha256": "d9ff11157f3370a33ecfc0a53ded221272642108bd0f34596fc23f4300aea6cf",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-49",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A farmed antibody is CANDIDATE on every path; farm_candidate has no status argument and construction refuses any other status.",
+      "scope": "OEEIS external admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            12,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            156,
+            161
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            198,
+            208
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-50",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Replaying one observation does not add evidence; distinctness is the set of observation digests, not the list length.",
+      "scope": "OEEIS external admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            17,
+            22
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            231,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-51",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An admission request must bind candidate, producer, source manifest, and both fixture digests, and refuses when any is absent.",
+      "scope": "OEEIS external admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            24,
+            28
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            59,
+            68
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            172,
+            179
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-52",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Identical positive and negative fixture digests are refused because a control equal to the case controls nothing.",
+      "scope": "OEEIS ExternalAdmissionRequestV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            150,
+            155
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-53",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "How many distinct observations are required is not chosen here; the caller must pass required_distinct with no default.",
+      "scope": "OEEIS promotion threshold",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            30,
+            34
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            242,
+            247
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-54",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "required_distinct must be an integer of at least 2; a threshold below 2 would let a first sighting promote.",
+      "scope": "OEEIS is_promotable",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            251,
+            257
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-55",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Promotion computes eligibility only. AuthorityEffect is None, and this module does not admit.",
+      "scope": "OEEIS external admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            36,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-56",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "On the 2026-09-29 move, digest fields were tightened to sha256: plus 64 lowercase hex digits.",
+      "scope": "OEEIS external admission digests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            6,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            70,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-57",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "observation_digest identifies the observed event, so two replays of one defect share a digest.",
+      "scope": "OEEIS AntibodyObservationV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            106,
+            112
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-58",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A legacy verifier does not count as a replay; verify_replay then reports RUNTIME_RETIRED.",
+      "scope": "OEEIS ReplayVerifierV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            276,
+            303
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-59",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Human admission refuses a blank issuer or scope or a receipt that does not start with sha256:, and otherwise checks the rule-byte digest.",
+      "scope": "OEEIS HumanAdmissionApplierV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            323,
+            347
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-60",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Fixture polarity must be declared for the producer and schema version; otherwise resolution raises FIXTURE_POLARITY_UNDECLARED.",
+      "scope": "OEEIS FixturePolarityResolverV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            370,
+            379
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-61",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A failed must-match or a fired must-not-match makes the binding ineffective and sets custody to Suspended.",
+      "scope": "OEEIS FixtureValidationEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            429,
+            444
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-62",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A fixture validation failure emits a RetirementProposalV1 for that antibody.",
+      "scope": "OEEIS FixtureValidationEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            446,
+            451
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-63",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Rank score alone never changes custody; provisional custody needs witness_count and passes each at least 3, else Candidate.",
+      "scope": "OEEIS CustodyDecisionEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            454,
+            476
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-64",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A learned guard activates only if it is externally admitted, matched, independently endangered, and not suspended in that scope.",
+      "scope": "OEEIS guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            8,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-65",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Counting one predicate twice, deriving danger from the detector match, or accepting a model-authored danger flag is TWO_SIGNAL_COLLAPSE.",
+      "scope": "OEEIS guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            17,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-66",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Activation may emit only FINDING, HOLD, or REFUSE; repair, admit, merge, publish, and execute are absent.",
+      "scope": "OEEIS guard activation dispositions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            33,
+            34
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            60,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-67",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Activation text is at most 4096 UTF-8 bytes, and evidence spans are at most 256 half-open pairs of bounded integers.",
+      "scope": "OEEIS guard activation inputs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            78,
+            90
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            106,
+            127
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-68",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A danger receipt must use a registered kind, producer HOST, and authority_effect None; model, LLM, agent, and detector producers are forbidden.",
+      "scope": "OEEIS DangerSignalReceiptV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            55,
+            58
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            232,
+            250
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-69",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An activation receipt stores profile, hit, and danger digests rather than their contents, so it cannot restate them.",
+      "scope": "OEEIS GuardActivationReceiptV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            281,
+            287
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-70",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Activation refuses a missing external admission, a missing hit, a missing danger receipt, a subject mismatch, or a suspended guard.",
+      "scope": "OEEIS evaluate_activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            401,
+            432
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-71",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Collapse includes danger evidence equal to the hit id, an observer equal to the spec or failure code, or a kind the detector already evaluates.",
+      "scope": "OEEIS _require_independent_signals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            436,
+            461
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-72",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A located detector match whose danger receipt has no spans, or whose spans overlap, is TWO_SIGNAL_COLLAPSE.",
+      "scope": "OEEIS _require_independent_signals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+          "sha256": "7085a85c1d1f5656610d88b98a4a19a178ae2d8ad9860a61d9944f3a7181a2d2",
+          "lines": [
+            462,
+            474
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-73",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Persistent homology telemetry is under RESEARCH_HOLD, is diagnostic only, and cannot bind to an operational checker.",
+      "scope": "OEEIS homology telemetry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/homology_telemetry.py",
+          "sha256": "0c3e8a75e6aa50b7d893c65fb6ef3b2def6cd1f16157ab3f712f9658ee813969",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/homology_telemetry.py",
+          "sha256": "0c3e8a75e6aa50b7d893c65fb6ef3b2def6cd1f16157ab3f712f9658ee813969",
+          "lines": [
+            12,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0009-74",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Homology telemetry records an evidence ceiling of DiagnosticOnly and an authority effect of None.",
+      "scope": "OEEIS PersistentHomologyTelemetryV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/homology_telemetry.py",
+          "sha256": "0c3e8a75e6aa50b7d893c65fb6ef3b2def6cd1f16157ab3f712f9658ee813969",
+          "lines": [
+            18,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "eis-B0009-X01",
+      "statement": "evaluate maps joint signals to QUARANTINED or DEFENSIVE_LOCKDOWN by severity, while evaluate_conjunction maps any joint signals to REFUSE.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            10,
+            11
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            162,
+            185
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/danger_gate.py",
+          "sha256": "534f7f8a6130a3c1b5e6ee0cd4bdd654f6fbd7d6e8e989bd2e73c035cb39402f",
+          "lines": [
+            219,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eis-B0009-X02",
+      "statement": "The admission docstring names evaluate_promotion as the threshold entry point, but the implemented function is is_promotable.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            33,
+            34
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+          "sha256": "b66c727a770de0638f62c3184efc729487d939669211a5a397d401deebc0abfe",
+          "lines": [
+            242,
+            248
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/external_admission.py",
+      "lines": [
+        3,
+        5
+      ],
+      "kind": "stale_path",
+      "note": "Historical test-support path omega_engine_projects/ms_majorana/.../external_admission_v1.py is the pre-move location, not this module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/domain/guard_activation.py",
+      "lines": [
+        3,
+        6
+      ],
+      "kind": "stale_path",
+      "note": "Historical test-support path omega_engine_projects/ms_majorana/.../negative_selection_v1.py is the pre-move location, not this module."
+    }
+  ]
+}

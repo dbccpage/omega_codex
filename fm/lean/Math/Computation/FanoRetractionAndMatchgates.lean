@@ -1,6 +1,6 @@
 import Computation.WitnessedDifferenceErasure
 import Computation.PolyTimeClasses
-import AnomalonCosmos.LGGRPrimitiveDifference
+import Aleph.LGGRPrimitiveDifference
 
 /-!
 # Fano Surviving-Line Cover, Failed Sign Descent, Walsh–Matchgate Crossing Repair, and Affine-Cover Bounds (Track B, Part 2)

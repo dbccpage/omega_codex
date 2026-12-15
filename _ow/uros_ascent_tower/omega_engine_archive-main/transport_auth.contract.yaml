@@ -1,0 +1,84 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:transport_auth:v0.1.0
+title: TransportAuth Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: witness-record
+  symbol: Auth(R_1, R_2, T, L) with validity v
+  ascii_symbol: transport_auth
+  notation: Auth(R_1, R_2, T, L) with validity v
+  domain:
+  - 'source_representation: R_1 (source representation hash)'
+  - 'target_representation: R_2 (target representation hash)'
+  - 'transport_map: T : R_1 -> R_2 (transport map hash)'
+  - 'loss_ledger: L (quantified information loss record)'
+  - 'validity: v (boolean: transport is mathematically valid)'
+  - 'abstract_object_hash: hash of the abstract object being transported'
+  codomain:
+    description: 'A record (R_1, R_2, T, L, v) where R_1 is the source representation, R_2 is the target representation, T is the transport map, L is the loss ledger, and v is the validity flag.
+
+      '
+requirements:
+  required_structures:
+  - Source representation hash must reference a valid representation
+  - Target representation hash must reference a valid representation
+  - Transport map must have correct domain and codomain
+  - Loss ledger must contain non-negative, well-formed entries
+  - Validity flag must be consistent with loss and transport data
+laws:
+- Source representation R_1 must be a valid representation
+- Target representation R_2 must be a valid representation
+- Transport map T must have domain R_1 and codomain R_2
+- Loss ledger entries must be non-negative
+- Validity flag must be consistent with loss ledger and transport map
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Transport auth construction is deterministic
+  - Loss ledger entries are canonical
+relationships:
+- urn:math:contract:TotalMap:v0.1.0 serves as transport_map_is_a_total_map
+- urn:math:contract:TransportCertificate:v0.1.0 serves as transport_auth_is_precondition_for_certificate
+negative_tests:
+- Invalid source representation must be rejected
+- Transport map with wrong domain must be rejected
+- Negative loss ledger entry must be rejected
+- Validity flag inconsistent with data must be rejected
+- Transport auth artifact claiming authority must be rejected
+- Transport auth artifact emitting certificate must be rejected
+doctrine:
+  summary: 'A TransportAuth is a mathematical record that witnesses the validity of transporting a mathematical object across a change of representation. Given representations R_1 and R_2 of the same abstract structure, and a transport map T : R_1 -> R_2, the TransportAuth records the source hash, target hash, transport map hash, loss ledger (quantifying information loss if any), and a validity flag. This is a purely mathematical witness of transport correctness; it confers no operational authority, does not classify admissibility, and does not emit policy decisions.'
+  non_role:
+  - Does not issue transport certificates (separate TransportCertificate)
+  - Does not confer operational authority
+  - Does not classify admissibility of the transported object
+  - Does not emit policy decisions
+  - Does not produce customer-facing claims
+  - Does not perform the transport itself (it witnesses it)
+wip:
+- How to quantify loss in the loss ledger (norm, dimension count, etc.)?
+- Should validity be a boolean or a graded measure?
+- How to compose transport auths for chained transports?
+- Currently treats validity as boolean
+- Loss ledger format needs specification
+- Relationship to TransportCertificate and TransportPastingLaw needs clarification

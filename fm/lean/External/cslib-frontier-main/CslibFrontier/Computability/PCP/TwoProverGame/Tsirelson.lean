@@ -1,0 +1,237 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.PCP.TwoProverGame.CHSH
+public import CslibFrontier.Computability.PCP.TwoProverGame.Commuting
+public import CslibFrontier.Foundations.Quantum.Bell
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import CslibFrontier.Foundations.Analysis.SpecialFunctions.Trigonometric.Basic
+import CslibFrontier.Foundations.LinearAlgebra.Matrix.Kronecker
+import CslibFrontier.Foundations.Quantum.Algebra.Involution
+import CslibFrontier.Foundations.Quantum.Pauli
+
+/-!
+# Tsirelson's bound for the CHSH game
+
+For a quantum strategy with binary answers, the *correlation* on questions `(x, y)` is the
+expectation `⟨ψ|A_x ⊗ B_y|ψ⟩` of the observables `A_x = X_x^0 - X_x^1` and `B_y = Y_y^0 - Y_y^1`
+(`Cslib.PCP.QuantumStrategy.correlation`), that is,
+`Pr[a = b] - Pr[a ≠ b]` (`Cslib.PCP.QuantumStrategy.correlation_eq`). A strategy wins CHSH with
+probability `1/2 + (E₀₀ + E₀₁ + E₁₀ - E₁₁)/8` (`Cslib.PCP.TwoProverGame.quantumWinProb_chsh`).
+
+**Tsirelson's inequality** [Cirel'son][Cirelson1980] bounds the CHSH expression of the correlations
+by `2√2` (`Cslib.PCP.QuantumStrategy.chsh_correlation_le`). It comes from the commuting-operator
+model: a tensor-product strategy is an instance of that model
+(`Cslib.PCP.QuantumStrategy.toCommuting`) with the same correlations
+(`Cslib.PCP.QuantumStrategy.correlation_toCommuting`), and there the inequality holds for every
+state on any star-ordered algebra (`Cslib.Quantum.AlgState.re_chsh_le`). In the GNS pre-inner
+product space of the state the observables `A_x` and `B_y` are vectors of norm at most `1`, and
+`Re⟨u₀, v₀ + v₁⟩ + Re⟨u₁, v₀ - v₁⟩ ≤ ‖v₀ + v₁‖ + ‖v₀ - v₁‖ ≤ 2√2` by Cauchy–Schwarz and the
+parallelogram law (`chsh_re_inner_le`). Hence every quantum strategy wins
+CHSH with probability at most `1/2 + √2/4 = cos²(π/8)`
+(`Cslib.PCP.TwoProverGame.quantumWinProb_chsh_le`, `Cslib.PCP.TwoProverGame.quantumValue_chsh_le`)
+[Cleve, Høyer, Toner, Watrous, §3.1][CleveHoyerTonerWatrous2004].
+
+The bound is attained by the EPR strategy `Cslib.PCP.TwoProverGame.chshEPR`: the two players share
+the Bell state `(|00⟩ + |11⟩)/√2`, Alice measures `Z` or `X`, and Bob measures `(Z ± X)/√2`. Hence
+the entangled value of CHSH is exactly `cos²(π/8)` (`Cslib.PCP.TwoProverGame.quantumValue_chsh`),
+which strictly exceeds the classical value `3/4`
+(`Cslib.PCP.TwoProverGame.value_chsh_lt_quantumValue_chsh`).
+
+The measurements are arbitrary POVMs, not only projective ones, and the dimensions are arbitrary
+finite types. The model is the finite-dimensional tensor-product model with a pure shared state.
+
+Mathlib's `tsirelson_inequality` (`Mathlib.Algebra.Star.CHSH`) is the operator form of the bound,
+`A₀B₀ + A₀B₁ + A₁B₀ - A₁B₁ ≤ 2√2` in an ordered `*`-algebra, proved by a sum of squares. It needs a
+CHSH tuple (`IsCHSHTuple`): self-adjoint *involutions* `A_x² = B_y² = 1`, with each `A_x`
+commuting with each `B_y`. It is not reused here, because the observable `E_false - E_true` of a
+non-projective POVM is only a contraction (`A_x² ≤ 1`), not an involution. The vector argument
+covers every POVM directly.
+
+## Main definitions
+
+* `Cslib.PCP.QuantumStrategy.correlation`: the correlation `⟨ψ|A_x ⊗ B_y|ψ⟩` of a strategy with
+  binary answers.
+* `Cslib.PCP.TwoProverGame.chshEPR`: the optimal EPR strategy for CHSH.
+
+## Main results
+
+* `Cslib.PCP.TwoProverGame.quantumWinProb_chsh`: the CHSH winning probability in terms of the
+  correlations.
+* `Cslib.PCP.QuantumStrategy.chsh_correlation_le`: Tsirelson's inequality.
+* `Cslib.PCP.TwoProverGame.quantumValue_chsh_le`: the entangled value of CHSH is at most
+  `cos²(π/8)`.
+* `Cslib.PCP.TwoProverGame.quantumValue_chsh`: the entangled value of CHSH is `cos²(π/8)`.
+* `Cslib.PCP.TwoProverGame.value_chsh_lt_quantumValue_chsh`: entanglement strictly helps in CHSH.
+
+## References
+
+* [B. S. Cirel'son, *Quantum generalizations of Bell's inequality*][Cirelson1980]
+* [R. Cleve, P. Høyer, B. Toner, J. Watrous, *Consequences and limits of nonlocal
+  strategies*][CleveHoyerTonerWatrous2004]
+-/
+
+public section
+
+namespace Cslib.PCP
+
+open Matrix Quantum
+open scoped Kronecker Real ComplexOrder MatrixOrder
+
+namespace QuantumStrategy
+
+variable {X Y ι κ : Type*} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+
+/-- The **correlation** `⟨ψ|A_x ⊗ B_y|ψ⟩` of a strategy with binary answers on questions `(x, y)`,
+where `A_x` and `B_y` are the observables `E_false - E_true` of the two measurements. -/
+@[expose]
+noncomputable def correlation (S : QuantumStrategy X Y Bool Bool ι κ) (x : X) (y : Y) : ℝ :=
+  (star S.state.ofLp ⬝ᵥ (((S.alice x).observable ⊗ₖ (S.bob y).observable) *ᵥ S.state.ofLp)).re
+
+/-- The correlation is `Pr[a = b] - Pr[a ≠ b]`. -/
+theorem correlation_eq (S : QuantumStrategy X Y Bool Bool ι κ) (x : X) (y : Y) :
+    S.correlation x y = S.prob x y false false + S.prob x y true true - S.prob x y false true -
+      S.prob x y true false := by
+  simp only [correlation, prob_eq, POVM.observable, sub_kronecker, kronecker_sub, sub_mulVec,
+    dotProduct_sub, Complex.sub_re]
+  ring
+
+/-- The tensor-product strategy and its commuting-operator form have the same correlations. -/
+theorem correlation_toCommuting (S : QuantumStrategy X Y Bool Bool ι κ) (x : X) (y : Y) :
+    S.toCommuting.correlation x y = S.correlation x y := by
+  rw [CommutingStrategy.correlation_eq, correlation_eq]
+  simp only [prob_toCommuting, prob_eq]; ring
+
+/-- **Tsirelson's inequality** [Cirel'son][Cirelson1980]: the CHSH expression of the correlations
+of any quantum strategy with binary answers is at most `2√2`. It is the inequality for the
+commuting-operator form of the strategy (`Cslib.PCP.CommutingStrategy.chsh_correlation_le`). -/
+theorem chsh_correlation_le (S : QuantumStrategy X Y Bool Bool ι κ) (x₀ x₁ : X) (y₀ y₁ : Y) :
+    S.correlation x₀ y₀ + S.correlation x₀ y₁ + S.correlation x₁ y₀ - S.correlation x₁ y₁ ≤
+      2 * √2 := by
+  simpa only [correlation_toCommuting] using S.toCommuting.chsh_correlation_le x₀ x₁ y₀ y₁
+
+end QuantumStrategy
+
+namespace TwoProverGame
+
+/-- The winning probability of a quantum strategy for CHSH in terms of its correlations. -/
+theorem quantumWinProb_chsh {ι κ : Type*} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ]
+    (S : QuantumStrategy Bool Bool Bool Bool ι κ) :
+    chsh.quantumWinProb S = 1 / 2 + (S.correlation false false + S.correlation false true +
+      S.correlation true false - S.correlation true true) / 8 := by
+  simp only [← commutingWinProb_toCommuting, commutingWinProb_chsh,
+    QuantumStrategy.correlation_toCommuting]
+
+/-- **Tsirelson's bound**: every quantum strategy wins CHSH with probability at most `cos²(π/8)`. -/
+theorem quantumWinProb_chsh_le {ι κ : Type*} [Fintype ι] [DecidableEq ι] [Fintype κ]
+    [DecidableEq κ] (S : QuantumStrategy Bool Bool Bool Bool ι κ) :
+    chsh.quantumWinProb S ≤ Real.cos (π / 8) ^ 2 :=
+  commutingWinProb_toCommuting chsh S ▸ commutingWinProb_chsh_le S.toCommuting
+
+/-- The entangled value of CHSH is at most `cos²(π/8)`. -/
+theorem quantumValue_chsh_le : chsh.quantumValue ≤ Real.cos (π / 8) ^ 2 :=
+  chsh.quantumValue_le (sq_nonneg _) fun S => quantumWinProb_chsh_le S
+
+/-! ### The optimal EPR strategy -/
+
+/-- Alice's observables in the optimal CHSH strategy: `Z` on question `0` and `X` on
+question `1`. -/
+noncomputable def chshAliceObservable (x : Bool) : Matrix Bool Bool ℂ :=
+  bif x then pauliX else pauliZ
+
+/-- Bob's observables in the optimal CHSH strategy: `(Z + X)/√2` on question `0` and `(Z - X)/√2`
+on question `1`. -/
+noncomputable def chshBobObservable (y : Bool) : Matrix Bool Bool ℂ :=
+  ((√2 / 2 : ℝ) : ℂ) • bif y then pauliZ - pauliX else pauliZ + pauliX
+
+theorem chshAliceObservable_apply (x a b : Bool) :
+    chshAliceObservable x a b =
+      bif x then (if a = !b then 1 else 0) else (if a = b then (if a then -1 else 1) else 0) := by
+  cases x
+  · simp [chshAliceObservable]
+  · simp [chshAliceObservable]
+
+theorem chshAliceObservable_anticommute :
+    chshAliceObservable false * chshAliceObservable true =
+      -(chshAliceObservable true * chshAliceObservable false) := by
+  rw [chshAliceObservable, chshAliceObservable]
+  exact pauliZ_mul_pauliX
+
+theorem chshBobObservable_eq (y : Bool) :
+    chshBobObservable y =
+      ((√2 / 2 : ℝ) : ℂ) •
+        bif y then chshAliceObservable false - chshAliceObservable true
+        else chshAliceObservable false + chshAliceObservable true := by
+  rfl
+
+theorem isHermitian_chshAliceObservable (x : Bool) : (chshAliceObservable x).IsHermitian := by
+  cases x
+  exacts [pauliZ_isHermitian, pauliX_isHermitian]
+
+theorem chshAliceObservable_mul_self (x : Bool) :
+    chshAliceObservable x * chshAliceObservable x = 1 := by
+  cases x
+  exacts [pauliZ_mul_self, pauliX_mul_self]
+
+theorem isHermitian_chshBobObservable (y : Bool) : (chshBobObservable y).IsHermitian := by
+  have hc : IsSelfAdjoint ((√2 / 2 : ℝ) : ℂ) := Complex.conj_ofReal _
+  cases y
+  exacts [(pauliZ_isHermitian.add pauliX_isHermitian).smul hc,
+    (pauliZ_isHermitian.sub pauliX_isHermitian).smul hc]
+
+theorem chshBobObservable_mul_self (y : Bool) :
+    chshBobObservable y * chshBobObservable y = 1 :=
+  normalized_add_sub_mul_self_of_anticommute pauliZ_mul_self pauliX_mul_self
+    (by rw [pauliZ_mul_pauliX, neg_neg]) y
+
+/-- The **optimal CHSH strategy** [Cleve, Høyer, Toner, Watrous, §3.1][CleveHoyerTonerWatrous2004]:
+the EPR pair `(|00⟩ + |11⟩)/√2` (`Cslib.Quantum.bell`), with Alice measuring `Z` or `X` and Bob
+measuring `(Z ± X)/√2`. These are the measurements at angles `0, π/4` and `±π/8` of the source. -/
+@[expose] noncomputable def chshEPR : QuantumStrategy Bool Bool Bool Bool Bool Bool where
+  state := bell
+  norm_state := norm_bell
+  alice x := POVM.ofObservable (chshAliceObservable x) (isHermitian_chshAliceObservable x)
+    (chshAliceObservable_mul_self x)
+  bob y := POVM.ofObservable (chshBobObservable y) (isHermitian_chshBobObservable y)
+    (chshBobObservable_mul_self y)
+
+/-- The EPR strategy has correlation `√2/2` on every question pair except `(1, 1)`, where it is
+`-√2/2`. -/
+theorem correlation_chshEPR (x y : Bool) :
+    chshEPR.correlation x y = bif x && y then -(√2 / 2) else √2 / 2 := by
+  rw [QuantumStrategy.correlation]
+  dsimp only [chshEPR]
+  rw [POVM.observable_ofObservable _ (isHermitian_chshAliceObservable x)
+      (chshAliceObservable_mul_self x),
+    POVM.observable_ofObservable _ (isHermitian_chshBobObservable y)
+      (chshBobObservable_mul_self y),
+    bell_eq_maxEntangled, star_maxEntangled_dotProduct_kronecker_mulVec]
+  cases x <;> cases y <;> simp [chshAliceObservable, chshBobObservable]
+
+/-- The EPR strategy wins CHSH with probability `cos²(π/8)`. -/
+theorem quantumWinProb_chsh_chshEPR : chsh.quantumWinProb chshEPR = Real.cos (π / 8) ^ 2 := by
+  rw [quantumWinProb_chsh, Real.cos_sq_pi_div_eight]
+  simp only [correlation_chshEPR, Bool.and_true, Bool.and_false, Bool.cond_true, Bool.cond_false]
+  ring
+
+/-- **The entangled value of CHSH** is `cos²(π/8)`
+[Cleve, Høyer, Toner, Watrous, §3.1][CleveHoyerTonerWatrous2004]. -/
+theorem quantumValue_chsh : chsh.quantumValue = Real.cos (π / 8) ^ 2 :=
+  le_antisymm quantumValue_chsh_le
+    (quantumWinProb_chsh_chshEPR ▸ chsh.quantumWinProb_le_quantumValue chshEPR)
+
+/-- Entanglement strictly helps in CHSH: the classical value `3/4` is less than the entangled value
+`cos²(π/8)`. -/
+theorem value_chsh_lt_quantumValue_chsh : chsh.value < chsh.quantumValue := by
+  rw [value_chsh, quantumValue_chsh, Real.cos_sq_pi_div_eight]
+  nlinarith [Real.sq_sqrt (zero_le_two : (0 : ℝ) ≤ 2), Real.sqrt_nonneg 2]
+
+end TwoProverGame
+
+end Cslib.PCP

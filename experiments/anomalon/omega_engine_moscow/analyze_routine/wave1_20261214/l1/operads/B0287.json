@@ -1,0 +1,1232 @@
+{
+  "batch_id": "B0287",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0287-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A meta-skill binding requires text ids, unique operation ids, sha256 path2 evidence refs, and authority effect none.",
+      "scope": "meta-skill binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/meta_skill_binding_v1.py",
+          "sha256": "7cb91a33f04648020bc002c80724707824757bbc8afa73eb5f4963ac65a3fe43",
+          "lines": [
+            28,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "MetaSkillSpecV1 is a higher-arity quotient specification. It validates the id and name type and requires authority effect none.",
+      "scope": "meta-skill specification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/meta_skill_spec_v1.py",
+          "sha256": "721de666b8bee298fb82007f1eaa8a1272e22c04d829fe631087ba870b322b91",
+          "lines": [
+            28,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "This constructor does not check arity, colours, or the quotient signature."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-03",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Legacy domain models for workflows, agents, skills, and anti-skills are immutable and enforce AuthorityEffect none.",
+      "scope": "legacy model barrel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models.py",
+          "sha256": "400889bb09d65ad5f2b4f1dbb53c918d57daad5e4c027a75bcea179c27274a09",
+          "lines": [
+            3,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "AgentDefV1 aliases AgentSpecV1, SkillDefV1 aliases SkillSpecV1, WorkflowDefV1 aliases WorkflowSpecV1, and WorkflowNodeDefV1 aliases WorkflowNodeV1.",
+      "scope": "legacy definition aliases",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_agent_def_v1_binding.py",
+          "sha256": "489a47f7dfe8deabad9571743389d04b5416aa4fff8eb4d70b23035287d8ac29",
+          "lines": [
+            27,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_skill_def_v1_binding.py",
+          "sha256": "9543878555ca95a58926e77348789a4503240530708c8c4503d8f2e5434f0488",
+          "lines": [
+            27,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_workflow_def_v1_binding.py",
+          "sha256": "066863726a8c619557983df1d5a50bf9e52b127070f658a70058abf2a8774b19",
+          "lines": [
+            27,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_workflow_node_def_v1_binding.py",
+          "sha256": "7a304b10e9dd581dfd4c2300af9121ac38bb10f67c741383943aa2b231186dae",
+          "lines": [
+            27,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Names match lowercase digits underscore or hyphen. Digests match sha256 and 64 lowercase hex. Admitted residual is unknown. Declaration statuses are STRICT_EXPLICIT and COMPATIBILITY_DEFAULTED.",
+      "scope": "legacy model vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_support.py",
+          "sha256": "0d0cfc5ed0ed226470642005dcc9eb04ff2d0017965e53c9f99964616c8b972e",
+          "lines": [
+            13,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Admitted colours are State, Proof, Paper, Code, Contract, Receipt, Ledger, Diagram, Audit, and Post.",
+      "scope": "legacy admitted colours",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_support.py",
+          "sha256": "0d0cfc5ed0ed226470642005dcc9eb04ff2d0017965e53c9f99964616c8b972e",
+          "lines": [
+            15,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An estate path must be a nonempty string. After slash normalization and stripping .agents/, absolute paths, drive prefixes, and parent parts escape and are refused.",
+      "scope": "estate path normalization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_support.py",
+          "sha256": "0d0cfc5ed0ed226470642005dcc9eb04ff2d0017965e53c9f99964616c8b972e",
+          "lines": [
+            24,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A legacy name must match the name pattern. A digest must match the digest pattern. Authority must be the string None or AuthorityEffect.NONE.",
+      "scope": "legacy validators",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_support.py",
+          "sha256": "0d0cfc5ed0ed226470642005dcc9eb04ff2d0017965e53c9f99964616c8b972e",
+          "lines": [
+            44,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A node assignment requires workflow, node, and operation text, at least one agent, colour text, and authority effect none. Its key joins workflow and node with a colon.",
+      "scope": "node assignment",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/node_assignment_v1.py",
+          "sha256": "d4880467453e1f2d8ea3bc5d64d666b05d0fd0bb7b2483ce48215986b6783fd6",
+          "lines": [
+            28,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A residual claim reference validates claim and subject names, requires a sha256 observation digest, and requires authority effect none.",
+      "scope": "residual claim reference",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/residual_claim_ref_v1.py",
+          "sha256": "25f1cf21e11c87c77b7c0c32b470c3121d35cb772859856ca8bb4575d5518452",
+          "lines": [
+            28,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A skill-family binding requires a text family id, unique skill and anti-skill ids, and authority effect none.",
+      "scope": "skill family binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/skill_family_binding_v1.py",
+          "sha256": "77ca2917a6b03816ab66a827d74dec85d26e3301ce969e8525a8ec00edb112af",
+          "lines": [
+            28,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SkillFamilyV1 validates the family name and requires str description and prefix and authority effect none.",
+      "scope": "skill family",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/skill_family_v1.py",
+          "sha256": "a906d05d154cf5de080ba481fe2be992607a2a1754aed5d0ef8b6235ad79bcb9",
+          "lines": [
+            28,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A lifecycle status must be one of the six catalog states and the source role one of the three source roles. Receipt refs are sha256 digests. Authority is none.",
+      "scope": "skill lifecycle binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/skill_lifecycle_binding_v1.py",
+          "sha256": "848ca54704502dc03fd54d70614ba24a72b17c4a58078bdbce3c3b2e504a3839",
+          "lines": [
+            28,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A skill operation requires a valid name, non-negative arity equal to the source-colour count, admitted colours, a closed declaration status, and authority none.",
+      "scope": "skill operation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/skill_operation_v1.py",
+          "sha256": "1d43f39f6b3473e3e0951f2243e06fd782c2695fd2fbc593b076029a6703275e",
+          "lines": [
+            28,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Strict explicit operations must use residual unknown. Any other residual is refused.",
+      "scope": "strict residual",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/skill_operation_v1.py",
+          "sha256": "1d43f39f6b3473e3e0951f2243e06fd782c2695fd2fbc593b076029a6703275e",
+          "lines": [
+            62,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SkillSpecV1 validates the skill name, requires str name and description, a SkillOperationV1, and authority effect none.",
+      "scope": "skill specification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/skill_spec_v1.py",
+          "sha256": "93aff83997617007e71237567098eb38e7232fd79098014f8f780c27c4049f8a",
+          "lines": [
+            30,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A source span has a text path, a positive byte interval, and sha256 file and content digests. verify refuses a file or slice digest mismatch.",
+      "scope": "source span",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/source_span_v1.py",
+          "sha256": "e651a9f5654b96bc9ef94b9b72d733aae37f90fb360961f5a4b8e12d4fe62439",
+          "lines": [
+            28,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The legacy use-case package lazily exports estate parsing, the retired term compiler, workflow validation, and its report.",
+      "scope": "legacy use-case package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/__init__.py",
+          "sha256": "0b18f6575ba9fa73a1e83e0aaec6d3ee5f5fc0ec00f315409cb55a801c0445f2",
+          "lines": [
+            1,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Shadow compilation requires a LegacyEstateSnapshotV1 with at least one skill, agent, or workflow. The resulting snapshot has empty anti-skills and authority none.",
+      "scope": "shadow catalog compile",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/compile_catalog_v2.py",
+          "sha256": "28be6ca2b3cf6d260e8df049b5de9e7394840331a371e2dc93a2212cc1eb239a",
+          "lines": [
+            38,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Selected skill ids must be a tuple or list without duplicates. Each selected source must parse as a strict operation equal to the compatibility catalog operation.",
+      "scope": "V2 selected-skill preflight",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/compile_catalog_v2.py",
+          "sha256": "28be6ca2b3cf6d260e8df049b5de9e7394840331a371e2dc93a2212cc1eb239a",
+          "lines": [
+            147,
+            196
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/compile_catalog_v2.py",
+          "sha256": "28be6ca2b3cf6d260e8df049b5de9e7394840331a371e2dc93a2212cc1eb239a",
+          "lines": [
+            212,
+            250
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Selected skills are bound as LEGACY_CURRENT. Verification recompiles and requires the supplied bytes to equal canonical catalog bytes. Duplicate JSON keys are refused.",
+      "scope": "V2 catalog compile and verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/compile_catalog_v2.py",
+          "sha256": "28be6ca2b3cf6d260e8df049b5de9e7394840331a371e2dc93a2212cc1eb239a",
+          "lines": [
+            253,
+            309
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/compile_catalog_v2.py",
+          "sha256": "28be6ca2b3cf6d260e8df049b5de9e7394840331a371e2dc93a2212cc1eb239a",
+          "lines": [
+            312,
+            355
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-22",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "CompileOperadTermsUseCase is retired. compile_skill and compile_all discard their input and return RUNTIME_RETIRED. AuthorityEffect is None.",
+      "scope": "retired operad term compiler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/compile_operad_terms.py",
+          "sha256": "317fb27c615107c59d92e64246d2b4ca8a25b89903223b6c732bebbcbebaed77",
+          "lines": [
+            1,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "ParseEstateUseCase reads skills, agents, and workflows under the estate root and builds a snapshot with authority effect none. The default snapshot id is snapshot_epoch1_shadow.",
+      "scope": "estate parse use case",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/parse_estate.py",
+          "sha256": "7495f9d1d138d822d3f00bb29482e2028c8487710a2a193e64d48fae72d1089e",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/parse_estate.py",
+          "sha256": "7495f9d1d138d822d3f00bb29482e2028c8487710a2a193e64d48fae72d1089e",
+          "lines": [
+            16,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-24",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The workflow validation barrel says it validates workflow definitions against operad signatures and agent licences.",
+      "scope": "workflow validation barrel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/validate_workflows.py",
+          "sha256": "235f99735998bc3a85b5f5e68e37084d7bb19f090d38be56d45c3d1d0309d500",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "When a catalog or slices path or agents are supplied, an agent whose declared licence differs from the projection raises projection drift.",
+      "scope": "workflow licence projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/validate_workflows_use_case.py",
+          "sha256": "c9e170202f5ef6bcf265f523505ea2652cc9c4028556474ab0f6f42ed064f7a2",
+          "lines": [
+            12,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/validate_workflows_use_case.py",
+          "sha256": "c9e170202f5ef6bcf265f523505ea2652cc9c4028556474ab0f6f42ed064f7a2",
+          "lines": [
+            79,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A signature operation missing from a nonempty signature is MISSING_OPERAD_OPERATION. A supplied assignment must match the operation and the registered colour set.",
+      "scope": "workflow operation checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/validate_workflows_use_case.py",
+          "sha256": "c9e170202f5ef6bcf265f523505ea2652cc9c4028556474ab0f6f42ed064f7a2",
+          "lines": [
+            103,
+            169
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A node with no covering licensed agent is UNLICENSED_WORKFLOW_NODE. The report authority effect is none.",
+      "scope": "workflow licence coverage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/validate_workflows_use_case.py",
+          "sha256": "c9e170202f5ef6bcf265f523505ea2652cc9c4028556474ab0f6f42ed064f7a2",
+          "lines": [
+            170,
+            210
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-28",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "compile_woland_projection is retired. It deletes its arguments, reads no estate bytes, and returns RUNTIME_RETIRED. AuthorityEffect is None.",
+      "scope": "retired Woland projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/woland_projection.py",
+          "sha256": "1090b935023f7cc883c27dddfbf3e1eec6e98ba760804ee75a2a85209fa7d39e",
+          "lines": [
+            1,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "WorkflowFinding carries workflow id, finding kind, operation, and message.",
+      "scope": "workflow finding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/workflow_finding.py",
+          "sha256": "83df1518a32aeb65908305cdbbd38279beb900ad88a2c18e3b6692fe866b5c70",
+          "lines": [
+            12,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A workflow edge validates both node names and requires a nonempty colour string.",
+      "scope": "workflow edge",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/workflow_edge_v1.py",
+          "sha256": "818d7112b7acb9bcd0a4d70445e9b2a2742c8ec347ae9993e264115e2c8aa31a",
+          "lines": [
+            28,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "The colour is not checked against the admitted colour set."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A workflow node validates its id and operation name, requires a non-negative int slot, and requires authority effect none.",
+      "scope": "workflow node",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/workflow_node_v1.py",
+          "sha256": "3538a0a0e43aea72f71d4cc40278a4c1f1943ca78aceb2463ff361f4daee92a3",
+          "lines": [
+            28,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "WorkflowSpecV1 validates its id, requires str name and target colour, coerces nodes and edges to tuples, and requires authority effect none. pipeline is the nodes.",
+      "scope": "workflow specification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/workflow_spec_v1.py",
+          "sha256": "c3362abbb0cab21fbe9ee1a2c13fb411f94031c506186e09389ddd82f3624dbc",
+          "lines": [
+            30,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LosslessParseError is a RuntimeError whose message joins code and message with a colon, and it stores the code.",
+      "scope": "lossless parse error",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_parse_error.py",
+          "sha256": "37697b087a3713392b1ad100da8500d5ae7dbf784d5e1e11cbb9c5f199db6d45",
+          "lines": [
+            9,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A lossless skill document stores four raw byte spans. render concatenates them. newline is CRLF when the opening fence contains CRLF, otherwise LF.",
+      "scope": "lossless skill document",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_skill_document.py",
+          "sha256": "72a9a2182caea0af9e0893abe7a90696a1d5d5aac8406007759b829df0e1966d",
+          "lines": [
+            10,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-35",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "frontmatter_mapping is the lossy YAML view and raises MALFORMED_YAML on invalid YAML. frontmatter_keys keeps source order, including duplicates, and skips comments and indented lines.",
+      "scope": "lossless frontmatter views",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_skill_document.py",
+          "sha256": "72a9a2182caea0af9e0893abe7a90696a1d5d5aac8406007759b829df0e1966d",
+          "lines": [
+            36,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-36",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "EPIC-OE-OEWAS-002 names the four-span split SkillBytePartition. The module says there is no LosslessSkillParser class and no YAML AST. AuthorityEffect is None.",
+      "scope": "lossless skill parser policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_skill_parser.py",
+          "sha256": "b609bda4f204827ca1660e0927585e10b716f9296639cc0c5ac1b625d7dcb563",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-37",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "parse_bytes requires raw bytes and an opening and closing --- fence. It does not decode or rewrite. A missing file is MISSING, and path reads are binary.",
+      "scope": "lossless byte partition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_skill_parser_support.py",
+          "sha256": "4cce913e05ee02e367add780f70f58e99819e9914e489917da9be20e62bc8d69",
+          "lines": [
+            8,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_skill_parser_support.py",
+          "sha256": "4cce913e05ee02e367add780f70f58e99819e9914e489917da9be20e62bc8d69",
+          "lines": [
+            11,
+            55
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-38",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "round_trips is true when parse_path followed by render equals the file bytes.",
+      "scope": "lossless round trip",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_skill_parser_support.py",
+          "sha256": "4cce913e05ee02e367add780f70f58e99819e9914e489917da9be20e62bc8d69",
+          "lines": [
+            58,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-39",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "MissingFrontmatterError is a ValueError for a skill document that carries no frontmatter block.",
+      "scope": "missing frontmatter error",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/missing_frontmatter_error.py",
+          "sha256": "909b9ae4602367a0593e86caa577f336c03fdd4a2956392d9928c406c80f5fca",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-40",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "NativeWorkflowRuntime validates workflow_graph through the host. Rust hosts cache a deepcopy keyed by binary signature and canonical JSON. The default host is RustSymbolGameHost.",
+      "scope": "native workflow runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/native_workflow_runtime.py",
+          "sha256": "ed1cb9e8f33272e1b1b36292c9493b4f8f42dd3855a99ee00fb83212011058d5",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/native_workflow_runtime.py",
+          "sha256": "ed1cb9e8f33272e1b1b36292c9493b4f8f42dd3855a99ee00fb83212011058d5",
+          "lines": [
+            13,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-41",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The operad infrastructure package lazily exports HigherOperadAdapter, NativeDerivationMapAdapter, and NativeWorkflowHostAdapter.",
+      "scope": "operad adapter package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/operad/__init__.py",
+          "sha256": "31c86dc84d0e4b522cc0935c672149beb91e37a3cc6c60f6f43543f795b5ec50",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/operad/__init__.py",
+          "sha256": "31c86dc84d0e4b522cc0935c672149beb91e37a3cc6c60f6f43543f795b5ec50",
+          "lines": [
+            13,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0287-42",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Composition verification refuses a non-integer or bool slot. A native success must have is_valid true and authority_effect None. authorize_term always returns LICENSE_WITNESS_REQUIRED.",
+      "scope": "higher operad adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/operad/higher_operad_adapter.py",
+          "sha256": "418272a483a04b20c9001e0dbf8ab181d648f761c4f628d839faa24e09a207da",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/operad/higher_operad_adapter.py",
+          "sha256": "418272a483a04b20c9001e0dbf8ab181d648f761c4f628d839faa24e09a207da",
+          "lines": [
+            16,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models.py",
+      "lines": [
+        7,
+        47
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports after the model-policy sentence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/validate_workflows.py",
+      "lines": [
+        4,
+        13
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports after the validation sentence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/use_cases/validate_workflows_support.py",
+      "lines": [
+        1,
+        9
+      ],
+      "kind": "boilerplate",
+      "note": "Import-only support module with no local definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/lossless_skill_parser.py",
+      "lines": [
+        4,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports after the lossless-parser text."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/missing_frontmatter_error.py",
+      "lines": [
+        1,
+        33
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before MissingFrontmatterError."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_agent_def_v1_binding.py",
+      "lines": [
+        1,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before the AgentDefV1 alias."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_skill_def_v1_binding.py",
+      "lines": [
+        1,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before the SkillDefV1 alias."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_workflow_def_v1_binding.py",
+      "lines": [
+        1,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before the WorkflowDefV1 alias."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/models_workflow_node_def_v1_binding.py",
+      "lines": [
+        1,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before the WorkflowNodeDefV1 alias."
+    }
+  ]
+}

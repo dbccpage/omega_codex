@@ -1,0 +1,325 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Classes.ArthurMerlin.Games.Repetition
+
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# The round collapse `AM[k] = AM`
+
+The collapse of Babai and Moran [Babai][Babai1985], [Babai and Moran][BabaiMoran1988],
+[Arora and Barak, Section 8.2][AroraBarak09]. Every public-coin Arthur–Merlin game with a fixed
+pattern of moves is in `AM`, and a pattern that has an Arthur move somewhere before a Merlin move
+gives exactly `AM`.
+
+The core step is the swap `Cslib.Complexity.AMGameClass_swap`: a Merlin message followed by Arthur's
+coins can be replaced by the coins followed by the message. Write the game as
+`σ, M (q bits), A (p bits), τ`.
+
+1. Amplify the game by a majority of `48` parallel copies
+   (`Cslib.Complexity.AMGame.amplifiedVerifier`). Its value is then at least `15 / 16` on members
+   and at most `1 / 32` on non-members, and Merlin's message has `Q = 48 q` bits.
+2. Arthur sends the coins of the `A` move for `2 k` independent copies of the rest of the game,
+   with `k = 6 (Q + 4)`. Merlin then sends one message of `Q` bits, common to all copies, and the
+   copies of `τ` run in parallel. The verifier takes the majority vote.
+3. On a member, Merlin sends the best message of the amplified game, and the majority vote keeps
+   its value up to `(8 / 9) ^ k`. On a non-member, each fixed message fails the majority except
+   with probability `(8 / 9) ^ k / 2`. A union bound over the `2 ^ Q` messages gives
+   `2 ^ Q (8 / 9) ^ k / 2 ≤ 1 / 32`.
+
+With merging of consecutive moves of the same player (`Cslib.Complexity.AMGameClass_merge`) and
+padding (`Cslib.Complexity.AMGameClass_insert`), any pattern after a leading `A M` reduces to `A M`
+one move at a time. A leading `A M` can always be inserted.
+
+## Main results
+
+* `Cslib.Complexity.AMGameClass_swap`: **the swap** `σ M A τ ⊆ σ A M τ`.
+* `Cslib.Complexity.AMGameClass_subset_AM`: every fixed pattern gives a subclass of `AM`.
+* `Cslib.Complexity.AMGameClass_eq_AM`: a pattern with `A M` as a sublist gives exactly `AM`.
+* `Cslib.Complexity.AMk_eq_AM`: **`AM[k] = AM`** for every constant `k ≥ 2`.
+* `Cslib.Complexity.MAk_eq_AM`: `MA[k] = AM` for every constant `k ≥ 3`.
+* `Cslib.Complexity.AMGameClass_merlin_arthur_merlin`: `MAM = AM` [Babai][Babai1985].
+
+The speedup `AM[2 t(n)] = AM[t(n)]` for polynomially many rounds of [Babai and
+Moran][BabaiMoran1988] needs patterns that depend on the input length and is not proved here. Nor
+is the simulation of private coins by public coins.
+
+## References
+
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*][AroraBarak09]
+* [L. Babai, *Trading group theory for randomness*][Babai1985]
+* [L. Babai, S. Moran, *Arthur–Merlin games: a randomized proof system, and a hierarchy of
+  complexity classes*][BabaiMoran1988]
+-/
+
+public section
+
+namespace Cslib.Complexity
+
+open Finset Turing.MultiTapeTM AMGame GameShape
+
+variable {α : Type}
+
+namespace AMGame
+
+private theorem sup'_le_sum {ι : Type} [Fintype ι] [Nonempty ι] (φ : ι → ℚ) (h : ∀ i, 0 ≤ φ i) :
+    univ.sup' univ_nonempty φ ≤ ∑ i, φ i :=
+  sup'_le _ _ fun i _ => single_le_sum (fun j _ => h j) (mem_univ i)
+
+/-- The verifier of the swapped game. The transcript is `s` (`L` bits), then Arthur's coins `R`
+for `2 k` copies of the rest of the game (`P` bits), then Merlin's message `y` (`q` bits), then
+the `2 k` copies of the rest of the game. It accepts when more than `k` copies accept on
+`s ++ y ++ (copy i)`. -/
+private def swapVerifier (L P q : ℕ) (g' : GameShape) (k : ℕ) (V : List Bool → Bool)
+    (w : List Bool) : Bool :=
+  majority g' k (fun u => V (w.take L ++ ((w.drop (L + P)).take q ++ u)))
+    ((w.drop L).take P ++ w.drop (L + P + q))
+
+private theorem swapVerifier_apply {L P q : ℕ} (g' : GameShape) (k : ℕ)
+    (V : List Bool → Bool)
+    {s : List Bool} (hs : s.length = L) (R : Fin P → Bool) (y : Fin q → Bool) (t : List Bool) :
+    swapVerifier L P q g' k V (s ++ (List.ofFn R ++ (List.ofFn y ++ t))) =
+      majority g' k (fun u => V (s ++ (List.ofFn y ++ u))) (List.ofFn R ++ t) := by
+  have e2 : ((s ++ (List.ofFn R ++ (List.ofFn y ++ t))).drop (L + P)).take q = List.ofFn y := by
+    rw [← List.append_assoc, List.drop_left' (by simp [hs]), List.take_left' List.length_ofFn]
+  have e4 : (s ++ (List.ofFn R ++ (List.ofFn y ++ t))).drop (L + P + q) = t := by
+    rw [← List.append_assoc, ← List.append_assoc, List.drop_left' (by simp [hs]; omega)]
+  rw [swapVerifier, List.take_left' hs, e2, List.drop_left' hs, List.take_left' List.length_ofFn,
+    e4]
+
+/-- The pointwise upper bound behind the swap: the union bound over Merlin's message. -/
+private theorem swap_pointwise_le (τ : GameShape) (q p k : ℕ)
+    (W : (Fin q → Bool) → List Bool → Bool) :
+    (∑ R : Fin (2 * k * p) → Bool, univ.sup' univ_nonempty fun y : Fin q → Bool =>
+        evalRat true (repeatShape (2 * k) τ) fun t =>
+          ((majority ((.verifier, p) :: τ) k (W y) (List.ofFn R ++ t)).toNat : ℚ)) /
+        2 ^ (2 * k * p) ≤
+      3 * univ.sup' univ_nonempty (fun y : Fin q → Bool =>
+          evalRat true ((.verifier, p) :: τ) fun u => ((W y u).toNat : ℚ)) +
+        2 ^ q * ((8 / 9) ^ k / 2) := by
+  set H : (Fin (2 * k * p) → Bool) → (Fin q → Bool) → ℚ := fun R y =>
+    evalRat true (repeatShape (2 * k) τ) fun t =>
+      ((majority ((.verifier, p) :: τ) k (W y) (List.ofFn R ++ t)).toNat : ℚ) with hH
+  have hH0 (R y) : 0 ≤ H R y := evalRat_nonneg _ _ fun t => by positivity
+  have hH1 (R y) : H R y ≤ 1 := evalRat_le_one _ _ fun t => by
+    cases majority ((.verifier, p) :: τ) k (W y) (List.ofFn R ++ t) <;> norm_num
+  have hP : (0 : ℚ) < 2 ^ (2 * k * p) := by positivity
+  set m := univ.sup' univ_nonempty (fun y : Fin q → Bool =>
+    evalRat true ((.verifier, p) :: τ) fun u => ((W y u).toNat : ℚ)) with hm
+  have hm0 : 0 ≤ m := (evalRat_nonneg _ _ fun t => by positivity).trans
+    (le_sup' (fun y : Fin q → Bool => evalRat true ((.verifier, p) :: τ) fun u =>
+      ((W y u).toNat : ℚ)) (mem_univ fun _ => false))
+  have hε : (0 : ℚ) ≤ 2 ^ q * ((8 / 9) ^ k / 2) := by positivity
+  by_cases hc : 1 ≤ 3 * m
+  · have : (∑ R, univ.sup' univ_nonempty (H R)) / 2 ^ (2 * k * p) ≤ 1 := by
+      rw [div_le_one hP]
+      calc _ ≤ ∑ _R : Fin (2 * k * p) → Bool, (1 : ℚ) :=
+            sum_le_sum fun R _ => sup'_le _ _ fun y _ => hH1 R y
+        _ = _ := by simp
+    exact this.trans (by linarith)
+  · push Not at hc
+    have hF (y : Fin q → Bool) : (∑ R, H R y) / 2 ^ (2 * k * p) ≤ (8 / 9) ^ k / 2 :=
+      value_majority_le ((.verifier, p) :: τ) k (W y) (by
+        linarith [le_sup' (fun y : Fin q → Bool =>
+          evalRat true ((.verifier, p) :: τ) fun u => ((W y u).toNat : ℚ)) (mem_univ y)])
+    calc (∑ R, univ.sup' univ_nonempty (H R)) / 2 ^ (2 * k * p)
+        ≤ (∑ R, ∑ y, H R y) / 2 ^ (2 * k * p) := by
+          gcongr with R
+          exact sup'_le_sum _ (hH0 R)
+      _ = ∑ y, (∑ R, H R y) / 2 ^ (2 * k * p) := by
+          rw [sum_comm]; simp only [div_eq_mul_inv, sum_mul]
+      _ ≤ ∑ _y : Fin q → Bool, (8 / 9 : ℚ) ^ k / 2 := sum_le_sum fun y _ => hF y
+      _ = 2 ^ q * ((8 / 9) ^ k / 2) := by simp
+      _ ≤ _ := by linarith
+
+/-- The pointwise lower bound behind the swap: Merlin keeps his best message. -/
+private theorem swap_pointwise_ge (τ : GameShape) (q p k : ℕ)
+    (W : (Fin q → Bool) → List Bool → Bool) :
+    3 * univ.sup' univ_nonempty (fun y : Fin q → Bool =>
+          evalRat true ((.verifier, p) :: τ) fun u => ((W y u).toNat : ℚ)) + (-2 - (8 / 9) ^ k) ≤
+      (∑ R : Fin (2 * k * p) → Bool, univ.sup' univ_nonempty fun y : Fin q → Bool =>
+        evalRat true (repeatShape (2 * k) τ) fun t =>
+          ((majority ((.verifier, p) :: τ) k (W y) (List.ofFn R ++ t)).toNat : ℚ)) /
+        2 ^ (2 * k * p) := by
+  set H : (Fin (2 * k * p) → Bool) → (Fin q → Bool) → ℚ := fun R y =>
+    evalRat true (repeatShape (2 * k) τ) fun t =>
+      ((majority ((.verifier, p) :: τ) k (W y) (List.ofFn R ++ t)).toNat : ℚ) with hH
+  have hH0 (R y) : 0 ≤ H R y := evalRat_nonneg _ _ fun t => by positivity
+  have hP : (0 : ℚ) < 2 ^ (2 * k * p) := by positivity
+  have hrhs : 0 ≤ (∑ R, univ.sup' univ_nonempty (H R)) / 2 ^ (2 * k * p) :=
+    div_nonneg (sum_nonneg fun R _ => (hH0 R fun _ => false).trans
+      (le_sup' (H R) (mem_univ _))) hP.le
+  obtain ⟨y₀, _, hy₀⟩ := exists_mem_eq_sup' univ_nonempty (fun y : Fin q → Bool =>
+    evalRat true ((.verifier, p) :: τ) fun u => ((W y u).toNat : ℚ))
+  rw [hy₀]
+  have hv1 : evalRat true ((.verifier, p) :: τ) (fun u => ((W y₀ u).toNat : ℚ)) ≤ 1 :=
+    evalRat_le_one _ _ fun t => by cases W y₀ t <;> norm_num
+  have hpow : (0 : ℚ) ≤ (8 / 9) ^ k := by positivity
+  by_cases hc : 2 ≤ 3 * evalRat true ((.verifier, p) :: τ) (fun u => ((W y₀ u).toNat : ℚ))
+  · have hF : _ ≤ (∑ R, H R y₀) / 2 ^ (2 * k * p) :=
+      value_majority_ge ((.verifier, p) :: τ) k (W y₀) hc
+    linarith [div_le_div_of_nonneg_right
+      (sum_le_sum (s := univ) fun R _ => le_sup' (s := univ) (f := H R) (mem_univ y₀)) hP.le]
+  · linarith [not_le.mp hc]
+
+/-- **The swap, upper bound.** -/
+private theorem value_swap_le (σ τ : GameShape) (q p k : ℕ) (V : List Bool → Bool) :
+    evalRat true (σ ++ (.verifier, 2 * k * p) :: (.prover, q) :: repeatShape (2 * k) τ)
+        (fun w =>
+          ((swapVerifier (transcriptLength σ) (2 * k * p) q ((.verifier, p) :: τ) k V w).toNat : ℚ))
+      ≤ 3 * evalRat true (σ ++ (.prover, q) :: (.verifier, p) :: τ) (fun w => ((V w).toNat : ℚ)) +
+        2 ^ q * ((8 / 9) ^ k / 2) := by
+  rw [evalRat_append, evalRat_append, ← evalRat_affine _ _ _ (by norm_num : (0 : ℚ) ≤ 3)]
+  refine evalRat_mono_of_length _ _ fun s hs => ?_
+  rw [evalRat_verifier, evalRat_prover_true]
+  simp only [evalRat_prover_true, swapVerifier_apply _ _ _ hs]
+  exact swap_pointwise_le τ q p k (fun y u => V (s ++ (List.ofFn y ++ u)))
+
+/-- **The swap, lower bound.** -/
+private theorem value_swap_ge (σ τ : GameShape) (q p k : ℕ) (V : List Bool → Bool) :
+    3 * evalRat true (σ ++ (.prover, q) :: (.verifier, p) :: τ) (fun w => ((V w).toNat : ℚ)) +
+        (-2 - (8 / 9) ^ k) ≤
+      evalRat true (σ ++ (.verifier, 2 * k * p) :: (.prover, q) :: repeatShape (2 * k) τ)
+        (fun w =>
+          ((swapVerifier (transcriptLength σ) (2 * k * p) q ((.verifier, p) :: τ) k V w).toNat :
+            ℚ)) := by
+  rw [evalRat_append, evalRat_append, ← evalRat_affine _ _ _ (by norm_num : (0 : ℚ) ≤ 3)]
+  refine evalRat_mono_of_length _ _ fun s hs => ?_
+  rw [evalRat_verifier, evalRat_prover_true]
+  simp only [evalRat_prover_true, swapVerifier_apply _ _ _ hs]
+  exact swap_pointwise_ge τ q p k (fun y u => V (s ++ (List.ofFn y ++ u)))
+
+private theorem two_pow_mul_eight_ninths_le (q : ℕ) :
+    (2 : ℚ) ^ q * ((8 / 9) ^ (6 * (q + 4)) / 2) ≤ 1 / 32 := by
+  have := eight_ninths_pow_le (q + 4)
+  calc (2 : ℚ) ^ q * ((8 / 9) ^ (6 * (q + 4)) / 2) ≤ 2 ^ q * ((1 / 2) ^ (q + 4) / 2) := by gcongr
+    _ = 1 / 32 := by
+      rw [pow_add, ← mul_div_assoc, ← mul_assoc, ← mul_pow]
+      norm_num
+
+/-- The numerical heart of the swap: amplify with `48` copies, then swap with `2 k` copies. -/
+private theorem swap_game_bounds (σ τ : GameShape) (q p k : ℕ)
+    (hk : k = 6 * (2 * 24 * q + 4))
+    (V : List Bool → Bool) (P : Prop)
+    (h₁ : P → 2 ≤ 3 * evalRat true (σ ++ (.prover, q) :: (.verifier, p) :: τ)
+      (fun t => ((V t).toNat : ℚ)))
+    (h₂ : ¬ P → 3 * evalRat true (σ ++ (.prover, q) :: (.verifier, p) :: τ)
+      (fun t => ((V t).toNat : ℚ)) ≤ 1) :
+    (P → 2 ≤ 3 * evalRat true (repeatShape (2 * 24) σ ++ (.verifier, 2 * k * (2 * 24 * p)) ::
+        (.prover, 2 * 24 * q) :: repeatShape (2 * k) (repeatShape (2 * 24) τ))
+      (fun w => ((swapVerifier (transcriptLength (repeatShape (2 * 24) σ)) (2 * k * (2 * 24 * p))
+        (2 * 24 * q) ((.verifier, 2 * 24 * p) :: repeatShape (2 * 24) τ) k
+        (majority (σ ++ (.prover, q) :: (.verifier, p) :: τ) 24 V) w).toNat : ℚ))) ∧
+    (¬ P → 3 * evalRat true (repeatShape (2 * 24) σ ++ (.verifier, 2 * k * (2 * 24 * p)) ::
+        (.prover, 2 * 24 * q) :: repeatShape (2 * k) (repeatShape (2 * 24) τ))
+      (fun w => ((swapVerifier (transcriptLength (repeatShape (2 * 24) σ)) (2 * k * (2 * 24 * p))
+        (2 * 24 * q) ((.verifier, 2 * 24 * p) :: repeatShape (2 * 24) τ) k
+        (majority (σ ++ (.prover, q) :: (.verifier, p) :: τ) 24 V) w).toNat : ℚ)) ≤ 1) := by
+  have hrep : repeatShape (2 * 24) σ ++ (.prover, 2 * 24 * q) :: (.verifier, 2 * 24 * p) ::
+      repeatShape (2 * 24) τ = repeatShape (2 * 24) (σ ++ (.prover, q) :: (.verifier, p) :: τ) := by
+    simp [repeatShape]
+  have hle := value_swap_le (repeatShape (2 * 24) σ) (repeatShape (2 * 24) τ) (2 * 24 * q)
+    (2 * 24 * p) k (majority (σ ++ (.prover, q) :: (.verifier, p) :: τ) 24 V)
+  have hge := value_swap_ge (repeatShape (2 * 24) σ) (repeatShape (2 * 24) τ) (2 * 24 * q)
+    (2 * 24 * p) k (majority (σ ++ (.prover, q) :: (.verifier, p) :: τ) 24 V)
+  rw [hrep] at hle hge
+  have hε : (2 : ℚ) ^ (2 * 24 * q) * ((8 / 9) ^ k / 2) ≤ 1 / 32 := by
+    rw [hk]; exact two_pow_mul_eight_ninths_le _
+  have hε1 : (8 / 9 : ℚ) ^ k ≤ 1 / 16 := by
+    rw [hk]
+    calc _ ≤ (1 / 2 : ℚ) ^ (2 * 24 * q + 4) := eight_ninths_pow_le _
+      _ ≤ (1 / 2) ^ 4 := pow_le_pow_of_le_one (by norm_num) (by norm_num) (by omega)
+      _ = 1 / 16 := by norm_num
+  have h24 : (8 / 9 : ℚ) ^ 24 ≤ 1 / 16 := by norm_num
+  exact ⟨fun hP => by linarith [value_majority_ge _ 24 V (h₁ hP)],
+    fun hP => by linarith [value_majority_le _ 24 V (h₂ hP)]⟩
+
+end AMGame
+
+/-- **Swapping Merlin's message past Arthur's coins** (the Babai–Moran swap). -/
+theorem AMGameClass_swap {enc : α ↪ List Bool} (σ τ : List GamePlayer) :
+    AMGameClass enc (σ ++ .prover :: .verifier :: τ) ⊆
+      AMGameClass enc (σ ++ .verifier :: .prover :: τ) := by
+  rintro A ⟨G, V, hG, hV, hA⟩
+  obtain ⟨Gσ, G', rfl, hσ, h'⟩ := List.map_eq_append_iff.1 hG
+  obtain ⟨⟨_, qM⟩, G'', rfl, rfl, h''⟩ := List.map_eq_cons_iff.1 h'
+  obtain ⟨⟨_, pA⟩, Gτ, rfl, rfl, hτ⟩ := List.map_eq_cons_iff.1 h''
+  rw [isAMGameVerifier_iff_value] at hA
+  set M₀ : Polynomial ℕ := Polynomial.C 48 with hM₀def
+  set V₁ := amplifiedVerifier enc (Gσ ++ (.prover, qM) :: (.verifier, pA) :: Gτ) 24 V with hV₁def
+  set K : Polynomial ℕ := 6 * (M₀ * qM + 4) with hKdef
+  set V₃ : α × List Bool → Bool := fun x =>
+    swapVerifier ((transcriptLengthPoly (repeatShapePoly M₀ Gσ)).eval (enc x.1).length)
+      ((2 * K * (M₀ * pA)).eval (enc x.1).length) ((M₀ * qM).eval (enc x.1).length)
+      (evalShape ((.verifier, M₀ * pA) :: repeatShapePoly M₀ Gτ) (enc x.1).length)
+      (K.eval (enc x.1).length) (fun t => V₁ (x.1, t)) x.2 with hV₃def
+  refine ⟨repeatShapePoly M₀ Gσ ++ (.verifier, 2 * K * (M₀ * pA)) :: (.prover, M₀ * qM) ::
+    repeatShapePoly (2 * K) (repeatShapePoly M₀ Gτ), V₃, ?_, ?_, ?_⟩
+  · simp [map_fst_repeatShapePoly, hσ, hτ]
+  · have _ := computableInPolyTime_amplifiedVerifier
+      (Gσ ++ (.prover, qM) :: (.verifier, pA) :: Gτ) 24 hV
+    exact computableInPolyTime_majority ((.verifier, M₀ * pA) :: repeatShapePoly M₀ Gτ)
+      (by polytime) (by polytime) (by polytime) (by polytime)
+  · rw [isAMGameVerifier_iff_value]
+    intro a
+    have hM : M₀.eval (enc a).length = 48 := Polynomial.eval_C
+    have hK : K.eval (enc a).length = 6 * (2 * 24 * qM.eval (enc a).length + 4) := by
+      simp only [hKdef, Polynomial.eval_mul, Polynomial.eval_add, Polynomial.eval_ofNat, hM]
+    have hA' := hA a
+    rw [evalShape_append, evalShape_cons, evalShape_cons] at hA'
+    simp only [hV₃def, hV₁def, amplifiedVerifier, ← transcriptLength_evalShape,
+      evalShape_append, evalShape_cons, evalShape_repeatShapePoly, Polynomial.eval_mul,
+      Polynomial.eval_ofNat, hM]
+    exact swap_game_bounds _ _ _ _ _ hK _ _ hA'.1 hA'.2
+
+private theorem AMGameClass_arthur_merlin_append_subset {enc : α ↪ List Bool}
+    (τ : List GamePlayer) :
+    AMGameClass enc (.verifier :: .prover :: τ) ⊆ AMGameClass enc [.verifier, .prover] := by
+  induction τ with
+  | nil => exact le_rfl
+  | cons x τ ih =>
+    refine le_trans ?_ ih
+    cases x
+    · exact (AMGameClass_swap [.verifier] τ).trans (AMGameClass_merge [] (.prover :: τ) .verifier)
+    · exact AMGameClass_merge [.verifier] τ .prover
+
+/-- **Every fixed-pattern public-coin game is in `AM`** [Babai][Babai1985],
+[Babai and Moran][BabaiMoran1988]. -/
+theorem AMGameClass_subset_AM {enc : α ↪ List Bool} (π : List GamePlayer) :
+    AMGameClass enc π ⊆ AM enc := by
+  rw [← AMGameClass_arthur_merlin]
+  exact (AMGameClass_mono ((List.sublist_cons_self _ _).trans (List.sublist_cons_self _ _))).trans
+    (AMGameClass_arthur_merlin_append_subset π)
+
+/-- **Round collapse**: a pattern containing an Arthur move followed later by a Merlin move gives
+exactly `AM`. -/
+theorem AMGameClass_eq_AM {enc : α ↪ List Bool} {π : List GamePlayer}
+    (h : List.Sublist [.verifier, .prover] π) : AMGameClass enc π = AM enc :=
+  le_antisymm (AMGameClass_subset_AM π)
+    (by rw [← AMGameClass_arthur_merlin]; exact AMGameClass_mono h)
+
+/-- **`AM[k] = AM`** for every constant `k ≥ 2` [Babai][Babai1985],
+[Babai and Moran][BabaiMoran1988]. -/
+theorem AMk_eq_AM {enc : α ↪ List Bool} {k : ℕ} (hk : 2 ≤ k) : AMk enc k = AM enc := by
+  obtain ⟨j, rfl⟩ : ∃ j, k = j + 2 := ⟨k - 2, by omega⟩
+  exact AMGameClass_eq_AM (((List.nil_sublist _).cons_cons _).cons_cons _)
+
+/-- **`MA[k] = AM`** for every constant `k ≥ 3` [Babai][Babai1985],
+[Babai and Moran][BabaiMoran1988]. -/
+theorem MAk_eq_AM {enc : α ↪ List Bool} {k : ℕ} (hk : 3 ≤ k) : MAk enc k = AM enc := by
+  obtain ⟨j, rfl⟩ : ∃ j, k = j + 3 := ⟨k - 3, by omega⟩
+  exact AMGameClass_eq_AM ((((List.nil_sublist _).cons_cons _).cons_cons _).cons _)
+
+/-- **`MAM = AM`** [Babai][Babai1985]. -/
+theorem AMGameClass_merlin_arthur_merlin {enc : α ↪ List Bool} :
+    AMGameClass enc [.prover, .verifier, .prover] = AM enc :=
+  MAk_eq_AM (k := 3) le_rfl
+
+end Cslib.Complexity

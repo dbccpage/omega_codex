@@ -14,9 +14,16 @@ loses, and whether any permitted use can expose the loss.
 1. **Inventory** (`aleph_ir/inventory.py`) — per-source revision, path,
    git-blob + sha256 digest, package/module, pinned vs checked toolchain
    (distinct fields; mismatch ⇒ unsupported), imports + import-closure
-   digest, compile/extraction status, missing/unsupported/unscanned.
-   Streaming walk, bounded batches, interrupt/resume idempotent,
-   changed digest invalidates. Designed for ~185k files; no full load.
+   digest. The digest meaning is `dep-fp/v1`:
+   h(v) = H(version, source digest, sorted child fingerprints) on an
+   acyclic resolved import graph. `closure_status` is the completeness
+   field. The certificate is empty unless that status is complete, and
+   a cycle does not use the acyclic formula. Compile/extraction status
+   stays missing/unsupported/unscanned as before. Streaming walk,
+   bounded batches, interrupt/resume idempotent. A changed dependency
+   digest invalidates affected descendants. A walk that yields a file
+   and then raises does not mark unvisited files deleted. Designed for
+   ~185k files; no full load.
 2. **Typed IR** (`lean/ExportIR.lean`, `aleph_ir/ir.py`) — elaborated
    declarations from trusted same-version `.olean` shards: kind, qualified
    identity, level params, full type/body trees, binder names+kinds in
@@ -32,7 +39,11 @@ loses, and whether any permitted use can expose the loss.
    hypotheses/substitutions/universe/direction/domain restrictions recorded,
    bounded alias expansion (whitelist, one level), typed subterm matching.
    Hashes are indexes only; structural agreement requires full comparison.
-   Hot buckets emit a ranked prefix with `incomplete=true` and counts.
+   When a pair budget is below the eligible binomial total, candidates
+   are selected through postings and scoring stops at that budget
+   (`incomplete=true`). The uncapped path remains the exhaustive
+   reference and still scores every eligible pair. An omitted count is
+   not inequivalence. `verified_pairs` at detection is 0.
    Incompatible laws are never joined on shape alone: join key is
    (operation, substitution signature); violations raise `IncompatibleJoin`.
 4. **Lean verification** (`aleph_ir/verify.py`) — generated checks replayed
@@ -55,6 +66,12 @@ loses, and whether any permitted use can expose the loss.
    *partial* replay fingerprint (compiler executable contents, transitive
    artifact closure, cwd, `LEAN_PATH`), prohibited as a provenance
    binding; gaps are listed in the environment manifest.
+   A clean-recompile failure is retried in independent work directories
+   until one attempt is isolated or the recovery budget is exhausted.
+   Successful sibling rows are kept. The isolated compiler failure stays
+   unresolved. The historical 315-pair file is not at
+   `receipts/candidates-315.json` or
+   `pilot/evidence/candidates-315.json`, so that replay is unavailable.
 5. **Obstruction + refinement** (`aleph_ir/obstruction.py`,
    `aleph_ir/refine.py`) — finite search for pairs merged by a report but
    separated by protected observation, reconstruction, transformation,
@@ -94,7 +111,10 @@ python3 -m aleph_ir.detect decl.jsonl --mode cross --out detect.json
 python3 -m aleph_ir.index init --db ir.db
 python3 -m aleph_ir.index ingest --db ir.db decl.jsonl
 python3 -m aleph_ir.index query --db ir.db --limit 10
-lean --run lean/ExportIR.lean module.olean > decl.jsonl   # trusted, same-version artifacts only
+lean --run lean/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. Module identity is the --module string, or null when --module is absent. A file basename is not a module identity. An omitted theorem body is not an extracted proof. Same-version artifacts only. The receipt's artifact_digest is FNV-1a-64 of the file bytes, or null with artifact_digest_alg "unavailable" when those bytes cannot be read. It is not SHA-256. This Lean file was not compiled by the dependency-fingerprint change.
+python -m aleph_ir.ball run --out <dir>          # bounded Ball reconstruction; Lean replay stays not-run
+python -m aleph_ir.ball verify --out <dir>       # check demo workload and derived stages
+python ballc.py run --out <dir>                  # same runner
 ```
 
 Pilot reproduction (39 files) uses `pilot/sources.json` and the design
@@ -135,3 +155,20 @@ From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_
   concentrates on reports/compression and cannot estimate prevalence.
 - A direct equality licenses a claim about those expressions in the tested
   environment. It does not authorize deleting a source or changing owners.
+- `aleph_ir/component_boundary.py` is the five-path display/parent check.
+  Production Rust is `src/aleph/ir` (`aleph-ir`). The Lean statement is
+  `atlas/papers/000_anomalon_cosmos/ANA-667-ALEPH-IR/lean4/ComponentBoundary.lean`.
+  `canon_module` keeps a quoted component that contains `.` as one
+  component. `A.«B.C»` and `A.B.C` are different identities.
+  `component_boundary.display` still drops that distinction.
+  Inventory closure lookup uses `canon_module`, relative to
+  `--module-root`. The `package` field does not add a prefix.
+  An import resolves only when one `.lean` file has that identity.
+  A unique path suffix is not a match. Ambiguous, external, missing,
+  and unsupported imports leave `closure_certificate` empty.
+  A cycle does too: its fingerprint is not the acyclic `dep-fp/v1` formula.
+
+Compression accounting refuses promotion from a self-supplied payload digest
+(`replay-evidence-unbound`); authenticated replay binding is not implemented.
+Ball checks the fixed demo and derived stages; experiment metadata is only
+digest-covered, not independently replayed.

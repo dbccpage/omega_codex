@@ -1,0 +1,148 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.PCP.Encoded.Verifier.Soundness
+import CslibFrontier.Probability.BitString.List.All
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# Independent repetitions of the encoded edge verifier
+
+Disjoint coin blocks select independent edges. Every round reads the same number of proof bits,
+so its answer block has an explicit fixed offset. All rounds must accept. The repetition count
+and alphabet width are fixed before the runtime graph.
+
+## Main definitions
+
+* `Cslib.PCP.Encoded.Graph.repeatedEdgeVerifier`: repeated local graph checking.
+
+## Main results
+
+* `Cslib.PCP.Encoded.Graph.polyTime_repeatedEdgeVerifier`: all repeated-verifier computation is
+  polynomial-time on arbitrary random strings and supplied answer words.
+* `Cslib.PCP.Encoded.Graph.repeatedEdgeVerifier_accepts`: each answer block preserves its check.
+* `Cslib.PCP.Encoded.Graph.acceptProb_repeatedEdgeVerifier`: the exact independent product law.
+
+## References
+
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*][AroraBarak09], Chapter 11.
+-/
+
+@[expose] public section
+
+namespace Cslib.PCP.Encoded.Graph
+
+open Cslib.Complexity Turing.MultiTapeTM
+
+variable {C α : Type}
+
+/-- Run fixed many edge checks on disjoint coin and answer blocks, accepting their conjunction. -/
+def repeatedEdgeVerifier (width repeats : ℕ) (decode : (Fin width → Bool) → α)
+    (eval : C → α → α → Bool) : PCPVerifier (Graph C) :=
+  let single := edgeVerifier width decode eval
+  let roundCoins (i : ℕ) (gr : Graph C × List Bool) : Graph C × List Bool :=
+    (gr.1, BitString.listRow (single.coins gr.1) i gr.2)
+  { coins := fun g => repeats * single.coins g
+    queries := fun p => (List.range repeats).flatMap fun i =>
+      single.queries (roundCoins i p)
+    verdict := fun p => (List.range repeats).all fun i =>
+      single.verdict (roundCoins i p.1, BitString.listRow (2 * width) i p.2) }
+
+/-- Independent checks use one separate coin block per repetition. -/
+@[simp]
+theorem coins_repeatedEdgeVerifier (width repeats : ℕ) (decode : (Fin width → Bool) → α)
+    (eval : C → α → α → Bool) (g : Graph C) :
+    (repeatedEdgeVerifier width repeats decode eval).coins g =
+      repeats * Nat.clog 2 g.edges.length := rfl
+
+private theorem listRow_flatMap_range {count : ℕ} (width : ℕ)
+    (rows : ℕ → List Bool) (hlen : ∀ i < count, (rows i).length = width) (i : Fin count) :
+    BitString.listRow width i.val ((List.range count).flatMap rows) = rows i := by
+  have hmap : (List.range count).map rows = List.ofFn (fun i : Fin count => rows i.val) := by
+    simpa using (List.ofFn_getElem_eq_map (List.range count) rows).symm
+  simpa [List.flatten_eq_flatMap, List.flatMap_map, ← hmap] using
+    BitString.listRow_flatten_ofFn (fun i : Fin count => rows i.val) (fun i => hlen i i.isLt) i
+
+/-- Repeated checks retain a fixed answer block even when a selected edge is padding. -/
+@[simp]
+theorem length_queries_repeatedEdgeVerifier (width repeats : ℕ)
+    (decode : (Fin width → Bool) → α) (eval : C → α → α → Bool)
+    (g : Graph C) (random : List Bool) :
+    ((repeatedEdgeVerifier width repeats decode eval).queries (g, random)).length =
+      repeats * (2 * width) := by
+  simp [repeatedEdgeVerifier, List.length_flatMap]
+
+/-- Concatenating queries and slicing their answers preserves each individual check. -/
+theorem repeatedEdgeVerifier_accepts (width repeats : ℕ) (decode : (Fin width → Bool) → α)
+    (eval : C → α → α → Bool) (g : Graph C) (proof random : List Bool) :
+    (repeatedEdgeVerifier width repeats decode eval).accepts g proof random =
+      (List.range repeats).all (fun i => (edgeVerifier width decode eval).accepts g proof
+        (BitString.listRow (Nat.clog 2 g.edges.length) i random)) := by
+  apply Bool.eq_iff_iff.mpr
+  simp only [PCPVerifier.accepts, repeatedEdgeVerifier, List.all_eq_true]
+  refine forall₂_congr fun i hi => Iff.of_eq ?_
+  simpa only [PCPVerifier.answers, List.map_flatMap, coins_edgeVerifier] using congrArg
+    (fun answers => (edgeVerifier width decode eval).verdict
+      ((g, BitString.listRow (Nat.clog 2 g.edges.length) i random), answers) = true)
+    (listRow_flatMap_range (2 * width) _ (by simp) ⟨i, List.mem_range.mp hi⟩)
+
+/-- A satisfying labelling is accepted by every repeated check, including on malformed coins. -/
+theorem repeated_accepts_proofOfLabels (width repeats : ℕ) (encode : α → Fin width → Bool)
+    (decode : (Fin width → Bool) → α) (hdecode : Function.LeftInverse decode encode)
+    (eval : C → α → α → Bool) {g : Graph C} (hg : g.WellFormed) (labels : ℕ → α)
+    (hsat : ∀ edge, (g.toGraph eval).Satisfies labels edge) (random : List Bool) :
+    (repeatedEdgeVerifier width repeats decode eval).accepts g
+      (proofOfLabels width g.vertices encode labels) random = true := by
+  rw [repeatedEdgeVerifier_accepts, List.all_eq_true]
+  exact fun _ _ => accepts_proofOfLabels width encode decode hdecode eval hg labels hsat _
+
+/-- Repetition does not increase the range of proof positions used by one check. -/
+theorem query_repeatedEdgeVerifier_lt (width repeats : ℕ)
+    (decode : (Fin width → Bool) → α) (eval : C → α → α → Bool)
+    {g : Graph C} (hg : g.WellFormed) (random : List Bool) {index : ℕ}
+    (hindex : index ∈ (repeatedEdgeVerifier width repeats decode eval).queries (g, random)) :
+    index < width * g.vertices + 1 := by
+  obtain ⟨i, _, hi⟩ := List.mem_flatMap.mp hindex
+  exact query_edgeVerifier_lt width decode eval hg _ hi
+
+/-- Repetition charges construction of every query, every extracted bit block, and every verdict. -/
+theorem polyTime_repeatedEdgeVerifier (width repeats : ℕ) (decode : (Fin width → Bool) → α)
+    {enc : C ↪ List Bool} {alphabet : α ↪ List Bool} {eval : C → α → α → Bool}
+    (heval : ComputableInPolyTime (fun p : C × α × α => eval p.1 p.2.1 p.2.2)
+      (encEvalInput enc alphabet) encBool) :
+    (repeatedEdgeVerifier width repeats decode eval).PolyTime (encoding enc) := by
+  have h := polyTime_edgeVerifier width decode heval
+  constructor <;> polytime [repeatedEdgeVerifier]
+
+/-- Disjoint random blocks make the repeated acceptance mass the power of the single-check mass. -/
+theorem acceptProb_repeatedEdgeVerifier (width repeats : ℕ)
+    (decode : (Fin width → Bool) → α) (eval : C → α → α → Bool)
+    (g : Graph C) (proof : List Bool) :
+    ((BitString.uniformList (repeats * Nat.clog 2 g.edges.length)).map
+      (fun random => (repeatedEdgeVerifier width repeats decode eval).accepts g proof random))
+        true =
+      (((BitString.uniformList (Nat.clog 2 g.edges.length)).map
+        (fun random => (edgeVerifier width decode eval).accepts g proof random))
+          true) ^ repeats := by
+  simpa only [repeatedEdgeVerifier_accepts] using
+    BitString.uniformList_all_listRow_true repeats (Nat.clog 2 g.edges.length)
+      (fun random => (edgeVerifier width decode eval).accepts g proof random)
+
+/-- Repetition decreases acceptance geometrically in the graph's unsatisfiability gap. -/
+theorem acceptProb_repeatedEdgeVerifier_le (width repeats : ℕ)
+    (decode : (Fin width → Bool) → α) (eval : C → α → α → Bool)
+    (g : Graph C) (proof : List Bool) :
+    (((BitString.uniformList (repeats * Nat.clog 2 g.edges.length)).map
+      (fun random => (repeatedEdgeVerifier width repeats decode eval).accepts g proof random))
+        true).toReal ≤ (1 - (g.toGraph eval).unsatVal / 2) ^ repeats := by
+  rw [acceptProb_repeatedEdgeVerifier, ENNReal.toReal_pow]
+  exact pow_le_pow_left₀ ENNReal.toReal_nonneg
+    (acceptProb_edgeVerifier_le width decode eval g proof) _
+
+end Cslib.PCP.Encoded.Graph

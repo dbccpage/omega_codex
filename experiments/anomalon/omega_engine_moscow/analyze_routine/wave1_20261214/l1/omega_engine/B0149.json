@@ -1,0 +1,499 @@
+{
+  "batch_id": "B0149",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0149-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The anti-skill host is a closed compiled truth-boundary snapshot and is never admission evidence.",
+      "scope": "anti_skill_host",
+      "assumptions": ["The host binds subject bytes, task, request tag, stage, and compiled source pins independently of the semantic subject id."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/anti_skill_host.rs",
+          "sha256": "41c3c2bec389b03d5799f86f4f9344ff9686226e02e83bace1a3610260e0a8c3",
+          "lines": [1, 3]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A subject needs a nonempty claim scope, a known mode and effect, authority None, and schema omega.antiskill.subject.v1.",
+      "scope": "validate_subject",
+      "assumptions": ["Modes are PROPOSAL, BOUNDED, UNRESTRICTED, and SELF_CERTIFIED."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/anti_skill_host.rs",
+          "sha256": "41c3c2bec389b03d5799f86f4f9344ff9686226e02e83bace1a3610260e0a8c3",
+          "lines": [113, 145]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Evaluate requires the request schema, a known stage, matching subject id and raw sha256, matching snapshot pins, and exactly one task tag plus one request digest.",
+      "scope": "validate_binding",
+      "assumptions": ["Stages are PRE_DISPATCH, POST_PRODUCTION, PRE_SELECTION, and PRE_SEAL."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/anti_skill_host.rs",
+          "sha256": "41c3c2bec389b03d5799f86f4f9344ff9686226e02e83bace1a3610260e0a8c3",
+          "lines": [298, 346]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Evaluation refuses a subject over 32 KiB. Disposition is the highest-severity compiled hit, otherwise CLEAR only when every claim scope is closed. Authority is None and can_authorize is false.",
+      "scope": "evaluate",
+      "assumptions": ["Closed claim scopes are candidate_patch, candidate_result, and woland_bout_dispatch."],
+      "dependencies": ["validate_subject", "validate_binding"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/anti_skill_host.rs",
+          "sha256": "41c3c2bec389b03d5799f86f4f9344ff9686226e02e83bace1a3610260e0a8c3",
+          "lines": [363, 403]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "DAG verification requires a canonical repository root containing .git, then checks structure and binds artifacts. Evidence is graph structure, current digests, and named anchors only.",
+      "scope": "architecture_dag::verify",
+      "assumptions": ["AuthorityEffect is None. A named test is an anchor, not a test result."],
+      "dependencies": ["validate_dag"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/architecture_dag.rs",
+          "sha256": "e7142c9fb604d350a10992a7740768a75c4436bc4b4815bb13c4df14775a6b8f",
+          "lines": [1, 2]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/architecture_dag.rs",
+          "sha256": "e7142c9fb604d350a10992a7740768a75c4436bc4b4815bb13c4df14775a6b8f",
+          "lines": [94, 112]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An artifact path must use a permitted prefix, stay inside the root, be a file of at most 16 MiB, and match the declared sha256 and anchor text.",
+      "scope": "resolve_permitted_artifact and verify_artifact",
+      "assumptions": ["More than 256 unique artifacts or 64 MiB of artifact text is refused."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/architecture_dag.rs",
+          "sha256": "e7142c9fb604d350a10992a7740768a75c4436bc4b4815bb13c4df14775a6b8f",
+          "lines": [23, 25]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/architecture_dag.rs",
+          "sha256": "e7142c9fb604d350a10992a7740768a75c4436bc4b4815bb13c4df14775a6b8f",
+          "lines": [41, 69]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/architecture_dag.rs",
+          "sha256": "e7142c9fb604d350a10992a7740768a75c4436bc4b4815bb13c4df14775a6b8f",
+          "lines": [115, 167]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Arms are comparable only when model, temperature, token cap, microdollar budget, and specification hash match. An empty arm list is refused.",
+      "scope": "check_arm_matching",
+      "assumptions": ["Only intervention name and arm id may differ. AuthorityEffect is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/arms.rs",
+          "sha256": "9f1438ee542dd7d4483e188e2c83d1db9d9c65123b86511066dfc8861cff3574",
+          "lines": [1, 10]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/arms.rs",
+          "sha256": "9f1438ee542dd7d4483e188e2c83d1db9d9c65123b86511066dfc8861cff3574",
+          "lines": [76, 119]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Phi2 admission requires a zero primal-dual defect and both objectives equal to the verified value. A pass prints duality gap 0.",
+      "scope": "verify_phi2 AdmittedPhi2Print",
+      "assumptions": ["Refusal prints status REFUSE and exits 2."],
+      "dependencies": ["Phi2Functional::verify_exact_certificate"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi2.rs",
+          "sha256": "1b25ee0b42de681482acf7faf655711b1768f71dd56d5ddf5670eb62b305f9de",
+          "lines": [103, 147]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An open duality gap must not be rendered as PASS.",
+      "scope": "verify_phi2 tests",
+      "assumptions": ["The open-gap fixture is parsed as an ExactPhi2Certificate."],
+      "dependencies": ["render_pass"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi2.rs",
+          "sha256": "1b25ee0b42de681482acf7faf655711b1768f71dd56d5ddf5670eb62b305f9de",
+          "lines": [224, 236]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Phi3 admission requires the verified value to equal the reported value with a nonzero denominator, then prints duality gap 0.",
+      "scope": "Phi3GapWitness::try_admit",
+      "assumptions": ["Cell counts must convert to u64 and their sum must not overflow."],
+      "dependencies": ["Phi3Functional::verify_exact_certificate"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi3.rs",
+          "sha256": "59b4b4f07060c902281b54994290e69c56c3d05da7002688aedb0772e57a2b1e",
+          "lines": [63, 89]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Phi4 gap certification reduces n/d, refuses a nonpositive denominator or nonzero numerator, and requires the reduced denominator to be 1.",
+      "scope": "Phi4GapCensus::certify",
+      "assumptions": ["A missing slash uses denominator 1. Cell counts are added with checked arithmetic."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi4.rs",
+          "sha256": "b529d86659ce61970445e13d5a728ae37cc506ef2a7ab1651c96efc432141039",
+          "lines": [92, 104]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "After the Phi4 functional verifier accepts, the adapter prints PASS with duality gap hardcoded to 0.",
+      "scope": "verify_phi4 main",
+      "assumptions": ["Refusal prints status REFUSE and exits 2."],
+      "dependencies": ["Phi4Functional::verify_exact_certificate"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi4.rs",
+          "sha256": "b529d86659ce61970445e13d5a728ae37cc506ef2a7ab1651c96efc432141039",
+          "lines": [15, 35]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-13",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A zero gap certifies with denominator 1, a nonzero gap is NonZeroGap, and overflowing cell counts are Overflow.",
+      "scope": "Phi4GapCensus tests",
+      "assumptions": [],
+      "dependencies": ["Phi4GapCensus::certify"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi4.rs",
+          "sha256": "b529d86659ce61970445e13d5a728ae37cc506ef2a7ab1651c96efc432141039",
+          "lines": [115, 120]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Wall-functional replay emits evidence only. It does not certify a deposit, accept a lift, or mint authority.",
+      "scope": "verify_wall_functionals",
+      "assumptions": ["Phi1 and Gamma2 arithmetic stay in this crate."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_wall_functionals.rs",
+          "sha256": "2eedea9d2878d8862227da83f23ba5d6d9dbbaaca46961538c99cd901a1d2fec",
+          "lines": [1, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Replay requires the Phi1 certificate, Gamma2 on q, and Gamma2 on the residual to match their claims, and the claimed status to match the trichotomy class.",
+      "scope": "replay and extract_wall_status",
+      "assumptions": ["ExactRepair, ClosedResidual, and ActiveClosureFailure map to ExactRepair, StabilizedSurvivor, and OpenObstruction."],
+      "dependencies": ["Phi1Functional", "Gamma2Functional"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_wall_functionals.rs",
+          "sha256": "2eedea9d2878d8862227da83f23ba5d6d9dbbaaca46961538c99cd901a1d2fec",
+          "lines": [186, 245]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Pass and refusal results use schema omega_functional.wall_functional_replay.v1 and set authority_effect to None.",
+      "scope": "result_json",
+      "assumptions": ["The certificate kind must be omega_id_run::obstruction_wall_certificate."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_wall_functionals.rs",
+          "sha256": "2eedea9d2878d8862227da83f23ba5d6d9dbbaaca46961538c99cd901a1d2fec",
+          "lines": [108, 111]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_wall_functionals.rs",
+          "sha256": "2eedea9d2878d8862227da83f23ba5d6d9dbbaaca46961538c99cd901a1d2fec",
+          "lines": [258, 281]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-17",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The open-wall fixture replays as PASS with authority None.",
+      "scope": "verify_wall_functionals tests",
+      "assumptions": ["The fixture kind is omega_id_run::obstruction_wall_certificate and exact_status is OpenObstruction."],
+      "dependencies": ["replay_json"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_wall_functionals.rs",
+          "sha256": "2eedea9d2878d8862227da83f23ba5d6d9dbbaaca46961538c99cd901a1d2fec",
+          "lines": [401, 428]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0149-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Phi1 form verification parses exact coboundary rationals and returns either a certified value or a refusal, always with authority None.",
+      "scope": "verify_phi1_form_certificate",
+      "assumptions": ["Certified outputs are exact algebraic evidence only."],
+      "dependencies": ["Phi1FormCertificate::verify"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/certifiers.rs",
+          "sha256": "63e4db365dc9e408ad80a217b06b139874584bb9c714da824f23f03324dc7edb",
+          "lines": [1, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/certifiers.rs",
+          "sha256": "63e4db365dc9e408ad80a217b06b139874584bb9c714da824f23f03324dc7edb",
+          "lines": [34, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0149-C1",
+      "statement": "The Phi3 adapter comment requires a zero duality gap, but try_admit sets that gap to the verified value minus itself.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi3.rs",
+          "sha256": "59b4b4f07060c902281b54994290e69c56c3d05da7002688aedb0772e57a2b1e",
+          "lines": [9, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi3.rs",
+          "sha256": "59b4b4f07060c902281b54994290e69c56c3d05da7002688aedb0772e57a2b1e",
+          "lines": [79, 84]
+        }
+      ]
+    },
+    {
+      "id": "omega_engine-B0149-C2",
+      "statement": "The DAG comment says valid requests use fewer than eight levels, while MAX_DAG_VALUE_DEPTH is 16 and is the depth check bound.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/architecture_dag.rs",
+          "sha256": "e7142c9fb604d350a10992a7740768a75c4436bc4b4815bb13c4df14775a6b8f",
+          "lines": [28, 30]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/anti_skill_host.rs",
+      "lines": [5, 34],
+      "kind": "boilerplate",
+      "note": "Injected CheckedInvariantExt panics through unreachable and is not a truth-boundary law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/anti_skill_host.rs",
+      "lines": [417, 421],
+      "kind": "hype",
+      "note": "Mutation-accounting comment claims a campaign with no source-bound killed-mutant evidence in this file."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/architecture_dag.rs",
+      "lines": [170, 286],
+      "kind": "boilerplate",
+      "note": "Injected BoundaryRecord capacity helper, its tests, and the L4 origin banner are unrelated to DAG verification."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/arms.rs",
+      "lines": [122, 122],
+      "kind": "hype",
+      "note": "Mutation-accounting comment claims a campaign that the following stub does not run."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/arms.rs",
+      "lines": [124, 133],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutant stub asserts only Ok versus Err."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi2.rs",
+      "lines": [177, 181],
+      "kind": "hype",
+      "note": "L4 origin banner and mutation-accounting comment sit above real adapter tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi3.rs",
+      "lines": [142, 146],
+      "kind": "hype",
+      "note": "L4 origin banner and mutation-accounting comment precede a generated stub."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi3.rs",
+      "lines": [148, 157],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutant stub asserts only Ok versus Err."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_phi4.rs",
+      "lines": [108, 108],
+      "kind": "hype",
+      "note": "Mutation-accounting comment claims a campaign; the following test is a real gap census."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_wall_functionals.rs",
+      "lines": [306, 395],
+      "kind": "boilerplate",
+      "note": "Injected BoundaryRecord capacity helper is unrelated to wall-functional replay."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/bin/verify_wall_functionals.rs",
+      "lines": [522, 547],
+      "kind": "boilerplate",
+      "note": "Boundary-record capacity test and its mutation-accounting comment are unrelated to wall replay."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/certifiers.rs",
+      "lines": [73, 189],
+      "kind": "boilerplate",
+      "note": "L4 origin banner and injected BoundaryRecord capacity helper and tests are unrelated to Phi1 certification."
+    }
+  ]
+}

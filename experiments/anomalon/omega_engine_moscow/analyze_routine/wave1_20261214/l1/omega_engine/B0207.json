@@ -1,0 +1,1215 @@
+{
+  "batch_id": "B0207",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0207-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Canonical Quotient & Congruence Core types for the Omega Engine.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient.rs",
+          "sha256": "1a8bc4383cd31be24dd5cb27ef1376761ef52e8abaf77b8e5c4086064342ad90",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CongruenceCoreQuotient: partition quotient result for state spaces under action context.",
+      "scope": "CongruenceCoreQuotient",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient.rs",
+          "sha256": "1a8bc4383cd31be24dd5cb27ef1376761ef52e8abaf77b8e5c4086064342ad90",
+          "lines": [
+            7,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PartitionWitness: a partition of 0..states: every state lies in exactly one class, and the class map agrees.",
+      "scope": "PartitionWitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient.rs",
+          "sha256": "1a8bc4383cd31be24dd5cb27ef1376761ef52e8abaf77b8e5c4086064342ad90",
+          "lines": [
+            25,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "\u00a7 3 Definition 16.2: Quotient Obstruction Mass The quotient obstruction Mass is $Q^1 := C^1 / B^1$.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Elements of $Q^1$ are residual distinctions modulo admissible repair.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "No claim of intrinsic meaning is attached to elements of $Q^1$.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "QuotientMassError is NonFinite and Negative.",
+      "scope": "QuotientMassError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            22,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "QuotientMass: quotient mass measurement.",
+      "scope": "QuotientMass",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            31,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "admit_nonnegative_exact refuses NonFinite and Negative.",
+      "scope": "admit_nonnegative_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            86,
+            107
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-10",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Quotient mass rejects nan.",
+      "scope": "test_quotient_mass_rejects_nan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            121,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-11",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Quotient mass rejects negative.",
+      "scope": "test_quotient_mass_rejects_negative",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            135,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Quotient mass induced requires quotient hash.",
+      "scope": "test_quotient_mass_induced_requires_quotient_hash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            149,
+            162
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-13",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Exact mass outside f64 range is finite and admitted.",
+      "scope": "exact_mass_outside_f64_range_is_finite_and_admitted",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+          "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+          "lines": [
+            165,
+            182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "QuantityError is Overflow and NotConserved.",
+      "scope": "QuantityError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/reasoning_kernel.rs",
+          "sha256": "197eba9ab0bf6027a077ee565289d339b2e142499e012770a2383b07e560f21a",
+          "lines": [
+            57,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "conserve refuses Overflow and NotConserved.",
+      "scope": "conserve",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/reasoning_kernel.rs",
+          "sha256": "197eba9ab0bf6027a077ee565289d339b2e142499e012770a2383b07e560f21a",
+          "lines": [
+            76,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-16",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A broken sum is refused.",
+      "scope": "a_broken_sum_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/reasoning_kernel.rs",
+          "sha256": "197eba9ab0bf6027a077ee565289d339b2e142499e012770a2383b07e560f21a",
+          "lines": [
+            113,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-17",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Givens that sum to the goal are admitted.",
+      "scope": "givens_that_sum_to_the_goal_are_admitted",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/reasoning_kernel.rs",
+          "sha256": "197eba9ab0bf6027a077ee565289d339b2e142499e012770a2383b07e560f21a",
+          "lines": [
+            102,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Structured finite-shadow refinement data for the Q/CODA-CS membrane.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Math Contract: Purpose: bind a declared spectral shadow family to exact symbolic rate metadata and content-hashed source bindings with declared theorem names.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Inputs: finite refinement levels, an explicit refinement relation, and a canonical theorem receipt for the selected family and mode.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "CONVERGENCE_CERTIFICATE_SCHEMA is \"omega.refinement-convergence.v1\".",
+      "scope": "CONVERGENCE_CERTIFICATE_SCHEMA",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            55,
+            55
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CheckedInvariantExt_b4b6cd5e: structured finite-shadow refinement data for the Q/CODA-CS membrane. --- Math Contract: - Purpose: bind a declared spectral shadow family to exact symbolic rate metadata and content-hashed source bindings with declared theorem names.",
+      "scope": "CheckedInvariantExt_b4b6cd5e",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            21,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SpectralTopology: the only topology certified by the spectral refinement results.",
+      "scope": "SpectralTopology",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            90,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ShadowKind: finite observer used to construct a shadow.",
+      "scope": "ShadowKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            99,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ShadowKind is UniformCycle, CellCenteredNeumannPath, and PeriodicLumpedFiniteVolume.",
+      "scope": "ShadowKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            99,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RefinementRelation: relation actually established between successive finite shadows.",
+      "scope": "RefinementRelation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            111,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RefinementRelation is ExactUniformSubdivision and CommonLimitComparison.",
+      "scope": "RefinementRelation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            111,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "MeshVariable: mesh variable used by a symbolic convergence rate.",
+      "scope": "MeshVariable",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            123,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "MeshVariable is InverseResolution and MaximumGap.",
+      "scope": "MeshVariable",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            123,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "UniformD1ReceiptKind: exact D1 theorem selected by a canonical receipt.",
+      "scope": "UniformD1ReceiptKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            133,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-31",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "UniformD1ReceiptKind is UniformCycle and CellCenteredNeumannPath.",
+      "scope": "UniformD1ReceiptKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            133,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LeanAxiom: the only axioms admitted by the D1 Lean receipt.",
+      "scope": "LeanAxiom",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            141,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LeanAxiom is Propext, ClassicalChoice, and QuotSound.",
+      "scope": "LeanAxiom",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+          "sha256": "de8da78c3bf6586f0f8d33745c23207f56f1fc8b19dfff56c590aa37b2675fb9",
+          "lines": [
+            141,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The governed refusal vocabulary declared by the solver contract.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+          "sha256": "ee2fc8a98c21a15b55792ede8bea962af34f8338611f6b06e3cbc5ffe40250d5",
+          "lines": [
+            1,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-35",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "omega_engine_governance/contracts/contracts_omega_engine_crates/solver.contract.yaml declares exactly three refusals a solver may emit: `text refusals: may_emit: [\"REFUSAL_INVALID_ARGUMENTS\", \"REFUSAL_GATE_FAILED\", \"REFUSAL_INVARIANT_BREACH\"] ` Two things were true before this module existed.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+          "sha256": "ee2fc8a98c21a15b55792ede8bea962af34f8338611f6b06e3cbc5ffe40250d5",
+          "lines": [
+            1,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-36",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "There were two different SolverError enums in the workspace -- one in omega_types with nine variants and one in omega_solvers::compliance with three -- and neither used the contract's vocabulary.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+          "sha256": "ee2fc8a98c21a15b55792ede8bea962af34f8338611f6b06e3cbc5ffe40250d5",
+          "lines": [
+            1,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-37",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RefusalClass: a refusal class declared by the solver contract.",
+      "scope": "RefusalClass",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+          "sha256": "ee2fc8a98c21a15b55792ede8bea962af34f8338611f6b06e3cbc5ffe40250d5",
+          "lines": [
+            36,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-38",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RefusalClass is InvalidArguments, GateFailed, and InvariantBreach.",
+      "scope": "RefusalClass",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+          "sha256": "ee2fc8a98c21a15b55792ede8bea962af34f8338611f6b06e3cbc5ffe40250d5",
+          "lines": [
+            36,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-39",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ClassifyRefusal: classify a concrete error into its declared refusal class.",
+      "scope": "ClassifyRefusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+          "sha256": "ee2fc8a98c21a15b55792ede8bea962af34f8338611f6b06e3cbc5ffe40250d5",
+          "lines": [
+            98,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-40",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The refusal monad M(Y) = Y + F (AUTH-002 primitive).",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+          "sha256": "ca5648361f5dab4832a9ba68754ee329d3c79f93724083e0bf2a54183be3cc53",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-41",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "It satisfies the three monad laws (left unit, right unit, associativity) from refusal_monad.contract.yaml; the laws are property-checked in the tests.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+          "sha256": "ca5648361f5dab4832a9ba68754ee329d3c79f93724083e0bf2a54183be3cc53",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-42",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Scope (ADR-107-001) This is the monad primitive only.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+          "sha256": "ca5648361f5dab4832a9ba68754ee329d3c79f93724083e0bf2a54183be3cc53",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-43",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Refusable: m(Y) = Y + F: a carried value inl(y), or a refusal inr(\u03c6) that short-circuits Kleisli composition.",
+      "scope": "Refusable",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+          "sha256": "ca5648361f5dab4832a9ba68754ee329d3c79f93724083e0bf2a54183be3cc53",
+          "lines": [
+            29,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-44",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Refusable is Value and Refused.",
+      "scope": "Refusable",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+          "sha256": "ca5648361f5dab4832a9ba68754ee329d3c79f93724083e0bf2a54183be3cc53",
+          "lines": [
+            29,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0207-45",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Kleisli bind: (Y + F) \u2192 (Y \u2192 Z + F) \u2192 (Z + F). The continuation runs only on Value; a Refused(\u03c6) short-circuits, passing \u03c6 through without invoking f.",
+      "scope": "bind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+          "sha256": "ca5648361f5dab4832a9ba68754ee329d3c79f93724083e0bf2a54183be3cc53",
+          "lines": [
+            45,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient.rs",
+      "lines": [
+        79,
+        82
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient.rs",
+      "lines": [
+        84,
+        210
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/quotient_mass.rs",
+      "lines": [
+        109,
+        113
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/reasoning_kernel.rs",
+      "lines": [
+        87,
+        91
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refinement_tower.rs",
+      "lines": [
+        787,
+        791
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+      "lines": [
+        107,
+        110
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_class.rs",
+      "lines": [
+        112,
+        276
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+      "lines": [
+        84,
+        87
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/refusal_monad.rs",
+      "lines": [
+        89,
+        269
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    }
+  ]
+}

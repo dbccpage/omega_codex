@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 1017,
-  "raw_stdout_sha256": "4b9d808382620212780ba1eca289c485da3746b8ff1380023722a03f29c56b7d",
-  "stdout": "   Compiling engine_number_theory v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\number_theory)\n    Finished `test` profile [unoptimized] target(s) in 25.23s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_number_theory-e24c8a8a0896e874.exe)\n\nrunning 6 tests\ntest checked_rational_i128::tests::bounded_products_match_independent_representatives ... ok\ntest checked_rational_i128::tests::checked_products_keep_literal_parts ... ok\ntest checked_rational_i128::tests::constructor_refusals_precede_zero_and_equal_part_reduction ... ok\ntest checked_rational_i128::tests::uncancelled_product_bounds_and_minimum_output_are_retained ... ok\ntest checked_rational_i128::tests::literal_sign_zero_full_width_and_equality_cases ... ok\ntest checked_rational_i128::tests::bounded_normalization_matches_independent_representatives ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 277 filtered out; finished in 0.00s\n\n"
-}

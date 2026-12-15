@@ -1,4 +1,4 @@
-import AdditiveTensorCompletion
+import Aleph.«1.1.0.0.203.AdditiveTensorCompletion»
 
 /-!
 # Dagger extension and positive observer pairings

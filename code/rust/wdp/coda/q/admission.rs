@@ -223,30 +223,14 @@ fn residual_for_error(candidate_id: &str, error: QError) -> Residual {
 
 #[cfg(test)]
 mod tests {
-    use super::super::packet::{ResidualSpec, TransportSpec};
     use super::*;
 
     fn valid_packet(terminal_request: QTerminal) -> QPacket {
-        QPacket::new("q:admission:test")
-            .with_carrier("finite carrier")
-            .with_composition("declared composition rule")
-            .with_observer("declared observer")
-            .with_finite_prediction("finite prediction")
-            .with_transport(TransportSpec::new("transport into finite shadow"))
-            .with_residual(ResidualSpec::new(
-                "open residual",
-                ObstructionKind::NonFiniteProjection,
-            ))
-            .with_terminal_request(terminal_request)
+        super::super::test_fixtures::valid_packet("q:admission:test", terminal_request)
     }
 
     fn complete_qheld_request() -> QAdmissionRequest {
-        QAdmissionRequest::new("candidate:admission:test", CandidateKind::Representation)
-            .with_finite_shadow("finite shadow")
-            .with_refinement_relation("refinement route")
-            .with_declared_topology("finite-discrete topology")
-            .with_convergence_certificate_route("certificate route")
-            .with_descent_trigger("next finite replay")
+        super::super::test_fixtures::valid_qheld_request("candidate:admission:test")
     }
 
     #[test]

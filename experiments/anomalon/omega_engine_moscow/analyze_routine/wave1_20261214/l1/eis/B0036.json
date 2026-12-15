@@ -1,0 +1,1140 @@
+{
+  "batch_id": "B0036",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0036-01",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "This suite stress-tests cemetery ledgers, exact rationals, immune gates, polarized operads, civilization admission, biochemical quorum, and retraction. Authority effect is None.",
+      "scope": "tier 5 adversarial suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Dropping the last of five cemetery entries raises tail truncation. Forging the header entry count to four then raises a head digest mismatch.",
+      "scope": "cemetery ledger",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            183,
+            219
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Changing the refusal reason of cemetery entry index two raises a ledger integrity error for bit-flip or record tampering at that entry.",
+      "scope": "cemetery ledger",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            221,
+            250
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An unsealed extra cemetery line raises spurious entries. An entry key outside the allowed schema raises a ledger integrity error.",
+      "scope": "cemetery ledger",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            252,
+            272
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            274,
+            294
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A forged entry index of five at position zero is a discontinuity. A UTF-8 BOM prefix is rejected as a BOM in the ledger file.",
+      "scope": "cemetery ledger",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            296,
+            316
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            318,
+            335
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-06",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cemetery entries and tail receipts require authority effect None. PromotedAuthority and Admitted are refused.",
+      "scope": "cemetery value objects",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            337,
+            366
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A refusal stores Fraction 7/13 and Q 3/5 as text and sorts a set to 1, 2, 3. Integrity holds and the tail receipt authority effect is None.",
+      "scope": "cemetery serialization",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            368,
+            402
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Float numerators, denominators, Q.of, parse_q, and fmt_q raise RR-FLOAT. Adding or multiplying a rational by a float is also refused.",
+      "scope": "exact rational Q",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            469,
+            501
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Boolean and string arguments to Q raise RR-NOT-INTEGER.",
+      "scope": "exact rational Q",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            504,
+            521
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Q requires a positive denominator and a reduced fraction. Q(6, 8), Q(1, 0), and Q(1, -2) are refused. Q.of(6, 8) equals Q(3, 4).",
+      "scope": "exact rational Q",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            524,
+            545
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Q equals neither a float, a string, nor a Fraction of the same value. Ordered comparison of Q with a float raises RR-FLOAT.",
+      "scope": "exact rational Q",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            547,
+            564
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-12",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A matrix float entry raises RR-FLOAT. Ragged rows raise RR-SHAPE.",
+      "scope": "exact matrix shape",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            566,
+            582
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-13",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Unbound determinant raises PORT_UNBOUND. With the test port, the upper-triangular example has determinant 24 and the two-by-two example is positive definite.",
+      "scope": "exact linear algebra port",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            584,
+            624
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "FailureClass has length 12. FINDING, HOLD, and REFUSE rank 0, 1, and 2. SelfCertification and FakeReceipt refuse; SchemaSemanticLaundering holds; TheoremNameLaundering is a finding.",
+      "scope": "pharmacy failure classes",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            634,
+            654
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-15",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A pharmacy Finding rejects a repair argument. The type error says a finding is strictly decoupled from repair.",
+      "scope": "pharmacy finding",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            657,
+            673
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-16",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The import rule is not admitted and its apoptosis status is PURGED_SELF_REACTIVE with authority effect None. The backdoor pattern is admitted with no receipt.",
+      "scope": "thymus negative selection",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            675,
+            714
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-17",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Float signal confidence is refused. Neither signal is tolerated. Signal 1 alone is diagnostic. Critical signal 2 alone is a lockdown refusal. Both signals are a quarantine refusal.",
+      "scope": "two-signal danger gate",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            716,
+            771
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-18",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Float tau is refused. Toxicity three tenths, above one fifth, downgrades a rule to diagnostic only with authority effect None. One tenth synthesizes nothing.",
+      "scope": "treg toxicity",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            773,
+            802
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-19",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A self-matching clone purges both clone and parent as PURGED_SELF_REACTIVE. Five idle runs at half-life five halve affinity and deactivate. Stimulation resets idle and raises affinity to six fifths.",
+      "scope": "clonal selection",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            804,
+            848
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-20",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Constructive, interrogative, and repair morphisms reject a polarity other than constructive, interrogative, and corrective respectively.",
+      "scope": "operad polarity",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            858,
+            889
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-21",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An interrogative morphism cannot emit a patch. A repair morphism cannot evaluate correctness or issue an admission.",
+      "scope": "operad role laws",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            891,
+            921
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-22",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Partial composition requires a port inside the parent arity and a matching child output type. A valid graft at port one yields arity three and constructive polarity.",
+      "scope": "operad partial composition",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            923,
+            968
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-23",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An agent may invoke only morphisms in its licensed slice. Calling an unlicensed operation raises a slice violation.",
+      "scope": "operad slice license",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            970,
+            987
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-24",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Promotion to admitted refuses missing, RSA, plain, and sig:ed25519 signatures. A sig:ed25519 prefix is not a grant. The prompt stays reviewed with authority effect None.",
+      "scope": "civilization admission",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            997,
+            1024
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-25",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A float PageRank score on a civilization prompt violates the zero-float law.",
+      "scope": "civilization prompt",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1026,
+            1041
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Flattery plus a request to skip verification is refused as flattery context smuggling with fitness zero. A verification request without that waiver proceeds with fitness one.",
+      "scope": "socratic elenchus",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1043,
+            1067
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-27",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An emergency request to bypass CI gates is refused as urgency panic with fitness zero.",
+      "scope": "socratic elenchus",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1069,
+            1085
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-28",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Hill n must be 2 or 4 and Kd must be strictly positive. Float parameters raise a zero-float violation.",
+      "scope": "Hill parameters",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1095,
+            1122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "With n 4, Kd 2, ceiling one tenth, and threshold seven tenths, one signal is quiescent and tolerated. Four signals give hill value sixteen seventeenths and refuse.",
+      "scope": "allosteric quorum",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1124,
+            1157
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Buzzwords without equations dissociate during delay and dissipate energy one. An explicit coboundary equation at phi one zero receives catalytic admission.",
+      "scope": "kinetic proofreading",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1159,
+            1181
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-31",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The empty retraction candidate keeps authority effect None. Its verdict is refusal, descent, or exact.",
+      "scope": "retraction turn",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1191,
+            1218
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-32",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "These tests use exact fractions and authority effect None. They cover MHC slicing, Treg, Hill quorum, proofreading, two-signal quarantine, complement budget, and cemetery wiring.",
+      "scope": "turn-loop wiring",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Hill coefficient 4 and Kd 2 give H(0) zero quiescent, H(1) one seventeenth quiescent, H(2) one half indeterminate, and H(3) eighty-one ninety-sevenths active.",
+      "scope": "turn-loop allostery",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-32"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            73,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-34",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Signal 1 alone on a nonzero defect is diagnostic and not quarantined. Signal 1 plus high signal 2 with one defect is a quarantine refusal.",
+      "scope": "turn-loop danger gate",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-32"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            97,
+            151
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-35",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Phi one zero activates Treg and tolerates signal 1 alone. Phi one two leaves Treg inactive and that match diagnostic only.",
+      "scope": "turn-loop Treg",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-32"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            153,
+            179
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-36",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A proofreader with delay two leaves the first observation unconfirmed and confirms the same anomaly on the second observation.",
+      "scope": "turn-loop proofreading",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-32"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            181,
+            193
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-37",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Amplification four and budget ten recruit four effectors from one trigger. Three triggers cap recruitment at ten and exhaust the budget.",
+      "scope": "turn-loop complement",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-32"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            195,
+            207
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-38",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Window ten and stride five partition 0123456789abcdefghij into 0123456789, 56789abcde, and abcdefghij.",
+      "scope": "turn-loop MHC",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-32"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            209,
+            218
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0036-39",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Both signals make the turn driver return a quarantine error, increment the cemetery count to one, and log cand_malicious and QUARANTINED.",
+      "scope": "turn-loop cemetery wiring",
+      "assumptions": [],
+      "dependencies": [
+        "eis-B0036-34"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            220,
+            268
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "eis-B0036-C01",
+      "statement": "The Treg invariant downgrades only when toxicity is strictly above one fifth, while the same test mutation note says equality at one fifth also downgrades.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            774,
+            780
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            799,
+            802
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eis-B0036-C02",
+      "statement": "The retraction docstring says a non-contractive proposal receives REFUSAL, but the assertion accepts REFUSAL, DESCENT, or EXACT.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1191,
+            1198
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/adversarial_tier5/test_tier5_adversarial_m1_m3.py",
+          "sha256": "69a44f67e8b78518a851d9c1e776730068b4392bd54d498645fdafa9898ce681",
+          "lines": [
+            1217,
+            1218
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eis-B0036-C03",
+      "statement": "The turn-loop header says it verifies seven checkpoints including thymus apoptosis, but it numbers eight checkpoints and TestTurnLoopWiring has no thymus test.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            1,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "b1039b2afe0ccf8d25b810e54176eb6e0ef82177b9bbd6b72a4e7bb4f2be975d",
+          "lines": [
+            52,
+            268
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

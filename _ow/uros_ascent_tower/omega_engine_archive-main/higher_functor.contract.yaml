@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:higher_functor:v0.1.0
+title: Higher Functor Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: higher_functor
+  symbol: 'F: C → D'
+  ascii_symbol: higher_functor
+  notation: 'F: C → D'
+  domain:
+  - 'source: higher_category'
+  - 'target: higher_category'
+  - 'object_map: function'
+  - 'morphism_maps: level_indexed_function_family'
+  - 'coherence_data: coherence_cells'
+  codomain:
+    description: 'A higher functor F: C → D consists of: - Object map F₀: Ob(C) → Ob(D) - For each level k, morphism map Fₖ on k-morphisms - Coherence data (compositor and unitor cells for pseudo/lax/oplax) - Functoriality conditions at each level
+
+      '
+requirements:
+  required_structures:
+  - Source and target must be compatible higher category types
+  - Functor maps preserve all levels of morphism structure
+  - Composition is preserved (strictly or with coherence)
+  - Coherence axioms hold for pseudo/lax/oplax functors
+  - Artifact hash is deterministically computed
+laws:
+- F₀ maps objects of C to objects of D
+- For each level k, Fₖ maps k-morphisms appropriately
+- F preserves composition (strictly or up to coherent isomorphism)
+- F preserves identity morphisms (strictly or up to coherent isomorphism)
+- Compositor and unitor cells satisfy pentagon and triangle axioms
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Maps serialized in canonical order
+  - Given same source, target, and functor data, must produce identical artifact hash
+relationships:
+- urn:math:contract:HigherCategory:v0.1.0 serves as Source and target higher categories
+- urn:math:contract:NaturalTransformation:v0.1.0 serves as Coherence cells are natural transformations
+negative_tests:
+- References don't resolve
+- Source/target aren't compatible higher categories
+- Fₖ doesn't map k-morphisms correctly
+- F(g ∘ f) ≠ F(g) ∘ F(f) (up to coherence)
+- Compositor/unitor axioms violated
+doctrine:
+  summary: A HigherFunctor is a morphism between higher categories (2-categories, bicategories, ∞-categories) preserving all levels of structure up to coherent equivalence. The contract validates functoriality at each level with coherence conditions.
+  non_role:
+  - Does not handle enriched functors
+  - Does not cover monoidal functor structure
+  - Does not implement functor composition (separate contract)
+wip:
+- For ∞-categories, functors are maps of simplicial sets - need to define validation for quasicategory structure preservation
+- Higher functors form higher categories themselves - should we define a HigherFunctorCategory contract?
+- Equivalences are functors with inverse up to higher iso - define separate Equivalence contract or extend this one?
+- How to handle enriched higher functors?
+- Implementation should support all five functor types (strict, pseudo, lax, oplax, infinity)
+- Coherence data structure needs to accommodate different functor types
+- Consider caching applied morphisms for performance
+- ∞-functor case requires integration with simplicial set machinery

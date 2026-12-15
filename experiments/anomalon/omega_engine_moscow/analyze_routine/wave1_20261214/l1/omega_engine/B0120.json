@@ -1,0 +1,745 @@
+{
+  "batch_id": "B0120",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0120-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Python value semantics over serde_json::Value, shared by the cochain ports.",
+      "scope": "omega_solvers::pyval",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The Python sources (sn_forms.py, sn_dispatch.py, domain/bqnf_validator.py, domain/bqnf_fsign.py, rop/refusal.py) read dynamically typed fixtures.",
+      "scope": "omega_solvers::pyval",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The Python exception class a failure corresponds to.",
+      "scope": "omega_solvers::pyval::PyErrorKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            27,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A raised Python exception: its class and str(exc).",
+      "scope": "omega_solvers::pyval::PyError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            58,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A JSON value seen as the Python object json.loads would build.",
+      "scope": "omega_solvers::pyval::Py",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            91,
+            93
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Integers stay integers at any size when serde_json carries them exactly; numbers with a fraction or exponent are floats.",
+      "scope": "omega_solvers::pyval::view",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            103,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An ordering comparison operator, for Python's rich comparisons.",
+      "scope": "omega_solvers::pyval::CmpOp",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            259,
+            261
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A hashable Python object built from JSON, with Python's equality (1 == 1.0 == True).",
+      "scope": "omega_solvers::pyval::PyKey",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+          "sha256": "46f24943863850864f178d00998aa0a5a179187a88079fd587d27d8e68f17bc4",
+          "lines": [
+            666,
+            668
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CDC application and the extremum and quantile cochains, including dynamic dyadic bucket-boundary splitting and merging under skewed streams.",
+      "scope": "omega_solvers::sales_cochain",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Each function takes the in-memory NormalFormsStore where the Python takes a SQLite connection.",
+      "scope": "omega_solvers::sales_cochain",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bucket widths and thresholds of the quantile cochain (the Python keyword defaults).",
+      "scope": "omega_solvers::sales_cochain::BucketSettings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            22,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One sales CDC event as apply_sales_cdc receives it.",
+      "scope": "omega_solvers::sales_cochain::SalesCdcEvent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            51,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A DELETE whose old image is looked up from base_sales.",
+      "scope": "omega_solvers::sales_cochain::delete",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            73,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "An UPDATE whose old image is looked up from base_sales.",
+      "scope": "omega_solvers::sales_cochain::update",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            77,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The Python signature also takes bucket_width, which it never reads.",
+      "scope": "omega_solvers::sales_cochain::quantile_cochain_remove",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            303,
+            306
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Checks the structural invariants of region_quantile_cochain: mass conservation against base_sales, positive counts and non-degenerate intervals, pairwise disjoint ordered intervals, and exact point-to-bucket membership.",
+      "scope": "omega_solvers::sales_cochain::verify_quantile_cochain_invariants",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+          "sha256": "2d4ddb20976502eb992effe1e76c855ac2c4614a8163675c4e7296f62d15541c",
+          "lines": [
+            488,
+            492
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "In-memory tables standing in for the SQLite schema the Python evaluator installs.",
+      "scope": "omega_solvers::store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            1,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Replaces the tables of normal_forms_schema.sql (and the null-totality fences of schema_totality.py) that sales_cochain.py, bqnf_extrema.py, bqnf_repair.py and relational_eval.py read and write.",
+      "scope": "omega_solvers::store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            1,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-19",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A REAL value as SQLite stores it: NaN is NULL, -0.0 reads back as 0.0.",
+      "scope": "omega_solvers::store::real",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            22,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A stored, non-NULL REAL used as part of a key (ordered as SQLite orders REALs).",
+      "scope": "omega_solvers::store::RealKey",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            33,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-21",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "None when the value would be stored as NULL.",
+      "scope": "omega_solvers::store::new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            38,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "SQLite SUM() over REAL values: Kahan-Babuska-Neumaier compensation (SQLite 3.43 and later), NULL for no rows.",
+      "scope": "omega_solvers::store::sqlite_sum",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            64,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One row of student_enrollments_1nf (keyed by student_id, course_code).",
+      "scope": "omega_solvers::store::Enrollment1nf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            171,
+            173
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "UPDATE base_sales SET region = ?, amount = ?",
+      "scope": "omega_solvers::store::update_sale",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+          "sha256": "a3171c31a9497eea232d066db54f5938e8d181d77a16a0788a5475a7699a4725",
+          "lines": [
+            238,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The FD chase for join-dependency implication, lossless-join checks and chase confluence over rule orders.",
+      "scope": "omega_solvers::chase",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/chase.rs",
+          "sha256": "0a5ff83a86a452f45fee1ba5bb503e9823ba6eed5e776ba1cd4faae8d2ffb396",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-26",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Budget exhaustion stays BudgetUnknown, never a proof of non-implication.",
+      "scope": "omega_solvers::chase",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/chase.rs",
+          "sha256": "0a5ff83a86a452f45fee1ba5bb503e9823ba6eed5e776ba1cd4faae8d2ffb396",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Rule orders the confluence check enumerates at most (8!",
+      "scope": "omega_solvers::chase::MAX_CONFLUENCE_RULES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/chase.rs",
+          "sha256": "0a5ff83a86a452f45fee1ba5bb503e9823ba6eed5e776ba1cd4faae8d2ffb396",
+          "lines": [
+            11,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0120-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Equivalence classes of tableau cells by their symbol, sorted.",
+      "scope": "omega_solvers::chase::cell_partition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/chase.rs",
+          "sha256": "0a5ff83a86a452f45fee1ba5bb503e9823ba6eed5e776ba1cd4faae8d2ffb396",
+          "lines": [
+            276,
+            277
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/pyval.rs",
+      "lines": [
+        20,
+        25
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/sales_cochain.rs",
+      "lines": [
+        15,
+        20
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/store.rs",
+      "lines": [
+        18,
+        20
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/chase.rs",
+      "lines": [
+        6,
+        9
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    }
+  ]
+}

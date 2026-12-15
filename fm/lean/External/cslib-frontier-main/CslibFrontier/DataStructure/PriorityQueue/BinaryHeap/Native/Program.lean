@@ -1,0 +1,510 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.DataStructure.PriorityQueue.BinaryHeap.Native.Backend
+public import CslibFrontier.DataStructure.PriorityQueue.BinaryHeap.Native.Initialize
+public import CslibFrontier.DataStructure.PriorityQueue.WordRAM.Basic
+
+/-!
+# The binary heap's uniform native register interface
+
+The existing `PQCode` interface keeps its three independent nonzero tag bits. It does not encode
+five operation tags as a single word, so a one-bit heap domain is not strengthened by dispatch.
+Operation bodies are the existing Backend family. Its bank also includes the two certified
+initialization routines before the register count is chosen.
+
+## Main definitions
+
+* `family`: the five operation bodies and two existing initialization certificates.
+* `code`: the existing priority-queue ABI, with a paid native dispatcher and result-key copy.
+
+## Main results
+
+* `span_exec`, `setup_registers`: actual reservation and metadata computation on this register ABI.
+* `initFresh_exec`: the compact local-zero fresh initializer, with whole-memory identity.
+
+Method correctness still requires live argument delivery, persistent layout fields and the source
+heap invariant. No old clock or register count is inherited by this interface.
+-/
+
+public section
+
+namespace Cslib.DataStructure.PriorityQueue.BinaryHeap.Native.Program
+
+open Cslib.WordRAM Cslib.WordRAM.Realization Cslib.DataStructure
+open Cslib.DataStructure.PriorityQueue.WordRAM
+
+/-- The two initialization routines, fixed before every runtime dimension and base. -/
+@[expose] noncomputable def initialization : Fin 2 → Certificate .exact :=
+  ![Certificate.ofRealizes Initialize.realizes_reserve,
+    Certificate.ofRealizes Initialize.realizes_metadata]
+
+/-- One static register family for all methods and both initialization routines. -/
+@[expose] noncomputable def family : Fin 5 ⊕ Fin 2 → Certificate .exact :=
+  Sum.elim certificates initialization
+
+/-- The runtime parameter-independent register count. -/
+noncomputable abbrev registers := Backend.registers family
+
+/-- The common method-argument positions: n, count address, count length, base, handle and key. -/
+noncomputable def argument (i : Fin 6) : Fin registers := Backend.src family (.inl 2) i
+
+/-- Four common result/scratch slots, also used for three tag bits and a staged zero. -/
+noncomputable def bank (i : Fin 4) : Fin registers :=
+  Backend.tmp family (.inr 1) ⟨i.val, by have := i.isLt; change i.val < 3 + _ + 1; omega⟩
+
+/-- The persistent/payload ABI uses the existing common Backend source positions. -/
+theorem argument_source (i : Fin 6) : argument i = Backend.src family (.inl 2) i := (rfl)
+
+private theorem argument_injective : Function.Injective argument :=
+  Backend.src_injective family (.inl 2)
+
+private theorem bank_injective : Function.Injective bank := fun _ _ h =>
+  Fin.ext (Fin.mk.inj (Backend.tmp_injective family (.inr 1) h))
+
+private theorem bank_ne_argument (i : Fin 4) (j : Fin 6) : bank i ≠ argument j :=
+  (Backend.src_ne_tmp family (.inl 2) (.inr 1) j _).symm
+
+private theorem argument_ne_frontier (i : Fin 6) :
+    argument i ≠ Backend.frontier family := Backend.src_ne_frontier _ _ _
+
+private theorem bank_ne_frontier (i : Fin 4) :
+    bank i ≠ Backend.frontier family := Backend.tmp_ne_frontier _ _ _
+
+private noncomputable def reserveScratch
+    (i : Fin (1 + Initialize.realizes_reserve.scratchSize + 1)) : Fin registers :=
+  if i.val = 0 then argument 3 else
+    Backend.tmp family (.inr 0) ⟨i.val - 1, by
+      have := i.isLt
+      change i.val - 1 < 1 + Initialize.realizes_reserve.scratchSize + 1
+      omega⟩
+
+private noncomputable def metadataScratch
+    (i : Fin (3 + Initialize.realizes_metadata.scratchSize + 1)) : Fin registers :=
+  if i.val = 0 then bank 0 else if i.val = 1 then argument 1 else
+    if i.val = 2 then argument 2 else
+      Backend.tmp family (.inr 1) ⟨i.val - 2, by
+        have := i.isLt
+        change i.val - 2 < 3 + Initialize.realizes_metadata.scratchSize + 1
+        omega⟩
+
+/-- Reserve the compact 3n+1 span, returning its old frontier in the persistent base slot. -/
+private noncomputable def reserve : Code .exact registers :=
+  Initialize.realizes_reserve.code (Backend.frontier family) (fun _ => argument 0) reserveScratch
+
+/-- Stage the count address and length while retaining the live dimension and base inputs. -/
+private noncomputable def setup : Code .exact registers :=
+  Initialize.realizes_metadata.code (Backend.frontier family)
+    ![argument 0, argument 3] metadataScratch
+
+/-- A key lookup returns an OptionNat pair; the established PQ ABI places its key in slot two. -/
+private noncomputable def get : Code .exact registers :=
+  .seq (Backend.code family (.inl 1)) (.op (.copy (bank 2) (bank 1)))
+
+/-- One paid zero staging and three tests dispatch the independent flag bits. -/
+private noncomputable def dispatch : Code .exact registers :=
+  .seq (.op (.const (bank 3) 0)) <|
+    .branch (.eq (bank 0) (bank 3))
+      (.branch (.eq (bank 1) (bank 3))
+        (.branch (.eq (bank 2) (bank 3)) (Backend.code family (.inl 0)) get)
+        (.branch (.eq (bank 2) (bank 3))
+          (Backend.code family (.inl 2)) (Backend.code family (.inl 3))))
+      (Backend.code family (.inl 4))
+
+/-- The existing uniform priority-queue ABI, with no runtime-sized native tag. -/
+noncomputable def code : PQCode .exact registers where
+  allocSpan := reserve
+  initSetup := setup
+  code := dispatch
+  frontierReg := Backend.frontier family
+  baseReg := argument 3
+  initParams := ![argument 0]
+  curReg := bank 0
+  zeroReg := bank 1
+  oneReg := bank 2
+  incCur := .exactBin .add (bank 0) (bank 0) (bank 2)
+  input r := decide (r = bank 0 ∨ r = bank 1 ∨ r = bank 2 ∨
+    r = argument 4 ∨ r = argument 5)
+  output := bank 0
+  nReg := argument 0
+  tag2 := bank 0
+  tag1 := bank 1
+  tag0 := bank 2
+  argV := argument 4
+  argK := argument 5
+  outFlag := bank 0
+  outV := bank 1
+  outK := bank 2
+  initParams_eq := rfl
+  nReg_ne_frontier := argument_ne_frontier 0
+  args_nodup := by
+    have h01 : bank 0 ≠ bank 1 := bank_injective.ne (by decide)
+    have h02 : bank 0 ≠ bank 2 := bank_injective.ne (by decide)
+    have h12 : bank 1 ≠ bank 2 := bank_injective.ne (by decide)
+    have h45 : argument 4 ≠ argument 5 := argument_injective.ne (by decide)
+    simp only [List.nodup_cons, List.mem_cons, not_or,
+      List.not_mem_nil, List.nodup_nil, not_false_eq_true, and_true]
+    exact ⟨⟨h01, h02, bank_ne_argument 0 4, bank_ne_argument 0 5⟩,
+      ⟨⟨h12, bank_ne_argument 1 4, bank_ne_argument 1 5⟩,
+        ⟨⟨bank_ne_argument 2 4, bank_ne_argument 2 5⟩, h45⟩⟩⟩
+  tag2_input := by simp
+  tag1_input := by simp
+  tag0_input := by simp
+  argV_input := by simp
+  argK_input := by simp
+  output_eq := rfl
+
+/-- The ABI uses the common native frontier register. -/
+theorem code_frontier : code.frontierReg = Backend.frontier family := (rfl)
+
+/-- The runtime dimension occupies the first method-argument position. -/
+theorem code_nReg : code.nReg = argument 0 := (rfl)
+
+/-- The persistent compact base occupies the fourth method-argument position. -/
+theorem code_baseReg : code.baseReg = argument 3 := (rfl)
+
+/-- Operation argument delivery preserves the frontier. -/
+theorem code_input_frontier : code.input (Backend.frontier family) = false := by
+  change decide (_ ∨ _ ∨ _ ∨ _ ∨ _) = false
+  simp only [decide_eq_false_iff_not, not_or]
+  exact ⟨(bank_ne_frontier 0).symm, (bank_ne_frontier 1).symm,
+    (bank_ne_frontier 2).symm, (argument_ne_frontier 4).symm,
+    (argument_ne_frontier 5).symm⟩
+
+/-- Operation argument delivery preserves all four persistent layout words. -/
+theorem code_input_argument (i : Fin 4) : code.input (argument (i.castAdd 2)) = false := by
+  change decide (_ ∨ _ ∨ _ ∨ _ ∨ _) = false
+  simp only [decide_eq_false_iff_not, not_or]
+  exact ⟨(bank_ne_argument 0 (i.castAdd 2)).symm, (bank_ne_argument 1 (i.castAdd 2)).symm,
+    (bank_ne_argument 2 (i.castAdd 2)).symm, argument_injective.ne (Fin.ne_of_lt i.isLt),
+    argument_injective.ne (Fin.ne_of_lt (Nat.lt_succ_of_lt i.isLt))⟩
+
+/-- The optional-result presence flag uses the first common output slot. -/
+theorem code_outFlag : code.outFlag = bank 0 := (rfl)
+
+/-- An extracted handle uses the second common output slot. -/
+theorem code_outV : code.outV = bank 1 := (rfl)
+
+/-- The established PQ key output uses the third common output slot. -/
+theorem code_outK : code.outK = bank 2 := (rfl)
+
+private theorem output_bank_aux (i : Fin 5) (j : Fin (certificates i).l) (a : Fin 4)
+    (he : j.val = a.val) :
+    Backend.tmp family (.inl i) (Fin.castAdd ((certificates i).realizes.scratchSize + 1) j) =
+      bank a := Backend.tmp_eq_of_val_eq family (.inl i) (.inr 1) he
+
+/-- Each selected body's output position is the same position in the common ABI bank. -/
+theorem output_bank (i : Fin 5) (j : Fin (certificates i).l) (a : Fin 4)
+    (he : j.val = a.val) :
+    Backend.tmp family (.inl i) (Fin.castAdd ((certificates i).realizes.scratchSize + 1) j) =
+      bank a := output_bank_aux i j a he
+
+private theorem clear_nodup_aux :
+    [code.curReg, code.zeroReg, code.oneReg, code.baseReg, code.frontierReg].Nodup := by
+  change [bank 0, bank 1, bank 2, argument 3, Backend.frontier family].Nodup
+  simp only [List.nodup_cons, List.mem_cons, not_or, List.not_mem_nil, List.nodup_nil,
+    not_false_eq_true, and_true, bank_injective.ne_iff]
+  exact ⟨⟨by decide, by decide, bank_ne_argument 0 3, bank_ne_frontier 0⟩,
+    ⟨⟨by decide, bank_ne_argument 1 3, bank_ne_frontier 1⟩,
+      ⟨⟨bank_ne_argument 2 3, bank_ne_frontier 2⟩, argument_ne_frontier 3⟩⟩⟩
+
+/-- The existing generic zero-fill routine has five distinct registers on this ABI. -/
+theorem clear_nodup :
+    [code.curReg, code.zeroReg, code.oneReg, code.baseReg, code.frontierReg].Nodup :=
+  clear_nodup_aux
+
+private theorem params_not_clear_aux (i : Fin 1) :
+    code.initParams i ∉ [code.curReg, code.zeroReg, code.oneReg] := by
+  rcases Subsingleton.elim i 0 with rfl
+  simp only [code, Matrix.cons_val_zero, List.mem_cons, List.not_mem_nil, or_false, not_or]
+  exact ⟨(bank_ne_argument 0 0).symm, (bank_ne_argument 1 0).symm, (bank_ne_argument 2 0).symm⟩
+
+/-- Generic zero-fill retains the runtime dimension parameter. -/
+theorem params_not_clear (i : Fin 1) :
+    code.initParams i ∉ [code.curReg, code.zeroReg, code.oneReg] := params_not_clear_aux i
+
+private theorem incCur_eval_aux {w : ℕ} {x : Data registers}
+    (hone : x.regs code.oneReg = 1) (hfit : Fits w (x.regs code.curReg + 1)) :
+    code.incCur.eval w x = some (x.set code.curReg (x.regs code.curReg + 1)) := by
+  dsimp only [code] at hone hfit ⊢
+  simp only [Op.eval_exactBin, BinOp.evalExact, hone, Option.bind_some, Data.put_of_fits hfit]
+
+/-- The generic clear loop's increment is the original exact addition, under its visible fit. -/
+theorem incCur_eval {w : ℕ} {x : Data registers} (hone : x.regs code.oneReg = 1)
+    (hfit : Fits w (x.regs code.curReg + 1)) :
+    code.incCur.eval w x = some (x.set code.curReg (x.regs code.curReg + 1)) :=
+  incCur_eval_aux hone hfit
+
+private theorem method_src_eq_argument (i : Fin 5) (j : Fin (certificates i).k) (a : Fin 6)
+    (he : j.val = a.val) : Backend.src family (.inl i) j = argument a :=
+  Backend.src_eq_of_val_eq family (.inl i) (.inl 2) he
+
+private theorem src_layoutWords {n : ℕ} {L : Memory.Layout n} {x : Data registers}
+    (hl : ∀ i : Fin 4, x.regs (argument (i.castAdd 2)) = layoutWords ⟨n, L⟩ i)
+    (t : Fin 5) (f : Fin 4 → Fin (family (.inl t)).k) (hf : ∀ i, (f i).val = i.val)
+    (i : Fin 4) :
+    x.regs (Backend.src family (.inl t) (f i)) = layoutWords ⟨n, L⟩ i :=
+  (congrArg x.regs (method_src_eq_argument t (f i) (i.castAdd 2) (hf i))).trans (hl i)
+
+private theorem src_indexWords {n v : ℕ} {L : Memory.Layout n} {x : Data registers}
+    (hl : ∀ i : Fin 4, x.regs (argument (i.castAdd 2)) = layoutWords ⟨n, L⟩ i)
+    (hv : x.regs code.argV = v)
+    (t : Fin 5) (f : Fin (4 + 1) → Fin (family (.inl t)).k) (hf : ∀ j, (f j).val = j.val) :
+    ∀ j : Fin (4 + 1),
+      x.regs (Backend.src family (.inl t) (f j)) = indexWords (⟨n, L⟩, v) j :=
+  Fin.addCases
+    (fun i => by
+      rw [indexWords, appendWords_castAdd]
+      exact src_layoutWords hl t (f ∘ Fin.castAdd 1) (fun i => hf (i.castAdd 1)) i)
+    (fun i => Subsingleton.elim i 0 ▸ by
+      rw [indexWords, appendWords_natAdd]
+      exact (congrArg x.regs (method_src_eq_argument t _ 4 (hf _))).trans hv)
+
+private theorem src_updateWords {n v k : ℕ} {L : Memory.Layout n} {x : Data registers}
+    (hl : ∀ i : Fin 4, x.regs (argument (i.castAdd 2)) = layoutWords ⟨n, L⟩ i)
+    (hv : x.regs code.argV = v) (hk : x.regs code.argK = k)
+    (t : Fin 5) (f : Fin ((4 + 1) + 1) → Fin (family (.inl t)).k)
+    (hf : ∀ j, (f j).val = j.val) :
+    ∀ j : Fin ((4 + 1) + 1),
+      x.regs (Backend.src family (.inl t) (f j)) = updateWords ((⟨n, L⟩, v), k) j :=
+  Fin.addCases
+    (fun j => by
+      rw [updateWords, appendWords_castAdd]
+      exact src_indexWords hl hv t (f ∘ Fin.castAdd 1) (fun j => hf (j.castAdd 1)) j)
+    (fun i => Subsingleton.elim i 0 ▸ by
+      rw [updateWords, appendWords_natAdd]
+      exact (congrArg x.regs (method_src_eq_argument t _ 5 (hf _))).trans hk)
+
+/-- The existing PQ calling convention delivers the actual selected body's live words; layouts
+and operation payloads are runtime values in the same fixed bank. No prepare step is assumed. -/
+theorem method_arguments {n K : ℕ} (L : Memory.Layout n) (x : Data registers)
+    (o : IndexedMinPQ.Op n)
+    (hl : ∀ i : Fin 4, x.regs (argument (i.castAdd 2)) = layoutWords ⟨n, L⟩ i)
+    (ha : PQCode.argMatch code o x.regs) :
+    x.regs ∘ Backend.src family (.inl ((backend n K L).tag o)) =
+      (certificates ((backend n K L).tag o)).input ((backend n K L).arg o) := by
+  cases o with
+  | isEmpty => exact funext (src_layoutWords hl 0 id fun _ => rfl)
+  | getKey v =>
+    rcases ha with ⟨_, _, _, hv⟩
+    exact funext (src_indexWords hl hv 1 id fun _ => rfl)
+  | insert v k =>
+    rcases ha with ⟨_, _, _, hv, hk⟩
+    exact funext (src_updateWords hl hv hk 2 id fun _ => rfl)
+  | decreaseKey v k =>
+    rcases ha with ⟨_, _, _, hv, hk⟩
+    exact funext (src_updateWords hl hv hk 3 id fun _ => rfl)
+  | extractMin => exact funext (src_layoutWords hl 4 id fun _ => rfl)
+
+private noncomputable def finish {n : ℕ} (o : IndexedMinPQ.Op n)
+    (y : Data registers) : Data registers :=
+  match o with
+  | .getKey _ => y.set (bank 2) (y.regs (bank 1))
+  | _ => y
+
+private theorem staged_zero_cond (x : Data registers) (i : Fin 4) (hi : i ≠ 3) :
+    (.eq (bank i) (bank 3) : Cond registers).Holds (x.set (bank 3) 0) ↔
+      x.regs (bank i) = 0 := by
+  simp [Cond.Holds, Data.set_regs, bank_injective.ne hi]
+
+/-- Only the ABI wrapper is charged here: the actual zero staging, existing conditional rules,
+and lookup key copy. The supplied body execution is not replaced or hand-stepped. -/
+private theorem dispatch_exec {w n K : ℕ} (L : Memory.Layout n) (x : Data registers)
+    (o : IndexedMinPQ.Op n) (ha : PQCode.argMatch code o x.regs)
+    {y : Data registers} {N : ℕ}
+    (he : ExecWithin w (Backend.code family (.inl ((backend n K L).tag o)))
+      (x.set (bank 3) 0) y N) :
+    ExecWithin w code.code x (finish o y) (N + 6) := by
+  have hc := ExecWithin.const (B := Basis.exact) (x := x) (d := bank 3) (fits_zero w)
+  have hp0 := staged_zero_cond x 0 (by decide)
+  have hp1 := staged_zero_cond x 1 (by decide)
+  have hp2 := staged_zero_cond x 2 (by decide)
+  cases o with
+  | isEmpty =>
+    rcases ha with ⟨h2, h1, h0⟩
+    exact (hc.seq (.branch_pos (hp0.mpr h2)
+      (.branch_pos (hp1.mpr h1) (.branch_pos (hp2.mpr h0) he)))).mono (by omega)
+  | getKey v =>
+    rcases ha with ⟨h2, h1, h0, _⟩
+    have hget := he.seq (ExecWithin.copy (x := y) (d := bank 2) (s := bank 1))
+    exact (hc.seq (.branch_pos (hp0.mpr h2)
+      (.branch_pos (hp1.mpr h1) (.branch_neg (mt hp2.mp h0) hget)))).mono (by omega)
+  | insert v k =>
+    rcases ha with ⟨h2, h1, h0, _, _⟩
+    exact (hc.seq (.branch_pos (hp0.mpr h2)
+      (.branch_neg (mt hp1.mp h1) (.branch_pos (hp2.mpr h0) he)))).mono (by omega)
+  | decreaseKey v k =>
+    rcases ha with ⟨h2, h1, h0, _, _⟩
+    exact (hc.seq (.branch_pos (hp0.mpr h2)
+      (.branch_neg (mt hp1.mp h1) (.branch_neg (mt hp2.mp h0) he)))).mono (by omega)
+  | extractMin =>
+    exact (hc.seq (.branch_neg (mt hp0.mp ha) he)).mono (by omega)
+
+/-- The paid zero staging preserves the source memory and all persistent layout words. -/
+theorem stage_zero {w : ℕ} (x : Data registers) (hx : x.Bounded w) :
+    (x.set (bank 3) 0).Bounded w ∧
+      memoryState (Backend.frontier family) (x.set (bank 3) 0) =
+        memoryState (Backend.frontier family) x ∧
+      ∀ i : Fin 4, (x.set (bank 3) 0).regs (argument (i.castAdd 2)) =
+        x.regs (argument (i.castAdd 2)) :=
+  ⟨(Exec.const (B := Basis.exact) (d := bank 3) (fits_zero w)).bounded hx,
+    Memory.State.ext rfl (Function.update_of_ne (bank_ne_frontier 3).symm 0 x.regs),
+    fun i => Function.update_of_ne (bank_ne_argument 3 (i.castAdd 2)).symm 0 x.regs⟩
+
+/-- Every selected method's live input words survive the actual zero staging. -/
+theorem stage_zero_input (i : Fin 5) (x : Data registers) :
+    (x.set (bank 3) 0).regs ∘ Backend.src family (.inl i) =
+      x.regs ∘ Backend.src family (.inl i) :=
+  funext fun j => Function.update_of_ne (Backend.src_ne_tmp family (.inl i) (.inr 1) j _) _ _
+
+/-- Lift a selected body's actual native execution through the paid raw ABI dispatcher. Only
+lookup copies the body key from its OptionNat slot into the established PQ output-key slot. -/
+theorem wrap_body {w n K : ℕ} (L : Memory.Layout n) (x : Data registers)
+    (o : IndexedMinPQ.Op n) (ha : PQCode.argMatch code o x.regs)
+    {y : Data registers} {N : ℕ}
+    (he : ExecWithin w (Backend.code family (.inl ((backend n K L).tag o)))
+      (x.set (bank 3) 0) y N) (hy : y.Bounded w) :
+    ∃ z, ExecWithin w code.code x z (N + 6) ∧ z.Bounded w ∧ z.mem = y.mem ∧
+      z.regs code.frontierReg = y.regs code.frontierReg ∧
+      (∀ i : Fin 4, z.regs (argument (i.castAdd 2)) = y.regs (argument (i.castAdd 2))) ∧
+      z.regs code.outFlag = y.regs code.outFlag ∧ z.regs code.outV = y.regs code.outV ∧
+      z.regs code.outK =
+        (match o with | .getKey _ => y.regs code.outV | _ => y.regs code.outK) := by
+  refine ⟨finish o y, dispatch_exec L x o ha he, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+    try (cases o <;> rfl)
+  · cases o <;> first
+    | exact hy
+    | exact (Exec.copy (B := Basis.exact) (d := bank 2) (s := bank 1)).bounded hy
+  · intro i
+    cases o <;> try rfl
+    exact Function.update_of_ne (bank_ne_argument 2 (i.castAdd 2)).symm _ _
+
+private theorem reserve_layout :
+    Function.Injective reserveScratch ∧
+      (∀ (_i : Fin 1) j, argument 0 ≠ reserveScratch j) ∧
+      (∀ j, reserveScratch j ≠ Backend.frontier family) := by
+  refine ⟨fun i j he => ?_, fun _ j => ?_, fun j => ?_⟩
+  · dsimp only [reserveScratch] at he
+    split_ifs at he
+    · exact Fin.ext (by omega)
+    · exact (Backend.src_ne_tmp family (.inl 2) (.inr 0) (3 : Fin 6) _ he).elim
+    · exact (Backend.src_ne_tmp family (.inl 2) (.inr 0) (3 : Fin 6) _ he.symm).elim
+    · have hv := congrArg Fin.val (Backend.tmp_injective family (.inr 0) he)
+      exact Fin.ext (by dsimp only at hv; omega)
+  · dsimp only [reserveScratch]
+    split_ifs
+    exacts [argument_injective.ne (by decide),
+      Backend.src_ne_tmp family (.inl 2) (.inr 0) (0 : Fin 6) _]
+  · dsimp only [reserveScratch]
+    split_ifs
+    exacts [argument_ne_frontier 3, Backend.tmp_ne_frontier family (.inr 0) _]
+
+/-- Actual compact reservation from arbitrary bounded native data. It preserves every cell and
+its live dimension parameter; no host argument installation or zeroing is substituted. -/
+theorem span_exec {w n base : ℕ} (x : Data registers) (hx : x.Bounded w)
+    (hfront : x.regs code.frontierReg = base) (hn : x.regs code.nReg = n)
+    (hfit : Fits w (base + PriorityQueue.BinaryHeap.space n)) :
+    ∃ y, ExecWithin w code.allocSpan x y (2 * Initialize.realizes_reserve.factor) ∧
+      y.Bounded w ∧ y.mem = x.mem ∧ y.regs code.baseReg = base ∧
+      y.regs code.frontierReg = base + PriorityQueue.BinaryHeap.space n ∧
+      y.regs code.nReg = n := by
+  have hin : x.regs ∘ (fun _ : Fin 1 => argument 0) =
+      WordEncoding.encode (α := ℕ) n := funext fun _ => hn
+  obtain ⟨y, hy, hb, hm, hf, ho, hframe⟩ := Initialize.reserve_exec
+    (Backend.frontier family) (fun _ => argument 0) reserveScratch reserve_layout.1
+    reserve_layout.2.1 reserve_layout.2.2 (fun _ => argument_ne_frontier 0) x hx hin
+    (hfront ▸ hfit)
+  exact ⟨y, hy, hb, hm, ho.trans hfront, hfront ▸ hf,
+    (hframe (argument 0) (argument_ne_frontier 0) fun j => (reserve_layout.2.1 0 j).symm).trans hn⟩
+
+private theorem metadataScratch_injective : Function.Injective metadataScratch := by
+  intro i j he
+  dsimp only [metadataScratch, bank] at he
+  split_ifs at he
+  all_goals first
+  | exact Fin.ext (by omega)
+  | exact Fin.ext (by
+      have hv := congrArg Fin.val (Backend.tmp_injective family (.inr 1) he)
+      dsimp only at hv; omega)
+  | exact absurd (congrArg Fin.val (argument_injective he)) (by omega)
+  | exact (Backend.src_ne_tmp family (.inl 2) (.inr 1) _ _ he).elim
+  | exact (Backend.src_ne_tmp family (.inl 2) (.inr 1) _ _ he.symm).elim
+
+private theorem metadataScratch_ne_argument
+    (i : Fin (3 + Initialize.realizes_metadata.scratchSize + 1)) (j : Fin 6)
+    (hj1 : j ≠ 1) (hj2 : j ≠ 2) : metadataScratch i ≠ argument j := by
+  dsimp only [metadataScratch, bank]
+  split_ifs
+  exacts [(Backend.src_ne_tmp family (.inl 2) (.inr 1) j _).symm,
+    argument_injective.ne hj1.symm, argument_injective.ne hj2.symm,
+    (Backend.src_ne_tmp family (.inl 2) (.inr 1) j _).symm]
+
+private theorem metadataScratch_ne_frontier
+    (i : Fin (3 + Initialize.realizes_metadata.scratchSize + 1)) :
+    metadataScratch i ≠ Backend.frontier family := by
+  dsimp only [metadataScratch]
+  split_ifs
+  exacts [bank_ne_frontier 0, argument_ne_frontier 1, argument_ne_frontier 2,
+    Backend.tmp_ne_frontier family (.inr 1) _]
+
+/-- Charged metadata setup on the actual native register ABI, preserving every memory cell.
+Only the count address/length and private scratch are written. -/
+theorem setup_registers {w n base : ℕ} (x : Data registers) (hx : x.Bounded w)
+    (hn : x.regs code.nReg = n) (hb : x.regs code.baseReg = base)
+    (hfit : Fits w (base + PriorityQueue.BinaryHeap.space n)) :
+    ∃ y, ExecWithin w code.initSetup x y Initialize.realizes_metadata.factor ∧
+      y.Bounded w ∧ y.mem = x.mem ∧ y.regs code.frontierReg = x.regs code.frontierReg ∧
+      y.regs code.nReg = n ∧ y.regs code.baseReg = base ∧
+      y.regs (argument 1) = base + n ∧ y.regs (argument 2) = 1 := by
+  have hin : x.regs ∘ ![argument 0, argument 3] =
+      WordEncoding.encode (α := ℕ × ℕ) (n, base) := funext fun i => by
+    fin_cases i
+    exacts [hn, hb]
+  have hd : ∀ (i : Fin 2) j, ![argument 0, argument 3] i ≠ metadataScratch j := fun i j => by
+    fin_cases i <;> exact (metadataScratch_ne_argument j _ (by decide) (by decide)).symm
+  have hs : ∀ i : Fin 2, ![argument 0, argument 3] i ≠ Backend.frontier family := fun i => by
+    fin_cases i <;> exact argument_ne_frontier _
+  obtain ⟨y, hy, hbounded, hm, ho, _, hframe⟩ := Initialize.metadata_exec
+    (Backend.frontier family) ![argument 0, argument 3] metadataScratch
+    metadataScratch_injective hd metadataScratch_ne_frontier hs (n, base) x hx hin hfit
+  exact ⟨y, hy, hbounded, congrArg Memory.State.mem hm, congrArg Memory.State.frontier hm,
+    (hframe _ (argument_ne_frontier 0)
+      (fun i => metadataScratch_ne_argument i 0 (by decide) (by decide))).trans hn,
+    (hframe _ (argument_ne_frontier 3)
+      (fun i => metadataScratch_ne_argument i 3 (by decide) (by decide))).trans hb,
+    ho 1, ho 2⟩
+
+/-- The actual compact fresh initializer preserves the entire old memory. Its local-zero domain
+is exactly the original 3n+1 block, and its code and constant clock precede all runtime values.
+This one-run statement is not a globally composable allocator with a local precondition. -/
+theorem initFresh_exec {w n base : ℕ} (x : Data registers) (hx : x.Bounded w)
+    (hfront : x.regs code.frontierReg = base) (hn : x.regs code.nReg = n)
+    (hfit : Fits w (base + PriorityQueue.BinaryHeap.space n))
+    (hz : ∀ a, (Block.mk base (PriorityQueue.BinaryHeap.space n)).Owns a →
+      x.mem a = 0) :
+    ∃ y, ExecWithin w code.initFresh x y
+        (2 * Initialize.realizes_reserve.factor + Initialize.realizes_metadata.factor) ∧
+      y.Bounded w ∧ y.mem = x.mem ∧
+      y.regs code.frontierReg = base + PriorityQueue.BinaryHeap.space n ∧
+      y.regs code.nReg = n ∧ y.regs code.baseReg = base ∧
+      y.regs (argument 1) = base + n ∧ y.regs (argument 2) = 1 ∧
+      Memory.Inv (Memory.compactLayout n base) (memoryState code.frontierReg y) ∧
+      Memory.abs (Memory.compactLayout n base) (memoryState code.frontierReg y) =
+        IndexedMinPQ.empty n := by
+  obtain ⟨z, hzrun, hzbounded, hzmem, hzbase, hzfront, hzn⟩ := span_exec x hx hfront hn hfit
+  obtain ⟨y, hyrun, hybounded, hymem, hyfront, hyn, hybase, hysize, hylen⟩ :=
+    setup_registers z hzbounded hzn hzbase hfit
+  have hmem : y.mem = x.mem := hymem.trans hzmem
+  have hf : y.regs code.frontierReg = base + PriorityQueue.BinaryHeap.space n :=
+    hyfront.trans hzfront
+  exact ⟨y, hzrun.seq hyrun, hybounded, hmem, hf, hyn, hybase, hysize, hylen,
+    Memory.inv_compactLayout (s := memoryState code.frontierReg y) hf.symm.le
+      fun a ha => (congrFun hmem a).trans (hz a ha)⟩
+
+end Cslib.DataStructure.PriorityQueue.BinaryHeap.Native.Program

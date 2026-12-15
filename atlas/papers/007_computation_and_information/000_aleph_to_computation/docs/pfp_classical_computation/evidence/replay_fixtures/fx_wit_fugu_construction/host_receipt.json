@@ -1,0 +1,30 @@
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "accepted": true,
+  "terminal": "HOST_ACCEPTED",
+  "errors": [],
+  "checker_sha256": "sha256:a48373d6faebdef607b3283b365e95a2c580c3efc78760d9657fa990d2aa1106",
+  "transition_meta": {
+    "outcome_kind": "VALID_CONSTRUCTION",
+    "u0_carrier_size": 2,
+    "config_count": 3,
+    "is_irreversible": true,
+    "is_idempotent": true,
+    "term_count": 4,
+    "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+    "verified_levels": [
+      "L1_SUPPLIED_FINITE_COMPUTATION",
+      "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+      "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+    ],
+    "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+    "unmet_levels": {
+      "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+      "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+    },
+    "equivariant_map_count": 3,
+    "equivariant_noninjective_count": 1
+  }
+}

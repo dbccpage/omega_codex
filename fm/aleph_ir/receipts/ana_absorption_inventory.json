@@ -1,0 +1,34 @@
+{
+  "schema": "aleph_ir.ana_absorption_inventory/v1",
+  "absorption": "not-performed",
+  "reason": "A pointer is not absorption. No owner paper.md was rewritten.",
+  "inputs": [
+    {"path": "atlas/papers/002_finite_obstruction_calculus", "exists": true},
+    {"path": "atlas/papers/003_projection_obstruction", "exists": true},
+    {"path": "atlas/papers/008_proposal_fidelity_protocol", "exists": true},
+    {"path": "atlas/papers/007_computation_and_information", "exists": true},
+    {"path": "atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action", "exists": true},
+    {"path": "experiments/aleph_to_dynamics", "exists": true},
+    {"path": "experiments/ana_000_to_chalmers", "exists": true}
+  ],
+  "checker": {
+    "command": "py -3 atlas/papers/000_anomalon_cosmos/check_canonical_aleph_alignment.py",
+    "exit": 1,
+    "result": "FAIL 13",
+    "scope": "ANA-000..003 crosswalk rows and paper phrases. A declaration name in a file is only evidence that the name occurs.",
+    "failures": "13 missing historical files, including ANA-001_Sn_Suite.zip, ANA-001_Sn.md, CampaignRecord.md, check_mssn.py, and signed_sum_audit.md"
+  },
+  "aleph_tree": {
+    "command": "py -3 fm/lean/Aleph/Education/build_aleph_dag.py --check",
+    "exit": 1,
+    "result": "17 validation errors",
+    "rewritten": false,
+    "note": "Unresolved external imports, including Mathlib, stop the generator before it compares or writes _aleph_tree.json."
+  },
+  "denominators": {
+    "aleph_lean_files": 939,
+    "math_lean_files": 190773,
+    "declarations_extracted": 0,
+    "oleans": 0
+  }
+}

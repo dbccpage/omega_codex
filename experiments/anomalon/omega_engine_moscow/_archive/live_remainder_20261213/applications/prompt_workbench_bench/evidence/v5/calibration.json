@@ -1,1 +1,0 @@
-{"checked_responses":675,"contract_preserved":60,"disagreements":[],"fallback_golden_schema_valid_domain_withheld":30,"numeric_tuples_disjoint":true,"numerical_coverage":{"id":30,"ood":0},"provider_calls":0,"seed_texts_disjoint":true,"supported_unknown_sets_matched":30,"tasks":60}

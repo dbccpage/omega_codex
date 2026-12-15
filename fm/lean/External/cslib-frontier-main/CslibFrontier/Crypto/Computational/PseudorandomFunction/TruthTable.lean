@@ -1,0 +1,254 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Circuit.Boolean.PPoly
+public import CslibFrontier.Computability.MCSP.Basic
+public import CslibFrontier.Computability.Probabilistic.Oracle
+public import CslibFrontier.Crypto.Computational.PseudorandomFunction
+public import CslibFrontier.Foundations.Data.BitString.Enumeration
+public import CslibFrontier.Foundations.Data.BitString.List
+public import CslibFrontier.Languages.Probabilistic.Iteration
+import CslibFrontier.Foundations.Data.BitString.List.Injectivity
+import CslibFrontier.Computability.Circuit.Boolean.PolynomialTime
+import CslibFrontier.Computability.Circuit.Boolean.Substitution
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Length
+import CslibFrontier.Probability.Uniform
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.RealizePPT
+
+/-!
+# Truth tables of function oracles
+
+A distinguisher can read the truth table of a function oracle on few inputs: on the `2 ^ m` words of
+length `n` whose first `n - m` bits are `false` (`tableQueries`), the first bits of the replies
+form the truth table of a Boolean function on `m` inputs, the *restriction* of the oracle
+(`restriction`, `map_tableQueries`). Asking for it is strict oracle PPT
+(`isOraclePPTOn_queryTable`).
+
+The restriction of a pseudorandom family is simple: a keyed family computable in polynomial time
+has polynomial-size circuits, uniformly in the key, so its restrictions do too
+(`exists_complexity_restriction_le`). The restriction of a random function is a uniformly random
+Boolean function (`uniformOfFintype_map_restrictTable`). These are the two halves of the
+natural-property distinguisher of Kabanets and Cai [KabanetsCai2000], in the spirit of Razborov and
+Rudich [RazborovRudich1997], assembled in `CslibFrontier.Crypto.Computational.OneWay.MCSP`; all
+declarations here live in the namespace `Cslib.Crypto.KabanetsCai`.
+
+The truth table lists the values in the order of `Cslib.BitString.equivFin`, which is the order of
+the enumeration `Cslib.BitString.enumList` (`Cslib.BitString.enumList_eq_ofFn`).
+
+## Main definitions
+
+* `Cslib.Crypto.KabanetsCai.queryTable`: ask a function oracle on a list of words and collect the
+  first reply bits.
+* `Cslib.Crypto.KabanetsCai.tableQueries`: the words of length `n` with `n - m` leading `false`
+  bits.
+* `Cslib.Crypto.KabanetsCai.restriction`: the Boolean function a word function computes on those
+  words.
+* `Cslib.Crypto.KabanetsCai.restrictTable`: the restriction of a finite random-function table.
+
+## Main results
+
+* `Cslib.Crypto.KabanetsCai.isOraclePPTOn_queryTable`,
+  `Cslib.Crypto.KabanetsCai.isQueryBounded_queryTable`,
+  `Cslib.Crypto.KabanetsCai.interpret_queryTable`: asking for a table is strict oracle PPT, makes
+  at most `words.length` external queries, and against a deterministic oracle returns the first
+  reply bits.
+* `Cslib.Crypto.KabanetsCai.map_tableQueries`: the first reply bits form the truth table of the
+  restriction.
+* `Cslib.Crypto.KabanetsCai.exists_complexity_restriction_le`: restrictions of a polynomial-time
+  keyed family have polynomial circuits, uniformly in the key.
+* `Cslib.Crypto.KabanetsCai.restriction_randomFunctionOracle`,
+  `Cslib.Crypto.KabanetsCai.uniformOfFintype_map_restrictTable`: a random function restricts to a
+  uniformly random Boolean function.
+
+## References
+
+* [V. Kabanets, J.-Y. Cai, *Circuit minimization problem*][KabanetsCai2000]
+* [A. A. Razborov, S. Rudich, *Natural Proofs*][RazborovRudich1997]
+-/
+
+@[expose] public section
+
+namespace Cslib.Crypto.KabanetsCai
+
+open Probability Turing.MultiTapeTM Circuits Circuits.Boolean
+
+/-! ### Asking an oracle for a truth table -/
+
+/-- One step of `queryTable`: ask the first remaining word, and record the first bit of its
+reply. -/
+def queryTableStep (s : List (List Bool) × List Bool) :
+    FunctionOracleComp Unit (List (List Bool) × List Bool) :=
+  if s.1.isEmpty then pure s else
+    (fun reply => (s.1.tail, s.2 ++ [reply.headD false])) <$>
+      (List.take 1 <$> ProbOracleComp.query (spec := fun _ : Unit × List Bool => List Bool)
+        ((), s.1.headD []))
+
+/-- Ask the oracle every word of the list, in order, and return the first bits of the replies,
+`false` for an empty reply. -/
+def queryTable (words : List (List Bool)) : FunctionOracleComp Unit (List Bool) :=
+  Prod.snd <$> OracleComp.iterate words.length queryTableStep (words, [])
+
+/-- **Asking for a table is strict oracle PPT**: each step copies one word onto the query buffer
+and reads one reply bit. -/
+@[fun_prop]
+theorem isOraclePPTOn_queryTable : IsOraclePPTOn (encList encBits) encBits queryTable := by
+  refine (IsOraclePPTOn.iterate_of_bounded_growth
+    (stateEncoding := encProd (encList encBits) encBits) (by realize_ppt) (by realize_ppt)
+    (by realize_ppt [queryTableStep]) (growth := 0) ?_).map (by realize_ppt)
+  rintro ⟨words, acc⟩ next hnext
+  cases words with
+  | nil =>
+    simp only [queryTableStep, List.isEmpty_nil, ite_true] at hnext
+    simp [OracleComp.eq_of_mem_supportWith_pure hnext]
+  | cons word words =>
+    simp only [queryTableStep, List.isEmpty_cons, Bool.false_eq_true, ite_false] at hnext
+    obtain ⟨_, -, rfl⟩ := OracleComp.mem_supportWith_map_iff.mp hnext
+    enc_len [List.tail_cons]
+
+/-- `queryTable words` makes at most `words.length` external oracle queries on every run. -/
+theorem isQueryBounded_queryTable (words : List (List Bool)) :
+    (queryTable words).IsQueryBounded words.length := by
+  have hstep : ∀ s, (queryTableStep s).IsQueryBounded 1 := fun s => by
+    unfold queryTableStep
+    split_ifs
+    · exact (OracleComp.IsCostBounded.pure s 0).mono (Nat.zero_le 1)
+    · rw [ProbOracleComp.IsQueryBounded, OracleComp.isCostBounded_map_iff,
+        OracleComp.isCostBounded_map_iff]
+      exact ProbOracleComp.IsQueryBounded.query _
+  have hiter : ∀ k s, ProbOracleComp.IsQueryBounded (OracleComp.iterate k queryTableStep s) k := by
+    intro k
+    induction k with
+    | zero => intro s; exact .pure s 0
+    | succ k ih =>
+      intro s
+      rw [OracleComp.iterate_succ]
+      exact (ih s).bind fun s' => hstep s'
+  rw [queryTable, ProbOracleComp.IsQueryBounded, OracleComp.isCostBounded_map_iff]
+  exact hiter words.length (words, [])
+
+/-- Against a deterministic oracle, `queryTable` returns the first bits of the replies. -/
+theorem interpret_queryTable {m : Type → Type*} [Monad m] [LawfulMonad m]
+    (random : (n : ℕ) → m (Fin (n + 1))) (oracle : List Bool → List Bool)
+    (words : List (List Bool)) :
+    OracleComp.interpret (OracleComp.sumHandler random fun request => pure (oracle request.2))
+      (queryTable words) = pure (words.map fun word => (oracle word).headD false) := by
+  suffices ∀ (words : List (List Bool)) (acc : List Bool),
+      OracleComp.interpret (OracleComp.sumHandler random fun request => pure (oracle request.2))
+        (OracleComp.iterate words.length queryTableStep (words, acc)) =
+        pure ([], acc ++ words.map fun word => (oracle word).headD false) by
+    simp [queryTable, this]
+  intro words
+  induction words with
+  | nil => simp
+  | cons word words ih =>
+    intro acc
+    have hstep : OracleComp.interpret
+        (OracleComp.sumHandler random fun request => pure (oracle request.2))
+        (queryTableStep (word :: words, acc)) =
+          pure (words, acc ++ [(oracle word).headD false]) := by
+      simp only [queryTableStep, List.isEmpty_cons, Bool.false_eq_true, ite_false,
+        OracleComp.interpret_map, ProbOracleComp.interpret_query, map_pure, List.tail_cons,
+        List.headD_cons]
+      cases oracle word <;> rfl
+    simp [List.length_cons, OracleComp.iterate_succ_bind, OracleComp.interpret_bind, hstep, ih]
+
+/-! ### Restrictions of word functions -/
+
+/-- The Boolean function on `m` inputs read from a word function on the words of length `n`
+whose first `n - m` bits are `false`: the first bit of the value, `false` when it is empty. -/
+def restriction (oracle : List Bool → List Bool) (n m : ℕ) : BooleanFunction m :=
+  fun z => (oracle (List.replicate (n - m) false ++ List.ofFn z)).headD false
+
+/-- The queries at arity `m`: the `2 ^ m` words of length `n` with `n - m` leading `false` bits,
+in the order of `Cslib.BitString.enumList`. -/
+def tableQueries (n m : ℕ) : List (List Bool) :=
+  (BitString.enumList m).map (List.replicate (n - m) false ++ ·)
+
+/-- The first bits of the answers of a word function to the queries, in order, form the truth
+table of its restriction. -/
+theorem map_tableQueries (oracle : List Bool → List Bool) (n m : ℕ) :
+    (tableQueries n m).map (fun word => (oracle word).headD false) =
+      List.ofFn (MCSP.truthTable m (restriction oracle n m)) := by
+  simp only [tableQueries, BitString.enumList_eq_ofFn, List.map_ofFn, Function.comp_def]
+  rfl
+
+/-- **Restrictions of a polynomial-time keyed family have polynomial circuits.** For one constant
+`c`, every key of length `n` and every `m ≤ n`, the restriction of the family with that key has a
+circuit with at most `c (3 n + 2) ^ c + 2` gates: a circuit for the first output bit on inputs of
+length `3 n + 1`, with the key and the leading `false` bits substituted. -/
+theorem exists_complexity_restriction_le {family : List Bool → List Bool → List Bool}
+    (hfamily : ComputableInPolyTime (fun pair : List Bool × List Bool =>
+      family pair.1 pair.2) (encProd encBits encBits) encBits) :
+    ∃ c : ℕ, ∀ (key : List Bool) (m : ℕ), m ≤ key.length →
+      complexity interpretation (single (restriction (family key) key.length m)) ≤
+        c * (3 * key.length + 2) ^ c + 2 := by
+  obtain ⟨L, hL, hg⟩ := PPoly.exists_of_polyTime
+    ((ComputableInPolyTime.headD (encA := encBool) false).comp hfamily)
+  obtain ⟨c, hc⟩ := mem_PPoly_iff_exists_mem_SIZE.1 hL
+  refine ⟨c, fun key m hm => ?_⟩
+  set t : List (Fin m ⊕ Bool) :=
+    (delimit key ++ List.replicate (key.length - m) false).map Sum.inr ++ List.ofFn Sum.inl
+  have hlen : t.length = 3 * key.length + 1 := by
+    enc_len [t, List.length_map, List.length_ofFn]
+  have hfun : restriction (family key) key.length m =
+      fun z => L.slice t.length (substitute (fun j => t[j]) z) := funext fun z => by
+    have hsub : List.ofFn (substitute (fun j : Fin t.length => t[j]) z) =
+        delimit key ++ (List.replicate (key.length - m) false ++ List.ofFn z) :=
+      (show List.ofFn (substitute (fun j : Fin t.length => t[j]) z) =
+          t.map (fun e => e.elim z id) from
+        List.ext_getElem (by simp) fun _ _ _ => by simp [substitute]).trans
+        (by simp [t, List.map_ofFn, Function.comp_def])
+    rw [Bool.eq_iff_iff, Language.slice_eq_true_iff, hsub]
+    simpa only [restriction, Function.comp_apply, encProd_apply, encBits_apply] using
+      hg (key, List.replicate (key.length - m) false ++ List.ofFn z)
+  exact hfun ▸ (complexity_substitute_le _ _).trans (Nat.add_le_add_right (hlen ▸ hc _) 2)
+
+/-- Reading the first bit of a table at the words of length `n` with `n - m` leading `false`
+bits is additive in the table. -/
+def restrictTable (n m : ℕ) (hn : 0 < n) : (BitString n → BitString n) →+ BooleanFunction m where
+  toFun table z :=
+    table (BitString.ofList n (List.replicate (n - m) false ++ List.ofFn z)) ⟨0, hn⟩
+  map_zero' := rfl
+  map_add' _ _ := rfl
+
+/-- The restriction of a random-function oracle is the restriction of its table. -/
+theorem restriction_randomFunctionOracle {n m : ℕ} (hn : 0 < n) (hm : m ≤ n)
+    (table : BitString n → BitString n) :
+    restriction (randomFunctionOracle n table) n m = restrictTable n m hn table := by
+  funext z
+  obtain ⟨k, rfl⟩ : ∃ k, n = k + 1 := ⟨n - 1, by omega⟩
+  simp only [restriction, randomFunctionOracle, List.length_append, List.length_replicate,
+    List.length_ofFn, Nat.sub_add_cancel hm, ite_true, List.ofFn_succ, List.headD_cons]
+  rfl
+
+/-- The restriction of a keyed oracle to valid queries is the restriction of the family. -/
+theorem restriction_prfOracle {family : List Bool → List Bool → List Bool} {n m : ℕ}
+    (hm : m ≤ n) (key : List Bool) :
+    restriction (prfOracle family n key) n m = restriction (family key) n m := by
+  funext z
+  simp only [restriction, prfOracle, List.length_append, List.length_replicate,
+    List.length_ofFn, Nat.sub_add_cancel hm, ite_true]
+
+/-- **A random function restricts to a uniformly random function.** -/
+theorem uniformOfFintype_map_restrictTable {n m : ℕ} (hn : 0 < n) (hm : m ≤ n) :
+    (PMF.uniformOfFintype (BitString n → BitString n)).map (restrictTable n m hn) =
+      PMF.uniformOfFintype (BooleanFunction m) := by
+  classical
+  refine PMF.uniformOfFintype_map_addHom _ fun φ => ?_
+  let emb : BitString m → BitString n := fun z =>
+    BitString.ofList n (List.replicate (n - m) false ++ List.ofFn z)
+  have hlen (z : BitString m) : (List.replicate (n - m) false ++ List.ofFn z).length = n := by
+    enc_len [List.length_ofFn]
+  have hemb : Function.Injective emb := fun z z' h => List.ofFn_injective <|
+    List.append_cancel_left (BitString.ofList_injOn _ (hlen z) (hlen z') h)
+  exact ⟨fun x _ => Function.extend emb φ (fun _ => false) x,
+    funext fun z => hemb.extend_apply φ (fun _ => false) z⟩
+
+end Cslib.Crypto.KabanetsCai

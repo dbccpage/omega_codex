@@ -1,0 +1,329 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Logics.Propositional.CNF.ExactOne.ModelCount
+public import CslibFrontier.Computability.Complexity.Problems.ThreeSATThree.Syntax
+import CslibFrontier.Computability.Complexity.Classes.NP.Closure
+import CslibFrontier.Computability.Complexity.Problems.SAT.PolyTime
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.List
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat
+
+/-!
+# Positive exact-one satisfiability
+
+All four positive languages prohibit negated literals. `Three` bounds clause length by three;
+`ExactThree` requires three distinct variables in each clause. The final `Three` bounds total
+literal occurrences per variable by three, including repeated positions.
+
+These notions reuse the signed CNF representation and the occurrence-count semantics
+`CNF.evalOne`. Certificates use the same first-occurrence assignment as ordinary SAT.
+
+## Main definitions
+
+* `PositiveOneInThreeSAT`, `PositiveOneInExactThreeSAT`.
+* `PositiveOneInThreeSATThree`, `PositiveOneInExactThreeSATThree`.
+* `OneSAT`: exact-one satisfiability without syntax restrictions.
+
+## Main results
+
+* `OneSAT.mem_NP`: unrestricted exact-one satisfiability belongs to NP.
+* Each positive language has an analogous `mem_NP` theorem.
+
+## References
+
+* [Hunt, Marathe, Radhakrishnan and Stearns][HuntMaratheRadhakrishnanStearns1998],
+  Definition 2.9 and Theorem 3.8.
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity
+
+open Cslib.Logic.PL Turing.MultiTapeTM
+
+/-- Exact-one satisfiable formulas, without a clause-size or polarity restriction. -/
+def OneSAT : Set (CNF ℕ) := {φ | φ.OneSatisfiable}
+
+namespace OneSAT
+
+/-- Evaluate exact-one clauses under the usual first-occurrence certificate assignment. -/
+def verifier (x : CNF ℕ × List Bool) : Bool := x.1.evalOne (SAT.assignment x.1 x.2)
+
+/-- The standard SAT certificates also represent every exact-one satisfying assignment. -/
+theorem isVerifier : ∀ a, a ∈ OneSAT ↔
+    ∃ w : List Bool, w.length = Polynomial.X.eval (encCNF a).length ∧ verifier (a, w) = true := by
+  refine mem_iff_exists_certificate_of_padding (fun φ w _ h => ⟨_, h⟩) fun φ ⟨τ, hτ⟩ => ?_
+  exact ⟨φ.vars.map τ, by simpa using SAT.length_vars_le φ, fun k =>
+    (CNF.evalOne_congr fun _ hv => SAT.assignment_vars_map_append φ τ _ hv).trans hτ⟩
+
+/-- Count the true literal occurrences of a clause in native polynomial time. -/
+@[fun_prop]
+theorem computableInPolyTime_clause_count :
+    ComputableInPolyTime
+      (fun p : (CNF ℕ × List Bool) × Clause ℕ =>
+        p.2.countP (Literal.eval (SAT.assignment p.1.1 p.1.2)))
+      (encProd (encProd encCNF encBits) (encClause encNat)) encUnary :=
+  ComputableInPolyTime.countPWithInput (encA := encProd encNat encBool) (by fun_prop)
+    (SAT.computableInPolyTime_literal.comp
+      (g := fun p : ((CNF ℕ × List Bool) × Clause ℕ) × Literal ℕ => (p.1.1, p.2)) (by fun_prop))
+
+/-- An exact-one clause is verified in polynomial time. -/
+@[fun_prop]
+theorem computableInPolyTime_clause :
+    ComputableInPolyTime
+      (fun p : (CNF ℕ × List Bool) × Clause ℕ =>
+        p.2.evalOne (SAT.assignment p.1.1 p.1.2))
+      (encProd (encProd encCNF encBits) (encClause encNat)) encBool := by
+  fun_prop [Clause.evalOne]
+
+/-- The exact-one verifier is polynomial-time for binary formula labels. -/
+@[fun_prop]
+theorem computableInPolyTime_verifier :
+    ComputableInPolyTime verifier (encProd encCNF encBits) encBool := by
+  fun_prop [verifier, CNF.evalOne]
+
+/-- Exact-one satisfiability belongs to NP. -/
+theorem mem_NP : OneSAT ∈ NP encCNF :=
+  Cslib.Complexity.mem_NP.2 ⟨Polynomial.X, verifier, computableInPolyTime_verifier, isVerifier⟩
+
+/-- Check that all literal polarities are positive. -/
+def positiveCheck (φ : CNF ℕ) : Bool := φ.all fun c => c.all Prod.snd
+
+/-- Positivity means that every occurring literal has polarity `true`. -/
+theorem positiveCheck_iff (φ : CNF ℕ) :
+    positiveCheck φ = true ↔ ∀ c ∈ φ, ∀ l ∈ c, l.2 = true := by
+  simp [positiveCheck]
+
+/-- Under positive literals, the true literal occurrences of a clause are its true variables. -/
+theorem countP_eval_eq {σ : ℕ → Bool} {c : Clause ℕ} (hpos : ∀ l ∈ c, l.2 = true) :
+    c.countP (Literal.eval σ) = (c.map Prod.fst).countP σ := by
+  rw [List.countP_map]
+  refine List.countP_congr fun l hl => ?_
+  simp [Literal.eval, hpos l hl]
+
+/-- Check for three distinct variable positions without any restriction on the input length. -/
+def exactClauseCheck (c : Clause ℕ) : Bool :=
+  (c.length == 3) &&
+    (!((c.map Prod.fst).getD 0 0 == (c.map Prod.fst).getD 1 0)) &&
+    (!((c.map Prod.fst).getD 0 0 == (c.map Prod.fst).getD 2 0)) &&
+    (!((c.map Prod.fst).getD 1 0 == (c.map Prod.fst).getD 2 0))
+
+/-- The exact-clause check requires three pairwise distinct variables. -/
+theorem exactClauseCheck_iff (c : Clause ℕ) :
+    exactClauseCheck c = true ↔ c.length = 3 ∧ (c.map Prod.fst).Nodup := by
+  rcases c with _ | ⟨a, _ | ⟨b, _ | ⟨d, _ | ⟨e, t⟩⟩⟩⟩
+  all_goals simp [exactClauseCheck, List.getD, List.nodup_cons, and_assoc, and_left_comm,
+    and_comm]
+
+/-- Positivity is decidable in native polynomial time. -/
+@[fun_prop]
+theorem computableInPolyTime_positiveCheck :
+    ComputableInPolyTime positiveCheck encCNF encBool := by
+  unfold positiveCheck encCNF
+  fun_prop
+
+/-- Exact length and distinctness of a clause are decidable in native polynomial time. -/
+@[fun_prop]
+theorem computableInPolyTime_exactClauseCheck :
+    ComputableInPolyTime exactClauseCheck (encClause encNat) encBool := by
+  fun_prop [exactClauseCheck]
+
+end OneSAT
+
+/-- Positive exact-one satisfiability with at most three literals per clause. -/
+def PositiveOneInThreeSAT : Set (CNF ℕ) :=
+  {φ | (∀ c ∈ φ, c.length ≤ 3) ∧ OneSAT.positiveCheck φ = true ∧ φ.OneSatisfiable}
+
+/-- Positive exact-one satisfiability with exactly three distinct variables per clause. -/
+def PositiveOneInExactThreeSAT : Set (CNF ℕ) :=
+  {φ | (∀ c ∈ φ, c.length = 3 ∧ (c.map Prod.fst).Nodup) ∧
+    OneSAT.positiveCheck φ = true ∧ φ.OneSatisfiable}
+
+/-- Positive width-three exact-one satisfiability with at most three occurrences per variable. -/
+def PositiveOneInThreeSATThree : Set (CNF ℕ) :=
+  {φ | φ ∈ PositiveOneInThreeSAT ∧ ∀ v, φ.vars.count v ≤ 3}
+
+/-- Positive exact-three exact-one satisfiability with at most three occurrences per variable. -/
+def PositiveOneInExactThreeSATThree : Set (CNF ℕ) :=
+  {φ | φ ∈ PositiveOneInExactThreeSAT ∧ ∀ v, φ.vars.count v ≤ 3}
+
+namespace PositiveOneInThreeSAT
+
+/-- The positive width-three syntax guard. -/
+def syntaxCheck (φ : CNF ℕ) : Bool :=
+  (φ.all fun c => decide (c.length ≤ 3)) && OneSAT.positiveCheck φ
+
+/-- The syntax guard checks exactly the nonsemantic restrictions. -/
+theorem syntaxCheck_iff (φ : CNF ℕ) :
+    syntaxCheck φ = true ↔ (∀ c ∈ φ, c.length ≤ 3) ∧ OneSAT.positiveCheck φ = true := by
+  simp [syntaxCheck]
+
+/-- The positive width-three syntax guard is polynomial-time. -/
+@[fun_prop]
+theorem computableInPolyTime_syntaxCheck :
+    ComputableInPolyTime syntaxCheck encCNF encBool := by
+  fun_prop [syntaxCheck, encCNF]
+
+/-- Membership is the syntax guard together with exact-one satisfiability. -/
+theorem mem_iff_syntaxCheck (φ : CNF ℕ) :
+    φ ∈ PositiveOneInThreeSAT ↔ syntaxCheck φ = true ∧ φ ∈ OneSAT := by
+  simp [PositiveOneInThreeSAT, syntaxCheck_iff, OneSAT, and_assoc]
+
+/-- Positive width-three exact-one satisfiability belongs to NP. -/
+theorem mem_NP : PositiveOneInThreeSAT ∈ NP encCNF :=
+  mem_NP_of_guard computableInPolyTime_syntaxCheck OneSAT.mem_NP mem_iff_syntaxCheck
+
+end PositiveOneInThreeSAT
+
+namespace PositiveOneInExactThreeSAT
+
+/-- The positive exact-three syntax guard. -/
+def syntaxCheck (φ : CNF ℕ) : Bool :=
+  (φ.all OneSAT.exactClauseCheck) && OneSAT.positiveCheck φ
+
+/-- The syntax guard checks three distinct variables and positivity. -/
+theorem syntaxCheck_iff (φ : CNF ℕ) :
+    syntaxCheck φ = true ↔
+      (∀ c ∈ φ, c.length = 3 ∧ (c.map Prod.fst).Nodup) ∧ OneSAT.positiveCheck φ = true := by
+  simp [syntaxCheck, OneSAT.exactClauseCheck_iff]
+
+/-- The positive exact-three syntax guard is polynomial-time. -/
+@[fun_prop]
+theorem computableInPolyTime_syntaxCheck :
+    ComputableInPolyTime syntaxCheck encCNF encBool := by
+  fun_prop [syntaxCheck, encCNF]
+
+/-- Membership is the syntax guard together with exact-one satisfiability. -/
+theorem mem_iff_syntaxCheck (φ : CNF ℕ) :
+    φ ∈ PositiveOneInExactThreeSAT ↔ syntaxCheck φ = true ∧ φ ∈ OneSAT := by
+  simp [PositiveOneInExactThreeSAT, syntaxCheck_iff, OneSAT, and_assoc]
+
+/-- Positive exact-three exact-one satisfiability belongs to NP. -/
+theorem mem_NP : PositiveOneInExactThreeSAT ∈ NP encCNF :=
+  mem_NP_of_guard computableInPolyTime_syntaxCheck OneSAT.mem_NP mem_iff_syntaxCheck
+
+end PositiveOneInExactThreeSAT
+
+namespace PositiveOneInThreeSATThree
+
+/-- Check positivity, width three, and at most three occurrences per variable. -/
+def syntaxCheck (φ : CNF ℕ) : Bool :=
+  ThreeSATThree.syntaxCheck φ && OneSAT.positiveCheck φ
+
+/-- The bounded positive syntax guard is polynomial-time. -/
+@[fun_prop]
+theorem computableInPolyTime_syntaxCheck :
+    ComputableInPolyTime syntaxCheck encCNF encBool := by
+  unfold syntaxCheck
+  fun_prop
+
+/-- The bounded positive syntax guard checks exactly the syntactic restrictions. -/
+theorem syntaxCheck_iff (φ : CNF ℕ) :
+    syntaxCheck φ = true ↔ (∀ c ∈ φ, c.length ≤ 3) ∧
+      OneSAT.positiveCheck φ = true ∧ ∀ v, φ.vars.count v ≤ 3 := by
+  simp [syntaxCheck, ThreeSATThree.syntaxCheck_iff, and_assoc, and_comm]
+
+/-- Membership is the syntax guard together with exact-one satisfiability. -/
+theorem mem_iff_syntaxCheck (φ : CNF ℕ) :
+    φ ∈ PositiveOneInThreeSATThree ↔ syntaxCheck φ = true ∧ φ ∈ OneSAT := by
+  simp [PositiveOneInThreeSATThree, PositiveOneInThreeSAT, syntaxCheck_iff, OneSAT,
+    and_assoc, and_comm, and_left_comm]
+
+/-- Positive width-three exact-one satisfiability with occurrence bound three belongs to NP. -/
+theorem mem_NP : PositiveOneInThreeSATThree ∈ NP encCNF :=
+  mem_NP_of_guard computableInPolyTime_syntaxCheck OneSAT.mem_NP mem_iff_syntaxCheck
+
+end PositiveOneInThreeSATThree
+
+namespace PositiveOneInExactThreeSATThree
+
+/-- Check positive exact-three clauses and the occurrence bound three. -/
+def syntaxCheck (φ : CNF ℕ) : Bool :=
+  PositiveOneInExactThreeSAT.syntaxCheck φ && ThreeSATThree.syntaxCheck φ
+
+/-- The bounded positive exact-three syntax guard is polynomial-time. -/
+@[fun_prop]
+theorem computableInPolyTime_syntaxCheck :
+    ComputableInPolyTime syntaxCheck encCNF encBool := by
+  unfold syntaxCheck
+  fun_prop
+
+/-- The bounded exact-three guard checks exactly the syntactic restrictions. -/
+theorem syntaxCheck_iff (φ : CNF ℕ) :
+    syntaxCheck φ = true ↔
+      (∀ c ∈ φ, c.length = 3 ∧ (c.map Prod.fst).Nodup) ∧
+        OneSAT.positiveCheck φ = true ∧ ∀ v, φ.vars.count v ≤ 3 := by
+  rw [syntaxCheck, Bool.and_eq_true, PositiveOneInExactThreeSAT.syntaxCheck_iff,
+    ThreeSATThree.syntaxCheck_iff]
+  exact ⟨fun ⟨⟨hc, hp⟩, _, hv⟩ => ⟨hc, hp, hv⟩,
+    fun ⟨hc, hp, hv⟩ => ⟨⟨hc, hp⟩, fun c h => (hc c h).1.le, hv⟩⟩
+
+/-- Membership is the syntax guard together with exact-one satisfiability. -/
+theorem mem_iff_syntaxCheck (φ : CNF ℕ) :
+    φ ∈ PositiveOneInExactThreeSATThree ↔ syntaxCheck φ = true ∧ φ ∈ OneSAT := by
+  simp [PositiveOneInExactThreeSATThree, PositiveOneInExactThreeSAT, syntaxCheck_iff,
+    OneSAT, and_assoc, and_comm, and_left_comm]
+
+/-- Positive exact-three exact-one satisfiability with occurrence bound three belongs to NP. -/
+theorem mem_NP : PositiveOneInExactThreeSATThree ∈ NP encCNF :=
+  mem_NP_of_guard computableInPolyTime_syntaxCheck OneSAT.mem_NP mem_iff_syntaxCheck
+
+end PositiveOneInExactThreeSATThree
+
+/-- Count exact-one models on the occurring variables, without a syntax restriction. -/
+def SharpOneSAT (φ : CNF ℕ) : ℕ := φ.oneModelCount
+
+/-- Count positive width-three exact-one models, returning zero on other syntax. -/
+def SharpPositiveOneInThreeSAT (φ : CNF ℕ) : ℕ :=
+  if PositiveOneInThreeSAT.syntaxCheck φ then SharpOneSAT φ else 0
+
+/-- Count positive exact-three exact-one models, returning zero on other syntax. -/
+def SharpPositiveOneInExactThreeSAT (φ : CNF ℕ) : ℕ :=
+  if PositiveOneInExactThreeSAT.syntaxCheck φ then SharpOneSAT φ else 0
+
+/-- Count positive width-three, occurrence-three exact-one models; reject other syntax. -/
+def SharpPositiveOneInThreeSATThree (φ : CNF ℕ) : ℕ :=
+  if PositiveOneInThreeSATThree.syntaxCheck φ then SharpOneSAT φ else 0
+
+/-- Count positive exact-three, occurrence-three exact-one models; reject other syntax. -/
+def SharpPositiveOneInExactThreeSATThree (φ : CNF ℕ) : ℕ :=
+  if PositiveOneInExactThreeSATThree.syntaxCheck φ then SharpOneSAT φ else 0
+
+/-- Exact-one satisfiability is equivalent to a positive exact-one model count. -/
+theorem SharpOneSAT.mem_OneSAT_iff {φ : CNF ℕ} : φ ∈ OneSAT ↔ 0 < SharpOneSAT φ := by
+  simp [OneSAT, SharpOneSAT, CNF.oneModelCount_pos_iff]
+
+/-- A count guarded by `b` is positive exactly when `b` holds and the formula is exact-one
+satisfiable. -/
+private theorem pos_ite_sharpOneSAT_iff {b : Bool} {φ : CNF ℕ} :
+    (0 < if b then SharpOneSAT φ else 0) ↔ b = true ∧ φ ∈ OneSAT := by
+  cases b <;> simp [SharpOneSAT.mem_OneSAT_iff]
+
+/-- Membership in the positive width-three language is positivity of its guarded count. -/
+theorem SharpPositiveOneInThreeSAT.mem_PositiveOneInThreeSAT_iff {φ : CNF ℕ} :
+    φ ∈ PositiveOneInThreeSAT ↔ 0 < SharpPositiveOneInThreeSAT φ :=
+  (PositiveOneInThreeSAT.mem_iff_syntaxCheck φ).trans pos_ite_sharpOneSAT_iff.symm
+
+/-- Membership in the positive exact-three language is positivity of its guarded count. -/
+theorem SharpPositiveOneInExactThreeSAT.mem_PositiveOneInExactThreeSAT_iff {φ : CNF ℕ} :
+    φ ∈ PositiveOneInExactThreeSAT ↔ 0 < SharpPositiveOneInExactThreeSAT φ :=
+  (PositiveOneInExactThreeSAT.mem_iff_syntaxCheck φ).trans pos_ite_sharpOneSAT_iff.symm
+
+/-- Membership in the positive width-three, occurrence-three language is a positive count. -/
+theorem SharpPositiveOneInThreeSATThree.mem_PositiveOneInThreeSATThree_iff {φ : CNF ℕ} :
+    φ ∈ PositiveOneInThreeSATThree ↔ 0 < SharpPositiveOneInThreeSATThree φ :=
+  (PositiveOneInThreeSATThree.mem_iff_syntaxCheck φ).trans pos_ite_sharpOneSAT_iff.symm
+
+/-- Membership in the positive exact-three, occurrence-three language is a positive count. -/
+theorem SharpPositiveOneInExactThreeSATThree.mem_PositiveOneInExactThreeSATThree_iff
+    {φ : CNF ℕ} :
+    φ ∈ PositiveOneInExactThreeSATThree ↔ 0 < SharpPositiveOneInExactThreeSATThree φ :=
+  (PositiveOneInExactThreeSATThree.mem_iff_syntaxCheck φ).trans pos_ite_sharpOneSAT_iff.symm
+
+end Cslib.Complexity

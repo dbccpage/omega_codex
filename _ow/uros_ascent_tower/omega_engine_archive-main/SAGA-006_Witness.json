@@ -1,0 +1,3589 @@
+{
+  "hardness_score": 0,
+  "tears": [
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic\\env.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic\\versions\\001_baseline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic\\versions\\002_add_last_seen_date.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 018'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_news\\versions\\003_actor_normalization.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 062'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_news\\versions\\004_quotes_mentions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 063'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_news\\versions\\005_relations_embeddings.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 064'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_news\\versions\\006_argument_schemes.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 065'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_orchestration\\versions\\001_workflows_schema_and_tables.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_orchestration\\versions\\002_workflow_steps.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_orchestration\\versions\\003_v_workflow_status_view.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_orchestration\\versions\\a118001_add_workflow_runs_tables.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\014_sprint_orchestration_v52.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\015_roles_uuid_pk.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\016_departments_drop_code_level.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\017_agent_roles_junction.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\018_agents_cleanup_excel_sync.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\019_agents_drop_more_columns.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\021_drop_agent_skills_schema.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\025_evaluation_result_tables.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\038_schema_v61_evaluation_columns.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 015'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\042_v62_blob_schema.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 021'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\043_add_performance_indexes.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 023'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\043_add_performance_indexes.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 022'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\045_execution_metadata.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\046_graduation_candidates_view.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\047_abstraction_layers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\048_ontology_relations.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\049_seed_abstraction_layers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\050_agent_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\051_skill_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\052_hook_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\058_hook_assignments.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 038'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\059_drop_unused_eval_tables.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 042'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\060_drop_unused_views.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 042'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\061_cleanup_workflow_types.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 042'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\062_agent_lifecycle_hooks.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\063_seed_lifecycle_hooks.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\065_skill_tracking.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 048'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\067_sentinel_schema.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\070_crystallizer_memory.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 107'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\071_crystallizer_unique_hash.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\072_skills_name_unique.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_000'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\072_skills_name_unique.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\120_001_symmetry_schema.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\128_drop_workflow_tables_from_agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_sdlc\\versions\\138_events_event_spine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\alembic_softdev\\versions\\001_sync_training_content.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 020'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 080'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 086'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\calibration_store.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 110'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\circuit_breaker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 024'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\config.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 110'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\config.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\config.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 017'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\config.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 056'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\crystallizer_scanner.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 200'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\database.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 036'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 112'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 148'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 200'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 040'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\server.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 048'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 036'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 112'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 148'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 200'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\tool_definitions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\agent_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 031'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\agent_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\agent_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 080'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\agent_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 017'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\agent_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\assignment_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 031'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\assignment_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\assignment_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\blob_resilience.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 016'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\crystallizer_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 148'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\evaluation_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 021'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\evaluation_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\evaluation_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\evaluation_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 016'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\evaluation_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 048'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\evaluation_handlers_fs.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 103'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\graphiti_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\memory_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 036'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\memory_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 071'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\ontology_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\sentinel_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\skill_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 048'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 036'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 154'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 112'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 148'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 200'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 040'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\handlers\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 048'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\hooks\\registry.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\hooks\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\integrations\\feature_flags.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\integrations\\graphiti_client.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\integrations\\local_memory_store.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\integrations\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\security\\audit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 022'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\sync\\definition_sync.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\sync\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\backpressure.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 024'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\anthropic_executor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\anthropic_executor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\deterministic.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\execute_handler.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\governor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\retry.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\types.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\dispatch\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\domain\\aggregates\\workflow_instance.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 021'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\learning\\config.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\learning\\generator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\learning\\metrics.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\learning\\pipeline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\learning\\pipeline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\learning\\registry.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\learning\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 029'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\parsers\\plan_parser.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\agents\\workflow\\parsers\\plan_parser.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\chaos_report.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 152'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\diamond_press.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\diamond_press.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\green_synthesis.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 142'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\lambda_commit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\omega_assignment.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 149'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\omega_hunter_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_125'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\omega_hunter_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\self_repair.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 157'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\self_repair.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\self_repair.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 153'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\state_mesh.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 153'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\inference\\bayesian.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 150'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\gates\\exceptions.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\gates\\transition_zone.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 153'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\gates\\unified_inversion_latch.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 153'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\domain\\governance\\meta10_axioms.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 150'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\domain\\invariants\\bedrock_genesis.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 141'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\domain\\invariants\\bedrock_genesis.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 150'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\domain\\invariants\\witness.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 153'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\audio_player.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\audio_synthesizer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\dialogue_generator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 160'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\dialogue_generator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 157'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\elevenlabs_script.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 157'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\novella_writer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 157'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\visual_rules.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 159'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\visual_rules.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 157'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\voice_cloner.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\voice_mesh.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 157'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\woland_cli.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 157'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\interfaces\\ui\\woland_cli.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\agents\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 033'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\agents\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\cli\\main.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\cli\\main.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\cli\\run_pipeline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\cli\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\cognitive_warfare\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 058'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\cognitive_warfare\\seed_mappings.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 056'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\database\\registry.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\database\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\aggregates\\course.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\aggregates\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\entities\\asset.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\entities\\atom.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\entities\\engagement_history.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\entities\\lesson.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\entities\\section.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\entities\\unit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\entities\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\value_objects\\atom_type.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\value_objects\\status_enums.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\content\\value_objects\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\aggregates\\mission.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\aggregates\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\entities\\agent_report.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\entities\\sentinel_audit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\entities\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\value_objects\\status_enums.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\value_objects\\work_unit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\value_objects\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\orchestration\\value_objects\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\shared_kernel\\base.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\domain\\shared_kernel\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\education\\agent_invoker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\education\\phases\\compress.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\education\\phases\\expand.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\education\\phases\\outline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\blog_renderer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\claims.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\claims_judge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\cognition_defender.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\content_gates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\diamond_audit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\diamond_press_content.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\embedding.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\feed_manager.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\god_pipeline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\local_inference.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\local_inference.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\sbe.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\sbe_detector.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\sbe_dispatcher.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\sbe_embedder.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\scrape_worker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\sentinel_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 125'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\task_router.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\task_router.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\task_router.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\text_processor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 203'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\visual_proof.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\workflow_step_recorder.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 125'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 103'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 104'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\arbitrage_trigger.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\crystallizer_hardener.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\kill_switch.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\langwire_bridge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\marketing_loop.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\sas_orchestrator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\trend_scanner.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\x_publisher.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\marketing\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\quantum\\coherent_error_sim.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\quantum\\surface_code.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\quantum\\synthesis_wizard.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\schemas\\symmetry_hunter_schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\verification\\lambda_entropy_audit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\verification\\sprint_131_verification.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\verification\\sprint_131_verification.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\verification\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engines\\verification\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\atomic_committer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\binary_cartographer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\fuel_gauge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\invariant_semiring.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\resilient_api.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\strict_float_canonicalizer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\witness.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\engines\\development_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 117'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\engine_lib\\engines\\embedding_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 064'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\ergon\\domain\\career_epistemics.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 031'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\functions\\router_micro.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\functions\\router_micro.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\functions\\migration\\crystallizer_latcher.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\functions\\migration\\hallucination_guard.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\functions\\migration\\nabla_sensor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\functions\\system\\bloch_manifold_sensor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\functions\\system\\hardware_monitor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\glossa\\domain\\language_comprehension.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 031'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\models\\base.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 050'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\models\\content.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\models\\orchestration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\news\\schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 061'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\news\\schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 062'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\news\\schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 063'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\news\\url_scraper.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 039'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\orchestration\\escalation.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 104'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\orchestration\\workflow_executor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 104'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\agent_executor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\agent_invoker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 125'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\git_ops.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\development\\engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\development\\gates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\development\\workflow_loader.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sdlc\\development\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sentinel\\verification_worker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sentinel\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\skills\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\skills\\service.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sprints\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 027'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\backend\\sprints\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 027'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\cli\\definition_sync.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\cli\\sprint_orchestrator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\cli\\sprint_state.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 048'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\content\\triangles_distinction_to_everything\\lesson_003\\quantum_circuit_simulator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\assign_skill_to_agent.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 005'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\audit_orphaned_blobs.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 015'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\batch_update_agent_templates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 015'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\cartographer_validate.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\cartographer_validate.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\cartographer_validate.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 107'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\check_start_workflow_function.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\ci_review_parser.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 116'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\commit_gates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 116'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\create_orchestration_db.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 103'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\crystallizer_cron.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\enumerate_agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 027'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\graphiti_poc.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 041'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\kickoff_workflow_mcp.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\lambda_density_report.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\list_agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 042'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\load_test_dispatch.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\local_ci.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 086'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\local_ci.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 153'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\mcp_explorer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\mcp_tool_explorer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 025'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\migrate_to_orchestration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 103'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\migrate_workflow_tables_to_orchestration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\monitor_sprint_workflow.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 136'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\project_woland.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 142'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\run_devops_review_sprint.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\run_sprint_from_plan.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\run_sprint_from_plan.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\run_sprint_from_plan.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\run_stress_test.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 136'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\seed_sprints.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_045'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\seed_sprints.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 045'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\sprint_progress.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 025'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\sprint_readiness_review.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 011'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\validate_agent_yaml.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 048'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\validate_alembic.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\scripts\\validate_manifests.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\conftest.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 000'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_agents_mcp.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 017'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_agents_mcp.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 030'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_agents_mcp.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 031'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_alembic.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_auth.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_backpressure.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 024'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_blob_health_check.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_blob_resilience.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 016'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_calibration_store.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 110'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_capability_gate.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_cartographer_mcp.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_cartographer_validate.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_cartographer_validate.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_cartographer_validate.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 107'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_circuit_breaker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 024'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_claims_judge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_cognition_defender.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_cognitive_warfare.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 058'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_cognitive_warfare.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 056'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_correlation_ids.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_crystallizer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 113'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_crystallizer_scanner.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 200'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_crystallizer_scan_import.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 154'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_database_registry.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_development_engine_e2e.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_999'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_development_engine_e2e.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 999'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_diamond_press_content.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_dispatch.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_embedding_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 064'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_engines.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 103'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_engine_imports.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 123'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_evaluation_v62.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 021'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_event_spine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 110'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_event_spine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 200'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_event_spine_schema.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_feed_manager.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_hardened_gates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_117'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_local_ci_postmerge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 123'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_local_inference.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_manifests.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_manifests.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 104'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_mcp_agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 080'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_mcp_agents.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_mcp_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_news_api.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 065'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_news_migration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 062'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_news_schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 061'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_news_schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 062'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_ollama_integration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 154'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_orchestration_models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 103'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_phase_compress.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_phase_expand.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_phase_outline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_pipeline_agent_invoker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_pr122_fixes.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 116'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_quality_gate_ast.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 117'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_quantum_circuit_simulator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sas_engines.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sbe.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sbe_detector.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sbe_dispatcher.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sbe_embedder.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_schema_migration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_scrape_worker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_selector_contract.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sentinel_dashboard.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 110'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_skills_parser.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sprint_000_fixes.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 000'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sprint_004_fixes.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 004'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_sprint_gates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_999'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_surface_code.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_symmetry_schema.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_synthesis_wizard.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_task_router.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_text_processor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_verification_worker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_wordpress_e2e.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_workflow_executor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_workflow_handlers.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 015'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_work_unit_interfaces.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\e2e\\test_watch_command.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\engines\\test_chaos_report.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 42'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\engines\\test_chaos_report.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 152'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\engines\\test_e2e_crystallization.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 149'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\engines\\test_self_repair.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 153'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\engines\\test_self_repair_narrative.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\engines\\publisher\\test_media_gen_voice_settings.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\integration\\test_crystallizer_integration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 200'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\integration\\test_dispatch_integration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\invariant\\test_bedrock.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 150'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\invariant\\test_registry_seal.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 141'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\load\\test_dispatch_load.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 028'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\test_mcp\\test_hook_registry.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\ui\\test_audio_player.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\ui\\test_audio_synthesizer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\ui\\test_voice_cloner.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\tests\\ui\\test_woland_cli_audio.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\logos\\news\\metrics.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 001'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\analyze_html_forensics.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 001'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\load_urls.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\load_urls.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_capture.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_capture.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_editor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_editor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 101'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_editor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_extraction.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_extraction.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 001'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_extraction.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_qa.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_qa.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 001'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\scripts\\run_qa.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 100'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\tests\\test_gold_corpus.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_001'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "c:\\Users\\a343o\\source\\repos\\anomalon\\_deprecated\\logos\\tests\\test_gold_corpus.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 001'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\agents\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 033'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\agents\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\cli\\main.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 158'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\cli\\main.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\cli\\run_pipeline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\cli\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\cognitive_warfare\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 058'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\cognitive_warfare\\seed_mappings.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 056'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\database\\registry.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\database\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 046'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\aggregates\\course.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\aggregates\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\entities\\asset.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\entities\\atom.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\entities\\engagement_history.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\entities\\lesson.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\entities\\section.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\entities\\unit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\entities\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\value_objects\\atom_type.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\value_objects\\status_enums.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\content\\value_objects\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\aggregates\\mission.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\aggregates\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\entities\\agent_report.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\entities\\sentinel_audit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\entities\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\value_objects\\status_enums.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\value_objects\\work_unit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\value_objects\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\orchestration\\value_objects\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 108'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\shared_kernel\\base.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\domain\\shared_kernel\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\education\\agent_invoker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\education\\phases\\compress.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\education\\phases\\expand.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\education\\phases\\outline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 114'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\blog_renderer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\claims.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\claims_judge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\cognition_defender.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\content_gates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\diamond_audit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\diamond_press_content.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\embedding.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\feed_manager.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\god_pipeline.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\local_inference.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\local_inference.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\sbe.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\sbe_detector.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\sbe_dispatcher.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\sbe_embedder.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\scrape_worker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\sentinel_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 125'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\task_router.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\task_router.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\task_router.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\text_processor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 203'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\visual_proof.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 122'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\workflow_step_recorder.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 137'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 125'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 103'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 104'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 120'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\arbitrage_trigger.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\crystallizer_hardener.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\kill_switch.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\langwire_bridge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\marketing_loop.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\sas_orchestrator.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\trend_scanner.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\x_publisher.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\marketing\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 133'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\quantum\\coherent_error_sim.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\quantum\\surface_code.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\quantum\\synthesis_wizard.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 135'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\schemas\\symmetry_hunter_schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 119'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\verification\\lambda_entropy_audit.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\verification\\sprint_131_verification.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\verification\\sprint_131_verification.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\verification\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Snake Case): 'sprint_131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engines\\verification\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 131'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\atomic_committer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\binary_cartographer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\fuel_gauge.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\invariant_semiring.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\resilient_api.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\strict_float_canonicalizer.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\witness.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 139'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\engines\\development_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 117'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\engine_lib\\engines\\embedding_engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 064'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\ergon\\domain\\career_epistemics.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 031'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\functions\\router_micro.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\functions\\router_micro.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 127'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\functions\\migration\\crystallizer_latcher.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\functions\\migration\\hallucination_guard.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\functions\\migration\\nabla_sensor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\functions\\system\\bloch_manifold_sensor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\functions\\system\\hardware_monitor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 132'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\glossa\\domain\\language_comprehension.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 031'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\models\\base.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 050'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\models\\content.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\models\\orchestration.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 105'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\news\\schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 061'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\news\\schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 062'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\news\\schemas.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 063'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\news\\url_scraper.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 039'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\orchestration\\escalation.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 104'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\orchestration\\workflow_executor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 104'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\agent_executor.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 121'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\agent_invoker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 125'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\git_ops.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 126'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\development\\engine.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\development\\gates.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\development\\workflow_loader.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sdlc\\development\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 118'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sentinel\\verification_worker.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sentinel\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 138'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\skills\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 032'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\skills\\service.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 002'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sprints\\models.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 027'. Chronology must be injected, not hardcoded."
+    },
+    {
+      "tear_type": "Temporal Leak (Rule 013)",
+      "location": "backend\\sprints\\__init__.py",
+      "severity": "CRITICAL",
+      "evidence": "Found Hardcoded Sprint ID (Space): 'Sprint 027'. Chronology must be injected, not hardcoded."
+    }
+  ],
+  "orders": [],
+  "witness_narrative": "Topological Tears detected. The Universe is bleeding entropy. 597 violations found."
+}

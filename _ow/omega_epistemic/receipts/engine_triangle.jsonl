@@ -1,0 +1,37 @@
+{"seq":1,"event":"proposed","subject":"present.contexts","detail":"contexts c12, c23, c13, c123 with XOR-1 local sections"}
+{"seq":2,"event":"evaluated","subject":"present.contexts","detail":"4 contexts materialized with declared local sections"}
+{"seq":3,"event":"diagnostic","subject":"present.mixture","detail":"2.584963 [von Neumann entropy (bits), diagnostic only] (diagnostic; not a verdict)"}
+{"seq":4,"event":"diagnostic","subject":"present.coherent-purity","detail":"1.000000 [purity Tr(rho^2), diagnostic only] (diagnostic; not a verdict)"}
+{"seq":5,"event":"diagnostic","subject":"densify.interference","detail":"0.500000 [coherent lift vs mixture on shared-structure question] (diagnostic; not a verdict)"}
+{"seq":6,"event":"evaluated","subject":"densify","detail":"mixture and coherent lift compared on the shared-structure projector"}
+{"seq":7,"event":"proposed","subject":"obstruct.global","detail":"joint satisfiability of the three XOR commitments"}
+{"seq":8,"event":"evaluated","subject":"obstruct.pairwise.drop0","detail":"SAT satisfied: assignment [1, 1, 0]"}
+{"seq":9,"event":"evaluated","subject":"obstruct.pairwise.drop1","detail":"SAT satisfied: assignment [1, 0, 0]"}
+{"seq":10,"event":"evaluated","subject":"obstruct.pairwise.drop2","detail":"SAT satisfied: assignment [0, 1, 0]"}
+{"seq":11,"event":"accepted-exact","subject":"obstruct.global","detail":"SAT unsatisfiable: verified core clause indices [0, 1, 2, 3, 4, 5]"}
+{"seq":12,"event":"accepted-exact","subject":"triangle.f2-certificate","detail":"F2 affine system inconsistent: equations [0, 1, 2] XOR to 0 = 1"}
+{"seq":13,"event":"accepted-exact","subject":"triangle.sheaf","detail":"no global section over contexts [0, 1, 2] (local sections exist)"}
+{"seq":14,"event":"proposed","subject":"renorm.marginalize-x2","detail":"coarse-grain by forgetting x2 under protected XOR queries"}
+{"seq":15,"event":"refusal","subject":"renorm.refused.XOR12","detail":"coarse-graining refused: query XOR12 requires the forgotten distinction; relevance witness states 0 and 2"}
+{"seq":16,"event":"refusal","subject":"renorm.refused.XOR23","detail":"coarse-graining refused: query XOR23 requires the forgotten distinction; relevance witness states 0 and 2"}
+{"seq":17,"event":"accepted-exact","subject":"renorm.preserved.XOR13","detail":"bitwise-exact zero residual: renormalization defect for XOR13 under marginalizing x2"}
+{"seq":18,"event":"evaluated","subject":"renorm.XOR13","detail":"preserved exactly under the coarse-graining"}
+{"seq":19,"event":"evaluated","subject":"renorm.marginalize-x2","detail":"attempt concluded: refused for XOR12/XOR23 (relevant), exact for XOR13"}
+{"seq":20,"event":"proposed","subject":"question.commit.x1","detail":"candidate next question"}
+{"seq":21,"event":"evaluated","subject":"question.commit.x1","detail":"expected live branches 0.000"}
+{"seq":22,"event":"proposed","subject":"question.commit.x2","detail":"candidate next question"}
+{"seq":23,"event":"evaluated","subject":"question.commit.x2","detail":"expected live branches 0.000"}
+{"seq":24,"event":"proposed","subject":"question.commit.x3","detail":"candidate next question"}
+{"seq":25,"event":"evaluated","subject":"question.commit.x3","detail":"expected live branches 0.000"}
+{"seq":26,"event":"proposed","subject":"question.relax.which","detail":"candidate next question"}
+{"seq":27,"event":"evaluated","subject":"question.relax.which","detail":"expected live branches 2.000"}
+{"seq":28,"event":"proposed","subject":"question.rederive.weights","detail":"candidate next question"}
+{"seq":29,"event":"evaluated","subject":"question.rederive.weights","detail":"expected live branches 0.000"}
+{"seq":30,"event":"accepted-exact","subject":"question.table","detail":"discrete exhaustive check passed over 5 cases"}
+{"seq":31,"event":"evaluated","subject":"ask.1","detail":"provider answered `relax-c23` to `relax.which`"}
+{"seq":32,"event":"accepted-exact","subject":"update.after-relax","detail":"SAT satisfied: assignment [1, 0, 0]"}
+{"seq":33,"event":"proposed","subject":"retain.branch.1","detail":"alternative branch after relaxation"}
+{"seq":34,"event":"evaluated","subject":"retain.branch.1","detail":"recorded as retained alternative with preserved prior weight"}
+{"seq":35,"event":"evaluated","subject":"ask.2","detail":"provider answered `1` to `commit.x1`"}
+{"seq":36,"event":"accepted-exact","subject":"final.isolated","detail":"SAT satisfied: assignment [1, 0, 0]"}
+{"seq":37,"event":"accepted-exact","subject":"renorm.fixed-point","detail":"bitwise-exact zero residual: renormalization flow terminates: point-mass fixed point of abstraction, residual exactly zero"}

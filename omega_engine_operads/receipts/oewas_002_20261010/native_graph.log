@@ -1,0 +1,67 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.47
+   Compiling autocfg v1.5.1
+   Compiling syn v3.0.5
+   Compiling num-traits v0.2.19
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+   Compiling serde_derive v1.0.229
+   Compiling version_check v0.9.5
+   Compiling generic-array v0.14.7
+   Compiling typenum v1.20.1
+   Compiling num-integer v0.1.47
+   Compiling cfg-if v1.0.4
+   Compiling num-bigint v0.4.8
+   Compiling zmij v1.0.23
+   Compiling num-rational v0.4.2
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling paste v1.0.15
+   Compiling anyhow v1.0.104
+   Compiling bytemuck v1.25.2
+   Compiling thiserror v2.0.20
+   Compiling serde_json v1.0.151
+   Compiling safe_arch v0.7.4
+   Compiling digest v0.10.7
+   Compiling thiserror-impl v2.0.20
+   Compiling matrixmultiply v0.3.11
+   Compiling cpufeatures v0.2.17
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling sha2 v0.10.9
+   Compiling wide v0.7.33
+   Compiling num-complex v0.4.6
+   Compiling approx v0.5.1
+   Compiling syn v2.0.119
+   Compiling hex v0.4.3
+   Compiling find-msvc-tools v0.1.12
+   Compiling rawpointer v0.2.1
+   Compiling shlex v2.0.1
+   Compiling cc v1.4.5
+   Compiling nalgebra-macros v0.2.2
+   Compiling simba v0.9.1
+   Compiling nalgebra v0.33.3
+   Compiling blake3 v1.8.7
+   Compiling omega_kernel v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_kernel)
+   Compiling omega_category_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_category_theory)
+   Compiling linear_algebra v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_linear_algebra)
+   Compiling cpufeatures v0.3.1
+   Compiling constant_time_eq v0.4.2
+   Compiling arrayvec v0.7.8
+   Compiling getrandom v0.4.3
+   Compiling omega_number_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_number_theory)
+   Compiling omega_functional v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_functional)
+   Compiling uuid v1.26.0
+   Compiling omega_policy v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_policy)
+   Compiling omega_types v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_types)
+   Compiling omega_operad_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_operad_theory)
+   Compiling omega_workflows_agents_skills v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine\crates_rs\omega_workflows_agents_skills)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3m 53s
+     Running tests\workflow_graph.rs (target\debug\deps\workflow_graph-0dccb86c25e8ef2d.exe)
+
+running 1 test
+test source_graph_reports_and_stage_plans_agree ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

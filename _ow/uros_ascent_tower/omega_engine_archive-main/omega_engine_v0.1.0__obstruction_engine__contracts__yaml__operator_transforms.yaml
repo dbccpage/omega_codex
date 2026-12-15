@@ -1,0 +1,58 @@
+operators:
+  - id: OP_T_GRADIENT_001
+    kind: Transform
+    name: DiscreteGradient
+    domain: VertexField
+    codomain: EdgeField
+    laws:
+      determinism: true
+    tests_required:
+      - determinism
+      - topology_shape_preservation
+    execution_constraints:
+      loops_forbidden: true
+      mutation_forbidden: true
+      external_calls_forbidden: true
+
+  - id: OP_T_DIVERGENCE_001
+    kind: Transform
+    name: DiscreteDivergence
+    domain: EdgeField
+    codomain: VertexField
+    laws:
+      determinism: true
+    tests_required:
+      - determinism
+      - topology_shape_preservation
+    execution_constraints:
+      loops_forbidden: true
+      mutation_forbidden: true
+      external_calls_forbidden: true
+
+  - id: OP_T_EXACT_POTENTIAL_001
+    kind: Transform
+    name: ComputeExactFromPotential
+    domain: VertexField
+    codomain: EdgeField
+    laws:
+      determinism: true
+    tests_required:
+      - determinism
+    execution_constraints:
+      loops_forbidden: true
+      mutation_forbidden: true
+      external_calls_forbidden: true
+
+  - id: OP_T_RESIDUAL_001
+    kind: Transform
+    name: ComputeResidual
+    domain: EdgeField
+    codomain: EdgeField
+    laws:
+      determinism: true
+    tests_required:
+      - determinism
+    execution_constraints:
+      loops_forbidden: true
+      mutation_forbidden: true
+      external_calls_forbidden: true

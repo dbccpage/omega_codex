@@ -1,0 +1,176 @@
+{
+  "batch_id": "B0156",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0156-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "phi_1 is the chain-law violation count of D1 times D0. That binary count is not the canonical quotient Phi1.",
+      "scope": "dda phi_1",
+      "assumptions": ["Composition uses the existing GaugeBoard. AuthorityEffect is None."],
+      "dependencies": ["GaugeBoard"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/dda.rs",
+          "sha256": "a0cb7894bca4e2448c12af9ec1162e88a5a0c2368005572946158e1ee07da7f6",
+          "lines": [1, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/dda.rs",
+          "sha256": "a0cb7894bca4e2448c12af9ec1162e88a5a0c2368005572946158e1ee07da7f6",
+          "lines": [112, 132]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0156-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Composition is a plus b plus the pairing times the seed over F2. The observable associator is that raw associator pushed by D0 then D1.",
+      "scope": "compose and observable_associator",
+      "assumptions": ["Unequal vector lengths are SeedLength. The predicted associator uses a separate code path."],
+      "dependencies": ["GaugeBoard"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/dda.rs",
+          "sha256": "a0cb7894bca4e2448c12af9ec1162e88a5a0c2368005572946158e1ee07da7f6",
+          "lines": [139, 198]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0156-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Debate localizes disagreement on an immutable precommitment DAG. A receipt names the locus. AuthorityEffect is None and does not decide which model is right.",
+      "scope": "debate",
+      "assumptions": ["Round count is the probes performed, compared with ceil(log2 of the tree size)."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+          "sha256": "085a15ba029d52a94c29d8e113a4218e367448f01df56432acefe92c2752b8f0",
+          "lines": [1, 14]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+          "sha256": "085a15ba029d52a94c29d8e113a4218e367448f01df56432acefe92c2752b8f0",
+          "lines": [42, 49]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0156-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ceil_log2 of n is 0 for n at most 1, otherwise the least integer bound whose power of two reaches n.",
+      "scope": "ceil_log2",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+          "sha256": "085a15ba029d52a94c29d8e113a4218e367448f01df56432acefe92c2752b8f0",
+          "lines": [242, 254]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0156-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Kernel replay does not call localize. A locus where agents agree, or that is not minimal, or where neither claim matches the kernel, dissents.",
+      "scope": "KernelReplayWitness::replay",
+      "assumptions": ["A locus outside the DAG is NodeOutOfRange."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+          "sha256": "085a15ba029d52a94c29d8e113a4218e367448f01df56432acefe92c2752b8f0",
+          "lines": [375, 427]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0156-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A dissenting witness fails the run with an error. A successful receipt records the locus, rounds, and ceil_log2 bound, with authority None.",
+      "scope": "run_debate",
+      "assumptions": ["The receipt schema is omega.symgam.disagreement-localization-receipt.v1."],
+      "dependencies": ["localize", "KernelReplayWitness::replay"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+          "sha256": "085a15ba029d52a94c29d8e113a4218e367448f01df56432acefe92c2752b8f0",
+          "lines": [56, 58]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+          "sha256": "085a15ba029d52a94c29d8e113a4218e367448f01df56432acefe92c2752b8f0",
+          "lines": [449, 494]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0156-07",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "ceil_log2 is 0, 1, 2, 2, 3 at 1, 2, 3, 4, 5, and 6 and 7 at 64 and 65.",
+      "scope": "debate tests",
+      "assumptions": [],
+      "dependencies": ["ceil_log2"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+          "sha256": "085a15ba029d52a94c29d8e113a4218e367448f01df56432acefe92c2752b8f0",
+          "lines": [623, 629]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/dda.rs",
+      "lines": [477, 481],
+      "kind": "hype",
+      "note": "L4 origin banner and mutation-accounting comment sit above real associator tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/epics/debate.rs",
+      "lines": [501, 501],
+      "kind": "hype",
+      "note": "Mutation-accounting comment claims a campaign that the following tests do not run."
+    }
+  ]
+}

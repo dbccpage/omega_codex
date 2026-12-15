@@ -27,10 +27,8 @@ pub const REQUEST_SCHEMA: &str = "omega.genesis.report-request.v1";
 pub const RESULT_SCHEMA: &str = "omega.genesis.report-result.v1";
 // The binary pins the original executable source, not a caller-supplied digest.
 // The retained G01 copy is byte-identical to the retired Genesis paper source.
-const SOURCE: &[u8] = include_bytes!(concat!(env!("CARGO_MANIFEST_DIR"),
-    "/fixtures/genesis_derivation/model.py"));
-const OBSERVATION_SOURCE: &[u8] = include_bytes!(concat!(env!("CARGO_MANIFEST_DIR"),
-    "/fixtures/genesis_derivation/observe.py"));
+const SOURCE: &[u8] = include_bytes!("fixtures/genesis_derivation/model.py");
+const OBSERVATION_SOURCE: &[u8] = include_bytes!("fixtures/genesis_derivation/observe.py");
 
 pub fn source_sha256() -> String {
     let mut digest = Sha256::new();

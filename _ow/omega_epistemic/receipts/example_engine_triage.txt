@@ -1,0 +1,82 @@
+# Triage: defect diagnosis under answer-entropy (naive)
+
+**Domain:** software engineering (competing explanations)
+**Provider:** offline replay provider (scripted, seeded, no model calls) (4 calls)
+
+## Phases
+
+- Present: 3 hypotheses with priors [0.25, 0.25, 0.5]; 4 candidate questions; policy = answer-entropy (naive)
+- Policy comparison (exact rollout): answer-entropy (naive) = inf expected calls; posterior-info-gain = 1.500 expected calls; exact-elimination (obstruction-directed) = 1.500 expected calls; 
+- Round 0: asked `test.binning` -> `bin2`; eliminated []; live: ["stale-cache", "worker-race", "retry-policy"]
+- Round 1: asked `test.soft-evidence` -> `a`; eliminated []; live: ["stale-cache", "worker-race", "retry-policy"]
+- Round 2: asked `test.serialize` -> `no`; eliminated ["retry-policy"]; live: ["stale-cache", "worker-race"]
+- Round 3: asked `test.duplog` -> `yes`; eliminated ["stale-cache"]; live: ["worker-race"]
+- Conclude: hypothesis `worker-race` isolated by exact elimination chain (confidence never consulted; correctness established by source-bound zeros only)
+
+## Exact verdicts
+
+- [VERIFIED] discrete exhaustive check passed over 4 cases
+
+## Unresolved obligations
+
+- none
+
+## Retained alternatives
+
+- none
+
+## Receipts digest
+
+`f6e2b106514c26bd`
+
+
+--- receipts (first 8 lines) ---
+{"seq":1,"event":"proposed","subject":"present.triage","detail":"three defect hypotheses with declared answer distributions"}
+{"seq":2,"event":"evaluated","subject":"present.triage","detail":"hypothesis set and question bank materialized"}
+{"seq":3,"event":"diagnostic","subject":"policy.answer-entropy (naive)","detail":"inf [expected questions to exact isolation] (diagnostic; not a verdict)"}
+{"seq":4,"event":"diagnostic","subject":"policy.posterior-info-gain","detail":"1.500000 [expected questions to exact isolation] (diagnostic; not a verdict)"}
+{"seq":5,"event":"diagnostic","subject":"policy.exact-elimination (obstruction-directed)","detail":"1.500000 [expected questions to exact isolation] (diagnostic; not a verdict)"}
+{"seq":6,"event":"diagnostic","subject":"hypothesis.stale-cache","detail":"0.250000 [soft likelihood (diagnostic only; never eliminates)] (diagnostic; not a verdict)"}
+{"seq":7,"event":"diagnostic","subject":"hypothesis.worker-race","detail":"0.250000 [soft likelihood (diagnostic only; never eliminates)] (diagnostic; not a verdict)"}
+{"seq":8,"event":"diagnostic","subject":"hypothesis.retry-policy","detail":"0.250000 [soft likelihood (diagnostic only; never eliminates)] (diagnostic; not a verdict)"}
+
+# Triage: defect diagnosis under exact-elimination (obstruction-directed)
+
+**Domain:** software engineering (competing explanations)
+**Provider:** offline replay provider (scripted, seeded, no model calls) (2 calls)
+
+## Phases
+
+- Present: 3 hypotheses with priors [0.25, 0.25, 0.5]; 4 candidate questions; policy = exact-elimination (obstruction-directed)
+- Policy comparison (exact rollout): answer-entropy (naive) = inf expected calls; posterior-info-gain = 1.500 expected calls; exact-elimination (obstruction-directed) = 1.500 expected calls; 
+- Round 0: asked `test.serialize` -> `no`; eliminated ["retry-policy"]; live: ["stale-cache", "worker-race"]
+- Round 1: asked `test.duplog` -> `yes`; eliminated ["stale-cache"]; live: ["worker-race"]
+- Conclude: hypothesis `worker-race` isolated by exact elimination chain (confidence never consulted; correctness established by source-bound zeros only)
+
+## Exact verdicts
+
+- [VERIFIED] discrete exhaustive check passed over 4 cases
+
+## Unresolved obligations
+
+- none
+
+## Retained alternatives
+
+- none
+
+## Receipts digest
+
+`4e44f3e4c0aa6e09`
+
+
+--- receipts (first 8 lines) ---
+{"seq":1,"event":"proposed","subject":"present.triage","detail":"three defect hypotheses with declared answer distributions"}
+{"seq":2,"event":"evaluated","subject":"present.triage","detail":"hypothesis set and question bank materialized"}
+{"seq":3,"event":"diagnostic","subject":"policy.answer-entropy (naive)","detail":"inf [expected questions to exact isolation] (diagnostic; not a verdict)"}
+{"seq":4,"event":"diagnostic","subject":"policy.posterior-info-gain","detail":"1.500000 [expected questions to exact isolation] (diagnostic; not a verdict)"}
+{"seq":5,"event":"diagnostic","subject":"policy.exact-elimination (obstruction-directed)","detail":"1.500000 [expected questions to exact isolation] (diagnostic; not a verdict)"}
+{"seq":6,"event":"rejected","subject":"hypothesis.retry-policy","detail":"source-bound elimination: answer `no` declared impossible under this hypothesis (probability exactly 0)"}
+{"seq":7,"event":"rejected","subject":"hypothesis.stale-cache","detail":"source-bound elimination: answer `yes` declared impossible under this hypothesis (probability exactly 0)"}
+{"seq":8,"event":"accepted-exact","subject":"isolated.worker-race","detail":"discrete exhaustive check passed over 4 cases"}
+

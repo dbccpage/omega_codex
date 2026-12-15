@@ -22,43 +22,43 @@
     {
       "content_sha256": "73c22b37376099095c10969254d7fd3abde6bf7575304057b3215dde5bdbf8d5",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_0_README.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "857bac9b52cd655ff617823a7a6beb96a27bd3d22377b3741d80619fa523c218",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "0c480c4ee125ee067027dd474b49467c35932ae05a01a980e76b27f2e59d89b0",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_6_minimal_chain.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "7da43657c2e0d2dab27b8d06d2e603583197016e80b5c6c3e29fd91113cdb945",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_7_adversary.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_8_open.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
       "role": "document_reference"
     },
     {
@@ -70,43 +70,43 @@
     {
       "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py",
       "role": "legacy_audit_script_archived"
     },
     {
       "content_sha256": "ef6c8a3824af138928b01c419ec5e2cb6c0b1208c5b6c2b0fe0daa1e7dac4f11",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py",
       "role": "legacy_audit_script_archived"
     },
     {
       "content_sha256": "59d7c5d8ea936bf673a37c8877e9a22dd9a0032cbd2b3ec91587028c31894012",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py",
       "role": "legacy_audit_script_archived"
     },
     {
       "content_sha256": "56b52083909c84c02362f4012650e5a2222b8bdd60152698fe855436f96640c8",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py",
       "role": "legacy_audit_script_archived"
     },
     {
       "content_sha256": "ebb48ccf60d9cf36770d5db53699cabbe56232f361501c6d1cc429af1e5e40e5",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_9_oq01_to_oq04_checks.py",
       "role": "legacy_audit_script_archived"
     },
     {
       "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py",
       "role": "legacy_audit_script_archived"
     },
     {
       "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_11_oq05_to_oq08_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],

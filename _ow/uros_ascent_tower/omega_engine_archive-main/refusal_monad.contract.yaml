@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:refusal_monad:v0.1.0
+title: Refusal Monad Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: monad
+  symbol: T_R = (-) + R, eta = inl, mu = [id_{X+R}, inr]
+  ascii_symbol: refusal_monad
+  notation: T_R = (-) + R, eta = inl, mu = [id_{X+R}, inr]
+  domain:
+  - 'endofunctor: T_R: C -> C, X |-> X + R'
+  - 'unit: eta_X: X -> X + R (left injection)'
+  - 'multiplication: mu_X: (X + R) + R -> X + R (collapse nested refusals)'
+  - 'refusal_type: R (fixed object in C representing refusal reasons)'
+  - 'base_category: C (category with finite coproducts)'
+  codomain:
+    description: 'Monad (T_R, eta, mu) on category C where T_R(X) = X + R, eta_X is left injection, and mu_X collapses nested coproducts.
+
+      '
+requirements:
+  required_structures:
+  - Refusal type R must be a valid object in C
+  - Coproduct X + R must exist in C for all X
+  - mu . T_R(eta) = id_{T_R(X)}
+  - mu . eta_{T_R} = id_{T_R(X)}
+  - mu . T_R(mu) = mu . mu_{T_R}
+  - Monad artifact hash is content-addressed
+laws:
+- 'mu_X . T_R(eta_X) = id_{T_R(X)}: applying unit then multiplication is identity'
+- 'mu_X . eta_{T_R(X)} = id_{T_R(X)}: applying eta to T_R(X) then mu is identity'
+- 'mu_X . T_R(mu_X) = mu_X . mu_{T_R(X)}: multiplication is associative'
+- 'mu(inr(r)) = inr(r): a refusal at any nesting level propagates to the top'
+- T_R(X) = X + R is a valid coproduct in C with injections inl and inr
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Monadic bind is deterministic
+  - Refusal propagation is deterministic
+  - Coproduct injections are canonical
+relationships:
+- urn:math:contract:RefusalType:v0.1.0 serves as defines_refusal_type_R
+- urn:math:contract:Category:v0.1.0 serves as defines_base_category_C_with_coproducts
+negative_tests:
+- Monad violating left unit law must be rejected
+- Monad violating right unit law must be rejected
+- Monad violating associativity must be rejected
+- Category lacking required coproducts must be rejected
+- Invalid refusal type R must be rejected
+- Refusal monad artifact claiming authority must be rejected
+- Refusal monad artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'Defines the refusal monad T_R on a category C, where T_R(X) = X + R for a fixed refusal type R. The unit eta_X: X -> T_R(X) embeds values as successes, and the multiplication mu_X: T_R(T_R(X)) -> T_R(X) collapses nested refusals (a refusal of a refusal is still a refusal). The Kleisli category of T_R is the category of partial computations with structured refusal reasons. The contract ensures the monad laws (left unit, right unit, associativity), the correct coproduct structure, and deterministic refusal propagation.'
+  non_role:
+  - Refusal type definition (separate RefusalType contract)
+  - Policy-based refusal decisions (refusal monad is purely structural)
+  - Exception handling implementation details
+  - Does not classify admissibility or emit policy decisions
+  - Does not produce customer-facing claims
+wip:
+- Should the refusal monad support monad transformer composition (RefusalT)?
+- How does the refusal monad interact with the exception monad (different algebraic theory)?
+- Should refusal reasons form a lattice or semilattice for combining multiple refusals?
+- How to define the Eilenberg-Moore category of the refusal monad?
+- Currently assumes the base category C has finite coproducts
+- Monad transformer composition deferred
+- Refusal reason aggregation (combining multiple refusal reasons) not yet specified
+- Interaction with RefusalType contract assumed but not yet fully wired

@@ -1,0 +1,439 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PairedCompile
+public import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PairedSize
+public import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PathBounds
+public import CslibFrontier.Computability.Complexity.Problems.Graph.OrthogonalDrawing
+import CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PathGeometry
+import CslibFrontier.Computability.Complexity.Problems.Graph.OrthogonalPath
+import CslibFrontier.Foundations.Data.List.Blocks
+import CslibFrontier.Foundations.Data.List.GetD
+import Mathlib.Data.List.GetD
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+
+/-!
+# Quantitative bounds for the paired-port compiler
+
+The actual output fits the unchanged 240-macrocell grid, with linear grid sides and quadratic
+clause, literal, route, segment, and Manhattan-wire costs. Bounds concern the emitted lists and
+all their integer points; geometric separation is proved separately.
+
+The path and grid estimates are those of
+`CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PathBounds`, and the clause and
+literal counts those of `CslibFrontier.Computability.Complexity.Problems.SAT.Planar.PairedSize`.
+
+## Main results
+
+* `drawing_fits`, `gridWidth_le`, `gridHeight_le`: the actual drawing fits a linear grid.
+* `length_routes`, `drawingSegmentCount_eq`, `drawingWireLength_eq`: exact output costs.
+* `routes_length_le`, `drawingSegmentCount_le`, `drawingWireLength_le`: quadratic bounds.
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity.SAT.ParsimoniousPlanar
+
+open Cslib.Logic.PL Cslib.Logic.PL.CNF Orthogonal
+
+/-- The unchanged horizontal side of the 240-macrocell drawing. -/
+abbrev gridWidth := PlanarCompile.gridWidth
+
+/-- The unchanged vertical side of the 240-macrocell drawing. -/
+abbrev gridHeight := PlanarCompile.gridHeight
+
+private def CellBound (φ : CNF ℕ) (p : Point) : Prop :=
+  0 ≤ p.1 ∧ p.1 ≤ 8 * ((SAT.incidenceGraph φ).vertices.length : ℤ) ∧
+    0 ≤ p.2 ∧ p.2 ≤ 8 * ((SAT.incidenceGraph φ).vertices.length : ℤ) +
+      2 * (SAT.incidenceGraph φ).edges.length
+
+private def OutputBound (φ : CNF ℕ) (p : Point) : Prop :=
+  0 ≤ p.1 ∧ p.1 ≤ gridWidth φ ∧ 0 ≤ p.2 ∧ p.2 ≤ gridHeight φ
+
+private theorem outputBound_add {φ : CNF ℕ} {p a : Point} (hp : CellBound φ p)
+    (ha : 0 ≤ a.1 ∧ a.1 ≤ 240 ∧ 0 ≤ a.2 ∧ a.2 ≤ 240) :
+    OutputBound φ (cellOrigin 120 p + a) := by
+  dsimp only [OutputBound, gridWidth, gridHeight, PlanarCompile.gridWidth, PlanarCompile.gridHeight,
+    CellBound, cellOrigin, Prod.fst_add, Prod.snd_add] at hp ⊢
+  push_cast
+  exact ⟨by linarith, by linarith, by linarith, by linarith⟩
+
+private theorem cellBound_path {φ : CNF ℕ} {r : Route} (hr : r ∈ paths φ)
+    {p : Point} (hp : p ∈ r) : CellBound φ p := by
+  change r ∈ (SAT.incidenceGraph φ).unitPaths at hr
+  obtain ⟨i, hi, rfl⟩ := List.mem_iff_getElem.mp hr
+  have hi' : i < (SAT.incidenceGraph φ).edges.length := by simpa using hi
+  have hp' : p ∈ (SAT.incidenceGraph φ).unitPath i := by
+    simpa only [Graph.unitPath, List.getD_eq_getElem _ _ hi] using hp
+  exact Graph.unitPath_bounds _ (fun _ he => SAT.incidenceGraph_endpoints he)
+    (fun _ he => SAT.incidenceGraph_loopless he) hi' hp'
+
+private theorem cellBound_occurrencePath {φ : CNF ℕ} {o : Occurrence ℕ}
+    (ho : o ∈ Cslib.Logic.PL.occurrences φ) {p : Point} (hp : p ∈ occurrencePath φ o) :
+    CellBound φ p :=
+  cellBound_path (PlanarCompile.occurrencePath_mem_paths ho) hp
+
+private theorem cellBound_crossing {φ : CNF ℕ} {p : Point} (hp : p ∈ crossingSites φ) :
+    CellBound φ p := by
+  have hlen := (PlanarCompile.mem_crossingSites φ p).mp hp |>.2.2
+  have hnonempty : ((paths φ).filter fun r => r.contains p) ≠ [] := by grind
+  obtain ⟨r, hr⟩ := List.exists_mem_of_ne_nil _ hnonempty
+  obtain ⟨hr, hp⟩ := List.mem_filter.mp hr
+  exact cellBound_path hr (List.contains_iff_mem.mp hp)
+
+private theorem cellBound_clause {φ : CNF ℕ} {i : ℕ} (hi : i < φ.length) :
+    CellBound φ (Layout.center (φ.distinctVars.length + i)) := by
+  have hn : φ.distinctVars.length + i < (SAT.incidenceGraph φ).vertices.length := by
+    grind [SAT.length_vertices_incidenceGraph, CNF.length_distinctVars]
+  simp only [CellBound, Layout.center, Nat.cast_add]
+  omega
+
+private theorem outputBound_variable {φ : CNF ℕ} {v : Variable} (hv : CellBound φ v.1) :
+    OutputBound φ (variablePosition v) := by
+  apply outputBound_add hv
+  cases h : v.2 with
+  | inl w =>
+    have hw := PairedPorts.variable_bounds w.1 w.2
+    simp only [Sum.elim_inl]
+    omega
+  | inr w =>
+    have hw := PairedCrossover.variable_bounds w
+    simp only [Sum.elim_inr]
+    omega
+
+private theorem outputBound_center {φ : CNF ℕ} {p : Point} (hp : CellBound φ p) :
+    OutputBound φ (center p) := outputBound_add hp (by norm_num)
+
+private theorem outputBound_boundary {φ : CNF ℕ} {p : Point} (hp : CellBound φ p)
+    (s : Fin 4) (lane : Fin 2) : OutputBound φ (boundary p s lane) := by
+  unfold boundary
+  apply outputBound_add hp
+  fin_cases s <;> fin_cases lane <;> decide
+
+private theorem outputBound_access {φ : CNF ℕ} (sites : List Point) {p q a : Point}
+    (hp : CellBound φ p) (lane : Fin 2) (ha : a ∈ access sites p q lane) :
+    OutputBound φ a := by
+  simp only [access, List.mem_cons, List.not_mem_nil, or_false] at ha
+  rcases ha with rfl | rfl
+  · exact outputBound_boundary hp _ _
+  · exact outputBound_variable hp
+
+private theorem lastLiteral_bounds {φ : CNF ℕ} {o : Occurrence ℕ}
+    (ho : o ∈ Cslib.Logic.PL.occurrences φ) (sites : List Point) :
+    OutputBound φ (variablePosition (lastLiteral sites (occurrencePath φ o) o.lit.2).lit.1) ∧
+      ∀ a ∈ (lastLiteral sites (occurrencePath φ o) o.lit.2).route, OutputBound φ a := by
+  let r := occurrencePath φ o
+  have hlen : 2 ≤ r.length := PlanarCompile.occurrencePath_length_ge_two ho
+  have hp : CellBound φ (r.getD (r.length - 2) (0, 0)) :=
+    cellBound_occurrencePath ho (List.getD_mem (0, 0) (show r.length - 2 < r.length by omega))
+  have hq : CellBound φ (r.getLastD (0, 0)) := by
+    rw [List.getLastD_eq_getLast?, (PlanarCompile.occurrencePath_endpoints ho).2,
+      Option.getD_some]
+    exact cellBound_clause (Cslib.Logic.PL.mem_occurrences.mp ho).1
+  constructor
+  · exact outputBound_variable hp
+  · intro a ha
+    simp only [lastLiteral, List.mem_cons, List.not_mem_nil, or_false] at ha
+    rcases ha with rfl | rfl | rfl | rfl
+    · exact outputBound_center hq
+    · apply outputBound_add hq
+      generalize side (r.getLastD (0, 0)) (r.getD (r.length - 2) (0, 0)) = s
+      fin_cases s <;> decide
+    · exact outputBound_boundary hq _ _
+    · exact outputBound_variable hp
+
+private def ClauseBound (φ : CNF ℕ) (pc : PlacedClause) : Prop :=
+  OutputBound φ pc.position ∧
+    (∀ l ∈ pc.clause, OutputBound φ (variablePosition l.1)) ∧
+      ∀ r ∈ pc.routes, ∀ a ∈ r, OutputBound φ a
+
+
+private theorem originalClauses_bounds (φ : CNF ℕ) (sites : List Point) :
+    ∀ pc ∈ originalClauses φ sites, ClauseBound φ pc := by
+  intro pc hpc
+  have hocc := exists_occurrence_of_mem_originalClauses hpc
+  obtain ⟨ci, hci, rfl⟩ := List.mem_map.mp hpc
+  refine ⟨outputBound_center (cellBound_clause (List.mem_zipIdx' hci).1), ?_, ?_⟩
+  · intro l hl
+    obtain ⟨i, j, x, ho, rfl⟩ := hocc.1 l hl
+    exact (lastLiteral_bounds ho sites).1
+  · intro r hr a ha
+    obtain ⟨i, j, x, ho, rfl⟩ := hocc.2 r hr
+    exact (lastLiteral_bounds ho sites).2 a ha
+
+private theorem ordinaryClauses_bounds {φ : CNF ℕ} {p : Point} (hp : CellBound φ p) :
+    ∀ pc ∈ ordinaryClauses p, ClauseBound φ pc := by
+  intro pc hpc
+  obtain ⟨ci, hci, rfl⟩ := List.mem_map.mp hpc
+  refine ⟨outputBound_add hp ?_, fun _ hl => ?_, fun _ hr _ ha => ?_⟩
+  · have hi : ci.2 < OrdinaryRing.clausePositions.length := by
+      rw [OrdinaryRing.drawing_sizes.1]
+      exact OrdinaryRing.formula_sizes.1 ▸ (List.mem_zipIdx' hci).1
+    have := OrdinaryRing.clause_bounds _ (List.getD_mem (0, 0) hi)
+    omega
+  · obtain ⟨_, _, rfl⟩ := List.mem_map.mp hl
+    exact outputBound_variable hp
+  · obtain ⟨e, he, rfl⟩ := List.mem_map.mp hr
+    obtain ⟨b, hb, rfl⟩ := List.mem_map.mp ha
+    rw [add_comm]
+    exact outputBound_add hp
+      (by have := OrdinaryRing.core_bounds e (List.mem_filter.mp he).1 b hb; omega)
+
+private theorem crossingClauses_bounds {φ : CNF ℕ} {p : Point} (hp : CellBound φ p) :
+    ∀ pc ∈ crossingClauses p, ClauseBound φ pc := by
+  intro pc hpc
+  obtain ⟨ci, hci, rfl⟩ := List.mem_map.mp hpc
+  refine ⟨outputBound_add hp ?_, fun _ hl => ?_, fun _ hr _ ha => ?_⟩
+  · have hi : ci.2 < PairedCrossover.clausePositions.length := by
+      rw [show PairedCrossover.clausePositions.length = 78 by decide +kernel]
+      exact PairedCrossover.length_formula ▸ (List.mem_zipIdx' hci).1
+    have := PairedCrossover.clause_bounds _ (List.getD_mem (0, 0) hi)
+    omega
+  · obtain ⟨_, _, rfl⟩ := List.mem_map.mp hl
+    exact outputBound_variable hp
+  · obtain ⟨e, he, rfl⟩ := List.mem_map.mp hr
+    obtain ⟨b, hb, rfl⟩ := List.mem_map.mp ha
+    rw [add_comm]
+    exact outputBound_add hp
+      (by have := PairedCrossover.core_bounds e (List.mem_filter.mp he).1 b hb; omega)
+
+
+private theorem link_bounds {φ : CNF ℕ} (sites : List Point) (lane : Fin 2) {p q : Point}
+    (hp : CellBound φ p) (hq : CellBound φ q) : ClauseBound φ (link sites p q lane) := by
+  have hvp := outputBound_variable (v := signal sites p q lane) hp
+  have hvq := outputBound_variable (v := signal sites q p lane) hq
+  refine ⟨outputBound_boundary hp _ _, ?_, ?_⟩
+  · intro l hl
+    by_cases h : lane = 0 <;>
+      simp only [link, h, ite_true, ite_false, List.mem_cons,
+        List.not_mem_nil, or_false] at hl hvp hvq <;>
+      rcases hl with rfl | rfl <;> assumption
+  · intro r hr a ha
+    by_cases h : lane = 0 <;>
+      simp only [link, h, ite_true, ite_false, List.mem_cons,
+        List.not_mem_nil, or_false] at hr <;>
+      rcases hr with rfl | rfl
+    all_goals
+      first
+      | exact outputBound_access sites hp _ ha
+      | exact outputBound_access sites hq _ ha
+
+private theorem cellBound_ordinary {φ : CNF ℕ} {p : Point} (hp : p ∈ ordinaryCells φ) :
+    CellBound φ p := by
+  obtain ⟨⟨r, hr, hp⟩, -⟩ := (mem_ordinaryCells φ p).1 hp
+  exact cellBound_path hr ((List.dropLast_subset _) hp)
+
+private theorem placedClauses_bounds (φ : CNF ℕ) :
+    ∀ pc ∈ placedClauses φ, ClauseBound φ pc := by
+  intro pc hpc
+  rcases mem_placedClauses.mp hpc with hpc | ⟨p, hp, hpc⟩ | ⟨p, hp, hpc⟩ | ⟨o, ho, e, he, hpc⟩
+  · exact originalClauses_bounds φ _ pc hpc
+  · exact ordinaryClauses_bounds (cellBound_ordinary hp) pc hpc
+  · exact crossingClauses_bounds (cellBound_crossing hp) pc hpc
+  · have he' := List.of_mem_zip he
+    have hp := cellBound_occurrencePath ho ((List.dropLast_subset _) he'.1)
+    have hq := cellBound_occurrencePath ho
+      ((List.dropLast_subset _) (List.mem_of_mem_tail he'.2))
+    rcases hpc with rfl | rfl <;> exact link_bounds _ _ hp hq
+
+/-- Every actual vertex and route point lies in the explicit nonnegative grid rectangle.
+This quantitative statement does not assert geometric separation. -/
+theorem drawing_fits (φ : CNF ℕ) :
+    Graph.drawingFits ⟨positions φ, routes φ⟩ (gridWidth φ) (gridHeight φ) := by
+  constructor
+  · intro p hp
+    rcases List.mem_append.mp hp with hp | hp
+    · obtain ⟨v, hv, rfl⟩ := List.mem_map.mp hp
+      obtain ⟨c, hc, b, hv⟩ := CNF.mem_vars.mp (CNF.mem_distinctVars.mp hv)
+      obtain ⟨pc, hpc, rfl⟩ := List.mem_map.mp hc
+      exact (placedClauses_bounds φ pc hpc).2.1 (v, b) hv
+    · obtain ⟨pc, hpc, rfl⟩ := List.mem_map.mp hp
+      exact (placedClauses_bounds φ pc hpc).1
+  · intro r hr p hp
+    obtain ⟨pc, hpc, hr⟩ := List.mem_flatMap.mp hr
+    exact (placedClauses_bounds φ pc hpc).2.2 r hr p hp
+
+/-- The horizontal grid side is linear in source incidence size. -/
+theorem gridWidth_le (φ : CNF ℕ) :
+    gridWidth φ ≤ 1920 * (φ.numVars + φ.length + φ.vars.length + 1) :=
+  PlanarCompile.gridWidth_le φ
+
+/-- The vertical grid side is linear in source incidence size. -/
+theorem gridHeight_le (φ : CNF ℕ) :
+    gridHeight φ ≤ 1920 * (φ.numVars + φ.length + φ.vars.length + 1) :=
+  PlanarCompile.gridHeight_le φ
+
+/-- The position list contains the distinct structured variables followed by all output clauses. -/
+theorem length_positions (φ : CNF ℕ) :
+    (positions φ).length = (rawFormula φ).numVars + (formula φ).length := by
+  simp [positions, CNF.length_distinctVars, formula, rawFormula]
+
+/-- The total number of output vertex positions is explicitly quadratic. -/
+theorem positions_length_le (φ : CNF ℕ) :
+    (positions φ).length ≤ 15000 * (φ.numVars + φ.length + φ.vars.length + 1) ^ 2 := by
+  have hv := (rawFormula φ).numVars_le_length_vars
+  have hf := length_formula_le φ
+  have hl := length_vars_formula_le φ
+  rw [length_positions]
+  rw [length_vars_rawFormula, ← length_vars_formula] at hv
+  omega
+
+private theorem original_route_count (φ : CNF ℕ) (sites : List Point) :
+    ((originalClauses φ sites).map fun c => c.routes.length).sum = φ.vars.length := by
+  rw [CNF.length_vars]
+  simp only [originalClauses, List.map_map, Function.comp_def, List.length_map,
+    List.length_zipIdx]
+  change ((φ.zipIdx).map (List.length ∘ Prod.fst)).sum = (φ.map List.length).sum
+  rw [← List.map_map, List.zipIdx_map_fst]
+
+private theorem original_route_cost (φ : CNF ℕ) (sites : List Point) (cost : Route → ℕ)
+    (k : ℕ) (h : ∀ o ∈ Cslib.Logic.PL.occurrences φ,
+      cost (lastLiteral sites (occurrencePath φ o) o.lit.2).route = k) :
+    ((originalClauses φ sites).map fun c => (c.routes.map cost).sum).sum = k * φ.vars.length := by
+  have hm : (originalClauses φ sites).map (fun c => (c.routes.map cost).sum) =
+      (originalClauses φ sites).map (fun c => k * c.routes.length) :=
+    List.map_congr_left fun c hc => by
+      rw [List.map_congr_left (g := fun _ => k) fun r hr => by
+        obtain ⟨_, _, _, ho, rfl⟩ := (exists_occurrence_of_mem_originalClauses hc).2 r hr
+        exact h _ ho]
+      simp [Nat.mul_comm]
+  rw [hm, List.sum_map_mul_left, original_route_count]
+
+private theorem total_route_cost (φ : CNF ℕ) (cost : Route → ℕ)
+    (source ordinary crossing seam : ℕ)
+    (hs : ((originalClauses φ (crossingSites φ)).map fun c => (c.routes.map cost).sum).sum =
+      source * φ.vars.length)
+    (ho : ∀ p, ((ordinaryClauses p).map fun c => (c.routes.map cost).sum).sum = ordinary)
+    (hc : ∀ p, ((crossingClauses p).map fun c => (c.routes.map cost).sum).sum = crossing)
+    (hl : ∀ r, ((links (crossingSites φ) r).map fun c => (c.routes.map cost).sum).sum =
+      seam * (r.length - 2)) :
+    ((routes φ).map cost).sum = source * φ.vars.length +
+      ordinary * (ordinaryCells φ).length + crossing * (crossingSites φ).length +
+        seam * PlanarCompile.linkCount φ := by
+  simp only [routes, placedClauses, List.sum_map_flatMap, List.map_append, List.sum_append]
+  simp_rw [hs, ho, hc, hl]
+  simp [PlanarCompile.linkCount, List.sum_map_mul_left, Nat.mul_comm, Nat.add_assoc]
+
+private theorem links_stat (sites : List Point) (r : Route) (cost : PlacedClause → ℕ)
+    (k : ℕ) (h : ∀ p q lane, cost (link sites p q lane) = k) :
+    ((links sites r).map cost).sum = (2 * k) * (r.length - 2) := by
+  rw [List.map_congr_left (g := fun _ => k) fun c hc => by
+    obtain ⟨_, _, rfl | rfl⟩ := mem_links.mp hc <;> exact h _ _ _]
+  simp only [List.map_const', List.sum_replicate, length_links, smul_eq_mul]
+  ring
+
+private theorem ordinary_route_costs (p : Point) :
+    ((ordinaryClauses p).map fun c => c.routes.length).sum = 16 ∧
+      ((ordinaryClauses p).map fun c =>
+        (c.routes.map fun r => r.consecutivePairs.length).sum).sum = 16 ∧
+      ((ordinaryClauses p).map fun c => (c.routes.map wireLength).sum).sum = 800 := by
+  simp only [ordinaryClauses, List.map_map, Function.comp_def, List.length_map,
+    consecutivePairs_length_translate, wireLength_translate]
+  decide +kernel
+
+private theorem crossing_route_costs (p : Point) :
+    ((crossingClauses p).map fun c => c.routes.length).sum = 162 ∧
+      ((crossingClauses p).map fun c =>
+        (c.routes.map fun r => r.consecutivePairs.length).sum).sum = 407 ∧
+      ((crossingClauses p).map fun c => (c.routes.map wireLength).sum).sum = 2192 := by
+  simp only [crossingClauses, List.map_map, Function.comp_def, List.length_map,
+    consecutivePairs_length_translate, wireLength_translate]
+  decide +kernel
+
+private theorem access_wire_cost (sites : List Point) (p q : Point) (lane : Fin 2) :
+    wireLength (access sites p q lane) = 20 := by
+  rw [access_eq_translate, wireLength_translate]
+  exact (PairedPorts.access_route_sizes _ _).2
+
+private theorem lastLiteral_wire_cost (sites : List Point) (r : Route) (b : Bool)
+    (h : Orthogonal.length (r.getD (r.length - 2) (0, 0)) (r.getLastD (0, 0)) = 1) :
+    wireLength (lastLiteral sites r b).route = 150 := by
+  dsimp only [lastLiteral]
+  rw [finalRoute_eq_translate sites h, wireLength_translate]
+  generalize side (r.getLastD (0, 0)) (r.getD (r.length - 2) (0, 0)) = s
+  fin_cases s <;> decide
+
+/-- Exact route count, one per output literal position. -/
+theorem length_routes (φ : CNF ℕ) :
+    (routes φ).length = φ.vars.length + 16 * (ordinaryCells φ).length +
+      162 * (crossingSites φ).length + 4 * PlanarCompile.linkCount φ := by
+  have hs := original_route_cost φ (crossingSites φ) (fun _ => 1) 1 (fun _ _ => rfl)
+  have ho (p : Point) := (ordinary_route_costs p).1
+  have hc (p : Point) := (crossing_route_costs p).1
+  have hl (r : Route) := links_stat (crossingSites φ) r (fun c => c.routes.length) 2
+    (by intro p q lane; by_cases h : lane = 0 <;> simp [link, h])
+  have h := total_route_cost φ (fun _ => 1) 1 16 162 4 (by simpa using hs)
+    (fun p => by simpa using ho p) (fun p => by simpa using hc p)
+    (fun r => by simpa using hl r)
+  simpa using h
+
+/-- Exact number of listed incidence-route segments: three per source literal, sixteen per
+ordinary ring, 407 per paired crossover, and four per retained path gap. -/
+theorem drawingSegmentCount_eq (φ : CNF ℕ) :
+    Graph.drawingSegmentCount ⟨positions φ, routes φ⟩ =
+      3 * φ.vars.length + 16 * (ordinaryCells φ).length +
+        407 * (crossingSites φ).length + 4 * PlanarCompile.linkCount φ := by
+  have hs := original_route_cost φ (crossingSites φ) (fun r => r.consecutivePairs.length) 3
+    (fun _ _ => rfl)
+  have ho (p : Point) := (ordinary_route_costs p).2.1
+  have hc (p : Point) := (crossing_route_costs p).2.1
+  have hl (r : Route) := links_stat (crossingSites φ) r
+    (fun c => (c.routes.map fun r => r.consecutivePairs.length).sum) 2
+    (by intro p q lane; by_cases h : lane = 0 <;> simp [link, h, access, List.consecutivePairs])
+  exact total_route_cost φ _ 3 16 407 4 hs ho hc hl
+
+/-- Exact Manhattan wire length of the actual drawing data. -/
+theorem drawingWireLength_eq (φ : CNF ℕ) :
+    Graph.drawingWireLength ⟨positions φ, routes φ⟩ =
+      150 * φ.vars.length + 800 * (ordinaryCells φ).length +
+        2192 * (crossingSites φ).length + 80 * PlanarCompile.linkCount φ := by
+  have hs := original_route_cost φ (crossingSites φ) wireLength 150
+    (fun o ho => lastLiteral_wire_cost _ _ _ (PlanarCompile.occurrencePath_last_unit ho))
+  have ho (p : Point) := (ordinary_route_costs p).2.2
+  have hc (p : Point) := (crossing_route_costs p).2.2
+  have hl (r : Route) := links_stat (crossingSites φ) r
+    (fun c => (c.routes.map wireLength).sum) 40
+    (by intro p q lane; by_cases h : lane = 0 <;> simp [link, h, access_wire_cost])
+  exact total_route_cost φ _ 150 800 2192 80 hs ho hc hl
+
+/-- The actual route count is quadratically bounded in source incidence size. -/
+theorem routes_length_le (φ : CNF ℕ) :
+    (routes φ).length ≤ 10000 * (φ.numVars + φ.length + φ.vars.length + 1) ^ 2 := by
+  rw [length_routes, ← length_vars_formula]
+  exact length_vars_formula_le φ
+
+/-- The actual segment count is quadratically bounded in source incidence size. -/
+theorem drawingSegmentCount_le (φ : CNF ℕ) :
+    Graph.drawingSegmentCount ⟨positions φ, routes φ⟩ ≤
+      12000 * (φ.numVars + φ.length + φ.vars.length + 1) ^ 2 := by
+  have ho := ordinaryCells_length_le φ
+  have hc := crossingSites_length_le φ
+  have hl := PlanarCompile.linkCount_le φ
+  rw [drawingSegmentCount_eq]
+  have hb : PlanarCompile.budget φ = 80 * (φ.numVars + φ.length) + 10 * φ.vars.length := by
+    simp [PlanarCompile.budget, SAT.length_vertices_incidenceGraph, SAT.length_edges_incidenceGraph]
+  rw [hb] at ho hl
+  nlinarith
+
+/-- The actual Manhattan wire length is quadratically bounded in source incidence size. -/
+theorem drawingWireLength_le (φ : CNF ℕ) :
+    Graph.drawingWireLength ⟨positions φ, routes φ⟩ ≤
+      400000 * (φ.numVars + φ.length + φ.vars.length + 1) ^ 2 := by
+  have ho := ordinaryCells_length_le φ
+  have hc := crossingSites_length_le φ
+  have hl := PlanarCompile.linkCount_le φ
+  rw [drawingWireLength_eq]
+  have hb : PlanarCompile.budget φ = 80 * (φ.numVars + φ.length) + 10 * φ.vars.length := by
+    simp [PlanarCompile.budget, SAT.length_vertices_incidenceGraph, SAT.length_edges_incidenceGraph]
+  rw [hb] at ho hl
+  nlinarith
+
+end Cslib.Complexity.SAT.ParsimoniousPlanar

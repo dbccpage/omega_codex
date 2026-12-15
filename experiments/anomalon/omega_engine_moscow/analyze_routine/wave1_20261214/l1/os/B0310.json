@@ -1,0 +1,518 @@
+{
+  "batch_id": "B0310",
+  "structure": "os",
+  "records": [
+    {
+      "id": "os-B0310-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RoutePlanV1 binds the task envelope, capability snapshot, candidates, selected route, and policy digest. AuthorityEffect must stay None.",
+      "scope": "route plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/route.py",
+          "sha256": "508e03a47d80575fd40da147399c972f68b0f52ee3b17bd430ed18de9b36d152",
+          "lines": [1, 55]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-02",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Candidate routes must be sorted unique scoped identifiers, and the selected route must be one of those candidates.",
+      "scope": "RoutePlanV1 candidates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/route.py",
+          "sha256": "508e03a47d80575fd40da147399c972f68b0f52ee3b17bd430ed18de9b36d152",
+          "lines": [64, 81]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Skill use advances only SELECTED, CONTEXT_BOUND, INVOKED, then OUTPUT_USED. No later phase is inferred from an earlier one.",
+      "scope": "skill-use phases",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/route.py",
+          "sha256": "508e03a47d80575fd40da147399c972f68b0f52ee3b17bd430ed18de9b36d152",
+          "lines": [4, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/route.py",
+          "sha256": "508e03a47d80575fd40da147399c972f68b0f52ee3b17bd430ed18de9b36d152",
+          "lines": [162, 228]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A skill chain requires one identity, contiguous sequences, genesis-linked previous digests, and from_phase equal to the prior to_phase. Each event digest must replay.",
+      "scope": "verify_skill_lifecycle_chain",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/route.py",
+          "sha256": "508e03a47d80575fd40da147399c972f68b0f52ee3b17bd430ed18de9b36d152",
+          "lines": [233, 235]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/route.py",
+          "sha256": "508e03a47d80575fd40da147399c972f68b0f52ee3b17bd430ed18de9b36d152",
+          "lines": [394, 434]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-05",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Task records do no filesystem, database, provider, process, or network work. A valid hash chain cannot prove that a tail was not removed without a pinned tip.",
+      "scope": "task domain purity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Canonical JSON sorts keys, bans NaN, and uses compact separators. A digest is sha256 of the schema, a NUL, and that UTF-8 JSON. Genesis is 64 zero hex digits.",
+      "scope": "OEOS v1 digests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [22, 90]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The eleven task states are SUBMITTED, QUEUED, PREFLIGHT, RUNNING, NEEDS_INPUT, VERIFYING, COMPLETED, REFUSED, FAILED, CANCELLED, and STATUS_UNKNOWN.",
+      "scope": "TaskStateV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [147, 158]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "COMPLETED, REFUSED, FAILED, and CANCELLED have no outgoing transitions. COMPLETED is reachable only from VERIFYING. STATUS_UNKNOWN is not terminal.",
+      "scope": "ALLOWED_TRANSITIONS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [161, 231]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "ActionLimitsV1 is an operator ceiling, not an action licence. Steps are 1 to 1000000, wall seconds 1 to 604800, and cost microunits 0 to 10 to the 15.",
+      "scope": "ActionLimitsV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [234, 248]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "EncryptedArtifactRefV1 carries no plaintext, ciphertext, key, or path, and is not evidence that encryption or custody is sound.",
+      "scope": "encrypted artifact reference",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [278, 308]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A task envelope requires a 40-hex HEAD, an exact artifact reference, sorted unique skill identifiers, an ActionLimitsV1, and a policy digest.",
+      "scope": "TaskEnvelopeV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [31, 31]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [363, 392]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-12",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An UNKNOWN capability facet cannot carry evidence. Every other facet requires a digest. Snapshot keys of kind and id must be sorted and unique.",
+      "scope": "capability facets and snapshots",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [453, 475]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [494, 583]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The first harness event must be TASK_SUBMITTED into SUBMITTED from genesis. Later events must link state, sequence, previous digest, and allowed transitions, and their digest must replay.",
+      "scope": "verify_event_chain",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [631, 650]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [753, 799]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-14",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Aggregate version must equal the event count and the replayed state. The cancellation flag must match a CANCELLATION_REQUESTED event, which is the only event that may set it.",
+      "scope": "TaskAggregateV1 replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [812, 834]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [958, 968]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Illegal targets raise ILLEGAL_TASK_TRANSITION. An encrypted input reference is accepted only on OPERATOR_INPUT_BOUND and must match that event's payload digest.",
+      "scope": "task transition and operator input",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [846, 866]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/task.py",
+          "sha256": "d3fd3ec1469978ff4d218de552d99aa39cfdec339232904c4f569f01777ab841",
+          "lines": [899, 919]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The entrypoint package lazily exports create_app, the CLI parser and main, and LocalOeosDaemon with its handle.",
+      "scope": "entrypoints package surface",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/__init__.py",
+          "sha256": "c209e250a529b84dd50b459c0bd02ceccf57d6f533a2dcf0c0485410493c875b",
+          "lines": [1, 36]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The HTTP app is built around an injected TaskService and owns no executor, provider, credential, admission, or secret-management operation. Docs, Redoc, and OpenAPI URLs are disabled.",
+      "scope": "create_app",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/api.py",
+          "sha256": "64975a5841bae8e82dc8c61d8a8abe71ead3a35b8320d32eb2712f8fc594d332",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/api.py",
+          "sha256": "64975a5841bae8e82dc8c61d8a8abe71ead3a35b8320d32eb2712f8fc594d332",
+          "lines": [206, 218]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Before the body is read, the middleware requires a local request and exactly one Authorization header equal to Bearer plus a 43-to-128 character token.",
+      "scope": "GovernedHttpBoundaryMiddleware",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/api.py",
+          "sha256": "64975a5841bae8e82dc8c61d8a8abe71ead3a35b8320d32eb2712f8fc594d332",
+          "lines": [55, 116]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-19",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The API exposes task create, get, SSE events, input, cancel, and outcome, plus capabilities and doctor. Views expose digests and state, not raw artifact bytes.",
+      "scope": "loopback task routes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/api.py",
+          "sha256": "64975a5841bae8e82dc8c61d8a8abe71ead3a35b8320d32eb2712f8fc594d332",
+          "lines": [178, 188]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/api.py",
+          "sha256": "64975a5841bae8e82dc8c61d8a8abe71ead3a35b8320d32eb2712f8fc594d332",
+          "lines": [249, 298]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Invariant failures are HTTP 422. Missing tasks are 404. Service conflicts and store concurrency, idempotency, or task-id conflicts are 409. Other store errors are 500.",
+      "scope": "API refusal mapping",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/api.py",
+          "sha256": "64975a5841bae8e82dc8c61d8a8abe71ead3a35b8320d32eb2712f8fc594d332",
+          "lines": [44, 52]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/api.py",
+          "sha256": "64975a5841bae8e82dc8c61d8a8abe71ead3a35b8320d32eb2712f8fc594d332",
+          "lines": [230, 247]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Importing the CLI cannot construct a provider, worker, database, or policy. It receives an already composed task service.",
+      "scope": "OEOS CLI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/cli.py",
+          "sha256": "7b06fc7e7d5a377b112416f66f87304646a4fe74b7733aaaacf3b3bf5d04274a",
+          "lines": [1, 4]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The CLI commands are submit, status, events, cancel, input, outcome, capabilities, doctor, and run-next. Submit sorts skills and accepts only canonical artifact-reference JSON.",
+      "scope": "oeos CLI commands",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/cli.py",
+          "sha256": "7b06fc7e7d5a377b112416f66f87304646a4fe74b7733aaaacf3b3bf5d04274a",
+          "lines": [24, 97]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0310-23",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "CLI refusals print authority_effect None, a refusal code, and status REFUSED, then exit 2. An empty run-next returns status EMPTY. Success exits 0.",
+      "scope": "CLI refusal encoding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/cli.py",
+          "sha256": "7b06fc7e7d5a377b112416f66f87304646a4fe74b7733aaaacf3b3bf5d04274a",
+          "lines": [125, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

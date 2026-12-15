@@ -1,0 +1,180 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.Combinatorics.MajorityTree
+public import CslibFrontier.Foundations.Data.Code.LocalListDecoding
+public import Mathlib.Data.Fintype.BigOperators
+import CslibFrontier.Foundations.Data.Finset.CardCover
+import CslibFrontier.Foundations.Data.Polynomial.LagrangeEval
+import CslibFrontier.Tactic.NatDegree
+
+/-!
+# Self-correction of Reed–Muller codes by interpolation along lines
+
+A received word `w` that differs from a Reed–Muller codeword `p` of degree `d` on few points can
+be corrected by reading `w` at `d + 1` points `x + ν i • v` of a line through `x`, for fixed
+distinct nonzero nodes `ν i`, and interpolating: `p x = ∑ i, λ i * p (x + ν i • v)` for the
+Lagrange weights `λ i` of the nodes at `0` (`Cslib.Code.lagrangeDecode_eq_of_mem_reedMuller`). Each
+queried point is uniformly distributed over the directions `v`, so at every point `x` at most
+`(d + 1) * Δ(w, p)` directions make the step err (`Cslib.Code.card_lagrangeDecode_ne_le`)
+[Arora and Barak, Chapter 19][AroraBarak09]. Combined with ternary majority trees
+(`Cslib.majTree`, `Cslib.exists_forall_majTree_eq`), this corrects `w` everywhere on a bounded set
+with fixed directions.
+
+## Main definitions
+
+* `Cslib.Code.affineLineEquiv`: the affine bijection `v ↦ x + c • v` on a module over `F` for
+  `c ≠ 0`.
+* `Cslib.Code.lagrangeWeight`, `Cslib.Code.lagrangeDecode`: interpolation along a line.
+* `Cslib.Code.nonzeroNodes`: canonical choice of `d + 1` distinct nonzero evaluation nodes in `F`
+  when `d + 2 ≤ Fintype.card F`.
+
+## Main results
+
+* `Cslib.Code.exists_nonzero_nodes_of_le_card`, `Cslib.Code.nonzeroNodes_ne_zero`: `d + 1` distinct
+  nonzero evaluation nodes exist whenever `d + 2 ≤ Fintype.card F`.
+* `Cslib.Code.lagrangeDecode_eq_of_exists_natDegree_le`: interpolation along a line is exact
+  whenever the line restriction has degree at most `d`.
+* `Cslib.Code.card_lagrangeDecode_ne_le_of_forall_eq`: at most `(d + 1) * Δ(w, p)` directions err
+  over any finite vector space when `p` is reconstructed along lines.
+* `Cslib.Code.lagrangeDecode_eq_of_mem_reedMuller`: interpolation is exact on codewords.
+* `Cslib.Code.card_lagrangeDecode_ne_le`: few directions err for Reed–Muller codewords.
+* `Cslib.Code.card_false_line_claim_le`: few directions admit a passing but false polynomial reply.
+
+## References
+
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*][AroraBarak09], Chapter 19
+-/
+
+@[expose] public section
+
+namespace Cslib.Code
+
+open Finset Polynomial
+
+variable {F : Type*} [Field F] [Fintype F] [DecidableEq F] {m d : ℕ}
+
+omit [Fintype F] [DecidableEq F] in
+/-- For a nonzero scalar `c : F` and base point `x : V` in a module over `F`, the affine map
+`v ↦ x + c • v` is a bijection on `V`. -/
+def affineLineEquiv {V : Type*} [AddCommGroup V] [Module F V] (x : V) {c : F} (hc : c ≠ 0) :
+    V ≃ V where
+  toFun v := x + c • v
+  invFun w := c⁻¹ • (w - x)
+  left_inv v := by simp [smul_smul, inv_mul_cancel₀ hc]
+  right_inv w := by simp [smul_smul, mul_inv_cancel₀ hc]
+
+omit [Fintype F] [DecidableEq F] in
+@[simp]
+theorem affineLineEquiv_apply {V : Type*} [AddCommGroup V] [Module F V] (x : V) {c : F}
+    (hc : c ≠ 0) (v : V) : affineLineEquiv x hc v = x + c • v := rfl
+
+omit [DecidableEq F] in
+/-- Whenever `d + 2 ≤ Fintype.card F`, there exist `d + 1` distinct nonzero elements in `F`. -/
+theorem exists_nonzero_nodes_of_le_card (hcard : d + 2 ≤ Fintype.card F) :
+    ∃ ν : Fin (d + 1) ↪ F, ∀ i, ν i ≠ 0 := by
+  classical
+  have hle : d + 1 ≤ #(univ.erase (0 : F)) := by
+    rw [card_erase_of_mem (mem_univ 0), card_univ]
+    omega
+  obtain ⟨s, hs, hscard⟩ := exists_subset_card_eq hle
+  let e : Fin (d + 1) ≃ s := (s.equivFinOfCardEq hscard).symm
+  refine ⟨⟨fun i => (e i).val, fun i j hij => e.injective (Subtype.ext hij)⟩, fun i => ?_⟩
+  exact ne_of_mem_erase (hs (e i).property)
+
+omit [DecidableEq F] in
+/-- Canonical choice of `d + 1` distinct nonzero evaluation nodes in `F` when
+`d + 2 ≤ Fintype.card F`. -/
+noncomputable def nonzeroNodes (hcard : d + 2 ≤ Fintype.card F) : Fin (d + 1) ↪ F :=
+  (exists_nonzero_nodes_of_le_card hcard).choose
+
+omit [DecidableEq F] in
+theorem nonzeroNodes_ne_zero (hcard : d + 2 ≤ Fintype.card F) (i : Fin (d + 1)) :
+    nonzeroNodes hcard i ≠ 0 :=
+  (exists_nonzero_nodes_of_le_card hcard).choose_spec i
+
+/-- The Lagrange weight of the node `ν i` at `0`. -/
+noncomputable def lagrangeWeight (ν : Fin (d + 1) ↪ F) (i : Fin (d + 1)) : F :=
+  (Lagrange.basis univ ν i).eval 0
+
+omit [Fintype F] [DecidableEq F] in
+/-- A polynomial of degree at most `d` is determined at `0` by its values at `d + 1` nodes. -/
+theorem eval_zero_eq_sum_lagrangeWeight (ν : Fin (d + 1) ↪ F) {P : F[X]}
+    (hP : P.natDegree ≤ d) : P.eval 0 = ∑ i, lagrangeWeight ν i * P.eval (ν i) :=
+  Lagrange.eval_eq_sum_eval_basis_mul_eval ν.injective.injOn (by nat_degree) 0
+
+/-- **Interpolation along a line**: the combination of the values of `w` at the points
+`x + ν i • v` with the Lagrange weights at `0`. -/
+noncomputable def lagrangeDecode {V : Type*} [AddCommGroup V] [Module F V]
+    (ν : Fin (d + 1) ↪ F) (w : V → F) (x v : V) : F :=
+  ∑ i, lagrangeWeight ν i * w (x + ν i • v)
+
+omit [Fintype F] [DecidableEq F] in
+/-- **Interpolation along a line is exact** whenever the restriction of `p` to the line
+`t ↦ p (x + t • v)` agrees with a polynomial of degree at most `d`. -/
+theorem lagrangeDecode_eq_of_exists_natDegree_le {V : Type*} [AddCommGroup V] [Module F V]
+    (ν : Fin (d + 1) ↪ F) {p : V → F} {x v : V}
+    (h : ∃ P : F[X], P.natDegree ≤ d ∧ ∀ t, P.eval t = p (x + t • v)) :
+    lagrangeDecode ν p x v = p x := by
+  obtain ⟨P, hP, hPeval⟩ := h
+  have hx : p x = P.eval 0 := by rw [hPeval, zero_smul, add_zero]
+  rw [lagrangeDecode, hx, eval_zero_eq_sum_lagrangeWeight ν hP]
+  simp only [hPeval]
+
+omit [Fintype F] in
+/-- **Few directions err along lines.** Over any finite vector space `V` over `F`, if `p` is
+reconstructed along every line through `x`, at most `(d + 1) * Δ(w, p)` directions `v`
+make interpolation along the line through `x` in direction `v` err when the nodes are nonzero. -/
+theorem card_lagrangeDecode_ne_le_of_forall_eq {V : Type*} [AddCommGroup V] [Module F V]
+    [Fintype V] (ν : Fin (d + 1) ↪ F) (hν : ∀ i, ν i ≠ 0)
+    {p : V → F} {x : V} (hp : ∀ v, lagrangeDecode ν p x v = p x) (w : V → F) :
+    #{v | lagrangeDecode ν w x v ≠ p x} ≤ (d + 1) * #{y | w y ≠ p y} := by
+  classical
+  set E : Finset V := {y | w y ≠ p y}
+  refine (card_le_card_mul_of_forall_exists (t := (univ : Finset (Fin (d + 1))))
+    (fun i => univ.filter fun v => x + ν i • v ∈ E)
+    (fun v hv => by
+      by_contra hnot
+      simp only [mem_univ, true_and, mem_filter, not_exists, E, ne_eq, not_not] at hnot
+      refine (mem_filter.mp hv).2 ((sum_congr rfl fun i _ => ?_).trans (hp v))
+      rw [hnot i])
+    fun i _ => card_le_card_of_injOn (affineLineEquiv x (hν i)) (fun v hv => by simpa using hv)
+      (affineLineEquiv x (hν i)).injective.injOn).trans_eq (by rw [card_univ, Fintype.card_fin])
+
+omit [Fintype F] [DecidableEq F] in
+/-- **Interpolation is exact on codewords** of the Reed–Muller code of degree `d`, for every
+direction. -/
+theorem lagrangeDecode_eq_of_mem_reedMuller (ν : Fin (d + 1) ↪ F) {p : (Fin m → F) → F}
+    (hp : p ∈ reedMuller F m d) (x v : Fin m → F) : lagrangeDecode ν p x v = p x :=
+  lagrangeDecode_eq_of_exists_natDegree_le ν (exists_natDegree_le_eval_eq_of_mem_reedMuller hp x v)
+
+/-- **Few directions err.** At every point `x`, at most `(d + 1) * Δ(w, p)` directions `v` make
+interpolation along the line through `x` in the direction `v` err, when the nodes are nonzero. -/
+theorem card_lagrangeDecode_ne_le (ν : Fin (d + 1) ↪ F) (hν : ∀ i, ν i ≠ 0)
+    {p : (Fin m → F) → F} (hp : p ∈ reedMuller F m d) (w : (Fin m → F) → F) (x : Fin m → F) :
+    #{v | lagrangeDecode ν w x v ≠ p x} ≤ (d + 1) * #{y | w y ≠ p y} :=
+  card_lagrangeDecode_ne_le_of_forall_eq ν hν (lagrangeDecode_eq_of_mem_reedMuller ν hp x) w
+
+/-- A prover can supply a univariate polynomial for each direction instead of the verifier
+computing Lagrange coefficients. Even when the claim depends on the direction, at most
+`(d + 1) * Δ(w, p)` directions pass all node checks and give an incorrect value at zero. -/
+theorem card_false_line_claim_le (ν : Fin (d + 1) ↪ F) (hν : ∀ i, ν i ≠ 0)
+    {p : (Fin m → F) → F} (hp : p ∈ reedMuller F m d) (w : (Fin m → F) → F)
+    (x : Fin m → F) (claim : (Fin m → F) → F[X]) :
+    #{v | (claim v).natDegree ≤ d ∧
+      (∀ i, (claim v).eval (ν i) = w (x + ν i • v)) ∧ (claim v).eval 0 ≠ p x} ≤
+      (d + 1) * #{y | w y ≠ p y} := by
+  refine (card_le_card (t := {v | lagrangeDecode ν w x v ≠ p x}) ?_).trans
+    (card_lagrangeDecode_ne_le ν hν hp w x)
+  intro v hv
+  simp only [mem_filter, mem_univ, true_and] at hv ⊢
+  obtain ⟨hdegree, hnodes, hwrong⟩ := hv
+  simpa only [eval_zero_eq_sum_lagrangeWeight ν hdegree, hnodes, lagrangeDecode] using hwrong
+
+end Cslib.Code

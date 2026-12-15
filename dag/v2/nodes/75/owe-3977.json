@@ -3,7 +3,7 @@
     {
       "content_sha256": "dc30bf3125ac8fb2b5a72d4c7918a885504ba67e3d3bb53eb63e4ba72cc3f373",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/involution_primitive/evidence/WirPrimitiveChecks.axioms.txt",
+      "path": "dag/derivations/01_pregenesis/involution_primitive_evidence_WirPrimitiveChecks.axioms.txt",
       "role": "document_reference"
     },
     {

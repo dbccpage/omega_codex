@@ -1,0 +1,151 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Logics.Propositional.CNF.ThreeCNF.Exact
+public import CslibFrontier.Logics.Propositional.CNF.Encoding
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Basic
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Sum
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.PolyTime
+import CslibFrontier.Logics.Propositional.CNF.PolyTime
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.List
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Sum
+import CslibFrontier.Foundations.Data.List.EmitChain
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Plain
+
+/-!
+# Polynomial-time count-preserving clause splitting
+
+The recursive OR-gate chain agrees with an indexed traversal of the input clause, with three
+clauses per gate. The certificate charges every lookup, fresh variable, copied literal and list
+delimiter. Original variables keep their supplied encoding; gate variables use their unary clause
+and gate indices. This mirrors the certificate for `Cslib.Logic.PL.CNF.to3CNF`.
+
+## Main results
+
+* `Cslib.Logic.PL.Clause.isPolyTime_orChainAux`: efficient OR-gate chains of clause tails.
+* `Cslib.Logic.PL.Clause.isPolyTime_orSplit3`: efficient chains with a certified fresh-variable
+  routine, retaining its captured input.
+* `Cslib.Logic.PL.CNF.isPolyTime_toExact3CNF`: a uniform certificate for the count-preserving
+  3CNF reduction.
+
+## References
+
+* [OpenAI, *The Exponential Time Hypothesis is False*][OpenAI2026ETH]
+-/
+
+@[expose] public section
+
+namespace Cslib.Logic.PL
+
+open Turing.MultiTapeTM ComputableInPolyTime
+
+variable {V W Input : Type}
+
+/-- The three clauses of the gate `z ↔ u ∨ v`. -/
+private def gateClauses (u v : Literal W) (z : W) : CNF W :=
+  [[(u.1, !u.2), (z, true)], [(v.1, !v.2), (z, true)], [u, v, (z, false)]]
+
+private theorem orChainAux_eq_flatMap (fresh : ℕ → W) (j : ℕ) (carry : Literal W)
+    (rest : Clause W) :
+    Clause.orChainAux fresh j carry rest =
+      (List.range (rest.length - 2)).flatMap (fun i =>
+        gateClauses (if i = 0 then carry else (fresh (j + (i - 1)), true)) (rest.getD i carry)
+          (fresh (j + i))) ++
+      [(if rest.length - 2 = 0 then carry else (fresh (j + (rest.length - 2 - 1)), true)) ::
+        rest.drop (rest.length - 2)] := by
+  have h := List.eq_flatMap_range_of_emit (Clause.orChainAux fresh)
+    (fun j => (fresh j, true)) (fun j u v => gateClauses u v (fresh j))
+    (fun carry rest => [carry :: rest]) 2
+    (fun j carry rest hs => by
+      match rest with
+      | [] | [_] | [_, _] => rfl
+      | _ :: _ :: _ :: _ => simp only [List.length_cons] at hs; omega)
+    (fun j carry b rest hs => by
+      match rest with
+      | [] | [_] => simp only [List.length_cons, List.length_nil] at hs; omega
+      | _ :: _ :: _ => rfl) j carry rest
+  simpa only [gateClauses] using h
+
+private theorem gateClauses_polyTime {In : Type} {encIn : In ↪ List Bool} {enc : W ↪ List Bool}
+    {u v : In → Literal W} {z : In → W}
+    (hu : ComputableInPolyTime u encIn (encProd enc encBool))
+    (hv : ComputableInPolyTime v encIn (encProd enc encBool))
+    (hz : ComputableInPolyTime z encIn enc) :
+    ComputableInPolyTime (fun x => gateClauses (u x) (v x) (z x)) encIn
+      (encList (encList (encProd enc encBool))) := by
+  unfold gateClauses
+  fun_prop
+
+/-- The OR-gate chain of a clause tail, with a certified fresh-variable routine and runtime gate
+index. -/
+@[fun_prop]
+theorem Clause.isPolyTime_orChainAux {input : Input ↪ List Bool} {enc : W ↪ List Bool}
+    {fresh : Input → ℕ → W} {index : Input → ℕ} {carry : Input → Literal W}
+    {rest : Input → Clause W}
+    (hrest : ComputableInPolyTime rest input (encClause enc))
+    (hcarry : ComputableInPolyTime carry input (encProd enc encBool))
+    (hindex : ComputableInPolyTime index input encUnary)
+    (hfresh : ComputableInPolyTime (fun p : Input × ℕ => fresh p.1 p.2)
+      (encProd input encUnary) enc) :
+    ComputableInPolyTime (fun x => Clause.orChainAux (fresh x) (index x) (carry x) (rest x))
+      input (encCNFOver enc) := by
+  have hdrop : ComputableInPolyTime (fun x => (rest x).drop ((rest x).length - 2))
+      input (encList (encProd enc encBool)) :=
+    (dropUnary (encA := encProd enc encBool)).comp (hrest.prod (by fun_prop))
+  have hflat := ComputableInPolyTime.flatMapWithInput
+    (list := fun x => List.range ((rest x).length - 2))
+    (f := fun x i => gateClauses
+      (if i = 0 then carry x else ((fresh x (index x + (i - 1)), true) : Literal W))
+      (((rest x)[i]?).getD (carry x)) (fresh x (index x + i)))
+    (by fun_prop) (gateClauses_polyTime (by fun_prop) (by fun_prop) (by fun_prop))
+  simp_rw [orChainAux_eq_flatMap, List.getD_eq_getElem?_getD]
+  fun_prop
+
+/-- The OR-gate chain of a computed clause retains the input captured by its fresh-variable
+routine. -/
+@[fun_prop]
+theorem Clause.isPolyTime_orSplit3 {input : Input ↪ List Bool} {enc : W ↪ List Bool}
+    {fresh : Input → ℕ → W} {index : Input → ℕ} {clause : Input → Clause W}
+    (hclause : ComputableInPolyTime clause input (encClause enc))
+    (hindex : ComputableInPolyTime index input encUnary)
+    (hfresh : ComputableInPolyTime (fun p : Input × ℕ => fresh p.1 p.2)
+      (encProd input encUnary) enc) :
+    ComputableInPolyTime (fun x => Clause.orSplit3 (fresh x) (index x) (clause x))
+      input (encCNFOver enc) := by
+  have heq (f : ℕ → W) (j : ℕ) (c : Clause W) : Clause.orSplit3 f j c =
+      c.head?.elim [[]] (fun carry => Clause.orChainAux f j carry c.tail) := by
+    cases c <;> rfl
+  simp_rw [heq]
+  apply optionElimWithInput (encB := encProd enc encBool) (by fun_prop) (by fun_prop)
+  exact Clause.isPolyTime_orChainAux (input := encProd input (encProd enc encBool))
+    (fresh := fun p => fresh p.1) (index := fun p => index p.1) (carry := fun p => p.2)
+    (rest := fun p => (clause p.1).tail) (by fun_prop) (by fun_prop)
+    (by fun_prop) (by fun_prop)
+
+/-- Convert an arbitrary CNF formula to 3CNF with the same number of models, encoding gate
+variables by unary clause and gate indices. The certificate includes relabelling, clause
+traversal and all output copying. -/
+@[fun_prop]
+theorem CNF.isPolyTime_toExact3CNF (enc : V ↪ List Bool) :
+    ComputableInPolyTime (CNF.toExact3CNF (V := V))
+      (encCNFOver enc) (encCNFOver (encSum enc (encProd encUnary encUnary))) := by
+  have hsplit : ComputableInPolyTime
+      (fun p : CNF V × (Clause V × ℕ) => Clause.orSplit3 (fun j => Sum.inr (p.2.2, j)) 0
+        (Clause.relabel Sum.inl p.2.1))
+      (encProd (encList (encList (encProd enc encBool)))
+        (encProd (encList (encProd enc encBool)) encUnary))
+      (encList (encList (encProd (encSum enc (encProd encUnary encUnary)) encBool))) :=
+    Clause.isPolyTime_orSplit3
+      ((Clause.computableInPolyTime_relabel (by fun_prop)).comp
+        (by fun_prop)) (by fun_prop) (by fun_prop)
+  unfold CNF.toExact3CNF
+  fun_prop
+
+end Cslib.Logic.PL

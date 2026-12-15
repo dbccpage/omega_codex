@@ -3,7 +3,7 @@
     {
       "content_sha256": "e9d65e0a6fee74360938857d3d6698e3d4c0aaf433ed116361d2ff364c39f6c2",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_priced_containers.md",
       "role": "document_reference"
     }
   ],

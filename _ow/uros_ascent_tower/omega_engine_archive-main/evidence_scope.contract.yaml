@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:evidence_scope:v0.1.0
+title: EvidenceScope Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: bounded-domain
+  symbol: S = (contracts, artifacts, preconditions, versions)
+  ascii_symbol: evidence_scope
+  notation: S = (contracts, artifacts, preconditions, versions)
+  domain:
+  - 'contract_ids: Set of contract URNs that the evidence pertains to'
+  - 'artifact_hashes: Set of artifact hashes covered by the evidence'
+  - 'preconditions: Logical conditions that must hold for the evidence to apply'
+  - 'version_bounds: Optional version range for applicable contract versions'
+  - 'scope_hash: Content-addressed hash of the entire scope'
+  codomain:
+    description: A finite set of constraints bounding the domain of validity for evidence
+requirements:
+  required_structures:
+  - Scope must reference at least one contract_id or artifact_hash
+  - All contract_ids must be valid URN format
+  - All artifact_hashes must be valid SHA-256 hashes
+  - All preconditions must be parseable logical expressions
+  - Scope hash must be deterministic from all components
+laws:
+- At least one contract_id or artifact_hash must be specified
+- All referenced contract IDs and artifact hashes must be well-formed
+- Once created, the scope is immutable and content-addressed
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Scope membership checks are deterministic set operations
+  - Same inputs must produce identical scope hash
+negative_tests:
+- Scope with no contract_ids and no artifact_hashes
+- contract_id not in valid URN format
+- artifact_hash not a valid SHA-256 digest
+- Precondition expression that cannot be parsed
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: EvidenceScope defines the precise domain of validity for a piece of evidence. It records which contracts the evidence pertains to, which artifact hashes it covers, what logical conditions must hold for the evidence to apply, and optional temporal bounds. An evidence item is valid only within its declared scope. The contract prevents scope creep, where evidence produced for one context is misapplied to another.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize
+  - Does not produce customer-facing claims
+  - Does not evaluate whether evidence is correct (only bounds its scope)
+  - Does not enforce temporal ordering (only records bounds)
+wip:
+- Should scopes support set-theoretic operations (union, intersection)?
+- How to handle version range semantics (semver constraints)
+- Should scope carry a human-readable description?
+- Relationship to no_self_certification_rule for preventing scope laundering
+- Currently targets finite, enumerable scopes
+- Temporal bounds are optional and may be removed in future versions
+- Scope composition (union/intersection) deferred
+- May need hierarchical scopes for nested contract structures

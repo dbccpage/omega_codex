@@ -1,0 +1,1687 @@
+{
+  "batch_id": "B0114",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0114-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This module must not encode fitness, rewards, Phi, Xi, or acceptance policy.",
+      "scope": "omega_search::constraint_satisfaction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+          "sha256": "d113c2c7d86bc8354b93050e64df36d681e89ccf50e8ba1e17f594e9ad8a9b33",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::constraint_satisfaction::BoundaryRecord9fe27baf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+          "sha256": "d113c2c7d86bc8354b93050e64df36d681e89ccf50e8ba1e17f594e9ad8a9b33",
+          "lines": [
+            79,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::constraint_satisfaction::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+          "sha256": "d113c2c7d86bc8354b93050e64df36d681e89ccf50e8ba1e17f594e9ad8a9b33",
+          "lines": [
+            106,
+            107
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_search::constraint_satisfaction::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+          "sha256": "d113c2c7d86bc8354b93050e64df36d681e89ccf50e8ba1e17f594e9ad8a9b33",
+          "lines": [
+            126,
+            127
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::deterministic_sampling::BoundaryRecord1d5c5e06",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+          "sha256": "c35aad08ca99ee657fcd161df1b15f2a3b674a25364c81b996dca4ac76edcd40",
+          "lines": [
+            45,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-06",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::deterministic_sampling::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+          "sha256": "c35aad08ca99ee657fcd161df1b15f2a3b674a25364c81b996dca4ac76edcd40",
+          "lines": [
+            72,
+            73
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_search::deterministic_sampling::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+          "sha256": "c35aad08ca99ee657fcd161df1b15f2a3b674a25364c81b996dca4ac76edcd40",
+          "lines": [
+            92,
+            93
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Identify edges to propose for removal where |gradient| is negligible.",
+      "scope": "omega_search::generator_graph_topology::propose_coarsening_edges",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+          "sha256": "b1ce15f326d19123a81f0d4bdc0948b357fe34cb157eed056cd75db59346de2f",
+          "lines": [
+            85,
+            86
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::generator_graph_topology::BoundaryRecorda6c6d1a7",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+          "sha256": "b1ce15f326d19123a81f0d4bdc0948b357fe34cb157eed056cd75db59346de2f",
+          "lines": [
+            104,
+            107
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::generator_graph_topology::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+          "sha256": "b1ce15f326d19123a81f0d4bdc0948b357fe34cb157eed056cd75db59346de2f",
+          "lines": [
+            131,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_search::generator_graph_topology::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+          "sha256": "b1ce15f326d19123a81f0d4bdc0948b357fe34cb157eed056cd75db59346de2f",
+          "lines": [
+            151,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::generators_upper_triangular_pairs::BoundaryRecorddc1b1921",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+          "sha256": "b92c1582bf19a304c58a579ee2dd776b6bbcadff9f39dc4836be9e7458dc1fc8",
+          "lines": [
+            59,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::generators_upper_triangular_pairs::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+          "sha256": "b92c1582bf19a304c58a579ee2dd776b6bbcadff9f39dc4836be9e7458dc1fc8",
+          "lines": [
+            86,
+            87
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_search::generators_upper_triangular_pairs::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+          "sha256": "b92c1582bf19a304c58a579ee2dd776b6bbcadff9f39dc4836be9e7458dc1fc8",
+          "lines": [
+            106,
+            107
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Number of times a vertex has been flipped.",
+      "scope": "omega_search::generators_vertex_flip_history::flip_count",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+          "sha256": "b2fb0d3f96898cc97c84a5a6a3bb59894435d248d382feb036b33f2744f88db3",
+          "lines": [
+            43,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Last step at which a vertex was flipped.",
+      "scope": "omega_search::generators_vertex_flip_history::last_flip_step",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+          "sha256": "b2fb0d3f96898cc97c84a5a6a3bb59894435d248d382feb036b33f2744f88db3",
+          "lines": [
+            48,
+            49
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Number of distinct vertices that have been flipped.",
+      "scope": "omega_search::generators_vertex_flip_history::distinct_vertices_flipped",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+          "sha256": "b2fb0d3f96898cc97c84a5a6a3bb59894435d248d382feb036b33f2744f88db3",
+          "lines": [
+            67,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::generators_vertex_flip_history::BoundaryRecorddfad3be9",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+          "sha256": "b2fb0d3f96898cc97c84a5a6a3bb59894435d248d382feb036b33f2744f88db3",
+          "lines": [
+            78,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-19",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::generators_vertex_flip_history::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+          "sha256": "b2fb0d3f96898cc97c84a5a6a3bb59894435d248d382feb036b33f2744f88db3",
+          "lines": [
+            105,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-20",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_search::generators_vertex_flip_history::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+          "sha256": "b2fb0d3f96898cc97c84a5a6a3bb59894435d248d382feb036b33f2744f88db3",
+          "lines": [
+            125,
+            126
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Circle-method 1-factorization of the complete graph on an even number of vertices.",
+      "scope": "omega_search::genetic::CircleFactorization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/genetic.rs",
+          "sha256": "71cd976ab97c841fffc9c1288a118e7b9e75b7761c672eaba83f063280a27664",
+          "lines": [
+            3,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This module constrains candidate generation by syntactic productions only.",
+      "scope": "omega_search::grammar",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+          "sha256": "fff00418d3776d3f1d1a881ab46f01932ee03c4e682bd090db6b7b9b2bbd46a3",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It does not score, rank, evaluate, or accept candidates.",
+      "scope": "omega_search::grammar",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+          "sha256": "fff00418d3776d3f1d1a881ab46f01932ee03c4e682bd090db6b7b9b2bbd46a3",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::grammar::BoundaryRecordbb905020",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+          "sha256": "fff00418d3776d3f1d1a881ab46f01932ee03c4e682bd090db6b7b9b2bbd46a3",
+          "lines": [
+            99,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-25",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::grammar::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+          "sha256": "fff00418d3776d3f1d1a881ab46f01932ee03c4e682bd090db6b7b9b2bbd46a3",
+          "lines": [
+            126,
+            127
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_search::grammar::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+          "sha256": "fff00418d3776d3f1d1a881ab46f01932ee03c4e682bd090db6b7b9b2bbd46a3",
+          "lines": [
+            146,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Contains MCTS variants, beam search, tangency lifts, ANF synthesis, and structural candidate generation.",
+      "scope": "omega_search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/lib.rs",
+          "sha256": "8873cc2c4149703b8b20c2d63eeadc9346aa694883ec7cd919fd2dc677b026f5",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Translation metamorphic relation: adding delta to every coordinate adds delta * width to the coordinate sum.",
+      "scope": "omega_search::metamorphic::IncrementRelation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/metamorphic.rs",
+          "sha256": "b011f6c9bbc221be2057ede9b8a4c244f224c37617ec0c25db47d813aac44d38",
+          "lines": [
+            15,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A candidate for iterative optimization via Phi descent.",
+      "scope": "omega_search::operators_phi_descent_beam_search::PhiDescentCandidate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            29,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The goal is to minimize phi, a structural cost (e.g., Hodge-Cech energy).",
+      "scope": "omega_search::operators_phi_descent_beam_search::PhiDescentCandidate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            29,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-31",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Estimate the improvement (delta_phi = phi_old - phi_new_est) from this mutation.",
+      "scope": "omega_search::operators_phi_descent_beam_search::estimate_delta_phi",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            36,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-32",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Returns false if the mutation is logically invalid or blocked.",
+      "scope": "omega_search::operators_phi_descent_beam_search::apply",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            40,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-33",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Recompute the exact phi value after mutation (e.g., via Warm-Started Constraint Propagation).",
+      "scope": "omega_search::operators_phi_descent_beam_search::recompute_phi_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            44,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-34",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Must restore state such that phi returns to previous value.",
+      "scope": "omega_search::operators_phi_descent_beam_search::rollback",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            49,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-35",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::operators_phi_descent_beam_search::BoundaryRecord78e8e424",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            142,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-36",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::operators_phi_descent_beam_search::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+          "sha256": "38e9c2a12d2e163cd5f5280f4d580874ab6277e632e85df0314d4262d24a5356",
+          "lines": [
+            169,
+            170
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-37",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The catalog enumerates generator families and dispatches raw candidate generation.",
+      "scope": "omega_search::search_catalog",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+          "sha256": "646715b79b9eb1ee0efa2d92a066a88cb6bab68e2c705caf8a4bbb7506f99a86",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-38",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It does not evaluate, score, rank, accept, or reject candidates.",
+      "scope": "omega_search::search_catalog",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+          "sha256": "646715b79b9eb1ee0efa2d92a066a88cb6bab68e2c705caf8a4bbb7506f99a86",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-39",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::search_catalog::BoundaryRecord37a26f01",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+          "sha256": "646715b79b9eb1ee0efa2d92a066a88cb6bab68e2c705caf8a4bbb7506f99a86",
+          "lines": [
+            77,
+            80
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-40",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::search_catalog::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+          "sha256": "646715b79b9eb1ee0efa2d92a066a88cb6bab68e2c705caf8a4bbb7506f99a86",
+          "lines": [
+            104,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-41",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_search::search_catalog::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+          "sha256": "646715b79b9eb1ee0efa2d92a066a88cb6bab68e2c705caf8a4bbb7506f99a86",
+          "lines": [
+            124,
+            125
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-42",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Search kernel contract and content-addressed trace step model.",
+      "scope": "omega_search::search_kernel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+          "sha256": "a6c7a92b3147537ff38e2030be4e5740fb519863fb884a673b785ddacecdcc35",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0114-43",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses search kernel error on; validation error.",
+      "scope": "omega_search::search_kernel::SearchKernelError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+          "sha256": "a6c7a92b3147537ff38e2030be4e5740fb519863fb884a673b785ddacecdcc35",
+          "lines": [
+            18,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+      "lines": [
+        6,
+        7
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+      "lines": [
+        74,
+        74
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+      "lines": [
+        75,
+        75
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+      "lines": [
+        76,
+        76
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+      "lines": [
+        77,
+        77
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/constraint_satisfaction.rs",
+      "lines": [
+        167,
+        167
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+      "lines": [
+        40,
+        40
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+      "lines": [
+        41,
+        41
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+      "lines": [
+        42,
+        42
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+      "lines": [
+        43,
+        43
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/deterministic_sampling.rs",
+      "lines": [
+        162,
+        162
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+      "lines": [
+        99,
+        99
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+      "lines": [
+        100,
+        100
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+      "lines": [
+        101,
+        101
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+      "lines": [
+        102,
+        102
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generator_graph_topology.rs",
+      "lines": [
+        244,
+        244
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+      "lines": [
+        54,
+        54
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+      "lines": [
+        55,
+        55
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+      "lines": [
+        56,
+        56
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+      "lines": [
+        57,
+        57
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_upper_triangular_pairs.rs",
+      "lines": [
+        163,
+        163
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+      "lines": [
+        73,
+        73
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+      "lines": [
+        74,
+        74
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+      "lines": [
+        75,
+        75
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+      "lines": [
+        76,
+        76
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/generators_vertex_flip_history.rs",
+      "lines": [
+        206,
+        206
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/genetic.rs",
+      "lines": [
+        157,
+        157
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/genetic.rs",
+      "lines": [
+        158,
+        158
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/genetic.rs",
+      "lines": [
+        159,
+        159
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/genetic.rs",
+      "lines": [
+        160,
+        160
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/genetic.rs",
+      "lines": [
+        161,
+        161
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+      "lines": [
+        6,
+        7
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+      "lines": [
+        94,
+        94
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+      "lines": [
+        95,
+        95
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+      "lines": [
+        96,
+        96
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+      "lines": [
+        97,
+        97
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/grammar.rs",
+      "lines": [
+        187,
+        187
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/lib.rs",
+      "lines": [
+        46,
+        46
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/lib.rs",
+      "lines": [
+        47,
+        47
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/lib.rs",
+      "lines": [
+        48,
+        48
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/lib.rs",
+      "lines": [
+        49,
+        49
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/lib.rs",
+      "lines": [
+        106,
+        106
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/metamorphic.rs",
+      "lines": [
+        5,
+        6
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/metamorphic.rs",
+      "lines": [
+        31,
+        31
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/metamorphic.rs",
+      "lines": [
+        32,
+        32
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/metamorphic.rs",
+      "lines": [
+        33,
+        33
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/metamorphic.rs",
+      "lines": [
+        34,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/metamorphic.rs",
+      "lines": [
+        86,
+        86
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+      "lines": [
+        26,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+      "lines": [
+        137,
+        137
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+      "lines": [
+        138,
+        138
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+      "lines": [
+        139,
+        139
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+      "lines": [
+        140,
+        140
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/operators_phi_descent_beam_search.rs",
+      "lines": [
+        232,
+        232
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+      "lines": [
+        6,
+        7
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+      "lines": [
+        72,
+        72
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+      "lines": [
+        73,
+        73
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+      "lines": [
+        74,
+        74
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+      "lines": [
+        75,
+        75
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_catalog.rs",
+      "lines": [
+        165,
+        165
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+      "lines": [
+        9,
+        12
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+      "lines": [
+        106,
+        106
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+      "lines": [
+        107,
+        107
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+      "lines": [
+        108,
+        108
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+      "lines": [
+        109,
+        109
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+      "lines": [
+        110,
+        110
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/search_kernel.rs",
+      "lines": [
+        112,
+        121
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    }
+  ]
+}

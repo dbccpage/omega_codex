@@ -1,0 +1,88 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:noncanonical_shadow_attempt_ledger:v0.1.0
+title: Noncanonical Shadow Attempt Ledger Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: append_only_log
+  symbol: L = {(i, pi_i, S_i, delta_i)}_{i=1}^N
+  ascii_symbol: noncanonical_shadow_attempt_ledger
+  notation: L = {(i, pi_i, S_i, delta_i)}_{i=1}^N
+  domain:
+  - 'source_object_hash: Hash of the continuum or higher object being projected'
+  - 'entries: Ordered sequence of ShadowAttemptEntry records'
+  - 'canonical_shadow_hash: Hash of the canonical shadow (if known), for loss comparison'
+  - 'entry_count: Number of entries in the ledger (monotonically increasing)'
+  codomain:
+    description: 'An append-only sequence of shadow attempt records, each containing projection data, shadow output, and defect measurement.  The ledger is indexed by a monotonically increasing attempt counter and each entry is content-addressed.
+
+      '
+requirements:
+  required_structures:
+  - Ledger entries cannot be modified or removed after insertion
+  - Each entry index is strictly greater than the preceding entry index
+  - All defect values are non-negative reals
+  - Each entry hash is deterministically computed from entry data
+  - Ledger artifact hash is cumulative hash of all entry hashes
+laws:
+- 'Once an entry is appended to the ledger, it cannot be modified or removed.  The ledger is monotonically growing.
+
+  '
+- 'Entries are totally ordered by their attempt index i.  Each new entry has index strictly greater than all existing entries.
+
+  '
+- 'Each entry''s hash is computed from (source_hash, projection_hash, shadow_hash, defect_value, index).  The ledger hash is the cumulative hash of all entry hashes.
+
+  '
+- 'The defect delta(pi_i) = L(pi_i, X) - L(pi_can, X) must be non-negative for all entries, since the canonical shadow minimizes loss.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Entry data normalized to canonical byte form before hashing
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Provides canonical byte serialization for content addressing
+negative_tests:
+- Attempt to append entry with negative defect value
+- Attempt to modify an existing ledger entry
+- Attempt to insert entry with index <= previous entry index
+- Source object hash does not resolve to valid artifact
+doctrine:
+  summary: 'A Noncanonical Shadow Attempt Ledger is an append-only sequence of records documenting attempts to project a higher-dimensional or continuum mathematical object onto a finite-dimensional representation via a non-canonical projection.  Each ledger entry contains: the source object hash, the projection morphism used, the resulting shadow, the defect (quantified as a cochain or norm residual), and the loss relative to the canonical shadow.  The ledger is totally ordered by attempt index and is content-addressed for replay integrity.'
+  non_role:
+  - Does not define the canonical shadow itself -- that is the shadow functor's contract
+  - Does not compute the optimal projection
+  - Does not classify whether a shadow attempt is admissible
+  - Does not emit policy decisions about which projections to use
+  - Does not handle continuum objects directly -- only their finite representations
+wip:
+- Should the ledger track partial defects (per-component) or only aggregate defect?
+- Integration with the Continuum Finite-Shadow Tower (CODA-CS) contract
+- Whether a separate CanonicalShadow contract is needed as a dependency
+- Optimal data structure for efficient minimum-defect queries over large ledgers
+- Whether defect should be a scalar, vector, or cochain
+- The ledger is purely a record structure -- it does not decide which projection to use
+- Defect non-negativity depends on the canonical shadow being truly optimal
+- If canonical shadow is unknown (None), defects are absolute losses, not relative
+- Consider adding a compact Merkle-tree structure for efficient proof of inclusion

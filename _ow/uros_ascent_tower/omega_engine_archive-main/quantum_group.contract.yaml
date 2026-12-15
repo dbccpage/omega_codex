@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:quantum_group:v0.1.0
+title: Quantum Group Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: quasi_triangular_hopf_algebra
+  symbol: U_q(g) or O_q(G) with R-matrix R
+  ascii_symbol: quantum_group
+  notation: U_q(g) or O_q(G) with R-matrix R
+  domain:
+  - 'hopf_algebra: generators and relations defining U_q(g) or O_q(G)'
+  - 'q_parameter: deformation parameter (generic or root of unity)'
+  - 'r_matrix: universal R-matrix R ∈ H ⊗ H'
+  - 'lie_type: underlying classical Lie algebra g'
+  codomain:
+    description: 'A Hopf algebra H with a distinguished element R ∈ H ⊗ H (the R-matrix) satisfying the Yang-Baxter equation and quasi-triangular axioms.
+
+      '
+requirements:
+  required_structures:
+  - Must satisfy all Hopf algebra axioms
+  - q-deformation relations must be satisfied
+  - R-matrix must satisfy Yang-Baxter equation
+  - Artifact hash must be SHA-256 over all data
+laws:
+- H is a Hopf algebra with counit, comultiplication, antipode
+- Generators satisfy q-deformed commutation relations
+- R₁₂ R₁₃ R₂₃ = R₂₃ R₁₃ R₁₂
+- Δ^op(x) = R Δ(x) R⁻¹ for all x ∈ H
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Identical input data produces identical artifact hash
+  - Validators are content-addressed
+  - Computation functions are content-addressed
+relationships:
+- urn:math:contract:HopfAlgebra:v0.1.0 serves as Quantum groups are specialized Hopf algebras
+- urn:math:contract:LieAlgebra:v0.1.0 serves as Classical Lie algebra g is the q → 1 limit
+- urn:math:contract:TensorCategory:v0.1.0 serves as Representations form braided tensor category
+negative_tests:
+- Invalid Hopf algebra data
+- Incorrect q-deformation relations
+- R-matrix violates Yang-Baxter equation
+doctrine:
+  summary: A quantum group is a quasi-triangular Hopf algebra that deforms the universal enveloping algebra U(g) or coordinate ring O(G). Quantum groups encode symmetries in integrable systems and generate braided tensor categories.
+  non_role:
+  - Non-quasi-triangular Hopf algebras
+  - Classical (non-deformed) Lie algebras
+  - Infinite-dimensional representations without quotient structure
+wip:
+- Quantum groups at roots of unity (finite-dimensional quotients)
+- 'Categorification: Khovanov-Lauda-Rouquier algebras'
+- Quantum symmetric pairs
+- Modular tensor categories from quantum groups
+- Crystal bases and canonical bases
+- Initial implementation focuses on generic q case
+- Root of unity cases require additional quotient structure
+- R-matrix computation may require symbolic algebra
+- Integration with tensor category contract in progress

@@ -1,0 +1,91 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:higher_cell:v0.1.0
+title: Higher Cell Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: higher_cell
+  symbol: e^n or sigma_n
+  ascii_symbol: higher_cell
+  notation: e^n or sigma_n
+  domain:
+  - 'dimension: Non-negative integer n >= 0'
+  - 'boundary: Pasting diagram of (n-1)-cells forming the boundary sphere S^{n-1}'
+  - 'attaching_map: Map phi: S^{n-1} -> X^{n-1} specifying cell attachment'
+  - 'cell_id: Content-addressed identifier for the cell'
+  codomain:
+    description: 'An n-cell consists of: (1) a non-negative integer dimension n, (2) a boundary specification describing the (n-1)-sphere of lower cells forming the attaching sphere, (3) an attaching map from the boundary sphere to the (n-1)-skeleton, and (4) a unique content-addressed identifier.  For n = 0 the boundary is empty.
+
+      '
+requirements:
+  required_structures:
+  - Cell dimension must be a non-negative integer
+  - Boundary must be a valid pasting diagram of lower-dimensional cells
+  - Attaching map must target the (n-1)-skeleton only
+  - Artifact hash must be correctly computed from cell data
+laws:
+- 'The dimension n of a higher cell must be a non-negative integer (n >= 0).
+
+  '
+- 'The boundary of an n-cell must consist exclusively of cells of dimension at most (n-1), and the top-dimensional boundary cells must be of dimension exactly (n-1).
+
+  '
+- 'The boundary of an n-cell (for n >= 1) must form a closed (n-1)-sphere: it must be a valid (n-1)-dimensional pasting diagram with no free faces.
+
+  '
+- 'A 0-cell has empty boundary (no attaching map, no boundary cells).
+
+  '
+- 'The attaching map phi must map the boundary sphere into the existing (n-1)-skeleton; it cannot reference cells of dimension >= n.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Boundary cells canonically ordered
+  - Attaching map normalized to canonical form
+relationships:
+- urn:math:contract:CellComplex:v0.1.0 serves as Provides the CW complex and skeletal filtration hosting the cell
+- urn:math:contract:CompositionLaw:v0.1.0 serves as Governs composition of higher cells in higher-categorical settings
+- urn:math:contract:Boundary:v0.1.0 serves as Provides the boundary operator for computing cell boundaries
+negative_tests:
+- Dimension is negative (type prevents, but tested at boundary)
+- Boundary contains cells of dimension >= n
+- Boundary does not form a closed sphere
+- 0-cell constructed with non-empty boundary
+- Attaching map references cells outside the (n-1)-skeleton
+doctrine:
+  summary: 'A higher cell is an n-dimensional morphism in a higher category or an n-cell in a CW complex.  It is characterized by its dimension n, its boundary (the attaching sphere S^{n-1} composed of lower-dimensional cells), and the attaching map phi: S^{n-1} -> X^{n-1} that specifies how the cell is glued to the existing (n-1)-skeleton.  In the setting of infinity-categories, a higher cell of dimension k witnesses a k-fold coherence relation between (k-1)-cells.  This contract manages the algebraic data of a single higher cell, its boundary structure, and content-addressed hashing for replay.'
+  non_role:
+  - CW complex assembly is handled by the CellComplex contract
+  - Simplicial set structure is handled by the SimplicialSet contract
+  - Higher category composition laws are handled by the CompositionLaw contract
+  - Obstruction classes computed from cells are handled by the ObstructionClass contract
+wip:
+- Should higher cells carry orientation data as part of the contract?
+- Relationship between CW-complex higher cells and globular higher cells needs clarification
+- Pasting diagram validation for boundaries of dimension >= 3 needs formal specification
+- Whether to support non-regular CW structures (cells whose attaching maps are not embeddings)
+- Contract covers both CW-complex cells and higher-categorical cells under one abstraction
+- Boundary representation uses a flat list of cell IDs; pasting diagram structure is implicit
+- Attaching map is stored as an opaque content-addressed blob; interpretation is context-dependent
+- CellComplex contract manages the assembly of cells into a complex

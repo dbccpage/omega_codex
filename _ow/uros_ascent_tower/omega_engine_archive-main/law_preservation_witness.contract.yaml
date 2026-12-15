@@ -1,0 +1,89 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:law_preservation_witness:v0.1.0
+title: LawPreservationWitness Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: witness-record
+  symbol: 'W_L(f: A -> B)'
+  ascii_symbol: law_preservation_witness
+  notation: 'W_L(f: A -> B)'
+  domain:
+  - 'law_id: string identifier referencing a LawRegistryEntry'
+  - 'source_structure_hash: SHA-256 hash of the source structure A'
+  - 'target_structure_hash: SHA-256 hash of the target structure B'
+  - 'morphism_hash: SHA-256 hash of the morphism f'
+  - 'sample_elements_hash: SHA-256 hash of sample elements used in verification'
+  - 'outcome: boolean (preserved or not preserved)'
+  - 'witness_hash: SHA-256 hash of the entire witness record'
+  codomain:
+    description: 'A structured record witnessing that a morphism f: A -> B preserves a specific algebraic law L. Contains the law identifier, source structure hash, target structure hash, morphism hash, verification evidence, and a deterministic outcome.
+
+      '
+requirements:
+  required_structures:
+  - law_id must reference a registered law in the law registry
+  - Source structure hash must be present and valid SHA-256
+  - Target structure hash must be present and valid SHA-256
+  - Morphism hash must be present and valid SHA-256
+  - Outcome must be deterministically reproducible on replay
+  - Witness hash must match canonical hash of the witness structure
+laws:
+- law_id must reference a valid LawRegistryEntry
+- Source and target structure hashes must correspond to structures where law_id is meaningful
+- Morphism hash must reference a map from source structure to target structure
+- Outcome is deterministically reproducible from the same inputs
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No random numbers
+  - No wall-clock data
+  - No network calls
+  - No thread scheduling dependencies
+relationships:
+- urn:math:contract:LawRegistryEntry:v0.1.0 serves as Defines the law being checked for preservation
+- 'urn:math:contract:Morphism:v1.0.0 serves as Defines the morphism f: A -> B'
+negative_tests:
+- Reject witness with missing or empty law_id
+- Reject witness with missing source structure hash
+- Reject witness with missing morphism hash
+- Reject witness whose outcome is not reproducible on replay
+- Reject witness whose hash does not match canonical computation
+- Reject witness that attempts to claim policy or terminal authority
+doctrine:
+  summary: 'A LawPreservationWitness records deterministic evidence that a given morphism or transformation f: A -> B preserves a specific algebraic law from structure A to structure B. For each law L registered in A, the witness records the law identifier, the source and target structure hashes, the morphism hash, and the outcome of checking that L holds in B when transported through f. This is a pure mathematical witness: it does not classify admissibility, emit certificates, or confer authority.'
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize operations
+  - Does not produce customer-facing claims
+  - Does not define what laws exist (see LawRegistryEntry)
+  - Does not decide whether a morphism is a valid homomorphism
+wip:
+- Should the witness support batch verification of multiple laws at once?
+- How to handle laws that are only approximately preserved (e.g., numerical tolerance)?
+- Composition of law preservation witnesses across morphism chains
+- Each witness covers one law for one morphism; compose for full homomorphism verification
+- Law identifiers must reference the LawRegistryEntry contract
+- Sample elements may be exhaustive for finite structures or representative for infinite ones
+- Negative outcome (law not preserved) is a valid witness, not an error

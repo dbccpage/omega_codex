@@ -3,7 +3,7 @@
     {
       "content_sha256": "7fb55c20bcba7c2ec39c87b5d2ef8ad90e17cd1c36c550b4dc0e2e8ed9603049",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md",
       "role": "document_reference"
     }
   ],

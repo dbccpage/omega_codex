@@ -19,19 +19,19 @@
     {
       "content_sha256": "d01d5406dea6ae44c21b8ebaf0db34c1ecead23d2a41c072eaab4b8d7bb01230",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_README.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "3914fdd307f8b58bbc3947ca79f84048f230ce0e0877e075c0a0d1cc25a65209",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_migration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "83c0b7f2132c73f182a7a8ca6d6870a7ac69e39d68f3abdf2c5ad7cf6a51f1e1",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_migration_inventory.json",
       "role": "document_reference"
     },
     {
@@ -43,13 +43,13 @@
     {
       "content_sha256": "de24d2ad24dc4e0c645aa4081a9f3926e923d9237b6c0e1dce34d39ac9dce348",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_genesis_discussion.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     }
   ],

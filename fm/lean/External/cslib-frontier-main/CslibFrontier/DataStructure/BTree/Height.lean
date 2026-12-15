@@ -1,0 +1,228 @@
+/-
+Copyright (c) 2026 Jesse Alama. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Jesse Alama
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.DataStructure.BTree.Basic
+public import Mathlib.Data.Nat.Log
+import CslibFrontier.Foundations.Data.List.SumBounds
+import Mathlib.Algebra.Order.Group.Nat
+
+/-!
+# Size and height of classic B-trees
+
+The three inequalities relating the size and height of a well-formed classic B-tree of minimum
+degree `t`, after [CLRS2009], Chapter 18. They follow from the corresponding bounds for non-root
+subtrees, `Occupied.pow_sub_one_le_size` and `Occupied.size_le`. These are structural facts about
+the shape of a tree; they carry no cost content.
+
+## Main results
+
+* `IsWF.le_size`: a non-empty tree of height `h` has at least `2 * t ^ (h - 1) - 1` entries.
+* `IsWF.size_le`: a tree of height `h` has at most `(2 * t) ^ h - 1` entries.
+* `IsWF.height_le_log`: the height is at most `Nat.log t ((size + 1) / 2) + 1`, the bound of
+  [CLRS2009], Theorem 18.1, with heights counted in nodes rather than edges.
+* `Balanced.height_le_log`: the same bound from the shape alone, without key order.
+* `le_mul_height_of_node_le`: a count on trees that spends at most `c` at each node along a
+  descent is at most `c * height`.
+* `le_mul_height_of_scan`: its instance for a count that spends at most one more than a node's
+  key count at each node, which is at most `2 * t * height`.
+
+## References
+
+* [T. H. Cormen, C. E. Leiserson, R. L. Rivest and C. Stein, *Introduction to Algorithms*,
+  Chapter 18][CLRS2009]
+
+Ported from `cslib-community/EpsilonEridani` at commit `1966ab476`:
+[EpsilonEridani/Algorithms/Lean/BTree/Height.lean](https://github.com/cslib-community/EpsilonEridani/blob/1966ab476f5db00425c83e19857fd38ba01143c4/EpsilonEridani/Algorithms/Lean/BTree/Height.lean).
+`le_mul_height_of_scan` ported from `cslib-community/EpsilonEridani` PR `#39` at commit `9425389c8`.
+-/
+
+public section
+
+namespace Cslib.DataStructure.BTree
+
+variable {α : Type*} {β : Type*}
+
+/-! ### Nodes -/
+
+section Node
+
+variable {first : BTree α β} {rest : List (Triple α β)}
+
+/-- A node whose children each hold at least `n - 1` entries holds at least
+`(rest.length + 1) * n - 1`. -/
+theorem le_size_node {n : ℕ} (h₁ : n - 1 ≤ first.size)
+    (h₂ : ∀ e ∈ rest, n - 1 ≤ e.child.size) :
+    (rest.length + 1) * n - 1 ≤ (node first rest).size := by
+  have hs : rest.length * (n - 1) ≤ (rest.map fun e => e.child.size).sum :=
+    List.length_mul_le_sum_map h₂
+  rw [size_node]
+  obtain _ | n := n
+  · simp
+  · rw [Nat.add_sub_cancel] at h₁ hs
+    rw [Nat.add_mul, Nat.mul_add]
+    omega
+
+/-- A node whose children each hold at most `n - 1` entries, for positive `n`, holds at most
+`(rest.length + 1) * n - 1`. -/
+theorem size_node_le {n : ℕ} (hn : 0 < n) (h₁ : first.size ≤ n - 1)
+    (h₂ : ∀ e ∈ rest, e.child.size ≤ n - 1) :
+    (node first rest).size ≤ (rest.length + 1) * n - 1 := by
+  have hs : (rest.map fun e => e.child.size).sum ≤ rest.length * (n - 1) :=
+    List.sum_map_le_length_mul h₂
+  rw [size_node]
+  obtain _ | n := n
+  · omega
+  · rw [Nat.add_sub_cancel] at h₁ hs
+    rw [Nat.add_mul, Nat.mul_add]
+    omega
+
+end Node
+
+/-! ### Bounds -/
+
+variable {t : ℕ} {tr : BTree α β}
+
+/-- A balanced occupied subtree of height `h` holds at least `t ^ h - 1` entries. -/
+theorem Occupied.pow_sub_one_le_size (ho : Occupied t tr) (hb : Balanced tr) :
+    t ^ tr.height - 1 ≤ tr.size := by
+  induction tr with
+  | leaf => simp
+  | node first rest ih₁ ih₂ =>
+    have hc : ∀ e : Triple α β, e ∈ rest → t ^ first.height - 1 ≤ e.child.size := fun e he =>
+      hb.height_of_mem_rest he ▸ ih₂ e he (ho.of_mem_rest he) (hb.of_mem_rest he)
+    refine le_trans ?_ (le_size_node (ih₁ ho.first hb.first) hc)
+    rw [hb.height_node, Nat.pow_succ']
+    exact Nat.sub_le_sub_right (Nat.mul_le_mul_right _ (Nat.sub_le_iff_le_add.mp ho.le_length)) 1
+
+/-- A node with at most `2 * t - 1` keys, for positive `t`, whose children each satisfy the
+upper bound of `Occupied.size_le` satisfies it too. -/
+private theorem size_node_le_pow {first : BTree α β} {rest : List (Triple α β)}
+    (ht : 0 < t) (hm : rest.length ≤ 2 * t - 1)
+    (hc : ∀ c ∈ (node first rest).children, c.size ≤ (2 * t) ^ c.height - 1) :
+    (node first rest).size ≤ (2 * t) ^ (node first rest).height - 1 := by
+  have hpos : 0 < (node first rest).height :=
+    (Nat.zero_lt_succ _).trans_le height_first_succ_le
+  obtain ⟨H, hH⟩ := Nat.exists_eq_succ_of_ne_zero hpos.ne'
+  have ht₂ : 0 < 2 * t := Nat.mul_pos (by decide) ht
+  have hle : ∀ c ∈ (node first rest).children, c.size ≤ (2 * t) ^ H - 1 := fun c hc' => by
+    have hh := Nat.le_of_succ_le_succ ((height_succ_le_of_mem_children hc').trans_eq hH)
+    exact (hc c hc').trans (Nat.sub_le_sub_right (Nat.pow_le_pow_right ht₂ hh) 1)
+  rw [hH, Nat.pow_succ']
+  exact (size_node_le (Nat.pow_pos ht₂) (hle _ List.mem_cons_self) fun e he =>
+    hle _ (List.mem_cons_of_mem _ (List.mem_map_of_mem he))).trans
+      (Nat.sub_le_sub_right (Nat.mul_le_mul_right _ (by lia)) 1)
+
+/-- An occupied subtree of height `h` holds at most `(2 * t) ^ h - 1` entries. -/
+theorem Occupied.size_le (ho : Occupied t tr) : tr.size ≤ (2 * t) ^ tr.height - 1 := by
+  induction tr with
+  | leaf => simp
+  | node first rest ih₁ ih₂ =>
+    have hm := ho.length_le
+    obtain rfl | ht := Nat.eq_zero_or_pos t
+    · obtain rfl : rest = [] := List.eq_nil_of_length_eq_zero (by omega)
+      have h0 : ∀ n, (2 * 0) ^ n - 1 = 0 := fun n => by cases n <;> simp
+      have hf := ih₁ ho.first
+      rw [h0] at hf ⊢
+      simpa [size_node] using hf
+    · have ih : ∀ c ∈ (BTree.node first rest).children,
+          Occupied t c → c.size ≤ (2 * t) ^ c.height - 1 := by
+        simpa only [children_node, List.forall_mem_cons, List.forall_mem_map] using ⟨ih₁, ih₂⟩
+      exact size_node_le_pow ht hm fun c hc => ih c hc (ho.of_mem_children hc)
+
+/-- A non-empty balanced tree of height `h` with a key at the root and occupied children holds at
+least `2 * t ^ (h - 1) - 1` entries. Only the shape matters, not the order of the keys. -/
+theorem Balanced.le_size (hb : Balanced tr) (hk : tr ≠ .leaf → 1 ≤ tr.rootKeys)
+    (ho : ∀ c ∈ tr.children, Occupied t c) (hne : tr ≠ .leaf) :
+    2 * t ^ (tr.height - 1) - 1 ≤ tr.size := by
+  cases tr with
+  | leaf => exact absurd rfl hne
+  | node first rest =>
+    have hk := hk hne
+    rw [rootKeys_node] at hk
+    have hc : ∀ e : Triple α β, e ∈ rest → t ^ first.height - 1 ≤ e.child.size := fun e he =>
+      hb.height_of_mem_rest he ▸
+        (ho _ (List.mem_cons_of_mem _ (List.mem_map_of_mem he))).pow_sub_one_le_size
+          (hb.of_mem_rest he)
+    refine le_trans ?_
+      (le_size_node ((ho first List.mem_cons_self).pow_sub_one_le_size hb.first) hc)
+    rw [hb.height_node, Nat.add_sub_cancel]
+    exact Nat.sub_le_sub_right (Nat.mul_le_mul_right _ (Nat.succ_le_succ hk)) 1
+
+/-- The height of a balanced tree with a key at a non-empty root and occupied children is
+logarithmic in its size, for `2 ≤ t`. Only the shape matters, not the order of the keys. -/
+theorem Balanced.height_le_log (ht : 2 ≤ t) (hb : Balanced tr) (hk : tr ≠ .leaf → 1 ≤ tr.rootKeys)
+    (ho : ∀ c ∈ tr.children, Occupied t c) : tr.height ≤ Nat.log t ((tr.size + 1) / 2) + 1 := by
+  rcases eq_or_ne tr .leaf with rfl | hne
+  · simp
+  have hs := hb.le_size hk ho hne
+  have hle : t ^ (tr.height - 1) ≤ (tr.size + 1) / 2 :=
+    (Nat.le_div_iff_mul_le (by decide)).2 (by omega)
+  have := Nat.le_log_of_pow_le (by omega) hle
+  omega
+
+/-! ### Counts along a descent -/
+
+/-- A count on trees that spends at most `c` at a node with at most `2 * t - 1` keys beyond what
+it spends in one of the node's children, and nothing on the empty tree, is at most `c * height`
+on a tree whose root holds at most `2 * t - 1` keys and whose children are occupied. -/
+theorem le_mul_height_of_node_le {c : ℕ} {f : BTree α β → ℕ} (hleaf : f .leaf = 0)
+    (hnode : ∀ (first : BTree α β) (rest : List (Triple α β)) (B : ℕ), rest.length ≤ 2 * t - 1 →
+      (∀ ch ∈ (node first rest).children, f ch ≤ B) → f (node first rest) ≤ c + B)
+    {tr : BTree α β} (hk : tr.rootKeys ≤ 2 * t - 1) (hc : ∀ ch ∈ tr.children, Occupied t ch) :
+    f tr ≤ c * tr.height := by
+  induction tr with
+  | leaf => simp [hleaf]
+  | node first rest ihf ihr =>
+    have ih : ∀ ch ∈ (BTree.node first rest).children,
+        ch.rootKeys ≤ 2 * t - 1 → (∀ d ∈ ch.children, Occupied t d) → f ch ≤ c * ch.height := by
+      simpa only [children_node, List.forall_mem_cons, List.forall_mem_map] using ⟨ihf, ihr⟩
+    have hB : ∀ ch ∈ (node first rest).children, f ch ≤ c * ((node first rest).height - 1) :=
+      fun ch hch => by
+        have ho := hc ch hch
+        exact (ih ch hch ho.rootKeys_le (fun _ hd => ho.of_mem_children hd)).trans
+          (Nat.mul_le_mul_left c (Nat.le_sub_of_add_le (height_succ_le_of_mem_children hch)))
+    have hpos : 1 ≤ (node first rest).height :=
+      (Nat.succ_le_succ (Nat.zero_le _)).trans height_first_succ_le
+    calc
+      f (node first rest) ≤ c + c * ((node first rest).height - 1) := hnode first rest _ hk hB
+      _ = c * (node first rest).height := by
+        rw [Nat.add_comm c, ← Nat.mul_succ, Nat.succ_eq_add_one, Nat.sub_add_cancel hpos]
+
+/-- A count on trees that spends at most `rest.length + 1` at a node `.node first rest` beyond
+what it spends in one of the node's children, and nothing on the empty tree, is at most
+`2 * t * height`, for positive `t`, on a tree whose root holds at most `2 * t - 1` keys and whose
+children are occupied. -/
+theorem le_mul_height_of_scan (ht : 0 < t) {f : BTree α β → ℕ} (hleaf : f .leaf = 0)
+    (hnode : ∀ (first : BTree α β) (rest : List (Triple α β)) (B : ℕ),
+      (∀ c ∈ (node first rest).children, f c ≤ B) → f (node first rest) ≤ rest.length + 1 + B)
+    {tr : BTree α β} (hk : tr.rootKeys ≤ 2 * t - 1) (hc : ∀ c ∈ tr.children, Occupied t c) :
+    f tr ≤ 2 * t * tr.height :=
+  le_mul_height_of_node_le hleaf
+    (fun first rest B hl hB => (hnode first rest B hB).trans (by omega)) hk hc
+
+variable [LinearOrder α]
+
+/-- A non-empty well-formed tree of height `h` holds at least `2 * t ^ (h - 1) - 1` entries. -/
+theorem IsWF.le_size (h : IsWF t tr) (hne : tr ≠ .leaf) :
+    2 * t ^ (tr.height - 1) - 1 ≤ tr.size :=
+  h.balanced.le_size h.rootKeys_pos h.occupied_of_mem_children hne
+
+/-- A well-formed tree of height `h` holds at most `(2 * t) ^ h - 1` entries. -/
+theorem IsWF.size_le (h : IsWF t tr) : tr.size ≤ (2 * t) ^ tr.height - 1 := by
+  cases tr with
+  | leaf => simp
+  | node first rest =>
+    exact size_node_le_pow (Nat.zero_lt_two.trans_le h.two_le) h.rootKeys_le fun c hc =>
+      (h.occupied_of_mem_children c hc).size_le
+
+/-- The height of a well-formed tree is logarithmic in its size (Cormen et al., Theorem 18.1). -/
+theorem IsWF.height_le_log (h : IsWF t tr) : tr.height ≤ Nat.log t ((tr.size + 1) / 2) + 1 :=
+  h.balanced.height_le_log h.two_le h.rootKeys_pos h.occupied_of_mem_children
+
+end Cslib.DataStructure.BTree

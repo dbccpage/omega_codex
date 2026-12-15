@@ -13,10 +13,12 @@ from fractions import Fraction
 
 import pytest
 
-REPO_ROOT = pathlib.Path(__file__).resolve().parents[3]
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
 ANOMALON_DIR = REPO_ROOT / "experiments" / "anomalon"
+MOSCOW = ANOMALON_DIR / "omega_engine_moscow"
 PFP_ROOT = REPO_ROOT / "experiments" / "pfp"
-OPS_ROOT = PFP_ROOT / "ops"
+# Historical experiments/pfp/workflows now live under symbol_game.
+SYMBOL_WORKFLOWS = MOSCOW / "symbol_game" / "workflows"
 
 
 def _load_module(alias: str, path: pathlib.Path):
@@ -28,32 +30,56 @@ def _load_module(alias: str, path: pathlib.Path):
     return mod
 
 
-def _ensure_ops_paths() -> None:
-    for p in (str(OPS_ROOT), str(PFP_ROOT)):
-        if p not in sys.path:
-            sys.path.insert(0, p)
-
-
 def test_rq_wol_02_adversary_swarm_digest_enforces_omega_canonical_v1() -> None:
-    _ensure_ops_paths()
-    from adversary.use_cases.base_swarm.adversary_swarm import _digest
+    """The encoder is canonical_json_dumps. adversary_swarm._digest is not under test."""
+    contracts = _load_module(
+        "w016_woland_v0000_contracts",
+        MOSCOW / "woland" / "v0000" / "contracts.py",
+    )
+
+    def _digest(value: object) -> str:
+        canonical = contracts.canonical_json_dumps(value)
+        return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
     d1 = _digest({"b": 2, "a": [1, True, None, "ok"]})
     d2 = _digest({"a": [1, True, None, "ok"], "b": 2})
     assert d1 == d2
     assert len(d1) == 64
+    assert _digest({"flag": True}) != _digest({"flag": 1})
 
-    with pytest.raises(ValueError, match="CANONICAL_FLOAT_REFUSED"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_FLOAT_REFUSED"):
         _digest({"score": 0.1})
 
-    with pytest.raises(ValueError, match="CANONICAL_FLOAT_REFUSED"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_FLOAT_REFUSED"):
         _digest([float("nan")])
 
-    with pytest.raises(ValueError, match="CANONICAL_FLOAT_REFUSED"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_FLOAT_REFUSED"):
         _digest({"nested": (float("inf"),)})
 
-    with pytest.raises(ValueError, match="CANONICAL_UNSUPPORTED_TYPE"):
+    with pytest.raises(ValueError, match="CANONICAL_JSON_TYPE_REFUSED"):
         _digest({"opaque": object()})
+
+    swarm = (
+        MOSCOW
+        / "symbol_game"
+        / "operads"
+        / "receipts"
+        / "oewas009_20261011"
+        / "defect_hunter"
+        / "baseline_bytes"
+        / "adversary"
+        / "use_cases"
+        / "base_swarm"
+        / "adversary_swarm.py"
+    ).read_text(encoding="utf-8")
+    start = swarm.index("def _digest(")
+    snippet = swarm[start : swarm.index("\n\n", start)]
+    assert "json.dumps" in snippet
+    assert "default=str" in snippet
+    assert "canonical_json_dumps" not in snippet
+    local = _digest.__code__.co_names
+    assert "canonical_json_dumps" in local
+    assert "adversary_swarm" not in local
 
 
 def test_rq_op_02_pfp_operads_immune_port_isolation_and_45_families() -> None:
@@ -83,27 +109,27 @@ def test_rq_op_02_pfp_operads_immune_port_isolation_and_45_families() -> None:
 
 def test_mandatory_six_negative_and_null_controls_retained() -> None:
     # 1. WF52 negative control (0/24 attempts + recorded baseline)
-    wf52 = (PFP_ROOT / "workflows" / "wf52_finite_qm_benchmark" / "README.md").read_text(encoding="utf-8")
+    wf52 = (SYMBOL_WORKFLOWS / "wf52_finite_qm_benchmark" / "README.md").read_text(encoding="utf-8")
     assert "no fully correct answer yet" in wf52
 
     # 2. WF53 zero offline delta negative control
-    wf53 = (PFP_ROOT / "workflows" / "wf53_industry_replacement_benchmark" / "README.md").read_text(
+    wf53 = (SYMBOL_WORKFLOWS / "wf53_industry_replacement_benchmark" / "README.md").read_text(
         encoding="utf-8"
     )
     assert "direct_with_public_checks" in wf53
 
     # 3. GUEST_SHOWCASE_V1RC zero holdout delta & absent showcase deploy workflow / PfpKernel.lean
-    showcase = (ANOMALON_DIR / "omega_engine_moscow" / "docs" / "guest_showcase_v1rc.md").read_text(encoding="utf-8")
+    showcase = (MOSCOW / "guest_showcase_v1rc.md").read_text(encoding="utf-8")
     assert "zero holdout delta" in showcase
     assert not (REPO_ROOT / ".github" / "workflows" / "deploy_showcase_v1rc.yml").exists()
     assert not (PFP_ROOT / "lean4" / "PfpKernel.lean").exists()
 
     # 4. R2-R4 negative control retained in Phase 2 doc
-    p2 = (ANOMALON_DIR / "PHASE2_RESEARCH_DESIGN.md").read_text(encoding="utf-8")
+    p2 = (MOSCOW / "phase2_research_design.md").read_text(encoding="utf-8")
     assert "-0.001` in-prompt" in p2 and "+0.268`" in p2
 
     # 5. 14.30x / non-semantic empty output refused under W-02 + StimulusProjectionV1
-    pfp_contracts = _load_module("w2_pfp_contracts", ANOMALON_DIR / "omega_engine_moscow" / "pfp_symbol_game" / "pfp" / "contracts.py")
+    pfp_contracts = _load_module("w2_pfp_contracts", MOSCOW / "symbol_game" / "contracts.py")
     proj = pfp_contracts.StimulusProjectionV1(
         task_id="pilot_008",
         attempt_id="a1",

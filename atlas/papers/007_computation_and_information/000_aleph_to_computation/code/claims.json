@@ -1,0 +1,1722 @@
+{
+  "@claims.collections": {
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.collections:validate_collections"
+      }
+    ]
+  },
+  "@claims.guide_routes": {
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.guide_routes:validate"
+      }
+    ]
+  },
+  "@claims.support_calibration": {
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.support_calibration:validate_support_calibration"
+      }
+    ]
+  },
+  "derivations/alphabet_readouts.json": {
+    "record": "derivations/alphabet_readouts.json",
+    "git_blob": "073579d2feeaa555f2792bf3a607ae6acb13ccb5",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.alphabet_readouts:inputs"
+      }
+    ],
+    "routes": {
+      "alphabet_readouts": {
+        "CMP-002": "derivations/alphabet_readouts.md",
+        "CMP-004": "derivations/alphabet_readouts.md",
+        "CMP-005": "derivations/alphabet_readouts.md",
+        "CMP-007": "derivations/alphabet_readouts.md",
+        "CMP-008": "derivations/alphabet_readouts.md",
+        "CMP-010": "derivations/alphabet_readouts.md"
+      }
+    },
+    "route_sha256": {
+      "alphabet_readouts": "d7c6ae1fe2c8ac6e296a6a30e93ea0ede456c9d08aa85ade96390abcea699903"
+    }
+  },
+  "derivations/boundary_counts.json": {
+    "record": "derivations/boundary_counts.json",
+    "git_blob": "31b452a9865fd54841189c5cef35a490bdb25851",
+    "checks": [
+      {
+        "kind": "mapped_inputs",
+        "check": "claims.boundary_counts:bindings"
+      }
+    ],
+    "routes": {
+      "boundary_counts": {
+        "CMP-018": "derivations/boundary_counts.md",
+        "CMP-022": "derivations/boundary_counts.md",
+        "CMP-029": "derivations/boundary_counts.md"
+      }
+    },
+    "replays": [
+      {
+        "check": "claims.boundary_counts:documents",
+        "field": "documents"
+      },
+      {
+        "check": "claims.boundary_counts:replay_reader",
+        "field": "reader"
+      }
+    ],
+    "route_sha256": {
+      "boundary_counts": "d889ffe81e71c9ef5265458e5877728fdfa3c87d2e94226762374035fada604e"
+    }
+  },
+  "derivations/catalog_limits_evidence.json": {
+    "record": "derivations/catalog_limits_evidence.json",
+    "git_blob": "7a8f87330ccee44c2bbb5bc23fd50843b5056e47",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.catalog_limits:validate"
+      }
+    ],
+    "routes": {
+      "catalog_limits": {
+        "CMP-010": "derivations/catalog_limits.md",
+        "CMP-025": "derivations/catalog_limits.md",
+        "CMP-026": "derivations/catalog_limits.md"
+      }
+    },
+    "route_sha256": {
+      "catalog_limits": "699216df19b359cc7ee9b3701399b3be9383b3ae42fa9f59bcc0cd5c80c690a2"
+    }
+  },
+  "derivations/catalog_projection_evidence.json": {
+    "record": "derivations/catalog_projection_evidence.json",
+    "git_blob": "1da939e8711bdabcabec67afd4f10e36e4606968",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.catalog_projection:inputs"
+      }
+    ],
+    "routes": {
+      "catalog_projection": {
+        "CMP-002": "derivations/catalog_projection.md",
+        "CMP-003": "derivations/catalog_projection.md",
+        "CMP-008": "derivations/catalog_projection.md",
+        "CMP-009": "derivations/catalog_projection.md",
+        "CMP-011": "derivations/catalog_projection.md",
+        "CMP-012": "derivations/catalog_projection.md",
+        "CMP-025": "derivations/catalog_projection.md"
+      }
+    },
+    "route_sha256": {
+      "catalog_projection": "e94ba64c77ed153dc22887976ce489c07a23a4d69c2886da2af8afc605105b3d"
+    }
+  },
+  "derivations/circuit_lengths.json": {
+    "record": "derivations/circuit_lengths.json",
+    "git_blob": "f5da08618982e31faff5fad9c76c8f92a9f1a996",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.circuit_lengths:inputs"
+      }
+    ],
+    "routes": {
+      "circuit_lengths": {
+        "CMP-006": "derivations/circuit_lengths.md",
+        "CMP-009": "derivations/circuit_lengths.md",
+        "CMP-013": "derivations/circuit_lengths.md",
+        "CMP-015": "derivations/circuit_lengths.md",
+        "CMP-016": "derivations/circuit_lengths.md",
+        "CMP-017": "derivations/circuit_lengths.md",
+        "CMP-018": "derivations/circuit_lengths.md",
+        "CMP-029": "derivations/circuit_lengths.md"
+      }
+    },
+    "route_sha256": {
+      "circuit_lengths": "b680b8eb8201bcebc7fd11a7998288ad5e4060155c10092383976ad28724db0c"
+    }
+  },
+  "derivations/classical_campaign_evidence.json": {
+    "record": "derivations/classical_campaign_evidence.json",
+    "git_blob": "d060e3e86696b2084d224c4b7fe7a08958381139",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.classical_campaign:validate_classical_campaign"
+      }
+    ]
+  },
+  "derivations/coefficient_counter_evidence.json": {
+    "record": "derivations/coefficient_counter_evidence.json",
+    "git_blob": "e3baadcf03be7c04ab6ded604468da907f8b7efc",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.coefficient_counter:validate"
+      }
+    ],
+    "routes": {
+      "coefficient_counter": {
+        "CMP-008": "derivations/coefficient_counter.md",
+        "CMP-013": "derivations/coefficient_counter.md",
+        "CMP-017": "derivations/coefficient_counter.md",
+        "CMP-018": "derivations/coefficient_counter.md",
+        "CMP-028": "derivations/coefficient_counter.md",
+        "CMP-029": "derivations/coefficient_counter.md"
+      }
+    },
+    "route_sha256": {
+      "coefficient_counter": "0c8af1101988bced0d1a2e007e9c04bd4a2960090cd3decd316ba9c9eb1f7dbd"
+    }
+  },
+  "derivations/cogentic_projections.json": {
+    "record": "derivations/cogentic_projections.json",
+    "git_blob": "6e48462022e4b8f766c276d01fe8af7b1020c2aa",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.cogentic_projections:inputs"
+      }
+    ],
+    "routes": {
+      "cogentic_projections": {
+        "CMP-004": "derivations/cogentic_projections.md",
+        "CMP-013": "derivations/cogentic_projections.md",
+        "CMP-014": "derivations/cogentic_projections.md",
+        "CMP-030": "derivations/cogentic_projections.md"
+      }
+    },
+    "route_sha256": {
+      "cogentic_projections": "470d6ea3c83775a218814d6aff8e024233362fde13c171740d823b7b8e7e185b"
+    }
+  },
+  "derivations/compiled_objects.json": {
+    "record": "derivations/compiled_objects.json",
+    "git_blob": "bed2ffaa40d19cecc5337bb4e70d275cc6cea496",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.compiled_objects:validate"
+      }
+    ],
+    "routes": {
+      "compiled_objects": {
+        "CMP-000": "derivations/compiled_objects.md"
+      }
+    },
+    "route_sha256": {
+      "compiled_objects": "395ec4fdf104bcbe27671fc6d39205726d86a80134e3463cc5e7ef784cd37cd3"
+    }
+  },
+  "derivations/compiler_readout.json": {
+    "record": "derivations/compiler_readout.json",
+    "git_blob": "cea6fab8e5e77e7661c5c7eb2ab73a96a410ed31",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.compiler_readout:validate"
+      }
+    ],
+    "routes": {
+      "compiler_readout": {
+        "CMP-000": "derivations/compiler_readout.md",
+        "CMP-007": "derivations/compiler_readout.md",
+        "CMP-011": "derivations/compiler_readout.md",
+        "CMP-014": "derivations/compiler_readout.md",
+        "CMP-015": "derivations/compiler_readout.md",
+        "CMP-019": "derivations/compiler_readout.md",
+        "CMP-022": "derivations/compiler_readout.md",
+        "CMP-023": "derivations/compiler_readout.md",
+        "CMP-024": "derivations/compiler_readout.md"
+      }
+    },
+    "route_sha256": {
+      "compiler_readout": "1438ffa0ab0b2ec65d05065224c3d5621a7d51bf536d95af9f21cf1cfb4940d9"
+    }
+  },
+  "derivations/computation_package_versions.json": {
+    "record": "derivations/computation_package_versions.json",
+    "git_blob": "a2c2453abfeb3eebabcccae34dedeb8da258d301",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.computation_versions:validate"
+      }
+    ],
+    "routes": {
+      "computation_package_versions": {
+        "CMP-000": "derivations/computation_package_versions.md",
+        "CMP-020": "derivations/computation_package_versions.md",
+        "CMP-022": "derivations/computation_package_versions.md",
+        "CMP-023": "derivations/computation_package_versions.md",
+        "CMP-024": "derivations/computation_package_versions.md"
+      }
+    },
+    "route_sha256": {
+      "computation_package_versions": "e7a7573be6f61d07d687ab568a22ba429f7f26652e8935d8a9cd10c672513af9"
+    }
+  },
+  "derivations/cut_words.json": {
+    "record": "derivations/cut_words.json",
+    "git_blob": "6611ba84aed828ea6dcae4c30711bfb69f9599eb",
+    "checks": [
+      {
+        "kind": "mapped_inputs",
+        "check": "claims.cut_words:inputs"
+      }
+    ],
+    "routes": {
+      "cut_words": {
+        "CMP-008": "derivations/cut_words.md",
+        "CMP-013": "derivations/cut_words.md",
+        "CMP-022": "derivations/cut_words.md",
+        "CMP-028": "derivations/cut_words.md"
+      }
+    },
+    "route_sha256": {
+      "cut_words": "52f8a306fbac9cb4b2a77bc8db675a94ba372a18a32722531c9c26c6cc0d4c04"
+    }
+  },
+  "derivations/edge_reports.json": {
+    "record": "derivations/edge_reports.json",
+    "git_blob": "44887b89cc2c2e57397929961295ab6a89c54e2d",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.edge_reports:inputs"
+      }
+    ],
+    "routes": {
+      "edge_reports": {
+        "CMP-004": "derivations/edge_reports.md",
+        "CMP-008": "derivations/edge_reports.md",
+        "CMP-009": "derivations/edge_reports.md",
+        "CMP-013": "derivations/edge_reports.md",
+        "CMP-015": "derivations/edge_reports.md",
+        "CMP-016": "derivations/edge_reports.md",
+        "CMP-018": "derivations/edge_reports.md",
+        "CMP-022": "derivations/edge_reports.md",
+        "CMP-029": "derivations/edge_reports.md",
+        "CMP-031": "derivations/edge_reports.md"
+      }
+    },
+    "route_sha256": {
+      "edge_reports": "36a16a419b875bf64b3baf202eb354e35e06afcb2864cfd22fefc3edc8762183"
+    }
+  },
+  "derivations/erased_line_boundary.json": {
+    "record": "derivations/erased_line_boundary.json",
+    "git_blob": "8c15005afa6a9485604c66dfe09bc87fac06613a",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.erased_line_boundary:inputs"
+      }
+    ],
+    "routes": {
+      "erased_line_boundary": {
+        "CMP-004": "derivations/erased_line_boundary.md",
+        "CMP-008": "derivations/erased_line_boundary.md",
+        "CMP-009": "derivations/erased_line_boundary.md",
+        "CMP-013": "derivations/erased_line_boundary.md",
+        "CMP-015": "derivations/erased_line_boundary.md",
+        "CMP-018": "derivations/erased_line_boundary.md",
+        "CMP-024": "derivations/erased_line_boundary.md"
+      }
+    },
+    "route_sha256": {
+      "erased_line_boundary": "9a76bb97b4f79204f8bf4c85fce6c44a3eacc654dbeadfe82a861ea90dfb0864"
+    }
+  },
+  "derivations/eth_statement_terms.json": {
+    "record": "derivations/eth_statement_terms.json",
+    "git_blob": "e9250c0e06f148322bd8e0c856a61d56c621a112",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.eth_statements:validate"
+      }
+    ],
+    "routes": {
+      "eth_statement_terms": {
+        "CMP-013": "derivations/eth_statement_terms.md",
+        "CMP-016": "derivations/eth_statement_terms.md",
+        "CMP-017": "derivations/eth_statement_terms.md",
+        "CMP-029": "derivations/eth_statement_terms.md"
+      }
+    },
+    "route_sha256": {
+      "eth_statement_terms": "fa386ab818a26ae60c278f290407d931e08128b637ca8e41dedc71dec62aa8a5"
+    }
+  },
+  "derivations/external_complexity_evidence.json": {
+    "record": "derivations/external_complexity_evidence.json",
+    "git_blob": "d2afad31d97c914b0b2b600fb364e1b91c78e9d7",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.complexity:validate_external_complexity"
+      }
+    ]
+  },
+  "derivations/external_paper_routes.json": {
+    "record": "derivations/external_paper_routes.json",
+    "git_blob": "2ce832784fb6d5e55e5103d8ca7162a02fee430c",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.external_paper_routes:validate"
+      }
+    ],
+    "routes": {
+      "external_paper_routes": {
+        "CMP-011": "derivations/external_paper_routes.md",
+        "CMP-013": "derivations/external_paper_routes.md",
+        "CMP-018": "derivations/external_paper_routes.md",
+        "CMP-019": "derivations/external_paper_routes.md",
+        "CMP-028": "derivations/external_paper_routes.md",
+        "CMP-029": "derivations/external_paper_routes.md"
+      }
+    },
+    "route_sha256": {
+      "external_paper_routes": "d827044be7182d0e7182978e9201d1967956361ea7040390d745c71d88080d7a"
+    }
+  },
+  "derivations/factor_and_fourier_evidence.json": {
+    "record": "derivations/factor_and_fourier_evidence.json",
+    "git_blob": "a74136c7dff64ab132319f60132911aa593c5578",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.factor_and_fourier:bindings"
+      }
+    ],
+    "routes": {
+      "factor_and_fourier": {
+        "CMP-023": "derivations/fourier_windows.md",
+        "CMP-024": "derivations/fourier_windows.md",
+        "CMP-026": "derivations/fourier_windows.md",
+        "CMP-030": "derivations/google_factorization_intake.md",
+        "CMP-031": "derivations/google_factorization_intake.md"
+      },
+      "projection_and_hidden_root": {
+        "CMP-030": "derivations/projection_obstruction.md",
+        "CMP-031": "derivations/projection_obstruction.md"
+      }
+    },
+    "route_sha256": {
+      "factor_and_fourier": "0a5dc802b7bb9251b8408d9a713ddb565c797eae5d7d38430d683a3ef06c79c4",
+      "projection_and_hidden_root": "d1a20e2ee32ee0a5b8346e00679c3be87fec23611d8dad322d2078d9f976cf9d"
+    }
+  },
+  "derivations/fano_section.json": {
+    "record": "derivations/fano_section.json",
+    "git_blob": "043422a60c7b74f9507cd6995d6e336f16511b4a",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.fano_section:inputs"
+      }
+    ],
+    "routes": {
+      "fano_section": {
+        "CMP-008": "derivations/fano_section.md",
+        "CMP-009": "derivations/fano_section.md",
+        "CMP-015": "derivations/fano_section.md",
+        "CMP-016": "derivations/fano_section.md",
+        "CMP-017": "derivations/fano_section.md",
+        "CMP-018": "derivations/fano_section.md",
+        "CMP-019": "derivations/fano_section.md",
+        "CMP-022": "derivations/fano_section.md"
+      }
+    },
+    "route_sha256": {
+      "fano_section": "795288c0c7e0a1171b6e89da2a96ace662a525878e16a9c36df2edc7d2d2b7ef"
+    }
+  },
+  "derivations/foundation_evidence.json": {
+    "record": "derivations/foundation_evidence.json",
+    "git_blob": "bc38227d921b220885ef742db4fb5bfde1ee7d9f",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.foundation:validate_foundation"
+      }
+    ]
+  },
+  "derivations/gate_cost.json": {
+    "record": "derivations/gate_cost.json",
+    "git_blob": "1a3c0cbc9864b498fd313a005ed5d5b59700c8be",
+    "checks": [
+      {
+        "kind": "mapped_inputs",
+        "check": "claims.gate_cost:inputs"
+      }
+    ],
+    "routes": {
+      "gate_cost": {
+        "CMP-013": "derivations/gate_cost.md",
+        "CMP-028": "derivations/gate_cost.md"
+      }
+    },
+    "replays": [
+      {
+        "check": "claims.gate_cost:replay_reader",
+        "field": "reader"
+      }
+    ],
+    "route_sha256": {
+      "gate_cost": "2b250c6f94d349923e41161e1e5e06fee7c85d31a33c8c8519066581052decf2"
+    }
+  },
+  "derivations/grid_patterns.json": {
+    "record": "derivations/grid_patterns.json",
+    "git_blob": "abf6c130d575ddffdb43e127d6d1454fae5b6e29",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.grid_patterns:inputs"
+      }
+    ],
+    "routes": {
+      "grid_patterns": {
+        "CMP-009": "derivations/grid_patterns.md",
+        "CMP-013": "derivations/grid_patterns.md",
+        "CMP-018": "derivations/grid_patterns.md",
+        "CMP-022": "derivations/grid_patterns.md",
+        "CMP-029": "derivations/grid_patterns.md"
+      }
+    },
+    "route_sha256": {
+      "grid_patterns": "07817b6a52b8effc705ac56fcab61e9297008ee66d91813cd53e9ad02a804ff1"
+    }
+  },
+  "derivations/kleene_interpreter_evidence.json": {
+    "record": "derivations/kleene_interpreter_evidence.json",
+    "git_blob": "d6b390dc7c3e7d6c02bd8ad55102132cf1958f7b",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.kleene_interpreter:validate"
+      }
+    ],
+    "routes": {
+      "kleene_interpreter": {
+        "CMP-007": "derivations/kleene_interpreter.md",
+        "CMP-010": "derivations/kleene_interpreter.md",
+        "CMP-011": "derivations/kleene_interpreter.md",
+        "CMP-012": "derivations/kleene_interpreter.md",
+        "CMP-013": "derivations/kleene_interpreter.md",
+        "CMP-014": "derivations/kleene_interpreter.md",
+        "CMP-029": "derivations/kleene_interpreter.md"
+      }
+    },
+    "route_sha256": {
+      "kleene_interpreter": "c27078e53fe00fb2d9497a6d94fbda32fd7637f7ffaafc9a283836e71e8a7ef4"
+    }
+  },
+  "derivations/leaf_multiplicity.json": {
+    "record": "derivations/leaf_multiplicity.json",
+    "git_blob": "ad3ee6f13b2374ca325a45fdceab79caec0750d4",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.leaf_multiplicity:inputs"
+      }
+    ],
+    "routes": {
+      "leaf_multiplicity": {
+        "CMP-008": "derivations/leaf_multiplicity.md",
+        "CMP-009": "derivations/leaf_multiplicity.md",
+        "CMP-013": "derivations/leaf_multiplicity.md",
+        "CMP-016": "derivations/leaf_multiplicity.md",
+        "CMP-018": "derivations/leaf_multiplicity.md",
+        "CMP-029": "derivations/leaf_multiplicity.md"
+      }
+    },
+    "route_sha256": {
+      "leaf_multiplicity": "a41814abcdac039ec3a49bf4c2963992115cf53576b1a927efb91240eb449824"
+    }
+  },
+  "derivations/machine_evidence.json": {
+    "record": "derivations/machine_evidence.json",
+    "git_blob": "d5cbf47e1378486fc962e18278b913efd19a00d1",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.archived_machines:validate_machine_review"
+      }
+    ]
+  },
+  "derivations/named_budget_evidence.json": {
+    "record": "derivations/named_budget_evidence.json",
+    "git_blob": "a3c6f7ec8c31960161a88dbf39c1ee3bdeed359c",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.named_budget:validate"
+      }
+    ],
+    "routes": {
+      "named_budget": {
+        "CMP-005": "derivations/named_budget.md",
+        "CMP-008": "derivations/named_budget.md",
+        "CMP-011": "derivations/named_budget.md",
+        "CMP-013": "derivations/named_budget.md",
+        "CMP-016": "derivations/named_budget.md",
+        "CMP-017": "derivations/named_budget.md",
+        "CMP-018": "derivations/named_budget.md",
+        "CMP-019": "derivations/named_budget.md",
+        "CMP-028": "derivations/named_budget.md"
+      }
+    },
+    "route_sha256": {
+      "named_budget": "5b9712e434871ba4250fec596c1cd0ef67d53c8401396ea5fc206cc3e63f0254"
+    }
+  },
+  "derivations/network_encodings.json": {
+    "record": "derivations/network_encodings.json",
+    "git_blob": "3d3f76084a8602436bc27ddf319aed67286b8f3b",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.network_encodings:validate"
+      }
+    ],
+    "routes": {
+      "network_encodings": {
+        "CMP-009": "derivations/network_encodings.md",
+        "CMP-010": "derivations/network_encodings.md",
+        "CMP-013": "derivations/network_encodings.md",
+        "CMP-015": "derivations/network_encodings.md",
+        "CMP-016": "derivations/network_encodings.md",
+        "CMP-018": "derivations/network_encodings.md",
+        "CMP-022": "derivations/network_encodings.md",
+        "CMP-029": "derivations/network_encodings.md"
+      }
+    },
+    "route_sha256": {
+      "network_encodings": "7c0aead7258793c79713ace17b77c915be537d57ea2669839f5078c531500d26"
+    }
+  },
+  "derivations/openai_math_documents.json": {
+    "record": "derivations/openai_math_documents.json",
+    "git_blob": "fe345a5181fea93b99e09e2bcd8fa509ba7d6868",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.openai_documents:validate"
+      }
+    ],
+    "routes": {
+      "openai_math_documents": {
+        "CMP-000": "derivations/openai_math_documents.md",
+        "CMP-004": "derivations/openai_math_documents.md",
+        "CMP-007": "derivations/openai_math_documents.md",
+        "CMP-008": "derivations/openai_math_documents.md",
+        "CMP-010": "derivations/openai_math_documents.md",
+        "CMP-011": "derivations/openai_math_documents.md",
+        "CMP-012": "derivations/openai_math_documents.md",
+        "CMP-013": "derivations/openai_math_documents.md",
+        "CMP-014": "derivations/openai_math_documents.md",
+        "CMP-015": "derivations/openai_math_documents.md",
+        "CMP-016": "derivations/openai_math_documents.md",
+        "CMP-017": "derivations/openai_math_documents.md",
+        "CMP-018": "derivations/openai_math_documents.md",
+        "CMP-019": "derivations/openai_math_documents.md",
+        "CMP-020": "derivations/openai_math_documents.md",
+        "CMP-022": "derivations/openai_math_documents.md",
+        "CMP-023": "derivations/openai_math_documents.md",
+        "CMP-024": "derivations/openai_math_documents.md",
+        "CMP-025": "derivations/openai_math_documents.md",
+        "CMP-026": "derivations/openai_math_documents.md",
+        "CMP-028": "derivations/openai_math_documents.md",
+        "CMP-029": "derivations/openai_math_documents.md",
+        "CMP-030": "derivations/openai_math_documents.md",
+        "CMP-031": "derivations/openai_math_documents.md"
+      }
+    },
+    "route_sha256": {
+      "openai_math_documents": "58168445ba9f8e0afdb8bb55b64bc8eae2d77c946f438e617acd5f9f68d0ab26"
+    }
+  },
+  "derivations/openai_overview.json": {
+    "record": "derivations/openai_overview.json",
+    "git_blob": "3f0ffc9a6176b281ea379a7979f40753dba7e90e",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.openai_overview:validate"
+      }
+    ],
+    "routes": {
+      "openai_catalog_overview": {
+        "CMP-004": "derivations/openai_overview.md",
+        "CMP-005": "derivations/openai_overview.md",
+        "CMP-007": "derivations/openai_overview.md",
+        "CMP-008": "derivations/openai_overview.md",
+        "CMP-009": "derivations/openai_overview.md",
+        "CMP-010": "derivations/openai_overview.md",
+        "CMP-011": "derivations/openai_overview.md",
+        "CMP-012": "derivations/openai_overview.md",
+        "CMP-013": "derivations/openai_overview.md",
+        "CMP-014": "derivations/openai_overview.md",
+        "CMP-015": "derivations/openai_overview.md",
+        "CMP-016": "derivations/openai_overview.md",
+        "CMP-018": "derivations/openai_overview.md",
+        "CMP-019": "derivations/openai_overview.md",
+        "CMP-020": "derivations/openai_overview.md",
+        "CMP-021": "derivations/openai_overview.md",
+        "CMP-024": "derivations/openai_overview.md",
+        "CMP-025": "derivations/openai_overview.md",
+        "CMP-026": "derivations/openai_overview.md",
+        "CMP-031": "derivations/openai_overview.md"
+      }
+    },
+    "route_sha256": {
+      "openai_catalog_overview": "fbd824d37e1f2ba255b8ae5ae62918f445f293e0d3aecb90818923ad98442f2e"
+    }
+  },
+  "derivations/oracle_costs.json": {
+    "record": "derivations/oracle_costs.json",
+    "git_blob": "a4293d3b6ffc6483fab4b63750714ffa67a3536c",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.oracle_costs:validate"
+      }
+    ],
+    "routes": {
+      "oracle_costs": {
+        "CMP-009": "derivations/oracle_costs.md",
+        "CMP-013": "derivations/oracle_costs.md",
+        "CMP-014": "derivations/oracle_costs.md",
+        "CMP-015": "derivations/oracle_costs.md",
+        "CMP-017": "derivations/oracle_costs.md",
+        "CMP-029": "derivations/oracle_costs.md"
+      }
+    },
+    "route_sha256": {
+      "oracle_costs": "f27738e4b8cda911ad578c1e4d0100e62b48cc15c6a0b10be66ffb71b1d71d51"
+    }
+  },
+  "derivations/ordered_search.json": {
+    "record": "derivations/ordered_search.json",
+    "git_blob": "8ea154d4034515445b6231d0a0de5991f9ff7886",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.ordered_search:inputs"
+      }
+    ],
+    "routes": {
+      "ordered_search": {
+        "CMP-008": "derivations/ordered_search.md",
+        "CMP-013": "derivations/ordered_search.md",
+        "CMP-018": "derivations/ordered_search.md",
+        "CMP-029": "derivations/ordered_search.md"
+      }
+    },
+    "route_sha256": {
+      "ordered_search": "f8382cd4dbc101ae29d0b4438744a6683fa8d63e608ee330c2c81f5a7430c01f"
+    }
+  },
+  "derivations/orientation_readout.json": {
+    "record": "derivations/orientation_readout.json",
+    "git_blob": "12825fde03ced82321320eb19e329639fe281257",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.orientation_readout:inspect"
+      }
+    ],
+    "routes": {
+      "orientation_readout": {
+        "CMP-001": "derivations/orientation_readout.md",
+        "CMP-002": "derivations/orientation_readout.md",
+        "CMP-003": "derivations/orientation_readout.md",
+        "CMP-004": "derivations/orientation_readout.md",
+        "CMP-008": "derivations/orientation_readout.md"
+      }
+    },
+    "route_sha256": {
+      "orientation_readout": "c7c1cfc47eb0449fc837cbd0f70d0bd342e2c3fb281cce1c48d08cfb3c5c684d"
+    }
+  },
+  "derivations/pair_marginals_evidence.json": {
+    "record": "derivations/pair_marginals_evidence.json",
+    "git_blob": "94faf48c6c64428e4b40d6a56eee3d338c94f6e5",
+    "routes": {
+      "pair_marginals": {
+        "CMP-008": "derivations/pair_marginals.md",
+        "CMP-018": "derivations/pair_marginals.md",
+        "CMP-023": "derivations/pair_marginals.md"
+      }
+    },
+    "route_sha256": {
+      "pair_marginals": "4791678b50c5e3b7b069edde87b38df241863d00710bdf4e62dc0a6a4eb97547"
+    },
+    "rust_test_module": "pair_marginals"
+  },
+  "derivations/paper_routing.json": {
+    "record": "derivations/paper_routing.json",
+    "git_blob": "d730f129b36805ac3d4f9b2b48164955c1fbd0ef",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.paper_routing:validate"
+      }
+    ],
+    "routes": {
+      "paper_routing": {
+        "CMP-000": "derivations/paper_routing.md",
+        "CMP-004": "derivations/paper_routing.md",
+        "CMP-013": "derivations/paper_routing.md",
+        "CMP-028": "derivations/paper_routing.md",
+        "CMP-029": "derivations/paper_routing.md"
+      }
+    },
+    "route_sha256": {
+      "paper_routing": "eedb4b68d7819b449b7df2d96d79d7f2a1cf544025cccfcc6c2e5fd91dad4ddd"
+    }
+  },
+  "derivations/phase_count.json": {
+    "record": "derivations/phase_count.json",
+    "git_blob": "42ca8d530a929c15f110358340f1752e035552d2",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.phase_count:inputs"
+      }
+    ],
+    "routes": {
+      "phase_count": {
+        "CMP-013": "derivations/phase_count.md",
+        "CMP-015": "derivations/phase_count.md",
+        "CMP-016": "derivations/phase_count.md",
+        "CMP-018": "derivations/phase_count.md",
+        "CMP-022": "derivations/phase_count.md",
+        "CMP-023": "derivations/phase_count.md"
+      },
+      "counted_k_sat": {
+        "CMP-013": "derivations/counted_k_sat.md",
+        "CMP-018": "derivations/counted_k_sat.md",
+        "CMP-029": "derivations/counted_k_sat.md"
+      }
+    },
+    "route_sha256": {
+      "phase_count": "f98ffea525b9ea29514ffce725a8be7c12022dd93ed1d86aab2305f0d1cfa09b",
+      "counted_k_sat": "2592805f07213ff5afd0f99ffb170e2c032260a0b32e71c1d8e47ce606d0a821"
+    }
+  },
+  "derivations/prediction_history_evidence.json": {
+    "record": "derivations/prediction_history_evidence.json",
+    "git_blob": "f3fda0cbedfb2dfca0398ad9a147318530913bbe",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.prediction_history:validate_prediction_history"
+      }
+    ]
+  },
+  "derivations/program_length_evidence.json": {
+    "record": "derivations/program_length_evidence.json",
+    "git_blob": "bbed959342a1d2fbc3559cf5b95a7c7a9dd5da67",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.program_length:validate"
+      }
+    ],
+    "routes": {
+      "program_length": {
+        "CMP-004": "derivations/program_length.md",
+        "CMP-008": "derivations/program_length.md",
+        "CMP-010": "derivations/program_length.md",
+        "CMP-011": "derivations/program_length.md",
+        "CMP-012": "derivations/program_length.md",
+        "CMP-013": "derivations/program_length.md",
+        "CMP-019": "derivations/program_length.md",
+        "CMP-029": "derivations/program_length.md"
+      },
+      "projection_paper": {
+        "CMP-008": "derivations/projection_obstruction.md",
+        "CMP-012": "derivations/projection_obstruction.md",
+        "CMP-018": "derivations/projection_obstruction.md",
+        "CMP-019": "derivations/projection_obstruction.md",
+        "CMP-020": "derivations/projection_obstruction.md",
+        "CMP-022": "derivations/projection_obstruction.md",
+        "CMP-023": "derivations/projection_obstruction.md",
+        "CMP-026": "derivations/projection_obstruction.md"
+      }
+    },
+    "replays": [
+      {
+        "check": "claims.program_length:replay_bytecode"
+      }
+    ],
+    "route_sha256": {
+      "program_length": "4ba64c28cf20c8085cf159f8486caffd1117a89443187511f9ce74d15b9dfa60",
+      "projection_paper": "f9f53e54bb0d3e88c621e7eb1d0076ba721efec13c831940264da5a0baa5c6c2"
+    }
+  },
+  "derivations/projection_examples.json": {
+    "record": "derivations/projection_examples.json",
+    "git_blob": "57c92c91688119664ac8e24bfd448c828c64c32b",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.projection_examples:validate"
+      }
+    ],
+    "routes": {
+      "projection_examples": {
+        "CMP-002": "derivations/projection_obstruction.md",
+        "CMP-007": "derivations/projection_obstruction.md",
+        "CMP-009": "derivations/projection_obstruction.md",
+        "CMP-013": "derivations/projection_obstruction.md",
+        "CMP-015": "derivations/projection_obstruction.md",
+        "CMP-016": "derivations/projection_obstruction.md",
+        "CMP-021": "derivations/projection_obstruction.md",
+        "CMP-022": "derivations/projection_obstruction.md"
+      },
+      "bundle_values": {
+        "CMP-008": "derivations/google_cogentic_review.md#bundle-marginals",
+        "CMP-013": "derivations/google_cogentic_review.md#bundle-marginals",
+        "CMP-031": "derivations/google_cogentic_review.md#bundle-marginals"
+      }
+    },
+    "route_sha256": {
+      "projection_examples": "159c2436580d803efcde72df82eb788f601e022fbdf4b3a972f9749af98b6e61",
+      "bundle_values": "00f7e295a3d4b149214c5243ebec50e580c0e09efcab93e05df3ed19e0aa1703"
+    },
+    "rust_test_module": "bundle_values"
+  },
+  "derivations/qft_encoding_evidence.json": {
+    "record": "derivations/qft_encoding_evidence.json",
+    "git_blob": "e2a68aa6e467d92fd6d8a11ceb49f17035df5a10",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.qft_encoding:bindings"
+      }
+    ],
+    "routes": {
+      "qft_encoding": {
+        "CMP-013": "derivations/qft_encoding.md",
+        "CMP-023": "derivations/qft_encoding.md",
+        "CMP-024": "derivations/qft_encoding.md",
+        "CMP-025": "derivations/qft_encoding.md"
+      }
+    },
+    "route_sha256": {
+      "qft_encoding": "06647574c605436da79a543f40c0c93fdffb491df33f16f30611b16fe36af4a2"
+    }
+  },
+  "derivations/quantum_package_evidence.json": {
+    "record": "derivations/quantum_package_evidence.json",
+    "git_blob": "eacc92e82ed715bac41b8c877aa4723a92a9c1ec",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.quantum_package:validate_quantum_package"
+      }
+    ]
+  },
+  "derivations/query_and_sat_evidence.json": {
+    "record": "derivations/query_and_sat_evidence.json",
+    "git_blob": "c406758d6bc600aa2b364813f8375863566669ec",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.query_and_sat:inputs"
+      }
+    ],
+    "routes": {
+      "algebraic_queries": {
+        "CMP-008": "derivations/algebraic_queries.md",
+        "CMP-013": "derivations/algebraic_queries.md",
+        "CMP-015": "derivations/algebraic_queries.md",
+        "CMP-017": "derivations/algebraic_queries.md"
+      },
+      "eth_free_code": {
+        "CMP-013": "derivations/eth_free_code.md",
+        "CMP-016": "derivations/eth_free_code.md",
+        "CMP-029": "derivations/eth_free_code.md",
+        "CMP-031": "derivations/eth_free_code.md"
+      }
+    },
+    "route_sha256": {
+      "algebraic_queries": "17393c86d1042e08d462c4085ec2f834045b0a5f2b07ef615b09c4ab4b2a8093",
+      "eth_free_code": "7bef1d20a3aa64955200a47aa31a1545f61ae29c81f3bfa8acd601455722f370"
+    }
+  },
+  "derivations/reach_witness_evidence.json": {
+    "record": "derivations/reach_witness_evidence.json",
+    "git_blob": "f53373f257c7d644cf9ad236ae4b38823b584b6f",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.reach_witnesses:validate"
+      }
+    ],
+    "routes": {
+      "reach_witness": {
+        "CMP-007": "derivations/reach_witnesses.md",
+        "CMP-008": "derivations/reach_witnesses.md",
+        "CMP-013": "derivations/reach_witnesses.md",
+        "CMP-014": "derivations/reach_witnesses.md",
+        "CMP-015": "derivations/reach_witnesses.md",
+        "CMP-016": "derivations/reach_witnesses.md",
+        "CMP-022": "derivations/reach_witnesses.md"
+      }
+    },
+    "route_sha256": {
+      "reach_witness": "ec3ca8fd74592464bd1e436d38ecf3f30e4d8465624f13a447ce2c7a402adc38"
+    }
+  },
+  "derivations/reader_claims.json": {
+    "record": "derivations/reader_claims.json",
+    "git_blob": "d3c5a542a6b9fd8f201984196d76d8695dffdc63",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.reader_claims:inputs"
+      }
+    ],
+    "routes": {
+      "five_accounts": {
+        "CMP-001": "derivations/five_computation_accounts.md",
+        "CMP-002": "derivations/five_computation_accounts.md",
+        "CMP-003": "derivations/five_computation_accounts.md",
+        "CMP-004": "derivations/five_computation_accounts.md",
+        "CMP-008": "derivations/five_computation_accounts.md",
+        "CMP-019": "derivations/five_computation_accounts.md",
+        "CMP-021": "derivations/five_computation_accounts.md",
+        "CMP-022": "derivations/five_computation_accounts.md",
+        "CMP-023": "derivations/five_computation_accounts.md",
+        "CMP-026": "derivations/five_computation_accounts.md",
+        "CMP-027": "derivations/five_computation_accounts.md"
+      },
+      "intake_index": {
+        "CMP-001": "derivations/reader_claims.md",
+        "CMP-022": "derivations/reader_claims.md",
+        "CMP-025": "derivations/reader_claims.md"
+      },
+      "reader_claims": {
+        "CMP-004": "derivations/reader_claims.md",
+        "CMP-008": "derivations/reader_claims.md",
+        "CMP-010": "derivations/reader_claims.md",
+        "CMP-013": "derivations/reader_claims.md",
+        "CMP-015": "derivations/reader_claims.md",
+        "CMP-016": "derivations/reader_claims.md",
+        "CMP-018": "derivations/reader_claims.md"
+      }
+    },
+    "route_sha256": {
+      "five_accounts": "8df0eddd56f46ce998dc77ff4a10faf3a92bfa718529f7e1c143c230da72569b",
+      "intake_index": "16ca8f21ae9dc72e6b29c143a9e87bd6c3e7bb9d9433fe9a587261e8afef0399",
+      "reader_claims": "caa298bb9bba88de2b742ae805204a4226fdb952a1ee54593ca2b1a32075b467"
+    }
+  },
+  "derivations/reader_source_evidence.json": {
+    "record": "derivations/reader_source_evidence.json",
+    "git_blob": "782c4279abec26790e2109c283f47e25e005de52",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.reader_sources:validate"
+      }
+    ]
+  },
+  "derivations/recomposition.json": {
+    "record": "derivations/recomposition.json",
+    "git_blob": "e782e6b52ab3f9cdcc9582afed466ac18e11f6b9",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.recomposition:inputs"
+      }
+    ],
+    "routes": {
+      "recomposition": {
+        "CMP-007": "derivations/recomposition.md",
+        "CMP-008": "derivations/recomposition.md",
+        "CMP-009": "derivations/recomposition.md",
+        "CMP-027": "derivations/recomposition.md"
+      },
+      "reader_a": {
+        "CMP-023": "derivations/reader_a_realification.md"
+      }
+    },
+    "replays": [
+      {
+        "check": "claims.recomposition:replay"
+      }
+    ],
+    "route_sha256": {
+      "recomposition": "291bcb264f9168cbe03e6ccbeb4e88fe59530ae83cc022a1b11edda99ca85a4d",
+      "reader_a": "68f26e85de70f05004c439cd58d70fb1ad7f8c052a0e4010bf0d744acc6e18dc"
+    }
+  },
+  "derivations/report_verdicts.json": {
+    "record": "derivations/report_verdicts.json",
+    "git_blob": "41032c1d131747874930c41c3c0bd21a87f90c4e",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.report_verdicts:inputs"
+      }
+    ],
+    "routes": {
+      "report_verdicts": {
+        "CMP-004": "derivations/report_verdicts.md",
+        "CMP-008": "derivations/report_verdicts.md",
+        "CMP-012": "derivations/report_verdicts.md",
+        "CMP-027": "derivations/report_verdicts.md"
+      }
+    },
+    "route_sha256": {
+      "report_verdicts": "75af6d745c17469d28f778be08db03b0daee3b598890b96772b275b7b8b787a7"
+    }
+  },
+  "derivations/reversal_costs.json": {
+    "record": "derivations/reversal_costs.json",
+    "git_blob": "eba44a8889c27e3b6a60fa5d5d5b58939a5b3a34",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.reversal_costs:inputs"
+      }
+    ],
+    "routes": {
+      "reversal_costs": {
+        "CMP-009": "derivations/reversal_costs.md",
+        "CMP-013": "derivations/reversal_costs.md",
+        "CMP-018": "derivations/reversal_costs.md",
+        "CMP-019": "derivations/reversal_costs.md"
+      }
+    },
+    "route_sha256": {
+      "reversal_costs": "dc3fe73dc960e29d95738a3803e5ff59b8286a50a30347c3c71eadac16cdada1"
+    }
+  },
+  "derivations/rooted_tours.json": {
+    "record": "derivations/rooted_tours.json",
+    "git_blob": "ae8d582768341b17fa027a8d72c677d2637e6dc3",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.rooted_tours:inputs"
+      }
+    ],
+    "routes": {
+      "rooted_tours": {
+        "CMP-009": "derivations/rooted_tours.md",
+        "CMP-013": "derivations/rooted_tours.md",
+        "CMP-018": "derivations/rooted_tours.md",
+        "CMP-028": "derivations/rooted_tours.md"
+      }
+    },
+    "route_sha256": {
+      "rooted_tours": "a917b33d6626d92d62716188e2eea68957e0f198bfd1a97eb8ab1e52f74a9a73"
+    }
+  },
+  "derivations/round_prediction.json": {
+    "record": "derivations/round_prediction.json",
+    "git_blob": "1dc798164dad4a07f15c06add26eb1b13f7c4dc5",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.round_prediction:inputs"
+      }
+    ],
+    "routes": {
+      "round_prediction": {
+        "CMP-007": "derivations/round_prediction.md",
+        "CMP-010": "derivations/round_prediction.md",
+        "CMP-013": "derivations/round_prediction.md",
+        "CMP-019": "derivations/round_prediction.md",
+        "CMP-027": "derivations/round_prediction.md"
+      }
+    },
+    "route_sha256": {
+      "round_prediction": "f48700ab7d21211926ce6fb8f3ccb490ff976d883d680e0df116b43226236143"
+    }
+  },
+  "derivations/sat_input_fibers.json": {
+    "record": "derivations/sat_input_fibers.json",
+    "git_blob": "c65a92b04062c1ae1b32bbe65fe168463dcdc010",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.sat_input_fibers:inputs"
+      }
+    ],
+    "routes": {
+      "sat_input_fibers": {
+        "CMP-004": "derivations/sat_input_fibers.md",
+        "CMP-008": "derivations/sat_input_fibers.md",
+        "CMP-013": "derivations/sat_input_fibers.md",
+        "CMP-015": "derivations/sat_input_fibers.md",
+        "CMP-018": "derivations/sat_input_fibers.md",
+        "CMP-029": "derivations/sat_input_fibers.md"
+      }
+    },
+    "route_sha256": {
+      "sat_input_fibers": "f9482b97b5e3b1792289568a79f229a55dcd15586bc54b6a89f82e955dee4d7d"
+    }
+  },
+  "derivations/sorting_thresholds.json": {
+    "record": "derivations/sorting_thresholds.json",
+    "git_blob": "7fc1f9b8dbb92ad7f29b5b0e63d745fbb4bde2a2",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.sorting_thresholds:inputs"
+      }
+    ],
+    "routes": {
+      "sorting_thresholds": {
+        "CMP-006": "derivations/sorting_thresholds.md",
+        "CMP-009": "derivations/sorting_thresholds.md",
+        "CMP-013": "derivations/sorting_thresholds.md"
+      }
+    },
+    "route_sha256": {
+      "sorting_thresholds": "c0113ebf4437417ad2d4bc3da6e3467e04229fd0dee41f7c2fb91baedb333453"
+    }
+  },
+  "derivations/stack_projection_evidence.json": {
+    "record": "derivations/stack_projection_evidence.json",
+    "git_blob": "3f0edab2cf14d32e819a060593e0a21457feccbd",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.stack_projection:validate_stack_projection"
+      }
+    ],
+    "routes": {
+      "stack_projection": {
+        "CMP-008": "derivations/stack_projection.md",
+        "CMP-013": "derivations/stack_projection.md",
+        "CMP-016": "derivations/stack_projection.md",
+        "CMP-022": "derivations/stack_projection.md",
+        "CMP-029": "derivations/stack_projection.md"
+      },
+      "pair_only_prediction": {
+        "CMP-008": "derivations/projection_obstruction.md",
+        "CMP-023": "derivations/projection_obstruction.md",
+        "CMP-026": "derivations/projection_obstruction.md"
+      }
+    },
+    "route_sha256": {
+      "stack_projection": "4bf9131211d7aa04ed6fe38796e4282e7aece37f5764c4351a62a1581193d899",
+      "pair_only_prediction": "23c52bc5e6248bc1aaa2497db61c87edae52a938bbad3ec92b29e9fbd9e76083"
+    }
+  },
+  "derivations/stage_and_relabeling_evidence.json": {
+    "record": "derivations/stage_and_relabeling_evidence.json",
+    "git_blob": "29400176b5cd3b19273184d35615f96b6a5c2e37",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.stage_and_relabeling:bindings"
+      }
+    ],
+    "routes": {
+      "point_observations": {
+        "CMP-003": "derivations/point_observations.md",
+        "CMP-004": "derivations/point_observations.md",
+        "CMP-007": "derivations/point_observations.md",
+        "CMP-008": "derivations/point_observations.md",
+        "CMP-012": "derivations/point_observations.md",
+        "CMP-013": "derivations/point_observations.md",
+        "CMP-020": "derivations/point_observations.md",
+        "CMP-021": "derivations/point_observations.md"
+      },
+      "stage_29": {
+        "CMP-004": "derivations/stage_29_review.md",
+        "CMP-005": "derivations/stage_29_review.md",
+        "CMP-006": "derivations/stage_29_review.md",
+        "CMP-007": "derivations/stage_29_review.md",
+        "CMP-008": "derivations/stage_29_review.md",
+        "CMP-009": "derivations/stage_29_review.md",
+        "CMP-010": "derivations/stage_29_review.md",
+        "CMP-011": "derivations/stage_29_review.md",
+        "CMP-012": "derivations/stage_29_review.md",
+        "CMP-013": "derivations/stage_29_review.md",
+        "CMP-014": "derivations/stage_29_review.md",
+        "CMP-015": "derivations/stage_29_review.md",
+        "CMP-016": "derivations/stage_29_review.md",
+        "CMP-017": "derivations/stage_29_review.md",
+        "CMP-018": "derivations/stage_29_review.md",
+        "CMP-019": "derivations/stage_29_review.md",
+        "CMP-020": "derivations/stage_29_review.md",
+        "CMP-022": "derivations/stage_29_review.md",
+        "CMP-025": "derivations/stage_29_review.md",
+        "CMP-027": "derivations/stage_29_review.md"
+      }
+    },
+    "route_sha256": {
+      "point_observations": "64ac355dabde43f5a5645792c6be83a59f468ce632c53c91c754323ca56f6553",
+      "stage_29": "9615faf8cda2050d2f3b58296d36c23d088f60921f4bd0176f7b69c22dfa32a1"
+    }
+  },
+  "derivations/suffix_memory.json": {
+    "record": "derivations/suffix_memory.json",
+    "git_blob": "e31728462019005a7aaa1559028591457d98fb6e",
+    "checks": [
+      {
+        "kind": "mapped_inputs",
+        "check": "claims.suffix_memory:inputs"
+      }
+    ],
+    "routes": {
+      "suffix_memory": {
+        "CMP-005": "derivations/suffix_memory.md",
+        "CMP-007": "derivations/suffix_memory.md",
+        "CMP-008": "derivations/suffix_memory.md",
+        "CMP-013": "derivations/suffix_memory.md",
+        "CMP-018": "derivations/suffix_memory.md",
+        "CMP-029": "derivations/suffix_memory.md"
+      }
+    },
+    "route_sha256": {
+      "suffix_memory": "256db7d9cdb179c47f8dba22053c47f0945afba2fd4d3eec40d7e496c71da497"
+    }
+  },
+  "derivations/support_readout_evidence.json": {
+    "record": "derivations/support_readout_evidence.json",
+    "git_blob": "df424b3653cbd5d5595ead2cd17bff0e97aacfe8",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.support_readout:validate"
+      }
+    ],
+    "routes": {
+      "support_readout": {
+        "CMP-000": "derivations/support_readout.md",
+        "CMP-018": "derivations/support_readout.md",
+        "CMP-022": "derivations/support_readout.md",
+        "CMP-031": "derivations/support_readout.md"
+      }
+    },
+    "route_sha256": {
+      "support_readout": "7147bebfeab3e887eac2ea3fbcb9e12b45fc6a15cba0a3c07ebf725765524fe7"
+    }
+  },
+  "derivations/symmetric_gates.json": {
+    "record": "derivations/symmetric_gates.json",
+    "git_blob": "6aaa4a402f5b0c86d95339e21ca45ab88ce6698b",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.symmetric_gates:inputs"
+      }
+    ],
+    "routes": {
+      "symmetric_gates": {
+        "CMP-002": "derivations/symmetric_gates.md",
+        "CMP-003": "derivations/symmetric_gates.md",
+        "CMP-004": "derivations/symmetric_gates.md",
+        "CMP-005": "derivations/symmetric_gates.md",
+        "CMP-006": "derivations/symmetric_gates.md",
+        "CMP-008": "derivations/symmetric_gates.md",
+        "CMP-018": "derivations/symmetric_gates.md",
+        "CMP-019": "derivations/symmetric_gates.md"
+      }
+    },
+    "route_sha256": {
+      "symmetric_gates": "2a427a301a47e4d8c57f1a66cc63d006b3c3ca98778b2004e0f6eaf5a0b186c1"
+    }
+  },
+  "derivations/table_sum.json": {
+    "record": "derivations/table_sum.json",
+    "git_blob": "5cb75e7606175cd609bc27159f981a8d10236ae5",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.table_sum:inputs"
+      }
+    ],
+    "routes": {
+      "table_sum": {
+        "CMP-008": "derivations/table_sum.md",
+        "CMP-013": "derivations/table_sum.md",
+        "CMP-014": "derivations/table_sum.md",
+        "CMP-018": "derivations/table_sum.md",
+        "CMP-029": "derivations/table_sum.md"
+      }
+    },
+    "route_sha256": {
+      "table_sum": "e716252e965e72eb0d10d7566d611830c3e7672c367be71bfe047be9be9d5c4d"
+    }
+  },
+  "derivations/tape_class_evidence.json": {
+    "record": "derivations/tape_class_evidence.json",
+    "git_blob": "a264e7052660a28b7de8401b133014ad787ff8c0",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.archived_machines:validate_tape_classes"
+      }
+    ]
+  },
+  "derivations/task_completion_evidence.json": {
+    "record": "derivations/task_completion_evidence.json",
+    "git_blob": "73c738fe4075d93a917a0a7f7a3077a2b9f6ac08",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.task_completion:validate"
+      }
+    ],
+    "routes": {
+      "task_completion": {
+        "CMP-005": "derivations/task_completion.md",
+        "CMP-006": "derivations/task_completion.md",
+        "CMP-008": "derivations/task_completion.md",
+        "CMP-009": "derivations/task_completion.md",
+        "CMP-010": "derivations/task_completion.md",
+        "CMP-013": "derivations/task_completion.md",
+        "CMP-018": "derivations/task_completion.md",
+        "CMP-022": "derivations/task_completion.md",
+        "CMP-023": "derivations/task_completion.md",
+        "CMP-024": "derivations/task_completion.md",
+        "CMP-026": "derivations/task_completion.md",
+        "CMP-027": "derivations/task_completion.md",
+        "CMP-029": "derivations/task_completion.md"
+      }
+    },
+    "route_sha256": {
+      "task_completion": "ff2b397c74aa6e8f3502dccd7067c305ade5608b5b307b104266f853c4a9ec4b"
+    }
+  },
+  "derivations/tensor_placement.json": {
+    "record": "derivations/tensor_placement.json",
+    "git_blob": "26405007f85ec2e8b5cfcef79fa3568b3aeba77f",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.tensor_placement:inputs"
+      }
+    ],
+    "routes": {
+      "tensor_placement": {
+        "CMP-005": "derivations/tensor_placement.md",
+        "CMP-009": "derivations/tensor_placement.md",
+        "CMP-013": "derivations/tensor_placement.md",
+        "CMP-018": "derivations/tensor_placement.md",
+        "CMP-022": "derivations/tensor_placement.md",
+        "CMP-028": "derivations/tensor_placement.md"
+      }
+    },
+    "route_sha256": {
+      "tensor_placement": "0fb112fe79b8ed756e65e5a3262f92e9d7c4ff2b0dbb37c619e165f8752e9bf6"
+    }
+  },
+  "derivations/transition_coverage.json": {
+    "record": "derivations/transition_coverage.json",
+    "git_blob": "6231b1b283f66a969e20f99eaf96565ca63dd9b9",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.transition_coverage:validate"
+      }
+    ],
+    "routes": {
+      "transition_coverage": {
+        "CMP-003": "derivations/transition_coverage.md",
+        "CMP-004": "derivations/transition_coverage.md",
+        "CMP-005": "derivations/transition_coverage.md",
+        "CMP-007": "derivations/transition_coverage.md",
+        "CMP-009": "derivations/transition_coverage.md",
+        "CMP-022": "derivations/transition_coverage.md"
+      }
+    },
+    "route_sha256": {
+      "transition_coverage": "b88f10adf34cee66b814fc696dffc7ca5425ab2e5abcfac0409e346875c3568b"
+    }
+  },
+  "derivations/two_pulse_evidence.json": {
+    "record": "derivations/two_pulse_evidence.json",
+    "git_blob": "7edab8381cfb3a8eb13e67ba0abd314a3444bad8",
+    "routes": {
+      "two_pulse_projection": {
+        "CMP-008": "derivations/reader_sources.md",
+        "CMP-022": "derivations/reader_sources.md",
+        "CMP-023": "derivations/reader_sources.md"
+      }
+    },
+    "route_sha256": {
+      "two_pulse_projection": "19627f326d2a0b30c6b3b9102909eb459048991602b0a7430c1099ddcee27b09"
+    }
+  },
+  "derivations/vp_clause_sum_evidence.json": {
+    "record": "derivations/vp_clause_sum_evidence.json",
+    "git_blob": "abbf75070a284c28dad5d27ac01f6fb1a4529147",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.vp_clause_sum:bindings"
+      }
+    ],
+    "routes": {
+      "cut_threshold": {
+        "CMP-013": "derivations/cut_threshold.md",
+        "CMP-015": "derivations/cut_threshold.md",
+        "CMP-018": "derivations/cut_threshold.md",
+        "CMP-019": "derivations/cut_threshold.md",
+        "CMP-029": "derivations/cut_threshold.md"
+      },
+      "vp_clause_sum": {
+        "CMP-015": "derivations/vp_clause_sum.md",
+        "CMP-018": "derivations/vp_clause_sum.md",
+        "CMP-028": "derivations/vp_clause_sum.md",
+        "CMP-029": "derivations/vp_clause_sum.md"
+      }
+    },
+    "route_sha256": {
+      "cut_threshold": "0fcbda20a2e4595c55575a605c0f9e62a0c08b378cbbee5222dff4627aa46602",
+      "vp_clause_sum": "211167aa9a2973c8b9b0f7516156752cb38f48e17450467de7e153f6a5b8153f"
+    }
+  },
+  "derivations/weight_profile_evidence.json": {
+    "record": "derivations/weight_profile_evidence.json",
+    "git_blob": "2247129df292c47ad213baa23d036d0429d272c3",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.weight_profiles:validate"
+      }
+    ],
+    "routes": {
+      "weight_profile": {
+        "CMP-013": "derivations/weight_profiles.md",
+        "CMP-015": "derivations/weight_profiles.md",
+        "CMP-016": "derivations/weight_profiles.md",
+        "CMP-018": "derivations/weight_profiles.md",
+        "CMP-022": "derivations/weight_profiles.md",
+        "CMP-028": "derivations/weight_profiles.md",
+        "CMP-029": "derivations/weight_profiles.md"
+      }
+    },
+    "route_sha256": {
+      "weight_profile": "3a294be99f84649a0dcaeb4349d8adb09f71841378bcab24455fbc3dcca1ecd9"
+    }
+  },
+  "derivations/width_regime.json": {
+    "record": "derivations/width_regime.json",
+    "git_blob": "376808831422235ba63338ea4be9b010ed74a6f0",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.width_regime:inputs"
+      }
+    ],
+    "routes": {
+      "width_regime": {
+        "CMP-009": "derivations/width_regime.md",
+        "CMP-013": "derivations/width_regime.md",
+        "CMP-018": "derivations/width_regime.md",
+        "CMP-029": "derivations/width_regime.md"
+      }
+    },
+    "route_sha256": {
+      "width_regime": "88517bf46f8801790d1ba79d40118d98a228a767164e6e7932eddf26e5479683"
+    }
+  },
+  "derivations/width_weights.json": {
+    "record": "derivations/width_weights.json",
+    "git_blob": "889038acebf398f0b12d6266d81882346b560f3f",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.width_weights:inputs"
+      }
+    ],
+    "routes": {
+      "width_weights": {
+        "CMP-013": "derivations/width_weights.md",
+        "CMP-015": "derivations/width_weights.md",
+        "CMP-016": "derivations/width_weights.md",
+        "CMP-018": "derivations/width_weights.md",
+        "CMP-029": "derivations/width_weights.md"
+      }
+    },
+    "route_sha256": {
+      "width_weights": "c6481cdc7aa6fa44e1c80cc8b602f6e9b2d086662f68589b94216bacff793045"
+    }
+  },
+  "derivations/witness_marks.json": {
+    "record": "derivations/witness_marks.json",
+    "git_blob": "97b3b306fda9f48fa9119ef07198bae1f95fa820",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.witness_marks:inputs"
+      }
+    ],
+    "routes": {
+      "witness_marks": {
+        "CMP-004": "derivations/witness_marks.md",
+        "CMP-005": "derivations/witness_marks.md",
+        "CMP-006": "derivations/witness_marks.md",
+        "CMP-009": "derivations/witness_marks.md",
+        "CMP-013": "derivations/witness_marks.md",
+        "CMP-014": "derivations/witness_marks.md",
+        "CMP-015": "derivations/witness_marks.md",
+        "CMP-016": "derivations/witness_marks.md",
+        "CMP-017": "derivations/witness_marks.md",
+        "CMP-018": "derivations/witness_marks.md",
+        "CMP-029": "derivations/witness_marks.md"
+      }
+    },
+    "route_sha256": {
+      "witness_marks": "25c3b60023827cea34d153d4b3745fd764861bf9d9faa7a11e49aaa260d278a6"
+    }
+  },
+  "derivations/witness_payload.json": {
+    "record": "derivations/witness_payload.json",
+    "git_blob": "b988ee94796b835e41fe07b3f6960ae3ecf51775",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.witness_payload:inputs"
+      }
+    ],
+    "routes": {
+      "witness_payload": {
+        "CMP-009": "derivations/witness_payload.md",
+        "CMP-013": "derivations/witness_payload.md",
+        "CMP-015": "derivations/witness_payload.md",
+        "CMP-029": "derivations/witness_payload.md"
+      }
+    },
+    "route_sha256": {
+      "witness_payload": "c9fcb278e750329403beed4d1865606c133b4ae8068503fd3295a305bff86bc8"
+    }
+  },
+  "derivations/witness_queries.json": {
+    "record": "derivations/witness_queries.json",
+    "git_blob": "43c58d40479ed093cf510657a3a2fd2c51c9a3c5",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.witness_queries:inputs"
+      }
+    ],
+    "routes": {
+      "witness_queries": {
+        "CMP-008": "derivations/witness_queries.md",
+        "CMP-013": "derivations/witness_queries.md",
+        "CMP-014": "derivations/witness_queries.md",
+        "CMP-015": "derivations/witness_queries.md",
+        "CMP-017": "derivations/witness_queries.md",
+        "CMP-018": "derivations/witness_queries.md",
+        "CMP-029": "derivations/witness_queries.md"
+      }
+    },
+    "route_sha256": {
+      "witness_queries": "3edccee7d8965a21f5139dcb6a541f543e8d7708587be4550d33772fcc638790"
+    }
+  },
+  "derivations/witnessed_latch_evidence.json": {
+    "record": "derivations/witnessed_latch_evidence.json",
+    "git_blob": "1ce72d79b5ef507d25d3d85e8bd368ba71753ed2",
+    "checks": [
+      {
+        "kind": "audit",
+        "check": "claims.witnessed_latch:validate"
+      }
+    ],
+    "routes": {
+      "witnessed_latch": {
+        "CMP-001": "derivations/reader_sources.md",
+        "CMP-004": "derivations/reader_sources.md",
+        "CMP-008": "derivations/reader_sources.md",
+        "CMP-022": "derivations/reader_sources.md"
+      }
+    },
+    "route_sha256": {
+      "witnessed_latch": "9175434544af011274025e3baf3256fe3656aeaf001624e30315e77b473570f2"
+    }
+  },
+  "derivations/word_code.json": {
+    "record": "derivations/word_code.json",
+    "git_blob": "25722e7a0d0fbf1fa82a04e8f90d62c8f11edd4e",
+    "checks": [
+      {
+        "kind": "inputs",
+        "check": "claims.word_code:inputs"
+      }
+    ],
+    "routes": {
+      "word_code": {
+        "CMP-008": "derivations/word_code.md",
+        "CMP-011": "derivations/word_code.md",
+        "CMP-013": "derivations/word_code.md",
+        "CMP-028": "derivations/word_code.md"
+      }
+    },
+    "route_sha256": {
+      "word_code": "c639fe2646350000d409a040cf72af245571ce126d3a4fe1c53c428a757fad5b"
+    }
+  },
+  "@native": {
+    "result": "derivations/native_replay.json",
+    "result_sha256": "841657dcedde30406eb10788c751fe8f7ad2af2721e96acf8a86d03830361e00",
+    "choice_by_declaration": {
+      "BlindSquare": [
+        "ComputationReview.BlindSquare.mixed_count",
+        "ComputationReview.BlindSquare.one_constant_suffix"
+      ],
+      "CircuitLengths": [
+        "ComputationReview.CircuitLengths.infinitely_often"
+      ],
+      "CogenticProjections": [
+        "ComputationReview.CogenticProjections.nearest_and_bound"
+      ],
+      "EdgeReports": [
+        "ComputationReview.EdgeReports.padding_factor",
+        "ComputationReview.EdgeReports.weighted_moments"
+      ],
+      "FictitiousPlay": [
+        "ComputationReview.FictitiousPlay.strict_lift"
+      ],
+      "LeafMultiplicity": [
+        "ComputationReview.LeafMultiplicity.sum_exact_iff"
+      ],
+      "SatDecoderComparison": [
+        "FrozenSat.wire_examples"
+      ],
+      "SortingThresholds": [
+        "ComputationReview.SortingThresholds.adjacent_detected",
+        "ComputationReview.SortingThresholds.minimum_length"
+      ],
+      "TensorPlacement": [
+        "ComputationReview.TensorPlacement.odd_cutoff"
+      ],
+      "WitnessQueries": [
+        "ComputationReview.WitnessQueries.capacity",
+        "ComputationReview.WitnessQueries.certificate_query_tradeoff"
+      ],
+      "WordCode": [
+        "ComputationReview.WordCode.free_mem",
+        "ComputationReview.WordCode.twice_valid_length",
+        "ComputationReview.WordCode.valid_mem"
+      ]
+    }
+  }
+}

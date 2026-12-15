@@ -1,0 +1,1568 @@
+== tests
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-o7vkmnic\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_context.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_core.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_exact.py
+........................................................................ [ 78%]
+....................                                                     [100%]
+92 passed in 1.89s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-o7vkmnic\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_kinds_search.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_ladder.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_lean_layer.py
+........................................................................ [ 87%]
+..........                                                               [100%]
+82 passed in 44.00s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-o7vkmnic\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_levels.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_reach_records.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_stage.py
+........................................................................ [ 13%]
+........................................................................ [ 27%]
+........................................................F............... [ 41%]
+........................................................................ [ 55%]
+........................................................................ [ 69%]
+..............................................FF....FFFFFFFFFFFFFFFFFFFF [ 83%]
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF [ 96%]
+F...............                                                         [100%]
+================================== FAILURES ===================================
+_______________ test_records_are_byte_identical_and_level_free ________________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-66/test_records_are_byte_identica0')
+
+    def test_records_are_byte_identical_and_level_free(tmp_path: Path) -> None:
+        a = build(tmp_path / "a")
+        b = build(tmp_path / "b")
+>       assert a == b
+E       AssertionError: assert ['bindings/ge...rt.json', ...] == ['bindings/ge...rt.json', ...]
+E         
+E         At index 470 diff: 'bundles/01a8551f3d2e0f0d87f41ae50e1c9e8f582d0320edd5697e5665d4a4c4dd53b7.evidence.json' != 'bundles/0199b3459aa8a5cef94a34aa8c3dbbcdc4f51886a774571de07f8f53e04e2ed7.json'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_levels.py:359: AssertionError
+__________ test_a_completed_record_passes_every_check_up_to_the_cap ___________
+
+    def test_a_completed_record_passes_every_check_up_to_the_cap() -> None:
+        out = _pipeline()
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:155: AssertionError
+________ test_the_same_record_would_reach_r1_under_a_checker_of_record ________
+
+    def test_the_same_record_would_reach_r1_under_a_checker_of_record() -> None:
+        """A test only: were the draft registered and gated, the record would
+        replay at R1.  It is not registered anywhere."""
+        canonical = R.reach("canonical")
+        sha = canonical.digest((DRAFT / "checker_L002.py").read_bytes())
+        reg = {"draft_edge_endpoints": {"commit": CHECKER_COMMIT, "gated_step": "reach-tests", "id": "draft_edge_endpoints",
+                                        "level": 2, "path": CHECKER_REL, "sha256": sha}}
+        out = _pipeline(checkers=reg)
+>       assert out.codes == () and out.terminal == "EVIDENCE_ONLY" and out.grades["R"] == "R1"
+E       AssertionError: assert (('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff)
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:171: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L000-0] _______
+
+tag = 'L000', level = 0
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L001-1] _______
+
+tag = 'L001', level = 1
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L002-2] _______
+
+tag = 'L002', level = 2
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L003-3] _______
+
+tag = 'L003', level = 3
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L004-4] _______
+
+tag = 'L004', level = 4
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L005-5] _______
+
+tag = 'L005', level = 5
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L006-6] _______
+
+tag = 'L006', level = 6
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L007-7] _______
+
+tag = 'L007', level = 7
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L008-8] _______
+
+tag = 'L008', level = 8
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L009-9] _______
+
+tag = 'L009', level = 9
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L010-10] ______
+
+tag = 'L010', level = 10
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L011-11] ______
+
+tag = 'L011', level = 11
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L013-13] ______
+
+tag = 'L013', level = 13
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L014-14] ______
+
+tag = 'L014', level = 14
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L015-15] ______
+
+tag = 'L015', level = 15
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L016-16] ______
+
+tag = 'L016', level = 16
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L017-17] ______
+
+tag = 'L017', level = 17
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L018-18] ______
+
+tag = 'L018', level = 18
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L019-19] ______
+
+tag = 'L019', level = 19
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L021-21] ______
+
+tag = 'L021', level = 21
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L022-22] ______
+
+tag = 'L022', level = 22
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L023-23] ______
+
+tag = 'L023', level = 23
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T023-23] ______
+
+tag = 'T023', level = 23
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L027-27] ______
+
+tag = 'L027', level = 27
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L029-29] ______
+
+tag = 'L029', level = 29
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L030-30] ______
+
+tag = 'L030', level = 30
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L031-31] ______
+
+tag = 'L031', level = 31
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L032-32] ______
+
+tag = 'L032', level = 32
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L033-33] ______
+
+tag = 'L033', level = 33
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L035-35] ______
+
+tag = 'L035', level = 35
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L036-36] ______
+
+tag = 'L036', level = 36
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L037-37] ______
+
+tag = 'L037', level = 37
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L038-38] ______
+
+tag = 'L038', level = 38
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L039-39] ______
+
+tag = 'L039', level = 39
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L040-40] ______
+
+tag = 'L040', level = 40
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L041-41] ______
+
+tag = 'L041', level = 41
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L042-42] ______
+
+tag = 'L042', level = 42
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L043-43] ______
+
+tag = 'L043', level = 43
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L044-44] ______
+
+tag = 'L044', level = 44
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L045-45] ______
+
+tag = 'L045', level = 45
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L046-46] ______
+
+tag = 'L046', level = 46
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L047-47] ______
+
+tag = 'L047', level = 47
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L048-48] ______
+
+tag = 'L048', level = 48
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L049-49] ______
+
+tag = 'L049', level = 49
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L050-50] ______
+
+tag = 'L050', level = 50
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L051-51] ______
+
+tag = 'L051', level = 51
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L052-52] ______
+
+tag = 'L052', level = 52
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L054-54] ______
+
+tag = 'L054', level = 54
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L055-55] ______
+
+tag = 'L055', level = 55
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L056-56] ______
+
+tag = 'L056', level = 56
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L057-57] ______
+
+tag = 'L057', level = 57
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L058-58] ______
+
+tag = 'L058', level = 58
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T058-58] ______
+
+tag = 'T058', level = 58
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L059-59] ______
+
+tag = 'L059', level = 59
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T059-59] ______
+
+tag = 'T059', level = 59
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L060-60] ______
+
+tag = 'L060', level = 60
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T060-60] ______
+
+tag = 'T060', level = 60
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L061-61] ______
+
+tag = 'L061', level = 61
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T061-61] ______
+
+tag = 'T061', level = 61
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L062-62] ______
+
+tag = 'L062', level = 62
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T062-62] ______
+
+tag = 'T062', level = 62
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L063-63] ______
+
+tag = 'L063', level = 63
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L064-64] ______
+
+tag = 'L064', level = 64
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L065-65] ______
+
+tag = 'L065', level = 65
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T065-65] ______
+
+tag = 'T065', level = 65
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L066-66] ______
+
+tag = 'L066', level = 66
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T066-66] ______
+
+tag = 'T066', level = 66
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L067-67] ______
+
+tag = 'L067', level = 67
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L068-68] ______
+
+tag = 'L068', level = 68
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L069-69] ______
+
+tag = 'L069', level = 69
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L070-70] ______
+
+tag = 'L070', level = 70
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L071-71] ______
+
+tag = 'L071', level = 71
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L072-72] ______
+
+tag = 'L072', level = 72
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[T072-72] ______
+
+tag = 'T072', level = 72
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L073-73] ______
+
+tag = 'L073', level = 73
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L074-74] ______
+
+tag = 'L074', level = 74
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L075-75] ______
+
+tag = 'L075', level = 75
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L076-76] ______
+
+tag = 'L076', level = 76
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L077-77] ______
+
+tag = 'L077', level = 77
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L078-78] ______
+
+tag = 'L078', level = 78
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L079-79] ______
+
+tag = 'L079', level = 79
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L080-80] ______
+
+tag = 'L080', level = 80
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L081-81] ______
+
+tag = 'L081', level = 81
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L083-83] ______
+
+tag = 'L083', level = 83
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L085-85] ______
+
+tag = 'L085', level = 85
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L087-87] ______
+
+tag = 'L087', level = 87
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L088-88] ______
+
+tag = 'L088', level = 88
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L089-89] ______
+
+tag = 'L089', level = 89
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L092-92] ______
+
+tag = 'L092', level = 92
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L094-94] ______
+
+tag = 'L094', level = 94
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L098-98] ______
+
+tag = 'L098', level = 98
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+______ test_every_bound_level_replays_at_r1_on_the_working_tree[L099-99] ______
+
+tag = 'L099', level = 99
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+_____ test_every_bound_level_replays_at_r1_on_the_working_tree[L100-100] ______
+
+tag = 'L100', level = 100
+
+    @pytest.mark.parametrize(("tag", "level"), RECORDS)
+    def test_every_bound_level_replays_at_r1_on_the_working_tree(tag: str, level: int) -> None:
+        out = _working_tree_receipt(level, tag)
+>       assert out.codes == (), out.receipt["computed"]["refusals"]
+E       AssertionError: [{'check': 'K13', 'code': 'RR-CHAIN', 'detail': "source 'omega_engine_symbol_game/infrastructure/tower_research/level_engine/outward/reach.py' is a reach receipt"}]
+E       assert ('RR-CHAIN',) == ()
+E         
+E         Left contains one more item: 'RR-CHAIN'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_reach_records.py:255: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_symbol_game/tests/level_engine/test_levels.py::test_records_are_byte_identical_and_level_free
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_a_completed_record_passes_every_check_up_to_the_cap
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_the_same_record_would_reach_r1_under_a_checker_of_record
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L000-0]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L001-1]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L002-2]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L003-3]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L004-4]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L005-5]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L006-6]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L007-7]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L008-8]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L009-9]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L010-10]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L011-11]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L013-13]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L014-14]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L015-15]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L016-16]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L017-17]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L018-18]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L019-19]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L021-21]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L022-22]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L023-23]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T023-23]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L027-27]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L029-29]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L030-30]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L031-31]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L032-32]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L033-33]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L035-35]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L036-36]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L037-37]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L038-38]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L039-39]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L040-40]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L041-41]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L042-42]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L043-43]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L044-44]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L045-45]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L046-46]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L047-47]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L048-48]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L049-49]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L050-50]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L051-51]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L052-52]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L054-54]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L055-55]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L056-56]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L057-57]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L058-58]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T058-58]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L059-59]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T059-59]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L060-60]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T060-60]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L061-61]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T061-61]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L062-62]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T062-62]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L063-63]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L064-64]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L065-65]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T065-65]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L066-66]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T066-66]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L067-67]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L068-68]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L069-69]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L070-70]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L071-71]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L072-72]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[T072-72]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L073-73]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L074-74]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L075-75]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L076-76]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L077-77]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L078-78]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L079-79]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L080-80]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L081-81]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L083-83]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L085-85]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L087-87]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L088-88]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L089-89]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L092-92]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L094-94]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L098-98]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L099-99]
+FAILED omega_engine_symbol_game/tests/level_engine/test_reach_records.py::test_every_bound_level_replays_at_r1_on_the_working_tree[L100-100]
+96 failed, 424 passed in 150.67s (0:02:30)
+  exit 1
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-o7vkmnic\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_tree_replays.py
+.................                                                        [100%]
+17 passed in 0.75s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -m coverage json --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-o7vkmnic\.coverage -q -o C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-o7vkmnic\coverage.json
+  exit 0
+  collected 711 tests (minimum 90); line 99.13% (minimum 95.0); branch 97.91% (minimum 95.0)
+
+== summary
+  FAIL  tests

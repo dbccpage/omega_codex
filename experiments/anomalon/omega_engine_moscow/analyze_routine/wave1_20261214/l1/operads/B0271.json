@@ -1,0 +1,713 @@
+{
+  "batch_id": "B0271",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0271-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A planning request allows at most 128 inputs and 64 operation ids. Nodes default to 32, depth to 8, expanded states to 10000, and candidates to 3.",
+      "scope": "workflow planning request",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_planning_request_v1.py",
+          "sha256": "607f2d48d68a47351bfeb8fad03168df14abd624f7bd66ee42f4436fb4e7af19",
+          "lines": [
+            16,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Planning JSON is a strict bounded boundary. A body outside 1 to 131072 bytes refuses PLAN_REQUEST_SIZE_INVALID.",
+      "scope": "planning request parse",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_planning_v1.py",
+          "sha256": "ccd9ccb984c0f86f93d1d26fc571e4e24e3fe577fb893201d4e6c1f563b074f8",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_planning_v1_support.py",
+          "sha256": "ec619781208117eb2db472d01f0c59813d08cb7a759cd558a4bef3f9b2450cfd",
+          "lines": [
+            14,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The controllers package loads facades, wire DTOs, and the router on demand. An unknown name raises AttributeError.",
+      "scope": "controllers package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/__init__.py",
+          "sha256": "3199e7137794600302e515ccc63bbcddb071aba5822c9cc1c23d3ed868327925",
+          "lines": [
+            1,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Compile catalog defaults the estate to canonical. Projection defaults the target format to operad_v1. Verify carries correlation and causation ids.",
+      "scope": "catalog request wires",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/compile_catalog_request.py",
+          "sha256": "e62c124c6519f29b3981da52a8274b5a42d72f65f742b59c5e01c3186bf784cc",
+          "lines": [
+            11,
+            16
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/compile_projection_request.py",
+          "sha256": "e6e4a9446b0ebabc7c745be5333ffc6914a497c8f45477dbf51d326f2293fd56",
+          "lines": [
+            11,
+            14
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/verify_catalog_request.py",
+          "sha256": "c55dbc3752872e4ffcbd794c1e7dfff1bb63cc8bde01c81b3ac56d067186e7c3",
+          "lines": [
+            11,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A licensed term expression is checked against the admitted text-byte limit and refuses REFUSAL_TEXT_TOO_LARGE when that limit is exceeded.",
+      "scope": "licensed term request",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/compile_licensed_term_request.py",
+          "sha256": "e6ea9ba8ee0357d7dfd8d239cf1c631cc5504ac326d9a4698a2067ba0f85d3aa",
+          "lines": [
+            11,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Audit render returns 2 on refusal, 1 when any finding is an error, and 0 otherwise. Quality inventory returns 0 only for STRUCTURAL_PASS.",
+      "scope": "python development office controller",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/python_development_office_controller.py",
+          "sha256": "f134874ef757a186e6a9dfa9129ae3516e09620630489f826c77abfe7ad6612b",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/python_development_office_controller_python_development_office_controller.py",
+          "sha256": "6cd227c6ea77e6525beef801c4a23b43b1eb1805855da7e587f23851f1c048d9",
+          "lines": [
+            61,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The office controller support module re-exports ArchitectureConfig, QualityPolicyLoadError, and ScanResult.",
+      "scope": "office controller support",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/python_development_office_controller_support.py",
+          "sha256": "7122ef1f23ce132a855f57e40c44097f356dfca6313f921247e53ee9644da687",
+          "lines": [
+            8,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "OeopApiV3 returns REQUEST_INVALID at status 400 for a bad idempotency key, negative version, empty catalog id, or malformed workflow arrays.",
+      "scope": "OEOP API facade",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/python_facade.py",
+          "sha256": "5f11348f6c08648f6bf7d40af112d320e82786abeebcc95b14cfdb1648ebd1f8",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/python_facade.py",
+          "sha256": "5f11348f6c08648f6bf7d40af112d320e82786abeebcc95b14cfdb1648ebd1f8",
+          "lines": [
+            54,
+            173
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A quality inventory request freezes the target, project root, optional policy path, receipt directory, and output stream.",
+      "scope": "quality inventory request",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/quality_inventory_request.py",
+          "sha256": "9d4337db457b3ba3537132c0b67be9a08ca51af27ca7a9c26d9a471169e2bace",
+          "lines": [
+            8,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "OEOP ingress is local-only and byte-bounded. Local admission grants no licensed authority. A validation failure is REFUSED with authority effect None.",
+      "scope": "OEOP HTTP ingress",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/router.py",
+          "sha256": "24b3b1935a115cc36b218217589ffee5a5b7593b50d5215e99a1600b85030eb1",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/router.py",
+          "sha256": "24b3b1935a115cc36b218217589ffee5a5b7593b50d5215e99a1600b85030eb1",
+          "lines": [
+            56,
+            61
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/router.py",
+          "sha256": "24b3b1935a115cc36b218217589ffee5a5b7593b50d5215e99a1600b85030eb1",
+          "lines": [
+            125,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An unknown error code becomes OEWAS_REQUEST_FAILED. An error status must be an int from 400 through 599; a bool is not an HTTP status.",
+      "scope": "OEOP HTTP error vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/router.py",
+          "sha256": "24b3b1935a115cc36b218217589ffee5a5b7593b50d5215e99a1600b85030eb1",
+          "lines": [
+            34,
+            53
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/router.py",
+          "sha256": "24b3b1935a115cc36b218217589ffee5a5b7593b50d5215e99a1600b85030eb1",
+          "lines": [
+            142,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Wire DTOs re-export catalog, projection, term, and workflow requests. An edge names four string ends. A node carries id lists and colour maps.",
+      "scope": "controller wire DTOs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/wire_dtos.py",
+          "sha256": "f3b77b0405509626daa38a0edf87234ffc4a5a3d0081508fec2f0530cf9a735d",
+          "lines": [
+            3,
+            16
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/workflow_edge_wire.py",
+          "sha256": "b6749c4357f95a23f8742083ab527315b78e40e0e995a6f981f91022ab5e164b",
+          "lines": [
+            11,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/workflow_node_wire.py",
+          "sha256": "493c34c47c9582873df9fdaf14a7d8187fda3c209e42910b20284bf783471bf9",
+          "lines": [
+            11,
+            17
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/validate_workflows_request.py",
+          "sha256": "984c2bb00734127fe1334503387daaeca2392e95220db0e64a06a43d9231789f",
+          "lines": [
+            13,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-13",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A concurrent catalog update returns CONCURRENCY_CONFLICT. A storage-digest mismatch marks source content incomplete. Legacy HMAC is accepted only when allow_legacy is true.",
+      "scope": "architecture review repairs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/architecture_review_repairs.md",
+          "sha256": "bc02d5c37d0a87520805fc2ecffeb072e13eb4f2aa0b827fc743c69ce803bcd8",
+          "lines": [
+            1,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-14",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Operations owns the shared Result algebra. Woland and the immune system retain execution and screening. Canonical Err.unwrap raises ValueError and does not raise its payload.",
+      "scope": "OEOP migration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/architecture_upgrade_migration.md",
+          "sha256": "b96daf4e150dd13fd40717c3334f3d4d0ce55a035a4ec4413c4da4ac5009cd7b",
+          "lines": [
+            3,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/architecture_upgrade_migration.md",
+          "sha256": "b96daf4e150dd13fd40717c3334f3d4d0ce55a035a4ec4413c4da4ac5009cd7b",
+          "lines": [
+            30,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-15",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "No broad except Exception turns a programmer defect into success. This migration does not establish compatibility for external Python consumers.",
+      "scope": "migration boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/architecture_upgrade_migration.md",
+          "sha256": "b96daf4e150dd13fd40717c3334f3d4d0ce55a035a4ec4413c4da4ac5009cd7b",
+          "lines": [
+            62,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-16",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The upgrade validation claims no Cargo build, live provider call, full-suite run, Linux execution, or hosted CI success. Crash recovery here is Windows NTFS only.",
+      "scope": "upgrade validation limits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/architecture_upgrade_validation.md",
+          "sha256": "6d906552c88335f59d75c0e34133f3ca816fd9254d65768818361e19f5daeaa4",
+          "lines": [
+            10,
+            14
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/architecture_upgrade_validation.md",
+          "sha256": "6d906552c88335f59d75c0e34133f3ca816fd9254d65768818361e19f5daeaa4",
+          "lines": [
+            222,
+            224
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-17",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The source-contract example installs no trusted key, production admission, or learned detector, and makes no provider call. AuthorityEffect is None.",
+      "scope": "source contract experiment",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/source_contract_experiment_v1.md",
+          "sha256": "4492cfceb430504902badb94a7757626902365fc06d7bb4877f65371f3f74778",
+          "lines": [
+            17,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-18",
+      "kind": "law",
+      "modality": "design",
+      "statement": "That finite experiment does not establish extraction of PICARD, homotopy invariance, or a paper's meaning. Admission and OEEIS activation stay separate.",
+      "scope": "source contract scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/source_contract_experiment_v1.md",
+          "sha256": "4492cfceb430504902badb94a7757626902365fc06d7bb4877f65371f3f74778",
+          "lines": [
+            31,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-19",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Trace AuthorityEffect remains None. Recorded contraction evidence grants no execution, admission, or publication. Declaring a skill does not make it executable.",
+      "scope": "trace authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/trace_persistence_contract.md",
+          "sha256": "777778d69025231836e1a74f255c3fbaa64464534fe2432903bbc2f03d3b7c96",
+          "lines": [
+            3,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/trace_persistence_contract.md",
+          "sha256": "777778d69025231836e1a74f255c3fbaa64464534fe2432903bbc2f03d3b7c96",
+          "lines": [
+            31,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-20",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Only the original fresh RESERVE returns a one-use ExecutionGrant. Copies share that grant. Serialization raises TypeError. Divergent reuse is OPERATION_ID_CONFLICT.",
+      "scope": "execution grant",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/trace_persistence_contract.md",
+          "sha256": "777778d69025231836e1a74f255c3fbaa64464534fe2432903bbc2f03d3b7c96",
+          "lines": [
+            42,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-21",
+      "kind": "law",
+      "modality": "design",
+      "statement": "COMMITTED and REFUSED retries do not evaluate. RESERVED retry returns OUTCOME_UNKNOWN. TRACE_COMMIT_PENDING is not permission to roll back or reevaluate.",
+      "scope": "trace retry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/trace_persistence_contract.md",
+          "sha256": "777778d69025231836e1a74f255c3fbaa64464534fe2432903bbc2f03d3b7c96",
+          "lines": [
+            49,
+            55
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/trace_persistence_contract.md",
+          "sha256": "777778d69025231836e1a74f255c3fbaa64464534fe2432903bbc2f03d3b7c96",
+          "lines": [
+            69,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-22",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Closing an unknown reservation does not assert that side effects are absent and does not authorize a rerun. Dry run changes no trace state.",
+      "scope": "unknown closure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/trace_persistence_contract.md",
+          "sha256": "777778d69025231836e1a74f255c3fbaa64464534fe2432903bbc2f03d3b7c96",
+          "lines": [
+            61,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0271-23",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Trace limits are 1 MiB per report, 2 MiB per control, and 10 MiB per journal. The crash contract does not guarantee power-loss durability or network filesystems.",
+      "scope": "trace limits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/documentation/trace_persistence_contract.md",
+          "sha256": "777778d69025231836e1a74f255c3fbaa64464534fe2432903bbc2f03d3b7c96",
+          "lines": [
+            77,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/controllers/wire_dtos_support.py",
+      "lines": [
+        1,
+        8
+      ],
+      "kind": "boilerplate",
+      "note": "Import-only module with no wire definition."
+    }
+  ]
+}

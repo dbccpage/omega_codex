@@ -1,0 +1,7 @@
+{
+  "category": "H^1 semantic detachment",
+  "constraint": "RULE (auto-synthesized from 3\u00d7 failures): Avoid pattern 'H^1 semantic detachment'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+  "source": "motif_mining_auto_synthesis",
+  "frequency": 3,
+  "created": "2026-03-07T05:44:06.445307+00:00"
+}

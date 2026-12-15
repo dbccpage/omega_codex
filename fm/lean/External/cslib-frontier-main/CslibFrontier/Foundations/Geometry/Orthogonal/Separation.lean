@@ -1,0 +1,386 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.Geometry.Orthogonal
+import CslibFrontier.Foundations.Data.List.ConsecutivePairs
+
+/-!
+# Finite certificates for contacts of polygonal routes
+
+Two axis-aligned closed segments have rectangular bounding boxes whose intersection is empty,
+a singleton, or an overlapping segment. The Boolean checker accepts the first two cases when
+the singleton is an allowed contact point. Its soundness refers to the entire real segments.
+In fact, the sufficient bounding-box criterion is sound even for diagonal segments.
+
+The route checker includes a degenerate segment for a singleton route, so its soundness also
+covers empty and singleton routes. In particular, checking against a singleton route certifies
+that an incidence route avoids a nonincident vertex.
+
+## Main definitions
+
+* `Cslib.Orthogonal.consecutiveContact`: permitted shared bend between two segments.
+* `Cslib.Orthogonal.segmentContactCheck`: check permitted contacts between two closed segments.
+* `Cslib.Orthogonal.routeBoxDisjoint`: check whether two route bounding boxes are disjoint.
+* `Cslib.Orthogonal.routeContactCheck`: check permitted contacts between continuous route supports.
+
+## Main results
+
+* `Cslib.Orthogonal.segmentContactCheck_sound`: every real intersection is an allowed grid point.
+* `Cslib.Orthogonal.isSimple_of_segmentContactCheck`: consecutive-bend checks prove simplicity.
+* `Cslib.Orthogonal.disjoint_support_of_routeBoxDisjoint`: disjoint route boxes have disjoint
+  continuous supports.
+* `Cslib.Orthogonal.routeContactCheck_comm`: the check is invariant under exchanging the routes.
+* `Cslib.Orthogonal.routeContactCheck_of_ordered`: an ordered scan suffices for symmetric contacts.
+* `Cslib.Orthogonal.routeContactCheck_sound`: the corresponding certificate for route supports.
+* `Cslib.Orthogonal.disjoint_support_of_routeContactCheck`: an empty contact list proves
+  disjointness.
+* `Cslib.Orthogonal.not_mem_support_of_routeContactCheck`: a singleton check excludes a vertex.
+* `Cslib.Orthogonal.routeContactCheck_ite_sound`: a conditional single-contact check identifies
+  the only possible contact.
+
+## References
+
+This finite bounding-box certificate is an elementary geometric construction.
+-/
+
+@[expose] public section
+
+namespace Cslib.Orthogonal
+
+/-- A pair of different segments may meet only at a consecutive shared bend. -/
+def consecutiveContact (a b : Point × Point) : List Point :=
+  if a.2 = b.1 then [a.2] else if b.2 = a.1 then [a.1] else []
+
+/-- A finite sufficient test that two segments meet only at listed grid points. It accepts
+disjoint bounding boxes or a singleton intersection belonging to `allowed`. -/
+def segmentContactCheck (allowed : List Point) (a b c d : Point) : Bool :=
+  let lx := max (min a.1 b.1) (min c.1 d.1)
+  let ux := min (max a.1 b.1) (max c.1 d.1)
+  let ly := max (min a.2 b.2) (min c.2 d.2)
+  let uy := min (max a.2 b.2) (max c.2 d.2)
+  decide (ux < lx ∨ uy < ly ∨ lx = ux ∧ ly = uy ∧ (lx, ly) ∈ allowed)
+
+/-- Strictly increasing changes of the coordinate scales preserve the segment contact check. -/
+theorem segmentContactCheck_prodMap {f g : ℤ → ℤ} (hf : StrictMono f) (hg : StrictMono g)
+    (allowed : List Point) (a b c d : Point) :
+    segmentContactCheck (allowed.map (Prod.map f g))
+        (Prod.map f g a) (Prod.map f g b) (Prod.map f g c) (Prod.map f g d) =
+      segmentContactCheck allowed a b c d := by
+  have hinj : Function.Injective (Prod.map f g) := hf.injective.prodMap hg.injective
+  simp only [segmentContactCheck, Prod.map_fst, Prod.map_snd, ← hf.monotone.map_min,
+    ← hf.monotone.map_max, ← hg.monotone.map_min, ← hg.monotone.map_max, hf.lt_iff_lt,
+    hg.lt_iff_lt, hf.injective.eq_iff, hg.injective.eq_iff, ← Prod.map_apply,
+    List.mem_map, hinj.eq_iff, exists_eq_right]
+
+private theorem mem_segment_int_bounds {a b : Point} {p : ℝ × ℝ} (hp : p ∈ segment a b) :
+    ((min a.1 b.1 : ℤ) : ℝ) ≤ p.1 ∧ p.1 ≤ ((max a.1 b.1 : ℤ) : ℝ) ∧
+    ((min a.2 b.2 : ℤ) : ℝ) ≤ p.2 ∧ p.2 ≤ ((max a.2 b.2 : ℤ) : ℝ) := by
+  have h := mem_segment_bounds hp
+  change (min (a.1 : ℝ) (b.1 : ℝ) ≤ p.1 ∧ p.1 ≤ max (a.1 : ℝ) (b.1 : ℝ)) ∧
+    (min (a.2 : ℝ) (b.2 : ℝ) ≤ p.2 ∧ p.2 ≤ max (a.2 : ℝ) (b.2 : ℝ)) at h
+  simpa only [Int.cast_min, Int.cast_max] using
+    And.intro h.1.1 (And.intro h.1.2 (And.intro h.2.1 h.2.2))
+
+private theorem coord_mem_box {a b c d : ℤ} {x : ℝ}
+    (ha : ((min a b : ℤ) : ℝ) ≤ x ∧ x ≤ ((max a b : ℤ) : ℝ))
+    (hc : ((min c d : ℤ) : ℝ) ≤ x ∧ x ≤ ((max c d : ℤ) : ℝ)) :
+    ((max (min a b) (min c d) : ℤ) : ℝ) ≤ x ∧
+      x ≤ ((min (max a b) (max c d) : ℤ) : ℝ) := by
+  simp only [Int.cast_max, Int.cast_min, max_le_iff, le_min_iff] at ha hc ⊢
+  exact ⟨⟨ha.1, hc.1⟩, ha.2, hc.2⟩
+
+private theorem not_int_bounds_of_lt {x : ℝ} {a b : ℤ} (h : a < b)
+    (ha : x ≤ (a : ℝ)) (hb : (b : ℝ) ≤ x) : False :=
+  not_lt_of_ge (hb.trans ha) (Int.cast_lt.mpr h)
+
+/-- The finite checker controls every real point of `segment a b` lying inside the integer bounding
+box of `c` and `d`. -/
+theorem segmentContactCheck_sound_of_bounds {allowed : List Point} {a b c d : Point}
+    (h : segmentContactCheck allowed a b c d = true) {p : ℝ × ℝ}
+    (hab : p ∈ segment a b)
+    (hx : ((min c.1 d.1 : ℤ) : ℝ) ≤ p.1 ∧ p.1 ≤ ((max c.1 d.1 : ℤ) : ℝ))
+    (hy : ((min c.2 d.2 : ℤ) : ℝ) ≤ p.2 ∧ p.2 ≤ ((max c.2 d.2 : ℤ) : ℝ)) :
+    ∃ q ∈ allowed, p = realPoint q := by
+  have ha := mem_segment_int_bounds hab
+  let lx := max (min a.1 b.1) (min c.1 d.1)
+  let ux := min (max a.1 b.1) (max c.1 d.1)
+  let ly := max (min a.2 b.2) (min c.2 d.2)
+  let uy := min (max a.2 b.2) (max c.2 d.2)
+  have hx' : (lx : ℝ) ≤ p.1 ∧ p.1 ≤ (ux : ℝ) := coord_mem_box ⟨ha.1, ha.2.1⟩ hx
+  have hy' : (ly : ℝ) ≤ p.2 ∧ p.2 ≤ (uy : ℝ) := coord_mem_box ha.2.2 hy
+  rcases of_decide_eq_true h with h | h | ⟨hxy, hyy, hmem⟩
+  · exact False.elim (not_int_bounds_of_lt h hx'.2 hx'.1)
+  · exact False.elim (not_int_bounds_of_lt h hy'.2 hy'.1)
+  · exact ⟨(lx, ly), hmem, Prod.ext
+      (le_antisymm (hx'.2.trans_eq (congrArg Int.cast hxy.symm)) hx'.1)
+      (le_antisymm (hy'.2.trans_eq (congrArg Int.cast hyy.symm)) hy'.1)⟩
+
+/-- The finite checker controls every real intersection, not only lattice intersections. -/
+theorem segmentContactCheck_sound {allowed : List Point} {a b c d : Point}
+    (h : segmentContactCheck allowed a b c d = true) {p : ℝ × ℝ}
+    (hab : p ∈ segment a b) (hcd : p ∈ segment c d) :
+    ∃ q ∈ allowed, p = realPoint q :=
+  have hc := mem_segment_int_bounds hcd
+  segmentContactCheck_sound_of_bounds h hab ⟨hc.1, hc.2.1⟩ hc.2.2
+
+/-- A route without repeated listed points is simple when every pair of distinct segments passes
+the contact check whose only allowed contact is their consecutive shared bend. -/
+theorem isSimple_of_segmentContactCheck {r : Route} (hnodup : r.Nodup)
+    (h : ∀ a ∈ r.consecutivePairs, ∀ b ∈ r.consecutivePairs, a ≠ b →
+      segmentContactCheck (consecutiveContact a b) a.1 a.2 b.1 b.2 = true) :
+    IsSimple r := by
+  refine ⟨hnodup, fun a ha b hb hne p hp hq => ?_⟩
+  obtain ⟨q, hq, hpq⟩ := segmentContactCheck_sound (h a ha b hb hne) hp hq
+  unfold consecutiveContact at hq
+  split_ifs at hq with hab hba
+  · rw [List.mem_singleton.mp hq] at hpq
+    exact ⟨Or.inr hpq, Or.inl (hpq.trans (congrArg realPoint hab))⟩
+  · rw [List.mem_singleton.mp hq] at hpq
+    exact ⟨Or.inl hpq, Or.inr (hpq.trans (congrArg realPoint hba.symm))⟩
+  · exact False.elim (List.not_mem_nil hq)
+
+/-- Two distinct axis-aligned points form a simple orthogonal route. -/
+theorem pair_valid {a b : Point} (h : AxisAligned a b) :
+    IsOrthogonal [a, b] ∧ IsSimple [a, b] :=
+  ⟨by simpa [IsOrthogonal, List.consecutivePairs] using h,
+    isSimple_of_segmentContactCheck (by simp [h.2]) (by simp [List.consecutivePairs])⟩
+
+/-- The three sides of a nondegenerate rectangle form a simple orthogonal route. -/
+theorem threeSides_valid {a b y z : ℤ} (hab : a < b) (hyz : y ≠ z) :
+    let r : Route := [(a, y), (a, z), (b, z), (b, y)]
+    IsOrthogonal r ∧ IsSimple r := by
+  have hne := ne_of_lt hab
+  dsimp only
+  refine ⟨?_, isSimple_of_segmentContactCheck ?_ ?_⟩
+  · simp [IsOrthogonal, List.consecutivePairs, AxisAligned, hne, hyz, Ne.symm hyz]
+  · simp [hne, hyz, Ne.symm hyz]
+  · simp only [List.consecutivePairs, List.tail_cons, List.zip_cons_cons,
+      List.zip_nil_right, List.mem_cons, List.not_mem_nil, or_false]
+    rintro _ (rfl | rfl | rfl) _ (rfl | rfl | rfl) h <;> try exact (h rfl).elim
+    all_goals
+      rcases lt_or_gt_of_ne hyz with hord | hord <;>
+      simp [segmentContactCheck, consecutiveContact, hne, hyz, Ne.symm hne, Ne.symm hyz,
+        hab, hord, le_of_lt]
+
+/-- Consecutive segments of a route, with one degenerate segment for a singleton. -/
+def segmentPieces (r : Route) : List (Point × Point) :=
+  match r with
+  | [a] => [(a, a)]
+  | _ => r.consecutivePairs
+
+/-- Continuous route support is exactly the union of its finite segment pieces. -/
+theorem mem_support_iff_segmentPieces {r : Route} {p : ℝ × ℝ} :
+    p ∈ support r ↔ ∃ e ∈ segmentPieces r, p ∈ segment e.1 e.2 := by
+  match r with
+  | [] => simp [support, segmentPieces, List.consecutivePairs]
+  | [a] => simp [support, segmentPieces, List.consecutivePairs, segment, eq_comm]
+  | a :: b :: rest =>
+    exact ⟨mem_support_segment (by simp), fun h => Or.inr h⟩
+
+private theorem mem_of_mem_segmentPieces {r : Route} {e : Point × Point}
+    (he : e ∈ segmentPieces r) : e.1 ∈ r ∧ e.2 ∈ r := by
+  match r with
+  | [] => simp [segmentPieces, List.consecutivePairs] at he
+  | [a] =>
+    obtain rfl : e = (a, a) := List.mem_singleton.mp he
+    simp
+  | a :: b :: rest =>
+    have h := List.of_mem_zip (show e ∈ (a :: b :: rest).consecutivePairs from he)
+    exact ⟨h.1, List.mem_of_mem_tail h.2⟩
+
+/-- Minimum of a coordinate projection along a nonempty route `p :: r`. -/
+def coordMin (f : Point → ℤ) (p : Point) : Route → ℤ
+  | [] => f p
+  | q :: r => min (f p) (coordMin f q r)
+
+/-- Maximum of a coordinate projection along a nonempty route `p :: r`. -/
+def coordMax (f : Point → ℤ) (p : Point) : Route → ℤ
+  | [] => f p
+  | q :: r => max (f p) (coordMax f q r)
+
+private theorem coordMin_le (f : Point → ℤ) :
+    ∀ {p : Point} {r : Route} {a : Point}, a ∈ p :: r → coordMin f p r ≤ f a
+  | _, [], _, ha => by simp [coordMin, List.mem_singleton.mp ha]
+  | _, _ :: _, _, ha => by
+    rcases List.mem_cons.mp ha with rfl | ha
+    · exact min_le_left _ _
+    · exact (min_le_right _ _).trans (coordMin_le f ha)
+
+private theorem le_coordMax (f : Point → ℤ) :
+    ∀ {p : Point} {r : Route} {a : Point}, a ∈ p :: r → f a ≤ coordMax f p r
+  | _, [], _, ha => by simp [coordMax, List.mem_singleton.mp ha]
+  | _, _ :: _, _, ha => by
+    rcases List.mem_cons.mp ha with rfl | ha
+    · exact le_max_left _ _
+    · exact (le_coordMax f ha).trans (le_max_right _ _)
+
+private theorem mem_support_int_bounds {q : Point} {r : Route} {p : ℝ × ℝ}
+    (hp : p ∈ support (q :: r)) :
+    ((coordMin Prod.fst q r : ℤ) : ℝ) ≤ p.1 ∧ p.1 ≤ ((coordMax Prod.fst q r : ℤ) : ℝ) ∧
+    ((coordMin Prod.snd q r : ℤ) : ℝ) ≤ p.2 ∧ p.2 ≤ ((coordMax Prod.snd q r : ℤ) : ℝ) := by
+  obtain ⟨e, he, hpe⟩ := mem_support_iff_segmentPieces.mp hp
+  obtain ⟨he1, he2⟩ := mem_of_mem_segmentPieces he
+  have hb := mem_segment_int_bounds hpe
+  exact ⟨
+    (Int.cast_le.mpr (le_min (coordMin_le Prod.fst he1) (coordMin_le Prod.fst he2))).trans hb.1,
+    hb.2.1.trans (Int.cast_le.mpr (max_le (le_coordMax Prod.fst he1) (le_coordMax Prod.fst he2))),
+    (Int.cast_le.mpr (le_min (coordMin_le Prod.snd he1) (coordMin_le Prod.snd he2))).trans hb.2.2.1,
+    hb.2.2.2.trans (Int.cast_le.mpr (max_le (le_coordMax Prod.snd he1) (le_coordMax Prod.snd he2)))⟩
+
+/-- Check whether the integer coordinate bounding boxes of two routes are disjoint.
+Empty routes have empty support, so their bounding boxes are treated as disjoint. -/
+def routeBoxDisjoint : Route → Route → Bool
+  | [], _ => true
+  | _, [] => true
+  | a :: r, b :: s =>
+    decide (coordMax Prod.fst a r < coordMin Prod.fst b s ∨
+      coordMax Prod.fst b s < coordMin Prod.fst a r ∨
+      coordMax Prod.snd a r < coordMin Prod.snd b s ∨
+      coordMax Prod.snd b s < coordMin Prod.snd a r)
+
+/-- Disjoint integer route bounding boxes certify disjoint continuous supports. -/
+theorem disjoint_support_of_routeBoxDisjoint {r s : Route}
+    (h : routeBoxDisjoint r s = true) : Disjoint (support r) (support s) := by
+  rw [Set.disjoint_left]
+  intro p hr hs
+  cases r with
+  | nil => exact List.not_mem_nil (mem_support_iff_segmentPieces.mp hr).choose_spec.1
+  | cons a r =>
+    cases s with
+    | nil => exact List.not_mem_nil (mem_support_iff_segmentPieces.mp hs).choose_spec.1
+    | cons b s =>
+      have hrb := mem_support_int_bounds hr
+      have hsb := mem_support_int_bounds hs
+      simp only [routeBoxDisjoint, decide_eq_true_eq] at h
+      rcases h with h | h | h | h
+      · exact not_int_bounds_of_lt h hrb.2.1 hsb.1
+      · exact not_int_bounds_of_lt h hsb.2.1 hrb.1
+      · exact not_int_bounds_of_lt h hrb.2.2.2 hsb.2.2.1
+      · exact not_int_bounds_of_lt h hsb.2.2.2 hrb.2.2.1
+
+/-- Check whether two routes have disjoint bounding boxes or all finite segment-piece pairs
+have only permitted contacts. -/
+def routeContactCheck (allowed : List Point) (r s : Route) : Bool :=
+  routeBoxDisjoint r s ||
+    ((segmentPieces r).all fun e => (segmentPieces s).all fun f =>
+      segmentContactCheck allowed e.1 e.2 f.1 f.2)
+
+private theorem segmentPieces_map (f : Point → Point) (r : Route) :
+    segmentPieces (r.map f) = (segmentPieces r).map (Prod.map f f) := by
+  cases r with
+  | nil => rfl
+  | cons a r =>
+    cases r with
+    | nil => rfl
+    | cons b r =>
+      change (List.map f (a :: b :: r)).consecutivePairs = _
+      exact List.consecutivePairs_map f (a :: b :: r)
+
+private theorem coordMin_map (f : Point → Point) (g : ℤ → ℤ) (hg : Monotone g) (proj : Point → ℤ)
+    (h : ∀ p, proj (f p) = g (proj p)) (a : Point) (r : Route) :
+    coordMin proj (f a) (r.map f) = g (coordMin proj a r) := by
+  induction r generalizing a with
+  | nil => exact h a
+  | cons b r ih => simp only [List.map_cons, coordMin, h, ih, hg.map_min]
+
+private theorem coordMax_map (f : Point → Point) (g : ℤ → ℤ) (hg : Monotone g) (proj : Point → ℤ)
+    (h : ∀ p, proj (f p) = g (proj p)) (a : Point) (r : Route) :
+    coordMax proj (f a) (r.map f) = g (coordMax proj a r) := by
+  induction r generalizing a with
+  | nil => exact h a
+  | cons b r ih => simp only [List.map_cons, coordMax, h, ih, hg.map_max]
+
+private theorem routeBoxDisjoint_prodMap {f g : ℤ → ℤ} (hf : StrictMono f) (hg : StrictMono g)
+    (r s : Route) :
+    routeBoxDisjoint (r.map (Prod.map f g)) (s.map (Prod.map f g)) = routeBoxDisjoint r s := by
+  cases r <;> cases s <;> try rfl
+  simp only [List.map_cons, routeBoxDisjoint,
+    coordMin_map (Prod.map f g) f hf.monotone Prod.fst (fun _ => rfl),
+    coordMin_map (Prod.map f g) g hg.monotone Prod.snd (fun _ => rfl),
+    coordMax_map (Prod.map f g) f hf.monotone Prod.fst (fun _ => rfl),
+    coordMax_map (Prod.map f g) g hg.monotone Prod.snd (fun _ => rfl), hf.lt_iff_lt, hg.lt_iff_lt]
+
+/-- Strictly increasing coordinate changes preserve the route contact check. -/
+theorem routeContactCheck_prodMap {f g : ℤ → ℤ} (hf : StrictMono f) (hg : StrictMono g)
+    (allowed : List Point) (r s : Route) :
+    routeContactCheck (allowed.map (Prod.map f g)) (r.map (Prod.map f g))
+      (s.map (Prod.map f g)) = routeContactCheck allowed r s := by
+  simp only [routeContactCheck, routeBoxDisjoint_prodMap hf hg, segmentPieces_map,
+    List.all_map, Function.comp_def, Prod.map_fst, Prod.map_snd, segmentContactCheck_prodMap hf hg]
+
+/-- Exchanging the two routes does not change the permitted-contact check. -/
+theorem routeContactCheck_comm (allowed : List Point) (r s : Route) :
+    routeContactCheck allowed r s = routeContactCheck allowed s r := by
+  have hbox : routeBoxDisjoint r s = routeBoxDisjoint s r := by
+    cases r <;> cases s <;> try rfl
+    apply Bool.eq_iff_iff.mpr
+    simp only [routeBoxDisjoint, decide_eq_true_eq]
+    tauto
+  unfold routeContactCheck
+  rw [hbox]
+  congr 1
+  apply Bool.eq_iff_iff.mpr
+  simp only [List.all_eq_true]
+  constructor <;> intro h a ha b hb <;>
+    simpa only [segmentContactCheck, min_comm, max_comm] using h b hb a ha
+
+/-- For symmetric permitted contacts, an ordered scan can check only one orientation
+of each pair of distinct routes. Equal keys may be checked in both orientations. -/
+theorem routeContactCheck_of_ordered {α : Type*} [BEq α] [LawfulBEq α]
+    {rows : List α} {key : α → ℕ} {route : α → Route} {allowed : α → α → List Point}
+    (hcomm : ∀ a b, allowed a b = allowed b a)
+    (hrows : ∀ a ∈ rows, (rows.all fun b => decide (key b < key a) || a == b ||
+      routeContactCheck (allowed a b) (route a) (route b)) = true) :
+    ∀ a ∈ rows, ∀ b ∈ rows, a ≠ b →
+      routeContactCheck (allowed a b) (route a) (route b) = true := by
+  have ordered (a b : α) (ha : a ∈ rows) (hb : b ∈ rows) (hle : key a ≤ key b) (hne : a ≠ b) :
+      routeContactCheck (allowed a b) (route a) (route b) = true := by
+    simpa only [Bool.or_eq_true, decide_eq_true_eq, not_lt_of_ge hle, beq_iff_eq, hne, false_or]
+      using List.all_eq_true.mp (hrows a ha) b hb
+  intro a ha b hb hne
+  rcases le_total (key a) (key b) with hle | hle
+  · exact ordered a b ha hb hle hne
+  · rw [hcomm a b, routeContactCheck_comm _ (route a) (route b)]
+    exact ordered b a hb ha hle hne.symm
+
+/-- Every real intersection of the route supports is one of the allowed grid points. -/
+theorem routeContactCheck_sound {allowed : List Point} {r s : Route}
+    (h : routeContactCheck allowed r s = true) {p : ℝ × ℝ}
+    (hr : p ∈ support r) (hs : p ∈ support s) : ∃ q ∈ allowed, p = realPoint q := by
+  rw [routeContactCheck, Bool.or_eq_true] at h
+  rcases h with hbox | hpieces
+  · exact False.elim (Set.disjoint_left.mp (disjoint_support_of_routeBoxDisjoint hbox) hr hs)
+  · obtain ⟨e, he, hpe⟩ := mem_support_iff_segmentPieces.mp hr
+    obtain ⟨f, hf, hpf⟩ := mem_support_iff_segmentPieces.mp hs
+    exact segmentContactCheck_sound
+      (List.all_eq_true.mp (List.all_eq_true.mp hpieces e he) f hf) hpe hpf
+
+/-- An empty permitted-contact list certifies disjoint continuous supports. -/
+theorem disjoint_support_of_routeContactCheck {r s : Route}
+    (h : routeContactCheck [] r s = true) : Disjoint (support r) (support s) := by
+  exact Set.disjoint_left.mpr fun p hr hs =>
+    List.not_mem_nil (routeContactCheck_sound h hr hs).choose_spec.1
+
+/-- Testing against a singleton route certifies that a route avoids a specified vertex. -/
+theorem not_mem_support_of_routeContactCheck {r : Route} {q : Point}
+    (h : routeContactCheck [] r [q] = true) : realPoint q ∉ support r := by
+  intro hr
+  obtain ⟨p, hp, _⟩ := routeContactCheck_sound h hr (Or.inl ⟨q, by simp, rfl⟩)
+  exact List.not_mem_nil hp
+
+/-- A check that allows the single contact `q` exactly when `P` holds: any real contact proves
+`P` and is `q`. This is the usual form of an access-to-terminal certificate. -/
+theorem routeContactCheck_ite_sound {P : Prop} [Decidable P] {q : Point} {r s : Route}
+    (h : routeContactCheck (if P then [q] else []) r s = true) {p : ℝ × ℝ}
+    (hr : p ∈ support r) (hs : p ∈ support s) : P ∧ p = realPoint q := by
+  obtain ⟨q', hq', hpq⟩ := routeContactCheck_sound h hr hs
+  obtain ⟨hP, hq'⟩ := List.mem_ite_nil_right.mp hq'
+  exact ⟨hP, List.eq_of_mem_singleton hq' ▸ hpq⟩
+
+end Cslib.Orthogonal

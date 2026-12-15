@@ -126,7 +126,7 @@ apply its factor theorem to every history in a type, the list must cover that
 type. The older TFQ-0367 summary still says the reconstruction was owed.
 The later TFQM source review records the independently reconstructed
 [`PregenConstructive`](../../../../../fm/lean/Math/Tfqm/PregenConstructive.lean) proof on
-these terms. See the [teaching Lean source](lean4/ListedHistorySummary.lean),
+these terms. See the [teaching Lean source](../lean4/ListedHistorySummary.lean),
 the [scope note](../docs/pre_genesis_sources_and_listed_history.md), and the
 [atlas ledger’s broader report criterion](../../ANA-003-GEN/claim_ledger.md).
 

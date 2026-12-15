@@ -1,0 +1,25 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______ test_full_catalog_preserves_tracked_generated_package_resources _______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-487/test_full_catalog_preserves_tr0')
+
+    def test_full_catalog_preserves_tracked_generated_package_resources(tmp_path: Path) -> None:
+        root, tracked = _generated_estate(tmp_path)
+        relative = ".agents/skills/woland-claim-audit/references/operator-note.md"
+        note = root / relative
+        note.parent.mkdir()
+        note.write_bytes(b"Host-maintained operator context.\n")
+        tracked.add(relative)
+    
+        first = compile_capability_catalog(root, tracked_paths=tuple(sorted(tracked)))
+        skill = next(item for item in first.skills if item.skill_id == "woland-claim-audit")
+        resource = next((item for item in skill.package_resources if item.path == relative.removeprefix(".agents/")), None)
+>       assert resource is not None, "Generated packages must retain the existing tracked-resource catalog contract"
+E       AssertionError: Generated packages must retain the existing tracked-resource catalog contract
+E       assert None is not None
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_review.py:48: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_review.py::test_full_catalog_preserves_tracked_generated_package_resources
+1 failed in 0.44s

@@ -11,13 +11,13 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "857bac9b52cd655ff617823a7a6beb96a27bd3d22377b3741d80619fa523c218",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md",
       "role": "document_reference"
     },
     {
@@ -29,7 +29,7 @@
     {
       "content_sha256": "ef6c8a3824af138928b01c419ec5e2cb6c0b1208c5b6c2b0fe0daa1e7dac4f11",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py",
       "role": "legacy_audit_script_archived"
     }
   ],

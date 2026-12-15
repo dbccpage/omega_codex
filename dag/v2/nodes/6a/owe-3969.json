@@ -3,7 +3,7 @@
     {
       "content_sha256": "190a0023b32ae9a6dd0840c8e068a635396ec5722a4b9cf5cf62f4083c4d301a",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/answers.md",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_answers.md",
       "role": "document_reference"
     }
   ],

@@ -1,0 +1,83 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:hash32:v0.1.0
+title: Hash32 Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: fixed_width_digest
+  symbol: H₃₂(x) ∈ {0,1}²⁵⁶
+  ascii_symbol: hash32
+  notation: H₃₂(x) ∈ {0,1}²⁵⁶
+  domain:
+  - 'digest_bytes: exactly 32 bytes (256 bits)'
+  - 'hash_algorithm: cryptographic hash function identifier'
+  - 'source_reference: optional hash of input canonical bytes'
+  codomain:
+    description: Fixed-width byte array of exactly 32 bytes
+requirements:
+  required_structures:
+  - Digest must be exactly 32 bytes
+  - Hash algorithm ID must be recognized and supported
+  - When represented as hex, encoding must be valid lowercase hexadecimal
+  - Recomputing hash from source bytes must produce identical digest
+  - When source is required, source_bytes_hash must be present
+laws:
+- All Hash32 values are exactly 32 bytes in length
+- 'Hash computation is deterministic: H(x) = H(x) for all inputs x'
+- Infeasible to find x ≠ y such that H(x) = H(y) under standard cryptographic assumptions
+- Hash algorithm must be explicitly declared and recorded
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Identical canonical bytes and algorithm ID must produce identical digest
+  - Digest computation must be purely deterministic
+relationships:
+- urn:math:contract:CanonicalBytes:v1.0.0 serves as Source data must be serialized to canonical byte representation before hashing
+negative_tests:
+- Reject digest with 31 bytes
+- Reject digest with 33 bytes
+- Reject hex input with non-hex characters
+- Reject uppercase hex encoding
+- Reject when recomputed digest differs from stored
+- Reject unknown or unsupported hash algorithm ID
+- Reject when source_bytes_hash is required but absent
+- Reject usage of Hash32 as semantic proof without FactEnvelope
+doctrine:
+  summary: Hash32 is a fixed-width 32-byte digest descriptor used to identify canonical mathematical artifacts, inputs, witnesses, and deterministic algorithm outputs. It provides content-addressable identity to finite artifacts through cryptographic hash functions. Hash32 is not a proof of truth; it only records equality of canonical byte digests under a declared hash algorithm.
+  non_role:
+  - Hash32 does not prove semantic correctness or validity
+  - Hash32 does not confer authority or trust
+  - Hash32 does not classify admissibility
+  - Hash32 does not emit policy decisions
+  - Hash32 does not produce certificates
+  - Hash32 does not terminalize artifacts
+  - Matching hashes do not certify mathematical validity
+wip:
+- Decide whether non-SHA-256 algorithms are allowed in v0.1.0
+- Define collision-handling doctrine as typed anomaly, not authority failure
+- Specify upgrade path for quantum-resistant hash functions
+- Determine whether to support algorithm family versioning
+- Currently supporting SHA-256 as primary algorithm
+- Algorithm specification hash enables algorithm-agnostic verification
+- Source bytes hash is optional to support both computed and received digests
+- Collision detection should produce typed anomaly for escalation
+- Future versions may need to support algorithm migration strategies

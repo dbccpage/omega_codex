@@ -1,0 +1,215 @@
+{
+  "batch_id": "B0153",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0153-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Decode v2 checks a declared finite output language at the byte level. The receipt does not prove provider enforcement or mathematical correctness.",
+      "scope": "decode_v2",
+      "assumptions": ["V1 is unchanged. AuthorityEffect is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/decode_v2.rs",
+          "sha256": "f6f08fe7d0bf29523f18c7517411c5f9b6336541bc148b9eaf478e7af297f629",
+          "lines": [1, 3]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0153-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A decode receipt needs schema v2, authority None, a known method and enforcement, matching sha256 bytes, and ceilings of 16 KiB, 16 KiB, and 32 KiB.",
+      "scope": "validate_decode_header",
+      "assumptions": ["A tokenizer profile, when present, is nonempty and at most 1024 bytes."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/decode_v2.rs",
+          "sha256": "f6f08fe7d0bf29523f18c7517411c5f9b6336541bc148b9eaf478e7af297f629",
+          "lines": [49, 96]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0153-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "verify compares the output with the finite language and refuses a claimed outcome that disagrees. generation_enforced stays false and authority is None.",
+      "scope": "decode_v2::verify",
+      "assumptions": ["finite-utf8 allows at most 64 nonempty UTF-8 sentences. Graph challenges allow 1 to 64 edges."],
+      "dependencies": ["verify_finite_utf8", "verify_graph_challenge"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/decode_v2.rs",
+          "sha256": "f6f08fe7d0bf29523f18c7517411c5f9b6336541bc148b9eaf478e7af297f629",
+          "lines": [99, 166]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0153-04",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A hashed output that is not a language sentence cannot be claimed VALID. Matching the sentence after an INVALID claim is an outcome mismatch.",
+      "scope": "decode_v2 tests",
+      "assumptions": [],
+      "dependencies": ["verify"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/decode_v2.rs",
+          "sha256": "f6f08fe7d0bf29523f18c7517411c5f9b6336541bc148b9eaf478e7af297f629",
+          "lines": [265, 279]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0153-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Derivation-DAG witnesses use exact integer or BigRational arithmetic. AuthorityEffect is None.",
+      "scope": "derivation_dag_witnesses",
+      "assumptions": ["The named source is the Pre-Genesis to Finite-QM derivation DAG JSON."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [1, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0153-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A listed history is fiber-constant only when equal keys map to equal reports. Off-image points fail the section-retraction roundtrip and are refused.",
+      "scope": "pregenesis and S(n) witnesses",
+      "assumptions": ["The section used here sends x to 2x on 0, 1, and 2."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [31, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0153-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The master receipt runs 33 witness families and passes only when every family passes.",
+      "scope": "build_derivation_dag_master_witness_receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [2714, 2755]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0153-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The master receipt test requires all_passed and exactly 33 families, each passed.",
+      "scope": "derivation_dag_witnesses tests",
+      "assumptions": [],
+      "dependencies": ["build_derivation_dag_master_witness_receipt"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [2854, 2860]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0153-C1",
+      "statement": "The master-receipt comment says 10 witness families, while the builder and its test require 33 families.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [24, 24]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [2714, 2755]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [2854, 2857]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/decode_v2.rs",
+      "lines": [169, 258],
+      "kind": "boilerplate",
+      "note": "L4 origin banner and injected BoundaryRecord capacity helper are unrelated to decode validation."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/decode_v2.rs",
+      "lines": [282, 307],
+      "kind": "boilerplate",
+      "note": "Boundary-record capacity test and its mutation-accounting comment are unrelated to decode validation."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+      "lines": [2758, 2847],
+      "kind": "boilerplate",
+      "note": "L4 origin banner and injected BoundaryRecord capacity helper are unrelated to derivation-DAG witnesses."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+      "lines": [2904, 2929],
+      "kind": "boilerplate",
+      "note": "Boundary-record capacity test and its mutation-accounting comment are unrelated to the 33-family receipt."
+    }
+  ]
+}

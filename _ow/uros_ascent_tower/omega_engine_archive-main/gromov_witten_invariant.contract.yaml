@@ -1,0 +1,86 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:gromov_witten_invariant:v0.1.0
+title: Gromov-Witten Invariant Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: enumerative_invariant
+  symbol: GW_{g,n,β}(X; γ_1, ..., γ_n)
+  ascii_symbol: gromov_witten_invariant
+  notation: GW_{g,n,β}(X; γ_1, ..., γ_n)
+  domain:
+  - 'target_variety: symplectic/algebraic variety X'
+  - 'genus: non-negative integer g'
+  - 'marked_points: non-negative integer n'
+  - 'curve_class: homology class β ∈ H_2(X)'
+  - 'insertions: cohomology classes γ_i ∈ H^*(X)'
+  - 'moduli_space: M̄_{g,n}(X, β)'
+  - 'virtual_class: [M̄]^{vir} ∈ A_{vdim}'
+  codomain:
+    description: 'Virtual count of stable maps from genus g curves with n marked points to target variety X in homology class β, with cohomology insertions γ_i.
+
+      '
+requirements:
+  required_structures:
+  - Target X must be a valid symplectic/algebraic variety
+  - Moduli space M̄_{g,n}(X, β) must be well-defined
+  - Virtual fundamental class [M̄]^{vir} must exist
+  - Virtual dimension equals (dim X)(1-g) + c_1(TX) · β + n
+  - GW invariant computation is deterministic
+laws:
+- Moduli space M̄_{g,n}(X, β) is compact (stable maps)
+- vdim = (dim X)(1-g) + c_1(TX) · β + n
+- Virtual class [M̄]^{vir} has dimension vdim
+- GW invariants satisfy Witten-Dijkgraaf-Verlinde-Verlinde equations
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+  - Identical inputs produce identical artifact hash
+relationships:
+- urn:math:contract:CohomologyClass:v1.0.0 serves as Provides cohomology insertions γ_i
+- urn:math:contract:HomologyClass:v1.0.0 serves as Provides curve class β ∈ H_2(X)
+- urn:math:contract:VirtualFundamentalClass:v0.1.0 serves as Provides virtual fundamental class for integration
+negative_tests:
+- Target without required structure must be rejected
+- Invalid genus/class combination must be rejected
+- Configuration without virtual class must be rejected
+- Insertions count ≠ marked points must be rejected
+doctrine:
+  summary: 'Gromov-Witten invariants are virtual counts of curves in a symplectic/algebraic variety. They encode enumerative geometry, quantum cohomology, and string theory A-model amplitudes.
+
+    The invariants GW_{g,n,β}(X; γ_1, ..., γ_n) count stable maps from genus g curves with n marked points to a target variety X in homology class β, with cohomology insertions γ_i at the marked points.'
+  non_role:
+  - Not implementing full moduli space construction
+  - Not computing obstruction bundles directly
+  - Not implementing localization formulas
+  - Not providing B-model mirror symmetry computation
+wip:
+- Higher genus calculations
+- Open GW invariants (non-compact moduli)
+- Mirror symmetry and B-model correspondence
+- Localization formulas for toric varieties
+- Descendant insertions ψ_i^k
+- Currently focused on genus 0 invariants
+- Virtual class construction needs full implementation
+- WDVV verification requires correlator database
+- Quantum cohomology ring structure in progress

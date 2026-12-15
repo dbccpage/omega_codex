@@ -1,0 +1,334 @@
+/-
+Copyright (c) 2026 OpenAI, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: OpenAI, Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.Data.Nat.Choose.Real
+public import CslibFrontier.Foundations.Data.Nat.Log
+import Mathlib.Data.Nat.Find
+
+/-!
+# First-success geometric thresholds for counting sparsification
+
+For fixed width `k ≥ 2` and inverse error budget `B ≥ 1`, Appendix A.3 of [OpenAI2026ETH]
+tests dyadic threshold bases `M` in increasing order. The exact test is `Γ ≤ M` and
+`B * Γ * ⌈log₂ (4 * C * M)⌉ ≤ M`, where `C = 4 ∑ r < k - 1, (3 * M) ^ r` and
+`Γ = 4 ∑ r < k - 1, 3 ^ r`. `countingThresholdBase` implements this first-success search.
+The parameters depend only on `k` and `B`, before any input formula or variable budget.
+
+An explicit successful candidate proves termination and the upper bound
+`M = O_k(B log(2B))`; that candidate does not replace the first-success output. Widths zero
+and one have empty coefficient sums and use the separate default `M = 2`. The same total
+default is used at `B = 0`, which is outside the positive-error-budget specification.
+
+This module proves numerical selection and size bounds, not a native bit-cost certificate,
+tree-word counting, or the complete counting sparsification theorem.
+
+## Main definitions
+
+* `Cslib.Logic.PL.ClauseSet.Sparsification.countingDepthCoeff`: the source coefficient `C`.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.countingBChoiceCoeff`: the source coefficient `Γ`.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.countingThresholdBase`: the first successful dyadic base.
+
+## Main results
+
+* `Cslib.Logic.PL.ClauseSet.Sparsification.countingDepthCoeff_le_mul_pow`:
+  the degree-`k - 2` bound on the depth coefficient in terms of the threshold base.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.countingThresholdBase_spec`: the exact integer test.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.countingThresholdBase_first`: dyadic minimality.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.exists_countingThresholdBase_le_mul_clog`:
+  an upper bound `A * B * (Nat.clog 2 B + 1)` for `B ≥ 1`, with `A` depending only on the width.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.countingThresholdBase_three_le`:
+  at width 3 the same shape holds with the explicit constant `2048`.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.isBigO_countingThresholdBase`:
+  the real logarithmic bound.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.exists_clog_countingThresholdBase_le`:
+  a logarithmic bound on the number of dyadic candidates tested.
+* `Cslib.Logic.PL.ClauseSet.Sparsification.sum_choose_le_countingThresholdBase`:
+  the all-input-size numerical binomial-tail bound for the selected parameter.
+
+## References
+
+* [OpenAI, *The Exponential Time Hypothesis is False*, Appendix A.3, pp. 46–47][OpenAI2026ETH]
+-/
+
+@[expose] public section
+
+namespace Cslib.Logic.PL.ClauseSet.Sparsification
+
+open Finset
+
+/-- The linear path-depth coefficient `C` in Appendix A.3. -/
+def countingDepthCoeff (k M : ℕ) : ℕ := 4 * ∑ r ∈ range (k - 1), (3 * M) ^ r
+
+/-- The coefficient `Γ` in the weighted B-choice bound of Appendix A.3. -/
+def countingBChoiceCoeff (k : ℕ) : ℕ := 4 * ∑ r ∈ range (k - 1), 3 ^ r
+
+/-- The depth coefficient is at least four once width two is allowed. -/
+theorem four_le_countingDepthCoeff {k M : ℕ} (hk : 2 ≤ k) : 4 ≤ countingDepthCoeff k M := by
+  have h0 : 0 ∈ range (k - 1) := mem_range.mpr (by omega)
+  have h := single_le_sum (f := fun r => (3 * M) ^ r) (fun _ _ => Nat.zero_le _) h0
+  simpa only [pow_zero, countingDepthCoeff, mul_one] using Nat.mul_le_mul_left 4 h
+
+/-- The B-choice coefficient is at least four once width two is allowed. -/
+theorem four_le_countingBChoiceCoeff {k : ℕ} (hk : 2 ≤ k) : 4 ≤ countingBChoiceCoeff k := by
+  simpa only [countingDepthCoeff, countingBChoiceCoeff, mul_one] using
+    (four_le_countingDepthCoeff (M := 1) hk)
+
+/-- The geometric depth coefficient has degree at most `k - 2` in a positive threshold base.
+The coefficient depends only on the fixed width, including the empty sums at widths zero and one. -/
+theorem countingDepthCoeff_le_mul_pow {k M : ℕ} (hM : 1 ≤ M) :
+    countingDepthCoeff k M ≤ countingBChoiceCoeff k * M ^ (k - 2) := by
+  calc countingDepthCoeff k M
+      ≤ 4 * ∑ r ∈ range (k - 1), 3 ^ r * M ^ (k - 2) := by
+        refine Nat.mul_le_mul_left 4 (sum_le_sum fun r hr => ?_)
+        rw [Nat.mul_pow]
+        exact Nat.mul_le_mul_left _ (Nat.pow_le_pow_right hM (by have := mem_range.mp hr; omega))
+    _ = countingBChoiceCoeff k * M ^ (k - 2) := by
+      rw [← sum_mul, ← Nat.mul_assoc]; rfl
+
+/-- Acceptance predicate for a candidate dyadic exponent `m` at width `k` and parameter `B`. -/
+abbrev CountingExponentAccepts (k B m : ℕ) : Prop :=
+  countingBChoiceCoeff k ≤ 2 ^ m ∧
+    B * countingBChoiceCoeff k * Nat.clog 2 (4 * countingDepthCoeff k (2 ^ m) * 2 ^ m) ≤
+      2 ^ m
+
+private def offset (k : ℕ) : ℕ :=
+  2 * (countingBChoiceCoeff k * (Nat.clog 2 (4 * countingBChoiceCoeff k) + 3 * (k - 1) + 1))
+
+private def candidateExponent (k B : ℕ) : ℕ :=
+  offset k + Nat.clog 2 B + Nat.clog 2 (Nat.clog 2 B + 1)
+
+private theorem clog_depthCoeff_le {k : ℕ} (hk : 2 ≤ k) (m : ℕ) :
+    Nat.clog 2 (4 * countingDepthCoeff k (2 ^ m) * 2 ^ m) ≤
+      Nat.clog 2 (4 * countingBChoiceCoeff k) + (k - 1) * m := by
+  apply Nat.clog_le_of_le_pow
+  calc 4 * countingDepthCoeff k (2 ^ m) * 2 ^ m
+      ≤ 4 * (countingBChoiceCoeff k * (2 ^ m) ^ (k - 2)) * 2 ^ m :=
+        Nat.mul_le_mul_right _
+          (Nat.mul_le_mul_left _ (countingDepthCoeff_le_mul_pow Nat.one_le_two_pow))
+    _ = (4 * countingBChoiceCoeff k) * (2 ^ m) ^ (k - 1) := by
+      rw [show k - 1 = (k - 2) + 1 by omega, pow_succ]
+      ring
+    _ ≤ 2 ^ Nat.clog 2 (4 * countingBChoiceCoeff k) * (2 ^ m) ^ (k - 1) :=
+      Nat.mul_le_mul_right _ (Nat.le_pow_clog (by decide) _)
+    _ = 2 ^ (Nat.clog 2 (4 * countingBChoiceCoeff k) + (k - 1) * m) := by
+      rw [← pow_mul, ← pow_add, Nat.mul_comm m]
+
+private theorem offset_budget {k : ℕ} (hk : 2 ≤ k) :
+    countingBChoiceCoeff k * (Nat.clog 2 (4 * countingBChoiceCoeff k) +
+      (k - 1) * offset k + 2 * (k - 1)) ≤ 2 ^ offset k := by
+  let g := countingBChoiceCoeff k; let a := Nat.clog 2 (4 * g)
+  let s := k - 1; let t := g * (a + 3 * s + 1)
+  have hg : 1 ≤ g := (by decide : 1 ≤ 4).trans (four_le_countingBChoiceCoeff hk)
+  have hga : g * a + 2 * g * s ≤ 2 * t := by
+    have : t = g * a + 2 * g * s + g * (s + 1) := by dsimp only [t]; ring
+    omega
+  have hgs : g * s + 1 ≤ t := by
+    have : t = g * s + g + g * (a + 2 * s) := by dsimp only [t]; ring
+    omega
+  calc g * (a + s * (2 * t) + 2 * s)
+      = (g * a + 2 * g * s) + (g * s) * (2 * t) := by ring
+    _ ≤ (g * s + 1) * (2 * t) := by rw [Nat.add_mul, Nat.one_mul]; omega
+    _ ≤ t * (2 * t) := Nat.mul_le_mul_right _ hgs
+    _ ≤ 2 * t ^ 2 + 1 := by rw [show t * (2 * t) = 2 * t ^ 2 by ring]; omega
+    _ ≤ 2 ^ (2 * t) := Nat.two_mul_sq_add_one_le_two_pow_two_mul t
+
+/-- The exponent `off + ⌈log₂ B⌉ + ⌈log₂ (⌈log₂ B⌉ + 1)⌉` passes when `off` clears the
+width-`k` coefficient:
+`Γ * (⌈log₂ (4 Γ)⌉ + (k - 1) * off + 2 * (k - 1)) ≤ 2 ^ off`.
+That product bound gives `Γ ≤ 2 ^ off`, since `k ≥ 2` makes the second factor positive. -/
+private theorem accepts_at_offset {k B off : ℕ} (hk : 2 ≤ k)
+    (hbudget : countingBChoiceCoeff k * (Nat.clog 2 (4 * countingBChoiceCoeff k) +
+      (k - 1) * off + 2 * (k - 1)) ≤ 2 ^ off) :
+    CountingExponentAccepts k B
+      (off + Nat.clog 2 B + Nat.clog 2 (Nat.clog 2 B + 1)) := by
+  let L := Nat.clog 2 B
+  let g := countingBChoiceCoeff k
+  let a := Nat.clog 2 (4 * g)
+  let s := k - 1
+  let m := off + L + Nat.clog 2 (L + 1)
+  have hgamma : g ≤ 2 ^ off := (Nat.le_mul_of_pos_right _ (by omega)).trans hbudget
+  have hL : Nat.clog 2 (L + 1) ≤ L := Nat.clog_le_of_le_pow Nat.lt_two_pow_self
+  have hm : m ≤ off + 2 * L := by
+    dsimp only [m, L] at *; omega
+  have hcoeff : g * (a + s * m) ≤ 2 ^ off * (L + 1) := by
+    calc g * (a + s * m)
+        ≤ g * (a + s * (off + 2 * L)) := by gcongr
+      _ ≤ g * (a + s * off + 2 * s) * (L + 1) := by
+          have : g * (a + s * off + 2 * s) * (L + 1) =
+              g * (a + s * (off + 2 * L)) + g * (a + s * off) * L + 2 * g * s := by ring
+          omega
+      _ ≤ 2 ^ off * (L + 1) := by gcongr
+  refine ⟨hgamma.trans (Nat.pow_le_pow_right (by decide) (by omega)), ?_⟩
+  calc B * g * Nat.clog 2 (4 * countingDepthCoeff k (2 ^ m) * 2 ^ m)
+      ≤ B * (g * (a + s * m)) := by
+        rw [Nat.mul_assoc]
+        gcongr
+        exact clog_depthCoeff_le hk _
+    _ ≤ B * (2 ^ off * (L + 1)) := by gcongr
+    _ ≤ 2 ^ L * (2 ^ off * 2 ^ Nat.clog 2 (L + 1)) :=
+      Nat.mul_le_mul (Nat.le_pow_clog (by decide) B)
+        (Nat.mul_le_mul_left _ (Nat.le_pow_clog (by decide) (L + 1)))
+    _ = 2 ^ (off + L + Nat.clog 2 (L + 1)) := by
+      rw [pow_add, pow_add]
+      ring
+
+private theorem candidate_accepts {k B : ℕ} (hk : 2 ≤ k) :
+    CountingExponentAccepts k B (candidateExponent k B) := by
+  simpa [candidateExponent] using accepts_at_offset hk (offset_budget hk)
+
+private theorem exists_accepts {k : ℕ} (hk : 2 ≤ k) (B : ℕ) :
+    ∃ m, CountingExponentAccepts k B m := ⟨candidateExponent k B, candidate_accepts hk⟩
+
+/-- The first dyadic `M ≥ Γ` passing Appendix A.3's exact test for error budget `σ = 1/B`.
+Widths at most one and the out-of-domain input `B = 0` use the total default `2`. The existence
+proof only bounds the search: `Nat.find` executes the decidable tests from exponent zero upward. -/
+def countingThresholdBase (k B : ℕ) : ℕ :=
+  if h : 2 ≤ k ∧ 1 ≤ B then
+    2 ^ Nat.find (p := fun m => countingBChoiceCoeff k ≤ 2 ^ m ∧
+      B * countingBChoiceCoeff k * Nat.clog 2 (4 * countingDepthCoeff k (2 ^ m) * 2 ^ m) ≤
+        2 ^ m) (by exact exists_accepts h.1 B)
+  else 2
+
+/-- The selected dyadic base passes both exact integer tests. -/
+theorem countingThresholdBase_spec {k B : ℕ} (hk : 2 ≤ k) (hB : 1 ≤ B) :
+    countingBChoiceCoeff k ≤ countingThresholdBase k B ∧
+    B * countingBChoiceCoeff k *
+      Nat.clog 2 (4 * countingDepthCoeff k (countingThresholdBase k B) *
+        countingThresholdBase k B) ≤ countingThresholdBase k B := by
+  simp only [countingThresholdBase, hk, hB, and_self, ↓reduceDIte]
+  exact Nat.find_spec (exists_accepts hk B)
+
+/-- The returned base is dyadic and every earlier power of two fails the exact test. -/
+theorem countingThresholdBase_first {k B : ℕ} (hk : 2 ≤ k) (hB : 1 ≤ B) :
+    ∃ m, countingThresholdBase k B = 2 ^ m ∧ ∀ j < m,
+      ¬ (countingBChoiceCoeff k ≤ 2 ^ j ∧
+        B * countingBChoiceCoeff k * Nat.clog 2 (4 * countingDepthCoeff k (2 ^ j) * 2 ^ j) ≤
+          2 ^ j) := by
+  refine ⟨Nat.find (exists_accepts hk B), ?_, fun j hj => Nat.find_min _ hj⟩
+  simp only [countingThresholdBase, hk, hB, and_self, ↓reduceDIte]
+
+/-- A passing candidate with no earlier success computes the selected threshold base. This
+permits finite evaluation proofs without unfolding the termination argument of `Nat.find`. -/
+theorem countingThresholdBase_eq_two_pow {k B m : ℕ} (hk : 2 ≤ k) (hB : 1 ≤ B)
+    (hpass : countingBChoiceCoeff k ≤ 2 ^ m ∧
+      B * countingBChoiceCoeff k * Nat.clog 2 (4 * countingDepthCoeff k (2 ^ m) * 2 ^ m) ≤
+        2 ^ m)
+    (hfirst : ∀ j < m, ¬ (countingBChoiceCoeff k ≤ 2 ^ j ∧
+      B * countingBChoiceCoeff k * Nat.clog 2 (4 * countingDepthCoeff k (2 ^ j) * 2 ^ j) ≤
+        2 ^ j)) : countingThresholdBase k B = 2 ^ m := by
+  simp only [countingThresholdBase, hk, hB, and_self, ↓reduceDIte]
+  exact congrArg (2 ^ ·) ((Nat.find_eq_iff _).mpr ⟨hpass, hfirst⟩)
+
+/-- Widths zero and one use `M = 2` separately from the geometric search. -/
+theorem countingThresholdBase_of_lt_two {k : ℕ} (hk : k < 2) (B : ℕ) :
+    countingThresholdBase k B = 2 := by simp [countingThresholdBase, Nat.not_le.mpr hk]
+
+/-- The inverse error budget zero is outside the specification and uses the total default. -/
+theorem countingThresholdBase_zero (k : ℕ) : countingThresholdBase k 0 = 2 := by
+  simp [countingThresholdBase]
+
+/-- A passing exponent is at least the first-success exponent, so its power of two bounds the
+selected base. -/
+private theorem thresholdBase_le_two_pow_of_accepts {k B m : ℕ} (hk : 2 ≤ k) (hB : 1 ≤ B)
+    (hm : CountingExponentAccepts k B m) :
+    countingThresholdBase k B ≤ 2 ^ m := by
+  simp only [countingThresholdBase, hk, hB, and_self, ↓reduceDIte]
+  exact Nat.pow_le_pow_right (by decide) (Nat.find_min' _ hm)
+
+private theorem thresholdBase_le_candidate {k B : ℕ} (hk : 2 ≤ k) (hB : 1 ≤ B) :
+    countingThresholdBase k B ≤ 2 ^ candidateExponent k B :=
+  thresholdBase_le_two_pow_of_accepts hk hB (candidate_accepts hk)
+
+/-- `2 ^ (s + ⌈log₂ B⌉ + ⌈log₂ (⌈log₂ B⌉ + 1)⌉) ≤ 2 ^ (s + 2) * B * (⌈log₂ B⌉ + 1)`. -/
+private theorem two_pow_clog_slack_le {B s : ℕ} (hB : 1 ≤ B) :
+    2 ^ (s + Nat.clog 2 B + Nat.clog 2 (Nat.clog 2 B + 1)) ≤
+      2 ^ (s + 2) * B * (Nat.clog 2 B + 1) := by
+  calc 2 ^ (s + Nat.clog 2 B + Nat.clog 2 (Nat.clog 2 B + 1))
+      = 2 ^ s * 2 ^ Nat.clog 2 B * 2 ^ Nat.clog 2 (Nat.clog 2 B + 1) := by
+        rw [Nat.pow_add, Nat.pow_add]
+    _ ≤ 2 ^ s * (2 * B) * (2 * (Nat.clog 2 B + 1)) :=
+      Nat.mul_le_mul (Nat.mul_le_mul_left _ (Nat.pow_clog_le_mul (by decide) (by omega)))
+        (Nat.pow_clog_le_mul (by decide) (by omega))
+    _ = 2 ^ (s + 2) * B * (Nat.clog 2 B + 1) := by
+      rw [Nat.pow_add]
+      ring
+
+/-- Width 3: the first-success base is at most `2048 * B * (⌈log₂ B⌉ + 1)` for every `B ≥ 1`.
+`2048 = 2 ^ 11` is `2 ^ 9 * 2 * 2`. The offset `9` clears the width-3 coefficient
+(`16 ≤ 512` and `16 * (6 + 18 + 4) = 448 ≤ 512`). This is not the width-uniform constant
+`2 ^ (offset k + 2)`. -/
+theorem countingThresholdBase_three_le {B : ℕ} (hB : 1 ≤ B) :
+    countingThresholdBase 3 B ≤ 2048 * B * (Nat.clog 2 B + 1) := by
+  have hbudget : countingBChoiceCoeff 3 * (Nat.clog 2 (4 * countingBChoiceCoeff 3) +
+      (3 - 1) * 9 + 2 * (3 - 1)) ≤ 2 ^ 9 := by decide
+  refine (thresholdBase_le_two_pow_of_accepts (k := 3) (by decide) hB
+      (accepts_at_offset (off := 9) (by decide) hbudget)).trans ?_
+  simpa [show (2048 : ℕ) = 2 ^ (9 + 2) by decide] using two_pow_clog_slack_le (s := 9) hB
+
+/-- The first-success base is at most a constant times `B * (Nat.clog 2 B + 1)` for `B ≥ 1`, an
+upper bound of order `B log(2B)`. The constant depends only on the fixed width `k ≥ 2`; the proof
+supplies the explicit constant `2 ^ (offset k + 2)`. -/
+theorem exists_countingThresholdBase_le_mul_clog {k : ℕ} (hk : 2 ≤ k) :
+    ∃ A : ℕ, ∀ B : ℕ, 1 ≤ B →
+      countingThresholdBase k B ≤ A * B * (Nat.clog 2 B + 1) := by
+  refine ⟨2 ^ (offset k + 2), fun B hB => (thresholdBase_le_candidate hk hB).trans ?_⟩
+  simpa [candidateExponent] using two_pow_clog_slack_le (s := offset k) hB
+
+/-- For fixed width the first-success parameter is `O(B log(2B))` as `B` tends to infinity. -/
+theorem isBigO_countingThresholdBase {k : ℕ} (hk : 2 ≤ k) :
+    (fun B : ℕ => (countingThresholdBase k B : ℝ)) =O[Filter.atTop]
+      (fun B : ℕ => (B : ℝ) * Real.log (2 * B)) := by
+  obtain ⟨A, hA⟩ := exists_countingThresholdBase_le_mul_clog hk
+  refine Asymptotics.IsBigO.of_bound (2 * A / Real.log 2) ?_
+  filter_upwards [Filter.eventually_ge_atTop 1] with B hB
+  have hBR : (1 : ℝ) ≤ B := by exact_mod_cast hB
+  have hlog : 0 ≤ Real.logb 2 (B : ℝ) := Real.logb_nonneg (by norm_num) hBR
+  have hclog : (Nat.clog 2 B : ℝ) ≤ Real.logb 2 (B : ℝ) + 1 :=
+    Real.natCeil_logb_natCast (b := 2) B ▸ (Nat.ceil_lt_add_one hlog).le
+  have hlogmul : Real.logb 2 (2 * (B : ℝ)) = 1 + Real.logb 2 (B : ℝ) := by
+    rw [Real.logb_mul (by norm_num) (by positivity), Real.logb_self_eq_one (by norm_num)]
+  have hclog' : (Nat.clog 2 B : ℝ) + 1 ≤ 2 * Real.logb 2 (2 * (B : ℝ)) := by linarith
+  have hlog0 : 0 ≤ Real.log (2 * (B : ℝ)) := Real.log_nonneg (by linarith)
+  rw [Real.norm_of_nonneg (Nat.cast_nonneg _),
+    Real.norm_of_nonneg (mul_nonneg (Nat.cast_nonneg B) hlog0)]
+  calc (countingThresholdBase k B : ℝ)
+      ≤ A * B * ((Nat.clog 2 B : ℝ) + 1) := by exact_mod_cast hA B hB
+    _ ≤ A * B * (2 * Real.logb 2 (2 * (B : ℝ))) := by gcongr
+    _ = (2 * A / Real.log 2) * ((B : ℝ) * Real.log (2 * B)) := by rw [Real.logb]; ring
+
+/-- The selected exponent is at most `D + 2 * ⌈log₂ B⌉`, for a width-dependent constant `D`.
+Thus testing exponents from zero through the first success uses at most this bound plus one
+tests. This is a count of candidates, not a native bit-operation bound. -/
+theorem exists_clog_countingThresholdBase_le {k : ℕ} (hk : 2 ≤ k) :
+    ∃ D : ℕ, ∀ B : ℕ, 1 ≤ B →
+      Nat.clog 2 (countingThresholdBase k B) ≤ D + 2 * Nat.clog 2 B := by
+  refine ⟨offset k, fun B hB => (Nat.clog_le_of_le_pow (thresholdBase_le_candidate hk hB)).trans ?_⟩
+  have h : Nat.clog 2 (Nat.clog 2 B + 1) ≤ Nat.clog 2 B :=
+    Nat.clog_le_of_le_pow Nat.lt_two_pow_self
+  dsimp only [candidateExponent]; omega
+
+/-- The selected geometric parameter gives the rounded binomial-tail bound for every variable
+budget `N`, including zero. This is only a numerical bound; counting tree words is separate. -/
+theorem sum_choose_le_countingThresholdBase {k B : ℕ} (hk : 2 ≤ k) (hB : 1 ≤ B) (N : ℕ) :
+    ∑ j ∈ range (countingBChoiceCoeff k * N / countingThresholdBase k B + 1),
+      (countingDepthCoeff k (countingThresholdBase k B) * N).choose j ≤ 2 ^ (N / B + 1) := by
+  obtain ⟨hM, hbudget⟩ := countingThresholdBase_spec hk hB
+  exact Cslib.sum_choose_le_two_pow_div_add_one (four_le_countingDepthCoeff hk)
+    (four_le_countingBChoiceCoeff hk)
+    (((by decide : 0 < 4).trans_le (four_le_countingBChoiceCoeff hk)).trans_le hM)
+    hB hbudget N
+
+/-- Every selected base, including the total defaults, is at least two. -/
+theorem two_le_countingThresholdBase (k B : ℕ) : 2 ≤ countingThresholdBase k B := by
+  by_cases h : 2 ≤ k ∧ 1 ≤ B
+  · exact (by decide : 2 ≤ 4).trans
+      ((four_le_countingBChoiceCoeff h.1).trans (countingThresholdBase_spec h.1 h.2).1)
+  · simp [countingThresholdBase, h]
+
+end Cslib.Logic.PL.ClauseSet.Sparsification

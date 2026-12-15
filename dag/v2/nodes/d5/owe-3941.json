@@ -3,7 +3,7 @@
     {
       "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py",
       "role": "document_reference"
     },
     {

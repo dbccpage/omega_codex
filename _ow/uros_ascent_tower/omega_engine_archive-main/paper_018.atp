@@ -1,0 +1,43 @@
+// Paper 018: Faculties as Obstruction Dynamics
+// Domain: Structural Interpretation / Behavioral Bundles
+// Dependency: Paper 008
+//
+// Target contract:
+//   proof      → Lean4 theorem
+//   certify    → Rust runtime verifier
+//   evaluator  → scoped acceptance block (owns accept/reject)
+//   observe    → Python experiment only
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+law FacultyInterpretationBoundary where
+  forbid claims_about_human_cognition_or_neuroscience
+  forbid claims_of_completeness_of_decomposition
+  forbid claims_that_faculties_are_primitive_objects
+
+// ////////////////////////////////////////////////////////////////////////////
+// S2 & S3 -- Sections 2 and 3: Faculty Reduction
+// ////////////////////////////////////////////////////////////////////////////
+operator Faculty_Pi_fac : (DiagnosticStateVector, History) -> ProposalDistribution where
+  proof domain_restriction :
+    A_E_is_the_set_of_evaluator_admissible_operator_proposals
+    and Faculty_Pi_fac_outputs_distributions_over_A_E
+  emits rust
+
+law FacultyDependencyConstraint where
+  proof allowed_dependencies :
+    Pi_fac_may_depend_on_Phi1_Gamma2_R_cl_Xi
+    and Pi_fac_may_depend_on_h1_support_and_phi_star_support
+    and Pi_fac_may_depend_on_accept_reject_history
+    and Pi_fac_may_depend_on_certified_graph_invariants
+
+  forbid dependencies_on_hidden_correctness_labels
+  forbid dependencies_on_benchmark_outcomes
+  forbid dependencies_on_external_rewards_not_reducible_to_evaluator_observables
+proposition FacultyReduction where
+  conclude routing_policy :
+    faculty_is_defined_strictly_as_proposal_distribution_over_evaluator_admissible_operators
+    and not_an_independent_correctness_criterion
+
+  proof behavioral_mapping :
+    reasoning_consistency_planning_and_memory_are_names_for_recurring_proposal_routing_patterns
+    and not_primitive_faculties_or_psychological_claims

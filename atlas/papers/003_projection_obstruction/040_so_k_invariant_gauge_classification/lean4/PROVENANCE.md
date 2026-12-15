@@ -30,14 +30,14 @@
 
 | Source File | SHA-256 Digest |
 | --- | --- |
-| `gs002_core.lean` | `f3600594808f07a932e1d66ccbb63177f50dacc85ac8dbc40e0e46c3046994fe` |
-| `gs002_l003_01_triangle_separation.lean` | `4e8ec317704d05ef108c4f0f45eb844971257c98a09a23c320d656339ecfc2d9` |
-| `gs002_l003_02_s_ok_local_gauge.lean` | `1929085abe788ac8a2ecd12ad406280bc4ddfd774a663ad6670ef6f9377c13e8` |
-| `gs002_l003_03_weighted_cycle_quotient.lean` | `339a2fec774e212e747e582a9c9085da47c54fc9342999bb484baaab8ef43b07` |
-| `gs002_l003_04_edge_decomposition.lean` | `5acae8a1717259b200a02f066de835027af83903f21cdc370c20a8cd87881d31` |
-| `gs002_l003_05_mixed_closure_bound.lean` | `bd5b04e170a19c480c8b9e26fe0843a09315dade353fedf8183ad6917df3b440` |
-| `gs002_l003_06_mixed_duality_weak.lean` | `aa7dacff0a02e7a68f53c5e20665e51dc3e1cd43a88b8272fe4217d00f0fbb37` |
-| `gs002_l003_07_cycle_exactness.lean` | `b2bbcd223f6cda9be91e7f9a37274becae258ce2a25e5291d38554e47a282fb3` |
+| `Core.lean` | `f3600594808f07a932e1d66ccbb63177f50dacc85ac8dbc40e0e46c3046994fe` |
+| `TriangleSeparation.lean` | `4e8ec317704d05ef108c4f0f45eb844971257c98a09a23c320d656339ecfc2d9` |
+| `SOkLocalGauge.lean` | `1929085abe788ac8a2ecd12ad406280bc4ddfd774a663ad6670ef6f9377c13e8` |
+| `WeightedCycleQuotient.lean` | `339a2fec774e212e747e582a9c9085da47c54fc9342999bb484baaab8ef43b07` |
+| `EdgeDecomposition.lean` | `5acae8a1717259b200a02f066de835027af83903f21cdc370c20a8cd87881d31` |
+| `MixedClosureBound.lean` | `bd5b04e170a19c480c8b9e26fe0843a09315dade353fedf8183ad6917df3b440` |
+| `MixedDualityWeak.lean` | `aa7dacff0a02e7a68f53c5e20665e51dc3e1cd43a88b8272fe4217d00f0fbb37` |
+| `CycleExactness.lean` | `b2bbcd223f6cda9be91e7f9a37274becae258ce2a25e5291d38554e47a282fb3` |
 
 ---
 

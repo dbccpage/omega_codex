@@ -1,0 +1,168 @@
+{
+  "batch_id": "B0034",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0034-01",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The turn-loop tests use exact Fraction arithmetic and authority effect None. Named checks are MHC slicing, Treg at phi1 zero, Hill n=4, proofreading delay, two-signal quarantine, a capped complement cascade, and cemetery refusal.",
+      "scope": "turn-loop wiring tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [1, 13]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0034-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "With Hill coefficient 4 and Kd 2, H(0) is 0 and quiescent, H(1) is 1/17 and quiescent, H(2) is 1/2 and indeterminate, and H(3) is 81/97 and active.",
+      "scope": "turn-loop Hill responses",
+      "assumptions": [],
+      "dependencies": ["eis-B0034-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [70, 92]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0034-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Signal 1 alone is diagnostic and not quarantined. Signal 1 plus a high Signal 2 with one defect is quarantined and REFUSE.",
+      "scope": "turn-loop danger gate",
+      "assumptions": [],
+      "dependencies": ["eis-B0034-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [94, 148]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0034-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "phi1 equal to 0 activates Treg and tolerates Signal 1 alone. phi1 equal to 2 leaves Treg inactive and that same Signal 1 diagnostic.",
+      "scope": "turn-loop Treg",
+      "assumptions": [],
+      "dependencies": ["eis-B0034-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [150, 176]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0034-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A proofreader with required delay 2 leaves the first observation unconfirmed and confirms the same finding on the second observation.",
+      "scope": "turn-loop kinetic proofreading",
+      "assumptions": [],
+      "dependencies": ["eis-B0034-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [178, 190]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0034-06",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Amplification 4 and budget 10 recruit 4 effectors from one trigger. Three triggers cap at 10 and exhaust the budget.",
+      "scope": "turn-loop complement",
+      "assumptions": [],
+      "dependencies": ["eis-B0034-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [192, 204]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0034-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A window of 10 and stride 5 splits 0123456789abcdefghij into 0123456789, 56789abcde, and abcdefghij.",
+      "scope": "turn-loop MHC",
+      "assumptions": [],
+      "dependencies": ["eis-B0034-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [206, 215]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0034-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Both signals make the turn driver return QUARANTINED, increment the cemetery count, and append the candidate id to cemetery.jsonl.",
+      "scope": "turn-loop cemetery wiring",
+      "assumptions": [],
+      "dependencies": ["eis-B0034-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pfp/anomalon_main/tests/immune/test_turn_loop_wiring.py",
+          "sha256": "d1cfefc5f34bc0a9797526325ad5e3247cb92d9b9d3fdfaa8b5d1c4811949d40",
+          "lines": [217, 265]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

@@ -1,0 +1,170 @@
+# Canonical Topology Profiles & OEWAS Residual Routing
+# Protocol: Algorithm Prime 000
+# AuthorityEffect: None
+
+version: "1.0.0"
+authority_effect_ceiling: None
+
+# ------------------------------------------------------------------------------
+# 1. Execution Topology Profiles
+# ------------------------------------------------------------------------------
+topology_profiles:
+  developer_standard_v1:
+    description: "Standard composite developer swarm topology with strict role separation"
+    entry_node: hygiene
+    terminal_nodes:
+      - terminal
+      - refuse
+    nodes:
+      - id: hygiene
+        preferred_operator: E_hygiene
+        fail_target: refuse
+      - id: produce
+        preferred_operator: E_divergent_proposer
+      - id: critique
+        preferred_operator: E_structural_critic
+      - id: verify
+        preferred_operator: E_execution_verify
+      - id: repair
+        preferred_operator: E_repair_synthesizer
+      - id: fireproof
+        preferred_operator: omega-old-man-red-team
+      - id: terminal
+        preferred_operator: E_terminal
+      - id: refuse
+        preferred_operator: E_terminal
+    routing:
+      hygiene:
+        - target: produce
+          condition: "HYGIENE_PASS"
+        - target: refuse
+          condition: "HYGIENE_FAIL"
+      produce:
+        - target: critique
+          condition: "CANDIDATE_GENERATED"
+      critique:
+        - target: verify
+          condition: "CRITIQUE_PASS"
+        - target: produce
+          condition: "REPAIR_REQUIRED"
+      verify:
+        - target: fireproof
+          condition: "HOST_TESTS_PASS"
+        - target: repair
+          condition: "HOST_TESTS_FAIL"
+      repair:
+        - target: verify
+          condition: "DIFF_SYNTHESIZED"
+      fireproof:
+        - target: terminal
+          condition: "FIREPROOF_GO"
+        - target: repair
+          condition: "FIREPROOF_BLOCKER"
+
+  seven_act_v1:
+    description: "Default canonical 7-act council bout pipeline"
+    acts:
+      - act1_perception
+      - act2_retinue_debate
+      - act3_satire_trial
+      - act4_gauge_break
+      - act5_griboedov_bureaucracy
+      - act6_satan_ball
+      - act7_yershalaim_gate
+
+  nonlinear_eight_scene:
+    description: "Nonlinear 8-scene graph topology implemented under profile/topology.py"
+    entry_scene_id: act1_perception
+
+# ------------------------------------------------------------------------------
+# 2. OEWAS Residual-to-Skill Routing Table
+# ------------------------------------------------------------------------------
+residual_routes:
+  syntax_hygiene_residual:
+    description: "Malformed syntax, invalid schemas, non-UTF8 bytes"
+    preferred_operator: E_hygiene
+    oewas_skills:
+      - syntax-checker
+      - lossless-parser
+
+  executable_runtime_residual:
+    description: "Runtime failures, test crashes, bare metal bugs"
+    preferred_operator: E_yankee_solver
+    oewas_skills:
+      - python-dev
+      - rust-dev
+      - techne-run-tests
+
+  exactness_witness_residual:
+    description: "Lean 4 proofs, formal algebraic exactness, cochain coboundary gaps"
+    preferred_operator: E_formal
+    oewas_skills:
+      - lean4
+      - proof-replay
+      - exact-solvers
+
+  isolation_residual:
+    description: "Architectural boundary leakage, undeclared outer imports"
+    preferred_operator: E_structural_critic
+    oewas_skills:
+      - techne-code-contracts-adversary
+      - governance-clean-arch
+
+  scope_violation_residual:
+    description: "Blast radius overflow, protected path mutation, 10-round cap exceeded"
+    preferred_operator: E_scope
+    oewas_skills:
+      - governance-test-isolation
+      - scope-auditor
+
+  claim_hygiene_residual:
+    description: "Vaporous presentation claims, hype verbs, ungrounded continuum extrapolations"
+    preferred_operator: E_anti_hype
+    oewas_skills:
+      - glossa-claim-hygiene-linter
+      - thanatos-public-claim-bs-firewall
+
+  record_custody_residual:
+    description: "Broken hash chains, missing citation provenance, tamper evidence gaps"
+    preferred_operator: E_custody
+    oewas_skills:
+      - aletheia-corpus-integrity-ledger
+      - evidence-receipt-harness
+
+  covert_verification_residual:
+    description: "Async background worker failures, false-green mock promises"
+    preferred_operator: E_execution_verify
+    oewas_skills:
+      - techne-test-silent-skip-detector
+      - verification-loop
+
+  gauge_break_residual:
+    description: "Stagnation plateau, stubborn local minima requiring coordinate rotation"
+    preferred_operator: E_polina_gauge_breaker
+    oewas_skills:
+      - auto-obstruction-hunter
+
+  quarantine_residual:
+    description: "Hallucinatory loops, context runaway, unstable LLM recursion"
+    preferred_operator: E_flow
+    oewas_skills:
+      - episteme-thymus-negative-selection
+      - episteme-immunological-danger-gate
+
+  natural_science_claim_residual:
+    description: "Thermodynamic limit overclaims, dimensional errors, synthetic curve faking"
+    preferred_operator: omega-old-man-red-team
+    oewas_skills:
+      - omega-old-man-red-team
+
+  continuum_overclaim_residual:
+    description: "Finite lattice results sold as continuum smooth manifolds"
+    preferred_operator: omega-old-man-red-team
+    oewas_skills:
+      - omega-old-man-red-team
+
+  dual_optimality_residual:
+    description: "Minimal positive residual or LP optimality claiming exactness without dual certificate"
+    preferred_operator: omega-old-man-red-team
+    oewas_skills:
+      - omega-old-man-red-team

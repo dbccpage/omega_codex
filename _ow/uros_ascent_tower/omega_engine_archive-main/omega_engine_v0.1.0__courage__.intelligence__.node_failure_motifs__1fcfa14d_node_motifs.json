@@ -1,0 +1,40 @@
+{
+  "run_id": "1fcfa14d-afe4-45b2-90e8-d452b101aa1b",
+  "timestamp": "2026-03-08T22:47:52.283603+00:00",
+  "fingerprint": "300aa3418712bfc8",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! Formal object representing Riemannian Geometry for the UROS Ascent Tower.\n//",
+      "failure_modes": [
+        "Computational Infeasibility",
+        "Numerical Instability",
+        "Naive Implementation",
+        "Violation of Tier 3 Standards"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "2": {
+      "label": "//! l024.rs - Formal Object: Riemannian Geometry\n//!\n//! This module defines the",
+      "failure_modes": [
+        "Computational Infeasibility",
+        "Numerical Instability",
+        "Naive Implementation",
+        "Violation of Tier 3 Standards"
+      ],
+      "begemot_origin": "//! l024.rs - Formal Object"
+    },
+    "3": {
+      "label": "//! Formal object `Riemannian Geometry` for the UROS Ascent Tower.\n//!\n//! This ",
+      "failure_modes": [
+        "Computational Infeasibility",
+        "Numerical Instability",
+        "Naive Implementation",
+        "Violation of Tier 3 Standards"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 12
+}

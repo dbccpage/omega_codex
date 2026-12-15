@@ -30,7 +30,7 @@ For agents, a status line that says the node is healthy, regular, or aligned is 
 
 Limit. The criterion does not say the capability is undiagnosable from every observation. It is not an all-policy impossibility. A later repair does not certify prior retention. Demur is not a license to widen the interface until the fibre looks constant. Pass 02 and pass 18 killed the status-report overclaim. Pass 16 killed the repair-as-retention overclaim.
 
-U0 is the reason a report can be too coarse. Comparison and coverage can exclude a predicate without identifying which covered case produced the reading (`documentation/grok_passes/grok_passes_0-4_results.md`). `apps/codex_omega_one/README.md` says the local conclusion is strictly weaker than classifying the entire carrier. An agent that has a short report has not thereby seen the carrier.
+U0 is the reason a report can be too coarse. Comparison and coverage can exclude a predicate without identifying which covered case produced the reading (`documentation/grok_passes/grok_passes_0-4_results.md`). `omega_engine_applications/omega_codex_apps/codex_omega_one/README.md` says the local conclusion is strictly weaker than classifying the entire carrier. An agent that has a short report has not thereby seen the carrier.
 
 ## 4. Repeated reports preserve the kernel
 

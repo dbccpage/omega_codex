@@ -1,0 +1,71 @@
+   Compiling omega_kernel v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_kernel)
+   Compiling omega_category_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_category_theory)
+   Compiling linear_algebra v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_linear_algebra)
+   Compiling omega_number_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_number_theory)
+   Compiling omega_functional v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_functional)
+   Compiling omega_policy v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_policy)
+   Compiling omega_types v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_types)
+   Compiling omega_operad_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_operad_theory)
+   Compiling omega_workflows_agents_skills v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_workflows_agents_skills)
+error[E0616]: field `composed` of struct `WorkflowReport` is private
+  --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:67:24
+   |
+67 |         assert!(report.composed.is_none());
+   |                        ^^^^^^^^ private field
+
+error[E0616]: field `findings` of struct `WorkflowReport` is private
+  --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:68:27
+   |
+68 |         assert_eq!(report.findings.len(), 1);
+   |                           ^^^^^^^^ private field
+
+error[E0616]: field `findings` of struct `WorkflowReport` is private
+  --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:69:27
+   |
+69 |         assert_eq!(report.findings[0].code, "UNKNOWN_OPERATION");
+   |                           ^^^^^^^^ private field
+
+error[E0616]: field `findings` of struct `WorkflowReport` is private
+  --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:70:27
+   |
+70 |         assert_eq!(report.findings[0].step_index, Some(0));
+   |                           ^^^^^^^^ private field
+
+error[E0616]: field `findings` of struct `WorkflowReport` is private
+  --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:72:20
+   |
+72 |             report.findings[0].operation,
+   |                    ^^^^^^^^ private field
+
+error[E0616]: field `composed` of struct `WorkflowReport` is private
+   --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:103:27
+    |
+103 |     let composed = report.composed.expect("valid composite");
+    |                           ^^^^^^^^ private field
+
+error[E0616]: field `composed` of struct `WorkflowReport` is private
+   --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:111:21
+    |
+111 |     assert!(refused.composed.is_none());
+    |                     ^^^^^^^^ private field
+
+error[E0616]: field `findings` of struct `WorkflowReport` is private
+   --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:112:24
+    |
+112 |     assert_eq!(refused.findings.len(), 1);
+    |                        ^^^^^^^^ private field
+
+error[E0616]: field `findings` of struct `WorkflowReport` is private
+   --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:113:24
+    |
+113 |     assert_eq!(refused.findings[0].code, "COLOUR_MISMATCH");
+    |                        ^^^^^^^^ private field
+
+error[E0616]: field `findings` of struct `WorkflowReport` is private
+   --> omega_workflows_agents_skills\tests\workflow_step_contract.rs:114:24
+    |
+114 |     assert_eq!(refused.findings[0].step_index, Some(1));
+    |                        ^^^^^^^^ private field
+
+For more information about this error, try `rustc --explain E0616`.
+error: could not compile `omega_workflows_agents_skills` (test "workflow_step_contract") due to 10 previous errors

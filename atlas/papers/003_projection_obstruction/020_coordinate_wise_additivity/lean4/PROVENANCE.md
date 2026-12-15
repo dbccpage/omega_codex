@@ -25,19 +25,19 @@ open manuscript LGGR specialization or upgrade any publication status.
 
 ## File digests (SHA-256)
 
-- `primitive_difference.lean`:
+- `PrimitiveDifference.lean`:
   `73b5b468e5f64a8bdfb778822536e732a01183de02947594b352ea2c6ba12a95`
   (789 lines, 0 sorries)
-- `gs003_core.lean`:
+- `Core.lean`:
   `19e986f3ab9c061ccd5c1c0aab74e79e7848456e2c1fb9b124c48a6a37df91ab`
   (3 lines, 0 sorries)
-- `gs003_coordinate_l1.lean`:
+- `CoordinateL1.lean`:
   `167995fc4b15e64d0b383d40798c44fa5bdb858ba1ff86cbb20fc7e0195e3d8c`
   (1,343 lines, 0 sorries)
-- `gs003_su2_curvature.lean`:
+- `Su2Curvature.lean`:
   `21500c03ecdd77c9acd45688a1cb894c1165497805f1d481a7648bc5cbccb7a9`
   (202 lines, 0 sorries)
-- `gs003_schatten_orthogonal.lean`:
+- `SchattenOrthogonal.lean`:
   `cdae00f003a7fafe59707c825f1c1687ffb41f3e5b0b8a102e8db499ad4a7fa0`
   (261 lines, 0 sorries)
 

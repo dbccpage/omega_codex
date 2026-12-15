@@ -1,0 +1,431 @@
+{
+  "batch_id": "B0417",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0417-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Live OpenRouter requires an injected accounted PFP gateway. AnthropicBackend raises ANTHROPIC_LIVE_UNSUPPORTED. A separate budget controller cannot guarantee the ceiling before dispatch. Explicit mock stays offline.",
+      "scope": "model completion backends",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/model_backends.py",
+          "sha256": "83b0d3cb16814f5af487278e717b9fc2a7de64ac974258fa5427379c11ff4de3",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/model_backends.py",
+          "sha256": "83b0d3cb16814f5af487278e717b9fc2a7de64ac974258fa5427379c11ff4de3",
+          "lines": [
+            68,
+            81
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/model_backends.py",
+          "sha256": "83b0d3cb16814f5af487278e717b9fc2a7de64ac974258fa5427379c11ff4de3",
+          "lines": [
+            158,
+            165
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/model_backends.py",
+          "sha256": "83b0d3cb16814f5af487278e717b9fc2a7de64ac974258fa5427379c11ff4de3",
+          "lines": [
+            198,
+            214
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "ANTHROPIC_LIVE_UNSUPPORTED",
+        "PFP_ACCOUNTED_GATEWAY_REQUIRED",
+        "BUDGET_ENFORCEMENT_UNAVAILABLE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The SHA-256 pin binds executed calculator bytes, not a source-to-binary proof. Missing, refused, or malformed native results have no Python fallback.",
+      "scope": "native functional transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/native_functional.py",
+          "sha256": "18f9669f9583fa6df9aabd30b4e496f66e621c92ed4b5a4d46e00706e2d871ab",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Graph vertices are distinct strings and edges are unique between declared vertices. Weights are positive exact values. Undeclared claim edges are refused. Unasserted edges carry claim zero.",
+      "scope": "native graph functional request",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0417-02"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/native_functional.py",
+          "sha256": "18f9669f9583fa6df9aabd30b4e496f66e621c92ed4b5a4d46e00706e2d871ab",
+          "lines": [
+            83,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "claim edge absent from declared carrier",
+        "duplicate directed edge",
+        "edge weight must be positive"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A digest-pinned executable is required. Digest mismatch or a failed run is unavailable. A native REFUSE keeps its reason. A result must be a PASS envelope with a nonnegative quotient.",
+      "scope": "native graph functional result",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0417-02"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/native_functional.py",
+          "sha256": "18f9669f9583fa6df9aabd30b4e496f66e621c92ed4b5a4d46e00706e2d871ab",
+          "lines": [
+            116,
+            182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "FUNCTIONAL_BOUNDARY_UNAVAILABLE",
+        "NATIVE_FUNCTIONAL_REFUSAL"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Authority is None. Direct Sakana live execution and a custom endpoint raise configuration refusals unless dry_run. A dry run needs no credentials or transport.",
+      "scope": "Sakana completion adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/sakana_adapter.py",
+          "sha256": "614e65d23575d569cafae1c402035c5d991f0896019712d207743c5366dec080",
+          "lines": [
+            1,
+            9
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/sakana_adapter.py",
+          "sha256": "614e65d23575d569cafae1c402035c5d991f0896019712d207743c5366dec080",
+          "lines": [
+            108,
+            112
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "DIRECT_SAKANA_LIVE_UNSUPPORTED",
+        "CUSTOM_SAKANA_ENDPOINT_UNSUPPORTED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "No prompt estimate authorizes spend, and there is no provider dollar cap. Thinking, tools, fallbacks, and non-pilot bounds are refused. A clock past the tariff validity requires reverification.",
+      "scope": "bounded Anthropic transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_bounded.py",
+          "sha256": "3c78e3558131828c42e536e0ce6d971ba8288d80353a86c26e28ce335cf58423",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_bounded.py",
+          "sha256": "3c78e3558131828c42e536e0ce6d971ba8288d80353a86c26e28ce335cf58423",
+          "lines": [
+            74,
+            88
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_bounded.py",
+          "sha256": "3c78e3558131828c42e536e0ce6d971ba8288d80353a86c26e28ce335cf58423",
+          "lines": [
+            99,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "ANTHROPIC_HARD_BOUND_UNSUPPORTED",
+        "ANTHROPIC_TARIFF_REVERIFICATION_REQUIRED",
+        "ANTHROPIC_ADMISSION_MISMATCH",
+        "ANTHROPIC_MODEL_BOUND_CHANGED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The five-minute cache is opt-in and does not authorize spend from a hit or refund. An empty prefix is refused. Admission mismatch or an expired tariff stops dispatch.",
+      "scope": "cached Anthropic transport",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0417-06"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_cached_bounded.py",
+          "sha256": "7be27da4b8076dd076f59a81463fad59a4296e33a4edc5770dbd9baeba978411",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_cached_bounded.py",
+          "sha256": "7be27da4b8076dd076f59a81463fad59a4296e33a4edc5770dbd9baeba978411",
+          "lines": [
+            58,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "ANTHROPIC_CACHE_PREFIX_EMPTY",
+        "ANTHROPIC_ADMISSION_MISMATCH",
+        "ANTHROPIC_TARIFF_REVERIFICATION_REQUIRED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Message builders open no sockets and carry authority None. A blank key, empty model, nonpositive max_tokens, unpreservable role order, or unsupported sampling is a configuration error.",
+      "scope": "Anthropic message builders",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_messages.py",
+          "sha256": "b2a65d82b5be1d56b4f5e5846ea6f46557ef752226747ba0a48b8d15bc49ad79",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_messages.py",
+          "sha256": "b2a65d82b5be1d56b4f5e5846ea6f46557ef752226747ba0a48b8d15bc49ad79",
+          "lines": [
+            79,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "ANTHROPIC_API_KEY required for live anthropic",
+        "ANTHROPIC_55_SAMPLING_UNSUPPORTED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Structured Anthropic output keeps the full-context liability bound. The decoding schema must match the batch format. A stop reason other than end_turn is a terminal transport failure.",
+      "scope": "structured Anthropic transport",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0417-06"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_structured_bounded.py",
+          "sha256": "551c1e74bb6c6ce09f1edd1c786c6a5cd9d9a902cf82d72a7e8428f3b9d32609",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/anthropic_structured_bounded.py",
+          "sha256": "551c1e74bb6c6ce09f1edd1c786c6a5cd9d9a902cf82d72a7e8428f3b9d32609",
+          "lines": [
+            12,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "ANTHROPIC_BATCH_SCHEMA_MISMATCH",
+        "ANTHROPIC_STRUCTURED_OUTPUT_INCOMPLETE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The ledger stores budget state, not prompts, replies, or keys. Charges are nonnegative exact integers within the frozen limit. A differing stored limit is refused. Writes use synchronous FULL.",
+      "scope": "provider budget ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/budget_ledger.py",
+          "sha256": "58028cc8fe1873469200ec224d9c56fc071c4eda2b4fcf97e301728398bbb0da",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/budget_ledger.py",
+          "sha256": "58028cc8fe1873469200ec224d9c56fc071c4eda2b4fcf97e301728398bbb0da",
+          "lines": [
+            14,
+            37
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/budget_ledger.py",
+          "sha256": "58028cc8fe1873469200ec224d9c56fc071c4eda2b4fcf97e301728398bbb0da",
+          "lines": [
+            61,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "precharge exceeds reserved spend",
+        "BudgetExceeded",
+        "ledger budget limit differs from configured limit"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0417-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Credential lookup has authority None and reads only an explicit file, the environment, or two checkout env files. An unreadable file or an unquoted inline comment is refused. Values are omitted from refusals.",
+      "scope": "provider credential source",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/credential_source.py",
+          "sha256": "6d4e15a3baedd96f4ef20c911d6689ff7e9b8dc4cea6c839e9fa76f0a90e70c9",
+          "lines": [
+            1,
+            22
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/credential_source.py",
+          "sha256": "6d4e15a3baedd96f4ef20c911d6689ff7e9b8dc4cea6c839e9fa76f0a90e70c9",
+          "lines": [
+            93,
+            112
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/credential_source.py",
+          "sha256": "6d4e15a3baedd96f4ef20c911d6689ff7e9b8dc4cea6c839e9fa76f0a90e70c9",
+          "lines": [
+            131,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "ENV_FILE_UNREADABLE",
+        "ENV_VALUE_INLINE_COMMENT"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

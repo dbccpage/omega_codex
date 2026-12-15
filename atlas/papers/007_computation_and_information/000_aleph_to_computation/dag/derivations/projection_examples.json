@@ -1,0 +1,304 @@
+{
+  "authority_effect": "None",
+  "readings": [
+    {
+      "source_id": "SRC-2c77f33e5ea1a3a3",
+      "path": "dag/derivations/06_wdp/der_89_wdp_local_to_global_confluence_and_normal_form_quotient.md",
+      "sha256": "c110b61ff66bd61f2671d258ddf024a74a9f36ee2dbaeb3ca0ed00926e33b8f8",
+      "line": 50,
+      "anchor": "Reading for presentations",
+      "finding": "Supplied reachable normal forms and confluence decide equivalence mathematically. The Fin 4 countermodel separates local from global confluence without termination. Equality testing and computing a representative each require terms.",
+      "credit": "Omega Codex DER-89. The manuscript credits an adaptation of 19L57G1 InternalQuotienting at 217130a."
+    },
+    {
+      "source_id": "SRC-2ee5c47608296939",
+      "path": "dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md",
+      "sha256": "859ddc95689d839372ed70137e703b1ef35b66b19fe98837966e7e1cf3f981ea",
+      "line": 63,
+      "anchor": "What the nearest derived nodes give",
+      "finding": "A half-carrier bit selects one of two lifts. The thread type of the specified dyadic tower does not supply a physical continuum. The historical node owns no Lean theorem of its own.",
+      "credit": "Omega Codex OWE-10, with stagewise results attributed to its cited neighbours."
+    },
+    {
+      "source_id": "SRC-f1c993f6e63cd216",
+      "path": "dag/derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
+      "sha256": "114d39d1bae8c81de0b0f00e9552e1df14fe9c9ba8628a980aa5b1344d49d267",
+      "line": 32,
+      "anchor": "Relaxed optimum not unique on B",
+      "finding": "Independent projector pairs in fixture A identify the fitted Gram matrix; orthogonal transformations of weights can preserve it. In B positive semidefinite matrices of rank two and three fit one target. The finite computation does not price selecting the basis.",
+      "credit": "Omega Codex DER-363, based on the proposal by Jeremy H. Carroll dated 2026-11-13."
+    },
+    {
+      "source_id": "SRC-690e419ac8ab2084",
+      "path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "sha256": "053533d8f4b19706fc5484fed69c0f3cf62f5222ac95cec75a46e1a066f85482",
+      "line": 88,
+      "anchor": "Correction kept from the proposal",
+      "finding": "The rank cap may be nonconvex even after fixing the basis. General tensor-hardness results supply no reduction here. The reported float fits bound attained errors and do not establish optimality.",
+      "credit": "Jeremy H. Carroll, 2026-11-13. The source credits Syed Asad Ali for the public basis used in the separate reported fit and cites Håstad and Hillar–Lim for general tensor hardness."
+    },
+    {
+      "source_id": "SRC-e4b789cc74e6e575",
+      "path": "omega_engine_applications/omega_codex_apps/codex_search/atlas/README.md",
+      "sha256": "1f6246cd858d85bcdf9f07ff4159980702a4e1804cef32feb102002257b704b3",
+      "line": 19,
+      "anchor": "Choose a slice",
+      "finding": "Snapshot, span and content hash preserve attribution when a claim moves. A registered test or term supplier in a packet does not establish current execution.",
+      "credit": "Omega Codex atlas guide and local research memory."
+    },
+    {
+      "source_id": "SRC-8169fb756ef21925",
+      "path": "lean4/Computation/ModularDigons.lean",
+      "sha256": "a75cc654ffeffecfdbca0280a82e2c2b635d100bb10be8ffef4a2d1f597b0410",
+      "line": 49,
+      "anchor": "theorem digon_cost",
+      "finding": "The equal-endpoint bit determines the cost of every modular edge gadget. At modulus three the report can hide which target equation held.",
+      "credit": "Omega Codex, DER-16208 and Computation.ModularDigons."
+    }
+  ],
+  "fixture_source": {
+    "source": {
+      "path": "code/rust/src/checks/checks_g07/src/check_fixed_basis_fit.rs",
+      "sha256": "dbe35ef2a8e1e529cec06da721d68245fcabc3f51e6ddf0c4e92c5083fce6dc2"
+    },
+    "archived_test": {
+      "path": "code/rust/src/checks/checks_g07/tests/test_fixed_basis_fit.rs",
+      "sha256": "70e37b3281544bed1d276921c3689a9d5b02169415e269c0fe8b3645f491c926"
+    }
+  },
+  "node_sources": {
+    "CMP-007": [
+      "SRC-2c77f33e5ea1a3a3"
+    ],
+    "CMP-013": [
+      "SRC-f1c993f6e63cd216",
+      "SRC-690e419ac8ab2084"
+    ],
+    "CMP-021": [
+      "SRC-2ee5c47608296939"
+    ],
+    "CMP-022": [
+      "SRC-f1c993f6e63cd216",
+      "SRC-690e419ac8ab2084"
+    ],
+    "CMP-002": [
+      "SRC-703b94105c62e750"
+    ],
+    "CMP-009": [
+      "SRC-703b94105c62e750"
+    ],
+    "CMP-015": [
+      "SRC-8169fb756ef21925"
+    ],
+    "CMP-016": [
+      "SRC-8169fb756ef21925"
+    ]
+  },
+  "finite_replay": {
+    "fixed_basis_weight_rows": [
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "fixed_basis_gram_ranks": [
+      2,
+      3,
+      3,
+      3
+    ],
+    "tensor_entries": 16,
+    "reachable_normal_forms_from_zero": [
+      2,
+      3
+    ],
+    "dyadic_fibers": 528
+  },
+  "local_replay": "code/check_projection_examples.py",
+  "packet": {
+    "id": "DER-363",
+    "snapshot": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+    "source_span": [
+      29,
+      34
+    ],
+    "source_blob_sha256": "114d39d1bae8c81de0b0f00e9552e1df14fe9c9ba8628a980aa5b1344d49d267",
+    "status": "Registered Rust checks, no current execution receipt in the packet; independent local finite replay covers the named cases."
+  },
+  "edge_decks": [
+    {
+      "vertices": 4,
+      "labelled_graphs": 64,
+      "isomorphism_classes": 11,
+      "weighted_twin_reconstructions": 11,
+      "duplicate_vertex_deletions": 17,
+      "decks": 9,
+      "ambiguous_decks": 2,
+      "ambiguous_sizes_in_edges": [
+        2,
+        3
+      ]
+    },
+    {
+      "vertices": 5,
+      "labelled_graphs": 1024,
+      "isomorphism_classes": 34,
+      "weighted_twin_reconstructions": 34,
+      "duplicate_vertex_deletions": 53,
+      "decks": 32,
+      "ambiguous_decks": 2,
+      "ambiguous_sizes_in_edges": [
+        2,
+        3
+      ]
+    },
+    {
+      "vertices": 6,
+      "labelled_graphs": 32768,
+      "isomorphism_classes": 156,
+      "weighted_twin_reconstructions": 156,
+      "duplicate_vertex_deletions": 232,
+      "decks": 154,
+      "ambiguous_decks": 2,
+      "ambiguous_sizes_in_edges": [
+        2,
+        3
+      ]
+    }
+  ],
+  "edge_reconstruction_reading": {
+    "source_id": "SRC-703b94105c62e750",
+    "sha256": "170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196",
+    "pages": [
+      1,
+      47
+    ],
+    "scope": "Full reading of the 47-page PDF including the three estimates in Section 9. Finite replays cover proper spanning-subgraph counts and weighted open-twin quotients. The dense theorem has no full local reconstruction.",
+    "credit": "Cogentic using Gemini 4, Google LLC, CC-BY-4.0. See the release manifest for harness contributors and revision.",
+    "local_twin_checks": {
+      "source_sha256": {
+        "code/OpenTwins.lean": "c7755b4b8e58fcf4d26f05d9ce8bbdc3c442cf4c6302c25d8627aa144a814504",
+        "code/open_twins.rs": "0265a535f9c2736afb9ce1d1545080dc6345ba88775f699f4fb1041af9e295b6"
+      },
+      "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "axioms": {
+        "ComputationReview.OpenTwins.no_edge_within": [],
+        "ComputationReview.OpenTwins.adjacency_on_classes": [],
+        "ComputationReview.OpenTwins.deleting_one_twin": []
+      },
+      "rust_tests": [
+        "open_twin_quotient_omits_class_sizes"
+      ]
+    },
+    "fourier_signs": {
+      "page_definition": 22,
+      "page_proof": 23,
+      "plus_index_derivative": "1/2",
+      "minus_index_derivative": "-1/2"
+    }
+  },
+  "point_sampling": {
+    "source_id": "SRC-5de0d7a18adcb505",
+    "sha256": "fba12f4d5e98152d52226887c4af2606039725f898bffecbc8a4d91ccaf9d0d7",
+    "page": 16,
+    "finite_replay": {
+      "modulus": 17,
+      "fiber_sizes": [
+        1,
+        2,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "points": 15,
+      "equiprobable_trials": 34,
+      "accepting_trials": 15,
+      "conditional_point_probability": "1/15",
+      "naive_conditional_probabilities": {
+        "1": "1/9",
+        "2": "1/18"
+      }
+    }
+  },
+  "modular_digons": {
+    "source_id": "SRC-8169fb756ef21925",
+    "archived_receipt": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.json",
+    "archive_sha256": "c0e35c55349b7cf701b09bb4041e91c6ac716989e8594f311cfd486b35b12dfd",
+    "finite_replay": {
+      "moduli": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ordered_pairs": 203,
+      "targets_at_three": [
+        2,
+        1
+      ]
+    }
+  },
+  "bundle_values": {
+    "authority_effect": "None",
+    "source_id": "SRC-7b22e03b04ce18fb",
+    "sha256": "f49ea5630c1aaead322a0b7f87ac145181af4e86c574df5965cf9e30ba7b31aa",
+    "local_replay": {
+      "source_sha256": {
+        "code/BundleValues.lean": "67a6465c8d1420b58f2f96fe47c1150b56a3acee3e95a3ab14612cd8320eb46e",
+        "code/bundle_values.rs": "4bf74b97857eea0f42ed4357f05bb996c595be29b18e3cb1fe572c9135040ac4",
+        "code/PairMarginals.lean": "ffe279a68e329c11c867eb29cd4ffc03cc4578be7310a2e31d2c1e4e45ce7219",
+        "code/pair_marginals.rs": "b4d169aca69e498cff7c8d6c363c11dac49089f4e115a2c8d8c0af4956b18be8"
+      },
+      "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "axioms": {
+        "BundleValues.decomposition": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BundleValues.determined_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BundleValues.nonempty_count": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "rust_tests": [
+        "classical_control_has_unit_raw_defect",
+        "enumerate_every_fair_pair_table",
+        "reports_determine_exactly_affine_bundle_values",
+        "unit_demand_separates_lotteries_at_the_same_marginals"
+      ]
+    }
+  }
+}

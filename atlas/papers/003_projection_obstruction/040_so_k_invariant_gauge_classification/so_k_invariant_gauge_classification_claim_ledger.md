@@ -57,14 +57,14 @@ This ledger catalogs every claim in `GS-002` with its type, governing hypotheses
 
 **Lean Mechanization Roots (`gs002` / `GS002`):**
 
-* `lean4/gs002_l003_01_triangle_separation.lean`: exact rational identities for normalized triangle separation.
-* `lean4/gs002_l003_02_s_ok_local_gauge.lean`: abstract unit-transitivity-to-sphere-constancy, radial collapse, and SO(2) circle transitivity.
-* `lean4/gs002_l003_03_weighted_cycle_quotient.lean`: circulation-class algebra, normalized and weighted single-cycle quotient lower bounds.
-* `lean4/gs002_l003_04_edge_decomposition.lean`: finite edge-decomposition under strong disjoint-support splitting (PL-003-A).
-* `lean4/gs002_l003_05_mixed_closure_bound.lean`: abstract closure-repair invariance and order-theoretic quotient/infimum step.
-* `lean4/gs002_l003_06_mixed_duality_weak.lean`: abstract weak-duality/certificate kernel for divergence-free witnesses.
-* `lean4/gs002_l003_07_cycle_exactness.lean`: anchored finite-cycle exactness and cycle repair equivalence.
-* `lean4/gs002_core.lean`: central library imports and exported definitions.
+* `lean4/TriangleSeparation.lean`: exact rational identities for normalized triangle separation.
+* `lean4/SOkLocalGauge.lean`: abstract unit-transitivity-to-sphere-constancy, radial collapse, and SO(2) circle transitivity.
+* `lean4/WeightedCycleQuotient.lean`: circulation-class algebra, normalized and weighted single-cycle quotient lower bounds.
+* `lean4/EdgeDecomposition.lean`: finite edge-decomposition under strong disjoint-support splitting (PL-003-A).
+* `lean4/MixedClosureBound.lean`: abstract closure-repair invariance and order-theoretic quotient/infimum step.
+* `lean4/MixedDualityWeak.lean`: abstract weak-duality/certificate kernel for divergence-free witnesses.
+* `lean4/CycleExactness.lean`: anchored finite-cycle exactness and cycle repair equivalence.
+* `lean4/Core.lean`: central library imports and exported definitions.
 
 ---
 

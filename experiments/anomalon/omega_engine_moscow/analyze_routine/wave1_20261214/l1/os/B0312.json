@@ -1,0 +1,828 @@
+{
+  "batch_id": "B0312",
+  "structure": "os",
+  "records": [
+    {
+      "id": "os-B0312-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Every aggregate mutation appends lifecycle events, updates the snapshot, and writes dispatch intents in one BEGIN IMMEDIATE transaction. Event rows are append-only by trigger.",
+      "scope": "SqliteTaskStore mutations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [1, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [113, 123]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-02",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "The per-task chain proves internal consistency only. Callers must pin a tip outside this database to detect tail truncation.",
+      "scope": "SqliteTaskStore event chain",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [5, 7]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "On-disk stores use WAL and synchronous FULL. Every store sets busy timeout 30000 and foreign keys. Memory databases skip the WAL pragmas. Default path is :memory:.",
+      "scope": "SqliteTaskStore connection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [40, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Schema setup issues BEGIN IMMEDIATE while already inside the connection transaction started at initialization."]
+    },
+    {
+      "id": "os-B0312-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Events reject update and delete. Outbox rows reject delete. An outbox update may set the first delivery timestamp only; identity fields and a second delivery abort.",
+      "scope": "oeos_events_v1 and oeos_outbox_v1 triggers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [113, 144]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Outbox ids digest schema omega.oeos.outbox-intent.v1 over destination events.oeos.v1 and the event digest. Each inserted event also inserts an undelivered outbox row.",
+      "scope": "SqliteTaskStore outbox",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [38, 38]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [152, 188]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "create accepts only an exact TaskAggregateV1 at version 1. A reused idempotency key with a different envelope digest is IDEMPOTENCY_CONFLICT; the same content returns the loaded task.",
+      "scope": "SqliteTaskStore.create",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [190, 214]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The create INSERT omits encrypted_input_ref_json."]
+    },
+    {
+      "id": "os-B0312-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A matching idempotency row whose task cannot load is STORE_CORRUPT. A new task id that already exists is TASK_ID_CONFLICT. SQLite failures become TASK_CREATE_FAILED.",
+      "scope": "SqliteTaskStore.create failures",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [209, 256]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "save refuses a non-exact aggregate or an expected version that is not a lower int. TASK_NOT_FOUND, CONCURRENCY_CONFLICT, and AGGREGATE_IDENTITY_DRIFT stop the write.",
+      "scope": "SqliteTaskStore.save preconditions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [258, 289]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [321, 324]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-09",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "save appends only events after the expected version and refuses EVENT_PREFIX_MISMATCH when stored digests differ from that prefix. SQLite errors become TASK_SAVE_FAILED.",
+      "scope": "SqliteTaskStore.save event prefix",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [290, 333]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["save writes encrypted_input_ref as canonical JSON, or null when absent."]
+    },
+    {
+      "id": "os-B0312-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "load reads the snapshot and event prefix in one BEGIN, rejects noncanonical JSON, and refuses EVENT_DIGEST_MISMATCH or AGGREGATE_DIGEST_MISMATCH when indexed digests differ.",
+      "scope": "SqliteTaskStore.load",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [335, 427]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "tasks_in_state requires exact TaskStateV1. pending_outbox accepts limits 1 through 10000 and returns undelivered rows. Delivery of a non-pending id is OUTBOX_NOT_PENDING.",
+      "scope": "SqliteTaskStore queries and delivery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [430, 469]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "diagnostic reports HEALTHY only when PRAGMA quick_check is ok, otherwise DEGRADED, plus pending_outbox and task_count.",
+      "scope": "SqliteTaskStore.diagnostic",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_task_store.py",
+          "sha256": "36fe95a76299f301f1141c554629ab977d84493680c9a3c803a0393dff93aebb",
+          "lines": [471, 486]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "chmod is not access-control evidence. A protected DACL uses one full-control ACE for the current user, SDDL D:P(A;;FA;;;{sid}). AuthorityEffect is None.",
+      "scope": "Windows owner-only state DACL",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/windows_acl.py",
+          "sha256": "6611efb6ccead741e6cbbfc57c8784351bb93017e07dbf6d6c20499cab130c04",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/windows_acl.py",
+          "sha256": "6611efb6ccead741e6cbbfc57c8784351bb93017e07dbf6d6c20499cab130c04",
+          "lines": [26, 32]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/windows_acl.py",
+          "sha256": "6611efb6ccead741e6cbbfc57c8784351bb93017e07dbf6d6c20499cab130c04",
+          "lines": [173, 178]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "protect_owner_only and verify_owner_only refuse a non-plain file or symlink as INVALID_STATE_FILE, and non-win32 as WINDOWS_ACL_PLATFORM_UNAVAILABLE.",
+      "scope": "Windows ACL path and platform",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/windows_acl.py",
+          "sha256": "6611efb6ccead741e6cbbfc57c8784351bb93017e07dbf6d6c20499cab130c04",
+          "lines": [35, 39]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/windows_acl.py",
+          "sha256": "6611efb6ccead741e6cbbfc57c8784351bb93017e07dbf6d6c20499cab130c04",
+          "lines": [173, 175]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/windows_acl.py",
+          "sha256": "6611efb6ccead741e6cbbfc57c8784351bb93017e07dbf6d6c20499cab130c04",
+          "lines": [229, 231]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-15",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The applied descriptor must replay equal to the expected SDDL or WINDOWS_ACL_REPLAY_MISMATCH. Evidence is protected true, ace_count 1, and sha256 of the observed SDDL text.",
+      "scope": "OwnerOnlyAclEvidence replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/windows_acl.py",
+          "sha256": "6611efb6ccead741e6cbbfc57c8784351bb93017e07dbf6d6c20499cab130c04",
+          "lines": [217, 242]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-16",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The Python seam must match binary --describe-runtime schema omega.symbol-game.runtime-description.v2 with authority_effect None. Bindings and byte ceilings must equal the published actions.",
+      "scope": "runtime contract drift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_runtime_contract_drift.py",
+          "sha256": "c07e2e9910bb46c60d4a308f58589575894c7dbc89f3bccaaff645eb69e4181b",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_runtime_contract_drift.py",
+          "sha256": "c07e2e9910bb46c60d4a308f58589575894c7dbc89f3bccaaff645eb69e4181b",
+          "lines": [32, 56]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-17",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Advertised adapter names in the runtime description must equal the adapters list from a second --describe-runtime. The comparison skips when the host binary is not built.",
+      "scope": "runtime contract adapters",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_runtime_contract_drift.py",
+          "sha256": "c07e2e9910bb46c60d4a308f58589575894c7dbc89f3bccaaff645eb69e4181b",
+          "lines": [19, 22]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_runtime_contract_drift.py",
+          "sha256": "c07e2e9910bb46c60d4a308f58589575894c7dbc89f3bccaaff645eb69e4181b",
+          "lines": [59, 65]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-18",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Rust oeos_verify_event_chain must equal Python verify_event_chain on each case: final state, or the same refusal code and message. AuthorityEffect is None.",
+      "scope": "native event-chain parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_native_event_chain_parity.py",
+          "sha256": "073dd9bc230175b322027a9ba46e1f3455f560720285818abc68648ebfc87d40",
+          "lines": [1, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_native_event_chain_parity.py",
+          "sha256": "073dd9bc230175b322027a9ba46e1f3455f560720285818abc68648ebfc87d40",
+          "lines": [241, 247]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-19",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "The parity case table has 1087 cases from seed 20261109 and is pinned to SHA-256 6a89a5ef3316a058de2c8634fd55e366401c702507242c38cb6ab9da2a047379.",
+      "scope": "native event-chain case table",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_native_event_chain_parity.py",
+          "sha256": "073dd9bc230175b322027a9ba46e1f3455f560720285818abc68648ebfc87d40",
+          "lines": [35, 37]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_native_event_chain_parity.py",
+          "sha256": "073dd9bc230175b322027a9ba46e1f3455f560720285818abc68648ebfc87d40",
+          "lines": [207, 219]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-20",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The case table must include OK, EMPTY_EVENT_CHAIN, INVALID_EVENT, INVALID_EVENT_STATE, SCHEMA_MISMATCH, INVALID_FIELD, INVALID_TIMESTAMP, EVENT_DIGEST_MISMATCH, EVENT_SEQUENCE_MISMATCH, EVENT_CHAIN_BROKEN, INVALID_INITIAL_EVENT, EVENT_STATE_CHAIN_BROKEN, and ILLEGAL_TASK_TRANSITION.",
+      "scope": "native event-chain refusal coverage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_native_event_chain_parity.py",
+          "sha256": "073dd9bc230175b322027a9ba46e1f3455f560720285818abc68648ebfc87d40",
+          "lines": [222, 238]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-21",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The native invoke-daemon stream refuses malformed JSON with DAEMON_INPUT_NOT_JSON or DAEMON_REQUEST_INVALID and then answers a later valid canonical_wire request.",
+      "scope": "symbol-game invoke-daemon stream",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [1, 16]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [59, 117]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["This stream is the native symbol-game invoke-daemon, not LocalOeosDaemon."]
+    },
+    {
+      "id": "os-B0312-22",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Blank and whitespace lines produce no daemon response. The next success still matches request_id_sha256 of the following request, so the stream does not desynchronize.",
+      "scope": "invoke-daemon whitespace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [123, 178]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-23",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Missing fields, extra fields, and wrong types are DAEMON_REQUEST_INVALID. Schema v999 is RUNTIME_REQUEST_SCHEMA_MISMATCH. The daemon still accepts a following valid request.",
+      "scope": "invoke-daemon schema deviations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [184, 289]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-24",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Unknown actions are RUNTIME_ACTION_UNSUPPORTED. A non-list matrix is LINEAR_ALGEBRA_REFUSED. A non-boolean lggr payload is LGGR_CLASSIFY_PARSE_ERROR. Bindings still echo.",
+      "scope": "invoke-daemon action error paths",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [295, 350]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-25",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A 100-turn burst keeps FIFO success and refusal lines. Blank lines add no response. shutdown returns status shutting_down and the process exits 0.",
+      "scope": "invoke-daemon burst",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [369, 469]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-26",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A line past the stated 12587008-byte ceiling, exercised at 13 MiB, is RUNTIME_REQUEST_TOO_LARGE, and a later canonical_wire request still succeeds.",
+      "scope": "invoke-daemon oversized lines",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [476, 510]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-27",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The Python seam refuses a forged request_id_sha256 as HOST_REQUEST_ID_MISMATCH, a corrupted input_digest as HOST_INPUT_BINDING_MISMATCH, and a wrong binary hash as HOST_BINARY_MISMATCH.",
+      "scope": "FFI universal binding checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [516, 591]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-28",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "After the persistent daemon child is killed, the next invoke_runtime respawns it and succeeds. Three crash cycles use three distinct process ids.",
+      "scope": "RustSymbolGameHost daemon worker",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_daemon_adversarial_stress.py",
+          "sha256": "26704d45687b853ef26dc738643910ed8034d29c18288f894f3af508d86e9224",
+          "lines": [594, 621]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-29",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "describe identifies logical_id omega-symgam-host, authority None, evidence ceiling LocalReplay, and modes --describe, classify-board, and detect.",
+      "scope": "SymgamHost.describe",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [44, 50]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-30",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A missing binary returns HOST_BINARY_NOT_FOUND. OMEGA_SYMBOL_GAME_HOST must not answer every lookup; each environment variable selects only the binary it names.",
+      "scope": "symgam host binary lookup",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [53, 88]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-31",
+      "kind": "law",
+      "modality": "test",
+      "statement": "LOCAL_CURVATURE sets gauge_moves_can_help false, admits CARRIER_CHANGE, excludes ACCEPT_WITNESS, and carries a nonzero syndrome witness.",
+      "scope": "symgam local curvature",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [94, 108]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-32",
+      "kind": "law",
+      "modality": "test",
+      "statement": "GAUGE_EXACT sets gauge_moves_can_help true, admissible_repairs exactly ACCEPT_WITNESS, and witness kind lambda.",
+      "scope": "symgam gauge-exact verdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [111, 118]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "GLOBAL_H1_OBSTRUCTION sets gauge help false, admits SPLIT_CARRIER, and uses witness kind separator.",
+      "scope": "symgam global obstruction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [121, 128]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-34",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "BOARD_INVALID admits only REDECLARE_BOARD, even for an all-zero cochain. Ragged boards and dimension mismatches are refused without interpretation.",
+      "scope": "symgam invalid boards",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [131, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["A ragged board refuses with D0_MALFORMED or BOARD_SHAPE_MISMATCH. The dimension-mismatch test names no code."]
+    },
+    {
+      "id": "os-B0312-35",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Classify verdicts carry authority_effect None and evidence_ceiling LocalReplay.",
+      "scope": "symgam verdict ceiling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [143, 148]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-36",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A clean candidate has empty findings and no strongest disposition. verified true is REFUSE class SELF_CERTIFICATION. Exhaustion is flagged only when unexplored branches remain.",
+      "scope": "symgam detect dispositions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [166, 194]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-37",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Detection findings carry a locus and must not contain repair, patch, fix, or replacement. Repeated detection of the same candidate is identical.",
+      "scope": "symgam detection versus repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [197, 212]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0312-38",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An oversized detect request is HOST_REQUEST_TOO_LARGE before the host process runs.",
+      "scope": "symgam detect size ceiling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/tests/test_symgam_host.py",
+          "sha256": "3278c15d38c8248684b23554e0b3bed4dcc2f09e7b0b603f406e8222351b8ffb",
+          "lines": [215, 218]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

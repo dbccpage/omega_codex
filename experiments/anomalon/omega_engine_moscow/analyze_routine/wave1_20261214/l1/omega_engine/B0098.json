@@ -1,0 +1,1310 @@
+{
+  "batch_id": "B0098",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0098-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Ports, not bindings Prime is reached through three traits \u2014 PrimeIntakePort, PrimeDescentPort, PrimeContinuationPort \u2014 so the seam does not force a dependency direction.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            1,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-02",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Note that the two use different prefixes \u2014 intake refuses with REFUSED_, the seven-step declaration order refuses with REFUSE_ \u2014 and that distinction is preserved rather than normalized away.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            1,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This schema is retained only so existing packets can be recognised and refused; it must never gate.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam::LGGR_EPK_OBSERVATION_SCHEMA",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            55,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "V1 is refused; VerifiedContinuationContextV2 is the gating path.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam::V1_QUARANTINE_REASON",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            68,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AdapterInadequate counts as a refusal for admission purposes: upstream records it in the loss ledger and does not return ACCEPT_DECLARATION.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam::is_refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            109,
+            112
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Note the REFUSE_ prefix: upstream validate_declaration_order uses it, while intake uses REFUSED_.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam::PrimeDeclarationOutcome",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            163,
+            168
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Upstream predicate, preserved exactly: budget - delta_control >=.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam::has_budget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            575,
+            580
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_local_green_global_red_lggr::prime_seam::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+          "sha256": "155e835bc52f36b859c970faae32e317fc04486745534fbdbfbf76d792e397e3",
+          "lines": [
+            973,
+            974
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The host crate (omega_epk) does NOT depend on omega_sweep_kernel or omega_certifiers.",
+      "scope": "omega_local_green_global_red_lggr",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+          "sha256": "f130942500af298976fe3855f0476ec5455f1ba7c2accb6e776a2957aeb62767",
+          "lines": [
+            1,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No public function returns a Certificate; registry operations remain evidence-only and have no authority effect.",
+      "scope": "omega_local_green_global_red_lggr",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+          "sha256": "f130942500af298976fe3855f0476ec5455f1ba7c2accb6e776a2957aeb62767",
+          "lines": [
+            1,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-11",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Product-local terminal stamping and checked-packet certification are evidence-only; authority requires the separate authenticated host promotion contract.",
+      "scope": "omega_local_green_global_red_lggr::record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This module has no dependency on those paths.",
+      "scope": "omega_local_green_global_red_lggr::record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Local opaque id for a Q^1 residual class.",
+      "scope": "omega_local_green_global_red_lggr::record::Q1ClassId",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            14,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Computed by crate::residual_families::wire::derive_q1_class_id as a deterministic blake3-derived digest over the shape-relevant accessors of omega_functional::phi1::VerifiedExactPhi1 (specifically .value() and .d0(); see S7b).",
+      "scope": "omega_local_green_global_red_lggr::record::Q1ClassId",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            14,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Local opaque id for a Gamma_2 closure-defect class.",
+      "scope": "omega_local_green_global_red_lggr::record::Gamma2ClassId",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            46,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Computed by crate::residual_families::wire::derive_gamma2_class_id as a deterministic blake3-derived digest over the shape-relevant accessors of omega_functional::gamma2::ExactGamma2Result (specifically .value() and .d0(); see S7b).",
+      "scope": "omega_local_green_global_red_lggr::record::Gamma2ClassId",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            46,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One residual-class record: a hashed shape key plus the prior (q1_class_id, gamma2_class_id) hit and a hit counter.",
+      "scope": "omega_local_green_global_red_lggr::record::ResidualClassRecord",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            76,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The stored total equals the sum of the per-class counters.",
+      "scope": "omega_local_green_global_red_lggr::record::ClassHitLedger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+          "sha256": "8bd684001ed2e879daba5789268f8f87082422093558bada4f8e0368061ea403",
+          "lines": [
+            128,
+            130
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "NOT a Phi_1 measurement \u2014 the system-wide Phi_1 closure for the packet's Q^1 depends on consumer-side wiring (omega_solvers, omega_epk, omega_symbol_game consulting crate::residual_families::FamilyRegistry::lookup before re-deriving).",
+      "scope": "omega_local_green_global_red_lggr::recurrence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+          "sha256": "6a35600f7e917793d66c54f8c0978a560c74ae1474dd5b8d2ac04558533eda33",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-20",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "That wiring is defer: PD-RF-PHI1-WIRING -> successor packet omega_residual_families_wiring_packet.md (not yet authored).",
+      "scope": "omega_local_green_global_red_lggr::recurrence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+          "sha256": "6a35600f7e917793d66c54f8c0978a560c74ae1474dd5b8d2ac04558533eda33",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-21",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Number of distinct shape keys in reg whose hits >=.",
+      "scope": "omega_local_green_global_red_lggr::recurrence::registry_hit_recurrence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+          "sha256": "6a35600f7e917793d66c54f8c0978a560c74ae1474dd5b8d2ac04558533eda33",
+          "lines": [
+            12,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Downstream consumers (solvers / EPK / Symbol Game) closing Phi_1 system-wide would require this module's lookup to be CALLED before re-deriving residuals, which is defer: PD-RF-PHI1-WIRING and out of scope for the registry crate itself.",
+      "scope": "omega_local_green_global_red_lggr::recurrence::registry_hit_recurrence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+          "sha256": "6a35600f7e917793d66c54f8c0978a560c74ae1474dd5b8d2ac04558533eda33",
+          "lines": [
+            12,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Split registry hits into once and recurrent, and match registry_hit_recurrence.",
+      "scope": "omega_local_green_global_red_lggr::recurrence::partition_registry_exercise",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+          "sha256": "6a35600f7e917793d66c54f8c0978a560c74ae1474dd5b8d2ac04558533eda33",
+          "lines": [
+            51,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The d_0 gauge surface (packet \u00a73): lookup and record.",
+      "scope": "omega_local_green_global_red_lggr::registry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Result of consulting a shape key before class ids are derived.",
+      "scope": "omega_local_green_global_red_lggr::registry::FamilyConsultation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            26,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-26",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The fields are private so a caller cannot fabricate a pre-replay lookup.",
+      "scope": "omega_local_green_global_red_lggr::registry::FamilyConsultation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            26,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-27",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Snapshot of the prior record, when the lookup hit.",
+      "scope": "omega_local_green_global_red_lggr::registry::prior",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            42,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Whether the lookup hit before exact class-id derivation.",
+      "scope": "omega_local_green_global_red_lggr::registry::was_hit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            48,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-29",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Callers must still replay the current exact evidence and reconcile it through wire::reconcile_verified.",
+      "scope": "omega_local_green_global_red_lggr::registry::consult",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            76,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_local_green_global_red_lggr::registry::BoundaryRecordbca7117f",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            138,
+            141
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-31",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_local_green_global_red_lggr::registry::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+          "sha256": "96337725ef84f28d07fbc8e740206227fa898d2bb224c2454ff8e3e44120d30c",
+          "lines": [
+            165,
+            166
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ShapeSignature \u2014 blake3-derived shape-only key over a CochainPrimitiveDifference + QuotientSpace pair.",
+      "scope": "omega_local_green_global_red_lggr::signature",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+          "sha256": "706afc6833fef16863f509f3be9542941b22b5d7336f9e3ccf8c33050c78e393",
+          "lines": [
+            1,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-33",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Doctest \u2014 no payload accessor on the public surface Verifies the public surface does not expose any .coefficient() / .payload() accessor on ShapeSignature..",
+      "scope": "omega_local_green_global_red_lggr::signature",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+          "sha256": "706afc6833fef16863f509f3be9542941b22b5d7336f9e3ccf8c33050c78e393",
+          "lines": [
+            1,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Failure to derive a namespaced exact-complex shape signature.",
+      "scope": "omega_local_green_global_red_lggr::signature::ShapeSignatureError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+          "sha256": "706afc6833fef16863f509f3be9542941b22b5d7336f9e3ccf8c33050c78e393",
+          "lines": [
+            92,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-35",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Derive the residual-family key for a shared exact CODA complex.",
+      "scope": "omega_local_green_global_red_lggr::signature::shape_signature_from_exact_complex",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+          "sha256": "706afc6833fef16863f509f3be9542941b22b5d7336f9e3ccf8c33050c78e393",
+          "lines": [
+            160,
+            167
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-36",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Only dimensions, boundary-map shapes, the rational coefficient tag, and a domain-separated quotient-space id enter the digest.",
+      "scope": "omega_local_green_global_red_lggr::signature::shape_signature_from_exact_complex",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+          "sha256": "706afc6833fef16863f509f3be9542941b22b5d7336f9e3ccf8c33050c78e393",
+          "lines": [
+            160,
+            167
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-37",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Raw cochain payload bytes never enter the digest input.",
+      "scope": "omega_local_green_global_red_lggr::signature::shape_signature",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+          "sha256": "706afc6833fef16863f509f3be9542941b22b5d7336f9e3ccf8c33050c78e393",
+          "lines": [
+            195,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0098-38",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "That type carries a total serde derive, so this is unreachable for the current types; the expect documents the invariant.",
+      "scope": "omega_local_green_global_red_lggr::signature::shape_signature",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+          "sha256": "706afc6833fef16863f509f3be9542941b22b5d7336f9e3ccf8c33050c78e393",
+          "lines": [
+            195,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+      "lines": [
+        42,
+        53
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+      "lines": [
+        941,
+        941
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+      "lines": [
+        942,
+        942
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+      "lines": [
+        943,
+        943
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+      "lines": [
+        944,
+        944
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/prime_seam.rs",
+      "lines": [
+        1036,
+        1036
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        66,
+        69
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        78,
+        78
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        79,
+        79
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        80,
+        80
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        96,
+        96
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        97,
+        97
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        98,
+        98
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        99,
+        99
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/mod.rs",
+      "lines": [
+        130,
+        130
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+      "lines": [
+        110,
+        111
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+      "lines": [
+        102,
+        102
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+      "lines": [
+        103,
+        103
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+      "lines": [
+        104,
+        104
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+      "lines": [
+        105,
+        105
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/record.rs",
+      "lines": [
+        106,
+        106
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+      "lines": [
+        74,
+        76
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+      "lines": [
+        33,
+        33
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+      "lines": [
+        34,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+      "lines": [
+        35,
+        35
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+      "lines": [
+        36,
+        36
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/recurrence.rs",
+      "lines": [
+        70,
+        70
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+      "lines": [
+        7,
+        10
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+      "lines": [
+        133,
+        133
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+      "lines": [
+        134,
+        134
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+      "lines": [
+        135,
+        135
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+      "lines": [
+        136,
+        136
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/registry.rs",
+      "lines": [
+        278,
+        278
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+      "lines": [
+        62,
+        69
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+      "lines": [
+        230,
+        230
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+      "lines": [
+        231,
+        231
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+      "lines": [
+        232,
+        232
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+      "lines": [
+        233,
+        233
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/residual_families/signature.rs",
+      "lines": [
+        234,
+        234
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

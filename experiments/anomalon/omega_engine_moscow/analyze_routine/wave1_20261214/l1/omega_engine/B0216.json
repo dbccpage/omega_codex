@@ -1,0 +1,938 @@
+{
+  "batch_id": "B0216",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0216-01",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "The recent math batch (contracts touched 2026-05-27..05-31) migrated to omega.contract.v1.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Preserve the named population and use closed schema dispatch: malformed/unknown documents cannot silently disappear from dependency checks.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-03",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "These are declaration checks, not operational or mathematical acceptance.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-04",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Named lifecycle and identity mutations refuse even with resealed fixture hashes.",
+      "scope": "named_lifecycle_and_identity_mutations_refuse_even_with_resealed_fixture_hashes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            290,
+            320
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-05",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Nested lifecycle and comments cannot promote a wip contract.",
+      "scope": "nested_lifecycle_and_comments_cannot_promote_a_wip_contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            399,
+            410
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-06",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Malformed or unknown math input cannot be silently dropped.",
+      "scope": "malformed_or_unknown_math_input_cannot_be_silently_dropped",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            413,
+            426
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Recent math batch is v1 and validates.",
+      "scope": "recent_math_batch_is_v1_and_validates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            90,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "V1 math urn dependencies resolve to v1 math contracts.",
+      "scope": "v1_math_urn_dependencies_resolve_to_v1_math_contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            107,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Named math lifecycles match their source custody.",
+      "scope": "named_math_lifecycles_match_their_source_custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            127,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Named custody requires exact class source disposition and raw byte hash.",
+      "scope": "named_custody_requires_exact_class_source_disposition_and_raw_byte_hash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+          "sha256": "cb6c8338ac1ff3aec8b849bcbdde63bb6ee854af9ac2551b3cb5cd703589042b",
+          "lines": [
+            323,
+            396
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-11",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "AST declaration checks for each explicitly named Rust module.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-12",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "This is static binding evidence, not type checking, cfg/feature execution, macro expansion, dependency resolution or behavior.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-13",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Named public re-export syntax is recorded; its target must still be checked by compilation.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Public reexports match only the exported name.",
+      "scope": "public_reexports_match_only_the_exported_name",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            174,
+            182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Qualified methods bind only to the declared impl owner.",
+      "scope": "qualified_methods_bind_only_to_the_declared_impl_owner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            185,
+            191
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-16",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Malformed unknown and duplicate contract fields cannot be silently skipped.",
+      "scope": "malformed_unknown_and_duplicate_contract_fields_cannot_be_silently_skipped",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            243,
+            257
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-17",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Declares real item at a boundary.",
+      "scope": "declares_real_item_at_a_boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            137,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-18",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Every declared v1 rust binding resolves.",
+      "scope": "every_declared_v1_rust_binding_resolves",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            260,
+            326
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Comments strings and nested modules are not top level bindings.",
+      "scope": "comments_strings_and_nested_modules_are_not_top_level_bindings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            160,
+            171
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-20",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The gate has teeth a missing symbol does not resolve.",
+      "scope": "the_gate_has_teeth_a_missing_symbol_does_not_resolve",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+          "sha256": "b7eb9e76fd88af666d328728adaa7d64c081fb62f1fd372bd2b818da135b8c6a",
+          "lines": [
+            194,
+            240
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-21",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Laws that tie entropies, majorization, total variation, joint tables and stochastic maps together, each decided on exact forms or on certified enclosures, never on floating point.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-22",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Orders between entropies are decided by LogForm::compare, which either returns the sign of the difference from an enclosure that excludes zero, or refuses; a refusal fails the test, so every inequality below is certified.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-23",
+      "kind": "law",
+      "modality": "test",
+      "statement": "CERTIFIED_BITS is 512.",
+      "scope": "CERTIFIED_BITS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            26,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-24",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Entropy equals its form only on permutations and is extremal at point and uniform.",
+      "scope": "entropy_equals_its_form_only_on_permutations_and_is_extremal_at_point_and_unifor",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            142,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-25",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Relative entropy is nonnegative zero only on equal distributions and above pinsker.",
+      "scope": "relative_entropy_is_nonnegative_zero_only_on_equal_distributions_and_above_pinsk",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            242,
+            267
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Entropy is strictly schur concave on every grid pair.",
+      "scope": "entropy_is_strictly_schur_concave_on_every_grid_pair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            116,
+            139
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-27",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Entropy grows along every t transform chain.",
+      "scope": "entropy_grows_along_every_t_transform_chain",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            163,
+            188
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-28",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Renyi entropies decrease with the order and are constant exactly on uniform supports.",
+      "scope": "renyi_entropies_decrease_with_the_order_and_are_constant_exactly_on_uniform_supp",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            191,
+            215
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The entropy form agrees with an enclosure built without valuation bookkeeping.",
+      "scope": "the_entropy_form_agrees_with_an_enclosure_built_without_valuation_bookkeeping",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            218,
+            237
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Mutual information is the relative entropy to the product of marginals.",
+      "scope": "mutual_information_is_the_relative_entropy_to_the_product_of_marginals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            309,
+            324
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-31",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Total correlation vanishes exactly when the table factors.",
+      "scope": "total_correlation_vanishes_exactly_when_the_table_factors",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            327,
+            343
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-32",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The conditional entropy is the expected entropy of the conditional rows and the inequalities hold.",
+      "scope": "the_conditional_entropy_is_the_expected_entropy_of_the_conditional_rows_and_the_",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            346,
+            380
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The conditional entropy vanishes exactly when b is a function of a.",
+      "scope": "the_conditional_entropy_vanishes_exactly_when_b_is_a_function_of_a",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            383,
+            401
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-34",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The entropy form is invariant under every permutation of the masses.",
+      "scope": "the_entropy_form_is_invariant_under_every_permutation_of_the_masses",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            457,
+            475
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0216-35",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The factorisation operation budget is a typed refusal not a wrong entropy.",
+      "scope": "the_factorisation_operation_budget_is_a_typed_refusal_not_a_wrong_entropy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+          "sha256": "7d678005102698986a925b422a23836d99b8157a06782e822bc2cbff7264b4fa",
+          "lines": [
+            433,
+            454
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+      "lines": [
+        428,
+        431
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_math_recent.rs",
+      "lines": [
+        433,
+        531
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+      "lines": [
+        328,
+        331
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_contracts/v1_rust_binding_conformance.rs",
+      "lines": [
+        333,
+        431
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+      "lines": [
+        477,
+        480
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_finite_probability/entropy_form_laws.rs",
+      "lines": [
+        482,
+        580
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    }
+  ]
+}

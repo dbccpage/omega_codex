@@ -7,7 +7,7 @@
       "file": "fm/lean/AnomalonCosmos/ApartnessSchemaPrices.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ApartnessSchemaPrices",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_apartness_schema_prices_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
       "theorems": [
@@ -54,7 +54,7 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     }
   ],

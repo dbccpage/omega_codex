@@ -1,0 +1,2 @@
+"//! Deterministic distributed candidate-evaluation coordinator.\n//!\n//! Models candidate evaluation sharding.\n//!\n//! v0.4 changes:\n//! - WorkerId imported from shared distributed_ids module\n//! - Typed DistributedEvaluationError (replaces String)\n
+<truncated 11155 bytes>

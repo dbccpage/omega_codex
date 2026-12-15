@@ -80,6 +80,9 @@ pub struct Source25State {
     packet: GenesisOngoingPacket,
 }
 
+/// Cyclic-rotation canonical form of a marked triple (least vertex first).
+/// Single owner: `genesis_ongoing_adapter` formerly carried an identical
+/// private copy (`canonical_marked_triple`) and now calls this.
 pub(crate) fn canonical_triple(x: usize, y: usize, z: usize) -> MarkedTriple {
     if x < y && x < z {
         MarkedTriple { x, y, z }

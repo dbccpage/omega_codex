@@ -1,0 +1,85 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:deterministic_algorithm_ref:v0.1.0
+title: DeterministicAlgorithmRef Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: algorithm-reference
+  symbol: AlgRef(id, version, hash, domain, codomain, determinism)
+  ascii_symbol: deterministic_algorithm_ref
+  notation: AlgRef(id, version, hash, domain, codomain, determinism)
+  domain:
+  - 'algorithm_id: unique identifier for algorithm'
+  - 'algorithm_version: semantic version string'
+  - 'source_hash: SHA-256 hash of source or executable'
+  - 'domain_schema_hash: SHA-256 hash of input schema'
+  - 'codomain_schema_hash: SHA-256 hash of output schema'
+  - 'determinism_contract_hash: SHA-256 hash of determinism contract'
+  - 'runtime_requirements_hash: optional SHA-256 hash of runtime requirements'
+  codomain:
+    description: Reference descriptor for a deterministic algorithm
+requirements:
+  required_structures:
+  - Algorithm ID must be non-empty
+  - Algorithm version must be valid semantic version
+  - Source hash or executable hash must be provided
+  - Domain schema hash must be provided
+  - Codomain schema hash must be provided
+  - Determinism contract hash must be provided
+  - Algorithm reference hash must match descriptor bytes
+laws:
+- Algorithm produces identical outputs for identical inputs
+- Input/output artifacts conform to domain/codomain schemas
+- Algorithm reference hash matches descriptor bytes
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Algorithm must produce identical outputs for identical canonical inputs
+  - Non-deterministic behavior is validation failure
+  - Same version and runtime requirements must yield same results
+relationships:
+- urn:math:contract:ValidationWitness:v0.1.0 serves as consumes_algorithm_reference
+- urn:math:contract:ComputationWitness:v0.1.0 serves as references_algorithm
+negative_tests:
+- Algorithm without source or executable hash must be rejected
+- Algorithm without domain schema must be rejected
+- Algorithm without codomain schema must be rejected
+- Known non-deterministic algorithm must be rejected
+- Algorithm ref whose hash does not match descriptor bytes must be rejected
+- Algorithm ref claiming policy permission must be rejected
+- Algorithm ref claiming runtime authority must be rejected
+doctrine:
+  summary: DeterministicAlgorithmRef identifies a pure deterministic algorithm used by validators or computations over finite mathematical artifacts. It binds algorithm identity, version, source/content hash, domain schema, codomain schema, and determinism constraints. It is consumed by ValidationWitness and ComputationWitness.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Identifies an algorithm; does not approve its use
+wip:
+- How to represent compiler version and target architecture?
+- How to define reproducibility rules for floating-point algorithms?
+- How to define reproducibility rules for parallel algorithms?
+- Should runtime requirements include hardware-specific details?
+- Domain and codomain requirements need input/output artifact schemas
+- Basis/carrier/schema hashes should reference consumed carrier schemas
+- Floating-point determinism may require IEEE-754 strict mode
+- Parallel algorithms may need deterministic ordering guarantees

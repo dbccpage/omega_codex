@@ -1,0 +1,68 @@
+{
+  "batch_id": "B0267",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0267-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A non-object step keeps its indexed bad-step refusal. A non-string operation name is unknown and is not an inventory entry.",
+      "scope": "workflow step shape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_operads/workflow_step_contract.rs",
+          "sha256": "3132a7c6743dc6c0c883a8bcebd0da58f1473302038dd68f3b64daaf70ef0618",
+          "lines": [
+            21,
+            86
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0267-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A repeated unary control and a second-step mismatch can recover. A nonzero nested slot and a reordered witness match the literal boundaries.",
+      "scope": "workflow step recovery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_operads/workflow_step_contract.rs",
+          "sha256": "3132a7c6743dc6c0c883a8bcebd0da58f1473302038dd68f3b64daaf70ef0618",
+          "lines": [
+            87,
+            155
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_operads/workflow_step_contract.rs",
+      "lines": [
+        157,
+        260
+      ],
+      "kind": "boilerplate",
+      "note": "Duplicated L4 boundary harness, and its origin comment drops anomalon_main."
+    }
+  ]
+}

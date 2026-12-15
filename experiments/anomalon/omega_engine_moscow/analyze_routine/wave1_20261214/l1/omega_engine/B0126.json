@@ -1,0 +1,880 @@
+{
+  "batch_id": "B0126",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0126-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "DifferenceLedger::build checks the transitive closure against the recorded verdicts and refuses on disagreement (LedgerError::EquivalenceViolation).",
+      "scope": "omega_solvers::data_difference_ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            1,
+            49
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It mints nothing, and a Merkle root is a commitment to what was computed, never evidence that the computation was authorized.",
+      "scope": "omega_solvers::data_difference_ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            1,
+            49
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Leaf and node tags must differ: with a single tag, an internal node can be replayed as a leaf and a second preimage of the root constructed from a shorter tree.",
+      "scope": "omega_solvers::data_difference_ledger::TAG_LEAF",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            60,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The root above commits to this, so a ledger cannot be transplanted onto a different carrier without changing its root.",
+      "scope": "omega_solvers::data_difference_ledger::carrier_hash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            171,
+            175
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-05",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Note in particular that a solver failure is LedgerError::Membership and never a recorded obstruction.",
+      "scope": "omega_solvers::data_difference_ledger::build",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            244,
+            250
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The carrier hash is folded into the final root, so a ledger cannot be transplanted onto another carrier, and an empty ledger has its own tag rather than a zero root.",
+      "scope": "omega_solvers::data_difference_ledger::merkle_root",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            381,
+            404
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An odd node is promoted unchanged, never duplicated;.",
+      "scope": "omega_solvers::data_difference_ledger::merkle_root",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            381,
+            404
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A ledger that silently narrowed would fail here.",
+      "scope": "omega_solvers::data_difference_ledger::coefficients_beyond_i64_are_carried_exactly",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+          "sha256": "f1eeae24c468acb3e8706368bf6214c2388ce193e2485f05932102be8b136327",
+          "lines": [
+            561,
+            564
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It does not derive a source digest from external bytes: source_digest is an opaque, canonical SHA-256 commitment supplied by the caller and bound into the result header.",
+      "scope": "omega_solvers::data_hodge_packet",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Positivity and composition claims are outside that operation and must be declared NotApplicable rather than inferred from a Hodge certificate.",
+      "scope": "omega_solvers::data_hodge_packet",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The only accepted packet schema for this finite solver boundary.",
+      "scope": "omega_solvers::data_hodge_packet::HODGE_PACKET_SCHEMA_V1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            28,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact arithmetic limits shared by packet decoding, solving, and replay.",
+      "scope": "omega_solvers::data_hodge_packet::HodgeResourceLimitsV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            79,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Row-major rational matrix with declared dimensions, including zero-row maps.",
+      "scope": "omega_solvers::data_hodge_packet::RationalMatrixV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            169,
+            172
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Finite exact input accepted by the Hodge solver.",
+      "scope": "omega_solvers::data_hodge_packet::HodgeRequestV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            205,
+            208
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Certificate and commitments emitted by a bounded exact solve.",
+      "scope": "omega_solvers::data_hodge_packet::HodgeResultV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            216,
+            219
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Evidence emitted only after a fresh exact certificate replay.",
+      "scope": "omega_solvers::data_hodge_packet::VerifiedHodgePacketV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+          "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+          "lines": [
+            226,
+            228
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A declared finite weighted-l1 repair packet d0 : Q^c0 -> Q^m.",
+      "scope": "omega_solvers::data_repair_packet::RepairPacket",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+          "sha256": "4167945925cd403601cf075ca63ab2e2d3ec7a0f97ae707249a9af833f443d33",
+          "lines": [
+            56,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Phi1(x), the quotient norm, as a replayed primal-dual certificate.",
+      "scope": "omega_solvers::data_repair_packet::quotient_norm",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+          "sha256": "4167945925cd403601cf075ca63ab2e2d3ec7a0f97ae707249a9af833f443d33",
+          "lines": [
+            145,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-19",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A preimage a with d0 a = x, or None when x is not a repair.",
+      "scope": "omega_solvers::data_repair_packet::repair_witness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+          "sha256": "4167945925cd403601cf075ca63ab2e2d3ec7a0f97ae707249a9af833f443d33",
+          "lines": [
+            151,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses d0 row has columns, expected; weights for coordinates; weight is not strictly positive; vector has coordinates, expected; obstruction functional refused; exceeds the declared bound.",
+      "scope": "omega_solvers::data_repair_packet::RepairPacketError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+          "sha256": "4167945925cd403601cf075ca63ab2e2d3ec7a0f97ae707249a9af833f443d33",
+          "lines": [
+            33,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact finite reachability games over declared belief states (WDP Appendix S).",
+      "scope": "omega_solvers::finite_belief_game",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This owner does not construct beliefs from the world or admit action authority.",
+      "scope": "omega_solvers::finite_belief_game",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "With verify, None is certified losing; with verify_feasible, None is unclaimed and supplies no losing certificate.",
+      "scope": "omega_solvers::finite_belief_game::Certificate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            52,
+            55
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A proper memoryless strategy has no reachable non-target cycle, so n rounds contain every finite optimum.",
+      "scope": "omega_solvers::finite_belief_game::solve",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            135,
+            137
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-25",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Replay a submitted certificate without calling the producer.",
+      "scope": "omega_solvers::finite_belief_game::verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            207,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Bellman inequalities provide the lower bound, the chosen equality provides a strictly decreasing winning strategy, and every losing state's action has a losing successor.",
+      "scope": "omega_solvers::finite_belief_game::verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            207,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-27",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A feasible strategy supplies an upper cost bound, never a lower bound or a certified losing complement.",
+      "scope": "omega_solvers::finite_belief_game::verify_feasible",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            243,
+            245
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0126-28",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A losing trap must contain the initial state, contain no target, and let the adversary stay in it after every controller action.",
+      "scope": "omega_solvers::finite_belief_game::verify_loss",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+          "sha256": "393de290d0dfc45a64e7a0aa26ab05236387d948792cfc52003e806874cdb2ab",
+          "lines": [
+            261,
+            264
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+      "lines": [
+        54,
+        58
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_difference_ledger.rs",
+      "lines": [
+        444,
+        444
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+      "lines": [
+        18,
+        20
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+      "lines": [
+        472,
+        472
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_hodge_packet.rs",
+      "lines": [
+        474,
+        483
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+      "lines": [
+        24,
+        29
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+      "lines": [
+        1,
+        1
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+      "lines": [
+        175,
+        175
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+      "lines": [
+        176,
+        176
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+      "lines": [
+        177,
+        177
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+      "lines": [
+        178,
+        178
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/data_repair_packet.rs",
+      "lines": [
+        179,
+        179
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+      "lines": [
+        9,
+        11
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+      "lines": [
+        25,
+        25
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+      "lines": [
+        26,
+        26
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+      "lines": [
+        27,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+      "lines": [
+        28,
+        28
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+      "lines": [
+        364,
+        364
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/finite_belief_game.rs",
+      "lines": [
+        366,
+        375
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    }
+  ]
+}

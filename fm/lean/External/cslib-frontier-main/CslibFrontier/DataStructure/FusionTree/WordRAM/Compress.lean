@@ -1,0 +1,251 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.WordRAM.Multiword.Mul
+public import CslibFrontier.DataStructure.FusionTree.Multiplier
+import CslibFrontier.Computability.WordRAM.SymbolicExec.CanonicalCall
+import CslibFrontier.Computability.WordRAM.SymbolicExec.Frame
+import Mathlib.Tactic.FinCases
+
+/-!
+# Checked mask-and-multiply compression
+
+The multiplier is supplied as three precomputed half-word digits. The query arrives as
+one physical word: masking and conversion to digits are part of the charged execution.
+The retained window fits inside the third product digit, including at odd physical widths.
+
+## Main definitions
+
+* `CompressProgram.embed`, `CompressProgram.query`, `CompressProgram.positions`,
+  `CompressProgram.retained`, `CompressProgram.offset`, `CompressProgram.out`,
+  `CompressProgram.base`, `CompressProgram.a₀`, `CompressProgram.a₁`, `CompressProgram.a₂`,
+  `CompressProgram.productDigit`: register embedding and named registers of the compression
+  workspace.
+* `CompressProgram.split`, `CompressProgram.code`: query digit-splitting fragment and fixed
+  standard-basis compression program.
+
+## Main results
+
+* `CompressProgram.exec`: checked execution of mask-and-multiply compression.
+* `CompressProgram.exec_approximateSketch`: execution of the arithmetic fusion sketch.
+
+Node preprocessing and loading the constants are separate from query execution.
+
+## References
+
+* [Fredman and Willard, *Surpassing the information theoretic bound
+  with fusion trees*][FredmanWillard1993].
+-/
+
+@[expose] public section
+
+namespace Cslib.DataStructure.FusionTree.WordRAM.CompressProgram
+
+open Cslib.WordRAM Cslib.WordRAM.Multiword
+
+/-- Embed the multiplication workspace in the first sixteen registers. -/
+def embed (i : Fin 16) : Fin 21 := ⟨i.val, by omega⟩
+
+private theorem embed_injective : Function.Injective embed := fun _ _ h =>
+  Fin.ext (congrArg (Fin.val : Fin 21 → ℕ) h)
+
+/-- Query word, preserved. -/
+abbrev query : Fin 21 := 16
+/-- Input position mask, preserved. -/
+abbrev positions : Fin 21 := 17
+/-- Retained output mask, preserved. -/
+abbrev retained : Fin 21 := 18
+/-- Offset `w - 2 * (w / 2)`, supplied by the caller and preserved. -/
+abbrev offset : Fin 21 := 19
+/-- Conversion scratch and final compressed result. -/
+abbrev out : Fin 21 := 20
+
+/-- Half-word radix workspace. -/
+abbrev base : Fin 21 := 2
+/-- Lowest query digit. -/
+abbrev a₀ : Fin 21 := 4
+/-- Middle query digit. -/
+abbrev a₁ : Fin 21 := 5
+/-- Highest query digit. -/
+abbrev a₂ : Fin 21 := 6
+/-- Third product digit, containing the retained window. -/
+abbrev productDigit : Fin 21 := 12
+
+/-- Mask the query and split it using division and remainder by the half-word radix.
+No squared radix is ever installed in a physical register. -/
+def split : Code .standard 21 := ram[
+  out ← query &&& positions;
+  a₀ ← out % base;
+  out ← out / base;
+  a₁ ← out % base;
+  out ← out / base;
+  a₂ ← out % base ]
+
+/-- The exact data after query conversion, with an already initialized radix. -/
+private def splitResult (w : ℕ) (x : Data 21) : Data 21 :=
+  let a := x.regs query &&& x.regs positions
+  let β := radix w
+  (((((x.set out a).set 4 (a % β)).set out (a / β)).set 5
+    (a / β % β)).set out (a / β / β)).set 6 (a / β / β % β)
+
+private theorem exec_split {w : ℕ} (x : Data 21)
+    (hx : Fits w (x.regs query)) (hbase : x.regs 2 = radix w) :
+    Exec w split x (splitResult w x) 6 := by
+  unfold split splitResult
+  wram_exec * []
+
+/-- A masked window inside the third half-word digit depends only on that digit. -/
+private theorem window_eq {w L p D : ℕ} (hL : L + (w - 2 * (w / 2)) ≤ w / 2)
+    (hD : D < 2 ^ L) :
+    ((p / radix w ^ 2 % radix w) >>> (w - 2 * (w / 2))) &&& D =
+      (p >>> w) &&& D := by
+  refine Nat.eq_of_testBit_eq fun i => ?_
+  by_cases hi : i < L
+  · simp only [Nat.testBit_land, Nat.testBit_shiftRight, radix, Nat.testBit_mod_two_pow,
+      decide_eq_true (by omega : w - 2 * (w / 2) + i < w / 2), Bool.true_and, ← pow_mul,
+      Nat.testBit_div_two_pow, show w - 2 * (w / 2) + i + w / 2 * 2 = w + i by omega]
+  · simp only [Nat.testBit_land, Nat.testBit_eq_false_of_lt
+      (hD.trans_le (Nat.pow_le_pow_right Nat.zero_lt_two (Nat.le_of_not_lt hi))), Bool.and_false]
+
+/-- A multiplier of at most `w + L` bits has three bounded half-word digits whenever the
+retained window fits. This is a preprocessing representation theorem; loading is separate. -/
+theorem exists_multiplier_digits {w L M : ℕ}
+    (hL : L + (w - 2 * (w / 2)) ≤ w / 2) (hM : M < 2 ^ (w + L)) :
+    ∃ digits : Fin 3 → ℕ, (∀ i, digits i < radix w) ∧
+      Nat.ofDigits (radix w) (List.ofFn digits) = M := by
+  apply Nat.exists_ofDigits_ofFn
+  rw [radix, ← pow_mul]
+  exact hM.trans_le (Nat.pow_le_pow_right (by decide) (by omega))
+
+/-- Initialize the radix, convert the query, multiply three digits by three digits, and
+extract the retained window. Registers 7--9 contain the precomputed multiplier digits. -/
+def code : Code .standard 21 :=
+  .seq Workspace.setup (.seq split
+    (.seq ((Schoolbook.fixedProgram 3 3).rename embed) (ram[
+      out ← productDigit >>> offset;
+      out ← out &&& retained ])))
+
+/-- The compression program consists of `94` primitive instructions. -/
+theorem size_code : code.size = 94 := by
+  simp only [code, Program.Code.size, Code.size_rename, Schoolbook.size_fixedProgram_eq]
+  rfl
+
+private theorem three_digits_value {β a : ℕ} (hβ : 0 < β) (ha : a < β ^ 3) :
+    Nat.ofDigits β [a % β, a / β % β, a / β / β % β] = a := by
+  have hq : a / β / β < β := by
+    rw [Nat.div_div_eq_div_mul, Nat.div_lt_iff_lt_mul (Nat.mul_pos hβ hβ)]; nlinarith
+  simp only [Nat.ofDigits_cons, Nat.ofDigits_nil, mul_zero, add_zero, Nat.mod_eq_of_lt hq]
+  nlinarith [Nat.mod_add_div a β, Nat.mod_add_div (a / β) β]
+
+private theorem split_left {w : ℕ} (hw : 2 ≤ w) (x : Data 21)
+    (hx : Fits w (x.regs query)) :
+    Multiword.Bounded (radix w) ((splitResult w x).comap embed)
+      (Schoolbook.leftRegs 3 3) ∧
+    Multiword.value (radix w) ((splitResult w x).comap embed)
+      (Schoolbook.leftRegs 3 3) = x.regs query &&& x.regs positions := by
+  have hβ : 0 < radix w := Nat.zero_lt_one.trans (one_lt_radix hw)
+  have ha : x.regs query &&& x.regs positions < radix w ^ 3 := by
+    refine (show Fits w (x.regs query &&& x.regs positions) by fits).trans_le ?_
+    rw [radix, ← pow_mul]
+    exact Nat.pow_le_pow_right Nat.zero_lt_two (by omega)
+  refine ⟨?_, by simpa +decide [Multiword.value, Schoolbook.leftRegs, Schoolbook.registers,
+    List.ofFn_succ, Data.comap, embed, splitResult] using three_digits_value hβ ha⟩
+  intro i hi
+  obtain ⟨j, rfl⟩ := List.mem_ofFn.mp hi
+  fin_cases j <;> simp +decide [Data.comap, embed, splitResult, Nat.mod_lt _ hβ]
+
+private theorem third_digit {w : ℕ} (y : Data 16)
+    (hy : Multiword.Bounded (radix w) y (Schoolbook.outputRegs 3 3)) :
+    Multiword.value (radix w) y (Schoolbook.outputRegs 3 3) /
+      radix w ^ 2 % radix w = y.regs 12 :=
+  Nat.ofDigits_ofFn_div_mod (fun i : Fin 6 => y.regs ⟨10 + i.val, by omega⟩)
+    (fun i => hy _ (List.mem_ofFn.mpr ⟨i, rfl⟩)) (2 : Fin 6)
+
+/-- In 94 checked standard instructions, compute the masked product window. The query and
+all node parameters are preserved, as is memory. Only registers 0--6, 10--15 and 20 may
+change. Multiplier digits in registers 7--9 must be preloaded; conversion of the physical
+query word is charged. The retained mask occupies `L` bits and satisfies the stated
+half-word window condition. -/
+theorem exec {w L M : ℕ} (hw : 2 ≤ w) (x : Data 21)
+    (hx : Fits w (x.regs query))
+    (hb : Multiword.Bounded (radix w) (x.comap embed) (Schoolbook.rightRegs 3 3))
+    (hM : Multiword.value (radix w) (x.comap embed) (Schoolbook.rightRegs 3 3) = M)
+    (ho : x.regs offset = w - 2 * (w / 2))
+    (hD : x.regs retained < 2 ^ L)
+    (hL : L + (w - 2 * (w / 2)) ≤ w / 2) :
+    ∃ y, Exec w code x y 94 ∧
+      y.regs out = (((x.regs query &&& x.regs positions) * M) >>> w) &&&
+        x.regs retained ∧
+      y.mem = x.mem ∧
+      ∀ i : Fin 21, (7 ≤ i.val ∧ i.val < 10) ∨ (16 ≤ i.val ∧ i.val < 20) →
+        y.regs i = x.regs i := by
+  suffices ∃ y, Exec w code x y 94 ∧
+      y.regs out = (((x.regs query &&& x.regs positions) * M) >>> w) &&& x.regs retained ∧
+      y.mem = x.mem by
+    obtain ⟨y, hey, hout, hym⟩ := this
+    have hp : ∀ i : Fin 21, (7 ≤ i.val ∧ i.val < 10) ∨ (16 ≤ i.val ∧ i.val < 20) →
+        code.Preserves i := by decide +kernel
+    exact ⟨y, hey, hout, hym, fun i hi => hey.regs_eq (hp i hi)⟩
+  apply WP.Exact.exists_exec
+  unfold code
+  wram_call (Workspace.exec_setup hw x)
+  have hzq : (Workspace.setupResult w x).regs query = x.regs query := by
+    simp +decide [Workspace.setupResult, Workspace.base, Workspace.zero]
+  have hzp : (Workspace.setupResult w x).regs positions = x.regs positions := by
+    simp +decide [Workspace.setupResult, Workspace.base, Workspace.zero]
+  have hzbase : (Workspace.setupResult w x).regs 2 = radix w := by
+    simp [Workspace.setupResult, Workspace.base, Workspace.zero]
+  wram_call (exec_split (Workspace.setupResult w x) (hzq ▸ hx) hzbase)
+  let u := splitResult w (Workspace.setupResult w x)
+  obtain ⟨hua, huav⟩ := split_left hw (Workspace.setupResult w x) (hzq ▸ hx)
+  have hur (i : Fin 16) (hi : i ∈ Schoolbook.rightRegs 3 3) :
+      (u.comap embed).regs i = (x.comap embed).regs i := by
+    obtain ⟨j, rfl⟩ := List.mem_ofFn.mp hi
+    fin_cases j <;> simp +decide [u, Data.comap, embed, splitResult,
+      Workspace.setupResult, Workspace.base, Workspace.zero]
+  have hum : Multiword.value (radix w) (u.comap embed) (Schoolbook.rightRegs 3 3) = M := by
+    rw [Multiword.value, List.map_congr_left hur]; exact hM
+  wram_call (Schoolbook.exec_fixedProgram hw 3 3 (u.comap embed) hua
+      (fun i hi => hur i hi ▸ hb i hi))
+    canonical embed_injective with v ⟨hvb, hv, hvm, _⟩
+  rw [huav, hzq, hzp, hum] at hv
+  let d2 := ((x.regs query &&& x.regs positions) * M) / radix w ^ 2 % radix w
+  have hv12 : v.regs 12 = d2 := by rw [← third_digit v hvb, hv]
+  have hdigit : Fits w d2 :=
+    (Nat.mod_lt _ (Nat.zero_lt_one.trans (one_lt_radix hw))).trans (radix_fits hw)
+  have huo : (splitResult w (Workspace.setupResult w x)).regs offset = w - 2 * (w / 2) := by
+    simp +decide [splitResult, Workspace.setupResult, Workspace.base, Workspace.zero, ho]
+  have hur' : (splitResult w (Workspace.setupResult w x)).regs retained = x.regs retained := by
+    simp +decide [splitResult, Workspace.setupResult, Workspace.base, Workspace.zero]
+  wram_exec * [hv12, huo, hur']
+  wram_simp
+  exact ⟨window_eq hL hD, hvm⟩
+
+/-- Specialize the actual execution to the arithmetic approximate sketch. The collision-free
+parameter construction and comparison theorem are independent of this execution theorem.
+The caller supplies the position and retained masks and three multiplier digits. -/
+theorem exec_approximateSketch {w L r : ℕ} (hw : 2 ≤ w) (b m : Fin r → ℕ)
+    (x : Data 21) (hx : Fits w (x.regs query))
+    (hb : Multiword.Bounded (radix w) (x.comap embed) (Schoolbook.rightRegs 3 3))
+    (hM : Multiword.value (radix w) (x.comap embed) (Schoolbook.rightRegs 3 3) =
+      FusionTree.positionMask m)
+    (hC : x.regs positions = FusionTree.positionMask b)
+    (hD : x.regs retained = FusionTree.positionMask (fun i => b i + m i - w))
+    (ho : x.regs offset = w - 2 * (w / 2))
+    (hwidth : FusionTree.positionMask (fun i => b i + m i - w) < 2 ^ L)
+    (hL : L + (w - 2 * (w / 2)) ≤ w / 2) :
+    ∃ y, Exec w code x y 94 ∧
+      y.regs out = FusionTree.approximateSketch w b m (x.regs query) ∧
+      y.mem = x.mem ∧
+      ∀ i : Fin 21, (7 ≤ i.val ∧ i.val < 10) ∨ (16 ≤ i.val ∧ i.val < 20) →
+        y.regs i = x.regs i := by
+  simpa only [hC, hD, FusionTree.approximateSketch] using
+    exec hw x hx hb hM ho (hD ▸ hwidth) hL
+
+end Cslib.DataStructure.FusionTree.WordRAM.CompressProgram

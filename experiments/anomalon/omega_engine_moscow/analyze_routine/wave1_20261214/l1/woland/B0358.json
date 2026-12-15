@@ -1,0 +1,608 @@
+{
+  "batch_id": "B0358",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0358-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This module is the Stage A then Stage B gate for report descent and F2 parity. It uses no floating point.",
+      "scope": "descent gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            18,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "BoundRecord.report is only the coarse projection q(i). It never appends record ids, hashes, receipts, or target readouts.",
+      "scope": "report projection hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            11,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stage A failure emits an abstention receipt and never fabricates a semantic residue pair. Stage B runs only after Stage A.",
+      "scope": "stage precedence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            18,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stage B certifies report descent and F2 parity separately. Their conjunction needs both positive certificates.",
+      "scope": "stage B certificates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            26,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The gate is finite and grants no authority.",
+      "scope": "descent gate fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            37,
+            37
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            41,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-06",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The gate bounds are 4096 records, 256 slots, 64 parity rows, 64 parity columns, and 64 allowed channels.",
+      "scope": "descent capacities",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            65,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A pinned TermsBook loads only when the raw derivation DAG bytes match the expected SHA-256. Otherwise the code is PINNED_DAG_DIGEST_MISMATCH.",
+      "scope": "pinned DAG digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            86,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "If the default pinned snapshot cannot load, the gate fails closed to an all-zero digest and an empty book. It does not panic.",
+      "scope": "default pinned snapshot",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            126,
+            135
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Pinned inventory slots bind claim, role, scope, path, and expected digest so a self-consistent payload cannot be transplanted into another claim slot.",
+      "scope": "slot transplant fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            157,
+            168
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "cache_hit is advisory. Stage A re-reads raw receipt bytes even when it is true.",
+      "scope": "cache re-read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            218,
+            218
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            578,
+            578
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            678,
+            678
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "When a protected report table is present, the task table must equal those records or Stage A refuses DESCENT_TASK_OUTPUT_MISMATCH.",
+      "scope": "protected output binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            224,
+            226
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            845,
+            848
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An absent allowed-channels field is automatic. An explicit empty list later refuses NO_ALLOWED_SEPARATING_CHANNEL.",
+      "scope": "allowed channels policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            259,
+            263
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Disk receipt paths must be relative regular files inside a non-symlink root. Absolute paths, symlink hops, and root escapes are refused.",
+      "scope": "receipt path confinement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            304,
+            370
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-14",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Stage A refuses an empty run id or task scope, a pinned digest that is not the snapshot digest, and slot or claim counts above 256.",
+      "scope": "stage A scope and capacity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            447,
+            496
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-15",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Stage A refuses when no claims are submitted, and when a slot does not pair check_path with expected_payload_sha256.",
+      "scope": "stage A claims and slots",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            500,
+            536
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-16",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A derived claim without a receipt is CLAIM_DERIVED_WITHOUT_RECEIPT. A receipt whose path or digest differs from its slot is RECEIPT_SLOT_TRANSPLANT.",
+      "scope": "receipt slot checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            640,
+            676
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Claim-term checks use the pinned book. A link into an existing book node is CLAIM_LINK_INTO_BOOK. A link to an unsubmitted claim is CLAIM_LINK_UNKNOWN_TARGET.",
+      "scope": "claim term links",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            781,
+            826
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-18",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A parity-only task cannot screen protected report records. A report table that differs from the protected records is DESCENT_TASK_OUTPUT_MISMATCH.",
+      "scope": "protected mismatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            916,
+            954
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-19",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Report tables above 4096 records, or pair counts that overflow u64, refuse CAPACITY_EXCEEDED or ARITHMETIC_OVERFLOW. Parity above 64 by 64 refuses CAPACITY_EXCEEDED.",
+      "scope": "task capacity checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            974,
+            1023
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A report table refuses an empty or duplicate record id as RECORD_INVENTORY_INVALID.",
+      "scope": "report record identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1040,
+            1065
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Equal reports with different readouts yield the first MinResidueWitness in index order. Otherwise a FactorWitnessV1 must agree on every observed record.",
+      "scope": "report descent decision",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1391,
+            1488
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0358-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F2 consistency uses exact bit elimination. A zero row whose right-hand side is 1 is inconsistent.",
+      "scope": "F2 inconsistency",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+          "sha256": "0e53df75933353b8810cad291a581ccc18f27df17b60a75468ea4e6f63614507",
+          "lines": [
+            1491,
+            1616
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/descent_gate.rs",
+      "lines": [
+        39,
+        39
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    }
+  ]
+}

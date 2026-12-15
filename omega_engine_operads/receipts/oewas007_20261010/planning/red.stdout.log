@@ -1,0 +1,88 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+________________ test_shipped_walk_covers_every_reviewed_epic _________________
+
+    def test_shipped_walk_covers_every_reviewed_epic():
+        from pathlib import Path
+    
+        root = Path(__file__).resolve().parents[2]
+>       report = audit(root)
+                 ^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_epic_tdd_plan_audit.py:76: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:36: in audit
+    _check_plan(root, row)
+omega_engine_product_planning_office\use_cases\epic_tdd_plan_audit.py:57: in _check_plan
+    _links(root, path)
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:42: in _links
+    targets.add(_path(root, str(relative)))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_symbol_game')
+value = 'C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_product_planning_office\\plans\\epics\\oegov\\..\\..\\..\\..\\omega_engine_operating_system\\python\\application\\task_service.py'
+
+    def _path(root: Path, value: str) -> Path:
+        resolved = (root / value).resolve()
+        if root.resolve() not in resolved.parents:
+            raise ValueError(f"Path escapes repository: {value}")
+        if not resolved.exists():
+>           raise ValueError(f"Missing path: {value}")
+E           ValueError: Missing path: C:\Users\a343o\.codex\worktrees\oewas-007-intelligence-migration\the_symbol_game\omega_engine_product_planning_office\plans\epics\oegov\..\..\..\..\omega_engine_operating_system\python\application\task_service.py
+
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:26: ValueError
+_______________ test_current_map_resolves_all_declared_systems ________________
+
+    def test_current_map_resolves_all_declared_systems():
+>       result = audit(root())
+                 ^^^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_prior_art_epic_audit.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:110: in audit
+    _check_inventory(root, mapping)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_symbol_game')
+mapping = {'schema': 'omega.product_planning.prior-art-epic-map.v1', 'authority_effect': 'None', 'base_revision': '6c44a0ddd330d827d989eaefad4215d03a88ed9a', 'original_inventory_base_revision': 'ee4823c0d0a6523a80f9159424dbfdab24a926ac', ...}
+
+    def _check_inventory(root: Path, mapping: dict) -> None:
+        inventory = mapping["prior_epic_inventory"]
+        if not inventory or len({row["path"] for row in inventory}) != len(inventory):
+            raise ValueError("Missing or duplicate prior-epic inventory")
+        for row in inventory:
+            if _digest(_path(root, row["path"])) != row["sha256"]:
+>               raise ValueError(f"Prior epic digest mismatch: {row['path']}")
+E               ValueError: Prior epic digest mismatch: omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_007_american_ic_partition_and_typed_schema_plan.md
+
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:57: ValueError
+___________________ test_the_shipped_manifest_audits_clean ____________________
+
+    def test_the_shipped_manifest_audits_clean() -> None:
+        """The check whose absence let a drift reach `origin/main`."""
+>       report = audit.audit_epic_manifest(REPO_ROOT)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_epic_manifest_audit.py:783: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\epic_manifest_audit.py:277: in audit_epic_manifest
+    data = _read_and_verify_entry(repo_root, entry, source=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+omega_engine_product_planning_office\use_cases\epic_manifest_audit.py:145: in _read_and_verify_entry
+    fail(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+code = 'BYTE_COUNT_MISMATCH'
+detail = 'omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_007_american_ic_partition_and_typed_schema_plan.md: manifest=6413, observed=11513'
+
+    def fail(code: str, detail: str) -> NoReturn:
+>       raise EpicManifestError(code, detail)
+E       omega_engine_product_planning_office.domain.manifest_models.EpicManifestError: EPIC_MANIFEST_ERROR[BYTE_COUNT_MISMATCH]: omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_007_american_ic_partition_and_typed_schema_plan.md: manifest=6413, observed=11513
+
+omega_engine_product_planning_office\domain\manifest_models.py:82: EpicManifestError
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_epic_tdd_plan_audit.py::test_shipped_walk_covers_every_reviewed_epic
+FAILED omega_engine_product_planning_office/tests/test_prior_art_epic_audit.py::test_current_map_resolves_all_declared_systems
+FAILED omega_engine_product_planning_office/tests/test_epic_manifest_audit.py::test_the_shipped_manifest_audits_clean
+3 failed in 3.61s

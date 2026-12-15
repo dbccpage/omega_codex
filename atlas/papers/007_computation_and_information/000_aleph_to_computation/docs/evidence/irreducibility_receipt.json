@@ -1,0 +1,505 @@
+{
+  "all_checks_passed": true,
+  "diagonal_hierarchy_witness": {
+    "fast_budget_formula": "t(n) = n + 4",
+    "hierarchy_budget_formula": "T(n) = 6 * n + 24",
+    "insufficient_budget_negative_control": {
+      "T_bad": 17,
+      "code_len": 13,
+      "diag_completed": false,
+      "program_name": "always_accept",
+      "t_budget": 17,
+      "timed_out_interpreter": true
+    },
+    "machine_library_results": [
+      {
+        "T_budget": 102,
+        "code_len": 13,
+        "diag_steps": 18,
+        "diag_verdict": false,
+        "name": "always_accept",
+        "separated": true,
+        "t_budget": 17,
+        "target_halted_in_t": true,
+        "target_steps": 1,
+        "target_verdict": true
+      },
+      {
+        "T_budget": 102,
+        "code_len": 13,
+        "diag_steps": 18,
+        "diag_verdict": true,
+        "name": "always_reject",
+        "separated": true,
+        "t_budget": 17,
+        "target_halted_in_t": true,
+        "target_steps": 1,
+        "target_verdict": false
+      },
+      {
+        "T_budget": 234,
+        "code_len": 35,
+        "diag_steps": 44,
+        "diag_verdict": false,
+        "name": "accept_if_first_bit_0",
+        "separated": true,
+        "t_budget": 39,
+        "target_halted_in_t": true,
+        "target_steps": 2,
+        "target_verdict": true
+      },
+      {
+        "T_budget": 234,
+        "code_len": 35,
+        "diag_steps": 48,
+        "diag_verdict": false,
+        "name": "flip_first_two_steps",
+        "separated": true,
+        "t_budget": 39,
+        "target_halted_in_t": true,
+        "target_steps": 3,
+        "target_verdict": true
+      },
+      {
+        "T_budget": 252,
+        "code_len": 38,
+        "diag_steps": 51,
+        "diag_verdict": true,
+        "name": "three_step_writer",
+        "separated": true,
+        "t_budget": 42,
+        "target_halted_in_t": true,
+        "target_steps": 3,
+        "target_verdict": false
+      },
+      {
+        "T_budget": 42,
+        "code_len": 3,
+        "diag_steps": 4,
+        "diag_verdict": true,
+        "name": "immediate_halt_reject",
+        "separated": true,
+        "t_budget": 7,
+        "target_halted_in_t": true,
+        "target_steps": 0,
+        "target_verdict": false
+      },
+      {
+        "T_budget": 168,
+        "code_len": 24,
+        "diag_steps": 137,
+        "diag_verdict": false,
+        "name": "infinite_loop_mover",
+        "separated": false,
+        "t_budget": 28,
+        "target_halted_in_t": false,
+        "target_steps": 28,
+        "target_verdict": false
+      },
+      {
+        "T_budget": 876,
+        "code_len": 142,
+        "diag_steps": 727,
+        "diag_verdict": false,
+        "name": "clock_exceeder_chain",
+        "separated": false,
+        "t_budget": 146,
+        "target_halted_in_t": false,
+        "target_steps": 146,
+        "target_verdict": false
+      }
+    ],
+    "malformed_code_budget_boundary": {
+      "budget_eq_decode_cost": {
+        "diag_completed": false,
+        "diag_steps": 1,
+        "diag_verdict": false,
+        "timed_out_interpreter": true
+      },
+      "budget_eq_decode_cost_plus_one": {
+        "diag_completed": true,
+        "diag_steps": 2,
+        "diag_verdict": false,
+        "timed_out_interpreter": false
+      },
+      "empty_code_zero_budget": {
+        "diag_completed": false,
+        "diag_steps": 0,
+        "diag_verdict": false,
+        "timed_out_interpreter": true
+      }
+    },
+    "sim_step_multiplier": 4,
+    "within_t_machines_separated": 6,
+    "within_t_machines_total": 6
+  },
+  "module": "ca_shortcut_and_hierarchy",
+  "non_additive_ca_witnesses": {
+    "rule_110": {
+      "dyadic_t2_actual": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "dyadic_t2_rule90_formula": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "dyadic_t2_violated": true,
+      "linearity_violated_at_t1": true,
+      "step_xor_sum": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "width": 5,
+      "x": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "xor_of_steps": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "y": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "rule_30": {
+      "dyadic_t2_actual": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "dyadic_t2_rule90_formula": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "dyadic_t2_violated": true,
+      "linearity_violated_at_t1": true,
+      "step_xor_sum": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "width": 5,
+      "x": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "xor_of_steps": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "y": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "rule90_boundary_negative_control": {
+    "k": 1,
+    "mismatch_indices": [
+      0
+    ],
+    "seed": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "steps": 2,
+    "unreflected_xor_formula": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "width": 4,
+    "zero_padded_actual": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "rule90_dyadic_shortcut": {
+    "all_matched": true,
+    "arbitrary_t_checks": [
+      {
+        "matched": true,
+        "steps": 13,
+        "width": 5
+      },
+      {
+        "matched": true,
+        "steps": 13,
+        "width": 7
+      },
+      {
+        "matched": true,
+        "steps": 13,
+        "width": 11
+      },
+      {
+        "matched": true,
+        "steps": 13,
+        "width": 16
+      }
+    ],
+    "exhaustive_w5_all_32_states_passed": true,
+    "lightcone_padded_checks": [
+      {
+        "core_width": 5,
+        "dyadic_k": 0,
+        "matched": true,
+        "steps": 1,
+        "total_buffer_width": 7
+      },
+      {
+        "core_width": 5,
+        "dyadic_k": 1,
+        "matched": true,
+        "steps": 2,
+        "total_buffer_width": 9
+      },
+      {
+        "core_width": 5,
+        "dyadic_k": 2,
+        "matched": true,
+        "steps": 4,
+        "total_buffer_width": 13
+      },
+      {
+        "core_width": 5,
+        "dyadic_k": 3,
+        "matched": true,
+        "steps": 8,
+        "total_buffer_width": 21
+      }
+    ],
+    "periodic_ring_checks": [
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 0,
+        "matched": true,
+        "steps": 1,
+        "width": 5
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 1,
+        "matched": true,
+        "steps": 2,
+        "width": 5
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 2,
+        "matched": true,
+        "steps": 4,
+        "width": 5
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 3,
+        "matched": true,
+        "steps": 8,
+        "width": 5
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 4,
+        "matched": true,
+        "steps": 16,
+        "width": 5
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 0,
+        "matched": true,
+        "steps": 1,
+        "width": 7
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 1,
+        "matched": true,
+        "steps": 2,
+        "width": 7
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 2,
+        "matched": true,
+        "steps": 4,
+        "width": 7
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 3,
+        "matched": true,
+        "steps": 8,
+        "width": 7
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 4,
+        "matched": true,
+        "steps": 16,
+        "width": 7
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 0,
+        "matched": true,
+        "steps": 1,
+        "width": 8
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 1,
+        "matched": true,
+        "steps": 2,
+        "width": 8
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 2,
+        "matched": true,
+        "steps": 4,
+        "width": 8
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 3,
+        "matched": true,
+        "steps": 8,
+        "width": 8
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 4,
+        "matched": true,
+        "steps": 16,
+        "width": 8
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 0,
+        "matched": true,
+        "steps": 1,
+        "width": 11
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 1,
+        "matched": true,
+        "steps": 2,
+        "width": 11
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 2,
+        "matched": true,
+        "steps": 4,
+        "width": 11
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 3,
+        "matched": true,
+        "steps": 8,
+        "width": 11
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 4,
+        "matched": true,
+        "steps": 16,
+        "width": 11
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 0,
+        "matched": true,
+        "steps": 1,
+        "width": 16
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 1,
+        "matched": true,
+        "steps": 2,
+        "width": 16
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 2,
+        "matched": true,
+        "steps": 4,
+        "width": 16
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 3,
+        "matched": true,
+        "steps": 8,
+        "width": 16
+      },
+      {
+        "additive_xor_matched": true,
+        "dyadic_k": 4,
+        "matched": true,
+        "steps": 16,
+        "width": 16
+      }
+    ],
+    "total_comparisons": 218
+  },
+  "schema_version": "1.0.0",
+  "scope_fence": {
+    "does_not_support": "Asymptotic P vs NP separation or hardness of all non-additive cellular automata.",
+    "narrowest_claim": "Checks exact Rule-90 dyadic shortcut equivalence under periodic and lightcone-padded terms, Rule-30/110 F_2-linearity failures, and finite-clock TM0 diagonal separation.",
+    "supports": "Finite algebraic shortcut witnesses and explicit step-counted TM0 time-hierarchy separation."
+  },
+  "terms": [
+    "Rule-90 dyadic shortcut holds on periodic rings (mod W) and zero-padded buffers with lightcone margin >= t.",
+    "TM0 diagonal separation holds when simulator budget T(n) exceeds decode cost n + 4*t(n) + 1.",
+    "Zero floats and zero true division; exact integer arithmetic only."
+  ],
+  "zero_float_mode": true
+}

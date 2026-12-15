@@ -1,0 +1,76 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:path_transport:v0.1.0
+title: PathTransport Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: transport-datum
+  symbol: transport^P(gamma)(e)
+  ascii_symbol: path_transport
+  notation: transport^P(gamma)(e)
+  domain:
+  - 'fibration: A fibration p: E -> B or type family P: A -> Type'
+  - 'path: A path gamma: b_0 -> b_1 in the base space B'
+  - 'source_element: An element e in the fiber over b_0'
+  - 'transported_element: The element transport(gamma, e) in the fiber over b_1'
+  codomain:
+    description: A tuple (fibration, path, source_element, transported_element)
+requirements:
+  required_structures:
+  - fibration_hash must resolve to a valid fibration or type family
+  - path_hash must resolve to a valid path in the base space
+  - source_element lies in the fiber over the start of the path
+  - transported_element lies in the fiber over the end of the path
+  - The transported_element equals transport(gamma, source_element)
+laws:
+- transport(refl_b, e) = e for all e in the fiber over b
+- transport(gamma_2 . gamma_1, e) = transport(gamma_2, transport(gamma_1, e))
+- transport(gamma, e) lies in the fiber over the endpoint of gamma
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Data serialized in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Bundle:v0.1.0 serves as Fibration or fiber bundle providing the transport structure
+- urn:math:contract:HomotopyOfContextPaths:v0.1.0 serves as Path and path composition in the base space
+negative_tests:
+- fibration_hash does not resolve
+- path_hash does not resolve
+- source_element not in fiber over path start
+- transported_element not in fiber over path end
+- transported_element != transport(gamma, source_element)
+doctrine:
+  summary: 'PathTransport encodes the transport of elements along paths in a fibration or type family. Given a fibration p: E -> B, a path gamma from b_0 to b_1 in B, and an element e in the fiber p^{-1}(b_0), the transport yields transport(gamma, e) in p^{-1}(b_1). Transport respects path composition: transport(gamma_2 . gamma_1, e) = transport(gamma_2, transport(gamma_1, e)), and transport along the identity path is the identity.'
+  non_role:
+  - Monodromy representation computation (separate contract)
+  - Connection or covariant derivative computation
+  - Authority classification or policy decisions
+wip:
+- Higher-dimensional transport (transport along 2-paths, etc.)
+- Relationship to parallel transport in differential geometry
+- Dependent transport for nested type families
+- FactEnvelope types for 'is identity transport', 'induces isomorphism'
+- Currently models transport along 1-paths in a fibration
+- Higher transport (apd, transport2) not yet included
+- Connection to monodromy_certificate contract pending
+- Does not classify admissibility or emit authority decisions

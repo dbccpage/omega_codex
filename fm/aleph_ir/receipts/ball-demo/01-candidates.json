@@ -1,0 +1,16 @@
+{
+  "continuation": null,
+  "eligible_pairs": 1,
+  "emitted_pairs": 1,
+  "incomplete_recall": false,
+  "pairs": [
+    {
+      "left": "Aleph.left",
+      "right": "Math.right",
+      "same_body": false
+    }
+  ],
+  "retrieval": "exhaustive-reference",
+  "scores_evaluated": 1,
+  "verified_pairs": 0
+}

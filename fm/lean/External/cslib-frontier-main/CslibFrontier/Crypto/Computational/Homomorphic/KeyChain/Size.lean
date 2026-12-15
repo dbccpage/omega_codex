@@ -1,0 +1,113 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Crypto.Computational.Homomorphic.KeyChain.Hybrid
+import CslibFrontier.Crypto.Computational.Homomorphic.BitEncryption.Size
+import CslibFrontier.Tactic.SuppCases
+
+/-!
+# Supported encrypted-link sizes
+
+Real links, zero links and an active splice retain their exact table dimensions. Bounds on the
+participating secrets, supported ciphertexts and supplied challenge bound every table entry.
+
+## Main results
+
+* `Cslib.Crypto.Homomorphic.Scheme.length_and_mem_of_mem_support_encryptKeyLinks`: real links.
+* `Cslib.Crypto.Homomorphic.Scheme.length_and_mem_of_mem_support_encryptZeroKeyLinks`: zero links.
+* `Cslib.Crypto.Homomorphic.Scheme.length_and_mem_of_mem_support_spliceEncryptedKeyLink`: the
+  actual splice, with an explicit challenge-length premise.
+-/
+
+public section
+
+namespace Cslib.Crypto.Homomorphic.Scheme
+
+private theorem length_and_mem_of_mem_support_mapM_encryptBits {E : Scheme} {n width ctBound : ℕ}
+    {keys : List (List Bool × List Bool)} (msg : List Bool × List Bool → List Bool)
+    {links : List (List (List Bool))}
+    (hmsg : ∀ k ∈ keys, (msg k).length ≤ width)
+    (hct : ∀ k ∈ keys, ∀ b ct, ct ∈ (ProbComp.eval (E.encrypt n k.1 b)).support →
+      ct.length ≤ ctBound)
+    (hlinks : links ∈ (ProbComp.eval ((keys.zip keys.tail).mapM fun adjacent =>
+      E.encryptBits n adjacent.2.1 (msg adjacent.1))).support) :
+    links.length = keys.length - 1 ∧
+      ∀ link ∈ links, link.length ≤ width ∧ ∀ ct ∈ link, ct.length ≤ ctBound := by
+  simp only [ProbComp.mem_support_mapM_iff] at hlinks
+  refine ⟨by simpa using hlinks.length_eq.symm, fun link hlink => ?_⟩
+  obtain ⟨i, rfl⟩ := List.mem_iff_get.mp hlink
+  have hi : i.val < (keys.zip keys.tail).length := by rw [hlinks.length_eq]; exact i.isLt
+  obtain ⟨hprev, hnext⟩ := List.of_mem_zip (List.get_mem (keys.zip keys.tail) ⟨i.val, hi⟩)
+  have hinfo := length_and_mem_of_mem_support_encryptBits
+    (fun bit _ => hct _ (List.mem_of_mem_tail hnext) bit) (hlinks.get hi i.isLt)
+  exact ⟨hinfo.1.trans_le (hmsg _ hprev), hinfo.2⟩
+
+/-- A real link table has one entry per adjacent key pair, bounded by the preceding secret
+width and the component ciphertext bound at the following public key. -/
+theorem length_and_mem_of_mem_support_encryptKeyLinks {E : Scheme} {n width ctBound : ℕ}
+    {keys : List (List Bool × List Bool)} {links : List (List (List Bool))}
+    (hkeys : ∀ k ∈ keys, k.2.length ≤ width ∧
+      ∀ b ct, ct ∈ (ProbComp.eval (E.encrypt n k.1 b)).support → ct.length ≤ ctBound)
+    (hlinks : links ∈ (ProbComp.eval (E.encryptKeyLinks n keys)).support) :
+    links.length = keys.length - 1 ∧
+      ∀ link ∈ links, link.length ≤ width ∧ ∀ ct ∈ link, ct.length ≤ ctBound :=
+  length_and_mem_of_mem_support_mapM_encryptBits Prod.snd
+    (fun k hk => (hkeys k hk).1) (fun k hk => (hkeys k hk).2) hlinks
+
+/-- Zeroing each secret preserves its width and the same component ciphertext bound. -/
+theorem length_and_mem_of_mem_support_encryptZeroKeyLinks {E : Scheme}
+    {n width ctBound : ℕ}
+    {keys : List (List Bool × List Bool)} {links : List (List (List Bool))}
+    (hkeys : ∀ k ∈ keys, k.2.length ≤ width ∧
+      ∀ b ct, ct ∈ (ProbComp.eval (E.encrypt n k.1 b)).support → ct.length ≤ ctBound)
+    (hlinks : links ∈ (ProbComp.eval (E.encryptZeroKeyLinks n keys)).support) :
+    links.length = keys.length - 1 ∧
+      ∀ link ∈ links, link.length ≤ width ∧ ∀ ct ∈ link, ct.length ≤ ctBound :=
+  length_and_mem_of_mem_support_mapM_encryptBits (fun k => List.replicate k.2.length false)
+    (fun k hk => by simpa only [List.length_replicate] using (hkeys k hk).1)
+    (fun k hk => (hkeys k hk).2) hlinks
+
+/-- Every actual splice has the original number of links and stays within the supplied
+secret/ciphertext bounds. A valid selected bit is needed to retain the boundary link's width. -/
+theorem length_and_mem_of_mem_support_spliceEncryptedKeyLink {E : Scheme}
+    {n width ctBound cut : ℕ} {before after : List (List Bool × List Bool)}
+    {predecessor next : List Bool × List Bool} {challenge : List Bool}
+    {links : List (List (List Bool))}
+    (hcut : cut < predecessor.2.length)
+    (hkeys : ∀ k ∈ before ++ predecessor :: next :: after, k.2.length ≤ width ∧
+      ∀ b ct, ct ∈ (ProbComp.eval (E.encrypt n k.1 b)).support → ct.length ≤ ctBound)
+    (hchallenge : challenge.length ≤ ctBound)
+    (hlinks : links ∈ (ProbComp.eval
+      (E.spliceEncryptedKeyLink n before predecessor next after cut challenge)).support) :
+    links.length = before.length + after.length + 1 ∧
+      ∀ link ∈ links, link.length ≤ width ∧ ∀ ct ∈ link, ct.length ≤ ctBound := by
+  supp_cases hlinks [spliceEncryptedKeyLink] with ⟨front, hfront, middle, hmiddle, back, hback, rfl⟩
+  have hf := length_and_mem_of_mem_support_encryptKeyLinks
+    (fun k hk => hkeys k (by
+      simp only [List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at hk ⊢
+      exact hk.imp_right Or.inl)) hfront
+  have hm := length_and_mem_of_mem_support_spliceEncryptedBit
+    (hkeys next (by simp)).2 hchallenge hmiddle
+  have hb := length_and_mem_of_mem_support_encryptZeroKeyLinks
+    (fun k hk => hkeys k (List.mem_append_right _ (List.mem_cons_of_mem _ hk))) hback
+  have hmiddleWidth : middle.length ≤ width := by
+    have hp := (hkeys predecessor (by simp)).1
+    rw [hm.1, List.length_drop]
+    omega
+  have hfLength : front.length = before.length := by simpa using hf.1
+  have hbLength : back.length = after.length := by simpa using hb.1
+  refine ⟨by simp only [List.length_append, List.length_cons, hfLength, hbLength]; omega,
+    fun link hlink => ?_⟩
+  simp only [List.mem_append, List.mem_cons] at hlink
+  rcases hlink with h | rfl | h
+  · exact hf.2 _ h
+  · exact ⟨hmiddleWidth, hm.2⟩
+  · exact hb.2 _ h
+
+end Cslib.Crypto.Homomorphic.Scheme

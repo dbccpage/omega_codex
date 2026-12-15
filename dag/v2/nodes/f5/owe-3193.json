@@ -3,7 +3,7 @@
     {
       "content_sha256": "7da43657c2e0d2dab27b8d06d2e603583197016e80b5c6c3e29fd91113cdb945",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_7_adversary.md",
       "role": "document_reference"
     },
     {

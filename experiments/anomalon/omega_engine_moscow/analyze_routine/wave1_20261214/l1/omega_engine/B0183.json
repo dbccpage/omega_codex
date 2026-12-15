@@ -1,0 +1,156 @@
+{
+  "batch_id": "B0183",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0183-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "symgam exits zero for a well-formed verdict or refusal. Encoding failure or a failed stdout write exits nonzero. Stdin above 1048576 bytes is REQUEST_UNREADABLE. AuthorityEffect is None.",
+      "scope": "symgam stdin adapter",
+      "assumptions": ["Stdout stays reserved for the verdict. Failures are reported on stderr."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/main.rs",
+          "sha256": "65adac4cc2605210d9ae8a5e6a93a39eb3cf55a32fc8c8963e1d7875691dc55f",
+          "lines": [1, 63]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0183-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Mining does not rewrite the seed. Witnesses come from catalog word checks. The L1 residual sums witness weights. Zero means those checks found nothing, not that the prompt is sound.",
+      "scope": "seed operad mine",
+      "assumptions": ["AuthorityEffect on the mine receipt is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/mine.rs",
+          "sha256": "ee768196aca065df4e75c1a8eab78204bc94d06331e2ff10eefe0a29a4e2592d",
+          "lines": [1, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/mine.rs",
+          "sha256": "ee768196aca065df4e75c1a8eab78204bc94d06331e2ff10eefe0a29a4e2592d",
+          "lines": [285, 413]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0183-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The least non-negative residue uses rem_euclid. Negative seventeen modulo five is three. A nonpositive modulus panics in the helper and is refused by try_checked_residue before that helper runs.",
+      "scope": "modular residue",
+      "assumptions": ["AuthorityEffect on this module is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/modular.rs",
+          "sha256": "73eed827b60e18988e088ee316e83e066b4a375dc983c76d028f13b9de8bf645",
+          "lines": [1, 19]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/modular.rs",
+          "sha256": "73eed827b60e18988e088ee316e83e066b4a375dc983c76d028f13b9de8bf645",
+          "lines": [112, 169]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0183-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A graft whose child colour differs from the operator input is a colour mismatch. A decoy without a refutation witness stays unrefuted. A leaf must match the document bytes at its offsets.",
+      "scope": "coloured prompt operad",
+      "assumptions": ["AuthorityEffect on the operad module is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operad.rs",
+          "sha256": "b4d64e3637dbb2fb941197aef6d3f8574f2da162675683bbdf0e8a8bd9d53b9d",
+          "lines": [1, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operad.rs",
+          "sha256": "b4d64e3637dbb2fb941197aef6d3f8574f2da162675683bbdf0e8a8bd9d53b9d",
+          "lines": [1013, 1043]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operad.rs",
+          "sha256": "b4d64e3637dbb2fb941197aef6d3f8574f2da162675683bbdf0e8a8bd9d53b9d",
+          "lines": [1049, 1078]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operad.rs",
+          "sha256": "b4d64e3637dbb2fb941197aef6d3f8574f2da162675683bbdf0e8a8bd9d53b9d",
+          "lines": [1195, 1248]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/main.rs",
+      "lines": [65, 155],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/main.rs",
+      "lines": [156, 181],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/main.rs",
+      "lines": [158, 158],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/modular.rs",
+      "lines": [21, 111],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord72e9c8c3 try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/modular.rs",
+      "lines": [171, 196],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/modular.rs",
+      "lines": [173, 173],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operad.rs",
+      "lines": [1047, 1047],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    }
+  ]
+}

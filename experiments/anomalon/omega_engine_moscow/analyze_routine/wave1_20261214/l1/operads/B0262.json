@@ -1,0 +1,140 @@
+{
+  "batch_id": "B0262",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0262-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Every question draws on one fuel counter. A child that states more fuel than remains is a reset, and less fuel is a mismatch. Children that each pass alone can still fail the task.",
+      "scope": "WF33 fuel tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf33.rs",
+          "sha256": "826492e23f70f581fd451147f0c9e6be5b011668e12971d2357a78b091e4f3de",
+          "lines": [
+            432,
+            458
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf33.rs",
+          "sha256": "826492e23f70f581fd451147f0c9e6be5b011668e12971d2357a78b091e4f3de",
+          "lines": [
+            491,
+            545
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf33.rs",
+          "sha256": "826492e23f70f581fd451147f0c9e6be5b011668e12971d2357a78b091e4f3de",
+          "lines": [
+            622,
+            651
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0262-02",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A channel that claims an acceptance the grader does not give is refused. Arms with different checkers or budgets are refused before anything is asked.",
+      "scope": "WF35 channel tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf35.rs",
+          "sha256": "f404a6e6eb460484d9c387be23d940381a5abb1b67f5b4fd556118f2ef3705de",
+          "lines": [
+            224,
+            301
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf35.rs",
+          "sha256": "f404a6e6eb460484d9c387be23d940381a5abb1b67f5b4fd556118f2ef3705de",
+          "lines": [
+            352,
+            373
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0262-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A second fill is shown the first syndrome. Abstention is typed only when no fill exists, and a false abstention is refused. A third reply after two red fills is not accepted.",
+      "scope": "WF36 retry tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf36.rs",
+          "sha256": "7dc821e4533d3aebb593841926c2a8f4d018f8b0ea42c57dfafa09dc2ff9c404",
+          "lines": [
+            152,
+            170
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf36.rs",
+          "sha256": "7dc821e4533d3aebb593841926c2a8f4d018f8b0ea42c57dfafa09dc2ff9c404",
+          "lines": [
+            224,
+            314
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0262-04",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Only a strict decrease is ranked. What a candidate says of itself is not read, and nothing lowers the defect of a coboundary.",
+      "scope": "WF38 ranking tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf38.rs",
+          "sha256": "bc0f1fc99f265029fae2c3393a320ae478a5d79e86d2ce7e107110882a044c65",
+          "lines": [
+            179,
+            302
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

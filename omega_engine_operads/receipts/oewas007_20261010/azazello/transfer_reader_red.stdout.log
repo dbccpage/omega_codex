@@ -1,0 +1,28 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______ test_actual_candidate_telemetry_is_read_back_before_transfer_ack _______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_transfer_reader_red_1791687856143855500/test_actual_candidate_telemetr0')
+
+    def test_actual_candidate_telemetry_is_read_back_before_transfer_ack(tmp_path):
+        from omega_engine_operations.infrastructure.intelligence_digestion.routed_pharmacy import (
+            build_routed_pharmacy_seeder, routed_catalog_path,
+        )
+        activate(tmp_path)
+        service = IntelligenceDigestionService(
+            tmp_path, intelligence_path=intelligence_path,
+            antibodies_dir=routed_catalog_path(tmp_path).parent,
+            seeder_factory=build_routed_pharmacy_seeder,
+        )
+        finding = "missing exact receipt digest in transfer"
+        transfers, warnings = service._transfers_for_findings(
+            findings=[finding], run_id="finite", source_id="sha256:" + "a" * 64,
+            manifest_sha256="sha256:" + "b" * 64,
+        )
+>       assert not warnings
+E       AssertionError: assert not ['FINDING_DESTINATION_MISSING:missing exact receipt digest in transfer']
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:369: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_actual_candidate_telemetry_is_read_back_before_transfer_ack
+1 failed in 2.33s

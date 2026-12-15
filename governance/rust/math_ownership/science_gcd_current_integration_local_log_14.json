@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 475,
-  "raw_stdout_sha256": "065c483f37e0d12acfb0f7a8b6e57e8400403eac70f4cc0f553121b2005b9b38",
-  "stdout": "    Finished `test` profile [unoptimized] target(s) in 0.36s\n     Running unittests lib.rs (C:/Users/a343o/source/repos/omega_codex/code/rust/target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.exe)\n\nrunning 2 tests\ntest utility_function::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards ... ok\ntest utility_function::tests::new_and_fence ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 168 filtered out; finished in 0.00s\n\n"
-}

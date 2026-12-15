@@ -1,0 +1,543 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.Data.BitString.List.Operations
+public import CslibFrontier.Foundations.Data.BitString.List.Dot
+public import CslibFrontier.Probability.BitString.AffineHash
+public import CslibFrontier.Probability.BitString.AffineHash.Word
+public import CslibFrontier.Probability.KWiseIndependent
+import CslibFrontier.Probability.PMF.Map
+import CslibFrontier.Probability.Uniform
+
+/-!
+# Three-wise independence and prefix-collision conditioning of Boolean affine hashes
+
+Over the two-element Boolean ring `Bool`, any two distinct nonzero vectors `u, v : BitString n`
+are linearly independent over `GF(2)`: there is no non-unit scalar in `{0, 1}`, so `u ≠ 0`,
+`v ≠ 0`, and `u ≠ v` suffice to solve `(a ⬝ᵥ u, a ⬝ᵥ v) = (d₂, d₃)` simultaneously for every pair
+`(d₂, d₃)`. Consequently, the Boolean affine family `Cslib.BitString.LinearHash.affineHash`
+(`x ↦ A x + b`) is **three-wise independent** (`IsKWiseIndependentHash 3`) for all dimensions
+`k, n : ℕ`, with no finite-field extension arithmetic.
+
+Postcomposing with the prefix restriction `prefixProj k r` preserves three-wise independence.
+Furthermore, for distinct inputs `y ≠ y₀` (`δ = y + y₀ ≠ 0`), conditioning a uniform affine seed
+`(A, b)` on the prefix collision `prefixProj k r (A y + b) = prefixProj k r (A y₀ + b)` is realized
+explicitly by an idempotent additive homomorphism `adjustAffineSeed r (y + y₀)` that projects the
+first `min r k` rows of `A` onto `{row | row ⬝ᵥ (y + y₀) = false}` along the first `true`
+coordinate of `y + y₀`, scaling each supported seed's probability by `(2 : ℝ) ^ (min r k)`. This
+supplies the constructible three-wise independent hash family used in `[HHRVW2020]`, Section 4.2,
+Theorem 4.5 (pp. 21–25).
+
+## Main definitions
+
+* `Cslib.BitString.LinearHash.prefixProj`: additive homomorphism taking the first `min r k` bits.
+* `Cslib.BitString.LinearHash.zeroPadPrefix`: zero-padded `k`-bit view of the first `r` bits.
+* `Cslib.BitString.LinearHash.pivotMask`, `Cslib.BitString.LinearHash.adjustRow`,
+  `Cslib.BitString.LinearHash.adjustAffineSeed`: additive projection onto the prefix-collision
+  seed subgroup.
+* `Cslib.BitString.LinearHash.wordAdjustAffineSeed`: total word-level implementation of
+  `adjustAffineSeed` (with word-level seed packing and evaluation in
+  `CslibFrontier.Probability.BitString.AffineHash.Word`).
+
+## Main results
+
+* `Cslib.BitString.LinearHash.isThreeWiseIndependentHash_affineHash`: `affineHash` is `3`-wise
+  independent for all `k, n : ℕ`.
+* `Cslib.BitString.LinearHash.isKWiseIndependentHash_dotProduct_cons_true`: the one-bit family
+  `x ↦ t ⬝ (1, x)` is `3`-wise independent, a sample space of `2 ^ (d + 1)` points for `2 ^ d`
+  inputs [AlonBabaiItai1986].
+* `Cslib.BitString.LinearHash.isThreeWiseIndependentHash_prefixProj_affineHash`: truncated Boolean
+  affine hashing is `3`-wise independent.
+* `Cslib.BitString.LinearHash.toReal_map_adjustAffineSeed_eq`: mapping a uniform seed by
+  `adjustAffineSeed r (y + y₀)` scales every prefix-colliding seed's mass by `2 ^ (min r k)`.
+* `Cslib.BitString.LinearHash.wordAdjustAffineSeed_eq_packAffineSeed`: exact agreement between
+  `wordAdjustAffineSeed` and `adjustAffineSeed`.
+
+## References
+
+* [N. Alon, L. Babai, A. Itai, *A fast and simple randomized parallel algorithm for the maximal
+  independent set problem*][AlonBabaiItai1986]
+* [I. Haitner, T. Holenstein, O. Reingold, S. Vadhan, H. Wee, *Inaccessible Entropy II: IE
+  Functions and Universal One-Way Hashing*, Section 4.2, Theorem 4.5, pp. 21–25][HHRVW2020]
+-/
+
+public section
+
+namespace Cslib.BitString.LinearHash
+
+open Cslib.Probability Finset
+
+/-! ### Simultaneous Boolean dot products and 3-wise independence -/
+
+private theorem exists_true_coord {n : ℕ} {u : BitString n} (hu : u ≠ 0) :
+    ∃ j : Fin n, u j = true := by
+  by_contra! h
+  exact hu (funext fun j => by
+    cases hj : u j
+    · rfl
+    · exact False.elim (h j hj))
+
+/-- Distinct bit strings have a nonzero sum: bitwise, `a + b = 0` forces `a = b`
+(`BooleanRing.add_eq_zero'`). -/
+private theorem add_ne_zero_of_ne {n : ℕ} {x y : BitString n} (h : x ≠ y) : x + y ≠ 0 :=
+  fun h0 => h (funext fun j => (BooleanRing.add_eq_zero' _ _).1 (congrFun h0 j))
+
+private theorem exists_dotProduct_single {n : ℕ} {u : BitString n} (hu : u ≠ 0) (d : Bool) :
+    ∃ a : BitString n, a ⬝ᵥ u = d := by
+  obtain ⟨j, hj⟩ := exists_true_coord hu
+  refine ⟨Pi.single j d, ?_⟩
+  rw [single_dotProduct, hj, Bool.mul_eq_and, Bool.and_true]
+
+private theorem exists_dotProduct_pair {n : ℕ} {u v : BitString n}
+    (hu : u ≠ 0) (hv : v ≠ 0) (huv : u ≠ v) (d₂ d₃ : Bool) :
+    ∃ a : BitString n, a ⬝ᵥ u = d₂ ∧ a ⬝ᵥ v = d₃ := by
+  obtain ⟨j₁, hj₁⟩ := exists_true_coord hu
+  let v' : BitString n := if v j₁ then u + v else v
+  have hv'0 : v' ≠ 0 := by
+    dsimp only [v']
+    split_ifs
+    exacts [add_ne_zero_of_ne huv, hv]
+  obtain ⟨j₂, hj₂⟩ := exists_true_coord hv'0
+  have hv'₁ : v' j₁ = false := by
+    simp only [v', apply_ite (fun f : BitString n => f j₁), Pi.add_apply]
+    cases v j₁
+    · rfl
+    · simp only [↓reduceIte, hj₁, BooleanRing.add_self]
+      rfl
+  let c : Bool := if v j₁ then d₂ + d₃ else d₃
+  let a : BitString n := Pi.single j₂ c + Pi.single j₁ (d₂ + c * u j₂)
+  have hau : a ⬝ᵥ u = d₂ := by
+    dsimp only [a]
+    rw [add_dotProduct, single_dotProduct, single_dotProduct, hj₁]
+    change c * u j₂ + (d₂ + c * u j₂) * 1 = d₂
+    rw [mul_one, add_left_comm, BooleanRing.add_self, add_zero]
+  refine ⟨a, hau, ?_⟩
+  have hav' : a ⬝ᵥ v' = c := by
+    dsimp only [a]
+    rw [add_dotProduct, single_dotProduct, single_dotProduct, hj₂, hv'₁]
+    change c * 1 + (d₂ + c * u j₂) * 0 = c
+    simp
+  dsimp only [v', c] at hav'
+  split_ifs at hav'
+  · rw [dotProduct_add, hau] at hav'
+    exact add_left_cancel hav'
+  · exact hav'
+
+/-- **Boolean affine hashing is three-wise independent** for all output and input widths `k, n`. -/
+theorem isThreeWiseIndependentHash_affineHash (k n : ℕ) :
+    IsKWiseIndependentHash 3 (affineHash (k := k) (n := n)) := by
+  let g : ((Fin k → BitString n) × BitString k) →+ (BitString n → BitString k) :=
+    { toFun := affineHash
+      map_zero' := by
+        funext x i
+        simp [affineHash, hash]
+      map_add' := fun s₁ s₂ => by
+        funext x i
+        change (s₁.1 i + s₂.1 i) ⬝ᵥ x + (s₁.2 i + s₂.2 i) =
+          (s₁.1 i ⬝ᵥ x + s₁.2 i) + (s₂.1 i ⬝ᵥ x + s₂.2 i)
+        rw [add_dotProduct]
+        abel }
+  have happly {rows : Fin k → BitString n} {x₁ y : BitString n} {c₁ cy : BitString k}
+      (h : ∀ i, rows i ⬝ᵥ (x₁ + y) = c₁ i + cy i) :
+      g (rows, fun i => rows i ⬝ᵥ x₁ + c₁ i) y = cy := by
+    funext i
+    have hi := h i
+    rw [dotProduct_add] at hi
+    change rows i ⬝ᵥ y + (rows i ⬝ᵥ x₁ + c₁ i) = cy i
+    rw [add_comm (rows i ⬝ᵥ y), add_right_comm, hi, add_right_comm,
+      BooleanRing.add_self, zero_add]
+  have hself (rows : Fin k → BitString n) (x₁ : BitString n) (c₁ : BitString k) :
+      g (rows, fun i => rows i ⬝ᵥ x₁ + c₁ i) x₁ = c₁ :=
+    happly fun i => by simp [BooleanRing.add_self]
+  refine isKWiseIndependentHash_of_surjective g fun T hT c => ?_
+  interval_cases hc : #T
+  · obtain rfl := card_eq_zero.mp hc
+    exact ⟨0, funext fun ⟨_, hx⟩ => (notMem_empty _ hx).elim⟩
+  · obtain ⟨x₁, rfl⟩ := card_eq_one.mp hc
+    refine ⟨(0, c ⟨x₁, mem_singleton_self x₁⟩), funext fun ⟨x, hx⟩ => ?_⟩
+    obtain rfl := mem_singleton.mp hx
+    funext i
+    change (0 : BitString n) ⬝ᵥ x + c ⟨x, _⟩ i = c ⟨x, hx⟩ i
+    simp
+  · obtain ⟨x₁, x₂, hx₁₂, rfl⟩ := card_eq_two.mp hc
+    let c₁ := c ⟨x₁, by simp⟩
+    let c₂ := c ⟨x₂, by simp⟩
+    choose rows hrows using fun i : Fin k =>
+      exists_dotProduct_single (add_ne_zero_of_ne hx₁₂) (c₁ i + c₂ i)
+    refine ⟨(rows, fun i => rows i ⬝ᵥ x₁ + c₁ i), funext fun ⟨x, hx⟩ => ?_⟩
+    rcases mem_insert.mp hx with rfl | hx
+    · exact hself rows x c₁
+    · obtain rfl := mem_singleton.mp hx
+      exact happly hrows
+  · obtain ⟨x₁, x₂, x₃, hx₁₂, hx₁₃, hx₂₃, rfl⟩ := card_eq_three.mp hc
+    have huv : x₁ + x₂ ≠ x₁ + x₃ := fun h => hx₂₃ (add_left_cancel h)
+    let c₁ := c ⟨x₁, by simp⟩
+    let c₂ := c ⟨x₂, by simp⟩
+    let c₃ := c ⟨x₃, by simp⟩
+    choose rows hrows using fun i : Fin k =>
+      exists_dotProduct_pair (add_ne_zero_of_ne hx₁₂) (add_ne_zero_of_ne hx₁₃) huv
+        (c₁ i + c₂ i) (c₁ i + c₃ i)
+    refine ⟨(rows, fun i => rows i ⬝ᵥ x₁ + c₁ i), funext fun ⟨x, hx⟩ => ?_⟩
+    rcases mem_insert.mp hx with rfl | hx
+    · exact hself rows x c₁
+    · rcases mem_insert.mp hx with rfl | hx
+      · exact happly fun i => (hrows i).1
+      · obtain rfl := mem_singleton.mp hx
+        exact happly fun i => (hrows i).2
+
+/-- **One-bit affine hashing as a single dot product** is three-wise independent:
+`x ↦ t ⬝ (1, x)` for a uniformly random `t ∈ {0,1}^(d+1)`. It is the one-row family `affineHash`
+with seed `(Fin.tail t, t 0)`. Labelling `n` points by `d = ⌈log₂ n⌉` binary digits gives a
+three-wise independent sample space of `2 ^ (d + 1) < 4 n` points [AlonBabaiItai1986]. -/
+theorem isKWiseIndependentHash_dotProduct_cons_true (d : ℕ) :
+    IsKWiseIndependentHash 3
+      (fun (t : BitString (d + 1)) (x : BitString d) => t ⬝ᵥ Fin.cons true x) := by
+  let e : BitString (d + 1) ≃ (Fin 1 → BitString d) × BitString 1 :=
+    { toFun := fun t => (fun _ => Fin.tail t, fun _ => t 0)
+      invFun := fun s => Fin.cons (s.2 0) (s.1 0)
+      left_inv := fun t => Fin.cons_self_tail t
+      right_inv := fun s => by
+        refine Prod.ext (funext fun i => ?_) (funext fun i => ?_)
+        · rw [Subsingleton.elim i 0]
+          exact Fin.tail_cons (α := fun _ => Bool) (s.2 0) (s.1 0)
+        · rw [Subsingleton.elim i 0]
+          exact Fin.cons_zero (α := fun _ => Bool) (s.2 0) (s.1 0) }
+  have heq : (fun (t : BitString (d + 1)) (x : BitString d) => t ⬝ᵥ Fin.cons true x) =
+      fun t x => Equiv.funUnique (Fin 1) Bool (affineHash (e t) x) := by
+    funext t x
+    change t ⬝ᵥ Matrix.vecCons true x = Fin.tail t ⬝ᵥ x + t 0
+    rw [Matrix.dotProduct_cons, add_comm (Matrix.vecHead t * true)]
+    change Fin.tail t ⬝ᵥ x + (t 0 && true) = Fin.tail t ⬝ᵥ x + t 0
+    rw [Bool.and_true]
+  rw [heq]
+  exact ((isThreeWiseIndependentHash_affineHash 1 d).comp_seedEquiv e).map_equiv
+    (Equiv.funUnique (Fin 1) Bool)
+
+/-! ### Prefix restriction and fixed-width zero padding -/
+
+/-- Additive homomorphism projecting a `k`-bit string onto its first `min r k` coordinates. -/
+@[expose] def prefixProj (k r : ℕ) : BitString k →+ BitString (min r k) where
+  toFun v := v ∘ Fin.castLE (Nat.min_le_right r k)
+  map_zero' := rfl
+  map_add' _ _ := rfl
+
+/-- Restricting to the first `min r k` coordinates is surjective. -/
+theorem prefixProj_surjective (k r : ℕ) : Function.Surjective (prefixProj k r) :=
+  (Fin.castLE_injective (Nat.min_le_right r k)).surjective_comp_right
+
+/-- Truncating `affineHash` to its first `min r k` output bits preserves `3`-wise independence. -/
+theorem isThreeWiseIndependentHash_prefixProj_affineHash (k n r : ℕ) :
+    IsKWiseIndependentHash 3 (fun s x => prefixProj k r (affineHash (k := k) (n := n) s x)) :=
+  (isThreeWiseIndependentHash_affineHash k n).comp_surjective_addMonoidHom (prefixProj k r)
+    (prefixProj_surjective k r)
+
+/-- Zero-pad a `k`-bit string after its first `r` coordinates, retaining fixed output width `k`. -/
+@[expose] def zeroPadPrefix (k r : ℕ) (v : BitString k) : BitString k :=
+  fun i => if i.val < r then v i else false
+
+/-- Two `k`-bit strings have equal zero-padded `r`-prefixes iff their `min r k`-bit prefixes
+agree. -/
+theorem zeroPadPrefix_eq_iff_prefixProj_eq {k r : ℕ} (u v : BitString k) :
+    zeroPadPrefix k r u = zeroPadPrefix k r v ↔ prefixProj k r u = prefixProj k r v := by
+  constructor
+  · intro h
+    funext i
+    have hi : i.val < r := lt_of_lt_of_le i.isLt (Nat.min_le_left r k)
+    have hcoord := congrFun h (Fin.castLE (Nat.min_le_right r k) i)
+    simp only [zeroPadPrefix, Fin.val_castLE, hi, ↓reduceIte] at hcoord
+    exact hcoord
+  · intro h
+    funext i
+    by_cases hi : i.val < r
+    · have hmin : i.val < min r k := Nat.lt_min.mpr ⟨hi, i.isLt⟩
+      have hcoord := congrFun h ⟨i.val, hmin⟩
+      simpa only [zeroPadPrefix, hi, ↓reduceIte, prefixProj, AddMonoidHom.coe_mk, ZeroHom.coe_mk,
+        Function.comp_apply, Fin.castLE_mk] using hcoord
+    · simp [zeroPadPrefix, hi]
+
+/-- On words, `zeroPadPrefix` takes `min r k` bits and pads the remaining `k - min r k` bits with
+`false`. -/
+theorem ofFn_zeroPadPrefix (k r : ℕ) (v : BitString k) :
+    List.ofFn (zeroPadPrefix k r v) =
+      (List.ofFn v).take (min r k) ++ List.replicate (k - min r k) false := by
+  have hle : min r k ≤ k := Nat.min_le_right r k
+  apply List.ext_getElem (by simp)
+  intro i hi₁ hi₂
+  simp only [List.length_ofFn] at hi₁
+  simp only [List.getElem_ofFn, zeroPadPrefix, List.getElem_append, List.length_take,
+    List.length_ofFn, Nat.min_eq_left hle]
+  by_cases hir : i < min r k
+  · have hir' : i < r := lt_of_lt_of_le hir (Nat.min_le_left r k)
+    simp [hir, hir']
+  · have hir' : ¬ i < r := fun h => hir (Nat.lt_min.mpr ⟨h, hi₁⟩)
+    simp [hir, hir']
+
+/-! ### Additive projection onto prefix-colliding affine seeds -/
+
+/-- Basis mask at the first `true` coordinate of `δ`, or `0` when `δ = 0`. -/
+@[expose] def pivotMask {n : ℕ} (δ : BitString n) : BitString n :=
+  ofList n (listSingle n ((List.ofFn δ).idxOf true))
+
+/-- The word representation of `pivotMask δ` is `listSingle n ((List.ofFn δ).idxOf true)`. -/
+theorem ofFn_pivotMask {n : ℕ} (δ : BitString n) :
+    List.ofFn (pivotMask δ) = listSingle n ((List.ofFn δ).idxOf true) :=
+  ofFn_ofList (by simp [listSingle])
+
+private theorem pivotMask_eq_single_of_ne_zero {n : ℕ} {δ : BitString n} (hδ : δ ≠ 0) :
+    ∃ p : Fin n, δ p = true ∧ pivotMask δ = Pi.single p true := by
+  obtain ⟨j, hj⟩ := exists_true_coord hδ
+  have hmem : true ∈ List.ofFn δ := List.mem_ofFn.mpr ⟨j, hj⟩
+  have hp_lt : (List.ofFn δ).idxOf true < n := by
+    simpa only [List.length_ofFn] using List.idxOf_lt_length_of_mem hmem
+  let p : Fin n := ⟨(List.ofFn δ).idxOf true, hp_lt⟩
+  have hδp : δ p = true := by
+    have hget := List.getElem_idxOf (xs := List.ofFn δ) (x := true) (by simpa using hp_lt)
+    simpa only [List.getElem_ofFn] using hget
+  refine ⟨p, hδp, ?_⟩
+  rw [pivotMask, listSingle_eq_ofFn_single p, ofList_ofFn]
+
+private theorem pivotMask_dotProduct_of_ne_zero {n : ℕ} {δ : BitString n} (hδ : δ ≠ 0) :
+    pivotMask δ ⬝ᵥ δ = true := by
+  obtain ⟨p, hδp, hmask⟩ := pivotMask_eq_single_of_ne_zero hδ
+  rw [hmask, single_dotProduct, hδp, Bool.mul_eq_and, Bool.and_true]
+
+private theorem pivotMask_ne_zero {n : ℕ} {δ : BitString n} (hδ : δ ≠ 0) :
+    pivotMask δ ≠ 0 := by
+  intro h0
+  have h := pivotMask_dotProduct_of_ne_zero hδ
+  rw [h0, zero_dotProduct] at h
+  exact Bool.false_ne_true h
+
+/-- Additive homomorphism projecting a row `row : BitString n` onto `{row | row ⬝ᵥ δ = false}`
+when `δ ≠ 0`. -/
+@[expose] def adjustRow {n : ℕ} (δ : BitString n) : BitString n →+ BitString n where
+  toFun row := row + if row ⬝ᵥ δ then pivotMask δ else 0
+  map_zero' := by simp
+  map_add' r₁ r₂ := by
+    rw [add_dotProduct]
+    funext j
+    simp only [Pi.add_apply, apply_ite (fun f : BitString n => f j), Pi.zero_apply]
+    change (r₁ j + r₂ j) + (if (r₁ ⬝ᵥ δ) + (r₂ ⬝ᵥ δ) then pivotMask δ j else false) =
+      (r₁ j + if r₁ ⬝ᵥ δ then pivotMask δ j else false) +
+        (r₂ j + if r₂ ⬝ᵥ δ then pivotMask δ j else false)
+    simp only [Bool.ite_false_right, Bool.decide_coe, ← Bool.mul_eq_and, add_mul]
+    abel
+
+private theorem adjustRow_dotProduct_eq_false {n : ℕ} {δ : BitString n} (hδ : δ ≠ 0)
+    (row : BitString n) : adjustRow δ row ⬝ᵥ δ = false := by
+  simp only [adjustRow, AddMonoidHom.coe_mk, ZeroHom.coe_mk, add_dotProduct]
+  cases h : row ⬝ᵥ δ
+  · simp
+  · simp [pivotMask_dotProduct_of_ne_zero hδ, Bool.add_eq_xor]
+
+private theorem adjustRow_eq_self_of_dotProduct_eq_false {n : ℕ} (δ row : BitString n)
+    (hrow : row ⬝ᵥ δ = false) : adjustRow δ row = row := by
+  simp [adjustRow, hrow]
+
+private theorem card_ker_adjustRow {n : ℕ} {δ : BitString n} (hδ : δ ≠ 0) :
+    #{row : BitString n | adjustRow δ row = 0} = 2 := by
+  have hset : ({row : BitString n | adjustRow δ row = 0} : Finset (BitString n)) =
+      {0, pivotMask δ} := by
+    ext row
+    simp only [mem_filter, mem_univ, true_and, mem_insert, mem_singleton]
+    constructor
+    · intro h
+      simp only [adjustRow, AddMonoidHom.coe_mk, ZeroHom.coe_mk] at h
+      cases hd : row ⬝ᵥ δ
+      · left
+        simpa [hd] using h
+      · right
+        simp only [hd, ↓reduceIte] at h
+        exact funext fun j => (BooleanRing.add_eq_zero' _ _).1 (congrFun h j)
+    · rintro (rfl | rfl)
+      · exact (adjustRow δ).map_zero
+      · simp only [adjustRow, AddMonoidHom.coe_mk, ZeroHom.coe_mk,
+          pivotMask_dotProduct_of_ne_zero hδ, ↓reduceIte]
+        exact funext fun j => BooleanRing.add_self (pivotMask δ j)
+  rw [hset, card_pair (pivotMask_ne_zero hδ).symm]
+
+/-- Additive homomorphism projecting an affine hash seed `(A, b)` onto the subgroup of seeds whose
+first `min r k` rows are orthogonal to `δ`. For `δ = y + y₀` (`y ≠ y₀`), this is exactly the set of
+seeds where `prefixProj k r (affineHash s y) = prefixProj k r (affineHash s y₀)`. -/
+@[expose] def adjustAffineSeed {k n : ℕ} (r : ℕ) (δ : BitString n) :
+    ((Fin k → BitString n) × BitString k) →+ ((Fin k → BitString n) × BitString k) where
+  toFun s := (fun i => if i.val < r then adjustRow δ (s.1 i) else s.1 i, s.2)
+  map_zero' := by
+    ext i j
+    · simp only [Prod.fst_zero, Pi.zero_apply]
+      split_ifs
+      · simp
+      · rfl
+    · rfl
+  map_add' s₁ s₂ := by
+    ext i j
+    · simp only [Prod.fst_add, Pi.add_apply]
+      split_ifs
+      · simp [map_add]
+      · rfl
+    · rfl
+
+private theorem prefixProj_affineHash_eq_iff {k n : ℕ} (r : ℕ)
+    (s : (Fin k → BitString n) × BitString k) (y y₀ : BitString n) :
+    prefixProj k r (affineHash s y) = prefixProj k r (affineHash s y₀) ↔
+      ∀ i : Fin k, i.val < r → s.1 i ⬝ᵥ (y + y₀) = false := by
+  simp only [funext_iff, prefixProj, AddMonoidHom.coe_mk, ZeroHom.coe_mk, Function.comp_apply,
+    affineHash, Pi.add_apply, add_left_inj, hash, dotProduct_add]
+  refine ⟨fun h i hir => ?_, fun h ⟨i, hi⟩ => ?_⟩
+  · exact (BooleanRing.add_eq_zero' _ _).mpr
+      (by simpa only [Fin.castLE_mk] using h ⟨i.val, Nat.lt_min.mpr ⟨hir, i.isLt⟩⟩)
+  · exact (BooleanRing.add_eq_zero' _ _).mp
+      (h ⟨i, lt_of_lt_of_le hi (Nat.min_le_right r k)⟩
+        (lt_of_lt_of_le hi (Nat.min_le_left r k)))
+
+/-- For distinct `y ≠ y₀`, every seed output by `adjustAffineSeed r (y + y₀)` collides on the first
+`min r k` bits of `y` and `y₀`. -/
+theorem prefixProj_affineHash_adjustAffineSeed {k n : ℕ} (r : ℕ)
+    {y y₀ : BitString n} (hy : y ≠ y₀) (s : (Fin k → BitString n) × BitString k) :
+    prefixProj k r (affineHash (adjustAffineSeed r (y + y₀) s) y) =
+      prefixProj k r (affineHash (adjustAffineSeed r (y + y₀) s) y₀) := by
+  have hδ : y + y₀ ≠ 0 := add_ne_zero_of_ne hy
+  rw [prefixProj_affineHash_eq_iff]
+  intro i hir
+  simp only [adjustAffineSeed, AddMonoidHom.coe_mk, ZeroHom.coe_mk, hir, ↓reduceIte]
+  exact adjustRow_dotProduct_eq_false hδ (s.1 i)
+
+private theorem adjustAffineSeed_eq_self_of_prefixProj_eq {k n : ℕ} (r : ℕ)
+    {y y₀ : BitString n} {s : (Fin k → BitString n) × BitString k}
+    (hs : prefixProj k r (affineHash s y) = prefixProj k r (affineHash s y₀)) :
+    adjustAffineSeed r (y + y₀) s = s := by
+  have hdot := (prefixProj_affineHash_eq_iff r s y y₀).mp hs
+  ext i j
+  · simp only [adjustAffineSeed, AddMonoidHom.coe_mk, ZeroHom.coe_mk]
+    split_ifs with hir
+    · rw [adjustRow_eq_self_of_dotProduct_eq_false _ _ (hdot i hir)]
+    · rfl
+  · rfl
+
+private theorem card_fiber_adjustAffineSeed {k n : ℕ} (r : ℕ)
+    {y y₀ : BitString n} (hy : y ≠ y₀)
+    {s₀ : (Fin k → BitString n) × BitString k}
+    (hs₀ : prefixProj k r (affineHash s₀ y) = prefixProj k r (affineHash s₀ y₀)) :
+    #{s : (Fin k → BitString n) × BitString k | adjustAffineSeed r (y + y₀) s = s₀} =
+      2 ^ min r k := by
+  let δ := y + y₀
+  have hδ : δ ≠ 0 := add_ne_zero_of_ne hy
+  have hs₀_fix : adjustAffineSeed r δ s₀ = s₀ :=
+    adjustAffineSeed_eq_self_of_prefixProj_eq r hs₀
+  have hshift :
+      #{s : (Fin k → BitString n) × BitString k | adjustAffineSeed r δ s = s₀} =
+        #{s : (Fin k → BitString n) × BitString k | adjustAffineSeed r δ s = 0} := by
+    refine card_equiv (Equiv.addRight (-s₀)) fun s => ?_
+    simp only [mem_filter, mem_univ, true_and, Equiv.coe_addRight, map_add, map_neg, hs₀_fix]
+    exact ⟨fun h => by rw [h, add_neg_cancel], fun h => eq_of_sub_eq_zero h⟩
+  rw [hshift]
+  let kerRow (i : Fin k) : Finset (BitString n) :=
+    if i.val < r then univ.filter (fun row => adjustRow δ row = 0) else {0}
+  have hker : ({s : (Fin k → BitString n) × BitString k | adjustAffineSeed r δ s = 0} :
+      Finset _) = (Fintype.piFinset kerRow).product ({0} : Finset (BitString k)) := by
+    ext ⟨rows, b⟩
+    simp only [mem_filter, mem_univ, true_and, product_eq_sprod, mem_product,
+      Fintype.mem_piFinset, mem_singleton, Prod.ext_iff, adjustAffineSeed,
+      AddMonoidHom.coe_mk, ZeroHom.coe_mk, Prod.fst_zero, Prod.snd_zero, kerRow]
+    rw [funext_iff]
+    refine and_congr_left' (forall_congr' fun i => ?_)
+    simp only [Pi.zero_apply]
+    split_ifs with hir
+    · simp only [mem_filter, mem_univ, true_and]
+    · simp only [mem_singleton]
+  rw [hker, product_eq_sprod, card_product, card_singleton, mul_one, Fintype.card_piFinset]
+  have hcard (i : Fin k) : #(kerRow i) = if i.val < r then 2 else 1 := by
+    dsimp only [kerRow]
+    split_ifs
+    · exact card_ker_adjustRow hδ
+    · exact card_singleton 0
+  simp only [hcard, prod_ite, prod_const_one, mul_one, prod_const]
+  congr 1
+  rw [Fin.card_filter_val_lt, Nat.min_comm]
+
+/-- **Exact conditional-seed scaling**: for distinct `y ≠ y₀`, mapping a uniformly random affine
+seed by `adjustAffineSeed r (y + y₀)` assigns to every prefix-colliding seed `s₀` mass exactly
+`(2 : ℝ) ^ (min r k)` times its uniform mass. -/
+theorem toReal_map_adjustAffineSeed_eq {k n : ℕ} (r : ℕ)
+    {y y₀ : BitString n} (hy : y ≠ y₀)
+    {s₀ : (Fin k → BitString n) × BitString k}
+    (hs₀ : prefixProj k r (affineHash s₀ y) = prefixProj k r (affineHash s₀ y₀)) :
+    (((PMF.uniformOfFintype ((Fin k → BitString n) × BitString k)).map
+      (adjustAffineSeed r (y + y₀))) s₀).toReal =
+      (2 : ℝ) ^ (min r k) *
+        ((PMF.uniformOfFintype ((Fin k → BitString n) × BitString k)) s₀).toReal := by
+  rw [PMF.toReal_uniformOfFintype_map_apply, Finset.dens_eq_card_div_card,
+    card_fiber_adjustAffineSeed r hy hs₀]
+  simp [PMF.uniformOfFintype_apply, div_eq_mul_inv]
+
+/-! ### Word-level seed adjustment and exact agreement -/
+
+/-- Word-level implementation of `adjustAffineSeed`: adjust each of the first `min r k` rows of the
+`k × n` matrix prefix of `seed` to be orthogonal to `y + y₀`, preserving the remaining rows and the
+`k`-bit offset. -/
+@[expose] def wordAdjustAffineSeed (k n r : ℕ) (y y₀ seed : List Bool) : List Bool :=
+  let diff := listXor n [y, y₀]
+  let mask := listSingle n (diff.idxOf true)
+  let matBits := seed.take (k * n)
+  let adjRows := (List.range k).map fun i =>
+    let row := listRow n i matBits
+    let dot := listDot row diff
+    if decide (i < r) && dot then listXor n [row, mask] else row
+  adjRows.flatten ++ listRow k 0 (seed.drop (k * n))
+
+/-- On fixed-width words, `wordAdjustAffineSeed` agrees with `adjustAffineSeed` under
+`packAffineSeed` and `unpackAffineSeed`. -/
+theorem wordAdjustAffineSeed_eq_packAffineSeed (k n r : ℕ) (y y₀ seed : List Bool) :
+    wordAdjustAffineSeed k n r y y₀ seed =
+      packAffineSeed (adjustAffineSeed r (ofList n y + ofList n y₀)
+        (unpackAffineSeed k n seed)) := by
+  let δ := ofList n y + ofList n y₀
+  let s := unpackAffineSeed k n seed
+  have hdiff : listXor n [y, y₀] = List.ofFn δ := listXor_pair n y y₀
+  have hmask : listSingle n ((listXor n [y, y₀]).idxOf true) = List.ofFn (pivotMask δ) := by
+    rw [hdiff, ofFn_pivotMask]
+  have hadjRows : ((List.range k).map fun i =>
+      let diff := listXor n [y, y₀]
+      let mask := listSingle n (diff.idxOf true)
+      let row := listRow n i (seed.take (k * n))
+      let dot := listDot row diff
+      if decide (i < r) && dot then listXor n [row, mask] else row) =
+      List.ofFn (fun i : Fin k =>
+        List.ofFn (if i.val < r then adjustRow δ (s.1 i) else s.1 i)) := by
+    apply List.ext_getElem (by simp)
+    intro i hi₁ hi₂
+    simp only [List.length_map, List.length_range] at hi₁
+    let idx : Fin k := ⟨i, hi₁⟩
+    have hrow : listRow n idx.val (seed.take (k * n)) = List.ofFn (s.1 idx) :=
+      (ofFn_unpackAffineSeed_fst seed idx).symm
+    simp only [List.getElem_map, List.getElem_range, List.getElem_ofFn]
+    change (let diff := listXor n [y, y₀]
+      let mask := listSingle n (diff.idxOf true)
+      let row := listRow n idx.val (seed.take (k * n))
+      let dot := listDot row diff
+      if decide (idx.val < r) && dot then listXor n [row, mask] else row) =
+      List.ofFn (if idx.val < r then adjustRow δ (s.1 idx) else s.1 idx)
+    dsimp only
+    rw [hrow, hmask, hdiff, listDot_ofFn]
+    by_cases hir : idx.val < r
+    · simp only [hir, decide_true, Bool.true_and, ↓reduceIte, adjustRow,
+        AddMonoidHom.coe_mk, ZeroHom.coe_mk]
+      cases hd : s.1 idx ⬝ᵥ δ
+      · simp
+      · simp [listXor_pair]
+    · simp [hir]
+  rw [packAffineSeed_eq_flatten_append]
+  simp only [wordAdjustAffineSeed, adjustAffineSeed, AddMonoidHom.coe_mk, ZeroHom.coe_mk]
+  rw [hadjRows, ← ofFn_unpackAffineSeed_snd]
+
+@[simp] theorem length_wordAdjustAffineSeed (k n r : ℕ) (y y₀ seed : List Bool) :
+    (wordAdjustAffineSeed k n r y y₀ seed).length = k * n + k := by
+  rw [wordAdjustAffineSeed_eq_packAffineSeed, length_packAffineSeed]
+
+end Cslib.BitString.LinearHash

@@ -1,0 +1,19 @@
+[workspace]
+
+[package]
+name = "_v0"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Finite signed-graph obstruction experiment, 2x2 repair grid, GF(2) stacked repair"
+
+[dependencies]
+
+[lib]
+name = "_v0"
+path = "src/lib.rs"
+
+[[bin]]
+name = "_v0"
+path = "src/main.rs"

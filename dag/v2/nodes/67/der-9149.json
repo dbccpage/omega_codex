@@ -8,7 +8,7 @@
       "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ReceiptAdmission.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ReceiptAdmission",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_receipt_admission_verification.replay-2026-11-24.json",
       "role": "primary_lean_proof",
       "source_sha256": "2ca888248edc0cdae8cc44217002f4659c1738dffbaed5d23e54bbb5d97fc010",
       "theorems": [
@@ -35,7 +35,7 @@
     {
       "content_sha256": "e981ef69280ec94343adde42ab1c16cd3e953669474a01a958ddc075f1cf2f4e",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_der_9149_receipt_admission.md",
       "role": "document_reference"
     }
   ],

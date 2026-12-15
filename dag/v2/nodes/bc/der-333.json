@@ -8,7 +8,7 @@
       "file": "fm/lean/AnomalonCosmos/Beginning.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Beginning",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_beginning_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
       "theorems": [
@@ -106,7 +106,7 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     },
     {

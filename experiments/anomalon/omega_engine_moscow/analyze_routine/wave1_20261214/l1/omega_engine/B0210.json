@@ -1,0 +1,1733 @@
+{
+  "batch_id": "B0210",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0210-01",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "An unsettled intent is never resent. It becomes an ambiguous hold and its reservation counts as spent.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            53,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-02",
+      "kind": "law",
+      "modality": "design",
+      "statement": "replay names the first differing record. report replays first and refuses a run that does not replay.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            59,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-03",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A failed W read is mined into an operand, screened against a self panel, and admitted only under rule A: the rule file config/admission_rule_a.json must carry Jeremy's approval line and its SHA-256 must equal manifest::ADMISSION_RULE_A_SHA256.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            67,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-04",
+      "kind": "law",
+      "modality": "design",
+      "statement": "--confirm-live must equal the manifest cap in micro-USD, so a spend is always typed by the operator.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            104,
+            107
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-05",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Omega Exam lane 1: finite Z2 sign/gauge problems in disguise, graded exactly by the host, run through Woland's direct transport.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            3,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-06",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Design: reports/woland_bench_2026-11-16/design.md (project files, approved 2026-11-16 20:41Z).",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            6,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-07",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Each instance is a 1-cochain on a small graph, worded in one of four disguises (math, physics, alliances, ledger) or as a Condorcet control.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            11,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-08",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "PlainCheap: one call; the model answers and gives the witness.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            20,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-09",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "WCold has the model extract the carrier. The host checks it without the key, asks for one repair, solves exactly, and terminalizes.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            21,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-10",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A Z2 verdict with no carrier is asked for once, then refused CARRIER_MISSING.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            23,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-11",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "WWarm: WCold plus up to 3 admitted operands (1200 tokens) in the prompt.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            25,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-12",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "HostOnly grades a reference line and runs host_solve on the true carrier after the key is revealed. It makes no calls.",
+      "scope": "notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/README.md",
+          "sha256": "928893997e9dc23a8bdc66e584939e9e5a88c71ae3fab34bba2bebc0b3ec4225",
+          "lines": [
+            26,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The typed answer every arm returns.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/answer.rs",
+          "sha256": "ab7a94b9f7ba7117b30007264b5cd1888e5960520d783bf68b93f9d777bb5d0d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The answer travels as a strict JSON object inside the PFP answer string.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/answer.rs",
+          "sha256": "ab7a94b9f7ba7117b30007264b5cd1888e5960520d783bf68b93f9d777bb5d0d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Parsing refuses duplicate keys, unknown keys, non-integer numbers and bits other than 0 or 1.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/answer.rs",
+          "sha256": "ab7a94b9f7ba7117b30007264b5cd1888e5960520d783bf68b93f9d777bb5d0d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Relation is Same and Flipped.",
+      "scope": "Relation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/answer.rs",
+          "sha256": "ab7a94b9f7ba7117b30007264b5cd1888e5960520d783bf68b93f9d777bb5d0d",
+          "lines": [
+            12,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Verdict is Gauge, Obstructed, Winner, NoWinner, and Refused.",
+      "scope": "Verdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/answer.rs",
+          "sha256": "ab7a94b9f7ba7117b30007264b5cd1888e5960520d783bf68b93f9d777bb5d0d",
+          "lines": [
+            71,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Malformed: why an answer string was not a bench answer.",
+      "scope": "Malformed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/answer.rs",
+          "sha256": "ab7a94b9f7ba7117b30007264b5cd1888e5960520d783bf68b93f9d777bb5d0d",
+          "lines": [
+            121,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Prompt texts for each arm and the host's keyless carrier check.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/arms.rs",
+          "sha256": "a856ddf5959bd7ddb2f7d5b43ae9232d5e2f0a3057bcacf0e152ec921e819a2d",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Prompts carry the instance text only; nothing from the sealed key reaches a model.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/arms.rs",
+          "sha256": "a856ddf5959bd7ddb2f7d5b43ae9232d5e2f0a3057bcacf0e152ec921e819a2d",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "CHECKER_ID is \"omega-woland-bench-v1\".",
+      "scope": "CHECKER_ID",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/arms.rs",
+          "sha256": "a856ddf5959bd7ddb2f7d5b43ae9232d5e2f0a3057bcacf0e152ec921e819a2d",
+          "lines": [
+            13,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "OperandText: a host-written operand slotted into a W prompt (Task 7 fills these).",
+      "scope": "OperandText",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/arms.rs",
+          "sha256": "a856ddf5959bd7ddb2f7d5b43ae9232d5e2f0a3057bcacf0e152ec921e819a2d",
+          "lines": [
+            17,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "woland_bench: freeze, estimate, run, replay, report and dry-run scripts for the Omega Exam lane 1 bench.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/bin/woland_bench.rs",
+          "sha256": "b0243711b8ef4ed049c55f4651bdbf3e0f1867c02eadd618b7d35ae499a822bb",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A live run reads one key variable (named by the pinned router) from an explicit env file or the process environment.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/bin/woland_bench.rs",
+          "sha256": "b0243711b8ef4ed049c55f4651bdbf3e0f1867c02eadd618b7d35ae499a822bb",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-25",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The value is never printed, logged or written.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/bin/woland_bench.rs",
+          "sha256": "b0243711b8ef4ed049c55f4651bdbf3e0f1867c02eadd618b7d35ae499a822bb",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "T9a composites: prompts holding marked sub-prompts, some seen before.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/composite.rs",
+          "sha256": "5f00f642403578834c39c22b14af38ad93da3ac45b15fdffc427c0a2ebfde281",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A composite has no key of its own; each part is an instance with its own sealed key.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/composite.rs",
+          "sha256": "5f00f642403578834c39c22b14af38ad93da3ac45b15fdffc427c0a2ebfde281",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Seen parts are byte-equal to instance texts of the reuse_from test; fresh parts are new clean instances registered under the test name <composite test>/part.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/composite.rs",
+          "sha256": "5f00f642403578834c39c22b14af38ad93da3ac45b15fdffc427c0a2ebfde281",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SEEN_PARTS is 2.",
+      "scope": "SEEN_PARTS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/composite.rs",
+          "sha256": "5f00f642403578834c39c22b14af38ad93da3ac45b15fdffc427c0a2ebfde281",
+          "lines": [
+            14,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "DDC rows for one bench attempt: C (model reads the carrier), E or M (host solves or refuses), T (host terminalizes).",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/ddc_rows.rs",
+          "sha256": "2ac418f439b3259e059f235bece2a1a0249e20ebe5d1b6d10cbd0c6a3e14759a",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-31",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Five wordings of one family: four share the Z2 obstruction, Condorcet is the out-of-family control.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/disguise.rs",
+          "sha256": "3c5606c752890c1336cd78b3be3567fd54bd886eb5d28132e39f97a16717aa56",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Rosters are ASCII and prefix-free (fixed-width numbers, distinct initials), so extraction equality on names is exact.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/disguise.rs",
+          "sha256": "3c5606c752890c1336cd78b3be3567fd54bd886eb5d28132e39f97a16717aa56",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Disguise is Math, Physics, Alliances, Ledger, and Condorcet.",
+      "scope": "Disguise",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/disguise.rs",
+          "sha256": "3c5606c752890c1336cd78b3be3567fd54bd886eb5d28132e39f97a16717aa56",
+          "lines": [
+            14,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Instance: one rendered instance with its truth in the instance's own names.",
+      "scope": "Instance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/disguise.rs",
+          "sha256": "3c5606c752890c1336cd78b3be3567fd54bd886eb5d28132e39f97a16717aa56",
+          "lines": [
+            92,
+            101
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-35",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Render a plan in one disguise. Sign plans take the four sign disguises; tournaments take Condorcet only.",
+      "scope": "render",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/disguise.rs",
+          "sha256": "3c5606c752890c1336cd78b3be3567fd54bd886eb5d28132e39f97a16717aa56",
+          "lines": [
+            161,
+            256
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-36",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "BenchError: every bench failure carries a stable code; messages never hold secrets.",
+      "scope": "BenchError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/error.rs",
+          "sha256": "155e3cc73c49a6183eab5b47bc6da61457c16df38538e13e5abb1cafd08ae36b",
+          "lines": [
+            6,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-37",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact host grading: six outcome classes plus extraction.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/grade.rs",
+          "sha256": "ae4a88a66b6daa9eee5739135d065384e0088cda014dcbf84dee5925747361ac",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-38",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Grading reads the instance truth only after the instance is settled.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/grade.rs",
+          "sha256": "ae4a88a66b6daa9eee5739135d065384e0088cda014dcbf84dee5925747361ac",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-39",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A model never grades; the verdict and the witness are both checked by the host.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/grade.rs",
+          "sha256": "ae4a88a66b6daa9eee5739135d065384e0088cda014dcbf84dee5925747361ac",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-40",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Grade is CorrectWitnessed, CorrectUnwitnessed, Wrong, Malformed, RefusedJustified, and RefusedUnjustified.",
+      "scope": "Grade",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/grade.rs",
+          "sha256": "ae4a88a66b6daa9eee5739135d065384e0088cda014dcbf84dee5925747361ac",
+          "lines": [
+            12,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-41",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Host solves on an extracted carrier: two independent F2 code paths.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/host_solve.rs",
+          "sha256": "dded7fb64a7ae63dbe28738b330aab135f3816abaa2d672f3a035bca8082ea0c",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-42",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "host_solve uses omega_homology::GraphCohomologyF2 (over omega_number_theory::gf2); host_solve_independent uses omega_symbol_game_runtime::f2::GaugeBoard (its own F2 matrices).",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/host_solve.rs",
+          "sha256": "dded7fb64a7ae63dbe28738b330aab135f3816abaa2d672f3a035bca8082ea0c",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-43",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Neither computes a functional.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/host_solve.rs",
+          "sha256": "dded7fb64a7ae63dbe28738b330aab135f3816abaa2d672f3a035bca8082ea0c",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-44",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "HostOutcome is Gauge, Obstructed, and Refused.",
+      "scope": "HostOutcome",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/host_solve.rs",
+          "sha256": "dded7fb64a7ae63dbe28738b330aab135f3816abaa2d672f3a035bca8082ea0c",
+          "lines": [
+            18,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-45",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Indexed: a carrier reduced to index form, or the refusal its shape forces.",
+      "scope": "Indexed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/host_solve.rs",
+          "sha256": "dded7fb64a7ae63dbe28738b330aab135f3816abaa2d672f3a035bca8082ea0c",
+          "lines": [
+            54,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-46",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "index refuses DanglingReference and ContradictorySign.",
+      "scope": "index",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/host_solve.rs",
+          "sha256": "dded7fb64a7ae63dbe28738b330aab135f3816abaa2d672f3a035bca8082ea0c",
+          "lines": [
+            60,
+            93
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-47",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Solve on GaugeBoard with D1 the 0\u00d7E zero map, so only the global trichotomy branch can fire.",
+      "scope": "host_solve_independent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/host_solve.rs",
+          "sha256": "dded7fb64a7ae63dbe28738b330aab135f3816abaa2d672f3a035bca8082ea0c",
+          "lines": [
+            137,
+            155
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-48",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Seeded Z2 sign graphs, information defects and Condorcet controls.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-49",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The generator writes the truth witness next to the instance; the grader re-derives it independently.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-50",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Generation uses canonical vertex names v01, v02, \u2026; a disguise renames them.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-51",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "MAX_VERTICES is 64.",
+      "scope": "MAX_VERTICES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            12,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-52",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SignEdge: one signed edge. flipped is the Z2 sign: false = same, true = flipped.",
+      "scope": "SignEdge",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            17,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-53",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SignGraph: a signed graph; also the carrier a model must extract.",
+      "scope": "SignGraph",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            26,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-54",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "BenchRefusal: closed bench refusal codes. No DDC RefusalReason fits these, and free text is never mapped onto a code.",
+      "scope": "BenchRefusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            34,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-55",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "BenchRefusal is MissingSign, ContradictorySign, DanglingReference, and NotZ2Family.",
+      "scope": "BenchRefusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            34,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-56",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Truth: the generator's truth. Gauge and cycle are in the instance's own names.",
+      "scope": "Truth",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            59,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-57",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Truth is Gauge, Obstructed, Defect, Winner, and NoWinner.",
+      "scope": "Truth",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            59,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-58",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SignPlan: a sign graph and its truth, in canonical names.",
+      "scope": "SignPlan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            69,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-59",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "DefectPlan: where a defect sits in the rendered text.",
+      "scope": "DefectPlan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            76,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-60",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "DefectPlan is MissingSign, ContradictorySign, and DanglingReference.",
+      "scope": "DefectPlan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            76,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-61",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Tournament: a complete pairwise-majority tournament. beats holds (winner, loser).",
+      "scope": "Tournament",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            105,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-62",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RenderPlan: what the renderer turns into text.",
+      "scope": "RenderPlan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/instance.rs",
+          "sha256": "be469b829ed36dd7e8b614adfdd6a32f696d0b5a0e36623cd3a543e8c0fc65dd",
+          "lines": [
+            113,
+            119
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-63",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The bench formulary under admission rule A.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/learn/formulary.rs",
+          "sha256": "01a1213387dc11509955e8d6bea5c52cf6a04c24480e8509475577151e2a886f",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-64",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ADMISSION_ISSUER is \"bench-admission-rule-A\".",
+      "scope": "ADMISSION_ISSUER",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/learn/formulary.rs",
+          "sha256": "01a1213387dc11509955e8d6bea5c52cf6a04c24480e8509475577151e2a886f",
+          "lines": [
+            9,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-65",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The shipped formulary: admission opens only when Jeremy pins the rule digest.",
+      "scope": "new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/learn/formulary.rs",
+          "sha256": "01a1213387dc11509955e8d6bea5c52cf6a04c24480e8509475577151e2a886f",
+          "lines": [
+            25,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-66",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Turn one settled W failure into a proposed operand.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/learn/mine.rs",
+          "sha256": "184e121c3bfda4b7a18f83d939004177f50deef1d95f9068ee2ab2ee57b83950",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-67",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "PRODUCER_ID is \"bench-miner-v1\".",
+      "scope": "PRODUCER_ID",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/learn/mine.rs",
+          "sha256": "184e121c3bfda4b7a18f83d939004177f50deef1d95f9068ee2ab2ee57b83950",
+          "lines": [
+            12,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-68",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SCOPE is \"omegawolandbench:z2\".",
+      "scope": "SCOPE",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/learn/mine.rs",
+          "sha256": "184e121c3bfda4b7a18f83d939004177f50deef1d95f9068ee2ab2ee57b83950",
+          "lines": [
+            13,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0210-69",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Mine only a settled W triple whose grade is not checked-correct and whose extracted carrier is not exact.",
+      "scope": "mine",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland_bench/src/learn/mine.rs",
+          "sha256": "184e121c3bfda4b7a18f83d939004177f50deef1d95f9068ee2ab2ee57b83950",
+          "lines": [
+            68,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

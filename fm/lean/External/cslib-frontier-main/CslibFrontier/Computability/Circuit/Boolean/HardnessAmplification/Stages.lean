@@ -1,0 +1,259 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Circuit.Boolean.AtLeast
+public import CslibFrontier.Computability.Circuit.Boolean.BitBlast
+public import CslibFrontier.Computability.Circuit.Boolean.HardnessAmplification.GLSynthesis
+public import CslibFrontier.Computability.Circuit.Boolean.MassProduction.Point
+public import CslibFrontier.Computability.Circuit.ReedMullerDecoding
+public import CslibFrontier.Crypto.Computational.GoldreichLevin.Nonuniform
+
+/-!
+# The stages of local list decoding as De Morgan circuits
+
+Reconstructing a worst-case hard function from a predictor for its encoding
+[SudanTrevisanVadhan2001] runs three decoders in sequence, each of which queries the previous one
+at computed points: Goldreich–Levin decoding of the inner Hadamard code
+(`Cslib.Circuits.Boolean.glPredictor`), local list decoding of the outer Reed–Muller code along
+lines with advice (`Cslib.Code.lineListDecode`), and self-correction by interpolation and majority
+trees (`Cslib.Code.lagrangeDecode`, `Cslib.majTree`). This module bounds the De Morgan circuit
+size of each stage given the circuit size of the previous one.
+
+A field element is represented by `w` bits through an encoding `enc : F ≃ BitString w`, and a
+function `G : (Fin m → F) → F` is *bit-synthesizable with `cost` gates*
+(`Cslib.Circuits.Boolean.BitSynthesis`) if, whenever the bits of the coordinates of a point are
+available, the bits of the value of `G` at that point can be made available with `cost` further
+gates. The arithmetic between queries runs over the full binary basis of the field and is
+bit-blasted (`Cslib.Circuits.Synthesis.bitBlast_synthesis`), at `bitBlastCost w` gates per field
+operation.
+
+* The Goldreich–Levin stage costs `glCost w K s` for a predictor of size `s` and `K` masks
+  (`Cslib.Circuits.Boolean.bitSynthesis_glPredictor`).
+* The line stage costs `lineCost` for a field of size `q`, in terms of the cost of its oracle
+  (`Cslib.Circuits.Boolean.BitSynthesis.lineListDecode`).
+* The self-correction stage costs `selfCorrectCost` in terms of the cost of its oracle
+  (`Cslib.Circuits.Boolean.BitSynthesis.selfCorrect`).
+
+## Main definitions
+
+* `Cslib.Circuits.Boolean.BitSynthesis`: bit-synthesizable functions.
+* `Cslib.Circuits.Boolean.glPredictor`: the Goldreich–Levin decoder of the inner code. Its gate
+  budget `Cslib.Circuits.Boolean.glCost` is defined in
+  `CslibFrontier.Computability.Circuit.Boolean.HardnessAmplification.GLSynthesis`.
+
+## Main results
+
+* `Cslib.Circuits.Boolean.bitSynthesis_glPredictor`,
+  `Cslib.Circuits.Boolean.BitSynthesis.lineListDecode`,
+  `Cslib.Circuits.Boolean.BitSynthesis.selfCorrect`: the costs of the three stages.
+
+## References
+
+* [M. Sudan, L. Trevisan, S. Vadhan, *Pseudorandom generators without the XOR lemma*]
+  [SudanTrevisanVadhan2001]
+* [O. Goldreich, L. Levin, *A Hard-Core Predicate for All One-Way Functions*][GoldreichLevin1989]
+-/
+
+@[expose] public section
+
+namespace Cslib.Circuits.Boolean
+
+open Finset Cslib.Code Cslib.LinearAlgebra
+
+variable {F : Type*} {w m : ℕ}
+
+/-! ### Bit-synthesizable functions -/
+
+/-- `G` is *bit-synthesizable with `cost` gates*: whenever the bits of the coordinates of a point
+are available, the bits of the value of `G` at the point can be made available with `cost` further
+De Morgan gates. -/
+def BitSynthesis (enc : F ≃ BitString w) (G : (Fin m → F) → F) (cost : ℕ) : Prop :=
+  ∀ (n : ℕ) (S : Set (BooleanFunction n)) (φ : Fin m → (Fin n → Bool) → F),
+    (∀ i j, bitsOf enc (φ i) j ∈ S) →
+      Synthesis interpretation S (Set.range fun j => bitsOf enc (fun v => G fun i => φ i v) j)
+        cost
+
+/-- A bit synthesis with `a` gates is one with any larger budget. -/
+theorem BitSynthesis.mono {enc : F ≃ BitString w} {G : (Fin m → F) → F} {a b : ℕ}
+    (h : BitSynthesis enc G a) (hab : a ≤ b) : BitSynthesis enc G b :=
+  fun n S φ hφ => (h n S φ hφ).mono Set.Subset.rfl Set.Subset.rfl hab
+
+/-! ### The Goldreich–Levin stage -/
+
+/-- **The Goldreich–Levin decoder of the inner code.** At a point `x`, the corrected-majority
+candidate of the predictor `r ↦ C (bits of x, r)` with fixed masks and guess, read as a field
+element. -/
+def glPredictor (enc : F ≃ BitString w) (C : BooleanFunction (m * w + w)) {K : ℕ}
+    (masks : Fin K → BitString w) (guess : BitString K) : (Fin m → F) → F :=
+  fun x => enc.symm
+    (Crypto.GoldreichLevin.candidate
+      (fun r => C (Fin.append (BitString.pointBits enc x) r)) masks guess)
+
+/-- **The Goldreich–Levin stage.** If the predictor `C` has a De Morgan circuit with at most `s`
+gates, the Goldreich–Levin decoder with masks `masks` and guess `guess` is bit-synthesizable with
+`glCost w K s` gates. This is `synthesis_candidate` with the bits of the point as the first
+`m * w` inputs of the predictor. -/
+theorem bitSynthesis_glPredictor (enc : F ≃ BitString w) {C : BooleanFunction (m * w + w)}
+    {sC : ℕ} (hC : complexity interpretation (single C) ≤ sC) {K : ℕ}
+    (masks : Fin K → BitString w) (guess : BitString K) :
+    BitSynthesis enc (glPredictor enc C masks guess) (glCost w K sC) := by
+  intro n S φ hφ
+  refine (synthesis_candidate hC masks guess
+    (fun k v => BitString.pointBits enc (fun i => φ i v) k)
+    fun k => hφ (finProdFinEquiv.symm k).1 (finProdFinEquiv.symm k).2).mono Set.Subset.rfl ?_
+    le_rfl
+  rintro _ ⟨j, rfl⟩
+  exact ⟨j, by funext v; simp [bitsOf, glPredictor]⟩
+
+/-! ### The line stage -/
+
+/-- The gate budget of the line stage over a field with `q` elements, for points in `m`
+variables, `M` monomials, `Y`-degrees up to `ℓ`, degree `d` and an oracle of cost `SG`: the points
+of the line and the decoding with a hint are bit-blasted, and the oracle is queried at the `q`
+points of the line. -/
+def lineCost (w q m M ℓ d SG : ℕ) : ℕ :=
+  ((q + 5) * m + 2 + (1 + hintDecodeCost q q M ℓ d)) * bitBlastCost w + q * SG
+
+variable [Field F] [Fintype F] [DecidableEq F]
+
+/-- **The line stage.** If `G` is bit-synthesizable with `SG` gates, then the local list decoder
+`lineListDecode G d D z a` is bit-synthesizable with `lineCost` gates. -/
+theorem BitSynthesis.lineListDecode {enc : F ≃ BitString w} {G : (Fin m → F) → F} {SG : ℕ}
+    (hG : BitSynthesis enc G SG) (d D : ℕ) (z : Fin m → F) (a : F) :
+    BitSynthesis enc (Code.lineListDecode G d D z a)
+      (lineCost w (Fintype.card F) m #(Sudan.monomials d D) (D / d) d SG) := by
+  intro n S φ hφ
+  set q := Fintype.card F
+  -- the points of the line and the hint position
+  let ΨA : Option (F × Fin m) → (Fin m → F) → F := fun o v => match o with
+    | none => firstNonzero (z - fun i => v i)
+    | some (t, i) =>
+      ((fun i => v i) + t • (firstNonzero (z - fun i => v i))⁻¹ • (z - fun i => v i)) i
+  have hA : Synthesis (fullInterpretation (k := 2)) (inputs m) (Set.range ΨA)
+      ((q + 5) * m + 2) :=
+    Synthesis.full_linePoints (s := inputs m) (fun i v => v i) (fun i => ⟨i, rfl⟩) z
+  have hA' := Synthesis.bitBlast_synthesis enc enc.symm enc.symm_apply_apply
+    ΨA hA φ hφ
+  set TA := Set.range fun oj : Option (F × Fin m) × Fin w =>
+    bitsOf enc (fun x => ΨA oj.1 fun i => φ i x) oj.2
+  -- the oracle at the points of the line
+  let pt : F → Fin m → (Fin n → Bool) → F := fun t i x => ΨA (some (t, i)) fun k => φ k x
+  have hB : Synthesis interpretation (S ∪ TA)
+      (⋃ t : F, Set.range fun j => bitsOf enc (fun x => G fun i => pt t i x) j) (q * SG) := by
+    simpa [q] using Synthesis.iUnion (I := interpretation) (s := S ∪ TA)
+      (fun t : F => Set.range fun j => bitsOf enc (fun x => G fun i => pt t i x) j)
+      (fun _ => SG) (fun t => hG n (S ∪ TA) (pt t) fun i j =>
+        Set.mem_union_right _ ⟨(some (t, i), j), rfl⟩)
+  set TB := ⋃ t : F, Set.range fun j => bitsOf enc (fun x => G fun i => pt t i x) j
+  -- decoding with the hint
+  let e := Fintype.equivFin F
+  let ΨC : Unit → (Fin (q + 1) → F) → F := fun _ v =>
+    hintDecode id (fun t => v (Fin.castSucc (e t))) d D (v (Fin.last q)) a
+  have hC : Synthesis (fullInterpretation (k := 2)) (inputs (q + 1)) (Set.range ΨC)
+      (1 + hintDecodeCost q q #(Sudan.monomials d D) (D / d) d) := by
+    have hconst := Synthesis.full_const (k := 2) (s := inputs (q + 1)) a
+    have hdec := Synthesis.full_hintDecode (s := inputs (q + 1) ∪ {fun _ => a}) (ι := F) id
+      (fun t v => v (Fin.castSucc (e t)))
+      (fun t => Set.mem_union_left _ (⟨Fin.castSucc (e t), rfl⟩ :
+        (fun v : Fin (q + 1) → F => v (Fin.castSucc (e t))) ∈ inputs (q + 1)))
+      (τ := fun v => v (Fin.last q)) (Set.mem_union_left _ (⟨Fin.last q, rfl⟩ :
+        (fun v : Fin (q + 1) → F => v (Fin.last q)) ∈ inputs (q + 1)))
+      (Set.mem_union_right _ rfl) d D
+    exact (hconst.trans hdec).mono Set.Subset.rfl (by rintro _ ⟨u, rfl⟩; rfl) le_rfl
+  let φC : Fin (q + 1) → (Fin n → Bool) → F :=
+    Fin.lastCases (fun x => ΨA none fun i => φ i x) fun k x => G fun i => pt (e.symm k) i x
+  have hφC : ∀ k j, bitsOf enc (φC k) j ∈ (S ∪ TA) ∪ TB := fun k j =>
+    Fin.lastCases (Set.mem_union_left _ (Set.mem_union_right _ ⟨(none, j), by simp [φC]⟩))
+      (fun k => Set.mem_union_right _ (Set.mem_iUnion.2 ⟨e.symm k, j, by simp [φC]⟩)) k
+  have hC' := Synthesis.bitBlast_synthesis enc enc.symm enc.symm_apply_apply
+    ΨC hC φC hφC
+  refine (hA'.trans (hB.comp hC')).mono Set.Subset.rfl ?_ ?_
+  · rintro _ ⟨j, rfl⟩
+    refine Or.inr ⟨((), j), funext fun x => ?_⟩
+    simp only [bitsOf, ΨC, φC, Fin.lastCases_last, Fin.lastCases_castSucc, Equiv.symm_apply_apply,
+      Code.lineListDecode, pt, ΨA]
+  · simp only [lineCost]; nlinarith
+
+/-! ### The self-correction stage -/
+
+/-- The gate budget of the self-correction stage, for points in `m` variables, `d + 1` nodes, a
+majority tree of depth `L` and an oracle of cost `S1`: the points of the lines and the
+interpolation and majorities are bit-blasted, and the oracle is queried at `3 ^ L * (d + 1)`
+points. -/
+def selfCorrectCost (w m d L S1 : ℕ) : ℕ :=
+  (m * (3 ^ L * (d + 1)) + (3 ^ L * (2 * (d + 1) + 1) + (2 * 3 ^ L - 2))) * bitBlastCost w +
+    3 ^ L * (d + 1) * S1
+
+omit [Fintype F] in
+/-- **The self-correction stage.** If `C1` is bit-synthesizable with `S1` gates, then the majority
+tree of depth `L` of the interpolations of `C1` along the lines through `x` in the directions
+`V τ` is bit-synthesizable with `selfCorrectCost` gates. -/
+theorem BitSynthesis.selfCorrect {enc : F ≃ BitString w} {C1 : (Fin m → F) → F} {S1 : ℕ}
+    (hC1 : BitSynthesis enc C1 S1) {d : ℕ} (ν : Fin (d + 1) ↪ F) {L : ℕ}
+    (V : Fin (3 ^ L) → Fin m → F) :
+    BitSynthesis enc (fun x => majTree L fun τ => lagrangeDecode ν C1 x (V τ))
+      (selfCorrectCost w m d L S1) := by
+  intro n S φ hφ
+  -- the points of the lines
+  let ΨA : (Fin (3 ^ L) × Fin (d + 1)) × Fin m → (Fin m → F) → F := fun o v =>
+    v o.2 + ν o.1.2 * V o.1.1 o.2
+  have hA : Synthesis (fullInterpretation (k := 2)) (inputs m) (Set.range ΨA)
+      (m * (3 ^ L * (d + 1))) := by
+    simpa [Fintype.card_prod, mul_comm, mul_left_comm, mul_assoc] using
+      Synthesis.family (I := fullInterpretation (k := 2)) (s := inputs m) ΨA (fun _ => 1)
+        (fun o => Synthesis.full_unary (fun a => a + ν o.1.2 * V o.1.1 o.2)
+          (⟨o.2, rfl⟩ : (fun v : Fin m → F => v o.2) ∈ inputs m))
+  have hA' := Synthesis.bitBlast_synthesis enc enc.symm enc.symm_apply_apply
+    ΨA hA φ hφ
+  set TA := Set.range fun oj : ((Fin (3 ^ L) × Fin (d + 1)) × Fin m) × Fin w =>
+    bitsOf enc (fun x => ΨA oj.1 fun i => φ i x) oj.2
+  -- the oracle at the points
+  let pt : Fin (3 ^ L) × Fin (d + 1) → Fin m → (Fin n → Bool) → F := fun τi k x =>
+    ΨA (τi, k) fun i => φ i x
+  have hB : Synthesis interpretation (S ∪ TA)
+      (⋃ τi : Fin (3 ^ L) × Fin (d + 1),
+        Set.range fun j => bitsOf enc (fun x => C1 fun k => pt τi k x) j)
+      (3 ^ L * (d + 1) * S1) := by
+    simpa [Fintype.card_prod, mul_comm, mul_left_comm, mul_assoc] using
+      Synthesis.iUnion (I := interpretation) (s := S ∪ TA)
+        (fun τi : Fin (3 ^ L) × Fin (d + 1) =>
+          Set.range fun j => bitsOf enc (fun x => C1 fun k => pt τi k x) j)
+        (fun _ => S1) (fun τi => hC1 n (S ∪ TA) (pt τi) fun k j =>
+          Set.mem_union_right _ ⟨((τi, k), j), rfl⟩)
+  set TB := ⋃ τi : Fin (3 ^ L) × Fin (d + 1),
+    Set.range fun j => bitsOf enc (fun x => C1 fun k => pt τi k x) j
+  -- interpolation and majorities
+  let ΨC : Unit → (Fin (3 ^ L * (d + 1)) → F) → F := fun _ v =>
+    majTree L fun τ => ∑ i, lagrangeWeight ν i * v (finProdFinEquiv (τ, i))
+  have hC : Synthesis (fullInterpretation (k := 2)) (inputs (3 ^ L * (d + 1))) (Set.range ΨC)
+      (3 ^ L * (2 * (d + 1) + 1) + (2 * 3 ^ L - 2)) := by
+    let fSum : Fin (3 ^ L) → (Fin (3 ^ L * (d + 1)) → F) → F :=
+      fun τ v => ∑ i, lagrangeWeight ν i * v (finProdFinEquiv (τ, i))
+    have hsums := Synthesis.family (I := fullInterpretation (k := 2))
+      (s := inputs (3 ^ L * (d + 1))) fSum (fun _ => 2 * (d + 1) + 1) fun τ => by
+        simpa using Synthesis.full_weightedSum (s := inputs (3 ^ L * (d + 1))) (lagrangeWeight ν)
+          (fun i v => v (finProdFinEquiv (τ, i))) (fun i => ⟨_, rfl⟩)
+    have htree := Synthesis.full_majTree (s := inputs (3 ^ L * (d + 1)) ∪ Set.range fSum) L fSum
+      fun τ => Set.mem_union_right _ ⟨τ, rfl⟩
+    exact (hsums.trans htree).mono Set.Subset.rfl (by rintro _ ⟨u, rfl⟩; rfl)
+      (by simp only [sum_const, card_univ, Fintype.card_fin, smul_eq_mul, le_refl])
+  let φC : Fin (3 ^ L * (d + 1)) → (Fin n → Bool) → F := fun k x =>
+    C1 fun i => pt (finProdFinEquiv.symm k) i x
+  have hφC : ∀ k j, bitsOf enc (φC k) j ∈ (S ∪ TA) ∪ TB := fun k j =>
+    Set.mem_union_right _ (Set.mem_iUnion.2 ⟨finProdFinEquiv.symm k, j, rfl⟩)
+  have hC' := Synthesis.bitBlast_synthesis enc enc.symm enc.symm_apply_apply
+    ΨC hC φC hφC
+  refine (hA'.trans (hB.comp hC')).mono Set.Subset.rfl ?_ ?_
+  · rintro _ ⟨j, rfl⟩
+    refine Or.inr ⟨((), j), funext fun x => ?_⟩
+    simp only [bitsOf, ΨC, φC, Equiv.symm_apply_apply, lagrangeDecode, pt, ΨA]
+    rfl
+  · simp only [selfCorrectCost]; nlinarith
+
+end Cslib.Circuits.Boolean

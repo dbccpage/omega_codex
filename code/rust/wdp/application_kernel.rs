@@ -723,9 +723,7 @@ mod tests {
     use super::*;
     #[test]
     fn fifteen_independent_reference_records_are_replayed_without_search() {
-        let fixture: Value = serde_json::from_str(include_str!(concat!(
-            env!("CARGO_MANIFEST_DIR"), "/fixtures/records.json"
-        ))).unwrap();
+        let fixture: Value = serde_json::from_str(include_str!("fixtures/records.json")).unwrap();
         let records = fixture["records"].as_array().unwrap();
         assert_eq!(records.len(), 15);
         for row in records {

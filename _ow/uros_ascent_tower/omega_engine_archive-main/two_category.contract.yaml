@@ -1,0 +1,76 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:two_category:v0.1.0
+title: TwoCategory Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: strict_2_category
+  symbol: C with Hom(A,B) for 1-cells and 2-Hom(f,g) for 2-cells
+  ascii_symbol: two_category
+  notation: C with Hom(A,B) for 1-cells and 2-Hom(f,g) for 2-cells
+  domain:
+  - 'zero_cells: Collection of objects (0-cells)'
+  - 'one_cells: Collection of 1-morphisms between objects'
+  - 'two_cells: Collection of 2-morphisms between 1-morphisms'
+  codomain:
+    description: A collection of 0-cells, 1-cells, and 2-cells with composition operations
+requirements:
+  required_structures:
+  - All cells have valid source/target 0-cells or 1-cells
+  - Composition of 1-cells is strictly associative
+  - Identity 1-cells are strict units
+  - Vertical composition of 2-cells is associative
+  - The interchange law relates vertical and horizontal composition
+  - Structure hash is deterministic given input data
+laws:
+- 'For composable 1-cells f,g,h: (h ∘ g) ∘ f = h ∘ (g ∘ f)'
+- 'For 1-cell f: A → B: id_B ∘ f = f'
+- 'For 1-cell f: A → B: f ∘ id_A = f'
+- '2-cells α: f ⇒ g, β: g ⇒ h can be vertically composed to β ∙ α: f ⇒ h'
+- '2-cells α: f ⇒ f'', β: g ⇒ g'' can be horizontally composed to β * α: g∘f ⇒ g''∘f'''
+- (δ ∙ γ) * (β ∙ α) = (δ * β) ∙ (γ * α)
+replay:
+  requirements:
+  - Cells serialized in canonical order
+  - No external state
+  - No randomness
+  - No time-dependent data
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as A 2-category is enriched over Cat, the category of categories
+- urn:math:contract:Bicategory:v0.1.0 serves as A strict 2-category is a special case of bicategory
+negative_tests:
+- Cells with invalid source/target must be rejected
+- 'Non-associative composition: (h ∘ g) ∘ f ≠ h ∘ (g ∘ f)'
+- 'Non-unit identity: id ∘ f ≠ f'
+- Interchange law violation
+doctrine:
+  summary: A TwoCategory (strict 2-category) is a bicategory where all coherence isomorphisms (associator, unitors) are identities. Composition of 1-morphisms is strictly associative and unital. The contract validates strict 2-categorical structure.
+  non_role:
+  - General bicategories with weak coherence isomorphisms
+  - Tricategories or higher categories
+  - Non-strict 2-categories
+wip:
+- Every bicategory is biequivalent to a strict 2-category
+- Cat-enriched categories are strict 2-categories
+- 2-functors, 2-natural transformations, modifications form a 3-category
+- Contract defines strict 2-category structure with complete validation chain
+- Vertical and horizontal composition both enforced
+- Interchange law is critical distinguishing axiom
+- Structure hash ensures deterministic replay

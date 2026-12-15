@@ -1,0 +1,584 @@
+FFFFFFFFFFFFFFFFF...............                                         [100%]
+================================== FAILURES ===================================
+____ test_duplicate_inputs_refuse_before_compiler_persistence_and_recover _____
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-482/test_duplicate_inputs_refuse_b0')
+
+    def test_duplicate_inputs_refuse_before_compiler_persistence_and_recover(tmp_path: Path) -> None:
+        content = _write(tmp_path, _declaration("operation_id: unique:audit\ninputs: Code\ninputs: []"))
+        db = tmp_path / "catalog.sqlite3"
+        with SqliteUnitOfWork(str(db)) as uow:
+            handler = CompileCatalogHandler(
+                FsEstateSourceAdapter(tmp_path), LosslessMarkdownParserAdapter(),
+                LegacyCatalogReaderAdapter(tmp_path), uow, SystemClock(), UuidIdGenerator(),
+            )
+            refused = handler.handle(_command())
+>           assert refused.is_err, "Repeated inputs must not silently select a nullary operation"
+E           AssertionError: Repeated inputs must not silently select a nullary operation
+E           assert False
+E            +  where False = Ok(value=CompileCatalogResultDTO(catalog_id='cat_f9d49c40fa8a', estate_ref='unique-yaml', epoch=1, total_skills=1, total_operations=1, catalog_digest='sha256:7107999a525b29469a58e9899b87e84828ad2a19675eb1588d3e632b2871f422')).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:96: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: first\noperation_id: second] _
+
+kind = 'operation', body = 'operation_id: first\noperation_id: second'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: first
+E         operation_id: second')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='second'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: first\n"operation_\\u0069d": second] _
+
+kind = 'operation', body = 'operation_id: first\n"operation_\\u0069d": second'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: first
+E         "operation_\\u0069d": second')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='second'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]] _
+
+kind = 'operation'
+body = 'operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         inputs: [{colour_id: Code, colour_id: State}]')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]] _
+
+kind = 'operation'
+body = 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         inputs: [{colour_id: Code, "colour_\\u0069d": State}]')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}] _
+
+kind = 'operation'
+body = 'operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         output: {colour_id: Code, colour_id: Audit}')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nmetadata: {k: 1, k: 1}] _
+
+kind = 'operation', body = 'operation_id: unique\nmetadata: {k: 1, k: 1}'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         metadata: {k: 1, k: 1}')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-{operation_id: first, operation_id: second}] _
+
+kind = 'operation', body = '{operation_id: first, operation_id: second}'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', '{operation_id: first, operation_id: second}')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='second'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]] _
+
+kind = 'operation'
+body = 'operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         port: &p {colour_id: Code, colour_id: State}
+E         inputs: [{<<: *p}]')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]] _
+
+kind = 'operation'
+body = 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         port: &p {colour_id: Code, "colour_\\u0069d": State}
+E         inputs: [{<<: *p}]')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]] _
+
+kind = 'operation'
+body = 'operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         inputs: [{<<: {colour_id: Code}, <<: {name: code}}]')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nmetadata: {true: first, 1: second}] _
+
+kind = 'operation'
+body = 'operation_id: unique\nmetadata: {true: first, 1: second}'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', 'operation_id: unique
+E         metadata: {true: first, 1: second}')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='unique'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-? &key operation_id\n: first\n? *key\n: second] _
+
+kind = 'operation', body = '? &key operation_id\n: first\n? *key\n: second'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operation', '? &key operation_id
+E         : first
+E         ? *key
+E         : second')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...='entry', description=''),), compositions=(), residual_spans=(), proven_root_operation_id=OperationId(value='second'))).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operand-operand_id: unique\nbody: first\nbody: second] _
+
+kind = 'operand', body = 'operand_id: unique\nbody: first\nbody: second'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operand', 'operand_id: unique
+E         body: first
+E         body: second')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...cies=(), emitted_observations=()),), operations=(), compositions=(), residual_spans=(), proven_root_operation_id=None)).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operand-operand_id: unique\nbody: first\n"b\\u006fdy": second] _
+
+kind = 'operand', body = 'operand_id: unique\nbody: first\n"b\\u006fdy": second'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('operand', 'operand_id: unique
+E         body: first
+E         "b\\u006fdy": second')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative...cies=(), emitted_observations=()),), operations=(), compositions=(), residual_spans=(), proven_root_operation_id=None)).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[composition-composition_id: unique\nroot_operation_id: first\nroot_operation_id: second] _
+
+kind = 'composition'
+body = 'composition_id: unique\nroot_operation_id: first\nroot_operation_id: second'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('composition', 'composition_id: unique
+E         root_operation_id: first
+E         root_operation_id: second')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative..., child_operation_ids=(), slot_bindings=(), expected_boundary=''),), residual_spans=(), proven_root_operation_id=None)).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+_ test_repeated_source_keys_in_recognized_fences_are_typed_refusals[composition-composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second] _
+
+kind = 'composition'
+body = 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'
+
+    @pytest.mark.parametrize(("kind", "body"), [
+        ("operation", "operation_id: first\noperation_id: second"),
+        ("operation", 'operation_id: first\n"operation_\\u0069d": second'),
+        ("operation", "operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]"),
+        ("operation", 'operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]'),
+        ("operation", "operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}"),
+        ("operation", "operation_id: unique\nmetadata: {k: 1, k: 1}"),
+        ("operation", "{operation_id: first, operation_id: second}"),
+        ("operation", "operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]"),
+        ("operation", 'operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]'),
+        ("operation", "operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]"),
+        ("operation", "operation_id: unique\nmetadata: {true: first, 1: second}"),
+        ("operation", "? &key operation_id\n: first\n? *key\n: second"),
+        ("operand", "operand_id: unique\nbody: first\nbody: second"),
+        ("operand", 'operand_id: unique\nbody: first\n"b\\u006fdy": second'),
+        ("composition", "composition_id: unique\nroot_operation_id: first\nroot_operation_id: second"),
+        ("composition", 'composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second'),
+    ])
+    def test_repeated_source_keys_in_recognized_fences_are_typed_refusals(kind, body):
+        result = LosslessMarkdownParserAdapter().parse_document(
+            SkillId("unique"), "fixture/SKILL.md", _declaration(body, kind).encode()
+        )
+>       assert result.is_err, (kind, body)
+E       AssertionError: ('composition', 'composition_id: unique
+E         root_operation_id: first
+E         "root_operation_\\u0069d": second')
+E       assert False
+E        +  where False = Ok(value=SkillDocumentV3(document_id=DocumentId(value='doc_unique'), skill_id=SkillId(value='unique'), source_relative..., child_operation_ids=(), slot_bindings=(), expected_boundary=''),), residual_spans=(), proven_root_operation_id=None)).is_err
+
+omega_engine_workflows_agents_skills\tests\integration\test_unique_declaration_yaml.py:145: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_duplicate_inputs_refuse_before_compiler_persistence_and_recover
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: first\noperation_id: second]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: first\n"operation_\\u0069d": second]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\ninputs: [{colour_id: Code, colour_id: State}]]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\ninputs: [{colour_id: Code, "colour_\\u0069d": State}]]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\noutput: {colour_id: Code, colour_id: Audit}]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nmetadata: {k: 1, k: 1}]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-{operation_id: first, operation_id: second}]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nport: &p {colour_id: Code, colour_id: State}\ninputs: [{<<: *p}]]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nport: &p {colour_id: Code, "colour_\\u0069d": State}\ninputs: [{<<: *p}]]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\ninputs: [{<<: {colour_id: Code}, <<: {name: code}}]]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-operation_id: unique\nmetadata: {true: first, 1: second}]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operation-? &key operation_id\n: first\n? *key\n: second]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operand-operand_id: unique\nbody: first\nbody: second]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[operand-operand_id: unique\nbody: first\n"b\\u006fdy": second]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[composition-composition_id: unique\nroot_operation_id: first\nroot_operation_id: second]
+FAILED omega_engine_workflows_agents_skills/tests/integration/test_unique_declaration_yaml.py::test_repeated_source_keys_in_recognized_fences_are_typed_refusals[composition-composition_id: unique\nroot_operation_id: first\n"root_operation_\\u0069d": second]
+17 failed, 15 passed in 0.44s

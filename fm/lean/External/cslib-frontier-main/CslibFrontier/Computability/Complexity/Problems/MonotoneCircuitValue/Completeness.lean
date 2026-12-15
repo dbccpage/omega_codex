@@ -1,0 +1,283 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.MonotoneCircuitValue
+public import CslibFrontier.Computability.Complexity.Problems.CircuitValue.Completeness
+public import CslibFrontier.Computability.Circuit.Monotone.DualRail
+import CslibFrontier.Computability.Circuit.Encoding.MapOp
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.Doubled
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.Space
+
+/-!
+# The monotone circuit value problem is `P`-complete
+
+**Goldschlager's theorem** [Goldschlager1977]: the monotone circuit value problem is `P`-complete
+under logarithmic-space many-one reductions [Arora and Barak, Section 6.7][AroraBarak09].
+
+A problem `A ∈ P enc` reduces to the circuit value problem by the tableau of its decider
+(`CslibFrontier/Computability/Complexity/Problems/CircuitValue/Completeness.lean`); the dual-rail
+translation of the tableau
+(`Cslib.Circuits.Monotone.dualRail`) is a monotone circuit computing the same function on the
+dual-rail inputs, the constant `true` followed by each input bit and its negation. The reduction
+maps an instance `a` to the dual-rail translation of the tableau for inputs of length
+`n = |enc a|`, with the dual-rail inputs of `enc a`
+(`Cslib.Complexity.MonotoneCircuitValue.dualTableauInstance`). It is computed in logarithmic space
+by a writer (`Cslib.Complexity.CircuitValue.WriterSpec`) emitting, for each gate of the tableau,
+its two translated gates, each computed from the number of the gate within work space linear in
+the binary lengths of `n`, the time bound and the number. In particular the circuit value problem
+reduces to the monotone circuit value problem in logarithmic space
+(`Cslib.Complexity.MonotoneCircuitValue.circuitValue_logSpaceReducible`), through the tableau of
+its decider rather than by translating the given circuit directly.
+
+## Main definitions
+
+* `Cslib.Complexity.MonotoneCircuitValue.dualTableauInstance`: the instance of the monotone
+  problem for an input of a machine.
+
+## Main results
+
+* `Cslib.Complexity.MonotoneCircuitValue.computableInLogSpace_dualTableauInstance`: the instances
+  are computable in logarithmic space.
+* `Cslib.Complexity.MonotoneCircuitValue.logSpaceReducible_of_mem_P`: every problem in `P`
+  reduces to monotone circuit value in logarithmic space.
+* `Cslib.Complexity.MonotoneCircuitValue.logSpaceHard`,
+  `Cslib.Complexity.MonotoneCircuitValue.logSpaceComplete`: the monotone circuit value problem is
+  `P`-hard and `P`-complete under logarithmic-space reductions.
+* `Cslib.Complexity.MonotoneCircuitValue.circuitValue_logSpaceReducible`: the circuit value
+  problem reduces to the monotone one.
+* `Cslib.Complexity.MonotoneCircuitValue.mem_L_iff_forall_P_eq_L`: the monotone circuit value
+  problem is in `L` exactly when `P = L`.
+
+## References
+
+* [L. M. Goldschlager, *The monotone and planar circuit value problems are log space complete
+  for P*][Goldschlager1977]
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*, Section 6.7][AroraBarak09]
+-/
+
+public section
+
+namespace Cslib.Complexity.MonotoneCircuitValue
+
+open Turing MultiTapeTM Circuits Circuits.Boolean ComputableInSpace CircuitValue
+
+/-! ### The translated gates in the De Morgan basis -/
+
+/-- The operation of the gate translating a De Morgan operation positively (`b = true`) or
+negatively, read in the De Morgan basis. -/
+private def dualOp (b : Bool) : Boolean.Op → Boolean.Op
+  | .const c => .const (if b then c else !c)
+  | .not => .or
+  | .and => if b then .and else .or
+  | .or => if b then .or else .and
+
+/-- The gate translating a De Morgan gate positively (`b = true`) or negatively
+(`Cslib.Circuits.Monotone.dualGates`), read in the De Morgan basis. -/
+private def dualGateDM (b : Bool) (g : Boolean.Op × List ℕ) : Boolean.Op × List ℕ :=
+  (dualOp b g.1, if decide (Boolean.signature.Arity g.1 = 0) then []
+    else if decide (g.1 = .not) then
+      [Monotone.railWire (!b) (g.2.getD 0 0), Monotone.railWire (!b) (g.2.getD 0 0)]
+    else [Monotone.railWire b (g.2.getD 0 0), Monotone.railWire b (g.2.getD 1 0)])
+
+private theorem map_dualGates (g : Boolean.Op × List ℕ) :
+    (Monotone.dualGates g).map (fun h => (Monotone.toDeMorgan h.1, h.2)) =
+      [dualGateDM true g, dualGateDM false g] := by
+  rcases g with ⟨(_ | _) | _ | _ | _, args⟩ <;> rfl
+
+section
+
+variable {α : Type} {encIn : α ↪ List Bool} {Bs : α → ℕ}
+
+/-- Computing a rail wire `Monotone.railWire c w` preserves a space budget. -/
+private theorem railWire_inSpace (c : Bool)
+    {w : α → ℕ} (hw : ComputableInSpace w encIn encNat Bs) :
+    ComputableInSpace (fun x => Monotone.railWire c (w x)) encIn encNat Bs := by
+  space [Monotone.railWire]
+
+/-- **The translated gates within a budget**, from a gate within the budget. -/
+private theorem dualGateDM_inSpace (b : Bool) {g : α → Boolean.Op × List ℕ}
+    (hg : ComputableInSpace g encIn encGate Bs) :
+    ComputableInSpace (fun x => dualGateDM b (g x)) encIn encGate Bs := by
+  have h₀ (l : List ℕ) : l.getD 0 0 = l.headD 0 := by cases l <;> rfl
+  have h₁ (l : List ℕ) : l.getD 1 0 = l.tail.headD 0 := by rcases l with _ | ⟨_, _ | _⟩ <;> rfl
+  simp only [dualGateDM, Monotone.railWire, h₀, h₁]
+  space
+
+end
+
+/-! ### The instances -/
+
+section Instance
+
+variable {k : ℕ} {State : Type} [Fintype State] [DecidableEq State]
+  (tm : MultiTapeTM k Bool State) (C d : ℕ)
+
+/-- **The instance of the monotone circuit value problem** for the input `w`: the dual-rail
+translation of the tableau circuit of `tm` for `timeBound C d |w|` steps on inputs of length
+`|w|`, with the dual-rail inputs of `w`. -/
+@[expose] noncomputable def dualTableauInstance (w : List Bool) :
+    MonotoneCircuitValueInstance where
+  arity := 2 * w.length + 1
+  circuit := Monotone.dualRail (Tableau.circuit tm w.length (timeBound C d w.length))
+  input := Monotone.railBitString fun i => w[i]
+
+/-- The dual-rail instance is a yes-instance exactly when the tableau instance is. -/
+theorem mem_dualTableauInstance_iff (w : List Bool) :
+    dualTableauInstance tm C d w ∈ MonotoneCircuitValue ↔
+      tableauInstance tm C d w ∈ CircuitValue := by
+  rw [mem_MonotoneCircuitValue, mem_CircuitValue]
+  simp only [dualTableauInstance, tableauInstance]
+  rw [Monotone.eval_dualRail]
+
+/-- The two translated gates of gate `j` of the tableau, as the writer emits them. -/
+private noncomputable def dualChunk (n j : ℕ) : List Bool :=
+  doubled (doubled (delimit
+    (encGate (dualGateDM true (Tableau.gateCode tm n (timeBound C d n) j))))) ++
+    doubled (doubled (delimit
+      (encGate (dualGateDM false (Tableau.gateCode tm n (timeBound C d n) j)))))
+
+/-- **The writer of the dual-rail instances.** -/
+private noncomputable def dualSpec : WriterSpec where
+  countUnit := List.replicate 8 true
+  countEnd := [true, true, true, true, true, false]
+  numChunks n := Tableau.numGates k State (timeBound C d n)
+  chunk := dualChunk tm C d
+  trailer n := [true, false] ++
+    doubled (delimit (encNat (Monotone.railWire true
+      (Tableau.outWire k State n (timeBound C d n))))) ++
+      [false, true]
+  copyBit b := [b, !b]
+
+private theorem flatten_replicate_two_mul_add_one {β : Type*} (a : List β) (n : ℕ) :
+    (List.replicate (2 * n + 1) a).flatten = (List.replicate n (a ++ a)).flatten ++ a := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [show 2 * (n + 1) + 1 = 2 * n + 1 + 1 + 1 by omega, List.replicate_succ (n := 2 * n + 1 + 1),
+      List.replicate_succ (n := 2 * n + 1), List.flatten_cons, List.flatten_cons, ih,
+      List.replicate_succ (n := n), List.flatten_cons]
+    simp only [List.append_assoc]
+
+/-- **The encoded dual-rail instance** is the word written by the writer. -/
+private theorem encMonotoneCircuitValue_dualTableauInstance (w : List Bool) :
+    encMonotoneCircuitValue (dualTableauInstance tm C d w) = (dualSpec tm C d).output w := by
+  rw [encMonotoneCircuitValue_apply, encCircuitValue_apply]
+  simp only [toDeMorgan, dualTableauInstance, Circuit.code_mapOp, Monotone.code_dualRail,
+    Tableau.code_circuit, Tableau.gates, encProd_apply, encUnary_apply, encBits_apply,
+    Monotone.ofFn_railBitString, List.map_cons, List.map_nil, encList_cons, encList_nil,
+    List.append_nil, delimit_eq_doubled, doubled_append]
+  have hw : List.ofFn (fun i : Fin w.length => w[i]) = w := List.ofFn_getElem
+  rw [hw]
+  rw [doubled_doubled_replicate, flatten_replicate_two_mul_add_one]
+  have hcode (gs : List (Boolean.Op × List ℕ)) :
+      doubled (doubled (encList encGate
+        ((Monotone.dualCode gs).map fun g => (Monotone.toDeMorgan g.1, g.2)))) =
+        (gs.map fun g => doubled (doubled (delimit (encGate (dualGateDM true g)))) ++
+          doubled (doubled (delimit (encGate (dualGateDM false g))))).flatten := by
+    induction gs with
+    | nil => rfl
+    | cons g gs ih =>
+      simp only [Monotone.dualCode, List.flatMap_cons, List.map_append]
+      rw [map_dualGates g]
+      simp only [List.cons_append, List.nil_append, encList_cons, doubled_append,
+        List.map_cons, List.flatten_cons]
+      simp only [Monotone.dualCode] at ih
+      rw [ih]
+      simp only [List.append_assoc]
+  rw [hcode]
+  simp only [WriterSpec.output, dualSpec, List.map_map, Function.comp_def]
+  change _ = (List.replicate w.length (List.replicate 8 true)).flatten ++
+    [true, true, true, true, true, false] ++
+    ((List.range (Tableau.numGates k State (timeBound C d w.length))).map
+      fun i => dualChunk tm C d w.length i).flatten ++
+    ([true, false] ++ doubled (delimit (encNat (Monotone.railWire true
+      (Tableau.outWire k State w.length (timeBound C d w.length))))) ++ [false, true]) ++
+    w.flatMap (fun b => [b, !b])
+  simp [dualChunk, delimit_eq_doubled, doubled_append, Monotone.railBits, List.append_assoc]
+
+section Space
+
+variable {α : Type} {encIn : α ↪ List Bool} {Bs : α → ℕ}
+
+private theorem dualChunk_inSpace {n j : α → ℕ}
+    (hn : ComputableInSpace n encIn encNat Bs)
+    (hj : ComputableInSpace j encIn encNat Bs) :
+    ComputableInSpace (fun x => dualChunk tm C d (n x) (j x)) encIn encBits Bs := by
+  have hg := Tableau.gateCode_inSpace tm hn (timeBound_inSpace C d hn) hj
+  have hrail (b : Bool) := budget_comp_linear Turing.MultiTapeTM.doubled_inSpace
+    (budget_comp_linear Turing.MultiTapeTM.doubled_inSpace
+      (budget_comp_linear (ComputableInSpace.delimit encGate) (dualGateDM_inSpace b hg)))
+  have := hrail true
+  have := hrail false
+  space [dualChunk]
+
+private theorem dualTrailer_inSpace {n : α → ℕ}
+    (hn : ComputableInSpace n encIn encNat Bs) :
+    ComputableInSpace (fun x => (dualSpec tm C d).trailer (n x)) encIn encBits Bs :=
+  trailerWire_inSpace [false, true] (railWire_inSpace true
+    (Tableau.outWire_inSpace (k := k) (State := State) (timeBound_inSpace C d hn) hn))
+
+end Space
+
+/-- The dual-rail tableau instances are computable in logarithmic space from framed inputs. -/
+theorem computableInLogSpace_dualTableauInstance :
+    ComputableInLogSpace (dualTableauInstance tm C d) (encDelimited encBits)
+      encMonotoneCircuitValue := by
+  have hin : (fun p => (WriterSpec.encStepIn p).length) ≼ fun p => wBudget p.1 :=
+    .of_le_linear 2 0 fun p => by
+      simp only [length_encProd, encBool_apply, wBudget]
+      enc_len [encNat_apply, zero_add, add_zero, Order.add_one_le_iff]
+  have hs := (ComputableInSpace.fst encNat3 encBool).weaken hin
+  have hn := fst' (snd' hs)
+  have hi := snd' (snd' hs)
+  exact (dualSpec tm C d).computableInLogSpace
+    (encMonotoneCircuitValue_dualTableauInstance tm C d)
+    (numGates_inSpace (k := k) (State := State) (timeBound_inSpace C d hn))
+    (dualChunk_inSpace tm C d hn hi) (dualTrailer_inSpace tm C d hn)
+    (polynomiallyBounded_numGates_timeBound (k := k) (State := State) C d)
+
+end Instance
+
+/-- Every problem in `P` reduces to monotone circuit value in logarithmic space, by the
+positive and negative rails of its decider's tableau. -/
+theorem logSpaceReducible_of_mem_P {α : Type} {enc : α ↪ List Bool} {A : Set α}
+    (hA : A ∈ P enc) : LogSpaceReducible enc encMonotoneCircuitValue A MonotoneCircuitValue := by
+  obtain ⟨f, hfpoly, hAf⟩ := hA
+  obtain ⟨t, _, ht, -, k, State, hfin, tm, htm⟩ := hfpoly
+  have := Fintype.ofFinite State
+  classical
+  obtain ⟨C, d, htle⟩ := polynomiallyBounded_iff_le.mp ht
+  refine ⟨fun a => dualTableauInstance tm C d (enc a),
+    (computableInLogSpace_dualTableauInstance tm C d).comp (computableInLogSpace_delimit enc),
+    fun a => ?_⟩
+  rw [mem_dualTableauInstance_iff, hAf a, mem_CircuitValue]
+  simp only [tableauInstance]
+  rw [CircuitValue.eval_tableau_of_computesFun tm C d htm htle]
+
+/-- Monotone circuit value is `P`-hard under logarithmic-space reductions [Goldschlager1977]. -/
+theorem logSpaceHard : LogSpaceHard @P encMonotoneCircuitValue MonotoneCircuitValue :=
+  fun _ _ _ hA => logSpaceReducible_of_mem_P hA
+
+/-- Monotone circuit value is `P`-complete under logarithmic-space reductions [Goldschlager1977]. -/
+theorem logSpaceComplete : LogSpaceComplete @P encMonotoneCircuitValue MonotoneCircuitValue :=
+  ⟨mem_P, logSpaceHard⟩
+
+/-- General circuit value reduces to monotone circuit value in logarithmic space. -/
+theorem circuitValue_logSpaceReducible :
+    LogSpaceReducible encCircuitValue encMonotoneCircuitValue CircuitValue MonotoneCircuitValue :=
+  logSpaceReducible_of_mem_P CircuitValue.mem_P
+
+/-- Monotone circuit value is in `L` exactly when `P = L`, for every encoding of instances. -/
+theorem mem_L_iff_forall_P_eq_L :
+    MonotoneCircuitValue ∈ L encMonotoneCircuitValue ↔
+      ∀ {α : Type} (enc : α ↪ List Bool), P enc = L enc :=
+  logSpaceComplete.mem_L_iff fun _ => L_subset_P
+
+end Cslib.Complexity.MonotoneCircuitValue

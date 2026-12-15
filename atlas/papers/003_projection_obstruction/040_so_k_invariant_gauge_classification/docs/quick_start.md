@@ -53,13 +53,13 @@ lake build GS002
 ## 3. Core Verification Points
 
 1. **Triangle Separation (2 vs $\sqrt{2}$):**
-   Evaluated in `test_triangle_and_extensions.py::test_triangle_separation_metrics` and formalized in `lean4/gs002_l003_01_triangle_separation.lean`.
+   Evaluated in `test_triangle_and_extensions.py::test_triangle_separation_metrics` and formalized in `lean4/TriangleSeparation.lean`.
 2. **Local Rigidity under $\mathrm{SO}(k)$:**
-   Tested across random and exact $\mathrm{SO}(k)$ rotations in `test_gauges_and_sok.py` and formalized in `lean4/gs002_l003_02_s_ok_local_gauge.lean`.
+   Tested across random and exact $\mathrm{SO}(k)$ rotations in `test_gauges_and_sok.py` and formalized in `lean4/SOkLocalGauge.lean`.
 3. **Exact Duality Gap:**
    Zero-gap certificate verified across cycles and general graphs in `test_mixed_norm_solver.py` and `test_primal_dual_duality.py`.
 4. **Closure Bound:**
-   Verified in `test_closure_bound_and_operator_norm.py` and formalized in `lean4/gs002_l003_05_mixed_closure_bound.lean`.
+   Verified in `test_closure_bound_and_operator_norm.py` and formalized in `lean4/MixedClosureBound.lean`.
 
 ## Teaching and publication evidence
 

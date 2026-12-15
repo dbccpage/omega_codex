@@ -1,0 +1,284 @@
+{
+  "authority_effect": "None",
+  "modules": {
+    "WitnessedInternalTransition": {
+      "path": "experiments/z_jhc/pfp_classical_computation/lean4/WitnessedInternalTransition.lean",
+      "source_id": "SRC-0018e579d822c5d0",
+      "sha256": "872e8314a633db036f80a143c14c94134057e7fd25484ecbb1586fb3e1eea169",
+      "imports": [
+        "Init"
+      ]
+    },
+    "WitnessedDifference.ApartnessSchemaPrices": {
+      "path": "fm/lean/ApartnessSchemaPrices.lean",
+      "source_id": "SRC-a9e7c1d0afca9ef6",
+      "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+      "imports": []
+    },
+    "WitnessedDifference.NineReadings": {
+      "path": "fm/lean/WitnessedDifference/NineReadings.lean",
+      "source_id": "SRC-691c0a70ac8196bd",
+      "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+      "imports": [
+        "WitnessedDifference.ApartnessSchemaPrices"
+      ]
+    },
+    "WitnessedDifference.PointedInitiality": {
+      "path": "fm/lean/PointedInitiality.lean",
+      "source_id": "SRC-acfc3ef14cda4946",
+      "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+      "imports": []
+    },
+    "WitnessedDifference.PointingFloor": {
+      "path": "fm/lean/Math/WitnessedDifference/PointingFloor.lean",
+      "source_id": "SRC-9554fa8bc00fe1c1",
+      "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+      "imports": [
+        "WitnessedDifference.NineReadings",
+        "WitnessedDifference.PointedInitiality"
+      ]
+    },
+    "WitnessedDifference.Beginning": {
+      "path": "fm/lean/WitnessedDifference/Beginning.lean",
+      "source_id": "SRC-73b2a64c8c0e00cb",
+      "sha256": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+      "imports": [
+        "WitnessedDifference.PointingFloor"
+      ]
+    },
+    "WitnessedDifference.LocatedCellPrices": {
+      "path": "fm/lean/Math/WitnessedDifference/LocatedCellPrices.lean",
+      "source_id": "SRC-8b16a9a35e5f659e",
+      "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+      "imports": [
+        "WitnessedDifference.PointingFloor"
+      ]
+    },
+    "WitnessedDifference.PointingExtraction": {
+      "path": "fm/lean/Math/WitnessedDifference/PointingExtraction.lean",
+      "source_id": "SRC-9fcbf900b7776402",
+      "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+      "imports": [
+        "WitnessedDifference.LocatedCellPrices"
+      ]
+    },
+    "Research.UnnamedStructure.C2.UnnamedStructure": {
+      "path": "fm/lean/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+      "source_id": "SRC-303b545ef60949f4",
+      "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+      "imports": [
+        "WitnessedDifference.Beginning",
+        "WitnessedDifference.PointingExtraction"
+      ]
+    },
+    "CanonicalU0Bridge": {
+      "path": "experiments/z_jhc/pfp_classical_computation/lean4/CanonicalU0Bridge.lean",
+      "source_id": "SRC-6af723922293b000",
+      "sha256": "3deb16b39aa09287dd969c903e108b75dff1f0d4d49ce78876638f0bacbe12bc",
+      "imports": [
+        "WitnessedInternalTransition",
+        "Research.UnnamedStructure.C2.UnnamedStructure"
+      ]
+    },
+    "ClassicalComputationDefinitive": {
+      "path": "experiments/z_jhc/pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean",
+      "source_id": "SRC-3c83ad961e947558",
+      "sha256": "b3d10883aedb38c8bf9e90d6ecf0eb883d1400177a96b15fb92a72ebce18cb9f",
+      "imports": [
+        "Init"
+      ]
+    },
+    "WitnessedTransitionSupportBridge": {
+      "path": "experiments/z_jhc/pfp_classical_computation/lean4/WitnessedTransitionSupportBridge.lean",
+      "source_id": "SRC-967ce091a946d66b",
+      "sha256": "8b308c5cd071be2f2d2074ca1d76605b6d8bea12ce8eb36ba617b3a379f4f544",
+      "imports": [
+        "Init",
+        "ClassicalComputationDefinitive",
+        "WitnessedInternalTransition"
+      ]
+    }
+  },
+  "fixture": {
+    "host_receipt.json": "3e2749c8f617a758e133c0e4c74dff61dcef3bcb69b67011cc20697bef865002",
+    "replay_manifest.json": "2d17a896ee8b46f8551fc46c971ef5ad2020300e95d330317c851c4190dbe65f",
+    "raw_output.txt": "8e3833f403e0694d5adfea53fba53727509ec6097a3e63b6b6ba60e6a28f0e97",
+    "provider_meta.json": "a8e957cc63bb1927fdb3ec720eace0f0f78433a7f0e92bc5f5bbe25b77b9bb94",
+    "rendered_prompt.json": "6c1c2d7df679816537e5acd79690a73ae288df01b3ddd30aaba17aec2ac4ae30"
+  },
+  "rust_tests": [
+    "bare_exchange_has_only_permutations",
+    "ordered_pairs_allow_several_irreversible_updates",
+    "two_copy_latch_descends_without_an_invariant_equal_start"
+  ],
+  "rust_sha256": "95ef18d40c49924288adc560d7c9c760b187c9ecb863fb349529ebed69748993",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorem_axioms": {
+    "WitnessedInternalTransition": {
+      "ZjhcWitnessedTransition.u0_orbit_from_any": [],
+      "ZjhcWitnessedTransition.u0_no_invariant_pole": [],
+      "ZjhcWitnessedTransition.u0_equivariant_endomorphism_is_id_or_swap": [],
+      "ZjhcWitnessedTransition.u0_equivariant_endomorphism_injective": [],
+      "ZjhcWitnessedTransition.u0_invariant_unary_readout_constant": [],
+      "ZjhcWitnessedTransition.native_unordered_occurrence_inhabited": [],
+      "ZjhcWitnessedTransition.subsingleton_no_witnessed_transition": [],
+      "ZjhcWitnessedTransition.relReadout_eq_equal_iff": [],
+      "ZjhcWitnessedTransition.relReadout_diag": [],
+      "ZjhcWitnessedTransition.data_readout_iff_decidableEq": [],
+      "ZjhcWitnessedTransition.relLatchStep_not_injective": [],
+      "ZjhcWitnessedTransition.native_unordered_occurrence_subsingleton": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.u0_orbit_subsingleton": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.upair_comm": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.upair_eq_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.embedDiag_injective": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.mixed_unique": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.embedNativeOcc_eq_mixed": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.unorderedPair_three_states": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.three_states_pairwise_ne": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.exchAct_invol": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.embedDiag_equivariant": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.exchAct_fixes_mixed": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.makeDiffStep_eq_mixed": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.makeDiffStep_commutes_exchAct": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.makeDiffStep_idem": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.makeDiffStep_constant": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.makeDiffStep_not_injective": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.equivariant_endomorphism_classification": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.unique_equivariant_noninjective_step": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.isEqual_exchAct_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.isDifferent_exchAct_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.isEqual_after_makeDiffStep_false": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.isDifferent_after_makeDiffStep": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.relReadout_exchAct_invariant": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.relReadout_after_step": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.relReadout_factors_latch": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.witnessed_internal_transition_on_u0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.boolU0_checked_before_after_witness": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.witnessedTransitionTerms_soundness": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "CanonicalU0Bridge": {
+      "ZjhcWitnessedTransition.CanonicalBridge.ofCanonical_toCanonical": [],
+      "ZjhcWitnessedTransition.CanonicalBridge.toCanonical_ofCanonical": [],
+      "ZjhcWitnessedTransition.CanonicalBridge.toCanonical_boolU0": [],
+      "ZjhcWitnessedTransition.CanonicalBridge.orbit_eq": [],
+      "ZjhcWitnessedTransition.CanonicalBridge.map_injective": [],
+      "ZjhcWitnessedTransition.CanonicalBridge.ofCanonicalOccurrence_toCanonicalOccurrence": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.CanonicalBridge.toCanonicalOccurrence_ofCanonicalOccurrence": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.CanonicalBridge.occurrence_inhabited": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.CanonicalBridge.occurrence_subsingleton": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.CanonicalBridge.step_eq_occurrence": [
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.CanonicalBridge.unique_noninjective_step": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransition.CanonicalBridge.witnessed_transition": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "WitnessedTransitionSupportBridge": {
+      "ZjhcWitnessedTransitionBridge.wordSymSwap_1212_eq_2121": [],
+      "ZjhcWitnessedTransitionBridge.wordSymSwap_invariant_cannot_separate_1212_2121": [],
+      "ZjhcWitnessedTransitionBridge.equalFiber_nat_pushforward_preserves_before_after_witness": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransitionBridge.equalFiber_int_antisymmetric_cancels_prestate": [
+        "propext"
+      ],
+      "ZjhcWitnessedTransitionBridge.countOnes_wordRevSwap": [
+        "propext"
+      ],
+      "ZjhcWitnessedTransitionBridge.invCount_wordRevSwap": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ZjhcWitnessedTransitionBridge.diamond_1212_revSwap_witness": [
+        "propext"
+      ]
+    }
+  },
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)"
+}

@@ -1,0 +1,196 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Algorithms.Lean.Knapsack.FPTAS
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Plain
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Nat.Bits
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Option
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Unary
+import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.PolyTime.Nat.BinaryDiv
+import CslibFrontier.Computability.Machines.Turing.MultiTape.ResourceBounds.Polynomial.Automation
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.PolyTime
+
+/-!
+# The knapsack dynamic program and FPTAS run in polynomial time
+
+The dynamic program by profit (`Cslib.Algorithms.Lean.Knapsack.profitDP`) is pseudo-polynomial:
+with the profits encoded in unary, and each profit at most the length of its item's encoding, it
+is computable in polynomial time (`Cslib.Algorithms.Lean.Knapsack.computableInPolyTime_profitDP`).
+One step of the table maps two padded copies of the table through the choice of the lighter
+entry. Every entry is `none` or a subsequence of the items, and the table has one entry per
+profit up to the total profit, so the encoded table stays polynomially bounded
+(`Cslib.Algorithms.Lean.Knapsack.TableSpec`). The selection scan keeps a subsequence of the items.
+
+The FPTAS rounds the values to at most `n * k`, computed in unary from `k` in unary, so its
+dynamic program runs in time polynomial in the encoded instance and `k`
+(`Cslib.Algorithms.Lean.Knapsack.computableInPolyTime_fptas`). Weights, capacities and the
+original values stay in binary.
+
+## Main results
+
+* `Cslib.Algorithms.Lean.Knapsack.computableInPolyTime_profitTable`,
+  `Cslib.Algorithms.Lean.Knapsack.computableInPolyTime_profitDP`: the dynamic program by profit is
+  pseudo-polynomial.
+* `Cslib.Algorithms.Lean.Knapsack.computableInPolyTime_profitDP_unary`: the exact dynamic program
+  on `(weight, value)` items with the values in unary is polynomial-time.
+* `Cslib.Algorithms.Lean.Knapsack.computableInPolyTime_fptas`: the FPTAS is polynomial-time in
+  the encoded instance and `k`.
+
+## References
+
+* [D. P. Williamson, D. B. Shmoys, *The Design of Approximation Algorithms*][WilliamsonShmoys2011]
+-/
+
+public section
+
+namespace Cslib.Algorithms.Lean.Knapsack
+
+open Turing.MultiTapeTM ComputableInPolyTime
+open scoped List
+
+variable {ι : Type} {encI : ι ↪ List Bool} {w p : ι → ℕ}
+
+private theorem computableInPolyTime_lighter (hw : ComputableInPolyTime w encI encNat) :
+    ComputableInPolyTime (fun x : Option (List ι) × Option (List ι) => lighter w x.1 x.2)
+      (encProd (encSilentOption (encList encI)) (encSilentOption (encList encI)))
+      (encSilentOption (encList encI)) := by
+  unfold lighter
+  fun_prop
+
+private theorem computableInPolyTime_profitStep (hw : ComputableInPolyTime w encI encNat)
+    (hp : ComputableInPolyTime p encI encUnary) :
+    ComputableInPolyTime (fun x : List (Option (List ι)) × ι => profitStep w p x.1 x.2)
+      (encProd (encList (encSilentOption (encList encI))) encI)
+        (encList (encSilentOption (encList encI))) := by
+  have := computableInPolyTime_lighter hw
+  have hz (l₁ l₂ : List (Option (List ι))) :
+      List.zipWith (lighter w) l₁ l₂ = (l₁.zip l₂).map fun q => lighter w q.1 q.2 := by
+    rw [List.zip_eq_zipWith, List.map_zipWith]
+  have hm (T : List (Option (List ι))) (a : ι) :
+      T.map (Option.map (· ++ [a])) = T.map fun o => o.elim none fun s => some (s ++ [a]) :=
+    List.map_congr_left fun o _ => by cases o <;> rfl
+  unfold profitStep
+  simp only [hz, hm]
+  fun_prop
+
+private theorem sum_map_le_length_encList (hpl : ∀ a, p a ≤ (encI a).length) (l : List ι) :
+    (l.map p).sum ≤ (encList encI l).length := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    have := hpl a
+    enc_len [List.map_cons, List.sum_cons]
+
+private theorem length_encList_table_le (hpl : ∀ a, p a ≤ (encI a).length) {l : List ι}
+    {T : List (Option (List ι))} (hT : TableSpec w p l T) :
+    (encList (encSilentOption (encList encI)) T).length ≤
+      ((encList encI l).length + 1) * (2 * ((encList encI l).length + 1) + 1) := by
+  have h := length_encList_le (encSilentOption (encList encI)) T (b := (encList encI l).length + 1)
+    fun | none, _ => by simp
+        | some s, ho => by
+            obtain ⟨q, hq⟩ := List.mem_iff_getElem?.mp ho
+            have := length_encList_sublist encI (hT.sound q s hq).1
+            enc_len
+  rw [hT.length_eq] at h
+  have := sum_map_le_length_encList hpl l
+  exact h.trans (Nat.mul_le_mul_right _ (by omega))
+
+/-- **The profit table is pseudo-polynomial**: with the profits in unary, and each profit at most
+the length of its item's encoding, it is computable in polynomial time. -/
+theorem computableInPolyTime_profitTable (hw : ComputableInPolyTime w encI encNat)
+    (hp : ComputableInPolyTime p encI encUnary) (hpl : ∀ a, p a ≤ (encI a).length) :
+    ComputableInPolyTime (profitTable w p) (encList encI)
+      (encList (encSilentOption (encList encI))) :=
+  foldl' (encA := encI) (encL := encList encI) (encB := encList (encSilentOption (encList encI)))
+    (list := id) (init := fun _ => [some []]) (step := profitStep w p) id' (const _)
+    (computableInPolyTime_profitStep hw hp)
+    (B := fun l => ((encList encI l).length + 1) * (2 * ((encList encI l).length + 1) + 1))
+    (by growth_poly) fun l i _ => by
+      have hT := tableSpec_nil (w := w) (p := p) |>.foldl (l.take i)
+      rw [List.nil_append] at hT
+      have := length_encList_sublist encI (List.take_sublist i l)
+      exact (length_encList_table_le hpl hT).trans (by apply Nat.mul_le_mul <;> omega)
+
+/-- **The dynamic program by profit is pseudo-polynomial**: with the profits in unary, and each
+profit at most the length of its item's encoding, it is computable in polynomial time. -/
+theorem computableInPolyTime_profitDP (hw : ComputableInPolyTime w encI encNat)
+    (hp : ComputableInPolyTime p encI encUnary) (hpl : ∀ a, p a ≤ (encI a).length) :
+    ComputableInPolyTime (fun x : ℕ × List ι => profitDP w p x.1 x.2)
+      (encProd encNat (encList encI)) (encList encI) := by
+  have hp' : ComputableInPolyTime p encI encNat := unary_to_binary.comp hp
+  have := computableInPolyTime_profitTable hw hp hpl
+  refine foldlWith (encA := encSilentOption (encList encI))
+    (encL := encList (encSilentOption (encList encI)))
+    (encB := encList encI) (encP := encNat)
+    (par := fun x : ℕ × List ι => x.1) (list := fun x => profitTable w p x.2)
+    (init := fun _ => []) (step := selectStep w p) (by polytime) (by polytime) (by polytime)
+    (by polytime [selectStep])
+    (B := fun x => (encProd encNat (encList encI) x).length) .self fun x i _ => ?_
+  have := length_encList_sublist encI (foldl_selectStep_sublist (w := w) (p := p) (B := x.1)
+    (l := x.2) (L := (profitTable w p x.2).take i)
+    (fun s hs => sublist_of_mem_profitTable (List.mem_of_mem_take hs)) (List.nil_sublist _))
+  enc_len
+
+/-- The exact dynamic program on `(weight, value)` items with the values in unary is
+polynomial-time. -/
+theorem computableInPolyTime_profitDP_unary :
+    ComputableInPolyTime (fun x : ℕ × List (ℕ × ℕ) => profitDP Prod.fst Prod.snd x.1 x.2)
+      (encProd encNat (encList (encProd encNat encUnary))) (encList (encProd encNat encUnary)) :=
+  computableInPolyTime_profitDP (fst _ _) (snd _ _) (fun a => by enc_len)
+
+section FPTAS
+
+/-- The item list is the concatenation of its framed item codes. Each item code is its framed
+binary weight followed by its binary value. -/
+abbrev encItems : List (ℕ × ℕ) ↪ List Bool := encList (encProd encNat encNat)
+
+/-- The framed item-list encoding followed by the binary capacity. -/
+abbrev encInstance : (List (ℕ × ℕ) × ℕ) ↪ List Bool := encProd encItems encNat
+
+@[local fun_prop]
+private theorem computableInPolyTime_maxValue :
+    ComputableInPolyTime maxValue encItems encNat := by
+  have hstep : ComputableInPolyTime
+      (fun q : (List (ℕ × ℕ) × ℕ) × (ℕ × ℕ) => max q.1.2 q.2.2)
+      (encProd encInstance (encProd encNat encNat)) encNat := by
+    simp only [max_def]
+    polytime
+  exact foldlWithInput_of_bounded_growth (encA := encProd encNat encNat)
+    (encB := encNat) (encL := encItems)
+    (list := id) (init := fun _ => 0) (step := fun _ m a => max m a.2) (const _)
+    ⟨id', hstep, inferInstance, inferInstance⟩
+    (growth := fun l => (encItems l).length)
+    ⟨.self, fun l m a ha => by
+      have h1 := SizedListEncoding.length_elem_le (encA := encProd encNat encNat)
+        (encL := encItems) l a ha
+      rcases max_choice m a.2 with h | h <;> enc_len [h] at h1 ⊢⟩
+
+/-- **The knapsack FPTAS runs in polynomial time** in the encoded instance and `k`, given in
+unary. -/
+theorem computableInPolyTime_fptas :
+    ComputableInPolyTime (fun x : ℕ × (List (ℕ × ℕ) × ℕ) => fptas x.1 x.2)
+      (encProd encUnary encInstance)
+      encItems := by
+  have hF : ComputableInPolyTime (fun x : ℕ × (List (ℕ × ℕ) × ℕ) => fits x.2.2 x.2.1)
+      (encProd encUnary encInstance) encItems := by polytime [fits]
+  have hR : ComputableInPolyTime (fun x : ℕ × (List (ℕ × ℕ) × ℕ) =>
+      roundValues ((fits x.2.2 x.2.1).length * x.1) (maxValue (fits x.2.2 x.2.1))
+        (fits x.2.2 x.2.1))
+      (encProd encUnary encInstance)
+      (encList (encProd (encProd encNat encNat) encUnary)) := by
+    refine mapWithInput hF (ComputableInPolyTime.prod (by polytime)
+      (binary_min_unary' (by polytime [fits]) (by polytime [fits])))
+  have hDP := computableInPolyTime_profitDP (encI := encProd (encProd encNat encNat) encUnary)
+    (w := fun ((w, _), _) => w) (p := Prod.snd) (by polytime) (by polytime) fun _ => by enc_len
+  polytime [fptas]
+
+end FPTAS
+
+end Cslib.Algorithms.Lean.Knapsack

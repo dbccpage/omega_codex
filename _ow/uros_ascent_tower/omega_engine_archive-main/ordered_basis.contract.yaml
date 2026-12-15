@@ -1,0 +1,71 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:ordered_basis:v0.1.0
+title: Ordered Basis Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: ordered_sequence
+  symbol: B = (b₁, b₂, ..., bₙ) where bᵢ ∈ V
+  ascii_symbol: ordered_basis
+  notation: B = (b₁, b₂, ..., bₙ) where bᵢ ∈ V
+  domain:
+  - 'basis_vectors: finite_sequence'
+  - 'carrier_reference: carrier_id'
+  - 'ordering_policy: optional_ordering_specification'
+  codomain:
+    description: Finite ordered list of basis vectors from a carrier space
+requirements:
+  required_structures:
+  - Number of basis_vectors must match carrier dimension
+  - Each basis vector must be valid within the carrier
+  - Ordering must be consistent with specified ordering_policy if provided
+laws:
+- The number of basis vectors must equal the dimension of the carrier
+- Each basis vector must be a valid element of the carrier
+- The ordering must be deterministic and reproducible given the same inputs
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Deterministic given identical inputs
+relationships:
+- urn:math:contract:VectorSpace:v1.0.0 serves as Carrier space providing the basis vectors and dimension
+negative_tests:
+- Reject basis with count != carrier dimension
+- Reject basis with element not in carrier
+- Reject basis with duplicate element identifiers
+- Reject unsupported ordering policy
+- Reject empty basis_vectors list
+doctrine:
+  summary: Ordered basis defining a finite list of basis vectors for a carrier such as a vector space, providing a deterministic order for indexing components. This contract ensures that basis vectors are consistently ordered across operations involving VectorSpace, Matrix, and TensorProduct contracts.
+  non_role:
+  - Infinite-dimensional bases (currently restricted to finite carriers)
+  - Dynamic reordering during computation
+  - Basis change transformations (handled by separate contracts)
+wip:
+- Standardization of ordering policies across contracts
+- Extension to infinite-dimensional carriers
+- How to handle basis change transformations
+- Integration with coordinate transformation contracts
+- Initial version migrated from Markdown format
+- Basis change transformations handled by separate contract (future work)
+- Currently restricted to finite-dimensional carriers
+- Ordering policies to be standardized in coordination with VectorSpace contract

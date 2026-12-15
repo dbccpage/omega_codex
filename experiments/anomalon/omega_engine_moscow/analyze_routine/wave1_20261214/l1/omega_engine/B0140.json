@@ -1,0 +1,424 @@
+{
+  "batch_id": "B0140",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0140-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CODA-2 is bounded degree-label transport for already admitted CODA-1 windows, using omega.gtoc2 packet, admission, classification, and receipt schemas.",
+      "scope": "omega_state coda2_degree_shift, admitted CODA-1 windows only",
+      "assumptions": ["The source admission is already a sealed CODA-1 object."],
+      "dependencies": ["coda1_classifier", "coda_gtla_protocol"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [1, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An executable degree bijection is claimed only for represented u16 windows whose base degree is from 1 through 65533.",
+      "scope": "DegreeShiftV1 base degrees CODA2_MIN_BASE_DEGREE through CODA2_MAX_BASE_DEGREE",
+      "assumptions": ["Degrees are u16 values and base plus two must not overflow."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [3, 44]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Local degrees 0, 1, and 2 map to base, base plus one, and base plus two, and both directions must round-trip.",
+      "scope": "DegreeShiftV1 witness and DegreeBijectionWitnessV1 validation",
+      "assumptions": ["Local degree is an integer no greater than 2."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [47, 138]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "CODA-2 classification preserves the sealed CODA-1 admission and result, sets authority effect to None, and must not expand authority.",
+      "scope": "Coda2ClassificationV1 built by build_classification",
+      "assumptions": ["Reindexing clones the source admission rather than rewriting it."],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [4, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [717, 757]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-05",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "The unrestricted natural-degree theorem remains open; this module does not prove it.",
+      "scope": "CODA-2 degree-label transport beyond represented u16 windows",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [3, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["No proof object for unbounded natural degrees is supplied."]
+    },
+    {
+      "id": "omega_engine-B0140-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A CODA-2 packet must target exactly GTOC-2 and must keep the frozen degree-label evidence ceiling unchanged.",
+      "scope": "Coda2PacketV1 header validation",
+      "assumptions": ["Evidence ceiling text is the module constant CODA2_EVIDENCE_CEILING."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [27, 30]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [173, 185]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Producer, evaluator, and authority-witness identifiers on a CODA-2 packet must be pairwise distinct.",
+      "scope": "Coda2PacketV1 identity validation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [188, 207]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ExactRepair pairs only with ExactRepair; ClosedResidual with StabilizedSurvivor or OpenObstruction; ActiveClosureFailure with OpenObstruction; NoRule with OracleNeeded or Refused.",
+      "scope": "legal_source_terminal for expected CODA-1 route and terminal",
+      "assumptions": ["Only the four Coda1RouteV1 cases are admitted."],
+      "dependencies": ["Coda1RouteV1", "CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [869, 881]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-09",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Unsupported base degree or a degree outside the three-term window is an open obstruction; identity collision and authority expansion are refused.",
+      "scope": "Coda2Error terminal_route",
+      "assumptions": [],
+      "dependencies": ["CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [992, 1025]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "classify_coda2_v1 binds the sealed source, witnesses the degree shift, reclassifies the cloned admission, and requires a preserved classification.",
+      "scope": "classify_coda2_v1 and build_classification",
+      "assumptions": ["Admission validation and CODA-1 classification both succeed."],
+      "dependencies": ["classify_coda1_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+          "sha256": "b2327f970ef1ee324d6cd00e9dfddc2a5e5eb00ffd730a6300e15514c30e11cc",
+          "lines": [526, 545]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A DDA carrier change is only a structural trigger. CODA-3 binds that trigger to one registered operator before any licensing proposal.",
+      "scope": "omega_state coda3_lift_license, frozen S02-002 fixture",
+      "assumptions": ["Exactly one frozen trigger and one registered operator are presented."],
+      "dependencies": ["omega_lifts", "omega_contracts"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [1, 7]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "CODA-3 may propose AdmissibleForLicensing after required evidence, but must not issue a license, execute a lift, promote authority, or start a successor.",
+      "scope": "evaluate_coda3_lift_candidate_v1 authority witness and classification",
+      "assumptions": ["Five required evidence classes are checked before the proposal."],
+      "dependencies": ["LiftLicenseValidationStatusV1", "AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [3, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [413, 436]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [551, 573]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The frozen CODA-3 ceiling is one finite DDA fixture and one evidence-only candidate, not an issued license, execution, general GTOC-3 theorem, or authority.",
+      "scope": "S02_002_EVIDENCE_CEILING",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [38, 39]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A license candidate whose max cost exceeds 8 units or whose new dimensions exceed 2 is outside the admitted S02-002 policy budget.",
+      "scope": "check_policy_budget against S02_002_MAX_COST_UNITS and S02_002_MAX_NEW_DIMENSIONS",
+      "assumptions": ["The candidate supplies a budget boundary."],
+      "dependencies": ["LiftLicenseCandidateV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [49, 50]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [601, 611]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-15",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The candidate operator id and proposed license id must already be registered on the operator manifest.",
+      "scope": "check_operator_license_binding",
+      "assumptions": ["A license candidate is present."],
+      "dependencies": ["OperatorManifestV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [586, 598]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Independent CODA-3 replay must match the producer receipt while license issued, lift executed, and authority promotion stay false.",
+      "scope": "independently_evaluate_v1 and producer_evaluation_matches",
+      "assumptions": ["Replay recomputes the same trigger and candidate."],
+      "dependencies": ["evaluate_lift_license_candidate_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [478, 548]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-17",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Missing obstruction, non-destruction, or budget witnesses need a lift license; missing preservation needs an oracle; authority expansion is refused.",
+      "scope": "lift_terminal mapping from LiftLicenseError",
+      "assumptions": [],
+      "dependencies": ["LiftLicenseError", "CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [956, 970]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0140-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Permission, write-surface, ceiling, network, credential, or hidden-context expansion needs a lift license; authority expansion or a changed witness set is refused.",
+      "scope": "contract_terminal for OperatorRegistryContractError",
+      "assumptions": [],
+      "dependencies": ["OperatorRegistryContractError"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [990, 1003]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0140-C1",
+      "statement": "The frozen S02-002 write surface names omega_engine/crates/omega_state/src/gtoc3_lift_license.rs, while this module is crates_rs/omega_state/src/coda3_lift_license.rs.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+          "sha256": "9a90d69bb4a620f3b341fb09e3f5578790aa4af6139e096832e143107499f69f",
+          "lines": [95, 113]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda2_degree_shift.rs",
+      "lines": [1050, 1068],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutation stub asserts only Ok versus Err and does not exercise degree-shift behavior."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+      "lines": [52, 113],
+      "kind": "stale_path",
+      "note": "Frozen source manifest and write surface point at omega_engine/crates paths, including gtoc3_lift_license.rs, not this crates_rs module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda3_lift_license.rs",
+      "lines": [1024, 1042],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutation stub asserts only Ok versus Err and does not check lift-license evidence."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Complexity.Problems.CircuitValue.Completeness
+public import CslibFrontier.Computability.Circuit.Boolean.CodeSubstitution
+import CslibFrontier.Tactic.PolyTime
+import Mathlib.Data.List.GetD
+
+/-!
+# Uniform circuit compilation for polynomial-time function families
+
+The Boolean tableau compiler is applied to a fixed output-bit selector. Hardwiring its instance
+and selector inputs, and combining its outputs, gives circuit codes for fixed-length function
+families. Construction time is certified separately from circuit semantics.
+
+The selector has a fixed length equal to the output width. All output-bit circuits therefore
+have equal gate counts and can be bundled by fixed offsets. The construction repeats the
+computation for each output; it establishes polynomial construction time without an optimized
+gate count. Arbitrary instance encodings need no decoder, and correctness concerns their image.
+
+## Main results
+
+* `Cslib.Complexity.CircuitValue.exists_uniformCircuitFamily`: one polynomial-time circuit-code
+  constructor for an entire polynomial-time family, with separately prescribed unary widths.
+* `Cslib.Complexity.CircuitValue.exists_uniformCircuitFamily_exact`: specialization to fixed-width
+  function families returning well-formed De Morgan circuits with exact widths `n a` and `m a`, a
+  polynomial-time code constructor, an explicit polynomial gate-count bound, and exact evaluation
+  agreement on `{0, 1} ^ (n a)`.
+
+## References
+
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*, Section 6.1][AroraBarak09]
+-/
+
+@[expose] public section
+
+namespace Cslib.Complexity.CircuitValue
+
+open Turing.MultiTapeTM Cslib.Circuits Cslib.Circuits.Boolean
+
+private def selector (width index : ℕ) : List Bool :=
+  List.replicate index true ++ List.replicate (width - index) false
+
+private theorem length_selector {width index : ℕ} (h : index ≤ width) :
+    (selector width index).length = width := by
+  simp only [selector, List.length_append, List.length_replicate]
+  omega
+
+private theorem count_selector (width index : ℕ) : (selector width index).count true = index := by
+  have hz : (List.replicate (width - index) false).count true = 0 := by grind
+  simp [selector, hz]
+
+private def bitPrefix {α : Type} (enc : α ↪ List Bool) (m : α → ℕ) (a : α) (j : ℕ) :
+    List Bool := delimit (enc a) ++ delimit (selector (m a) j)
+
+private theorem length_bitPrefix {α : Type} (enc : α ↪ List Bool) (m : α → ℕ)
+    (a : α) {j : ℕ} (hj : j ≤ m a) :
+    (bitPrefix enc m a j).length = 2 * (enc a).length + 2 * m a + 2 := by
+  simp only [bitPrefix, List.length_append, length_delimit, length_selector hj]
+  omega
+
+private theorem polytime_bitPrefix {α : Type} {enc : α ↪ List Bool} {m : α → ℕ}
+    (hm : ComputableInPolyTime m enc encUnary) :
+    ComputableInPolyTime (fun p : α × ℕ => bitPrefix enc m p.1 p.2)
+      (encProd enc encUnary) encBits := by
+  polytime [bitPrefix, selector]
+
+private theorem polytime_outputBit {α : Type} {enc : α ↪ List Bool}
+    {F : α × List Bool → List Bool}
+    (hF : ComputableInPolyTime F (encProd enc encBits) encBits) :
+    ComputableInPolyTime
+      (fun p : α × (List Bool × List Bool) => (F (p.1, p.2.2)).getD (p.2.1.count true) false)
+      (encProd enc (encProd encBits encBits)) encBool := by
+  fun_prop
+
+private theorem exists_uniformOutputBits {α : Type} {enc : α ↪ List Bool}
+    {n m : α → ℕ} {F : α × List Bool → List Bool}
+    (hn : ComputableInPolyTime n enc encUnary)
+    (hm : ComputableInPolyTime m enc encUnary)
+    (hF : ComputableInPolyTime F (encProd enc encBits) encBits) :
+    ∃ cs : (a : α) → ℕ → Circuit signature (n a) 1,
+      ComputableInPolyTime (fun p : α × ℕ => (cs p.1 p.2).code)
+        (encProd enc encUnary) encCode ∧
+      (∀ a j, j ≤ m a → (cs a j).size = (cs a 0).size) ∧
+      ∀ a j (x : Fin (n a) → Bool),
+        (cs a j).eval interpretation x 0 = (F (a, List.ofFn x)).getD j false := by
+  obtain ⟨circuits, hcode, hcorrect⟩ := exists_uniformCircuits (polytime_outputBit hF)
+  let cs (a : α) (j : ℕ) : Circuit signature (n a) 1 :=
+    prefixCircuit (bitPrefix enc m a j)
+      (circuits ((bitPrefix enc m a j).length + n a))
+  have hprefix := polytime_bitPrefix hm
+  have hlength : ComputableInPolyTime
+      (fun p : α × ℕ => (bitPrefix enc m p.1 p.2).length + n p.1)
+      (encProd enc encUnary) encUnary := by
+    fun_prop
+  refine ⟨cs, ?_, ?_, ?_⟩
+  · have h := computableInPolyTime_prefixCode hprefix
+      (ComputableInPolyTime.unary_to_binary.comp (hn.comp (ComputableInPolyTime.fst enc encUnary)))
+      (hcode.comp hlength)
+    exact h.of_enc_eq fun p => by
+      rw [show (cs p.1 p.2).code = _ from code_prefixCircuit _ _]
+      rfl
+  · intro a j hj
+    simp only [cs, size_prefixCircuit]
+    rw [length_bitPrefix enc m a hj, length_bitPrefix enc m a (Nat.zero_le _)]
+  · intro a j x
+    have hcorrectOfFn (p : α × (List Bool × List Bool)) (N : ℕ) (y : Fin N → Bool)
+        (hy : encProd enc (encProd encBits encBits) p = List.ofFn y) :
+        (circuits N).eval interpretation y 0 =
+          (F (p.1, p.2.2)).getD (p.2.1.count true) false := by
+      obtain rfl : N = (encProd enc (encProd encBits encBits) p).length := by
+        simpa using (congrArg List.length hy).symm
+      have hw : (fun i : Fin (encProd enc (encProd encBits encBits) p).length =>
+          (encProd enc (encProd encBits encBits) p)[i]) = y :=
+        List.ofFn_injective (List.ofFn_getElem.trans hy)
+      exact hw ▸ hcorrect p
+    let r := bitPrefix enc m a j
+    let u := List.ofFn x
+    have hin : encProd enc (encProd encBits encBits) (a, (selector (m a) j, u)) = r ++ u := by
+      simp [encProd_apply, encBits_apply, r, bitPrefix, List.append_assoc]
+    have hw : List.ofFn (Fin.append (fun i : Fin r.length => r[i.val]) x) = r ++ u := by
+      rw [List.ofFn_fin_append, List.ofFn_getElem]
+    change (prefixCircuit r (circuits (r.length + n a))).eval interpretation x 0 = _
+    rw [eval_prefixCircuit]
+    simpa only [count_selector, u] using
+      hcorrectOfFn (a, (selector (m a) j, u)) _ _ (hin.trans hw.symm)
+
+/-- Compile a polynomial-time function family into circuits with prescribed input and output
+widths. One polynomial-time constructor outputs the code for every instance. Output `j` is the
+`j`th bit of the function value, defaulting to `false` when that value is shorter than `m a`. -/
+theorem exists_uniformCircuitFamily {α : Type} {enc : α ↪ List Bool}
+    {n m : α → ℕ} {F : α × List Bool → List Bool}
+    (hn : ComputableInPolyTime n enc encUnary)
+    (hm : ComputableInPolyTime m enc encUnary)
+    (hF : ComputableInPolyTime F (encProd enc encBits) encBits) :
+    ∃ circuits : (a : α) → Circuit signature (n a) (m a),
+      ComputableInPolyTime (fun a => (circuits a).code) enc encCode ∧
+      ∀ a (x : Fin (n a) → Bool) (j : Fin (m a)),
+        (circuits a).eval interpretation x j = (F (a, List.ofFn x)).getD j.val false := by
+  obtain ⟨bits, hbits, hsize, hsem⟩ := exists_uniformOutputBits hn hm hF
+  let circuits (a : α) : Circuit signature (n a) (m a) :=
+    Circuit.pi (fun j : Fin (m a) => bits a j.val)
+  have hzero : ComputableInPolyTime (fun a => (bits a 0).code) enc encCode := by polytime
+  have hblock : ComputableInPolyTime (fun a => (bits a 0).size) enc encNat := by
+    convert (ComputableInPolyTime.length_list_binary encGate).comp hzero.fst' using 1
+    exact funext fun a => (Circuit.length_code_fst (bits a 0)).symm
+  have hcompiled := computableInPolyTime_bundleCode (ComputableInPolyTime.unary_to_binary.comp hn)
+    hblock (ComputableInPolyTime.mapWithInput (f := fun a j => (bits a j).code)
+      (ComputableInPolyTime.range.comp hm) hbits)
+  have hlistEq (a : α) : (List.range (m a)).map (fun j => (bits a j).code) =
+      List.ofFn (fun j : Fin (m a) => (bits a j.val).code) := by
+    refine List.ext_getElem (by simp) fun _ _ _ => ?_
+    simp
+  refine ⟨circuits, hcompiled.of_enc_eq (fun a => ?_), fun a x j => ?_⟩
+  · change encCode (circuits a).code = encCode
+      (bundleCode (n a) (bits a 0).size ((List.range (m a)).map (fun j => (bits a j).code)))
+    rw [hlistEq, bundleCode_code _ _ (fun j => hsize a j.val j.isLt.le)]
+  · exact (congrFun (Circuit.eval_pi _ x) j).trans (hsem a j.val x)
+
+/-- Compile fixed-width function families into well-formed De Morgan circuits with exact input and
+output widths `n a` and `m a`, a polynomial-time code constructor, an explicit polynomial
+gate-count bound, and exact agreement with `F` on `{0, 1} ^ (n a)`. -/
+theorem exists_uniformCircuitFamily_exact {α : Type} {enc : α ↪ List Bool}
+    {n m : α → ℕ} {F : α × List Bool → List Bool}
+    (hn : ComputableInPolyTime n enc encUnary)
+    (hm : ComputableInPolyTime m enc encUnary)
+    (hF : ComputableInPolyTime F (encProd enc encBits) encBits)
+    (hlen : ∀ a u, u.length = n a → (F (a, u)).length = m a) :
+    ∃ (circuits : (a : α) → Circuit signature (n a) (m a)) (p : Polynomial ℕ),
+      ComputableInPolyTime (fun a => (circuits a).code) enc encCode ∧
+      (∀ a, (circuits a).size ≤ p.eval (enc a).length) ∧
+      ∀ a u, u.length = n a → evalCircuitOutputs (circuits a).code u = F (a, u) := by
+  obtain ⟨circuits, hcode, hsem⟩ := exists_uniformCircuitFamily hn hm hF
+  have hsize_pt : ComputableInPolyTime (fun a => (circuits a).size) enc encUnary := by
+    convert (ComputableInPolyTime.length_list encGate).comp hcode.fst' using 1
+    exact funext fun a => (Circuit.length_code_fst (circuits a)).symm
+  obtain ⟨p, hp⟩ := (ComputableInPolyTime.polyBounded hsize_pt).exists_polynomial
+  refine ⟨circuits, p, hcode, fun a => hp a, fun a u hu => ?_⟩
+  let x (i : Fin (n a)) := u[i.val]'(i.isLt.trans_eq hu.symm)
+  have hx : List.ofFn x = u :=
+    (List.ofFn_congr hu.symm x).trans List.ofFn_getElem
+  rw [← hx, evalCircuitOutputs_code]
+  refine List.ext_getElem (by simp [hlen a _ List.length_ofFn]) fun i _ hj => ?_
+  simp only [List.getElem_ofFn, hsem a x, List.getD_eq_getElem _ _ hj]
+
+end Cslib.Complexity.CircuitValue

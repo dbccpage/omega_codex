@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:homotopy_class:v0.1.0
+title: HomotopyClass Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: equivalence_class
+  symbol: '[f] ∈ [X, Y] or [f] ∈ π_n(X) for based maps'
+  ascii_symbol: homotopy_class
+  notation: '[f] ∈ [X, Y] or [f] ∈ π_n(X) for based maps'
+  domain:
+  - 'source: topological_space'
+  - 'target: topological_space'
+  - 'representative: continuous_map'
+  - 'context: free_or_based'
+  codomain:
+    description: 'Equivalence class of continuous maps f: X → Y under homotopy equivalence. Two maps f, g: X → Y are homotopic if there exists a continuous map H: X × [0,1] → Y with H(x,0) = f(x) and H(x,1) = g(x).
+
+      '
+requirements:
+  required_structures:
+  - Representative map must map source to target
+  - Source and target space references must resolve
+  - For based context, representative must preserve basepoints
+  - Artifact hash must be deterministic given inputs
+laws:
+- Homotopy is an equivalence relation on maps X → Y
+- Every homotopy class has at least one representative map
+- For based homotopy, representatives preserve basepoints
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Same inputs must produce identical artifact hash
+  - Choice of representative affects hash
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:TopologicalSpace:v1.0.0 serves as Provides source and target spaces
+- urn:math:contract:ContinuousMap:v1.0.0 serves as Provides representative maps
+- urn:math:contract:Homotopy:v1.0.0 serves as Defines homotopy equivalence between representatives
+negative_tests:
+- source_id does not resolve to valid space
+- target_id does not resolve to valid space
+- representative_id does not map source to target
+- representative(basepoint_source) ≠ basepoint_target in based context
+- context is 'based' but basepoints not provided
+doctrine:
+  summary: A HomotopyClass is an equivalence class of maps (or paths) under homotopy. The contract validates that a representative map/path is provided and that any two representatives are homotopic. Homotopy classes form the elements of homotopy groups and sets.
+  non_role:
+  - Does not compute homotopy groups directly (see HigherHomotopyGroup)
+  - Does not enforce canonical representatives (e.g., geodesics, harmonic maps)
+  - Does not provide group structure for general [X, Y] (only when X is suspension)
+wip:
+- Should canonical representatives (e.g., geodesics, harmonic maps) be enforced or optional via FactEnvelope?
+- How to handle the distinction between [X, Y] as a set vs. as a group (when X is suspension)?
+- Should alternative representatives be explicitly stored or only related via ComputationWitness?
+- Contract uses a single representative; alternative representatives are related via ComputationWitness
+- Canonical representatives not enforced but may be specified via FactEnvelope
+- The set [X, Y] is typically a set, not a group, unless source is a suspension
+- Group structure for π_n should be handled by HigherHomotopyGroup contract
+- 'Hash algorithm SHA-256 applied to: contract_id, version, source, target, representative, context, basepoints'

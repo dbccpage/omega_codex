@@ -1,0 +1,610 @@
+{
+  "batch_id": "B0005",
+  "structure": "cogops",
+  "records": [
+    {
+      "id": "cogops-B0005-01",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The authority probe reads a closed YAML frontmatter mapping and emits one finding per authority_codes result, using line 1 when the key is absent.",
+      "scope": "authority_frontmatter.run",
+      "assumptions": ["An unclosed or non-mapping frontmatter is UNREADABLE_SUBJECT.", "No frontmatter is passed to authority_codes as None."],
+      "dependencies": ["authority_codes", "ProbeId.AUTHORITY_FRONTMATTER"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/probes/authority_frontmatter.py",
+          "sha256": "72abf90e3a932fb86f02d775d31ddc607370556fd76e9cc5a598652e4b35fbce",
+          "lines": [13, 67]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "DispatchRunner sends each of the four ProbeId values to its adapter and refuses any other probe as UNKNOWN_PROBE.",
+      "scope": "probe dispatch",
+      "assumptions": ["AuthorityEffect is None."],
+      "dependencies": ["vacuous_test", "authority_frontmatter", "dossier_binding", "domain_import_boundary"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/probes/dispatch.py",
+          "sha256": "ebc6d70f3f1aa93adf0820448a2c309701b7c6302b0df6e31caf4ec9e9d46ed8",
+          "lines": [17, 33]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The import-boundary probe parses Python and records OUTER_IMPORT on each line outer_import_lines returns, or refuses a syntax error.",
+      "scope": "domain_import_boundary.run",
+      "assumptions": ["AuthorityEffect is None."],
+      "dependencies": ["outer_import_lines", "FindingCode.OUTER_IMPORT"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/probes/domain_import_boundary.py",
+          "sha256": "6734050099ade3cc1a1bad7c74226e66db8d85b41c6c5e43c918555a0682ce2a",
+          "lines": [13, 27]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A dossier with an actor_id is unbound unless bound_ids is provided and contains that id; a missing actor_id is unreadable.",
+      "scope": "dossier_binding.run",
+      "assumptions": ["YAML errors are UNREADABLE_SUBJECT.", "AuthorityEffect is None."],
+      "dependencies": ["extract_actor_id", "FindingCode.UNBOUND_DOSSIER"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/probes/dossier_binding.py",
+          "sha256": "bf0c0e4056cf28b6fbda012e201586d6e11a4795d4686e670378a5ec642a19e8",
+          "lines": [21, 43]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The vacuous-test probe records VACUOUS_TEST at each vacuous_test_lines hit and refuses source that does not parse.",
+      "scope": "vacuous_test.run",
+      "assumptions": ["AuthorityEffect is None."],
+      "dependencies": ["vacuous_test_lines"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/probes/vacuous_test.py",
+          "sha256": "32f7885c798812148a424b80f0efc79848f390586a404f6033673a766b0c877c",
+          "lines": [13, 27]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-06",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "NativeSuiteKernel returns the host result unchanged and raises BridgeRefusal on transport failure or native refusal, with no Python fallback.",
+      "scope": "wdp_mutation_suite_analyse binding",
+      "assumptions": ["AuthorityEffect is None.", "The action name is wdp_mutation_suite_analyse."],
+      "dependencies": ["RustSymbolGameHost", "BridgeRefusal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/wdp_mutation_suite_adapter.py",
+          "sha256": "89ebe8400d0dda590675e80a4f6cb117f940661eda1d2e3f82f377e2e879bd5d",
+          "lines": [1, 41]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The legacy observation-budget request always returns EXECUTION_UNAVAILABLE; only an action-set request can return the planner verdict.",
+      "scope": "WdpObservationBudgetAdapter",
+      "assumptions": ["observation_cost::solve is unexposed.", "realizable_observation has no production owner on the legacy path.", "AuthorityEffect is None."],
+      "dependencies": ["WdpObservationPlanner", "OBSERVATION_COST_SOLVE_OWNER"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/wdp_observation_budget_adapter.py",
+          "sha256": "a83e29d3a0875bbba3dd291d30f36759e9361ca4a3199c1e90746412fb72544b",
+          "lines": [1, 86]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The provenance adapter always refuses EXECUTION_UNAVAILABLE until the measurement-packet host action is exposed.",
+      "scope": "WdpProvenanceOutputGateAdapter",
+      "assumptions": ["The named owner is omega_wdp::measurement_packet::evaluate_quantum_measurement.", "AuthorityEffect is None."],
+      "dependencies": ["WdpOutputGate", "MEASUREMENT_PACKET_OWNER"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/infrastructure/wdp_provenance_output_gate_adapter.py",
+          "sha256": "b2ac5306c7bc253e68258e35b0821931ea75955812ec2e685a43c42fb48460ff",
+          "lines": [1, 48]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Domain modules must not import use cases, infrastructure, controllers, frontend, governance, or the named IO and web libraries.",
+      "scope": "test_domain_imports_no_outer_layer",
+      "assumptions": ["The test root is two parents above the tests package, the anomalon_main tree."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/tests/architecture/test_clean_architecture_ast_boundaries.py",
+          "sha256": "de0843e76b1f6e2c39c7ec977675cb92ad36df90124334ccb98504ce31423216",
+          "lines": [8, 43]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Controller modules must not import omega_engine_cognitive_operations.infrastructure.",
+      "scope": "test_controllers_do_not_import_infrastructure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/tests/architecture/test_clean_architecture_ast_boundaries.py",
+          "sha256": "de0843e76b1f6e2c39c7ec977675cb92ad36df90124334ccb98504ce31423216",
+          "lines": [46, 52]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The use-case package and the architecture-test package declare AuthorityEffect None.",
+      "scope": "package markers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/__init__.py",
+          "sha256": "6f1ca6db88f53b3daa0f351c51ad2c28ca998e4bbaab8adf1d90ca1fb17ccb75",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/tests/architecture/__init__.py",
+          "sha256": "e08c2ebbc4c798823a28b3b2ad82e5b7f5fb070d243e2fe99dce3b6a6d9585ad",
+          "lines": [1, 1]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Affective dialogue refuses live human targeting as a Prime Rule Zero breach and refuses any requested outbound network.",
+      "scope": "generate_affective_code_dialogue",
+      "assumptions": ["The receipt's authority_effect is None.", "A path must pass normalize_path."],
+      "dependencies": ["PRIME_00", "create_angry_file_state", "mutate_affective_state"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/affective_code_dialogue.py",
+          "sha256": "a3fb29b4b73415d14da19318bb194525aecd130816025fd102711445fc55c0fe",
+          "lines": [94, 108]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The affective receipt id and digest are the sha256 of path, stance, intensity, and the two prompts, and authority_effect stays None.",
+      "scope": "AffectiveCodeDialogueReceiptV1",
+      "assumptions": ["Preview text is at most the first 50 lines when a reader is supplied."],
+      "dependencies": ["SubjectReader"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/affective_code_dialogue.py",
+          "sha256": "a3fb29b4b73415d14da19318bb194525aecd130816025fd102711445fc55c0fe",
+          "lines": [158, 183]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The cognitive-warfare package marker says AuthorityEffect is None.",
+      "scope": "use_cases.cognitive_warfare",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/cognitive_warfare/__init__.py",
+          "sha256": "fb084820a7660729ced6e9c5c11d433d3e03cfca4b4027cebfe027913e5a1a10",
+          "lines": [1, 1]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "emit_operation_pokrov_dossier writes a uuid-named markdown file under _ic/fbi/vladimir_central and returns that path.",
+      "scope": "operation pokrov emitter",
+      "assumptions": ["The directory is created if missing.", "A missing dossier id becomes a new uuid."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/cognitive_warfare/operation_pokrov_emitter.py",
+          "sha256": "65065159971fa7a73c03240b96b8e7240ed4e26537c68a9a26ab191f34aaa59c",
+          "lines": [11, 33]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/cognitive_warfare/operation_pokrov_emitter.py",
+          "sha256": "65065159971fa7a73c03240b96b8e7240ed4e26537c68a9a26ab191f34aaa59c",
+          "lines": [84, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The module does not check Prime Rule Zero or set AuthorityEffect."]
+    },
+    {
+      "id": "cogops-B0005-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Council affective simulation refuses live human targeting under Prime Rule Zero and refuses outbound network as outside containment.",
+      "scope": "manipulate_council_actor",
+      "assumptions": ["The receipt authority_effect is None."],
+      "dependencies": ["PRIME_00", "ApparatusCatalogPort"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/manipulate_council_governance.py",
+          "sha256": "1e31d55ea5ae22e59e8e69e24f40a818458a7b846ba11dead94dc3964dc18647",
+          "lines": [99, 118]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A council receipt digests actor, tier, both stances, intensity, stimulus, and the manipulated prompt, with authority_effect None.",
+      "scope": "CouncilManipulationReceiptV1",
+      "assumptions": ["The dossier must load.", "Affective mutation must succeed."],
+      "dependencies": ["create_council_actor_state", "mutate_affective_state"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/manipulate_council_governance.py",
+          "sha256": "1e31d55ea5ae22e59e8e69e24f40a818458a7b846ba11dead94dc3964dc18647",
+          "lines": [161, 191]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The mutation worker optionally replaces one module in-process, runs pytest, and prints sorted outcomes after a fixed marker.",
+      "scope": "mutation_test_worker",
+      "assumptions": ["AuthorityEffect is None.", "The replacement does not leave the process.", "main returns 0 after printing."],
+      "dependencies": ["pytest"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/mutation_test_worker.py",
+          "sha256": "79f611e746a80d4e601f98c019e499069c915aa7b27b6a90d07bdb295f697700",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/mutation_test_worker.py",
+          "sha256": "79f611e746a80d4e601f98c019e499069c915aa7b27b6a90d07bdb295f697700",
+          "lines": [65, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An action payload must be a mapping; an instrument request needs non-empty prices and pairs before the planner is called.",
+      "scope": "plan_observation_budget",
+      "assumptions": ["The use case imports no infrastructure.", "AuthorityEffect is None.", "Zero instruments are admissible on the action-set request."],
+      "dependencies": ["ObservationBudgetPlannerPort"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/observation_budget_planner.py",
+          "sha256": "d0a2e14fe48ab8d348653289dc7fead46f68ad3092845c4df7fa2931b820d950",
+          "lines": [43, 59]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The provenance use case refuses a blank sensor id or sample id before asking the gate to evaluate the measurement.",
+      "scope": "evaluate_provenance_output_gate",
+      "assumptions": ["No infrastructure import.", "AuthorityEffect is None.", "Stage radius defaults to one tenth."],
+      "dependencies": ["ProvenanceOutputGatePort"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/provenance_output_gate.py",
+          "sha256": "53a79e5de39ca6d6f12c065e571a036e098479a735a0bc9071a12d8e2e54c262",
+          "lines": [40, 52]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The refusal code EMPTY_SUBJECT_PATH is not in the closed RefusalCode catalog recovered from domain/refusal.py."]
+    },
+    {
+      "id": "cogops-B0005-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "get_bout refuses a bout id whose token contains a slash, backslash, NUL, or dot-dot, then returns that bout's ledger events.",
+      "scope": "query_bout",
+      "assumptions": ["AuthorityEffect is None.", "A ledger ValueError or OSError becomes UNREADABLE_SUBJECT."],
+      "dependencies": ["EventLedger"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/query_bout.py",
+          "sha256": "3eee9366992100b961cc5c412323660790125485ebcd7972e8702a66d5fa993a",
+          "lines": [11, 18]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A swarm campaign refuses live human targeting under Prime Rule Zero and refuses outbound network as outside containment.",
+      "scope": "execute_apparatus_swarm_campaign",
+      "assumptions": ["AuthorityEffect is None.", "Lead directorate and bureau must load."],
+      "dependencies": ["PRIME_00", "ApparatusCatalogPort"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_apparatus_swarm.py",
+          "sha256": "63fac286a3304e0ea72fe693402ffda6c5d330164ac1d61ecf165e4613840ce5",
+          "lines": [46, 66]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Campaign status is antibody minted when any antibody was recorded, otherwise immune resistance detected.",
+      "scope": "apparatus swarm status",
+      "assumptions": ["The receipt script states AuthorityEffect None and its sha256 is the script digest."],
+      "dependencies": ["CampaignStatus", "CognitiveAntibody"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_apparatus_swarm.py",
+          "sha256": "63fac286a3304e0ea72fe693402ffda6c5d330164ac1d61ecf165e4613840ce5",
+          "lines": [165, 170]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_apparatus_swarm.py",
+          "sha256": "63fac286a3304e0ea72fe693402ffda6c5d330164ac1d61ecf165e4613840ce5",
+          "lines": [218, 228]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Code and test scans only special-case two pattern ids; deliberation_dag adds no findings."]
+    },
+    {
+      "id": "cogops-B0005-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "execute admits the path, checks an optional digest, runs each probe, closes a bout, and appends its events to the ledger.",
+      "scope": "run_bout.execute",
+      "assumptions": ["AuthorityEffect is None.", "The subject must be UTF-8.", "Dossier probes also digest the sorted bound actor ids."],
+      "dependencies": ["admit_path", "resolve_probes", "close_bout", "EventLedger"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_bout.py",
+          "sha256": "abcd4e8f6bd9446914b5a46a7454b176e68e97a4e2ca4cd3efda37a0907e37c4",
+          "lines": [46, 98]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Freeze selects the first 20 governance Python files of 80 to 250 lines with exactly one matching test, and run refuses a changed digest.",
+      "scope": "mutation bridge manifest",
+      "assumptions": ["No model call and no network.", "The report omits timestamp, outside path, and duration.", "AuthorityEffect is None.", "Default cap is 12."],
+      "dependencies": ["OPERATOR_SET_ID", "NativeSuiteKernel"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_mutation_bridge.py",
+          "sha256": "3bbaf1450a576bbdf23acaf866798cd2b6d9cddde2322eddfbe6e28f341675da",
+          "lines": [1, 10]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_mutation_bridge.py",
+          "sha256": "3bbaf1450a576bbdf23acaf866798cd2b6d9cddde2322eddfbe6e28f341675da",
+          "lines": [66, 142]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0005-26",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A file record claims a finite result only for the original plus the listed mutants, and only after the unparse control still passes.",
+      "scope": "analyse_file",
+      "assumptions": ["Columns put the original at index 0 and one fail-bit per mutant.", "Native analysis is not recomputed in Python."],
+      "dependencies": ["build_mutants", "analyse_suite", "probe_agreement"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_mutation_bridge.py",
+          "sha256": "3bbaf1450a576bbdf23acaf866798cd2b6d9cddde2322eddfbe6e28f341675da",
+          "lines": [197, 217]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The source string VERIFIED_FINITE is the file's own label, not this record's status."]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "cogops-B0005-C01",
+      "statement": "The provenance use case refuses with RefusalCode.EMPTY_SUBJECT_PATH, a code the closed RefusalCode catalog does not define.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/provenance_output_gate.py",
+          "sha256": "53a79e5de39ca6d6f12c065e571a036e098479a735a0bc9071a12d8e2e54c262",
+          "lines": [45, 50]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/refusal.py",
+          "sha256": "0fbb041ebee6965b5e61cf4ca65f1300ee5647c0667fc9db73203962a77482b0",
+          "lines": [9, 22]
+        }
+      ]
+    },
+    {
+      "id": "cogops-B0005-C02",
+      "statement": "The Pokrov template says interventions ran under direct authority, while sibling use cases keep AuthorityEffect None and refuse live targeting and outbound network.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/cognitive_warfare/operation_pokrov_emitter.py",
+          "sha256": "65065159971fa7a73c03240b96b8e7240ed4e26537c68a9a26ab191f34aaa59c",
+          "lines": [57, 58]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_apparatus_swarm.py",
+          "sha256": "63fac286a3304e0ea72fe693402ffda6c5d330164ac1d61ecf165e4613840ce5",
+          "lines": [52, 66]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/cognitive_warfare/__init__.py",
+          "sha256": "fb084820a7660729ced6e9c5c11d433d3e03cfca4b4027cebfe027913e5a1a10",
+          "lines": [1, 1]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/cognitive_warfare/operation_pokrov_emitter.py",
+      "lines": [37, 82],
+      "kind": "hype",
+      "note": "Classified-dossier template. The structural effect is that the function writes the text; the surveillance wording is not a recovered law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/cognitive_warfare/operation_pokrov_emitter.py",
+      "lines": [89, 98],
+      "kind": "hype",
+      "note": "Script entry fills the template with sample operational wording and is not a structural rule."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/use_cases/run_mutation_bridge.py",
+      "lines": [40, 42],
+      "kind": "stale_path",
+      "note": "Manifest and report paths sit under omega_engine_cognitive_operations/documentation, which is not a directory in this worktree."
+    }
+  ]
+}

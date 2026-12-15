@@ -1,0 +1,278 @@
+.............FF....................                                      [100%]
+================================== FAILURES ===================================
+_ test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[False] _
+
+self = <omega_engine_operations.infrastructure.intelligence_digestion.collection.DurableIntelligenceCollector object at 0x00000257D041C050>
+run_directory = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder0/_ic/nara/legacy/symbol_game/runs/20261011T025705Z_cli_historical_2dcb7b7e3375')
+
+    def _locator(self, run_directory: str | Path) -> tuple[str, str]:
+        candidate = Path(run_directory).expanduser().resolve(strict=False)
+        try:
+>           locator = intelligence_source_locator(self.repo_root, candidate)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_operations\infrastructure\intelligence_digestion\collection.py:141: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_operating_system\adapters\intelligence_custody\ic_routing.py:218: in intelligence_source_locator
+    _verify_bound_directory(repo_root, inventory, origin)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+repo_root = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder0')
+inventory = MigrationInventory(repository_root='C:\\Users\\a343o\\AppData\\Local\\Temp\\oewas007_routed_pair_regression_1791687414...destination_baseline=(), schema='omega.ic.inventory.v1', routing_profile='omega.ic.routes.v1', authority_effect='None')
+origin = '_intelligence/symbol_game/runs/20261011T025705Z_cli_historical_2dcb7b7e3375'
+
+    def _verify_bound_directory(repo_root: Path, inventory, origin: str) -> Path:
+        from .ic_migration import _scan
+    
+        destination = ic_relative_path(origin)
+        expected = sorted(
+            (row.destination, row.sha256, row.size)
+            for row in inventory.files
+            if row.source.startswith(origin + "/")
+        )
+        if not safe_path(repo_root, destination).is_dir():
+            raise IcMigrationRefusal("HISTORICAL_BYTES_UNAVAILABLE", origin)
+        actual, _ = _scan(repo_root.absolute(), destination, source=False)
+        if actual != expected:
+>           raise IcMigrationRefusal("HISTORICAL_BYTES_MISMATCH", origin)
+E           omega_engine_operating_system.adapters.intelligence_custody.ic_routing.IcMigrationRefusal: HISTORICAL_BYTES_MISMATCH: _intelligence/symbol_game/runs/20261011T025705Z_cli_historical_2dcb7b7e3375
+
+omega_engine_operating_system\adapters\intelligence_custody\ic_routing.py:199: IcMigrationRefusal
+
+The above exception was the direct cause of the following exception:
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder0')
+retain_original = False
+
+    @pytest.mark.parametrize("retain_original", [False, True])
+    def test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal(tmp_path, retain_original):
+        import shutil
+        from functools import partial
+    
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+            InventoryFile,
+            MigrationInventory,
+        )
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+            ic_relative_path,
+            intelligence_source_locator,
+            resolve_source_directory,
+        )
+        recorder = FileRunRecorder(tmp_path)
+        run_id = recorder.open_run(RunTrigger.CLI, "historical").unwrap()
+        assert recorder.append(run_id, RunStream.PACKETS, {"frozen": "receipt"}).is_ok
+        original = Path(recorder.close(run_id, summary={"status": "SEALED"}, report_md="old bytes").unwrap())
+        origin = original.relative_to(tmp_path).as_posix()
+        frozen = {path.name: path.read_bytes() for path in original.iterdir()}
+        collector = DurableIntelligenceCollector(tmp_path)
+        first = collector.collect(original, outcome="SEALED", origin="cli", producer_id="symbol_game")
+        with collector._connect() as connection:
+            connection.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        mapped = tmp_path / ic_relative_path(origin)
+        shutil.copytree(original, mapped)
+        destination_db = tmp_path / "_ic/odni/oeos/snapshots/intelligence_state.sqlite3"
+        destination_db.parent.mkdir(parents=True)
+        destination_db.write_bytes(collector.database.read_bytes())
+        rows = tuple(InventoryFile(
+            origin + "/" + name, ic_relative_path(origin + "/" + name),
+            hashlib.sha256(raw).hexdigest(), len(raw),
+        ) for name, raw in sorted(frozen.items()))
+        inventory = MigrationInventory(str(tmp_path.absolute()), "dbccpage/the_symbol_game", "a" * 40, rows, (origin,), ())
+        activate(tmp_path)
+        control = tmp_path / "_ic/odni/migration"
+        (control / "inventory.json").write_bytes(inventory.bytes)
+        activation = json.loads((control / "activation.json").read_bytes())
+        activation["inventory_sha256"] = inventory.digest
+        (control / "activation.json").write_bytes(json_bytes(activation))
+        if not retain_original:
+            shutil.rmtree(original)
+        reopened = DurableIntelligenceCollector(tmp_path)
+        replay = reopened.collect(mapped, outcome="SEALED", origin="cli", producer_id="symbol_game")
+        assert replay.event_id == first.event_id
+        assert replay.work_key == first.work_key
+        assert not replay.created
+        class Lifecycle:
+            def seal_manifest(self, request):
+                assert request["source_locator"] == origin
+                return {**request, "source_id": "sha256:" + "b" * 64,
+                        "manifest_sha256": "sha256:" + "c" * 64, "schema_version": "fixture"}
+        service = IntelligenceDigestionService(
+            tmp_path, collection=reopened, lifecycle=Lifecycle(), intelligence_path=intelligence_path,
+            source_locator=partial(intelligence_source_locator, tmp_path),
+            resolve_source_directory=partial(resolve_source_directory, tmp_path),
+        )
+        report = DigestionReceipt("fixture", "fixture", "None", 0, 0)
+        discovered = service._source_work_items(report)
+        assert len(discovered) == 1
+        assert discovered[0].work_keys == (first.work_key,)
+        assert discovered[0].run_path == (original if retain_original else mapped)
+        service._seal_source(discovered[0].run_path, discovered[0].source_queue, "symbol_game")
+        assert {p.name: p.read_bytes() for p in mapped.iterdir()} == frozen
+        fresh = mapped.parent / "new-post-activation"
+        fresh.mkdir()
+        assert intelligence_source_locator(tmp_path, fresh) == fresh.relative_to(tmp_path).as_posix()
+        (mapped / "summary.json").write_bytes(b"transplanted")
+        with pytest.raises(ValueError, match="HISTORICAL_BYTES_MISMATCH"):
+>           reopened.collect(mapped, outcome="SEALED", origin="cli", producer_id="symbol_game")
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:295: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_operations\infrastructure\intelligence_digestion\collection.py:166: in collect
+    locator, source_status = self._locator(run_directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <omega_engine_operations.infrastructure.intelligence_digestion.collection.DurableIntelligenceCollector object at 0x00000257D041C050>
+run_directory = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder0/_ic/nara/legacy/symbol_game/runs/20261011T025705Z_cli_historical_2dcb7b7e3375')
+
+    def _locator(self, run_directory: str | Path) -> tuple[str, str]:
+        candidate = Path(run_directory).expanduser().resolve(strict=False)
+        try:
+            locator = intelligence_source_locator(self.repo_root, candidate)
+        except ValueError as exc:
+>           raise IntelligenceCollectionError(
+                "INTELLIGENCE_COLLECTION_SOURCE_OUTSIDE_ROOT"
+            ) from exc
+E           omega_engine_operations.infrastructure.intelligence_digestion.collection.IntelligenceCollectionError: INTELLIGENCE_COLLECTION_SOURCE_OUTSIDE_ROOT
+
+omega_engine_operations\infrastructure\intelligence_digestion\collection.py:143: IntelligenceCollectionError
+_ test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[True] _
+
+self = <omega_engine_operations.infrastructure.intelligence_digestion.collection.DurableIntelligenceCollector object at 0x00000257D03A4550>
+run_directory = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder1/_ic/nara/legacy/symbol_game/runs/20261011T025707Z_cli_historical_2585a6af7844')
+
+    def _locator(self, run_directory: str | Path) -> tuple[str, str]:
+        candidate = Path(run_directory).expanduser().resolve(strict=False)
+        try:
+>           locator = intelligence_source_locator(self.repo_root, candidate)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_operations\infrastructure\intelligence_digestion\collection.py:141: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_operating_system\adapters\intelligence_custody\ic_routing.py:218: in intelligence_source_locator
+    _verify_bound_directory(repo_root, inventory, origin)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+repo_root = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder1')
+inventory = MigrationInventory(repository_root='C:\\Users\\a343o\\AppData\\Local\\Temp\\oewas007_routed_pair_regression_1791687414...destination_baseline=(), schema='omega.ic.inventory.v1', routing_profile='omega.ic.routes.v1', authority_effect='None')
+origin = '_intelligence/symbol_game/runs/20261011T025707Z_cli_historical_2585a6af7844'
+
+    def _verify_bound_directory(repo_root: Path, inventory, origin: str) -> Path:
+        from .ic_migration import _scan
+    
+        destination = ic_relative_path(origin)
+        expected = sorted(
+            (row.destination, row.sha256, row.size)
+            for row in inventory.files
+            if row.source.startswith(origin + "/")
+        )
+        if not safe_path(repo_root, destination).is_dir():
+            raise IcMigrationRefusal("HISTORICAL_BYTES_UNAVAILABLE", origin)
+        actual, _ = _scan(repo_root.absolute(), destination, source=False)
+        if actual != expected:
+>           raise IcMigrationRefusal("HISTORICAL_BYTES_MISMATCH", origin)
+E           omega_engine_operating_system.adapters.intelligence_custody.ic_routing.IcMigrationRefusal: HISTORICAL_BYTES_MISMATCH: _intelligence/symbol_game/runs/20261011T025707Z_cli_historical_2585a6af7844
+
+omega_engine_operating_system\adapters\intelligence_custody\ic_routing.py:199: IcMigrationRefusal
+
+The above exception was the direct cause of the following exception:
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder1')
+retain_original = True
+
+    @pytest.mark.parametrize("retain_original", [False, True])
+    def test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal(tmp_path, retain_original):
+        import shutil
+        from functools import partial
+    
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+            InventoryFile,
+            MigrationInventory,
+        )
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+            ic_relative_path,
+            intelligence_source_locator,
+            resolve_source_directory,
+        )
+        recorder = FileRunRecorder(tmp_path)
+        run_id = recorder.open_run(RunTrigger.CLI, "historical").unwrap()
+        assert recorder.append(run_id, RunStream.PACKETS, {"frozen": "receipt"}).is_ok
+        original = Path(recorder.close(run_id, summary={"status": "SEALED"}, report_md="old bytes").unwrap())
+        origin = original.relative_to(tmp_path).as_posix()
+        frozen = {path.name: path.read_bytes() for path in original.iterdir()}
+        collector = DurableIntelligenceCollector(tmp_path)
+        first = collector.collect(original, outcome="SEALED", origin="cli", producer_id="symbol_game")
+        with collector._connect() as connection:
+            connection.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        mapped = tmp_path / ic_relative_path(origin)
+        shutil.copytree(original, mapped)
+        destination_db = tmp_path / "_ic/odni/oeos/snapshots/intelligence_state.sqlite3"
+        destination_db.parent.mkdir(parents=True)
+        destination_db.write_bytes(collector.database.read_bytes())
+        rows = tuple(InventoryFile(
+            origin + "/" + name, ic_relative_path(origin + "/" + name),
+            hashlib.sha256(raw).hexdigest(), len(raw),
+        ) for name, raw in sorted(frozen.items()))
+        inventory = MigrationInventory(str(tmp_path.absolute()), "dbccpage/the_symbol_game", "a" * 40, rows, (origin,), ())
+        activate(tmp_path)
+        control = tmp_path / "_ic/odni/migration"
+        (control / "inventory.json").write_bytes(inventory.bytes)
+        activation = json.loads((control / "activation.json").read_bytes())
+        activation["inventory_sha256"] = inventory.digest
+        (control / "activation.json").write_bytes(json_bytes(activation))
+        if not retain_original:
+            shutil.rmtree(original)
+        reopened = DurableIntelligenceCollector(tmp_path)
+        replay = reopened.collect(mapped, outcome="SEALED", origin="cli", producer_id="symbol_game")
+        assert replay.event_id == first.event_id
+        assert replay.work_key == first.work_key
+        assert not replay.created
+        class Lifecycle:
+            def seal_manifest(self, request):
+                assert request["source_locator"] == origin
+                return {**request, "source_id": "sha256:" + "b" * 64,
+                        "manifest_sha256": "sha256:" + "c" * 64, "schema_version": "fixture"}
+        service = IntelligenceDigestionService(
+            tmp_path, collection=reopened, lifecycle=Lifecycle(), intelligence_path=intelligence_path,
+            source_locator=partial(intelligence_source_locator, tmp_path),
+            resolve_source_directory=partial(resolve_source_directory, tmp_path),
+        )
+        report = DigestionReceipt("fixture", "fixture", "None", 0, 0)
+        discovered = service._source_work_items(report)
+        assert len(discovered) == 1
+        assert discovered[0].work_keys == (first.work_key,)
+        assert discovered[0].run_path == (original if retain_original else mapped)
+        service._seal_source(discovered[0].run_path, discovered[0].source_queue, "symbol_game")
+        assert {p.name: p.read_bytes() for p in mapped.iterdir()} == frozen
+        fresh = mapped.parent / "new-post-activation"
+        fresh.mkdir()
+        assert intelligence_source_locator(tmp_path, fresh) == fresh.relative_to(tmp_path).as_posix()
+        (mapped / "summary.json").write_bytes(b"transplanted")
+        with pytest.raises(ValueError, match="HISTORICAL_BYTES_MISMATCH"):
+>           reopened.collect(mapped, outcome="SEALED", origin="cli", producer_id="symbol_game")
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:295: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_operations\infrastructure\intelligence_digestion\collection.py:166: in collect
+    locator, source_status = self._locator(run_directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <omega_engine_operations.infrastructure.intelligence_digestion.collection.DurableIntelligenceCollector object at 0x00000257D03A4550>
+run_directory = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_routed_pair_regression_1791687414355399500/test_bound_historical_recorder1/_ic/nara/legacy/symbol_game/runs/20261011T025707Z_cli_historical_2585a6af7844')
+
+    def _locator(self, run_directory: str | Path) -> tuple[str, str]:
+        candidate = Path(run_directory).expanduser().resolve(strict=False)
+        try:
+            locator = intelligence_source_locator(self.repo_root, candidate)
+        except ValueError as exc:
+>           raise IntelligenceCollectionError(
+                "INTELLIGENCE_COLLECTION_SOURCE_OUTSIDE_ROOT"
+            ) from exc
+E           omega_engine_operations.infrastructure.intelligence_digestion.collection.IntelligenceCollectionError: INTELLIGENCE_COLLECTION_SOURCE_OUTSIDE_ROOT
+
+omega_engine_operations\infrastructure\intelligence_digestion\collection.py:143: IntelligenceCollectionError
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[False]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[True]
+2 failed, 33 passed in 14.73s

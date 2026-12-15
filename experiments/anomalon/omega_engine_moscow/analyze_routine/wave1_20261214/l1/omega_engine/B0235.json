@@ -1,0 +1,949 @@
+{
+  "batch_id": "B0235",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0235-01",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Integration and falsification tests for Prompt-to-Cochain execution and evaluation contract.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Only a test-vector decoder. It cannot represent named-vertex aliasing, negative/bool usize indices, or float/bool/text BigRational coefficients. Refusal here is not a production Rust constructor result.",
+      "scope": "decode_rational_coeff",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            938,
+            952
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-03",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Adversarial slack dual gap refusal.",
+      "scope": "test_adversarial_slack_dual_gap_refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            423,
+            443
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-04",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Prime 001 refuses protected answers without candidates.",
+      "scope": "test_prime_001_refuses_protected_answers_without_candidates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            505,
+            529
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Prime 001 empty protected answers without candidates passes.",
+      "scope": "test_prime_001_empty_protected_answers_without_candidates_passes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            532,
+            550
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-06",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "N8 vertex limit refuses before dense d0 allocation.",
+      "scope": "n8_vertex_limit_refuses_before_dense_d0_allocation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            640,
+            653
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-07",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "N8 d0 cell limit refuses within individual axis limits.",
+      "scope": "n8_d0_cell_limit_refuses_within_individual_axis_limits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            669,
+            682
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-08",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "N8 d1 cell limit refuses before even d0 allocation.",
+      "scope": "n8_d1_cell_limit_refuses_before_even_d0_allocation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            685,
+            700
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-09",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "N8 combined dense cells refuse when each matrix fits.",
+      "scope": "n8_combined_dense_cells_refuse_when_each_matrix_fits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            703,
+            720
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-10",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "M2 expected hash without bytes is refused.",
+      "scope": "m2_expected_hash_without_bytes_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            849,
+            851
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-11",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "M2 bound hash without bytes is refused.",
+      "scope": "m2_bound_hash_without_bytes_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            854,
+            856
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-12",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "M2 equal declared hashes without bytes are refused.",
+      "scope": "m2_equal_declared_hashes_without_bytes_are_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            859,
+            861
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-13",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "M2 unequal declared hashes without bytes are refused.",
+      "scope": "m2_unequal_declared_hashes_without_bytes_are_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            864,
+            866
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "M2 matching hashes accept ascii utf8 and present empty bytes.",
+      "scope": "m2_matching_hashes_accept_ascii_utf8_and_present_empty_bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+          "sha256": "c05a816ce76c661b2f54165e72967c41b03a26dcf2c649c8e2edb356984ef00b",
+          "lines": [
+            881,
+            898
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-15",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "F2Matrix's shape invariant must survive serialization.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-16",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "The fields were briefly public so the struct could derive Serialize and Deserialize.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-17",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "That gave the invariant away twice: `F2Matrix { rows: 3, cols: 3, data: vec![] } became constructible in-process, and Deserialize` rebuilt the struct field by field without calling new.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-18",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A matrix whose data contradicts its shape is refused.",
+      "scope": "a_matrix_whose_data_contradicts_its_shape_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            40,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-19",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An overlong data vector is refused.",
+      "scope": "an_overlong_data_vector_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            50,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-20",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A wellformed matrix round trips.",
+      "scope": "a_wellformed_matrix_round_trips",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            16,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-21",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The wire shape is unchanged.",
+      "scope": "the_wire_shape_is_unchanged",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            26,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-22",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The constructor and the wire agree on what is valid.",
+      "scope": "the_constructor_and_the_wire_agree_on_what_is_valid",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+          "sha256": "068d62375bd435910f9f74a52a6056d52a9c48fd8f6a35af8b554f202f0cfc47",
+          "lines": [
+            57,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-23",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The reusable host boundary must preserve the binary's mathematics, refusal vocabulary, inclusive byte fence and raw detector-byte custody.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/host_interface.rs",
+          "sha256": "4fc2a6a4097e7f72f2147a4d0c740056c9d7217915c86994d9f1831414db0f54",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-24",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The complete request limit is inclusive and cannot hide a tail.",
+      "scope": "the_complete_request_limit_is_inclusive_and_cannot_hide_a_tail",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/host_interface.rs",
+          "sha256": "4fc2a6a4097e7f72f2147a4d0c740056c9d7217915c86994d9f1831414db0f54",
+          "lines": [
+            70,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-25",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Description keeps the existing modes and authority ceiling.",
+      "scope": "description_keeps_the_existing_modes_and_authority_ceiling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/host_interface.rs",
+          "sha256": "4fc2a6a4097e7f72f2147a4d0c740056c9d7217915c86994d9f1831414db0f54",
+          "lines": [
+            9,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Exact and curved boards keep their distinct next moves.",
+      "scope": "exact_and_curved_boards_keep_their_distinct_next_moves",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/host_interface.rs",
+          "sha256": "4fc2a6a4097e7f72f2147a4d0c740056c9d7217915c86994d9f1831414db0f54",
+          "lines": [
+            27,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-27",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Detection preserves complete raw bytes separately from parsed candidate.",
+      "scope": "detection_preserves_complete_raw_bytes_separately_from_parsed_candidate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/host_interface.rs",
+          "sha256": "4fc2a6a4097e7f72f2147a4d0c740056c9d7217915c86994d9f1831414db0f54",
+          "lines": [
+            81,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-28",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Cross-language parity for the pinned modular-residue convention.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/modular_residue_contract.rs",
+          "sha256": "6adac4b7fc271ab8840534f8974abd7b9c2adab1a7d7b0902c87d17dc55d3165",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Rust matches every pinned residue and names the truncation hazard.",
+      "scope": "rust_matches_every_pinned_residue_and_names_the_truncation_hazard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/modular_residue_contract.rs",
+          "sha256": "6adac4b7fc271ab8840534f8974abd7b9c2adab1a7d7b0902c87d17dc55d3165",
+          "lines": [
+            35,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Exact answer bytes survive and shape is only unverified evidence.",
+      "scope": "exact_answer_bytes_survive_and_shape_is_only_unverified_evidence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs",
+          "sha256": "4d3e715173f87c54e77c32696e94f8b0b4e97a5e2e7f46e31ac8be0b782367fd",
+          "lines": [
+            63,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-31",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Wrong task attempt input and field set refuse.",
+      "scope": "wrong_task_attempt_input_and_field_set_refuse",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs",
+          "sha256": "4d3e715173f87c54e77c32696e94f8b0b4e97a5e2e7f46e31ac8be0b782367fd",
+          "lines": [
+            74,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-32",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Unicode task digest matches python task turn contract.",
+      "scope": "unicode_task_digest_matches_python_task_turn_contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs",
+          "sha256": "4d3e715173f87c54e77c32696e94f8b0b4e97a5e2e7f46e31ac8be0b782367fd",
+          "lines": [
+            19,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Zero transport replay rechecks raw checker candidate and task binding.",
+      "scope": "zero_transport_replay_rechecks_raw_checker_candidate_and_task_binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs",
+          "sha256": "4d3e715173f87c54e77c32696e94f8b0b4e97a5e2e7f46e31ac8be0b782367fd",
+          "lines": [
+            102,
+            119
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0235-34",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Prepare drops bare expected and keeps allowed fields.",
+      "scope": "prepare_drops_bare_expected_and_keeps_allowed_fields",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs",
+          "sha256": "4d3e715173f87c54e77c32696e94f8b0b4e97a5e2e7f46e31ac8be0b782367fd",
+          "lines": [
+            121,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+      "lines": [
+        1091,
+        1094
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/cochain_tests.rs",
+      "lines": [
+        1096,
+        1194
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+      "lines": [
+        91,
+        94
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/f2_shape_invariant.rs",
+      "lines": [
+        96,
+        194
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/host_interface.rs",
+      "lines": [
+        99,
+        102
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/host_interface.rs",
+      "lines": [
+        104,
+        202
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/modular_residue_contract.rs",
+      "lines": [
+        99,
+        102
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/modular_residue_contract.rs",
+      "lines": [
+        104,
+        202
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs",
+      "lines": [
+        167,
+        170
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game_runtime/pfp_task_turn.rs",
+      "lines": [
+        172,
+        270
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:certified_comparison2_cell:v0.1.0
+title: CertifiedComparison2Cell Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: 2-morphism
+  symbol: 'alpha: f =>_{(cert_f, cert_g)} g : A -> B'
+  ascii_symbol: certified_comparison2_cell
+  notation: 'alpha: f =>_{(cert_f, cert_g)} g : A -> B'
+  domain:
+  - 'source_object_hash: SHA-256 hash of source object A'
+  - 'target_object_hash: SHA-256 hash of target object B'
+  - 'source_1morphism_hash: SHA-256 hash of 1-morphism f: A -> B'
+  - 'target_1morphism_hash: SHA-256 hash of 1-morphism g: A -> B'
+  - 'source_certificate_ref_hash: SHA-256 hash of CertificateRef for f'
+  - 'target_certificate_ref_hash: SHA-256 hash of CertificateRef for g'
+  - 'two_cell_data_hash: SHA-256 hash of the 2-cell coherence data'
+  - 'naturality_evidence_hash: SHA-256 hash of naturality/coherence evidence'
+  - 'cell_hash: SHA-256 hash of entire 2-cell structure'
+  codomain:
+    description: 'A 2-cell alpha: f => g in a bicategory, where f, g: A -> B are parallel 1-morphisms with certificate references on their boundary.
+
+      '
+requirements:
+  required_structures:
+  - Source and target 1-morphisms must be parallel (same source and target)
+  - Both boundary 1-morphisms must have certificate reference hashes
+  - Naturality/coherence evidence hash must be present
+  - 2-cell coherence data hash must be present
+  - Cell hash must match canonical hash of entire 2-cell structure
+laws:
+- Source and target 1-morphisms must share the same source and target objects
+- Both boundary 1-morphisms must carry valid certificate references
+- 2-cell data must be coherent with boundary 1-morphisms (naturality)
+- 2-cell construction and verification are deterministic
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - 2-cell structure must be fully determined by boundary data
+relationships:
+- urn:math:contract:CertificateRef:v0.1.0 serves as Certificate references on boundary 1-morphisms
+- urn:math:contract:CertificateCompatibility:v0.1.0 serves as Checking compatibility of boundary certificates
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Deterministic serialization of 2-cell structure
+negative_tests:
+- Reject 2-cell with non-parallel boundary 1-morphisms
+- Reject 2-cell with missing certificate reference on boundary
+- Reject 2-cell with missing coherence data hash
+- Reject 2-cell with missing naturality evidence hash
+- Reject 2-cell whose hash does not match canonical computation
+doctrine:
+  summary: CertifiedComparison2Cell is a 2-morphism (2-cell) in a bicategorical comparison diagram that connects two parallel 1-morphisms (authority- preserving morphisms or transport paths) between the same source and target objects. The 2-cell is "certified" in that its boundary 1-morphisms carry certificate references attesting to their validity. This structure enables verified comparison of different transport paths through the authority tower, recording the 2-cell data, boundary certificate refs, and coherence evidence without exercising authority.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Does not exercise authority or sign certificates
+  - Does not detect monodromy (only provides structure for detection)
+wip:
+- Define exact coherence conditions (interchange law, associativity of 2-cell composition)
+- Decide whether horizontal and vertical composition of 2-cells are separate operations
+- Clarify relationship to diagram defect and monodromy obstruction contracts
+- Contract is WIP pending bicategory coherence axiom formalization
+- Integration with ComparisonDiagram and MonodromyObstruction contracts pending
+- May need extension for higher cells (3-cells) in tricategorical settings

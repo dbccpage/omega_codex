@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:hostile_test_fixture:v0.1.0
+title: Hostile Test Fixture Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: test_fixture
+  symbol: F(C, R_j) = (x, V_i, err)
+  ascii_symbol: hostile_test_fixture
+  notation: F(C, R_j) = (x, V_i, err)
+  domain:
+  - 'target_contract_id: URN of the contract being tested'
+  - 'target_refusal_condition: Identifier of the refusal condition being exercised'
+  - 'hostile_input: Serialized invalid input data'
+  - 'expected_validator: Name of the validator that should reject the input'
+  - 'expected_error_class: Classification of the expected error'
+  - 'rationale: Human-readable explanation of why the input is invalid'
+  codomain:
+    description: 'A hostile test fixture consists of: (1) a target contract ID identifying the contract under test, (2) a target refusal condition ID within that contract, (3) the hostile input data (a serialized structure that violates the target condition), (4) the expected failing validator name, (5) the expected error classification, (6) a human-readable rationale, and (7) a content-addressed hash.
+
+      '
+requirements:
+  required_structures:
+  - Target contract ID must reference a registered contract
+  - Target refusal condition must exist in the target contract
+  - Expected validator must be defined in the target contract
+  - Hostile input must be non-empty and schema-compatible
+  - Artifact hash must be correctly computed
+laws:
+- 'The target_contract_id must reference a valid, registered contract.
+
+  '
+- 'The target_refusal_condition must be a valid refusal condition defined in the target contract.
+
+  '
+- 'The expected_validator must be a validator defined in the target contract''s validation section.
+
+  '
+- 'The hostile input data must be non-empty and deserializable into the input schema of the target contract.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Hostile input canonically serialized
+negative_tests:
+- Target contract ID does not reference a valid contract
+- Target refusal condition does not exist in target contract
+- Expected validator does not exist in target contract
+- Hostile input is empty
+- Rationale is empty string
+doctrine:
+  summary: 'A hostile test fixture is a structured adversarial test datum that packages: (1) a target contract identifier specifying which contract is being tested, (2) a malformed or boundary-case input designed to trigger a specific refusal condition, (3) the expected validator that should reject the input, (4) the expected error classification, and (5) a rationale explaining why the input is invalid.  Hostile test fixtures formalize the negative testing discipline: every refusal condition in every contract should have at least one corresponding hostile fixture that verifies the refusal is enforced.  The fixture itself is a mathematical object (a structured test datum) and produces only StructureArtifact and ValidationWitness outputs.'
+  non_role:
+  - Does not implement the validators themselves
+  - Does not execute tests (it defines test data, not test runners)
+  - Does not provide positive test fixtures (those are separate)
+  - Does not modify or extend the target contract
+  - Does not make judgments about contract correctness
+wip:
+- Should hostile fixtures be parameterized (fixture families) or strictly one-per-refusal?
+- 'How to handle contracts that evolve: should fixtures pin to a contract version?'
+- Whether to support fixture composition (combining multiple hostile conditions)
+- 'Coverage tracking: should there be a meta-contract for fixture-to-refusal coverage maps?'
+- Hostile fixtures are test data, not test runners; execution is separate
+- Each fixture targets exactly one refusal condition in one contract
+- The hostile input is serialized as bytes; deserialization is contract-schema-dependent
+- This contract does not confer any authority or make any claims about contract correctness

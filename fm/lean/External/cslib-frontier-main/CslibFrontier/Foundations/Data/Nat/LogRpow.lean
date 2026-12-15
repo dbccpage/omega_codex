@@ -1,0 +1,101 @@
+/-
+Copyright (c) 2026 Erik Demaine. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Erik Demaine
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Data.Nat.Size
+import CslibFrontier.Foundations.Analysis.Asymptotics.GrowthDominance
+import CslibFrontier.Foundations.Data.Nat.BinarySize
+import CslibFrontier.Tactic.LinarithCast
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Tactic.GCongr
+
+/-!
+# Fixed powers of shifted natural logarithms are subpolynomial
+
+This bridge applies Mathlib's real logarithm little-o estimate to natural logarithms with
+fixed base, input shift and additive constant. It is general mathematics intended for Mathlib.
+The native 3SUM host uses it for packed-side, catalogue-count and preprocessing logarithms.
+
+## Main results
+
+* `Nat.eventually_mul_log_add_pow_le_rpow`: every fixed positive multiple of a fixed
+  logarithmic power is eventually bounded by any positive real power of the original input.
+* `Nat.exists_size_add_one_pow_le_mul_rpow`: a fixed power of the binary length is bounded by a
+  constant times any positive real power of the shifted input, for every input.
+-/
+
+public section
+
+open Filter
+
+namespace Nat
+
+/-- Fixed shifts and additive constants do not change the subpolynomial growth of a natural
+logarithm. The threshold may depend on all fixed parameters, but not on the varying input. -/
+theorem eventually_mul_log_add_pow_le_rpow {b : ℕ} (hb : 1 < b) (s c d : ℕ)
+    {K ε : ℝ} (hK : 0 < K) (hε : 0 < ε) :
+    ∀ᶠ n : ℕ in atTop,
+      K * ((Nat.log b (n + s) : ℝ) + c) ^ d ≤ (n : ℝ) ^ ε := by
+  let a : ℝ := 2 / Real.log b + c
+  have hlogb : 0 < Real.log (b : ℝ) := Real.log_pos (by exact_mod_cast hb)
+  have ha : 0 < a := by dsimp only [a]; positivity
+  filter_upwards [tendsto_natCast_atTop_atTop.eventually
+      (Real.eventually_mul_log_rpow_le_rpow (K * a ^ d) d hε),
+    eventually_ge_atTop (max 16 (s + 2))] with n he hn
+  have hn16 : 16 ≤ n := (le_max_left _ _).trans hn
+  have hn0 : (0 : ℝ) < n := by exact_mod_cast (by omega : 0 < n)
+  have hlog1 : 1 ≤ Real.log (n : ℝ) :=
+    (Real.le_log_iff_exp_le hn0).mpr (Real.exp_one_lt_three.le.trans (by cast_linarith))
+  have hshiftN : n + s ≤ n ^ 2 := by
+    have := (le_max_right _ _).trans hn
+    rw [sq]; exact (by omega : n + s ≤ 2 * n).trans (Nat.mul_le_mul_right n (by omega))
+  have hlogShift : Real.log (n + s : ℝ) ≤ 2 * Real.log (n : ℝ) := by
+    calc _ ≤ Real.log ((n : ℝ) ^ 2) := Real.log_le_log (by positivity) (by exact_mod_cast hshiftN)
+      _ = _ := by rw [Real.log_pow]; norm_num
+  have hnlog : (Nat.log b (n + s) : ℝ) ≤ Real.log (n + s : ℝ) / Real.log b := by
+    simpa only [Real.logb, Nat.cast_add] using Real.natLog_le_logb (n + s) b
+  have hbase : (Nat.log b (n + s) : ℝ) + c ≤ a * Real.log (n : ℝ) := by
+    calc (Nat.log b (n + s) : ℝ) + c
+        ≤ (2 * Real.log (n : ℝ)) / Real.log b + c * Real.log (n : ℝ) :=
+          _root_.add_le_add (hnlog.trans (div_le_div_of_nonneg_right hlogShift hlogb.le))
+            (le_mul_of_one_le_right (Nat.cast_nonneg c) hlog1)
+      _ = a * Real.log (n : ℝ) := by dsimp only [a]; ring
+  rw [Real.rpow_natCast] at he
+  calc K * ((Nat.log b (n + s) : ℝ) + c) ^ d
+      ≤ K * (a * Real.log (n : ℝ)) ^ d := by gcongr
+    _ = K * a ^ d * Real.log (n : ℝ) ^ d := by rw [mul_pow, mul_assoc]
+    _ ≤ (n : ℝ) ^ ε := he
+
+/-- A fixed power of the binary length `Nat.size n + 1` is at most a constant times any positive
+real power of `n + 1`, uniformly in `n`. -/
+theorem exists_size_add_one_pow_le_mul_rpow (d : ℕ) {ε : ℝ} (hε : 0 < ε) :
+    ∃ K : ℝ, 1 ≤ K ∧ ∀ n : ℕ, ((Nat.size n + 1 : ℕ) : ℝ) ^ d ≤ K * ((n : ℝ) + 1) ^ ε := by
+  obtain ⟨M, hM⟩ := Filter.eventually_atTop.mp
+    (eventually_mul_log_add_pow_le_rpow (b := 2) one_lt_two 0 2 d one_pos hε)
+  set B : ℕ := (Finset.range M).sup fun n => (Nat.size n + 1) ^ d
+  refine ⟨B + 1, by cast_linarith, fun n => ?_⟩
+  have h1 : (1 : ℝ) ≤ ((n : ℝ) + 1) ^ ε :=
+    Real.one_le_rpow (by cast_linarith) hε.le
+  by_cases hn : n < M
+  · calc ((Nat.size n + 1 : ℕ) : ℝ) ^ d ≤ B + 1 := by
+          cast_linarith [Finset.le_sup (f := fun k => (k.size + 1) ^ d) (Finset.mem_range.2 hn)]
+      _ ≤ (B + 1) * ((n : ℝ) + 1) ^ ε := le_mul_of_one_le_right (by positivity) h1
+  · have h := hM n (not_lt.mp hn)
+    simp only [Nat.add_zero, one_mul, Nat.cast_ofNat] at h
+    have hsize : ((Nat.size n + 1 : ℕ) : ℝ) ≤ (Nat.log 2 n : ℝ) + 2 := by
+      exact_mod_cast Nat.add_le_add_right (Nat.size_le_log_two_add_one n) 1
+    calc ((Nat.size n + 1 : ℕ) : ℝ) ^ d
+        ≤ ((Nat.log 2 n : ℝ) + 2) ^ d := by gcongr
+      _ ≤ (n : ℝ) ^ ε := h
+      _ ≤ ((n : ℝ) + 1) ^ ε := Real.rpow_le_rpow (Nat.cast_nonneg n) (by linarith) hε.le
+      _ ≤ (B + 1) * ((n : ℝ) + 1) ^ ε := le_mul_of_one_le_left (by positivity) (by cast_linarith)
+
+end Nat

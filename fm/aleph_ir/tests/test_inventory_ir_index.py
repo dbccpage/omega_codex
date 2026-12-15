@@ -1,9 +1,21 @@
-import io, json, os, sqlite3, sys, tempfile, unittest
+import hashlib, io, json, os, sqlite3, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from aleph_ir.ir import (DeclRecord, Interner, exact_key, type_key, skeleton_key,
                          read_jsonl, write_jsonl)
-from aleph_ir.inventory import Inventory, git_blob_digest, parse_imports
+from aleph_ir.inventory import (Inventory, canon_module, git_blob_digest,
+                               module_of, parse_imports)
 from aleph_ir import index as idx
+
+def _dep_fp(source_digest, children):
+    """Independent preimage of dep-fp/v1. Not the production function."""
+    lines = ["dep-fp/v1", source_digest]
+    for name, child in sorted(children, key=lambda item: (item[0], item[1])):
+        lines.append(f"{name}\t{child}")
+    return hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()
+
+
+def _unresolved_fp(name, status):
+    return _dep_fp(f"unresolved:{status}:{name}", [])
 
 def rec(name="A.f", module="A", owner_tree=None, body=None, binders=None):
     ty = owner_tree or ["pi", 0, ["c", [None, "Nat"], []],
@@ -101,7 +113,8 @@ class TestInventoryResumeKey(unittest.TestCase):
         for rel, txt in [("A.lean", "import Sub.B\ndef a := 1\n"),
                          ("Sub/B.lean", "def b := 2\n"),
                          ("C.lean", "import A\ndef c := 3\n")]:
-            with open(os.path.join(self.tmp, rel), "w") as fh: fh.write(txt)
+            with open(os.path.join(self.tmp, rel), "w", newline="\n") as fh:
+                fh.write(txt)
         self.db = os.path.join(self.tmp, "inv.db")
         self.kw = dict(repo_revision="r1", package="aleph",
                        pinned_toolchain="4.35.0", checked_toolchain="4.35.0")
@@ -153,13 +166,16 @@ class TestInventoryResumeKey(unittest.TestCase):
         # A.lean (importer of Sub.B) is walked/classified before its
         # dependency. Its closure must still be complete: exactly the
         # hand-computed digest over Sub.B's source digest, not 'Sub.B=?'.
-        import hashlib
         dep_sha = hashlib.sha256(b"def b := 2\n").hexdigest()
-        expected = hashlib.sha256(f"Sub.B={dep_sha}".encode()).hexdigest()
+        src_sha = hashlib.sha256(b"import Sub.B\ndef a := 1\n").hexdigest()
+        expected = _dep_fp(src_sha, [("Sub.B", _dep_fp(dep_sha, []))])
         # full scan (DBs kept outside the scanned tree)
         inv = Inventory(os.path.join(tempfile.mkdtemp(), "inv.db"))
         inv.scan(self.tmp, **self.kw)
         self.assertEqual(inv.get("A.lean").import_closure_digest, expected)
+        self.assertEqual(inv.get("A.lean").closure_certificate, expected)
+        self.assertEqual(inv.get("A.lean").closure_status, "complete")
+        self.assertEqual(inv.get("A.lean").closure_digest_version, "dep-fp/v1")
         inv.close()
         # interrupted/batched scan: batch=1 classifies A first, before
         # Sub/B is classified; digest identical, and resume completes
@@ -195,6 +211,199 @@ class TestInventoryResumeKey(unittest.TestCase):
         s = inv.scan(root, **self.kw)
         self.assertEqual(s["invalidated"], 2)  # dep + its quoted importer
         self.assertNotEqual(inv.get("Main.lean").import_closure_digest, before)
+        inv.close()
+
+class TestModuleIdentity(unittest.TestCase):
+    """Scan root and Lean module root are different. A quoted component
+    that contains a dot is one component, not a nested module."""
+
+    def test_structured_components_stay_distinct(self):
+        self.assertEqual(canon_module("A.«B.C»"), "A.«B.C»")
+        self.assertEqual(canon_module("A.B.C"), "A.B.C")
+        self.assertNotEqual(canon_module("A.«B.C»"), canon_module("A.B.C"))
+        self.assertEqual(canon_module("A.«B»"), "A.B")
+        self.assertEqual(canon_module("Aleph.«foo-bar»"), "Aleph.«foo-bar»")
+        self.assertEqual(
+            module_of(os.path.join("A", "B.C.lean")), "A.«B.C»")
+        self.assertEqual(
+            module_of(os.path.join("A", "B", "C.lean")), "A.B.C")
+        self.assertEqual(
+            module_of("0.8.1.0.0.FiniteReportIR.lean"),
+            "«0.8.1.0.0.FiniteReportIR»")
+
+    def test_quoted_dot_resolves_to_the_file_not_the_nested_path(self):
+        import hashlib
+        root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(root, "A", "B"))
+        nested = "def nested := 1\n"
+        quoted = "def quoted := 1\n"
+        nested_rel = os.path.join("A", "B", "C.lean")
+        quoted_rel = os.path.join("A", "B.C.lean")
+        with open(os.path.join(root, nested_rel), "w", newline="\n") as fh:
+            fh.write(nested)
+        with open(os.path.join(root, quoted_rel), "w", newline="\n") as fh:
+            fh.write(quoted)
+        with open(os.path.join(root, "UseNest.lean"), "w", newline="\n") as fh:
+            fh.write("import A.B.C\n")
+        with open(os.path.join(root, "UseQuoted.lean"), "w", newline="\n") as fh:
+            fh.write("import A.«B.C»\n")
+        inv = Inventory(os.path.join(tempfile.mkdtemp(), "inv.db"))
+        inv.scan(root)
+        self.assertEqual(inv.get(nested_rel).module, "A.B.C")
+        self.assertEqual(inv.get(quoted_rel).module, "A.«B.C»")
+        nest_sha = hashlib.sha256(nested.encode()).hexdigest()
+        quoted_sha = hashlib.sha256(quoted.encode()).hexdigest()
+        nest_src = hashlib.sha256(b"import A.B.C\n").hexdigest()
+        quoted_src = hashlib.sha256("import A.«B.C»\n".encode()).hexdigest()
+        self.assertEqual(
+            inv.get("UseNest.lean").import_closure_digest,
+            _dep_fp(nest_src, [("A.B.C", _dep_fp(nest_sha, []))]))
+        self.assertEqual(
+            inv.get("UseQuoted.lean").import_closure_digest,
+            _dep_fp(quoted_src, [("A.«B.C»", _dep_fp(quoted_sha, []))]))
+        counts = inv.resolution_counts()
+        self.assertEqual(counts["resolved_import_edges"], 2)
+        self.assertEqual(counts["unresolved_import_edges"], 0)
+        self.assertEqual(counts["duplicate_module_identities"], 0)
+        inv.close()
+
+    def test_nonlean_files_do_not_resolve_and_are_not_certified(self):
+        import hashlib
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "src"
+            root.mkdir()
+            (root / "Main.lean").write_text(
+                "import «Guide.md»\n", encoding="utf-8", newline="\n")
+            (root / "Guide.md").write_text(
+                "import Main\n", encoding="utf-8", newline="\n")
+            inv = Inventory(os.path.join(tmp, "inv.db"))
+            inv.scan(str(root))
+            guide = inv.get("Guide.md")
+            main = inv.get("Main.lean")
+            before = main.import_closure_digest
+            self.assertEqual(guide.classification, "unsupported")
+            self.assertEqual(guide.imports, ["Main"])
+            self.assertEqual(guide.closure_status, "incomplete")
+            self.assertEqual(guide.closure_certificate, "")
+            self.assertEqual(main.closure_status, "incomplete")
+            self.assertEqual(main.closure_certificate, "")
+            main_sha = hashlib.sha256("import «Guide.md»\n".encode("utf-8")).hexdigest()
+            self.assertEqual(before, _dep_fp(
+                main_sha, [("«Guide.md»", _unresolved_fp("«Guide.md»", "unsupported"))]))
+            self.assertEqual(inv.resolution_counts(), {
+                "resolved_import_edges": 0,
+                "ambiguous_import_edges": 0,
+                "external_import_edges": 0,
+                "missing_import_edges": 0,
+                "unsupported_import_edges": 2,
+                "unresolved_import_edges": 2,
+                "unresolved_module_names": 2,
+                "duplicate_module_identities": 0,
+                "complete_closure_certificates": 0,
+            })
+            (root / "Guide.md.lean").write_text(
+                "def guide := 1\n", encoding="utf-8", newline="\n")
+            inv.scan(str(root))
+            counts = inv.resolution_counts()
+            self.assertEqual(counts["resolved_import_edges"], 0)
+            self.assertEqual(counts["ambiguous_import_edges"], 1)
+            self.assertEqual(counts["unsupported_import_edges"], 1)
+            self.assertEqual(counts["duplicate_module_identities"], 1)
+            self.assertEqual(counts["complete_closure_certificates"], 1)
+            lean = inv.get("Guide.md.lean")
+            self.assertEqual(lean.closure_status, "complete")
+            self.assertEqual(lean.closure_certificate, lean.import_closure_digest)
+            self.assertEqual(inv.get("Guide.md").closure_certificate, "")
+            self.assertEqual(inv.get("Main.lean").closure_certificate, "")
+            self.assertNotEqual(inv.get("Main.lean").import_closure_digest, before)
+            inv.close()
+
+    def test_module_root_supplies_the_prefix_package_does_not(self):
+        import hashlib
+        base = tempfile.mkdtemp()
+        scan = os.path.join(base, "Aleph")
+        os.makedirs(scan)
+        stem = "0.8.1.0.0.FiniteReportIR"
+        body = "def x := 1\n"
+        dep = stem + ".lean"
+        with open(os.path.join(scan, dep), "w", newline="\n") as fh:
+            fh.write(body)
+        with open(os.path.join(scan, "Main.lean"), "w", newline="\n") as fh:
+            fh.write(f"import Aleph.«{stem}»\ndef m := 2\n")
+        dep_sha = hashlib.sha256(body.encode()).hexdigest()
+        key = f"Aleph.«{stem}»"
+        main_text = f"import Aleph.«{stem}»\ndef m := 2\n"
+        main_sha = hashlib.sha256(main_text.encode()).hexdigest()
+        resolved = _dep_fp(main_sha, [(key, _dep_fp(dep_sha, []))])
+        unresolved = _dep_fp(
+            main_sha, [(key, _unresolved_fp(key, "external"))])
+
+        bare = Inventory(os.path.join(tempfile.mkdtemp(), "bare.db"))
+        bare.scan(scan, package="Aleph")
+        self.assertEqual(bare.get(dep).module, f"«{stem}»")
+        self.assertEqual(bare.get("Main.lean").import_closure_digest, unresolved)
+        self.assertEqual(bare.get("Main.lean").closure_status, "incomplete")
+        self.assertEqual(bare.get("Main.lean").closure_certificate, "")
+        self.assertEqual(bare.resolution_counts()["resolved_import_edges"], 0)
+        self.assertEqual(bare.resolution_counts()["external_import_edges"], 1)
+        self.assertEqual(bare.resolution_counts()["unresolved_import_edges"], 1)
+        bare.close()
+
+        rooted = Inventory(os.path.join(tempfile.mkdtemp(), "rooted.db"))
+        rooted.scan(scan, package="not-a-prefix", module_root=base)
+        self.assertEqual(rooted.get(dep).module, key)
+        self.assertEqual(rooted.get("Main.lean").module, "Aleph.Main")
+        self.assertEqual(
+            rooted.get("Main.lean").import_closure_digest, resolved)
+        self.assertEqual(rooted.get("Main.lean").closure_status, "complete")
+        self.assertEqual(rooted.get("Main.lean").closure_certificate, resolved)
+        self.assertEqual(
+            rooted.resolution_counts()["resolved_import_edges"], 1)
+        self.assertEqual(
+            rooted.resolution_counts()["unresolved_import_edges"], 0)
+        rooted.close()
+
+        with self.assertRaises(ValueError):
+            Inventory(os.path.join(tempfile.mkdtemp(), "bad.db")).scan(
+                scan, module_root=os.path.join(base, "Other"))
+
+    def test_suffix_ambiguity_and_missing_are_not_certificates(self):
+        root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(root, "Aleph"))
+        os.makedirs(os.path.join(root, "Decoy"))
+        with open(os.path.join(root, "Decoy", "Core.lean"), "w", newline="\n") as fh:
+            fh.write("def decoy := 1\n")
+        with open(os.path.join(root, "Twin.lean"), "w", newline="\n") as fh:
+            fh.write("def twin_lean := 1\n")
+        with open(os.path.join(root, "Twin"), "w", newline="\n") as fh:
+            fh.write("def twin_bare := 1\n")
+        with open(os.path.join(root, "BareTarget"), "w", newline="\n") as fh:
+            fh.write("not lean\n")
+        with open(os.path.join(root, "Aleph", "Has.lean"), "w", newline="\n") as fh:
+            fh.write(
+                "import Core\nimport Twin\nimport Aleph.Missing\n"
+                "import BareTarget\n")
+        inv = Inventory(os.path.join(tempfile.mkdtemp(), "inv.db"))
+        inv.scan(root)
+        rel = os.path.join("Aleph", "Has.lean")
+        rec = inv.get(rel)
+        self.assertEqual(rec.closure_status, "incomplete")
+        self.assertEqual(rec.closure_certificate, "")
+        counts = inv.resolution_counts()
+        self.assertEqual(counts["resolved_import_edges"], 0)
+        self.assertEqual(counts["ambiguous_import_edges"], 1)
+        self.assertEqual(counts["external_import_edges"], 1)
+        self.assertEqual(counts["missing_import_edges"], 1)
+        self.assertEqual(counts["unsupported_import_edges"], 1)
+        self.assertEqual(counts["duplicate_module_identities"], 1)
+        self.assertEqual(counts["complete_closure_certificates"], 2)
+        self.assertEqual(inv.get("Twin").closure_certificate, "")
+        self.assertEqual(inv.get("BareTarget").closure_certificate, "")
+        self.assertEqual(inv.get(os.path.join("Decoy", "Core.lean")).closure_status,
+                         "complete")
+        self.assertEqual(inv.get(os.path.join("Decoy", "Core.lean")).closure_certificate,
+                         inv.get(os.path.join("Decoy", "Core.lean")).import_closure_digest)
         inv.close()
 
 class TestIndex(unittest.TestCase):

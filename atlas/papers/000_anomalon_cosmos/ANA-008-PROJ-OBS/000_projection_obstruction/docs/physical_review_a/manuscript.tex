@@ -1,0 +1,391 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcommand{\POReleaseVersion}{6.9.26}
+% House preamble for the projection-obstruction paper line.
+%
+%  Typesetting is not evidence for any claim.
+%
+% Built 2026-09-03. The `paper-build` skill names a shared
+% obstruction-paper-kit preamble; no such file exists in this tree, so this
+% deposit carries its own and the archive is self-contained.
+%
+% xelatex, not pdflatex: the manuscript uses twelve non-ASCII characters
+% (section sign, en and em dash, superscript one and two, script ell, capital
+% Pi, omega, subscript one, less-or-equal, greater-or-equal, nu) that pdflatex
+% cannot set without per-character declarations.
+
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+% Latin Modern Mono, not DejaVu or Consolas: it ships with every
+% TeX distribution, so the archive builds on a machine that has
+% only TeX Live or MiKTeX and no extra fonts installed.
+\setmonofont{lmmono10-regular.otf}[Scale=0.85]
+\setmathfont{latinmodern-math.otf}
+% Use the available backslash glyph for set difference on older TeX bundles.
+\AtBeginDocument{\renewcommand{\setminus}{\mathbin{\backslash}}}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{microtype}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.4em}
+
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=RoyalBlue,urlcolor=RoyalBlue,
+            citecolor=RoyalBlue,breaklinks=true]{hyperref}
+% fvextra, not plain fancyvrb: `breaklines` is an fvextra option, and
+% fancyvrb alone answers "Package keyval Error: breaklines undefined".
+% pandoc defines the Highlighting environment itself, so this preamble sets
+% the options globally rather than redefining the environment and racing it.
+\usepackage{fvextra}
+\usepackage{framed}
+\fvset{breaklines=true,breakanywhere=true,fontsize=\small}
+
+% Tables in this paper are wide and numerous (105 rows). Small type and a
+% relaxed tolerance keep them inside the text block instead of overflowing.
+\AtBeginEnvironment{longtable}{\small}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+% Pandoc emits \tightlist; define it so the run does not fail when the
+% template that normally supplies it is not used.
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+% Blockquotes carry the paper's refusal boxes and vocabulary notes, so they
+% need to read as set-apart rather than indented.
+\definecolor{quoterule}{gray}{0.75}
+\renewenvironment{quote}
+  {\begin{leftbar}\small}
+  {\end{leftbar}}
+
+% Long file and declaration names are the paper's main source of overfull
+% boxes: `DoubleCommutatorEstimates.lean` and friends are set in
+% typewriter, which by default neither hyphenates nor breaks, so a name wider
+% than the remaining line runs into the margin. [htt] lets typewriter text
+% hyphenate; the underscore and the other separators below give TeX explicit
+% break points inside an identifier, which is what a reader would break at
+% anyway.
+\usepackage[htt]{hyphenat}
+\usepackage{xurl}
+\emergencystretch=3em
+\sloppy
+
+\usepackage{etoolbox}
+
+\setcounter{secnumdepth}{0}   % the manuscript numbers its own sections
+\setcounter{tocdepth}{2}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize Bond-sign information in Ising cuts}
+\fancyhead[R]{\footnotesize Author-review v\POReleaseVersion}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Bond-sign information in the short-time purity of Ising cuts},
+  pdfauthor={Jeremy H. Carroll},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Bond-sign information in the short-time purity of Ising cuts}
+\author{Jeremy H. Carroll}
+\date{Release 6.9.26 -- 2026-11-15}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+For \(X\)-polarized spins evolving under commuting Ising couplings, we prove that changing bond signs at fixed magnitudes first affects the purity series at the length of the shortest cut cycle whose sign product changes, provided the contributions at that order do not cancel. We give the signed coefficient and an exact formula on alternating rings. A square and a hexagon distinguish the two bond-sign classes at fourth and sixth order, with signed purity gaps of \(1/8\) and \(-1/32\) at \(\theta=\pi/8\). Integer calculations reproduce both gaps. For the square, a two-copy Qiskit Aer circuit gave a gap of \(0.12519\) with simultaneous 95\% interval \([0.11102,0.13937]\) under ideal gates and readout. A synthetic noise sweep resolves the square gap in five of six settings.
+\end{abstract}
+
+\subsection{I. Research question and short-time cut entropy}\label{i.-research-question-and-short-time-cut-entropy}
+
+Which bond-sign information is visible in the early-time entanglement of an Ising cut? Vertex switching can change individual bond signs without changing any reduced spectrum. A useful invariant must therefore distinguish cycle products. We identify the first possible time order at which purity detects such a change, its weighted coefficient, and the generic condition for attaining that order. The ring examples separate this algebraic detectability from the statistical cost of a two-copy measurement.
+
+Let \(H=J\sum_{uv} w_{uv} Z_u Z_v\) on a finite simple graph, with \(J>0\), real dimensionless weights \(w_e\), and initial state \(|+\rangle^{\otimes N}\). Write \(\theta=Jt/\hbar\) and let \(\mathcal E\) be the edges crossing a fixed bipartition \(A|B\). Because the interactions commute, the unitaries formed from edges within either side preserve the purity of the cut. For the cross interactions, tracing out \(B\) and taking the squared modulus of the matrix entries of \(\rho_A\) gives
+
+\[
+P_A(\theta)=\operatorname{Tr}\rho_A^2=\mathbb E\cos(\theta W),\qquad
+W=\sum_{uv\in\mathcal E} w_{uv}(x_u-x'_u)(y_v-y'_v).
+\]
+
+The four sign strings \(x,x'\) on \(A\) and \(y,y'\) on \(B\) are independent and uniform, with each cut edge written \(uv\) for \(u\in A\) and \(v\in B\). A spin difference has second moment \(2\) and fourth moment \(8\). In \(\mathbb E W^4\), surviving terms have one edge repeated four times, two edges each repeated twice, or four distinct edges forming a four-cycle. Dividing these contributions by \(4!\) gives \(8w_e^4/3\), \(4w_e^2w_f^2\) for disjoint edges or \(8w_e^2w_f^2\) for adjacent edges, and \(16\prod_{e\in C}w_e\) for a four-cycle \(C\). On expanding \(S_2=-\ln P_A\), the square of the second-order purity term cancels the disjoint-pair contributions. The result is
+
+\[
+S_2(\theta)=2\theta^2\sum_{e\in\mathcal E}w_e^2-
+\theta^4\left[
+\frac23\sum_{e\in\mathcal E}w_e^4+
+4\!\!\sum_{\substack{\{e,f\}\subset\mathcal E\\e\cap f\ne\varnothing}}\!w_e^2w_f^2+
+16\sum_{C\ {\rm a\ four\text{-}cycle}}\prod_{e\in C}w_e
+\right]+O(\theta^6).
+\]
+
+The cycle sum is over the bipartite graph of cut edges. The order-four term of the linear entropy \(S_L=1-P_A\) has the same dependence on the bond signs. Exact graph-state reductions and the leading purity onset are established in Refs. {[}1--3{]}. De Simone, Capra, and Franzosi find motif terms in an expansion in the Katz propagation parameter for a different entanglement measure {[}4{]}. Here the duration of the Ising evolution is the expansion parameter, and the observable is bipartition purity.
+
+\subsection{II. Shortest cycle that changes sign}\label{ii.-shortest-cycle-that-changes-sign}
+
+Fix magnitudes \(a_e>0\) and compare \(w_e=a_e s_e\) with \(w'_e=a_e s'_e\), where the signs take values in \(\{-1,1\}\). Write \(\sigma_s(C)=\prod_{e\in C}s_e\) for a simple cycle in the graph of cut edges. Conjugation by \(X_v\) flips all signs at \(v\) and preserves the initial state. It is local relative to the cut and preserves every cycle product {[}5{]}.
+
+Let \(\ell\) be the length of the shortest simple cycle in the bipartite graph of cut edges whose sign product differs; bipartiteness makes \(\ell\) even. If all cycle products agree, the purity functions agree at every time. Otherwise their Taylor coefficients agree below degree \(\ell\), and
+
+\[
+P_s-P_{s'}=(-1)^{\ell/2}2^\ell\theta^\ell
+\sum_{|C|=\ell}[\sigma_s(C)-\sigma_{s'}(C)]\prod_{e\in C}a_e
++O(\theta^{\ell+2}).
+\]
+
+Each unoriented simple cycle is counted once. The corresponding entropy difference \(S_L(s')-S_L(s)\) is exactly \(P_s-P_{s'}\). The difference \(S_2(s')-S_2(s)\) has the same leading coefficient because \(P_s(0)=P_{s'}(0)=1\). Oppositely signed contributions in the sum can cancel and postpone detection.
+
+To prove the result, assign an edge multiplicity \(m_e\) to each monomial in the order-\(m\) moment of \(W\). The moment is zero if any vertex has odd total multiplicity. In a surviving term, the odd-multiplicity edges form an even-degree subgraph. Removing cycles one at a time decomposes that subgraph into edge-disjoint simple cycles, and their sign products give the signing of the monomial. Each constituent cycle has length at most \(m\). Thus a term can change only if its odd-multiplicity subgraph contains a changed cycle of length at most \(m\). When \(m=\ell\), the changed cycle occupies the entire term and each edge occurs once. The \(\ell!\) permutations cancel the Taylor factorial, and the \(\ell\) vertex second moments give \(2^\ell\). The sign \((-1)^{\ell/2}\) comes from the cosine. When all cycle products agree, all moments agree and the purity functions, which are finite sums of cosines, are equal.
+
+\textbf{Corollary (generic attainment of the first allowed order).} Fix the cut graph and two signings with a changed cycle of shortest length \(\ell\), and vary all bond magnitudes independently over the positive orthant. The coefficient displayed above is a nonzero multiaffine polynomial in the magnitudes. Distinct unoriented simple cycles have distinct edge sets, hence distinct square-free monomials; every changed cycle contributes a nonzero coefficient. Its zero set is therefore a proper real algebraic set, of empty interior and Lebesgue measure zero. Off this set, the first differing Taylor order is exactly \(\ell\). This does not assert noncancellation when the magnitudes are constrained to be equal or tied by a symmetry.
+
+The parity step uses the familiar even-subgraph structure of Ising expansions {[}7{]}. Our result specifies its coefficient for the replicated spin-difference distribution that computes quantum cut purity. We make no claim of priority for the graph-state reduction, vertex-switching invariance, or even-subgraph expansion individually.
+
+\subsection{III. Square and hexagon}\label{iii.-square-and-hexagon}
+
+Take an even ring \(C_\ell\) with unit magnitudes and put alternating sites on opposite sides of the cut. Let \(+\) denote all positive bonds and \(-\) denote one negative bond. Condition on the spin differences that are nonzero. At a nonzero site the difference is \(2\varepsilon_v\) with \(\varepsilon_v=\pm1\) equiprobably. Expanding the resulting product of \(\cos(4\theta)+i s_e\varepsilon_u\varepsilon_v\sin(4\theta)\) on active edges leaves only even-degree selections after averaging over \(\varepsilon\). For a single ring only the empty set and, when all sites are active, the complete ring survive. The latter event has probability \(2^{-\ell}\). This gives the all-time difference
+
+\[
+P_+-P_- = (-1)^{\ell/2}2^{1-\ell}\sin^\ell(4\theta).
+\]
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Alternating cut
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+First term of \(P_+-P_-\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P_+(\pi/8)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P_-(\pi/8)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P_+-P_-\) at \(\pi/8\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Four-spin square & \(32\theta^4\) & \(1/2\) & \(3/8\) & \(1/8\) \\
+Six-spin hexagon & \(-128\theta^6\) & \(17/64\) & \(19/64\) & \(-1/32\) \\
+\end{longtable}
+
+\includegraphics[width=0.9\linewidth,height=\textheight,keepaspectratio]{cycle_comparison.pdf}
+
+Figure 1. The comparison preserves the cut, all coupling magnitudes and the initial state. Negating the dashed bond changes the sole loop sign. The square gap is positive and begins at fourth order; the hexagon gap is negative and begins at sixth order. Curves show the exact formula, not sampled outcomes.
+
+The hexagon also agrees through fourth order, and the signed gap reverses direction. We checked both rows by counting integer phase differences for the Taylor coefficients and contracting the reduced density matrix independently at \(\pi/8\). The second calculation uses exact Gaussian integers. For any fixed signing, cycling around the ring gives a fixed parity of negative edge energies, so energy differences are multiples of four and the reduced matrix entries are sums of fourth roots of unity times a common normalization. A vertex flip gives a second positive-loop control on each ring. \href{../../code/signed_cut_purity.py}{Python check} · \href{../republication_evidence/signed_cut_receipt.json}{Local exact receipt}
+
+\subsection{IV. Two-copy square circuit and noise study}\label{iv.-two-copy-square-circuit-and-noise-study}
+
+The simulator uses the equivalent square labels \(A=\{0,1\}\) and \(B=\{2,3\}\). We prepared two copies of the square state with one Hadamard per spin followed by \(R_{ZZ}(2s_e\theta)\) for each bond. The Bell analyzer acts on each pair of corresponding \(A\) qubits across the copies. A CNOT and a Hadamard on its control map the antisymmetric Bell state to the two-bit outcome \(11\). We assign \(-1\) to \(11\) and \(+1\) to the other outcomes. The product of the two pair scores estimates the subsystem SWAP on \(A\) {[}6{]}. On ideal measurements of independent copies its mean equals \(P_A\).
+
+We ran all three sign cases at six noise settings on the Brev instance \texttt{brev-7mwgam9ne} using Qiskit Aer 0.17.2 in CPU density-matrix mode. The run used 262,144 shots per circuit, for 4,718,592 shots in total, and took 6.77 s with an eight-thread limit. The noise strengths \(p_1\) and \(p_2\) are the one- and two-qubit depolarizing parameters in the convention \(\mathcal D_p(\rho)=(1-p)\rho+pI/d\) on the affected subsystem. We apply the channels after every Hadamard and after every \(R_{ZZ}\) or CNOT, respectively. Every measured bit has independent symmetric flip probability \(q\). These parameters define the synthetic noise sweep.
+
+For each condition we computed reference values by density-matrix evolution and explicit averaging over readout flips. The references are the prepared-state purity and the expected Bell score before and after readout. Differences between these stages isolate the effects of Bell gates and readout, and the deviation from the ideal purity gap isolates the effect of preparation noise. The finite-shot deviation is the sampled score difference minus the expected score difference under the noise model. The table's intervals use a union bound over the 18 score means. The Hoeffding radius for each mean is \(\sqrt{2\ln(36/0.05)/262144}=0.0070849\), giving a radius of \(0.0141698\) for the difference. The interval endpoints are rounded outward.
+
+The settings A--F have \((p_1,p_2,q)\) equal to \((0,0,0)\), \((0.001,0.002,0.005)\), \((0.005,0.01,0.02)\), \((0.015,0.03,0.05)\), \((0.04,0.08,0.10)\), and \((0.10,0.20,0.15)\), respectively.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0722}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1856}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2165}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1856}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.3402}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Setting
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Prepared gap
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Noisy score gap
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Sampled gap
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Joint 95\% interval
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+A & 0.12500 & 0.12500 & 0.12519 & {[}0.11102, 0.13937{]} \\
+B & 0.12252 & 0.11818 & 0.12004 & {[}0.10587, 0.13422{]} \\
+C & 0.11305 & 0.09714 & 0.09863 & {[}0.08445, 0.11280{]} \\
+D & 0.09222 & 0.06171 & 0.05982 & {[}0.04565, 0.07400{]} \\
+E & 0.05449 & 0.02231 & 0.02335 & {[}0.00917, 0.03752{]} \\
+F & 0.01376 & 0.00260 & 0.00357 & {[}−0.01060, 0.01775{]} \\
+\end{longtable}
+
+At the strongest setting with a positive lower confidence bound, preparation, Bell gates, and readout reduced the ideal gap by \(0.07051\), \(0.01199\), and \(0.02020\), respectively. The measured gap exceeded the expected noisy score difference by \(0.00104\), with estimated shot standard error \(0.00262\). Across the six settings the sampled differences between the gauge-equivalent positive controls remained within \(0.00541\) of zero. The model gives zero for those control differences up to numerical precision. With preparation noise, subsystem purity reflects both correlations and local mixedness.
+
+The run record includes the reference values, shot errors, noise contributions, seed schedule, software versions, file hashes, and all four-bit Bell outcome counts. The command below reproduces the study in the recorded environment. \href{bond_sign_swap_receipt.json}{Brev receipt} · \href{bond_sign_swap_counts.json}{Raw counts} · \href{../../code/republication/bond_sign_swap.py}{Simulation program}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\VariableTok{OPENBLAS\_NUM\_THREADS}\OperatorTok{=}\NormalTok{1 }\VariableTok{OMP\_NUM\_THREADS}\OperatorTok{=}\NormalTok{8 }\ExtensionTok{python}\NormalTok{ code/republication/bond\_sign\_swap.py results}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{V. Measurement cost and limitations}\label{v.-measurement-cost-and-limitations}
+
+For an alternating ring the peak signal magnitude is \(\Delta_\ell=2^{1-\ell}\). Consider just the two sign cases with \(N\) independent shots per case and a score in \([-1,1]\). A union bound over these two means gives a gap interval with halfwidth
+
+\[
+r_N=2\sqrt{2\ln(4/\alpha)/N}
+\]
+
+and simultaneous coverage at least \(1-\alpha\). Thus \(N\ge32\ln(4/\alpha)/\Delta_\ell^2\) makes that halfwidth at most half the ideal peak gap. At \(\alpha=0.05\) the design requires 8,975 shots per sign for the square and 143,591 for the hexagon. These are prospective ideal shot budgets, separate from the 18-mean noise study. The factor of sixteen follows from the fourfold reduction in signal. More generally this sufficient Hoeffding design scales as \(4^\ell\) at fixed relative width and confidence. It is not a lower bound on all measurement protocols, and it does not enclose systematic gate or readout errors.
+
+The shortest-cycle order is a structural visibility threshold, not a promise of a robust experimental signal. Several changed cycles can cancel at equal magnitudes, and longer rings have smaller peak gaps. The generic corollary permits independently varying positive magnitudes; a constrained experimental family must be checked separately. The present square data are classical density-matrix simulations with a declared noise model. The hexagon evidence is exact ideal arithmetic, without a noisy six-spin run or quantum-hardware measurement. Under preparation noise, purity also responds to local mixedness and cannot alone be interpreted as entanglement.
+
+These results suggest using the shortest changed cycle and its weighted coefficient to select small, distinguishable test instances before allocating shots. They do not imply that larger qubit counts necessarily produce stronger evidence. The companion monograph treats a different observation limit: pair marginals can agree with a product state even when larger-support observables separate every site-product description.
+
+\subsection{Data availability}\label{data-availability}
+
+The accompanying \emph{Projection Obstruction} v6.9.26 archive contains the Python source, exact receipts, raw Bell counts, noise parameters and confidence calculations used here. Its concept record is \href{https://doi.org/10.5281/zenodo.18896776}{Zenodo 10.5281/zenodo.18896776}; the exact version is identified by the archive checksum distributed with this manuscript. The version-specific DOI must be assigned by the repository at deposit. Replay commands and evidence boundaries are in the \href{../../README.md}{package guide}. All reported runs are simulations or exact finite calculations.
+
+\subsection{Acknowledgments and AI-use disclosure}\label{acknowledgments-and-ai-use-disclosure}
+
+No external funding. OpenAI ChatGPT and Codex assisted with mathematical exploration, proof drafting and checking, Python implementations and tests, experiment design, manuscript editing and release verification. The work was not performed by a fully integrated autonomous engine. Model responses are not evidence of experimental outcomes or proof certificates. The human author retains responsibility for the claims and interpretation.
+
+\subsection{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  L. Hartmann, J. Calsamiglia, W. Dür, and H. J. Briegel, ``Weighted graph states and applications to spin chains, lattices and gases,'' \emph{J. Phys. B} \textbf{40}, S1--S44 (2007). \href{https://doi.org/10.1088/0953-4075/40/9/S01}{DOI}
+\item
+  I.-S. Yang, ``The entanglement timescale,'' \emph{Phys. Rev.~D} \textbf{97}, 066008 (2018). \href{https://doi.org/10.1103/PhysRevD.97.066008}{DOI}
+\item
+  J. C. Cresswell, ``Universal entanglement timescale for Rényi entropies,'' \emph{Phys. Rev.~A} \textbf{97}, 022317 (2018). \href{https://doi.org/10.1103/PhysRevA.97.022317}{DOI}
+\item
+  L. De Simone, L. Capra, and R. Franzosi, ``Entanglement Dynamics in Katz-Weighted Graph States'' (2026). \href{https://arxiv.org/abs/2609.20390}{arXiv:2609.20390}
+\item
+  F. Harary, ``On the notion of balance of a signed graph,'' \emph{Michigan Math. J.} \textbf{2}, 143--146 (1953). \href{https://doi.org/10.1307/mmj/1028989917}{DOI}
+\item
+  D. Bluvstein et al., ``A quantum processor based on coherent transport of entangled atom arrays,'' \emph{Nature} \textbf{604}, 451--456 (2022). \href{https://doi.org/10.1038/s41586-022-04592-6}{DOI}
+\item
+  H. Duminil-Copin, ``Random currents expansion of the Ising model,'' review (2016), revised 2017. \href{https://arxiv.org/abs/1607.06933}{arXiv:1607.06933}
+\end{enumerate}
+
+\end{document}

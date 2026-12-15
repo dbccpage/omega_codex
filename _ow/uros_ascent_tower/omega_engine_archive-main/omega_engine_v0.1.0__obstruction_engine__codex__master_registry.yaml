@@ -1,0 +1,1568 @@
+# =============================================================================
+# MASTER LAMBDA REGISTRY — LLM-Optimized Format
+# =============================================================================
+# PURPOSE: Single source of truth for the 420-Lambda + Meta-Layer architecture.
+# READING ORDER for LLMs:
+#   1. routing_table  → scan to find which tier covers your domain (30 lines)
+#   2. lambdas_index  → drill into specific lambda id/name/tier (420 entries)
+#   3. meta_stack     → governance layers above the 420 basis
+#   4. operator_tower → interpret carrier-discipline semantics orthogonal to tiers
+#
+# RULE: types/ is NOT in the Tower. Types live in omega_core/src/types/.
+#       Only lambda logic lives in ascent/lambdas/.
+# RULE: Lambdas 171-420 are FUTURE/ASI territory. Do not assign Rust files.
+# =============================================================================
+
+---
+
+manifest:
+  version: '2.0'
+  description: LLM-optimized Lambda Registry. Routing table + flat index + meta stack.
+  sources:
+    - .uros_ascent_tower/registry.md
+    - lambda_tower_structural_analysis.md
+
+# =============================================================================
+# SECTION 0: OPERATOR TOWER
+# Tiers classify mathematical domains. Kinds classify carrier-state action.
+# =============================================================================
+operator_tower:
+  orthogonal_to_tiers: true
+  note: >
+    Lambda tiers answer where a unit lives in the mathematical tower. Operator
+    kinds answer how it acts on carrier/state structure under obstruction.
+  kinds:
+    - kind: LAMBDA
+      phase: internal_descent
+      shape: "S -> T"
+      carrier_discipline: "no carrier growth; invariant-preserving typed bridge only"
+      phi_law: non_increasing
+    - kind: REDUCER
+      phase: internal_descent
+      shape: "S -> S"
+      carrier_discipline: same_carrier_only
+      phi_law: reducing
+    - kind: TRANSFORM
+      phase: same_carrier_reconfiguration
+      shape: "S -> S"
+      carrier_discipline: same_carrier_only
+      phi_law: unrestricted
+    - kind: META
+      phase: exhaustion_boundary
+      shape: "LiftRequest<P> -> Lifted<PPrime, Witness>"
+      carrier_discipline: explicit_extension_only
+      phi_law: repair_enabling
+      coercion_rule: hidden_extension_forbidden
+  autopoietic_mapping:
+    internal_repair: [LAMBDA, REDUCER]
+    same_carrier_reconfiguration: [TRANSFORM]
+    carrier_extension: [META]
+    orchestration_owner: ENGINE
+
+lift_operator_formalism:
+  symbol: "L_h"
+  canonical_kind: META
+  semantic_role: repair_enabling_carrier_extension
+  type_signature: "(P, s, h, exhaustion_witness) -> (PPrime, s_prime, lift_witness)"
+  preconditions:
+    - obstruction_present
+    - internal_descent_exhausted
+  postconditions:
+    - carrier_extension_declared
+    - lift_witness_emitted
+    - admissible_descent_reopened
+  compositional_laws:
+    - "lambda_after_lift_requires_admissibility_on_PPrime"
+    - "reducer_after_lift_normalizes_within_PPrime"
+    - "transform_after_lift_must_stay_within_PPrime"
+    - "lift_after_lift_requires_fresh_exhaustion_and_nonredundancy"
+    - "implicit_lift_equals_coercion_and_is_forbidden"
+  canonical_owner:
+    rust_module: meta/meta_01.rs
+    witness_types:
+      - types/cycle_lift_spec.rs
+      - types/lift_primitive.rs
+
+# =============================================================================
+# SECTION 1: ROUTING TABLE
+# Scan this first. Each entry maps a lambda range to a domain.
+# =============================================================================
+routing_table:
+  # --- Tier 0: Legacy Operations & Solvers (L0001-L0026) ---
+  - range: 0001-0010
+    tier: 0
+    engine: Legacy Bitwise Engine
+    category: Transforms
+    subcategory: Encoding and Cipher
+    morphism_type: TRANSFORM
+  - range: 0011-0017
+    tier: 0
+    engine: Legacy Numeric Engine
+    category: Transforms
+    subcategory: Numeric Remapping
+    morphism_type: TRANSFORM
+  - range: 0018-0026
+    tier: 0
+    engine: Legacy Compute Engine
+    category: Solvers
+    subcategory: Differential Geometry and Hodge Theory
+    morphism_type: COMPUTE
+
+  # --- Domain Foundations (L1-L100) ---
+  - range: 1-10
+    tier: 1
+    engine: Sevenfold Engine
+    category: Mathematics
+    subcategory: Series Analysis
+    morphism_type: COMPUTE
+
+  - range: 11-20
+    tier: 2
+    engine: Fifteenfold Engine
+    category: Mathematics
+    subcategory: Calculus & Advanced Math
+    morphism_type: COMPUTE
+
+  - range: 21-30
+    tier: 3
+    engine: Advanced Math
+    category: Mathematics
+    subcategory: Topology & Geometry
+    morphism_type: COMPUTE
+
+  - range: 31-40
+    tier: 3
+    engine: Advanced Math
+    category: Mathematics
+    subcategory: Algebra & Discrete
+    morphism_type: COMPUTE
+
+  - range: 41-50
+    tier: 4
+    engine: ML + Control
+    category: Computer Science
+    subcategory: Machine Learning & Dynamical Systems
+    morphism_type: COMPUTE
+
+  - range: 51-55
+    tier: 5
+    engine: Pedagogy
+    category: Education
+    subcategory: Pedagogy & Assessment
+    morphism_type: GENERATE
+
+  - range: 56-60
+    tier: 5
+    engine: PLT / Linguistics
+    category: Computer Science
+    subcategory: Programming Language Theory & Linguistics
+    morphism_type: VERIFY
+
+  - range: 61-70
+    tier: 6
+    engine: Meta-7 Pedagogy
+    category: Education
+    subcategory: Meta-Pedagogy & Architecture
+    morphism_type: GENERATE
+
+  - range: 71-75
+    tier: 7
+    engine: Meta-8 Architecture
+    category: Engineering
+    subcategory: Software Architecture & Cognition
+    morphism_type: GENERATE
+
+  - range: 76-85
+    tier: 8
+    engine: Three Tracks (A/B/C)
+    category: Mathematics
+    subcategory: Advanced Structures (Homotopy, Cohomology, HoTT)
+    morphism_type: COMPUTE
+
+  - range: 86-90
+    tier: 8
+    engine: Lie / Category / Topos
+    category: Mathematics
+    subcategory: Category Theory & Topos
+    morphism_type: COMPUTE
+
+  - range: 91-100
+    tier: 8
+    engine: Physics Frontier
+    category: Physics
+    subcategory: Quantum, Formal Verification, Advanced PL
+    morphism_type: COMPUTE
+
+  # --- Structural Layer (L101-L170) ---
+  - range: 101-110
+    tier: 9
+    engine: MMO Core
+    category: Engineering
+    subcategory: Meta-Meta-Orchestration
+    morphism_type: VERIFY
+
+  - range: 111-120
+    tier: 10
+    engine: RU-SCI
+    category: Education
+    subcategory: Russian Science Reasoning
+    morphism_type: GENERATE
+
+  - range: 121-130
+    tier: 11
+    engine: Kernel Atlas / UMI
+    category: Engineering
+    subcategory: Kernel Infrastructure & Navigation
+    morphism_type: SEARCH
+
+  - range: 131-140
+    tier: 12
+    engine: RUPED / Super-Page
+    category: Education
+    subcategory: Russian Pedagogy & Content Generation
+    morphism_type: GENERATE
+
+  - range: 141-150
+    tier: 13
+    engine: RU-TEXTBOOK
+    category: Education
+    subcategory: Russian Textbook Generation
+    morphism_type: GENERATE
+
+  - range: 151-160
+    tier: 14
+    engine: UROS
+    category: Engineering
+    subcategory: Universal Reasoning OS
+    morphism_type: VERIFY
+
+  - range: 161-170
+    tier: 15
+    engine: Structural Meta-Reasoning
+    category: Mathematics
+    subcategory: Higher Category Theory & Universal Synthesis
+    morphism_type: COMPUTE
+
+  # --- Transcendent Layer (L171-L420) — FUTURE / ASI ---
+  # Cartographic labels only. Study YES, implement NO.
+  - range: 171-175
+    tier: 15
+    engine: The Five Universals (Yoneda, Grothendieck, Lawvere, Mac Lane, Kan)
+    category: Mathematics
+    subcategory: Universal Mapping/Grammar/Logic/Coherence/Extensions
+    morphism_type: COMPUTE
+    note: FUTURE_ASI
+
+  - range: 176-200
+    tier: 16
+    engine: The Infinity Strata (Lurie, Joyal, Riehl, Cisinski, Rezk)
+    category: Mathematics
+    subcategory: Infinity-Categories, Higher Topos, Complete Segal Spaces
+    morphism_type: COMPUTE
+    note: FUTURE_ASI
+
+  - range: 201-250
+    tier: 16
+    engine: The Modal Gates (Kripke, Lukasiewicz, Tarski, Brouwer, Heyting)
+    category: Philosophy
+    subcategory: Modal/Meta-Semantic, Multi-Valued Logic, Topological Semantics
+    morphism_type: VERIFY
+    note: FUTURE_ASI
+
+  - range: 251-300
+    tier: 17
+    engine: The Horizons (Cantor, Goedel, Turing, Penrose, Wittgenstein)
+    category: Philosophy
+    subcategory: Formal Expressibility Boundary, Self-Reference, Computability Limits
+    morphism_type: JUDGE
+    note: FUTURE_ASI
+
+  - range: 301-325
+    tier: 9
+    engine: The Codex
+    category: Engineering
+    subcategory: Grand Governance Rules
+    morphism_type: JUDGE
+    note: FUTURE_ASI
+
+  - range: 326-335
+    tier: 10
+    engine: The Loom
+    category: Engineering
+    subcategory: Meta-Orchestration Weaving
+    morphism_type: GENERATE
+    note: FUTURE_ASI
+
+  - range: 336-350
+    tier: 11
+    engine: The Atlas
+    category: Engineering
+    subcategory: Map-of-Maps Intelligence
+    morphism_type: SEARCH
+    note: FUTURE_ASI
+
+  - range: 351-400
+    tier: 12
+    engine: The Alembic
+    category: Philosophy
+    subcategory: Trans-Abstraction, Distillation
+    morphism_type: JUDGE
+    note: FUTURE_ASI
+
+  - range: 401-420
+    tier: 16
+    engine: The Prism
+    category: Governance
+    subcategory: Field-of-Fields, Regime Selection
+    morphism_type: JUDGE
+    note: FUTURE_ASI
+
+# =============================================================================
+# SECTION 2: LAMBDA INDEX
+# Flat list: one entry per lambda. Only id, name, tier.
+# For L171+, names are block-generic (future ASI territory).
+# =============================================================================
+lambdas_index:
+  # --- Tier 0: Existing Lambdas ---
+  # =============================================================================
+  # LIVE OPERATORS — Compiled Rust modules in operators/ and engine/solver/
+  # These are the actual deployed operators, mapped to their Tower positions.
+  # SECTIONS: Transforms (T-series), Lambdas (Λ-series), Reducers (R-series)
+  # =============================================================================
+
+  # --- NemotronValue Transforms (Bit Manipulation & Encoding) ---
+  # File pattern: operators/transforms/transform_*.rs
+  # Category: Kaggle-domain value transforms on NemotronValue
+  - id: 0001
+    name: XOR Mask
+    tier: 0
+    generator_type: bitwise_operator
+    morphism_type: TRANSFORM
+    semantic_roles: [flips_bits, encrypts_values]
+    example_operators: [xor_mask]
+    domain_span: [bit_manipulation, cryptography, kaggle_transforms]
+    rust_module: operators/transforms/transform_xor_mask.rs
+  - id: 0002
+    name: Bitwise NOT
+    tier: 0
+    generator_type: bitwise_operator
+    morphism_type: TRANSFORM
+    semantic_roles: [inverts_bits, complements_values]
+    example_operators: [bitwise_not]
+    domain_span: [bit_manipulation, kaggle_transforms]
+    rust_module: operators/transforms/transform_not.rs
+  - id: 0003
+    name: Rotate Left
+    tier: 0
+    generator_type: bitwise_operator
+    morphism_type: TRANSFORM
+    semantic_roles: [rotates_bits, permutes_positions]
+    example_operators: [rotate_left]
+    domain_span: [bit_manipulation, kaggle_transforms]
+    rust_module: operators/transforms/transform_rotate_left.rs
+  - id: 0004
+    name: Rotate Right
+    tier: 0
+    generator_type: bitwise_operator
+    morphism_type: TRANSFORM
+    semantic_roles: [rotates_bits, permutes_positions]
+    example_operators: [rotate_right]
+    domain_span: [bit_manipulation, kaggle_transforms]
+    rust_module: operators/transforms/transform_rotate_right.rs
+  - id: 0005
+    name: Shift Left
+    tier: 0
+    generator_type: bitwise_operator
+    morphism_type: TRANSFORM
+    semantic_roles: [shifts_bits, scales_values]
+    example_operators: [shift_left]
+    domain_span: [bit_manipulation, kaggle_transforms]
+    rust_module: operators/transforms/transform_shift_left.rs
+  - id: 0006
+    name: Shift Right
+    tier: 0
+    generator_type: bitwise_operator
+    morphism_type: TRANSFORM
+    semantic_roles: [shifts_bits, scales_values]
+    example_operators: [shift_right]
+    domain_span: [bit_manipulation, kaggle_transforms]
+    rust_module: operators/transforms/transform_shift_right.rs
+
+  # --- NemotronValue Transforms (Cipher & Encoding) ---
+  - id: 0007
+    name: Caesar Cipher
+    tier: 0
+    generator_type: substitution_cipher
+    morphism_type: TRANSFORM
+    semantic_roles: [shifts_alphabet, encrypts_text]
+    example_operators: [caesar_encrypt]
+    domain_span: [cryptography, string_transforms, kaggle_transforms]
+    rust_module: operators/transforms/transform_caesar.rs
+  - id: 0008
+    name: Caesar Reverse
+    tier: 0
+    generator_type: substitution_cipher
+    morphism_type: TRANSFORM
+    semantic_roles: [shifts_alphabet_reverse, decrypts_text]
+    example_operators: [caesar_decrypt]
+    domain_span: [cryptography, string_transforms, kaggle_transforms]
+    rust_module: operators/transforms/transform_caesar_reverse.rs
+  - id: 0009
+    name: Atbash Cipher
+    tier: 0
+    generator_type: substitution_cipher
+    morphism_type: TRANSFORM
+    semantic_roles: [mirrors_alphabet, self_inverse]
+    example_operators: [atbash]
+    domain_span: [cryptography, string_transforms, kaggle_transforms]
+    rust_module: operators/transforms/transform_atbash.rs
+  - id: 0010
+    name: Reverse
+    tier: 0
+    generator_type: permutation
+    morphism_type: TRANSFORM
+    semantic_roles: [reverses_sequence, self_inverse]
+    example_operators: [reverse_list, reverse_string]
+    domain_span: [string_transforms, sequence_manipulation, kaggle_transforms]
+    rust_module: operators/transforms/transform_reverse.rs
+
+  # --- NemotronValue Transforms (Numeric Remapping) ---
+  - id: 0011
+    name: Base-2 to Base-10
+    tier: 0
+    generator_type: radix_conversion
+    morphism_type: TRANSFORM
+    semantic_roles: [converts_radix, decodes_binary]
+    example_operators: [binary_to_decimal]
+    domain_span: [number_systems, kaggle_transforms]
+    rust_module: operators/transforms/transform_base2_to10.rs
+  - id: 0012
+    name: Roman to Integer
+    tier: 0
+    generator_type: numeral_system_conversion
+    morphism_type: TRANSFORM
+    semantic_roles: [converts_numerals, parses_symbols]
+    example_operators: [roman_to_int]
+    domain_span: [number_systems, kaggle_transforms]
+    rust_module: operators/transforms/transform_roman_to_int.rs
+  - id: 0013
+    name: Op Remap Plus→Mult
+    tier: 0
+    generator_type: algebraic_reinterpretation
+    morphism_type: TRANSFORM
+    semantic_roles: [remaps_operations, changes_semiring]
+    example_operators: [plus_is_mult]
+    domain_span: [algebraic_transforms, kaggle_transforms]
+    rust_module: operators/transforms/transform_op_remap_plus_is_mult.rs
+  - id: 0014
+    name: Op Remap Mult→Pow
+    tier: 0
+    generator_type: algebraic_reinterpretation
+    morphism_type: TRANSFORM
+    semantic_roles: [remaps_operations, changes_semiring]
+    example_operators: [mult_is_pow]
+    domain_span: [algebraic_transforms, kaggle_transforms]
+    rust_module: operators/transforms/transform_op_remap_mult_is_pow.rs
+  - id: 0015
+    name: Affine Transform
+    tier: 0
+    generator_type: linear_map
+    morphism_type: TRANSFORM
+    semantic_roles: [scales_and_shifts, applies_affine]
+    example_operators: [affine_transform]
+    domain_span: [linear_algebra, kaggle_transforms]
+    rust_module: operators/transforms/transform_affine.rs
+  - id: 0016
+    name: Complex Number Transform
+    tier: 0
+    generator_type: field_extension
+    morphism_type: TRANSFORM
+    semantic_roles: [maps_complex, rotates_phase]
+    example_operators: [complex_transform]
+    domain_span: [complex_analysis, kaggle_transforms]
+    rust_module: operators/transforms/transform_complex_numbers.rs
+  - id: 0017
+    name: Series Shift
+    tier: 0
+    generator_type: index_translation
+    morphism_type: TRANSFORM
+    semantic_roles: [shifts_indices, translates_series]
+    example_operators: [series_shift]
+    domain_span: [series_analysis, kaggle_transforms]
+    rust_module: operators/transforms/transform_series_shift.rs
+
+  # --- Core Lambda Operators (Solvers & Calculus) ---
+  # File pattern: operators/lambdas/lambda_*.rs, engine/solver/core/*.rs
+  - id: 0018
+    name: Discrete Gradient (d₀)
+    tier: 0
+    generator_type: differential_operator
+    morphism_type: COMPUTE
+    semantic_roles: [computes_edge_differences, applies_coboundary]
+    example_operators: [discrete_gradient]
+    domain_span: [discrete_calculus, graph_theory, cohomology]
+    rust_module: operators/lambdas/lambda_discrete_gradient.rs
+  - id: 0019
+    name: Discrete Divergence (d₀*)
+    tier: 0
+    generator_type: differential_operator
+    morphism_type: COMPUTE
+    semantic_roles: [computes_node_flux, applies_boundary]
+    example_operators: [discrete_divergence]
+    domain_span: [discrete_calculus, graph_theory, homology]
+    rust_module: operators/lambdas/lambda_discrete_divergence.rs
+  - id: 0020
+    name: Compute Exact from Potential
+    tier: 0
+    generator_type: potential_evaluation
+    morphism_type: COMPUTE
+    semantic_roles: [evaluates_coboundary, computes_exact_form]
+    example_operators: [exact_from_potential]
+    domain_span: [discrete_calculus, hodge_theory]
+    rust_module: operators/lambdas/lambda_compute_exact_from_potential.rs
+  - id: 0021
+    name: Compute Residual
+    tier: 0
+    generator_type: subtraction_operator
+    morphism_type: COMPUTE
+    semantic_roles: [computes_difference, extracts_harmonic]
+    example_operators: [residual_computation]
+    domain_span: [discrete_calculus, hodge_theory]
+    rust_module: operators/lambdas/lambda_compute_residual.rs
+  - id: 0022
+    name: RatioGrowthEstimateOp
+    tier: 0
+    generator_type: growth_estimator
+    morphism_type: OBSERVABLE
+    semantic_roles: [estimates_growth_ratio, bounds_series_proposals]
+    example_operators: [ratio_estimate_op]
+    domain_span: [real_analysis, series_analysis]
+    rust_module: operators/lambdas/lambda_ratio_test.rs
+  - id: 0023
+    name: L2 Harmonic Projection
+    tier: 0
+    generator_type: orthogonal_projection
+    morphism_type: FUNCTIONAL
+    semantic_roles: [projects_to_cycle_space, enforces_divergence_free]
+    example_operators: [solve_l2_harmonic_projection]
+    domain_span: [hodge_theory, linear_algebra, functional_analysis]
+    rust_module: operators/lambdas/lambda_l2_projection.rs
+  - id: 0024
+    name: L1 Hodge Primal-Dual (Chambolle-Pock)
+    tier: 0
+    generator_type: proximal_splitting
+    morphism_type: FUNCTIONAL
+    semantic_roles: [minimizes_l1_norm, localizes_defects, decomposes_hodge]
+    example_operators: [solve_l1_hodge_primal_dual, chambolle_pock_l1_hodge]
+    domain_span: [hodge_theory, optimization, convex_analysis]
+    rust_module: engine/solver/core/solver_hodge_primal_dual_decomp.rs
+  - id: 0025
+    name: ObstructionStructureObserver
+    tier: 0
+    generator_type: structural_diagnostic
+    morphism_type: OBSERVABLE
+    semantic_roles: [reports_obstruction_structure]
+    example_operators: [irreducible_l1_obstruction, quotient_decomposition]
+    domain_span: [hodge_theory, optimization, graph_theory]
+    rust_module: engine/solver/core/solver_hodge_primal_dual_decomp.rs
+  # --- Core Transform Operators ---
+  # File pattern: operators/reducers/reducer_*.rs
+  - id: 0026
+    name: DualProjectionTransform
+    tier: 0
+    generator_type: dual_space_map
+    morphism_type: TRANSFORM
+    semantic_roles: [produces_projected_candidate]
+    example_operators: [clip_dual_transform]
+    domain_span: [convex_analysis, optimization, proximal_operators]
+    rust_module: operators/reducers/reducer_clip_dual.rs
+
+  # --- Tier 1: Series Analysis ---
+  - id: 1
+    name: Power Series
+    tier: 1
+    generator_type: convergence_test
+    semantic_roles: [tests_convergence, radius_computation]
+    example_operators: [ratio_test, root_test, cauchy_hadamard]
+    domain_span: [real_analysis, complex_analysis]
+  - id: 2
+    name: Integral Test
+    tier: 1
+    generator_type: convergence_test
+    semantic_roles: [tests_convergence, bounds_partial_sums]
+    example_operators: [integral_comparison, euler_maclaurin]
+    domain_span: [real_analysis, measure_theory]
+  - id: 3
+    name: Comparison
+    tier: 1
+    generator_type: convergence_test
+    semantic_roles: [tests_convergence, orders_growth]
+    example_operators: [direct_comparison, limit_comparison, big_o]
+    domain_span: [real_analysis, asymptotic_analysis]
+    rust_module: operators/lambdas/lambda_analysis_tier1.rs
+  - id: 4
+    name: Alternating Series
+    tier: 1
+    generator_type: convergence_test
+    semantic_roles: [tests_convergence, bounds_error]
+    example_operators: [leibniz_criterion, abel_summation]
+    domain_span: [real_analysis, number_theory]
+    rust_module: operators/lambdas/lambda_analysis_tier1.rs
+  - id: 5
+    name: Differentiation
+    tier: 1
+    generator_type: local_operator
+    semantic_roles: [computes_rates, linearizes_locally]
+    example_operators: [derivative, gradient, jacobian, hessian]
+    domain_span: [calculus, differential_geometry, optimization]
+    rust_module: operators/lambdas/lambda_analysis_tier1.rs
+  - id: 6
+    name: Asymptotic Extraction
+    tier: 1
+    generator_type: analytic_continuation
+    semantic_roles: [extracts_growth, classifies_singularities]
+    example_operators: [saddle_point, steepest_descent, watson_lemma]
+    domain_span: [asymptotic_analysis, complex_analysis, combinatorics]
+  - id: 7
+    name: Closed-Form Recognition
+    tier: 1
+    generator_type: pattern_recognizer
+    semantic_roles: [identifies_structure, simplifies_expression]
+    example_operators: [hypergeometric_id, gosper_algorithm, zeilberger]
+    domain_span: [combinatorics, computer_algebra, special_functions]
+
+  # --- Tier 2: Calculus & Advanced ---
+  - id: 8
+    name: Fourier Analysis
+    tier: 2
+    generator_type: spectral_decomposition
+    semantic_roles: [decomposes_signals, identifies_frequencies]
+    example_operators: [fourier_transform, dft, wavelet_transform]
+    domain_span: [harmonic_analysis, signal_processing, pde]
+  - id: 9
+    name: Complex Analysis
+    tier: 2
+    generator_type: analytic_continuation
+    semantic_roles: [continues_analytically, computes_residues]
+    example_operators: [cauchy_integral, residue_theorem, conformal_map]
+    domain_span: [complex_analysis, algebraic_geometry, number_theory]
+  - id: 10
+    name: Summability & Transforms
+    tier: 2
+    generator_type: dynamical_translation
+    semantic_roles: [integrates_systems, dynamical_operator]
+    example_operators: [linear_impulse, force_time_integration]
+    domain_span: [calculus, dynamical_systems, control_theory, physics]
+
+  # --- Tier 3: Calculus continued ---
+  - id: 11
+    name: Multivariable Calculus
+    tier: 3
+    generator_type: local_operator
+    semantic_roles: [computes_fields, integrates_volumes]
+    example_operators: [divergence, curl, stokes_theorem, green_theorem]
+    domain_span: [vector_calculus, differential_geometry, physics]
+  - id: 12
+    name: Partial Differential Equations
+    tier: 3
+    generator_type: evolution_operator
+    semantic_roles: [propagates_fields, classifies_equations]
+    example_operators: [heat_kernel, wave_operator, laplacian, green_function]
+    domain_span: [pde, mathematical_physics, functional_analysis]
+  - id: 13
+    name: Linear Algebra
+    tier: 3
+    composable_with: [14, 27]
+    adjoint: 27
+    cost: 1.2
+    generator_type: spectral_decomposition
+    semantic_roles: [decomposes_operators, solves_systems]
+    example_operators: [eigendecomposition, svd, lu_factorization, jordan_form]
+    domain_span: [linear_algebra, numerical_analysis, quantum_mechanics]
+  - id: 14
+    name: Optimization
+    tier: 3
+    composable_with: [13, 27]
+    adjoint: 5
+    cost: 1.5
+    generator_type: variational_principle
+    semantic_roles: [minimizes_functionals, finds_extrema]
+    example_operators: [gradient_descent, newton_method, lagrange_multiplier, kkt]
+    domain_span: [optimization, calculus_of_variations, control_theory]
+  - id: 15
+    name: Measure-Theoretic Probability
+    tier: 3
+    generator_type: measure_construction
+    semantic_roles: [constructs_measures, computes_expectations]
+    example_operators: [lebesgue_integral, radon_nikodym, conditional_expectation]
+    domain_span: [measure_theory, probability, stochastic_processes]
+
+  # --- Tier 4: Special Functions & Numerical ---
+  - id: 16
+    name: Special Functions
+    tier: 4
+    generator_type: analytic_continuation
+    semantic_roles: [evaluates_transcendentals, connects_domains]
+    example_operators: [gamma_function, bessel_function, hypergeometric, elliptic_integral]
+    domain_span: [special_functions, mathematical_physics, number_theory]
+  - id: 17
+    name: Numerical Methods
+    tier: 4
+    generator_type: discretization_scheme
+    semantic_roles: [approximates_solutions, controls_error]
+    example_operators: [runge_kutta, finite_element, spectral_method, quadrature]
+    domain_span: [numerical_analysis, scientific_computing, pde]
+  - {id: 18, name: Stochastic Processes, tier: 4, generator_type: stochastic_kernel, semantic_roles: [models_random_evolution, computes_transition_laws, propagates_distributions], example_operators: [markov_kernel, martingale_check, ito_step, fokker_planck_operator], domain_span: [probability, stochastic_processes, dynamical_systems], composable_with: [15, 45, 49]}
+  - {id: 19, name: Numerical Error Analysis, tier: 4, generator_type: error_control_scheme, semantic_roles: [bounds_roundoff, estimates_truncation, stabilizes_discretization], example_operators: [condition_number, local_truncation_error, adaptive_step_control, stability_region], domain_span: [numerical_analysis, scientific_computing, approximation_theory], composable_with: [13, 17, 47]}
+  - {id: 20, name: Category Basics, tier: 4, generator_type: finite_category_construction, semantic_roles: [models_objects_morphisms, verifies_identity_law, verifies_associativity], example_operators: [finite_category, functor_law_check, naturality_square, product_coproduct_probe], domain_span: [category_theory, algebra, formal_methods], composable_with: [52, 60, 161]}
+
+  # --- Tier 3: Topology & Geometry ---
+  - id: 21
+    name: Point-Set Topology
+    tier: 3
+    generator_type: topological_construction
+    semantic_roles: [classifies_spaces, verifies_continuity]
+    example_operators: [open_set_axioms, compactness_test, connectedness]
+    domain_span: [topology, real_analysis, functional_analysis]
+  - id: 22
+    name: Smooth Manifolds
+    tier: 3
+    generator_type: chart_construction
+    semantic_roles: [builds_atlases, computes_tangent_spaces]
+    example_operators: [coordinate_chart, transition_map, tangent_bundle]
+    domain_span: [differential_geometry, topology, physics]
+  - id: 23
+    name: Differential Geometry
+    tier: 3
+    generator_type: connection_operator
+    semantic_roles: [computes_curvature, parallel_transports]
+    example_operators: [levi_civita, riemann_tensor, geodesic_equation]
+    domain_span: [differential_geometry, general_relativity, gauge_theory]
+  - id: 24
+    name: Riemannian Geometry
+    tier: 3
+    generator_type: metric_construction
+    semantic_roles: [measures_distances, computes_curvature]
+    example_operators: [metric_tensor, ricci_flow, sectional_curvature, geodesic]
+    domain_span: [riemannian_geometry, general_relativity, geometric_analysis]
+  - id: 25
+    name: Symplectic Geometry
+    tier: 3
+    generator_type: hamiltonian_flow
+    semantic_roles: [preserves_phase_volume, generates_dynamics]
+    example_operators: [symplectic_form, hamiltonian_vector_field, poisson_bracket, moment_map]
+    domain_span: [symplectic_geometry, classical_mechanics, geometric_quantization]
+  - id: 26
+    name: General Relativity
+    tier: 5
+    generator_type: field_equation
+    semantic_roles: [couples_geometry_matter, propagates_spacetime]
+    example_operators: [einstein_equation, schwarzschild, kerr_metric, penrose_diagram]
+    domain_span: [general_relativity, differential_geometry, cosmology]
+  - id: 27
+    name: Algebraic Topology
+    tier: 3
+    generator_type: homotopy_invariant
+    semantic_roles: [classifies_spaces, computes_invariants]
+    example_operators: [fundamental_group, homology, cohomology, euler_characteristic]
+    domain_span: [algebraic_topology, homological_algebra, geometry]
+  - id: 28
+    name: Fiber Bundles
+    tier: 3
+    generator_type: bundle_construction
+    semantic_roles: [classifies_bundles, computes_connections]
+    example_operators: [principal_bundle, associated_bundle, chern_class, characteristic_class]
+    domain_span: [differential_geometry, algebraic_topology, gauge_theory]
+  - id: 29
+    name: Differential Topology
+    tier: 5
+    generator_type: cobordism_invariant
+    semantic_roles: [classifies_manifolds, detects_obstructions]
+    example_operators: [morse_function, intersection_form, surgery, h_cobordism]
+    domain_span: [differential_topology, algebraic_topology, geometric_topology]
+  - id: 30
+    name: Functional Analysis
+    tier: 3
+    generator_type: operator_theory
+    semantic_roles: [analyzes_operators, constructs_spaces]
+    example_operators: [spectral_theorem, hahn_banach, banach_fixed_point, compact_operator]
+    domain_span: [functional_analysis, pde, quantum_mechanics]
+
+  # --- Tier 3: Algebra & Discrete ---
+  - id: 31
+    name: Abstract Algebra
+    tier: 3
+    generator_type: group_action
+    semantic_roles: [classifies_structures, decomposes_symmetry]
+    example_operators: [group_homomorphism, quotient_group, sylow_theorem, orbit_stabilizer]
+    domain_span: [group_theory, ring_theory, field_theory]
+  - id: 32
+    name: Ring Theory
+    tier: 3
+    generator_type: ideal_construction
+    semantic_roles: [factors_elements, classifies_ideals]
+    example_operators: [prime_ideal, maximal_ideal, localization, completion]
+    domain_span: [commutative_algebra, algebraic_geometry, number_theory]
+  - id: 33
+    name: Module Theory
+    tier: 3
+    generator_type: resolution_construction
+    semantic_roles: [resolves_modules, computes_ext_tor]
+    example_operators: [free_resolution, projective_cover, tensor_product, hom_functor]
+    domain_span: [homological_algebra, commutative_algebra, representation_theory]
+  - id: 34
+    name: Galois Theory
+    tier: 3
+    generator_type: field_extension
+    semantic_roles: [classifies_extensions, determines_solvability]
+    example_operators: [galois_group, splitting_field, frobenius_endomorphism]
+    domain_span: [galois_theory, number_theory, algebraic_geometry]
+  - id: 35
+    name: Commutative Algebra
+    tier: 3
+    generator_type: scheme_construction
+    semantic_roles: [analyzes_rings, builds_schemes]
+    example_operators: [spec_functor, noetherian_test, hilbert_basis, primary_decomposition]
+    domain_span: [commutative_algebra, algebraic_geometry, homological_algebra]
+  - id: 36
+    name: Combinatorics
+    tier: 3
+    generator_type: counting_principle
+    semantic_roles: [counts_structures, generates_identities]
+    example_operators: [generating_function, inclusion_exclusion, burnside_lemma, polya_enumeration]
+    domain_span: [combinatorics, graph_theory, probability]
+  - id: 37
+    name: Graph Theory
+    tier: 3
+    generator_type: graph_algorithm
+    semantic_roles: [traverses_graphs, optimizes_networks]
+    example_operators: [dijkstra, max_flow, chromatic_polynomial, spectral_graph]
+    domain_span: [graph_theory, combinatorics, network_science]
+  - id: 38
+    name: Number Theory
+    tier: 3
+    generator_type: arithmetic_function
+    semantic_roles: [factorizes_integers, detects_primes]
+    example_operators: [euler_totient, mobius_function, dirichlet_series, quadratic_reciprocity]
+    domain_span: [number_theory, algebraic_number_theory, analytic_number_theory]
+  - id: 39
+    name: Representation Theory
+    tier: 3
+    generator_type: representation_construction
+    semantic_roles: [decomposes_representations, computes_characters]
+    example_operators: [character_table, schur_lemma, induced_representation, young_tableau]
+    domain_span: [representation_theory, group_theory, physics]
+  - id: 40
+    name: Homological Algebra
+    tier: 3
+    generator_type: derived_functor
+    semantic_roles: [computes_cohomology, resolves_obstructions]
+    example_operators: [ext_functor, tor_functor, spectral_sequence, derived_category]
+    domain_span: [homological_algebra, algebraic_geometry, algebraic_topology]
+
+  # --- Tier 4/6: ML + Control ---
+  - id: 41
+    name: Neural Networks
+    tier: 4
+    generator_type: parametric_model
+    semantic_roles: [approximates_functions, learns_representations]
+    example_operators: [backpropagation, universal_approximation, batch_normalization]
+    domain_span: [deep_learning, function_approximation, pattern_recognition]
+  - id: 42
+    name: Attention Mechanisms
+    tier: 4
+    generator_type: attention_operator
+    semantic_roles: [selects_context, aligns_sequences]
+    example_operators: [self_attention, cross_attention, multi_head, flash_attention]
+    domain_span: [deep_learning, nlp, computer_vision]
+  - id: 43
+    name: ML Optimization (SGD/Adam)
+    tier: 4
+    generator_type: stochastic_optimizer
+    semantic_roles: [minimizes_loss, adapts_learning_rate]
+    example_operators: [sgd, adam, rmsprop, learning_rate_schedule]
+    domain_span: [optimization, deep_learning, stochastic_processes]
+  - id: 44
+    name: Reinforcement Learning
+    tier: 4
+    generator_type: policy_operator
+    semantic_roles: [learns_policies, estimates_value]
+    example_operators: [q_learning, policy_gradient, actor_critic, mcts]
+    domain_span: [reinforcement_learning, control_theory, game_theory]
+  - id: 45
+    name: Bayesian Inference
+    tier: 4
+    generator_type: posterior_computation
+    semantic_roles: [updates_beliefs, quantifies_uncertainty]
+    example_operators: [bayes_rule, mcmc, variational_inference, conjugate_prior]
+    domain_span: [bayesian_statistics, machine_learning, decision_theory]
+  - id: 46
+    name: Statistical Learning Theory
+    tier: 6
+    generator_type: complexity_bound
+    semantic_roles: [bounds_generalization, characterizes_learnability]
+    example_operators: [vc_dimension, rademacher_complexity, pac_learning, covering_number]
+    domain_span: [learning_theory, statistics, information_theory]
+  - id: 47
+    name: Optimization for ML
+    tier: 6
+    generator_type: convergence_analysis
+    semantic_roles: [proves_convergence, analyzes_landscape]
+    example_operators: [convexity_test, saddle_point_escape, implicit_regularization]
+    domain_span: [optimization, deep_learning_theory, convex_analysis]
+  - id: 48
+    name: Neural Network Theory
+    tier: 6
+    generator_type: expressivity_analysis
+    semantic_roles: [characterizes_capacity, analyzes_depth]
+    example_operators: [ntk_analysis, mean_field_theory, information_bottleneck]
+    domain_span: [deep_learning_theory, statistical_physics, information_theory]
+  - id: 49
+    name: Dynamical Systems
+    tier: 6
+    generator_type: flow_operator
+    semantic_roles: [classifies_orbits, detects_bifurcations]
+    example_operators: [lyapunov_exponent, poincare_map, bifurcation_diagram, strange_attractor]
+    domain_span: [dynamical_systems, chaos_theory, physics]
+  - id: 50
+    name: Control Theory
+    tier: 6
+    generator_type: feedback_operator
+    semantic_roles: [stabilizes_systems, designs_controllers]
+    example_operators: [pid_controller, lqr, kalman_filter, robust_control]
+    domain_span: [control_theory, dynamical_systems, robotics]
+
+  # --- Tier 7: Pedagogy ---
+  - id: 51
+    name: Pedagogy / Scaffolding
+    tier: 7
+    generator_type: scaffolding_strategy
+    semantic_roles: [sequences_learning, adjusts_difficulty]
+    example_operators: [zpd_assessment, fading_scaffold, worked_example]
+    domain_span: [pedagogy, cognitive_science, curriculum_design]
+  - id: 52
+    name: Cognitive Load
+    tier: 7
+    generator_type: load_management
+    semantic_roles: [manages_complexity, optimizes_chunking]
+    example_operators: [intrinsic_load, extraneous_load, germane_load, split_attention]
+    domain_span: [cognitive_science, pedagogy, instructional_design]
+  - id: 53
+    name: Conceptual Metaphor
+    tier: 7
+    generator_type: metaphor_mapping
+    semantic_roles: [maps_abstractions, grounds_concepts]
+    example_operators: [source_target_mapping, image_schema, conceptual_blend]
+    domain_span: [cognitive_linguistics, pedagogy, philosophy_of_mind]
+  - id: 54
+    name: Curriculum Design
+    tier: 7
+    generator_type: sequence_optimizer
+    semantic_roles: [orders_prerequisites, validates_coverage]
+    example_operators: [prerequisite_graph, bloom_taxonomy, learning_objective]
+    domain_span: [curriculum_design, pedagogy, assessment]
+  - id: 55
+    name: Assessment
+    tier: 7
+    generator_type: measurement_model
+    semantic_roles: [measures_understanding, provides_feedback]
+    example_operators: [formative_assessment, summative_assessment, rubric, irt_model]
+    domain_span: [educational_measurement, pedagogy, psychometrics]
+
+  # --- Tier 7: PLT / Linguistics ---
+  - id: 56
+    name: Programming Language Theory
+    tier: 7
+    generator_type: type_system
+    semantic_roles: [classifies_programs, ensures_safety]
+    example_operators: [lambda_calculus, type_inference, parametric_polymorphism]
+    domain_span: [plt, type_theory, logic]
+  - id: 57
+    name: Compilers
+    tier: 7
+    generator_type: translation_pipeline
+    semantic_roles: [transforms_representations, optimizes_code]
+    example_operators: [lexer, parser, ir_optimization, code_generation]
+    domain_span: [compiler_design, plt, optimization]
+  - id: 58
+    name: Automata & Formal Languages
+    tier: 7
+    generator_type: language_recognizer
+    semantic_roles: [classifies_languages, constructs_automata]
+    example_operators: [dfa, pda, turing_machine, chomsky_hierarchy]
+    domain_span: [formal_languages, computability, complexity_theory]
+  - id: 59
+    name: Linguistics
+    tier: 7
+    generator_type: grammar_construction
+    semantic_roles: [parses_structure, classifies_morphology]
+    example_operators: [constituency_parse, dependency_parse, morphological_analysis]
+    domain_span: [linguistics, nlp, cognitive_science]
+  - id: 60
+    name: Russian Language Abstraction
+    tier: 7
+    generator_type: morphological_analyzer
+    semantic_roles: [analyzes_case_system, processes_aspect]
+    example_operators: [case_declension, verbal_aspect, prefix_semantics]
+    domain_span: [russian_linguistics, morphology, slavic_studies]
+
+  # --- Tier 8a: Meta-7 Pedagogy-Linguistics ---
+  - id: 61
+    name: Concept Formation
+    tier: 8
+    generator_type: abstraction_process
+    semantic_roles: [forms_concepts, generalizes_instances]
+    example_operators: [prototype_extraction, exemplar_model, concept_lattice]
+    domain_span: [cognitive_science, pedagogy, category_theory]
+  - id: 62
+    name: Cognitive Scaffolding
+    tier: 8
+    generator_type: meta_scaffolding
+    semantic_roles: [scaffolds_scaffolding, meta_cognitive]
+    example_operators: [self_regulated_learning, metacognitive_monitoring, transfer_scaffold]
+    domain_span: [cognitive_science, meta_cognition, pedagogy]
+  - id: 63
+    name: Multilingual Pedagogy
+    tier: 8
+    generator_type: cross_linguistic_transfer
+    semantic_roles: [transfers_across_languages, compares_structures]
+    example_operators: [contrastive_analysis, interlanguage, code_switching]
+    domain_span: [applied_linguistics, pedagogy, bilingual_education]
+  - id: 64
+    name: Russian Pedagogy
+    tier: 8
+    generator_type: l2_acquisition_model
+    semantic_roles: [teaches_russian, sequences_grammar]
+    example_operators: [case_introduction_order, aspect_teaching_sequence]
+    domain_span: [russian_pedagogy, sla, slavic_linguistics]
+  - id: 65
+    name: Linguistic Abstraction
+    tier: 8
+    generator_type: abstraction_hierarchy
+    semantic_roles: [builds_linguistic_abstractions, formalizes_grammar]
+    example_operators: [categorial_grammar, montague_semantics, type_logical_grammar]
+    domain_span: [formal_semantics, mathematical_linguistics, logic]
+  - id: 66
+    name: Programming Abstraction
+    tier: 8
+    generator_type: abstraction_mechanism
+    semantic_roles: [encapsulates_complexity, designs_interfaces]
+    example_operators: [module_system, type_class, trait_system, effect_handler]
+    domain_span: [software_engineering, plt, type_theory]
+  - id: 67
+    name: Software Architecture
+    tier: 8
+    generator_type: architectural_pattern
+    semantic_roles: [structures_systems, manages_complexity]
+    example_operators: [clean_architecture, event_sourcing, hexagonal, microservice]
+    domain_span: [software_architecture, distributed_systems, design_patterns]
+  - id: 68
+    name: Algorithmic Thinking
+    tier: 8
+    generator_type: problem_decomposition
+    semantic_roles: [decomposes_problems, designs_algorithms]
+    example_operators: [divide_conquer, dynamic_programming, greedy, reduction]
+    domain_span: [algorithms, complexity_theory, computational_thinking]
+  - id: 69
+    name: Data Representation
+    tier: 8
+    generator_type: encoding_scheme
+    semantic_roles: [encodes_information, optimizes_access]
+    example_operators: [btree, hash_map, trie, bloom_filter]
+    domain_span: [data_structures, information_theory, database_design]
+  - id: 70
+    name: Dynamical Abstraction
+    tier: 8
+    generator_type: phase_space_analysis
+    semantic_roles: [abstracts_dynamics, classifies_regimes]
+    example_operators: [phase_portrait, bifurcation_analysis, normal_form, center_manifold]
+    domain_span: [dynamical_systems, control_theory, mathematical_biology]
+
+  # --- Tier 8a: Meta-8 Architecture ---
+  - id: 71
+    name: Meta-Pedagogy
+    tier: 8
+    generator_type: pedagogical_meta_theory
+    semantic_roles: [designs_curricula, evaluates_methods]
+    example_operators: [learning_trajectory, didactic_transposition, pedagogical_content_knowledge]
+    domain_span: [meta_pedagogy, educational_research, curriculum_theory]
+  - id: 72
+    name: Abstraction Design
+    tier: 8
+    generator_type: abstraction_engineering
+    semantic_roles: [designs_abstractions, validates_composability]
+    example_operators: [interface_design, algebra_of_programs, denotational_semantics]
+    domain_span: [software_design, plt, category_theory]
+  - id: 73
+    name: Representation Learning
+    tier: 8
+    generator_type: embedding_construction
+    semantic_roles: [learns_representations, discovers_structure]
+    example_operators: [autoencoder, contrastive_learning, disentanglement, manifold_learning]
+    domain_span: [deep_learning, information_geometry, statistics]
+  - id: 74
+    name: Cognitive Architecture
+    tier: 8
+    generator_type: cognitive_model
+    semantic_roles: [models_cognition, predicts_behavior]
+    example_operators: [working_memory, attention_model, dual_process, predictive_coding]
+    domain_span: [cognitive_science, neuroscience, ai]
+  - id: 75
+    name: Cross-Domain Transfer
+    tier: 8
+    generator_type: transfer_operator
+    semantic_roles: [transfers_knowledge, bridges_domains]
+    example_operators: [domain_adaptation, analogy_mapping, structural_alignment]
+    domain_span: [transfer_learning, cognitive_science, category_theory]
+
+  # --- Tier 8b: Category-Theoretic Computation ---
+  - id: 76
+    name: Monads & Effects
+    tier: 8
+    generator_type: monad_transformer
+    semantic_roles: [sequences_effects, encapsulates_state]
+    example_operators: [bind_operator, return, monad_transformer, free_monad]
+    domain_span: [category_theory, plt, functional_programming]
+  - id: 77
+    name: Comonads & Context
+    tier: 8
+    generator_type: comonad_extraction
+    semantic_roles: [extracts_context, propagates_environment]
+    example_operators: [extract, extend, cofree_comonad, store_comonad]
+    domain_span: [category_theory, plt, dataflow]
+  - id: 78
+    name: Cartesian Closed Categories
+    tier: 8
+    generator_type: exponential_object
+    semantic_roles: [internalizes_hom, models_computation]
+    example_operators: [curry, eval, exponential, internal_hom]
+    domain_span: [category_theory, lambda_calculus, topos_theory]
+  - id: 79
+    name: Functorial Semantics
+    tier: 8
+    generator_type: functor_construction
+    semantic_roles: [maps_structure, preserves_composition]
+    example_operators: [forgetful_functor, free_functor, representable_functor, kan_extension]
+    domain_span: [category_theory, universal_algebra, topos_theory]
+  - id: 80
+    name: Coalgebraic Dynamics
+    tier: 8
+    generator_type: coalgebra_construction
+    semantic_roles: [models_transitions, observes_behavior]
+    example_operators: [final_coalgebra, bisimulation, coalgebraic_modal_logic]
+    domain_span: [coalgebra, automata_theory, modal_logic]
+  - id: 81
+    name: Hoare Logic
+    tier: 8
+    generator_type: verification_calculus
+    semantic_roles: [verifies_programs, constructs_proofs]
+    example_operators: [hoare_triple, weakest_precondition, loop_invariant]
+    domain_span: [program_verification, logic, formal_methods]
+  - id: 82
+    name: Temporal Logic
+    tier: 8
+    generator_type: temporal_operator
+    semantic_roles: [specifies_liveness, specifies_safety]
+    example_operators: [ltl_until, ctl_exists, fairness_constraint]
+    domain_span: [temporal_logic, model_checking, reactive_systems]
+  - id: 83
+    name: Model Checking
+    tier: 8
+    generator_type: state_space_explorer
+    semantic_roles: [exhausts_states, finds_counterexamples]
+    example_operators: [bdd_exploration, bounded_model_check, cegar, abstraction_refinement]
+    domain_span: [model_checking, formal_verification, automata_theory]
+  - id: 84
+    name: Type-Based Verification
+    tier: 8
+    generator_type: refinement_type
+    semantic_roles: [refines_types, proves_properties]
+    example_operators: [liquid_type, indexed_type, session_type, linear_type]
+    domain_span: [type_theory, formal_verification, plt]
+  - id: 85
+    name: Abstract Interpretation
+    tier: 8
+    generator_type: galois_connection
+    semantic_roles: [over_approximates, computes_fixpoints]
+    example_operators: [interval_domain, polyhedra_domain, widening, narrowing]
+    domain_span: [abstract_interpretation, program_analysis, lattice_theory]
+
+  # --- Tier 8b: Distributed / Crypto ---
+  - id: 86
+    name: Distributed Systems
+    tier: 8
+    generator_type: distributed_protocol
+    semantic_roles: [coordinates_nodes, handles_failures]
+    example_operators: [two_phase_commit, gossip_protocol, cap_theorem]
+    domain_span: [distributed_systems, networking, fault_tolerance]
+  - id: 87
+    name: Consensus (Paxos/Raft)
+    tier: 8
+    generator_type: consensus_protocol
+    semantic_roles: [achieves_agreement, tolerates_faults]
+    example_operators: [paxos, raft, pbft, tendermint]
+    domain_span: [distributed_systems, fault_tolerance, blockchain]
+  - id: 88
+    name: Distributed Complexity
+    tier: 8
+    generator_type: communication_complexity
+    semantic_roles: [bounds_messages, characterizes_rounds]
+    example_operators: [message_complexity, round_complexity, impossibility_result]
+    domain_span: [distributed_computing_theory, complexity_theory, lower_bounds]
+  - id: 89
+    name: Event Ordering & Clocks
+    tier: 8
+    generator_type: logical_clock
+    semantic_roles: [orders_events, detects_causality]
+    example_operators: [lamport_clock, vector_clock, hybrid_logical_clock]
+    domain_span: [distributed_systems, causality, time_synchronization]
+  - id: 90
+    name: Replication & Consistency
+    tier: 8
+    generator_type: consistency_model
+    semantic_roles: [replicates_state, guarantees_consistency]
+    example_operators: [linearizability, eventual_consistency, crdt, chain_replication]
+    domain_span: [distributed_systems, databases, consistency_theory]
+  - id: 91
+    name: Classical Cryptography
+    tier: 8
+    generator_type: cipher_construction
+    semantic_roles: [encrypts_data, authenticates_messages]
+    example_operators: [aes, rsa, diffie_hellman, hmac]
+    domain_span: [cryptography, number_theory, information_security]
+  - id: 92
+    name: Modern Cryptography
+    tier: 8
+    generator_type: provable_security
+    semantic_roles: [proves_security, constructs_protocols]
+    example_operators: [security_reduction, random_oracle, simulation_proof]
+    domain_span: [cryptography, complexity_theory, formal_verification]
+  - id: 93
+    name: Lattice Cryptography
+    tier: 8
+    generator_type: lattice_problem
+    semantic_roles: [constructs_post_quantum, hardness_assumption]
+    example_operators: [lwe, sis, ring_lwe, ntru]
+    domain_span: [lattice_cryptography, post_quantum, computational_algebra]
+  - id: 94
+    name: Zero-Knowledge Proofs
+    tier: 8
+    generator_type: interactive_proof
+    semantic_roles: [proves_without_revealing, verifies_efficiently]
+    example_operators: [sigma_protocol, snark, stark, bulletproof]
+    domain_span: [zero_knowledge, cryptography, complexity_theory]
+  - id: 95
+    name: Multiparty Computation
+    tier: 8
+    generator_type: secure_protocol
+    semantic_roles: [computes_jointly, preserves_privacy]
+    example_operators: [garbled_circuit, secret_sharing, oblivious_transfer]
+    domain_span: [mpc, cryptography, distributed_computing]
+
+  # --- Tier 8b: Advanced PL ---
+  - id: 96
+    name: Dependent Type Theory
+    tier: 8
+    generator_type: dependent_type
+    semantic_roles: [encodes_proofs, specifies_precisely]
+    example_operators: [pi_type, sigma_type, universe_polymorphism, inductive_family]
+    domain_span: [type_theory, proof_assistants, homotopy_type_theory]
+  - id: 97
+    name: Linear Types & Quantum PL
+    tier: 8
+    generator_type: linear_type
+    semantic_roles: [tracks_resources, models_quantum]
+    example_operators: [linear_lambda, quantum_gate, no_cloning, affine_type]
+    domain_span: [linear_logic, quantum_computing, resource_theory]
+  - id: 98
+    name: Effect Systems
+    tier: 8
+    generator_type: effect_annotation
+    semantic_roles: [tracks_effects, enables_reasoning]
+    example_operators: [algebraic_effect, effect_handler, row_polymorphism]
+    domain_span: [plt, type_theory, functional_programming]
+  - id: 99
+    name: Compiler Correctness
+    tier: 8
+    generator_type: simulation_relation
+    semantic_roles: [proves_compilation_correct, preserves_semantics]
+    example_operators: [forward_simulation, backward_simulation, compcert_proof]
+    domain_span: [compiler_verification, formal_methods, denotational_semantics]
+  - id: 100
+    name: PL Meta-Theory
+    tier: 8
+    generator_type: logical_framework
+    semantic_roles: [metatheorizes_languages, proves_properties]
+    example_operators: [progress_preservation, normalization, logical_relation, adequacy]
+    domain_span: [plt, proof_theory, logic]
+
+  # --- Tier 9: MMO (Meta-Meta-Orchestrator) ---
+  - {id: 101, name: Global Problem Decomposition, tier: 9, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: problem_factorization, semantic_roles: [decomposes_goals, separates_constraints, emits_subproblems], example_operators: [goal_tree_factor, constraint_partition, dependency_cut], domain_span: [meta_reasoning, planning, systems_engineering], composable_with: [102, 103, 105], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 102, name: Lambda Selection, tier: 9, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: operator_projection, semantic_roles: [selects_primitives, matches_domain_signature, ranks_candidate_lambdas], example_operators: [domain_signature_match, operator_overlap_projection, primitive_cover], domain_span: [operator_selection, registry_navigation], composable_with: [101, 103, 121], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 103, name: Lambda Ordering, tier: 9, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: dependency_ordering, semantic_roles: [orders_composition, respects_prerequisites, minimizes_lift_pressure], example_operators: [topological_operator_sort, obstruction_first_order, dependency_linearization], domain_span: [planning, category_theory, dependency_analysis], composable_with: [101, 102, 123], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 104, name: Abstraction Level Control, tier: 9, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: abstraction_normalization, semantic_roles: [normalizes_representation_level, reduces_detail_noise, preserves_invariants], example_operators: [abstraction_lift_downshift, invariant_preserving_summary, granularity_clamp], domain_span: [abstraction_management, representation_theory], composable_with: [153, 154, 167], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 105, name: Cross-Domain Fusion, tier: 9, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: pushout_fusion, semantic_roles: [fuses_domains, constructs_shared_interface, preserves_pullback_constraints], example_operators: [domain_pushout, analogy_pullback, bridge_fusion], domain_span: [category_theory, analogy, interdisciplinary_reasoning], composable_with: [60, 79, 165], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 106, name: Explanation Strategy, tier: 9, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: explanatory_plan, semantic_roles: [chooses_exposition_order, exposes_invariants, tracks_user_model], example_operators: [proof_sketch_plan, invariant_first_explanation, counterexample_then_rule], domain_span: [pedagogy, communication, proof_planning], composable_with: [111, 131, 158]}
+  - {id: 107, name: Output Synthesis, tier: 9, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: answer_synthesis, semantic_roles: [assembles_result, reconciles_subproofs, emits_final_artifact], example_operators: [section_synthesis, proof_object_render, result_contract_emit], domain_span: [synthesis, documentation, reasoning_trace], composable_with: [106, 159, 160]}
+  - {id: 108, name: Self-Consistency Check, tier: 9, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: consistency_normalizer, semantic_roles: [detects_contradictions, reduces_trace_defects, emits_obstruction_witness], example_operators: [trace_l1_residual, contradiction_localizer, invariant_audit], domain_span: [verification, autopoiesis, obstruction_theory], composable_with: [159, 168, 302]}
+  - {id: 109, name: Error Recovery, tier: 9, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: repair_strategy, semantic_roles: [routes_failures, backtracks_invalid_steps, proposes_local_repairs], example_operators: [failure_mode_route, minimal_repair_patch, fallback_operator_swap], domain_span: [fault_recovery, planning, verification], composable_with: [108, 126, 168]}
+  - {id: 110, name: Finalization, tier: 9, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: output_normalization, semantic_roles: [checks_completion, removes_unresolved_placeholders, seals_contract], example_operators: [completion_gate, unresolved_hole_scan, final_contract_check], domain_span: [verification, synthesis, delivery], composable_with: [107, 159, 160]}
+
+  # --- Tier 10: Russian Science Reasoning ---
+  - {id: 111, name: Formal Proof Skeleton, tier: 10, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: proof_skeleton, semantic_roles: [constructs_argument_spine, opens_proof_holes, maps_given_to_goal], example_operators: [backward_chaining_skeleton, lemma_slot_graph, natural_deduction_frame], domain_span: [proof_theory, education, mathematical_reasoning], composable_with: [63, 106, 115]}
+  - {id: 112, name: Counterexample Generator, tier: 10, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: boundary_sampling, semantic_roles: [finds_refutations, probes_edge_cases, emits_witnesses], example_operators: [boundary_counterexample, finite_model_probe, adversarial_instance], domain_span: [model_theory, testing, proof_repair], composable_with: [62, 118, 159]}
+  - {id: 113, name: Argument Template, tier: 10, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: argument_schema, semantic_roles: [selects_proof_pattern, instantiates_template, exposes_assumptions], example_operators: [direct_proof_template, contradiction_template, extremal_argument_template], domain_span: [proof_strategy, pedagogy], composable_with: [111, 114, 117]}
+  - {id: 114, name: Proof Strategy, tier: 10, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: strategy_transform, semantic_roles: [reframes_goal, chooses_attack_route, schedules_lemmas], example_operators: [forward_backward_switch, invariant_strategy, induction_strategy_select], domain_span: [proof_search, planning], composable_with: [113, 115, 116]}
+  - {id: 115, name: Lemma Extractor, tier: 10, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: lemma_compression, semantic_roles: [extracts_reusable_claims, compresses_subproofs, reduces_goal_complexity], example_operators: [subgoal_to_lemma, invariant_lemma_extract, bridge_lemma], domain_span: [proof_compression, theorem_proving], composable_with: [111, 113, 127], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 116, name: Induction Scheme, tier: 10, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: induction_schema, semantic_roles: [chooses_base_cases, defines_step_relation, emits_induction_measure], example_operators: [structural_induction, well_founded_induction, mutual_induction], domain_span: [proof_theory, recursion, discrete_math], composable_with: [36, 113, 115]}
+  - {id: 117, name: Case Analysis, tier: 10, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: partition_refinement, semantic_roles: [splits_cases, ensures_exhaustiveness, avoids_overlap], example_operators: [case_partition, symmetry_case_reduce, exhaustive_branch_table], domain_span: [logic, combinatorics, proof_planning], composable_with: [31, 112, 118], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 118, name: Contradiction Finder, tier: 10, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: inconsistency_reduction, semantic_roles: [derives_conflict, localizes_bad_assumption, closes_branch], example_operators: [minimal_unsat_core, contradiction_trace, assumption_negation_probe], domain_span: [logic, verification, theorem_proving], composable_with: [62, 108, 112], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 119, name: Analogy Generator, tier: 10, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: analogy_mapping, semantic_roles: [maps_source_to_target, preserves_relations, proposes_transfer], example_operators: [structure_preserving_analogy, functorial_metaphor, invariant_transfer], domain_span: [analogy, category_theory, pedagogy], composable_with: [52, 105, 165], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 120, name: Conjecture Refiner, tier: 10, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: conjecture_refinement, semantic_roles: [tightens_claims, adds_hypotheses, removes_false_generalization], example_operators: [counterexample_guided_refine, hypothesis_minimizer, statement_strengthen_weaken], domain_span: [mathematical_discovery, proof_repair], composable_with: [112, 115, 159], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+
+  # --- Tier 11: UMI (Universal Meta-Architecture Index) ---
+  - {id: 121, name: Base Lambda Index, tier: 11, tower_kind: LAMBDA, morphism_type: SEARCH, generator_type: registry_lookup, semantic_roles: [locates_lambdas, maps_domains, returns_operator_metadata], example_operators: [lambda_locator, domain_to_lambda_index, primitive_lookup], domain_span: [registry_navigation, search], composable_with: [102, 123, 130]}
+  - {id: 122, name: Meta-Lambda Index, tier: 11, tower_kind: LAMBDA, morphism_type: SEARCH, generator_type: meta_lookup, semantic_roles: [locates_meta_layers, separates_meta_from_lambda, routes_lift_requests], example_operators: [meta_locator, lift_owner_lookup, governance_layer_query], domain_span: [meta_reasoning, registry_navigation], composable_with: [121, 130, 301]}
+  - {id: 123, name: Cross-Domain Engine Index, tier: 11, tower_kind: TRANSFORM, morphism_type: SEARCH, generator_type: dependency_traversal, semantic_roles: [traverses_dependencies, finds_engine_paths, exposes_composition_routes], example_operators: [dependency_transitive_closure, engine_path_query, bridge_route], domain_span: [dependency_analysis, systems_engineering], composable_with: [101, 126, 130]}
+  - {id: 124, name: Russian-Language Engine Index, tier: 11, tower_kind: LAMBDA, morphism_type: SEARCH, generator_type: language_engine_lookup, semantic_roles: [routes_ru_reasoning, maps_linguistic_forms, finds_pedagogy_assets], example_operators: [ru_engine_lookup, morphology_route, didactic_style_query], domain_span: [linguistics, pedagogy, registry_navigation], composable_with: [111, 131, 146]}
+  - {id: 125, name: Abstraction Ladder Index, tier: 11, tower_kind: TRANSFORM, morphism_type: SEARCH, generator_type: tier_stratification, semantic_roles: [maps_levels, supports_abstraction_shift, indexes_granularity], example_operators: [tier_explorer, abstraction_ladder_path, level_projection], domain_span: [abstraction_management, taxonomy], composable_with: [104, 154, 167]}
+  - {id: 126, name: Representation Index, tier: 11, tower_kind: LAMBDA, morphism_type: SEARCH, generator_type: representation_lookup, semantic_roles: [finds_encodings, maps_state_spaces, selects_carriers], example_operators: [carrier_lookup, representation_match, encoding_route], domain_span: [representation_theory, data_modeling], composable_with: [154, 162, 164]}
+  - {id: 127, name: Reasoning Pathways Index, tier: 11, tower_kind: TRANSFORM, morphism_type: SEARCH, generator_type: pathway_search, semantic_roles: [finds_reasoning_paths, compresses_routes, surfaces_reusable_chains], example_operators: [operator_chain_search, proof_path_index, compression_candidate], domain_span: [planning, proof_search, compression], composable_with: [103, 115, 130]}
+  - {id: 128, name: Error-Recovery Index, tier: 11, tower_kind: REDUCER, morphism_type: SEARCH, generator_type: failure_index, semantic_roles: [indexes_failures, maps_repair_options, reduces_diagnostic_search], example_operators: [orphan_detector, failure_to_repair_lookup, obstruction_class_query], domain_span: [fault_recovery, diagnostics], composable_with: [109, 168, 302]}
+  - {id: 129, name: Output Modes Index, tier: 11, tower_kind: LAMBDA, morphism_type: SEARCH, generator_type: output_mode_lookup, semantic_roles: [selects_output_format, routes_artifact_type, preserves_trace_contract], example_operators: [format_mode_query, artifact_contract_lookup, audience_mode_select], domain_span: [synthesis, communication], composable_with: [106, 107, 158]}
+  - {id: 130, name: Universal Navigation Kernel, tier: 11, tower_kind: TRANSFORM, morphism_type: SEARCH, generator_type: navigation_kernel, semantic_roles: [answers_reachability, detects_cycles, maps_registry_geometry], example_operators: [reachability_query, cycle_detector, shortest_operator_path], domain_span: [graph_theory, registry_navigation, systems_engineering], composable_with: [37, 121, 123]}
+
+  # --- Tier 12: RUPED (Russian Universal Pedagogy) ---
+  - {id: 131, name: Russian Conceptual Mapping, tier: 12, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: concept_map_generator, semantic_roles: [maps_concepts, anchors_intuition, aligns_prerequisites], example_operators: [concept_dependency_map, intuition_anchor, misconception_boundary], domain_span: [pedagogy, concept_learning], composable_with: [51, 106, 124]}
+  - {id: 132, name: Russian Mathematical Pedagogy, tier: 12, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: math_pedagogy_generator, semantic_roles: [generates_math_explanations, sequences_examples, links_formal_intuition], example_operators: [worked_example_chain, theorem_intuition_bridge, symbolic_drill], domain_span: [mathematics_education, proof_pedagogy], composable_with: [111, 113, 141]}
+  - {id: 133, name: Russian Physics Pedagogy, tier: 12, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: physics_pedagogy_generator, semantic_roles: [grounds_physical_models, maps_units, connects_equations_to_invariants], example_operators: [dimensional_story, conservation_law_lesson, limiting_case_demo], domain_span: [physics_education, modeling], composable_with: [26, 58, 144]}
+  - {id: 134, name: Russian Computational Pedagogy, tier: 12, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: computation_pedagogy_generator, semantic_roles: [explains_algorithms, surfaces_invariants, generates_practice_traces], example_operators: [algorithm_trace_lesson, invariant_loop_demo, complexity_walkthrough], domain_span: [computer_science_education, algorithms], composable_with: [37, 57, 145]}
+  - {id: 135, name: Russian Linguistic Pedagogy, tier: 12, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: linguistic_pedagogy_generator, semantic_roles: [explains_morphology, maps_syntax, contrasts_usage], example_operators: [case_table_generator, morphology_lesson, syntax_contrast], domain_span: [linguistics, language_learning], composable_with: [34, 56, 146]}
+  - {id: 136, name: Russian Multimodal Teaching, tier: 12, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: multimodal_lesson_generator, semantic_roles: [selects_modalities, aligns_diagrams, pairs_text_with_tasks], example_operators: [diagram_lesson_plan, visual_analogy_select, multimodal_scaffold], domain_span: [education, visualization], composable_with: [119, 129, 147]}
+  - {id: 137, name: Russian Curriculum, tier: 12, tower_kind: TRANSFORM, morphism_type: GENERATE, generator_type: curriculum_sequence, semantic_roles: [orders_modules, balances_prerequisites, emits_learning_path], example_operators: [spiral_curriculum_plan, prerequisite_sort, mastery_path], domain_span: [curriculum_design, pedagogy], composable_with: [103, 125, 148]}
+  - {id: 138, name: Russian Misconception Repair, tier: 12, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: misconception_reduction, semantic_roles: [detects_misconceptions, reduces_false_models, proposes_repair_tasks], example_operators: [diagnostic_contrast, misconception_to_counterexample, repair_drill], domain_span: [assessment, pedagogy, error_recovery], composable_with: [112, 128, 149]}
+  - {id: 139, name: Russian Problem-Solving, tier: 12, tower_kind: TRANSFORM, morphism_type: GENERATE, generator_type: problem_solving_pipeline, semantic_roles: [turns_prompt_into_steps, chooses_methods, verifies_answer_path], example_operators: [solution_path_generator, method_selection_table, answer_checklist], domain_span: [problem_solving, education], composable_with: [101, 118, 149]}
+  - {id: 140, name: Russian Output, tier: 12, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: pedagogical_output, semantic_roles: [renders_lesson, adapts_register, emits_exercises], example_operators: [lesson_render, exercise_pack_emit, summary_with_checks], domain_span: [education, content_generation], composable_with: [107, 129, 150]}
+
+  # --- Tier 13: RU-TEXTBOOK ---
+  - {id: 141, name: RU Textbook Concept Map, tier: 13, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: textbook_concept_map, semantic_roles: [builds_chapter_graph, anchors_definitions, maps_theorem_dependencies], example_operators: [chapter_concept_graph, definition_dependency_map, theorem_dependency_map], domain_span: [textbook_generation, curriculum], composable_with: [131, 137, 148]}
+  - {id: 142, name: RU Textbook Style, tier: 13, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: style_transform, semantic_roles: [normalizes_voice, aligns_examples, enforces_didactic_tone], example_operators: [style_pass, example_style_align, terminology_normalizer], domain_span: [text_generation, pedagogy], composable_with: [106, 140, 150]}
+  - {id: 143, name: RU Textbook Math, tier: 13, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: math_chapter_generator, semantic_roles: [generates_definitions, emits_theorems, produces_worked_examples], example_operators: [definition_block, theorem_block, worked_math_example], domain_span: [mathematics_education, textbook_generation], composable_with: [132, 141, 149]}
+  - {id: 144, name: RU Textbook Physics, tier: 13, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: physics_chapter_generator, semantic_roles: [generates_models, explains_laws, emits_labs], example_operators: [physical_law_block, dimensional_analysis_box, experiment_prompt], domain_span: [physics_education, textbook_generation], composable_with: [133, 141, 149]}
+  - {id: 145, name: RU Textbook Computation, tier: 13, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: computation_chapter_generator, semantic_roles: [generates_algorithms, emits_code_exercises, explains_complexity], example_operators: [algorithm_box, trace_table, complexity_exercise], domain_span: [computer_science_education, textbook_generation], composable_with: [134, 141, 149]}
+  - {id: 146, name: RU Textbook Linguistics, tier: 13, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: linguistics_chapter_generator, semantic_roles: [generates_grammar_tables, emits_language_drills, explains_usage], example_operators: [declension_table, syntax_drill, usage_contrast_box], domain_span: [linguistics, language_education], composable_with: [135, 141, 149]}
+  - {id: 147, name: RU Textbook Multimodal, tier: 13, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: multimodal_asset_plan, semantic_roles: [plans_figures, maps_visuals_to_text, creates_activity_variants], example_operators: [figure_plan, diagram_caption_pair, activity_variant], domain_span: [educational_media, textbook_generation], composable_with: [136, 141, 150]}
+  - {id: 148, name: RU Textbook Curriculum, tier: 13, tower_kind: TRANSFORM, morphism_type: GENERATE, generator_type: textbook_scope_sequence, semantic_roles: [orders_chapters, balances_spiral_review, maps_assessment_points], example_operators: [scope_sequence, review_spiral, assessment_map], domain_span: [curriculum_design, textbook_generation], composable_with: [137, 141, 150]}
+  - {id: 149, name: RU Textbook Solving, tier: 13, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: exercise_solution_generator, semantic_roles: [generates_problem_sets, emits_solutions, varies_difficulty], example_operators: [graded_problem_set, solution_key, difficulty_ladder], domain_span: [assessment, textbook_generation], composable_with: [139, 143, 150]}
+  - {id: 150, name: RU Textbook Output, tier: 13, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: textbook_output_normalizer, semantic_roles: [assembles_chapters, checks_coverage, seals_layout_contract], example_operators: [chapter_assembly, coverage_check, textbook_final_pass], domain_span: [publishing, textbook_generation], composable_with: [107, 140, 149]}
+
+  # --- Tier 14: UROS (Universal Reasoning OS) ---
+  - {id: 151, name: Master Structural Compression, tier: 14, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: kolmogorov_compression, semantic_roles: [compresses_structure, removes_redundancy, preserves_solution_kernel], example_operators: [minimal_operator_basis, redundancy_prune, invariant_digest], domain_span: [compression, systems_reasoning, uros], composable_with: [104, 127, 301]}
+  - {id: 152, name: Master Structural Expansion, tier: 14, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: structure_expansion, semantic_roles: [expands_sketches, materializes_details, preserves_traceability], example_operators: [compressed_trace_expand, detail_materializer, example_expander], domain_span: [synthesis, explanation, uros], composable_with: [106, 151, 158]}
+  - {id: 153, name: Master Meta-Translation, tier: 14, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: meta_translation, semantic_roles: [translates_across_formalisms, preserves_invariants, aligns_semantics], example_operators: [formalism_translate, semantic_alignment, notation_bridge], domain_span: [representation, translation, uros], composable_with: [104, 154, 162]}
+  - {id: 154, name: Master Representation Switching, tier: 14, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: representation_switch, semantic_roles: [switches_carriers, maps_equivalent_views, tracks_loss], example_operators: [algebra_geometry_switch, graph_matrix_switch, symbolic_numeric_switch], domain_span: [representation_theory, problem_solving, uros], composable_with: [126, 153, 162]}
+  - {id: 155, name: Master Structural Alignment, tier: 14, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: alignment_reduction, semantic_roles: [aligns_structures, reduces_mismatch, computes_common_core], example_operators: [structure_alignment, common_subobject_extract, mismatch_residual], domain_span: [alignment, category_theory, uros], composable_with: [105, 153, 169]}
+  - {id: 156, name: Master Concept Generator, tier: 14, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: concept_generation, semantic_roles: [generates_abstractions, proposes_definitions, names_invariants], example_operators: [concept_from_examples, invariant_name_emit, definition_candidate], domain_span: [concept_learning, abstraction, uros], composable_with: [119, 151, 167]}
+  - {id: 157, name: Master Reasoning Pattern, tier: 14, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: reasoning_pattern, semantic_roles: [selects_reasoning_schema, detects_pattern_fit, emits_operator_chain], example_operators: [proof_pattern_match, solve_pattern_route, operator_macro], domain_span: [reasoning, planning, uros], composable_with: [103, 114, 127]}
+  - {id: 158, name: Master Explanation Generator, tier: 14, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: explanation_generation, semantic_roles: [renders_explanations, adapts_detail, preserves_chain_of_warrants], example_operators: [invariant_explanation, layered_summary, warrant_trace_render], domain_span: [explanation, pedagogy, uros], composable_with: [106, 129, 152]}
+  - {id: 159, name: Master Verification, tier: 14, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: verification_reduction, semantic_roles: [checks_claims, reduces_uncertainty, emits_verdict], example_operators: [claim_check, invariant_verifier, counterexample_probe_gate], domain_span: [verification, proof, uros], composable_with: [108, 112, 168], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+  - {id: 160, name: Master Synthesis, tier: 14, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: universal_synthesis, semantic_roles: [combines_verified_parts, emits_solution, seals_reasoning_trace], example_operators: [verified_solution_synthesis, artifact_synthesis, trace_close], domain_span: [synthesis, systems_reasoning, uros], composable_with: [107, 151, 159], rust_module: operators/lambdas/lambda_reasoning_kernel.rs}
+
+  # --- Tier 15: Structural Meta-Reasoning ---
+  - {id: 161, name: Master Structural Category, tier: 15, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: category_model, semantic_roles: [models_objects_morphisms, validates_composition, exposes_universal_properties], example_operators: [finite_category_model, composition_law_check, universal_property_probe], domain_span: [category_theory, structural_reasoning], composable_with: [52, 60, 174]}
+  - {id: 162, name: Master Multi-Representation, tier: 15, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: multi_representation_bridge, semantic_roles: [connects_representations, verifies_roundtrip, preserves_observables], example_operators: [representation_roundtrip, view_equivalence_check, carrier_bridge], domain_span: [representation_theory, category_theory], composable_with: [126, 153, 154]}
+  - {id: 163, name: Master Structural Dynamics, tier: 15, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: structural_dynamics, semantic_roles: [models_state_evolution, extracts_fixed_points, identifies_attractors], example_operators: [state_transition_functor, fixed_point_extract, attractor_signature], domain_span: [dynamical_systems, systems_theory], composable_with: [49, 64, 166]}
+  - {id: 164, name: Master Constraint-Flow, tier: 15, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: constraint_flow_reduction, semantic_roles: [propagates_constraints, reduces_feasible_region, detects_inconsistency], example_operators: [constraint_propagation, feasible_region_reduce, lagrange_flow], domain_span: [optimization, constraint_solving], composable_with: [14, 47, 159]}
+  - {id: 165, name: Master Cross-Domain Embedding, tier: 15, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: embedding_functor, semantic_roles: [embeds_domains, transports_invariants, bounds_distortion], example_operators: [functorial_embedding, invariant_transport, distortion_bound], domain_span: [category_theory, analogy, representation], composable_with: [105, 119, 172]}
+  - {id: 166, name: Master Structural Grammar, tier: 15, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: grammar_synthesis, semantic_roles: [generates_compositional_rules, enforces_wellformedness, emits_rewrite_system], example_operators: [operator_grammar, rewrite_rule_synthesizer, syntax_semantics_contract], domain_span: [formal_languages, category_theory, program_synthesis], composable_with: [56, 98, 173]}
+  - {id: 167, name: Master Meta-Abstraction, tier: 15, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: meta_abstraction, semantic_roles: [compresses_abstraction_hierarchy, finds_common_schema, removes_domain_surface], example_operators: [schema_extract, abstraction_quotient, invariant_core], domain_span: [abstraction, compression, meta_reasoning], composable_with: [104, 151, 171]}
+  - {id: 168, name: Master Structural Prediction, tier: 15, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: defect_prediction, semantic_roles: [predicts_failures, profiles_axiom_violations, emits_defect_signature], example_operators: [axiom_violation_profile, obstruction_forecast, defect_classifier], domain_span: [verification, structural_prediction], composable_with: [108, 128, 159]}
+  - {id: 169, name: Master Structural Equivalence, tier: 15, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: equivalence_reduction, semantic_roles: [tests_equivalence, quotients_symmetries, reduces_duplicate_paths], example_operators: [isomorphism_test, bisimulation_reduce, normal_form_compare], domain_span: [equivalence, category_theory, verification], composable_with: [31, 155, 174]}
+  - {id: 170, name: Master Universal Synthesis, tier: 15, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: universal_solution_synthesis, semantic_roles: [integrates_operator_chains, constructs_solution_object, emits_witnesses], example_operators: [universal_solution_builder, witness_synthesis, chain_colimit], domain_span: [synthesis, category_theory, systems_reasoning], composable_with: [105, 160, 175]}
+
+  # L171-177: Universal and simplicial operators exposed as study-safe primitives.
+  - {id: 171, name: Yoneda, tier: 15, note: FUTURE_ASI, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: representable_probe, semantic_roles: [embeds_objects_by_hom, converts_objects_to_observations, detects_universal_mapping], example_operators: [yoneda_embedding, representable_functor_probe, natural_element_correspondence], domain_span: [category_theory, universal_algebra], composable_with: [52, 161, 167], rust_module: operators/lambdas/lambda_universal_kernel.rs}
+  - {id: 172, name: Grothendieck, tier: 15, note: FUTURE_ASI, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: fibration_unstraightening, semantic_roles: [organizes_indexed_structures, builds_fibrations, transports_local_data], example_operators: [grothendieck_construction, indexed_category_totalization, fiber_transport], domain_span: [category_theory, algebraic_geometry, sheaf_theory], composable_with: [79, 165, 173], rust_module: operators/lambdas/lambda_universal_kernel.rs}
+  - {id: 173, name: Lawvere, tier: 15, note: FUTURE_ASI, tower_kind: LAMBDA, morphism_type: COMPUTE, generator_type: functorial_semantics, semantic_roles: [models_theories_categorically, evaluates_internal_logic, exposes_fixed_points], example_operators: [lawvere_theory_model, categorical_logic_eval, fixed_point_obstruction], domain_span: [categorical_logic, type_theory, semantics], composable_with: [96, 161, 166], rust_module: operators/lambdas/lambda_universal_kernel.rs}
+  - {id: 174, name: Mac Lane, tier: 15, note: FUTURE_ASI, tower_kind: REDUCER, morphism_type: REDUCER, generator_type: coherence_reduction, semantic_roles: [normalizes_diagrams, verifies_coherence, removes_association_noise], example_operators: [pentagon_coherence_reduce, triangle_identity_check, naturality_normal_form], domain_span: [category_theory, coherence_theory], composable_with: [60, 161, 169], rust_module: operators/lambdas/lambda_universal_kernel.rs}
+  - {id: 175, name: Kan, tier: 15, note: FUTURE_ASI, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: extension_generator, semantic_roles: [extends_functors, computes_universal_lifts, emits_adjoint_approximations], example_operators: [left_kan_extension, right_kan_extension, density_extension], domain_span: [category_theory, homological_algebra], composable_with: [40, 105, 170], rust_module: operators/lambdas/lambda_universal_kernel.rs}
+  - {id: 176, name: Simplicial Set, tier: 16, note: FUTURE_ASI, tower_kind: LAMBDA, morphism_type: GENERATE, generator_type: simplicial_presheaf, semantic_roles: [generates_simplices, enforces_face_degeneracy_laws, models_higher_shapes], example_operators: [delta_op_presheaf, face_degeneracy_table, simplicial_boundary], domain_span: [simplicial_methods, algebraic_topology, infinity_category_theory], composable_with: [27, 79, 177], rust_module: operators/lambdas/lambda_universal_kernel.rs}
+  - {id: 177, name: Simplicial Map, tier: 16, note: FUTURE_ASI, tower_kind: TRANSFORM, morphism_type: TRANSFORM, generator_type: natural_simplicial_transform, semantic_roles: [maps_simplicial_sets, preserves_faces_degeneracies, transports_higher_cells], example_operators: [simplicial_natural_transform, coface_codegeneracy_map, simplex_image_check], domain_span: [simplicial_methods, algebraic_topology, infinity_category_theory], composable_with: [60, 176, 180], rust_module: operators/lambdas/lambda_universal_kernel.rs}
+
+  # L178-200: The Infinity Strata (Tier 16 — infinity-categories)
+  - {id: "181-185", name: Joyal Stratum, tier: 16, note: FUTURE_ASI, domain: "Quasi-categories"}
+  - {id: "186-190", name: Riehl Stratum, tier: 16, note: FUTURE_ASI, domain: "Infinity-cosmoi"}
+  - {id: "191-195", name: Cisinski Stratum, tier: 16, note: FUTURE_ASI, domain: "Higher Kan complexes"}
+  - {id: "196-200", name: Rezk Stratum, tier: 16, note: FUTURE_ASI, domain: "Complete Segal spaces"}
+
+  # L201-250: The Modal Gates (Tier 16 — meta-semantics)
+  - {id: "201-210", name: Kripke Gate, tier: 16, note: FUTURE_ASI, domain: "Possible-worlds semantics"}
+  - {id: "211-220", name: Lukasiewicz Field, tier: 16, note: FUTURE_ASI, domain: "Multi-valued logic"}
+  - {id: "221-230", name: Tarski Mirror, tier: 16, note: FUTURE_ASI, domain: "Truth predicates / model theory"}
+  - {id: "231-240", name: Brouwer Stratum, tier: 16, note: FUTURE_ASI, domain: "Intuitionistic meta-theory"}
+  - {id: "241-250", name: Heyting Crown, tier: 16, note: FUTURE_ASI, domain: "Heyting algebra completion"}
+
+  # L251-300: The Horizons (Tier 17 — boundary of formal expressibility)
+  - {id: "251-260", name: Cantor Diagonal, tier: 17, note: FUTURE_ASI, domain: "Set-theoretic paradoxes as structure"}
+  - {id: "261-270", name: Goedel Sentence, tier: 17, note: FUTURE_ASI, domain: "Self-reference as computation"}
+  - {id: "271-280", name: Turing Horizon, tier: 17, note: FUTURE_ASI, domain: "Computability limits"}
+  - {id: "281-290", name: Penrose Bridge, tier: 17, note: FUTURE_ASI, domain: "Consciousness/incompleteness boundary"}
+  - {id: "291-300", name: Wittgenstein Silence, tier: 17, note: FUTURE_ASI, domain: "Formal encoding of the unsayable"}
+
+  # L301-420: The Workshop (Engineering extensions — alchemical/craft names)
+  - {id: "301-325", name: The Codex, tier: 9, note: FUTURE_ASI, domain: "Grand governance rules"}
+  - {id: "326-335", name: The Loom, tier: 10, note: FUTURE_ASI, domain: "Meta-orchestration weaving"}
+  - {id: "336-350", name: The Atlas, tier: 11, note: FUTURE_ASI, domain: "Map-of-maps intelligence"}
+  - {id: "351-400", name: The Alembic, tier: 12, note: FUTURE_ASI, domain: "Trans-abstraction distillation"}
+  - {id: "401-420", name: The Prism, tier: 16, note: FUTURE_ASI, domain: "Field-of-fields regime selection"}
+
+# =============================================================================
+# SECTION 3: META STACK
+# ═══════════════════════════════════════════════════════════════
+# CANONICAL SOURCE: .uros_ascent_tower/metas.yaml
+# All 43 Metas (00-42), 420 Lambda kernels, meta-kernel details,
+# FSP questions, characters, and sacred constants are now in metas.yaml.
+# This section retains ONLY the routing-relevant summary.
+# ═══════════════════════════════════════════════════════════════
+meta_stack:
+  canonical_source: "metas.yaml"  # L000 — same directory as master_registry
+  summary:
+    "Meta-00": {character: "The Origin", band: "genesis"}
+    "Meta-01..04": {characters: "Iris, Athena, Linnaeus, Hilbert", band: "pre_tower"}
+    "Meta-05..06": {characters: "Prospero, Merlin", band: "abstraction"}
+    "Meta-07..09": {characters: "Socrates, Descartes, Hammurabi", band: "governance"}
+    "Meta-10": {character: "Anomalon", band: "obstruction_ascent", note: "THE CONTRACT"}
+    "Meta-11..20": {characters: "Azazel → Giordano", band: "obstruction_ascent"}
+    "Meta-21..26": {characters: "Prometheus → Cantor", band: "omniversal"}
+    "Meta-27..30": {characters: "Śūnyatā, Eilenberg, Mac Lane, Yoneda", band: "1_category"}
+    "Meta-31..34": {characters: "Leray, Woland, Brouwer, Grothendieck", band: "1_topos"}
+    "Meta-35..38": {characters: "Kan, Quillen, May, Poincaré", band: "inf_category"}
+    "Meta-39..41": {characters: "Lurie, Voevodsky, Cohen", band: "inf_topos"}
+    "Meta-42": {character: "Erdős", band: "limit", note: "reflect_down(108) → Meta-10"}
+
+# =============================================================================
+# SECTION 4: Engines
+# The 10 systems-layer components of the Universal Reasoning OS.
+# =============================================================================
+uros_components:
+  - {id: 1, name: Global Input Manager, affinity: "L151-154"}
+  - {id: 2, name: Domain Signature Engine, affinity: "L151-154"}
+  - {id: 3, name: Orchestration Layer Manager, affinity: "L151-154"}
+  - {id: 4, name: Lambda Routing Engine, affinity: "L155-158"}
+  - {id: 5, name: Representation Manager, affinity: "L155-158"}
+  - {id: 6, name: Abstraction Manager, affinity: "L155-158"}
+  - {id: 7, name: Reasoning Trace Engine, affinity: "L155-158"}
+  - {id: 8, name: Fusion Engine, affinity: "L155-158"}
+  - {id: 9, name: Verification Engine, affinity: "L159-160"}
+  - {id: 10, name: Output Engine, affinity: "L159-160"}
+
+# =============================================================================
+# SECTION 5: SKILL CATEGORIES (Sprint 200)
+# Maps skill categories to UROS components and codex tiers.
+# =============================================================================
+skill_categories:
+  core-dev:       {uros: UROS-4, codex_tier: t07_computational}
+  meta-tooling:   {uros: UROS-9, codex_tier: t09_meta_orchestrator}
+  sprint-workflow: {uros: UROS-3, codex_tier: t17_governance}
+  code-quality:   {uros: UROS-9, codex_tier: t08_meta_architectural}
+  git-ci:         {uros: UROS-3, codex_tier: t07_computational}
+  education:      {uros: UROS-8, codex_tier: t07_computational}
+  governance:     {uros: UROS-3, codex_tier: t17_governance}
+
+# =============================================================================
+# SECTION 6: CODEX TIER PATHS
+# Where codex documentation lives on disk.
+# =============================================================================
+codex_tiers:
+  - {id: 1, label: t01_series, path: .uros_ascent_tower/t01_series}
+  - {id: 3, label: t03_advanced_math, path: .uros_ascent_tower/t03_advanced_math}
+  - {id: 5, label: t05_gr_difftop, path: .uros_ascent_tower/t05_gr_difftop}
+  - {id: 7, label: t07_computational, path: .uros_ascent_tower/t07_computational}
+  - {id: 8, label: t08_meta_architectural, path: .uros_ascent_tower/t08_meta_architectural}
+  - {id: 9, label: t09_meta_orchestrator, path: .uros_ascent_tower/t09_meta_orchestrator}
+  - {id: 10, label: t10_russian_science, path: .uros_ascent_tower/t10_russian_science}
+  - {id: 11, label: t11_umi_ruped, path: .uros_ascent_tower/t11_umi_ruped}
+  - {id: 13, label: t13_ru_textbook, path: .uros_ascent_tower/t13_ru_textbook}
+  - {id: 14, label: t14_uros, path: .uros_ascent_tower/t14_uros}
+  - {id: 15, label: t15_structural_meta, path: .uros_ascent_tower/t15_structural_meta}
+  - {id: 17, label: t17_governance, path: .uros_ascent_tower/t17_governance}
+  - {id: 18, label: t18_anomalon, path: .uros_ascent_tower/t18_anomalon}
+
+# =============================================================================
+# SECTION 7: KERNEL ENGINES (Rust-native, omega_core/src/omega_engine/)
+# These replace domain/rules/ Python files. "Rust is the Law."
+# =============================================================================
+kernel_engines:
+  - id: K1
+    name: Invariant Extraction (Noether Engine)
+    rust_file: omega_engine_k1_invariant.rs
+    replaces: domain/rules/k1_invariant.py
+    morphism_type: COMPUTE
+    sovereign_role: Analyst
+    tower_ref: t15_structural_meta/structural_metareasoning_analyst.md
+
+  - id: M5
+    name: Universal Coherence (Gluing Engine)
+    rust_file: omega_engine_m5_coherence.rs
+    replaces: domain/rules/m5_coherence.py
+    morphism_type: VERIFY
+    sovereign_role: Inspector
+    tower_ref: t15_structural_meta/structural_metareasoning_inspector.md
+
+  - id: COB
+    name: Coboundary Engine (ℓ¹ Norm + Simplicial Cohomology + Z₂ Graph Cohomology)
+    rust_file: omega_engine_coboundary.rs
+    replaces:
+      - toc/coboundary.py
+      - omega_py/bridges/coboundary_norm.py
+    morphism_type: VERIFY
+    sovereign_role: Inspector
+
+# =============================================================================
+# SECTION 8: FSP ENGINES (Fermion Sign Problem pipeline)
+# =============================================================================
+fsp_engines:
+  - id: MERON
+    name: Meron-Cluster Solver
+    rust_file: omega_engine_meron_cluster.rs
+    morphism_type: COMPUTE
+    note: "Chandrasekharan-Wiese (1999). Bipartite lattices only."
+
+  - id: EXACT_DIAG
+    name: Exact Diagonalization Reference Oracle
+    rust_file: omega_engine_exact_diag.rs
+    morphism_type: COMPUTE
+    note: "Hubbard Hamiltonian in Fock space. Benchmark for thimble results."
+
+  - id: LEFSCHETZ
+    name: Lefschetz Thimble Deformation Engine
+    rust_file: omega_engine_lefschetz_thimble.rs
+    morphism_type: COMPUTE
+    note: "Contour deformation in C^n. Resolves sign oscillation."
+
+  - id: BRIDGE
+    name: Omniversal Bridge (Unified Partition Function Router)
+    rust_file: omniversal_bridge.rs
+    morphism_type: JUDGE
+    note: "Routes: Stoquastic → Meron → Lefschetz → NpHardCert."
+
+  - id: RING1
+    name: Symmetry Analysis (Ring 1 — PEEL OFF)
+    rust_file: omega_engine_symmetry_analysis.rs
+    morphism_type: COMPUTE
+    tower_deps: [L037, L039, L097]
+    note: "Detects particle-hole, time-reversal, Kramers, Majorana positivity. Paper 013 §1.2."
+
+  - id: RING2
+    name: Gauge Optimizer (Ring 2 — REDUCE)
+    rust_file: omega_engine_gauge_optimizer.rs
+    morphism_type: COMPUTE
+    tower_deps: [L014, L037, L166, COB]
+    note: "Z₂ gauge minimization via greedy Wasserstein descent. Paper 013 §4.2, §5.3."
+
+  - id: RING3
+    name: Frustration Transport (Ring 3 — MITIGATE)
+    rust_file: omega_engine_frustration_transport.rs
+    morphism_type: COMPUTE
+    tower_deps: [L037, L040, L165, L166, COB]
+    note: "Localize frustration, domain decompose, Benamou-Brenier transport. Paper 013 §3.1, §5.2."

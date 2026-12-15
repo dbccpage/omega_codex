@@ -193,7 +193,7 @@ def verify_cross_references(repo_root: Path | None = None) -> Dict[str, int]:
     """Verify every cited Rust file exists on disk and contains all listed symbols."""
     if repo_root is None:
         for parent in Path(__file__).resolve().parents:
-            if (parent / "experiments" / "ana_001_to_dynamics").is_dir() and (parent / "code" / "rust").is_dir():
+            if (parent / "experiments" / "aleph_to_dynamics").is_dir() and (parent / "code" / "rust").is_dir():
                 repo_root = parent
                 break
         else:

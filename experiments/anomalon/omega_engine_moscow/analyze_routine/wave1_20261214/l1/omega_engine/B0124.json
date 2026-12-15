@@ -1,0 +1,243 @@
+{
+  "batch_id": "B0124",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0124-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Optional term-provider book (DER-13000 ClaimTerms.Book) checking term catalog resolution, provider buckets, and supplies_terms link correspondence.",
+      "scope": "omega_solvers::cert_reasoning_gates::TermBookSpec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            1901,
+            1904
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Evaluates Determined r p x := forall y in carrier, record_ofy == record_ofx -> holds_py.",
+      "scope": "omega_solvers::cert_reasoning_gates::RecordFiberSpec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            1913,
+            1920
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This is a pointwise operator on propositions relative to the supplied record map record_of (with factivity holds_px and fiber-constant positive introspection forall y in fiber, Determined r p y), not an agent mental state.",
+      "scope": "omega_solvers::cert_reasoning_gates::RecordFiberSpec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            1913,
+            1920
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Local checker receipt binding a ClaimSpec to a specific RecordFiberSpec and scope (DER-13000).",
+      "scope": "omega_solvers::cert_reasoning_gates::LocalCheckerReceipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            1961,
+            1963
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Half-open evidence span [start, end) with start < end (DER-13001).",
+      "scope": "omega_solvers::cert_reasoning_gates::EvidenceSpan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            2015,
+            2017
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-06",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Return a copy of this report under a renamed tag (DER-13001 tag_invariant).",
+      "scope": "omega_solvers::cert_reasoning_gates::retag",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            2111,
+            2112
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Relay this report through relay_actor_id, prepending to origin_lineage and appending a custody hop (DER-13001 relay_invariant).",
+      "scope": "omega_solvers::cert_reasoning_gates::relay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            2118,
+            2124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Note: if called on an unbound report with an empty origin_lineage, the resulting report has broken custody (origin_lineage.len() != relay_hops.len() + 1 and invalid origin_digest), which Gate 4 refuses as RefusalCode::InterruptedCustody!",
+      "scope": "omega_solvers::cert_reasoning_gates::relay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            2118,
+            2124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0124-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses shared checker IDs (omega_checker_id == woland_checker_id or any artifact carrying woland_checker_id) and re-verifies every certificate and refusal SHA-256 digest.",
+      "scope": "omega_solvers::cert_reasoning_gates::verify_woland_cross_check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            3194,
+            3198
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+      "lines": [
+        3433,
+        3433
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

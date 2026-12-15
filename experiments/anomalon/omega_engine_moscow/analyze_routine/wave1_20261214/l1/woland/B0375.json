@@ -1,0 +1,452 @@
+{
+  "batch_id": "B0375",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0375-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Run custody is content-addressed through an injected artifact transaction port.",
+      "scope": "run persistence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An unsafe run key is sanitized to at most 80 characters and suffixed with the first 12 hex digits of its digest.",
+      "scope": "run directory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            40,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Each DDA tape line hashes sequence, parent hash, and payload, then becomes the next parent.",
+      "scope": "DDA tape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            76,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "v2 and v3 receipt ids digest the bundle parts under omega.woland.bout-receipt-id.v2 or v3. Summary core omits receipt_id.",
+      "scope": "receipt id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            177,
+            198
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            346,
+            354
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-05",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A UTS line whose retained source snapshot digest does not match refuses before the bundle is sealed.",
+      "scope": "UTS validation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            220,
+            220
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            341,
+            343
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The run-persistence fence denies authority promotion outside declared finite bounds.",
+      "scope": "run persistence fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+          "sha256": "93a0a3496c7aa43c0b93df7f1c7dca6d785902238e2edf6055a11332c92bc495",
+          "lines": [
+            836,
+            837
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Scenes between the seven acts call actual seats and replay their gates. No scene result grants authority.",
+      "scope": "scene orchestration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_orchestration.rs",
+          "sha256": "ccc6e6898249a7a4231249615efb4bb17a5ad51802b6ce7fd772bd63e1ac396e",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Entry edges run from PRE_DISPATCH through ACT_VII, with SANDBOX between ACT_IV and ACT_V and CHECKER between ACT_V and ACT_VI.",
+      "scope": "entry edges",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_orchestration.rs",
+          "sha256": "ccc6e6898249a7a4231249615efb4bb17a5ad51802b6ce7fd772bd63e1ac396e",
+          "lines": [
+            11,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Seat prose cannot certify a gate or grant authority. A reply whose authority_effect is not None is WOLAND_SCENE_AUTHORITY_VIOLATION.",
+      "scope": "scene seat reply",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_orchestration.rs",
+          "sha256": "ccc6e6898249a7a4231249615efb4bb17a5ad51802b6ce7fd772bd63e1ac396e",
+          "lines": [
+            372,
+            372
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_orchestration.rs",
+          "sha256": "ccc6e6898249a7a4231249615efb4bb17a5ad51802b6ce7fd772bd63e1ac396e",
+          "lines": [
+            380,
+            400
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The scene-orchestration fence denies authority promotion outside declared finite bounds.",
+      "scope": "scene orchestration fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_orchestration.rs",
+          "sha256": "ccc6e6898249a7a4231249615efb4bb17a5ad51802b6ce7fd772bd63e1ac396e",
+          "lines": [
+            578,
+            579
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A scene plan is finite host data. Time is tape order only, and version 1 refuses max_parallel other than 1.",
+      "scope": "scene plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_plan.rs",
+          "sha256": "5c8377cc0bf7a899361215db13bf90b3a40545d05e4c5a5bd7550720d827d8f3",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "max_parallel other than 1 refuses SCENE_PLAN_PARALLEL_UNSUPPORTED. Fork/join under LGGR is not implemented.",
+      "scope": "parallel scenes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_plan.rs",
+          "sha256": "5c8377cc0bf7a899361215db13bf90b3a40545d05e4c5a5bd7550720d827d8f3",
+          "lines": [
+            142,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A walk refuses a tape longer than the step bound and records authority_effect None on the walk.",
+      "scope": "scene walk",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_plan.rs",
+          "sha256": "5c8377cc0bf7a899361215db13bf90b3a40545d05e4c5a5bd7550720d827d8f3",
+          "lines": [
+            396,
+            417
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Know/Owe is computed from host facts. An empty owe list ceilings at Verified; only optional residuals ceiling at VerifiedWithResiduals.",
+      "scope": "know owe",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_plan.rs",
+          "sha256": "5c8377cc0bf7a899361215db13bf90b3a40545d05e4c5a5bd7550720d827d8f3",
+          "lines": [
+            510,
+            567
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0375-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Seat replies, proposed next scenes, and plans carry AuthorityEffect None. Know/Owe does not choose the disposition.",
+      "scope": "scene plan fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_plan.rs",
+          "sha256": "5c8377cc0bf7a899361215db13bf90b3a40545d05e4c5a5bd7550720d827d8f3",
+          "lines": [
+            10,
+            16
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_plan.rs",
+          "sha256": "5c8377cc0bf7a899361215db13bf90b3a40545d05e4c5a5bd7550720d827d8f3",
+          "lines": [
+            566,
+            566
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+      "lines": [
+        834,
+        834
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_persistence.rs",
+      "lines": [
+        839,
+        956
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_orchestration.rs",
+      "lines": [
+        576,
+        576
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/scene_orchestration.rs",
+      "lines": [
+        581,
+        698
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord capacity scaffold."
+    }
+  ]
+}

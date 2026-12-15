@@ -1,0 +1,345 @@
+FFFFFFF....                                                              [100%]
+================================== FAILURES ===================================
+___ test_actual_native_response_tampering_is_refused[task_key-another-task] ___
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B775500C30>
+field = 'task_key', value = 'another-task'
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("task_key", "another-task"),
+            ("stage", "PRE_SEAL"),
+            ("subject_id", "sha256:" + "b" * 64),
+            ("subject_raw_sha256", "sha256:" + "c" * 64),
+            ("registry_id", "sha256:" + "d" * 64),
+            ("activation_profile_digest", "sha256:" + "e" * 64),
+            ("implementation_digest", "sha256:" + "f" * 64),
+            ("receipt_id", "sha256:" + "0" * 64),
+            ("authority_effect", "ADMIT"),
+            ("can_authorize", True),
+            ("unknown_field", "injected"),
+        ],
+    )
+    def test_actual_native_response_tampering_is_refused(monkeypatch, field, value):
+        gate = _gate()
+        original = RustSymbolGameHost.invoke_runtime
+    
+        def tampered(host, action, payload):
+            outcome = original(host, action, payload)
+            wire = json.loads(json.dumps(outcome.unwrap()))
+            decision = wire["result"]
+            decision[field] = value
+            if field != "receipt_id":
+                body = {k: v for k, v in decision.items() if k != "receipt_id"}
+                raw = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                decision["receipt_id"] = "sha256:" + hashlib.sha256(raw).hexdigest()
+            return Ok(wire)
+    
+        monkeypatch.setattr(RustSymbolGameHost, "invoke_runtime", tampered)
+>       assert gate.evaluate("PRE_DISPATCH", _subject().to_dict()).is_err
+E       AssertionError: assert False
+E        +  where False = Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')).is_err
+E        +    where Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')) = evaluate('PRE_DISPATCH', {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...})
+E        +      where evaluate = NativeOewasAntiSkillAdapter(binary=WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_s...61c90'))), host=<omega_engine_operating_system.adapters.rust_host.ffi.RustSymbolGameHost object at 0x000002B7529746E0>).evaluate
+E        +      and   {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...} = to_dict()
+E        +        where to_dict = AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e').to_dict
+E        +          where AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e') = _subject()
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:161: AssertionError
+______ test_actual_native_response_tampering_is_refused[stage-PRE_SEAL] _______
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B775500D60>
+field = 'stage', value = 'PRE_SEAL'
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("task_key", "another-task"),
+            ("stage", "PRE_SEAL"),
+            ("subject_id", "sha256:" + "b" * 64),
+            ("subject_raw_sha256", "sha256:" + "c" * 64),
+            ("registry_id", "sha256:" + "d" * 64),
+            ("activation_profile_digest", "sha256:" + "e" * 64),
+            ("implementation_digest", "sha256:" + "f" * 64),
+            ("receipt_id", "sha256:" + "0" * 64),
+            ("authority_effect", "ADMIT"),
+            ("can_authorize", True),
+            ("unknown_field", "injected"),
+        ],
+    )
+    def test_actual_native_response_tampering_is_refused(monkeypatch, field, value):
+        gate = _gate()
+        original = RustSymbolGameHost.invoke_runtime
+    
+        def tampered(host, action, payload):
+            outcome = original(host, action, payload)
+            wire = json.loads(json.dumps(outcome.unwrap()))
+            decision = wire["result"]
+            decision[field] = value
+            if field != "receipt_id":
+                body = {k: v for k, v in decision.items() if k != "receipt_id"}
+                raw = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                decision["receipt_id"] = "sha256:" + hashlib.sha256(raw).hexdigest()
+            return Ok(wire)
+    
+        monkeypatch.setattr(RustSymbolGameHost, "invoke_runtime", tampered)
+>       assert gate.evaluate("PRE_DISPATCH", _subject().to_dict()).is_err
+E       AssertionError: assert False
+E        +  where False = Ok(value=AntiSkillDecisionV1(stage='PRE_SEAL', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b3...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')).is_err
+E        +    where Ok(value=AntiSkillDecisionV1(stage='PRE_SEAL', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b3...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')) = evaluate('PRE_DISPATCH', {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...})
+E        +      where evaluate = NativeOewasAntiSkillAdapter(binary=WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_s...61c90'))), host=<omega_engine_operating_system.adapters.rust_host.ffi.RustSymbolGameHost object at 0x000002B7526A7750>).evaluate
+E        +      and   {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...} = to_dict()
+E        +        where to_dict = AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e').to_dict
+E        +          where AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e') = _subject()
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:161: AssertionError
+_ test_actual_native_response_tampering_is_refused[subject_id-sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B7754E3530>
+field = 'subject_id'
+value = 'sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb'
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("task_key", "another-task"),
+            ("stage", "PRE_SEAL"),
+            ("subject_id", "sha256:" + "b" * 64),
+            ("subject_raw_sha256", "sha256:" + "c" * 64),
+            ("registry_id", "sha256:" + "d" * 64),
+            ("activation_profile_digest", "sha256:" + "e" * 64),
+            ("implementation_digest", "sha256:" + "f" * 64),
+            ("receipt_id", "sha256:" + "0" * 64),
+            ("authority_effect", "ADMIT"),
+            ("can_authorize", True),
+            ("unknown_field", "injected"),
+        ],
+    )
+    def test_actual_native_response_tampering_is_refused(monkeypatch, field, value):
+        gate = _gate()
+        original = RustSymbolGameHost.invoke_runtime
+    
+        def tampered(host, action, payload):
+            outcome = original(host, action, payload)
+            wire = json.loads(json.dumps(outcome.unwrap()))
+            decision = wire["result"]
+            decision[field] = value
+            if field != "receipt_id":
+                body = {k: v for k, v in decision.items() if k != "receipt_id"}
+                raw = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                decision["receipt_id"] = "sha256:" + hashlib.sha256(raw).hexdigest()
+            return Ok(wire)
+    
+        monkeypatch.setattr(RustSymbolGameHost, "invoke_runtime", tampered)
+>       assert gate.evaluate("PRE_DISPATCH", _subject().to_dict()).is_err
+E       AssertionError: assert False
+E        +  where False = Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')).is_err
+E        +    where Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')) = evaluate('PRE_DISPATCH', {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...})
+E        +      where evaluate = NativeOewasAntiSkillAdapter(binary=WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_s...61c90'))), host=<omega_engine_operating_system.adapters.rust_host.ffi.RustSymbolGameHost object at 0x000002B7526A7B10>).evaluate
+E        +      and   {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...} = to_dict()
+E        +        where to_dict = AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e').to_dict
+E        +          where AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e') = _subject()
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:161: AssertionError
+_ test_actual_native_response_tampering_is_refused[subject_raw_sha256-sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B7754DC6B0>
+field = 'subject_raw_sha256'
+value = 'sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc'
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("task_key", "another-task"),
+            ("stage", "PRE_SEAL"),
+            ("subject_id", "sha256:" + "b" * 64),
+            ("subject_raw_sha256", "sha256:" + "c" * 64),
+            ("registry_id", "sha256:" + "d" * 64),
+            ("activation_profile_digest", "sha256:" + "e" * 64),
+            ("implementation_digest", "sha256:" + "f" * 64),
+            ("receipt_id", "sha256:" + "0" * 64),
+            ("authority_effect", "ADMIT"),
+            ("can_authorize", True),
+            ("unknown_field", "injected"),
+        ],
+    )
+    def test_actual_native_response_tampering_is_refused(monkeypatch, field, value):
+        gate = _gate()
+        original = RustSymbolGameHost.invoke_runtime
+    
+        def tampered(host, action, payload):
+            outcome = original(host, action, payload)
+            wire = json.loads(json.dumps(outcome.unwrap()))
+            decision = wire["result"]
+            decision[field] = value
+            if field != "receipt_id":
+                body = {k: v for k, v in decision.items() if k != "receipt_id"}
+                raw = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                decision["receipt_id"] = "sha256:" + hashlib.sha256(raw).hexdigest()
+            return Ok(wire)
+    
+        monkeypatch.setattr(RustSymbolGameHost, "invoke_runtime", tampered)
+>       assert gate.evaluate("PRE_DISPATCH", _subject().to_dict()).is_err
+E       AssertionError: assert False
+E        +  where False = Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')).is_err
+E        +    where Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')) = evaluate('PRE_DISPATCH', {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...})
+E        +      where evaluate = NativeOewasAntiSkillAdapter(binary=WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_s...61c90'))), host=<omega_engine_operating_system.adapters.rust_host.ffi.RustSymbolGameHost object at 0x000002B775500770>).evaluate
+E        +      and   {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...} = to_dict()
+E        +        where to_dict = AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e').to_dict
+E        +          where AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e') = _subject()
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:161: AssertionError
+_ test_actual_native_response_tampering_is_refused[registry_id-sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B7754DD260>
+field = 'registry_id'
+value = 'sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd'
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("task_key", "another-task"),
+            ("stage", "PRE_SEAL"),
+            ("subject_id", "sha256:" + "b" * 64),
+            ("subject_raw_sha256", "sha256:" + "c" * 64),
+            ("registry_id", "sha256:" + "d" * 64),
+            ("activation_profile_digest", "sha256:" + "e" * 64),
+            ("implementation_digest", "sha256:" + "f" * 64),
+            ("receipt_id", "sha256:" + "0" * 64),
+            ("authority_effect", "ADMIT"),
+            ("can_authorize", True),
+            ("unknown_field", "injected"),
+        ],
+    )
+    def test_actual_native_response_tampering_is_refused(monkeypatch, field, value):
+        gate = _gate()
+        original = RustSymbolGameHost.invoke_runtime
+    
+        def tampered(host, action, payload):
+            outcome = original(host, action, payload)
+            wire = json.loads(json.dumps(outcome.unwrap()))
+            decision = wire["result"]
+            decision[field] = value
+            if field != "receipt_id":
+                body = {k: v for k, v in decision.items() if k != "receipt_id"}
+                raw = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                decision["receipt_id"] = "sha256:" + hashlib.sha256(raw).hexdigest()
+            return Ok(wire)
+    
+        monkeypatch.setattr(RustSymbolGameHost, "invoke_runtime", tampered)
+>       assert gate.evaluate("PRE_DISPATCH", _subject().to_dict()).is_err
+E       AssertionError: assert False
+E        +  where False = Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')).is_err
+E        +    where Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')) = evaluate('PRE_DISPATCH', {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...})
+E        +      where evaluate = NativeOewasAntiSkillAdapter(binary=WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_s...61c90'))), host=<omega_engine_operating_system.adapters.rust_host.ffi.RustSymbolGameHost object at 0x000002B7755016E0>).evaluate
+E        +      and   {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...} = to_dict()
+E        +        where to_dict = AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e').to_dict
+E        +          where AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e') = _subject()
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:161: AssertionError
+_ test_actual_native_response_tampering_is_refused[activation_profile_digest-sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B775515C50>
+field = 'activation_profile_digest'
+value = 'sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee'
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("task_key", "another-task"),
+            ("stage", "PRE_SEAL"),
+            ("subject_id", "sha256:" + "b" * 64),
+            ("subject_raw_sha256", "sha256:" + "c" * 64),
+            ("registry_id", "sha256:" + "d" * 64),
+            ("activation_profile_digest", "sha256:" + "e" * 64),
+            ("implementation_digest", "sha256:" + "f" * 64),
+            ("receipt_id", "sha256:" + "0" * 64),
+            ("authority_effect", "ADMIT"),
+            ("can_authorize", True),
+            ("unknown_field", "injected"),
+        ],
+    )
+    def test_actual_native_response_tampering_is_refused(monkeypatch, field, value):
+        gate = _gate()
+        original = RustSymbolGameHost.invoke_runtime
+    
+        def tampered(host, action, payload):
+            outcome = original(host, action, payload)
+            wire = json.loads(json.dumps(outcome.unwrap()))
+            decision = wire["result"]
+            decision[field] = value
+            if field != "receipt_id":
+                body = {k: v for k, v in decision.items() if k != "receipt_id"}
+                raw = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                decision["receipt_id"] = "sha256:" + hashlib.sha256(raw).hexdigest()
+            return Ok(wire)
+    
+        monkeypatch.setattr(RustSymbolGameHost, "invoke_runtime", tampered)
+>       assert gate.evaluate("PRE_DISPATCH", _subject().to_dict()).is_err
+E       AssertionError: assert False
+E        +  where False = Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')).is_err
+E        +    where Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')) = evaluate('PRE_DISPATCH', {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...})
+E        +      where evaluate = NativeOewasAntiSkillAdapter(binary=WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_s...61c90'))), host=<omega_engine_operating_system.adapters.rust_host.ffi.RustSymbolGameHost object at 0x000002B7754E2450>).evaluate
+E        +      and   {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...} = to_dict()
+E        +        where to_dict = AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e').to_dict
+E        +          where AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e') = _subject()
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:161: AssertionError
+_ test_actual_native_response_tampering_is_refused[implementation_digest-sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002B775515F50>
+field = 'implementation_digest'
+value = 'sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff'
+
+    @pytest.mark.parametrize(
+        "field,value",
+        [
+            ("task_key", "another-task"),
+            ("stage", "PRE_SEAL"),
+            ("subject_id", "sha256:" + "b" * 64),
+            ("subject_raw_sha256", "sha256:" + "c" * 64),
+            ("registry_id", "sha256:" + "d" * 64),
+            ("activation_profile_digest", "sha256:" + "e" * 64),
+            ("implementation_digest", "sha256:" + "f" * 64),
+            ("receipt_id", "sha256:" + "0" * 64),
+            ("authority_effect", "ADMIT"),
+            ("can_authorize", True),
+            ("unknown_field", "injected"),
+        ],
+    )
+    def test_actual_native_response_tampering_is_refused(monkeypatch, field, value):
+        gate = _gate()
+        original = RustSymbolGameHost.invoke_runtime
+    
+        def tampered(host, action, payload):
+            outcome = original(host, action, payload)
+            wire = json.loads(json.dumps(outcome.unwrap()))
+            decision = wire["result"]
+            decision[field] = value
+            if field != "receipt_id":
+                body = {k: v for k, v in decision.items() if k != "receipt_id"}
+                raw = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+                decision["receipt_id"] = "sha256:" + hashlib.sha256(raw).hexdigest()
+            return Ok(wire)
+    
+        monkeypatch.setattr(RustSymbolGameHost, "invoke_runtime", tampered)
+>       assert gate.evaluate("PRE_DISPATCH", _subject().to_dict()).is_err
+E       AssertionError: assert False
+E        +  where False = Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')).is_err
+E        +    where Ok(value=AntiSkillDecisionV1(stage='PRE_DISPATCH', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27...ion_profile_digest='sha256:2c5aba60a2f32003d1da2f2f5f52c7f065b889ad2857110481463ead69d40d0d', authority_effect='None')) = evaluate('PRE_DISPATCH', {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...})
+E        +      where evaluate = NativeOewasAntiSkillAdapter(binary=WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_s...61c90'))), host=<omega_engine_operating_system.adapters.rust_host.ffi.RustSymbolGameHost object at 0x000002B7754DD7B0>).evaluate
+E        +      and   {'claim_scope': ['candidate_result'], 'evidence_scope': ['task:native-control', 'request:sha256:aaaaaaaaaaaaaaaaaaaaaa...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'], 'producer_identity': 'woland.control', 'verifier_identity': 'native.checker', ...} = to_dict()
+E        +        where to_dict = AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e').to_dict
+E        +          where AntiSkillSubjectV1(claim_scope=('candidate_result',), evidence_scope=('task:native-control', 'request:sha256:aaaaaaaaa...ion='omega.antiskill.subject.v1', subject_id='sha256:54a902c77a8e1726218abcf4742b11bc45493c9899a20c27b2b39e6b495d010e') = _subject()
+
+omega_engine_woland\tests\spine\test_native_anti_skill_ingress.py:161: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_response_tampering_is_refused[task_key-another-task]
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_response_tampering_is_refused[stage-PRE_SEAL]
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_response_tampering_is_refused[subject_id-sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb]
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_response_tampering_is_refused[subject_raw_sha256-sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc]
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_response_tampering_is_refused[registry_id-sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd]
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_response_tampering_is_refused[activation_profile_digest-sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee]
+FAILED omega_engine_woland/tests/spine/test_native_anti_skill_ingress.py::test_actual_native_response_tampering_is_refused[implementation_digest-sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff]
+7 failed, 4 passed in 6.86s

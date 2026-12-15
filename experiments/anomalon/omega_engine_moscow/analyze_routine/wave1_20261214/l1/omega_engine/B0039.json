@@ -1,0 +1,3383 @@
+{
+  "batch_id": "B0039",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0039-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "alpha -- the command-line interface to the Alpha Engine.",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "run: Emit the demonstration receipt (JSON).",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-03",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "verify: Byte-check the Rust receipt against the committed Python receipt (AE-INDEP cross-check).",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "propose [opts] TEXT: Drive a proposal through propose→evaluate→license→ refuse→replay and print the transcript.",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-05",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "serve [ADDR]: (feature \"web\") Serve the demo web page.",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-06",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "reading L|F: Genesis reading (default L).",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-07",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "proposer mock|api: Proposal device (default mock; api needs feature).",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-08",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "license NAME: Name an authority that licenses an in-grammar delta.",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-09",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "LF-normalized: the committed file may be CRLF on disk; verify.py compares the same way.",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            62,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The claim is content equality, not platform line endings.",
+      "scope": "alpha_engine/src/bin/alpha.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/bin/alpha.rs",
+          "sha256": "1ff35c599d17afc8f967b6835da2f3be202c296f827b25778a0bd99651efa65c",
+          "lines": [
+            62,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-11",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No demand or authority is generated here.",
+      "scope": "alpha_engine/src/branch.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/branch.rs",
+          "sha256": "4ebd59dd9b12d6dc2772862238e563dc8714533421d03a2c7560b2dee048f438",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-12",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Run the bounded Driver A demonstration; no receipt file is read or written.",
+      "scope": "alpha_engine/src/branch.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/branch.rs",
+          "sha256": "4ebd59dd9b12d6dc2772862238e563dc8714533421d03a2c7560b2dee048f438",
+          "lines": [
+            384,
+            384
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Declared local candidate grammar: two-item (NewForm, NewInst).",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Independent reimplementation of ../code/candidates.py's grammar.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Narrower than the sealed enumerator (AE-GRAMMAR-BOUND); enough to exhibit the unary mark and the mu1 arity tie inside max_arity.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The items, the delta, and its application are the shared kernel's (omega_wdp::primitives::candidate); only the narrow enumeration and the two cost measures over it live here.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-17",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The grammar is two-item, so there is no item count.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            24,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The two-item delta this grammar produces: a fresh form of arity, and the constant instance of that new form (index base.n_forms()) on endpoint.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-19",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Cost measure 1: the item count.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            45,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Cost measure 2: item count paired with the total new-form arity.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            50,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-21",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Lower a delta to events with the kernel's own translation.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            62,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Replay Impose(req) (if req is present) plus the delta into a computed child.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            67,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The declared base is never mutated.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            67,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-24",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A response is valid if it applies, separates its requirement, and leaves every requirement in the resulting regime separated.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            78,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "All two-item (NewForm, NewInst) deltas on one required endpoint: arity in 1..=max_arity, args a constant tuple on req.i or req.j.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            91,
+            92
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-26",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Valid responses of minimum cost under the chosen measure; every tie retained.",
+      "scope": "alpha_engine/src/candidates.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/candidates.rs",
+          "sha256": "7d2f8300e2e837e67bc743776bb67fc6eedfb754ae327acb6cf9d6ed4a44cd12",
+          "lines": [
+            103,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-27",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Uncheckable cosmic claims are refused.",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-28",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Independent reimplementation of ../code/claim_gate.py; same refusal shape.",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-29",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The reason strings match the Python receipt byte-for-byte.",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-30",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A claim request the engine knows how to grade (or refuse).",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            5,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-31",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A request whose container/kind the engine does not recognize.",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            18,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-32",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The outcome of grading a claim: a status and a plain-language reason.",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            22,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-33",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Nothing here certifies anything but the exact finite fact submitted; every schema the engine has no checker for is REFUSED.",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            29,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-34",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The four worked examples the runner emits, by name (sorted at serialization).",
+      "scope": "alpha_engine/src/claim_gate.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/claim_gate.rs",
+          "sha256": "dbfa2f2c7719888fb309c058ade26cc0d02adac41ffe080e8e160fbd065d5b55",
+          "lines": [
+            75,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-35",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Three-phase engine: proposal, evaluation, authorization.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-36",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Independent reimplementation of ../code/engine.py, on the shared kernel omega_wdp::primitives (events, regime, replay, separability).",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-37",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Evaluation never mutates the declared base and returns an EvalResult; it emits no partial-Decide grade and runs no ledger/gate/custody/claim schema.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-38",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Authorization is a recorded License on a successful apply, not an object-language event.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-39",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A denied license returns None and writes nothing.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-40",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No auto-apply, no tie selection, no endogenous demand generator.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-41",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A negative target_class is a refusal; a non-negative index is not a selector among tied classes -- the child's own proposed delta is applied.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            39,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-42",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "An untrusted offering (LLM or human).",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            50,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-43",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Recording it never changes the regime.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            50,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-44",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The bounds evaluate ran under, so apply_authorized can re-run it.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            65,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-45",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The node's history replays to its recorded regime.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            82,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-46",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Reading L genesis node: the kernel's reading-L history; the requirement is its target, the (0, 1) pair.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            102,
+            103
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-47",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Reading F genesis node: the kernel's reading-F history; the requirement is its target, the (1, 2) pair.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            108,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-48",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Pure evaluation: returns a copy with an EvalResult; the regime is unchanged.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            114,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-49",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "One child per retained evaluation class.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            162,
+            163
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-50",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Apply the child's proposed delta only if the license grants it.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            188,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-51",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A unique class is still a proposal -- it is never auto-applied.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            188,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-52",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "LLM-or-human text occupies the proposal slot only; the regime is unchanged.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            254,
+            254
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-53",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "supply enabled is refused here so a caller cannot pretend a Supply happened.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            265,
+            266
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-54",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Presentation: append a Supply; the regime is unchanged.",
+      "scope": "alpha_engine/src/engine.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/engine.rs",
+          "sha256": "d489d8de82820a8a93afee9f0f9b7bd61c750da6dad62d171bdc889dfc8f7880",
+          "lines": [
+            274,
+            274
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-55",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A claim may be made at or below the grade its evidence attains.",
+      "scope": "alpha_engine/src/grades.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/grades.rs",
+          "sha256": "f3a0260a2f0ec43fb870daee8054ab97c6841219f0d16b25f41db8978c331c45",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-56",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "True iff evidence at evidence_grade may back a claim at claimed_grade.",
+      "scope": "alpha_engine/src/grades.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/grades.rs",
+          "sha256": "f3a0260a2f0ec43fb870daee8054ab97c6841219f0d16b25f41db8978c331c45",
+          "lines": [
+            23,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-57",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The retain-all quotient of evaluated deltas.",
+      "scope": "alpha_engine/src/iso.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/iso.rs",
+          "sha256": "117e59a54dd1f46b27d42040601808511d42f7cd3ad0e174f9f9c7b6d2eafaa7",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-58",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Isomorphism is the shared kernel's (omega_wdp::primitives::canonical): presentation tokens are forgotten, and the bounded search refuses rather than guessing past its declared budget.",
+      "scope": "alpha_engine/src/iso.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/iso.rs",
+          "sha256": "117e59a54dd1f46b27d42040601808511d42f7cd3ad0e174f9f9c7b6d2eafaa7",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-59",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Structural isomorphism up to datum and form renaming.",
+      "scope": "alpha_engine/src/iso.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/iso.rs",
+          "sha256": "117e59a54dd1f46b27d42040601808511d42f7cd3ad0e174f9f9c7b6d2eafaa7",
+          "lines": [
+            11,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-60",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses (Err) when the kernel's permutation budget is exceeded rather than guessing.",
+      "scope": "alpha_engine/src/iso.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/iso.rs",
+          "sha256": "117e59a54dd1f46b27d42040601808511d42f7cd3ad0e174f9f9c7b6d2eafaa7",
+          "lines": [
+            11,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-61",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Partition deltas by pairwise isomorphism of their applied regimes.",
+      "scope": "alpha_engine/src/iso.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/iso.rs",
+          "sha256": "117e59a54dd1f46b27d42040601808511d42f7cd3ad0e174f9f9c7b6d2eafaa7",
+          "lines": [
+            19,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-62",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A tiny JSON value + pretty-printer that reproduces CPython's json.dumps(obj, indent=2, sort_keys=True) byte-for-byte for the value shapes this crate emits (objects, arrays, ints, bools, ASCII strings).",
+      "scope": "alpha_engine/src/jsonfmt.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/jsonfmt.rs",
+          "sha256": "08ff82dd308329a0e1d9e5489f4bb8e43038b385f5fc1793152faf06cca3fe6f",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-63",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Ordered map; iteration is sorted by key, matching sort_keys=True.",
+      "scope": "alpha_engine/src/jsonfmt.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/jsonfmt.rs",
+          "sha256": "08ff82dd308329a0e1d9e5489f4bb8e43038b385f5fc1793152faf06cca3fe6f",
+          "lines": [
+            13,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-64",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Serialize with two-space indentation and sorted keys, plus the trailing newline run.py appends.",
+      "scope": "alpha_engine/src/jsonfmt.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/jsonfmt.rs",
+          "sha256": "08ff82dd308329a0e1d9e5489f4bb8e43038b385f5fc1793152faf06cca3fe6f",
+          "lines": [
+            26,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-65",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The Alpha Engine: a Rust implementation of the Paper 6 harness.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-66",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The harness, its paper and its Python reference live in omega_engine_ppo/architecture_review/099_project_anomalon/000_the_alpha_engine_replayable_harness/ (called \"the harness\" below).",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-67",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This crate separates the three phases, proposal, evaluation and authorization, and makes every refusal visible at the phase boundary, using only the sealed derivation's own events, observations, candidate grammar and refusal discipline.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-68",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "It has no kernel of its own.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-69",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Events, regime, admission, replay, certification, separability, isomorphism and the candidate items are the shared kernel's, omega_wdp::primitives (2026-11-12; before that this crate carried a private copy in kernel.rs and observe.rs).",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-70",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "What lives here is the harness: the narrow two-item grammar, the three phases, the claim gate, the proposal pipeline and the receipt.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-71",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "It is cross-checked against the committed Python receipt, carried here as src/receipts/alpha_engine_receipt.json (a byte twin of the harness's evidence/alpha_engine_receipt.json).",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-72",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "It is not a proved equivalent of 19L57G1 code/derivation/ or of the harness's alpha_engine package.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-73",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A green build is a local receipt, not a proof of an unverified mathematical payload.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-74",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The core depends only on omega_wdp for its kernel.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-75",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The web view and the real language-model backend are opt-in features.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-76",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The proposer, mock or a real model, sits only in the proposal slot.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-77",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It never evaluates, licenses or mutates a regime.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-78",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A real model's output is untrusted text, graded or refused exactly like the mock's.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-79",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "real_api calls an OpenRouter chat model through omega_woland and reads OPENROUTER_API_KEY from the environment or from .env beside this crate's Cargo.toml (covered by the repository .gitignore); the key is never printed.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-80",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "ALPHA_MODEL (default openai/gpt-4o-mini) is optional.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-81",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A real call leaves the machine and costs money; ask before running one.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-82",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Replay and determinism cover the evaluation only; the model call lives at the untrusted boundary, logged, outside the replay.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-83",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It will not change a regime on a proposal, invent an object-language demand, auto-apply a unique minimum, break a tie, or treat a model ranking as a cost measure.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-84",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Those lines stop here as they stop in the harness's paper.md (section 6).",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            1,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-85",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The committed Python receipt, embedded for the byte-for-byte cross-check.",
+      "scope": "alpha_engine/src/lib.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/lib.rs",
+          "sha256": "6d5224eeb48139f28112bbd6da3cb8c9672bfec6d74fae2b6b8dec2b174ba9e7",
+          "lines": [
+            91,
+            91
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-86",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The proposal pipeline: propose → evaluate → (license) → refuse → replay.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-87",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Given an untrusted proposal, it produces a machine-readable transcript that makes every phase boundary and every refusal visible -- which §4.4 says is the most this ontology can offer a language-model system.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-88",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Drive one proposal through the phases.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-89",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "license_granter names an authority that will license an in-grammar delta; None leaves authorization withheld.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-90",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Recording it never changes the regime.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            48,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-91",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Machines, not the proposer, decide.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            54,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-92",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Default reason (the prose-only path); every other arm overrides it.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            68,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-93",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "In-grammar minimum + a named authority: apply under a License.",
+      "scope": "alpha_engine/src/pipeline.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/pipeline.rs",
+          "sha256": "abdbd3625900c28a928936379cdf54c03c383e0cdaaad9a6eefe4519865ea9ed",
+          "lines": [
+            103,
+            103
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-94",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A proposer -- a mock, or a real language model -- sits ONLY here.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-95",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "It emits an untrusted RawProposal; it never evaluates, licenses, or mutates a regime.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-96",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This is the §4.2 contract in code: a language model is a proposal device.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-97",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "What an untrusted proposer suggests, alongside its raw text.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            8,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-98",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "It occupies the proposal slot and nothing more.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            11,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-99",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A prose claim to route through the finite claim schemas.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            13,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-100",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A grammar delta: a fresh form of arity marking one required endpoint.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            15,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-101",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The engine still accepts or rejects it by enumeration, not by style.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            15,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-102",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A token to present via Supply.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            18,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-103",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A request to break a tie by picking one class.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            20,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-104",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "An untrusted offering: the raw text plus a structured suggestion.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            24,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-105",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Anything that can occupy the proposal slot.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            31,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-106",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The proposer's identity, recorded so a receipt says where text came from.",
+      "scope": "alpha_engine/src/proposer.rs name",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            34,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-107",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Produce an untrusted proposal for the given prompt.",
+      "scope": "alpha_engine/src/proposer.rs propose",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-108",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "It maps a prompt to one of a few canned proposals that exercise what the engine can and cannot do.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            40,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-109",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A real language-model proposer, wired via the real_api feature.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            103,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-110",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Its output is untrusted text; the engine grades or refuses it exactly like the mock's.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            103,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-111",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Explicit env file for the key; None reads the process environment only.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            108,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-112",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The PFP task id of a proposer turn.",
+      "scope": "alpha_engine/src/proposer.rs PROPOSER_TASK_ID",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            133,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-113",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The system line tells the model it is only a proposal device; a machine, not the model, will evaluate or refuse whatever it says.",
+      "scope": "alpha_engine/src/proposer.rs PROPOSER_SYSTEM",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            140,
+            143
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-114",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Prepare the PFP task turn for one prompt.",
+      "scope": "alpha_engine/src/proposer.rs prepare_turn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            147,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-115",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Err is the refusal code.",
+      "scope": "alpha_engine/src/proposer.rs prepare_turn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            147,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-116",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Send one prepared turn and return only the answer the turn's check admits.",
+      "scope": "alpha_engine/src/proposer.rs call_model_with",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            164,
+            167
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-117",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Route a proposer's free text into a structured suggestion.",
+      "scope": "alpha_engine/src/proposer.rs route_text",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            202,
+            206
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-118",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The routing is the HARNESS's decision, keyword-based and conservative -- the model never chooses how its own words are treated.",
+      "scope": "alpha_engine/src/proposer.rs route_text",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            202,
+            206
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-119",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Anything cosmic becomes a refusable claim.",
+      "scope": "alpha_engine/src/proposer.rs route_text",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            202,
+            206
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-120",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A capturing fake client; no socket.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            247,
+            247
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-121",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A cosmic overclaim: the engine must refuse it.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            51,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-122",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "The network call is at the untrusted boundary and outside the replay guarantee.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            119,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-123",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Only the answer the prepared PFP turn admits is classified; any structured routing is the harness's decision, never the model's.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            119,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-124",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A reply the turn refuses becomes an error proposal: no raw body is ever classified.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            119,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-125",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The one OpenRouter client lives in omega_woland::providers; this only supplies the prepared turn.",
+      "scope": "alpha_engine/src/proposer.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            189,
+            190
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-126",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that proposer refuses unbound reply.",
+      "scope": "alpha_engine/src/proposer.rs proposer_refuses_unbound_reply",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            308,
+            308
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-127",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that proposer refuses reply bound to another input.",
+      "scope": "alpha_engine/src/proposer.rs proposer_refuses_reply_bound_to_another_input",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            315,
+            315
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-128",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that proposer refuses a body with no content.",
+      "scope": "alpha_engine/src/proposer.rs proposer_refuses_a_body_with_no_content",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/proposer.rs",
+          "sha256": "c2b1011db0bb8f77b3162397c9bd0c2ee47c19a899b2d0536429ef2be4af3d08",
+          "lines": [
+            326,
+            326
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-129",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A tiny local web view over the same engine (feature web).",
+      "scope": "alpha_engine/src/web.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/web.rs",
+          "sha256": "5264ba58926f95eab5cbff7d42582ebbe7050ea55c5547af61bf092d2e931963",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-130",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It serves one page: paste a proposal, pick a reading, optionally name a licensing authority, and watch the phases and refusals render.",
+      "scope": "alpha_engine/src/web.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/web.rs",
+          "sha256": "5264ba58926f95eab5cbff7d42582ebbe7050ea55c5547af61bf092d2e931963",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-131",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The page calls the SAME pipeline::run_proposal the CLI uses -- the model never leaves the proposal slot.",
+      "scope": "alpha_engine/src/web.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/web.rs",
+          "sha256": "5264ba58926f95eab5cbff7d42582ebbe7050ea55c5547af61bf092d2e931963",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-132",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Blocking, single-threaded, zero JS frameworks.",
+      "scope": "alpha_engine/src/web.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/web.rs",
+          "sha256": "5264ba58926f95eab5cbff7d42582ebbe7050ea55c5547af61bf092d2e931963",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-133",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Serve the demo until interrupted.",
+      "scope": "alpha_engine/src/web.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/web.rs",
+          "sha256": "5264ba58926f95eab5cbff7d42582ebbe7050ea55c5547af61bf092d2e931963",
+          "lines": [
+            55,
+            55
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-134",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Pull reading and license out of a /propose?...",
+      "scope": "alpha_engine/src/web.rs parse_query",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/web.rs",
+          "sha256": "5264ba58926f95eab5cbff7d42582ebbe7050ea55c5547af61bf092d2e931963",
+          "lines": [
+            88,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0039-135",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Minimal percent-decoder for the two short query values we accept.",
+      "scope": "alpha_engine/src/web.rs percent_decode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/alpha_engine/src/web.rs",
+          "sha256": "5264ba58926f95eab5cbff7d42582ebbe7050ea55c5547af61bf092d2e931963",
+          "lines": [
+            107,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

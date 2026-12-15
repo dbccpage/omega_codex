@@ -1,4 +1,4 @@
-import BehavioralQuotient
+import Aleph.«1.1.0.0.204.BehavioralQuotient»
 
 /-! Universal necessity lemmas for explicitly declared functional predicates.
 Linking means report factorization on realized presentation fibers. Calibration

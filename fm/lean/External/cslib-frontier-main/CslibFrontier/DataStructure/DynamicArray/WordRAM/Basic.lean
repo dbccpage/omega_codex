@@ -1,0 +1,528 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.WordRAM.Copy
+public import CslibFrontier.Computability.WordRAM.Dynamic
+public import CslibFrontier.DataStructure.StateTransition.Amortized
+import CslibFrontier.Computability.WordRAM.SymbolicExec.Havoc
+import CslibFrontier.Computability.WordRAM.SymbolicExec.Frame
+import CslibFrontier.Tactic.WramOmega
+
+/-!
+# Doubling arrays on the word RAM
+
+A fixed twelve-register append routine uses the charged zeroing allocator and a charged
+copy loop. Old blocks are retained: the space theorem concerns total allocated words over
+append-only histories, rather than reclamation. The abstract state exposes only the list.
+A companion two-instruction indexed read routine and a fixed operation dispatcher connect
+the doubling array to `Cslib.DataStructure` and `Cslib.DataStructure.Amortized`.
+
+## Main definitions
+
+* `Cslib.DataStructure.DynamicArray.WordRAM.ptr`, `Cslib.DataStructure.DynamicArray.WordRAM.dest`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.len`, `Cslib.DataStructure.DynamicArray.WordRAM.idx`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.addr`, `Cslib.DataStructure.DynamicArray.WordRAM.temp`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.one`, `Cslib.DataStructure.DynamicArray.WordRAM.cap`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.frontier`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.arg`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.count`, `Cslib.DataStructure.DynamicArray.WordRAM.zero`:
+  the twelve register names.
+* `Cslib.DataStructure.DynamicArray.WordRAM.copy`, `Cslib.DataStructure.DynamicArray.WordRAM.grow`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.program`: the copy, growth, and append procedures.
+* `Cslib.DataStructure.DynamicArray.WordRAM.getProgram`: the two-instruction indexed read procedure.
+* `Cslib.DataStructure.DynamicArray.WordRAM.initProgram`: charged fifteen-instruction initializer.
+* `Cslib.DataStructure.DynamicArray.WordRAM.dispatch`: fixed append/get operation dispatcher.
+* `Cslib.DataStructure.DynamicArray.WordRAM.Rep`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.BoundedRep`: the live array and allocator frontier
+  invariants.
+* `Cslib.DataStructure.DynamicArray.WordRAM.potential`: natural-valued credit
+  `15 * (2 * |vs| - cap)`.
+* `Cslib.DataStructure.DynamicArray.WordRAM.Op`, `Cslib.DataStructure.DynamicArray.WordRAM.spec`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.implementation`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.charge`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.certificate`,
+  `Cslib.DataStructure.DynamicArray.WordRAM.appendAll`: the `Stateful` specification, dynamic
+  program realization, amortized charge, and bulk-append client.
+
+## Main results
+
+* `Cslib.DataStructure.DynamicArray.WordRAM.Rep.space`: total allocated words `< 4 * vs.length` for
+  nonempty arrays.
+* `Cslib.DataStructure.DynamicArray.WordRAM.grow_exec`: capacity doubling within `15 * cap + 14`
+  instructions.
+* `Cslib.DataStructure.DynamicArray.WordRAM.append_exec`: append correctness, memory preservation,
+  and the `49`-instruction potential inequality.
+* `Cslib.DataStructure.DynamicArray.WordRAM.get_exec`: two-instruction indexed read correctness.
+* `Cslib.DataStructure.DynamicArray.WordRAM.init_exec`: charged initialization of the empty array.
+* `Cslib.DataStructure.DynamicArray.WordRAM.amortized`: `DataStructure.Amortized` certificate for
+  adaptive
+  histories.
+* `Cslib.DataStructure.DynamicArray.WordRAM.run_initialized`: end-to-end adaptive execution from
+  charged initialization with linear total instruction bound and `< 4 * m` space.
+* `Cslib.DataStructure.DynamicArray.WordRAM.run_appendAll`: appending `m` words from an initialized
+  empty array in at most `15 + 52 * m` total instructions and `< 4 * m` total allocated words.
+
+## References
+
+* [Cormen, Leiserson, Rivest and Stein, *Introduction to Algorithms*, Chapter 17][CLRS2009].
+-/
+
+public section
+
+namespace Cslib.DataStructure.DynamicArray.WordRAM
+
+open Cslib.WordRAM
+
+/-- Pointer to the live block. -/
+abbrev ptr : Fin 12 := 0
+/-- New block pointer and operation dispatch tag. -/
+abbrev dest : Fin 12 := 1
+/-- Logical length. -/
+abbrev len : Fin 12 := 2
+/-- Copy/allocation loop cursor. -/
+abbrev idx : Fin 12 := 3
+/-- Temporary address. -/
+abbrev addr : Fin 12 := 4
+/-- Temporary copied value and read output register. -/
+abbrev temp : Fin 12 := 5
+/-- Constant one. -/
+abbrev one : Fin 12 := 6
+/-- Current capacity. -/
+abbrev cap : Fin 12 := 7
+/-- Bump allocator frontier. -/
+abbrev frontier : Fin 12 := 8
+/-- Caller-supplied value to append or index to read. -/
+abbrev arg : Fin 12 := 9
+/-- Requested allocation size. -/
+abbrev count : Fin 12 := 10
+/-- Constant zero. -/
+abbrev zero : Fin 12 := 11
+
+/-- The copy routine embedded in the first seven registers. -/
+@[expose] def copy : Code .standard 12 := ArrayCopy.program.rename (Fin.castLE (by decide))
+
+/-- Allocate twice the capacity, copy the live prefix, and switch the pointer. -/
+@[expose] def grow : Code .standard 12 := ram[
+  count ← cap + cap; ⟪alloc frontier count dest idx zero one⟫; ⟪copy⟫;
+  ptr ← dest; cap ← count ]
+
+/-- Append a word, growing precisely when the array is full. -/
+@[expose] def program : Code .standard 12 := ram[
+  if len = cap then [ ⟪grow⟫ ] else [ temp ← temp ];
+  one ← #1;
+  ⟪writeAt addr ptr len arg⟫; len ← len + one ]
+
+/-- Read the word at the index in `arg` into `temp`. -/
+@[expose] def getProgram : Code .standard 12 := readAt addr temp ptr arg
+
+/-- Allocate the initial one-word block at address zero and install the empty representation. -/
+@[expose] def initProgram : Code .standard 12 := ram[
+  frontier ← #0; count ← #1; len ← #0;
+  ⟪alloc frontier count ptr idx zero one⟫;
+  cap ← count ]
+
+/-- The live prefix, capacity and total allocation. The equalities express the geometric
+allocation series starting with a single cell at address zero. -/
+structure Rep (vs : List ℕ) (x : Data 12) : Prop where
+  length_eq : x.regs len = vs.length
+  capacity_pos : 0 < x.regs cap
+  length_le : vs.length ≤ x.regs cap
+  capacity_le : x.regs cap ≤ max 1 (2 * vs.length)
+  pointer_eq : x.regs ptr + 1 = x.regs cap
+  frontier_eq : x.regs frontier + 1 = 2 * x.regs cap
+  contents : ∀ i : Fin vs.length, x.mem (x.regs ptr + i.val) = vs[i]
+
+/-- `Rep` depends only on `len`, `cap`, `ptr`, `frontier`, and memory. -/
+private theorem Rep.of_eq {vs : List ℕ} {x y : Data 12} (h : Rep vs x)
+    (hlen : y.regs len = x.regs len) (hcap : y.regs cap = x.regs cap)
+    (hptr : y.regs ptr = x.regs ptr) (hfront : y.regs frontier = x.regs frontier)
+    (hmem : y.mem = x.mem) : Rep vs y where
+  length_eq := hlen.trans h.length_eq
+  capacity_pos := hcap ▸ h.capacity_pos
+  length_le := hcap ▸ h.length_le
+  capacity_le := hcap ▸ h.capacity_le
+  pointer_eq := hptr ▸ hcap ▸ h.pointer_eq
+  frontier_eq := hfront ▸ hcap ▸ h.frontier_eq
+  contents i := by rw [hmem, hptr]; exact h.contents i
+
+/-- Capacity and all historically allocated blocks occupy fewer than four words per live
+element once the array is nonempty. -/
+theorem Rep.space {vs : List ℕ} {x : Data 12} (h : Rep vs x) (hne : vs ≠ []) :
+    x.regs frontier < 4 * vs.length := by
+  obtain ⟨_, hcap_pos, _, hcap_le, _, hfront_eq, _⟩ := h
+  have := List.length_pos_iff.mpr hne
+  omega
+
+/-- The doubled frontier bound `x.regs frontier + 2 * x.regs cap` is bounded by `8 * vs.length + 3`
+for every represented state. -/
+private theorem Rep.frontier_add_two_cap_le {vs : List ℕ} {x : Data 12} (h : Rep vs x) :
+    x.regs frontier + 2 * x.regs cap ≤ 8 * vs.length + 3 := by
+  have := h.capacity_le
+  have := h.frontier_eq
+  omega
+
+/-- The natural-valued credit used to pay for allocation and copying. -/
+@[expose] def potential (vs : List ℕ) (x : Data 12) : ℕ := 15 * (2 * vs.length - x.regs cap)
+
+/-- The exact copy contract lifts to a larger register file without charging a meta-level call. -/
+private theorem copy_exec {w : ℕ} (x : Data 12) (h1 : Fits w 1)
+    (hs : Fits w (x.regs ptr + x.regs len))
+    (hd : Fits w (x.regs dest + x.regs len))
+    (hdisj : x.regs ptr + x.regs len ≤ x.regs dest) :
+    ∃ y, ExecWithin w copy x y (7 * x.regs len + 4) ∧
+      y.mem = ArrayCopy.copyPrefix x.mem (x.regs ptr) (x.regs dest) (x.regs len) := by
+  let f : Fin 7 → Fin 12 := Fin.castLE (by decide)
+  obtain ⟨y, he, hm, _⟩ := ArrayCopy.exec (x.comap f) h1 hs hd hdisj
+  exact ⟨y.extend f x, he.rename (Fin.castLE_injective _), hm⟩
+
+/-- A growth phase preserves the live values and sets aside a zeroed block, charging both
+allocation and copying. The resulting capacity, frontier, and frame are explicit. -/
+theorem grow_exec {w : ℕ} (x : Data 12) (h1 : Fits w 1)
+    (hn : x.regs len = x.regs cap) (hp : x.regs ptr + x.regs len ≤ x.regs frontier)
+    (hw : Fits w (x.regs frontier + 2 * x.regs cap)) :
+    ∃ y, ExecWithin w grow x y (15 * x.regs cap + 14) ∧
+      y.regs ptr = x.regs frontier ∧ y.regs cap = 2 * x.regs cap ∧
+      y.regs frontier = x.regs frontier + 2 * x.regs cap ∧
+      (∀ i < x.regs len, y.mem (y.regs ptr + i) = x.mem (x.regs ptr + i)) ∧
+      (∀ a, a < x.regs frontier ∨ x.regs frontier + 2 * x.regs cap ≤ a → y.mem a = x.mem a) := by
+  wram_exec * [grow]
+  refine WP.of_execWithin (alloc_exec (by decide) h1 (by wram_simp; fits)).within ?_
+  change WP w _ ((((((Data.mk _ (clear _ _ _)).set zero 0).set one 1).set dest _).set
+    frontier _).set idx _) _
+  wram_exec *
+  wram_call (copy_exec _ h1 ..) framed with v m hzm
+  wram_exec *
+  refine ⟨?_, ?_, ?_, fun i hi => ?_, fun b hb => ?_⟩
+  all_goals wram_simp [hzm]
+  any_goals omega
+  · rw [ArrayCopy.copyPrefix_read hi]
+    exact clear_of_not_owns (by wram_omega)
+  · rw [ArrayCopy.copyPrefix_outside (by omega)]
+    exact clear_of_not_owns (by wram_omega)
+
+/-- Appending a word preserves the doubling-array invariant, modifies only cells in
+`[x.regs ptr, y.regs frontier)` (hence only within `[0, y.regs frontier)`), and satisfies the
+potential-method amortized bound with constant `49`. -/
+theorem append_exec {w : ℕ} {vs : List ℕ} {x : Data 12} (hr : Rep vs x)
+    (hw : Fits w (x.regs frontier + 2 * x.regs cap)) :
+    ∃ y n, Exec w program x y n ∧
+      Rep (vs ++ [x.regs arg]) y ∧
+      (∀ a, a < x.regs ptr ∨ y.regs frontier ≤ a → y.mem a = x.mem a) ∧
+      n + potential (vs ++ [x.regs arg]) y ≤ 49 + potential vs x ∧
+      n + potential (vs ++ [x.regs arg]) y - potential vs x ≤ 49 := by
+  have ⟨hlen_eq, hcap_pos, hlen_le, hcap_le, hptr_eq, hfront_eq, _⟩ := hr
+  wram_exec * [program, writeAt]
+  case pos =>
+    obtain ⟨z, ⟨t, ht, hz⟩, hz_ptr, hz_cap, hz_front, hz_copy, hz_frame⟩ :=
+      grow_exec x (by fits) (hlen_eq.trans hc) (by omega) hw
+    have hz_len : z.regs len = x.regs len := by regs_frame
+    have hz_arg : z.regs arg = x.regs arg := by regs_frame
+    refine WP.Exact.of_exec hz ?_
+    wram_exec * [writeAt, hz_ptr, hz_len, hz_arg]
+    refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, fun i => ?_⟩, ?_, ?_, ?_⟩
+    all_goals wram_simp [hz_ptr, hz_cap, hz_front, potential, List.length_append,
+      List.length_singleton, hlen_eq]
+    any_goals omega
+    · rcases lt_or_eq_of_le (Nat.lt_succ_iff.mp (by simpa using i.isLt)) with hi | hi
+      · wram_simp
+        rw [← hz_ptr, hz_copy _ (by omega)]
+        exact (hr.contents ⟨i, hi⟩).trans (List.getElem_append_left hi).symm
+      · wram_simp
+        simp [hi]
+    · intro a ha
+      wram_simp
+      exact hz_frame a (by omega)
+  case neg =>
+    refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, fun i => ?_⟩, ?_, ?_, ?_⟩
+    all_goals wram_simp [potential, List.length_append, List.length_singleton, hlen_eq]
+    any_goals omega
+    · rcases lt_or_eq_of_le (Nat.lt_succ_iff.mp (by simpa using i.isLt)) with hi | hi
+      · wram_simp
+        exact (hr.contents ⟨i, hi⟩).trans (List.getElem_append_left hi).symm
+      · wram_simp
+        simp [hi]
+    · intro a ha
+      wram_simp
+
+/-- Indexed read returns `vs[x.regs arg]` in `temp` in two instructions without changing the
+representation, memory, or potential. -/
+theorem get_exec {w : ℕ} {vs : List ℕ} {x : Data 12} (hr : Rep vs x)
+    (hi : x.regs arg < vs.length) (hw : Fits w (x.regs frontier)) :
+    ∃ y, Exec w getProgram x y 2 ∧
+      y.regs temp = vs.getD (x.regs arg) 0 ∧
+      Rep vs y ∧ y.mem = x.mem ∧ potential vs y = potential vs x := by
+  have ⟨_, hcap_pos, hlen_le, hcap_le, hptr_eq, hfront_eq, hcont⟩ := hr
+  refine ⟨_, readAt_exec (by fits), ?_,
+    hr.of_eq rfl rfl rfl rfl rfl, rfl, rfl⟩
+  exact (hcont ⟨x.regs arg, hi⟩).trans (by simp [List.getD_eq_getElem?_getD, hi])
+
+/-- Charged initialization allocates the initial one-word block at address zero in fifteen
+instructions, establishing `Rep []` with zero potential and frontier `1`. -/
+theorem init_exec {w : ℕ} (x : Data 12) (h1 : Fits w 1) :
+    ∃ y, Exec w initProgram x y 15 ∧
+      Rep [] y ∧ y.regs frontier = 1 ∧ potential [] y = 0 ∧
+      y.mem 0 = 0 ∧ (∀ a, 1 ≤ a → y.mem a = x.mem a) := by
+  wram_exec * [initProgram]
+  refine WP.Exact.of_exec (alloc_exec (by decide) h1 (by wram_simp; exact h1)) ?_
+  change WP.Exact w _ ((((((Data.mk _ (clear _ _ _)).set zero 0).set one 1).set ptr _).set
+    frontier _).set idx _) _
+  wram_exec *
+  refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, fun i => Fin.elim0 i⟩, ?_, ?_, ?_, fun a ha => ?_⟩
+  all_goals wram_simp [potential, clear, List.length_nil]
+  · omega
+  · exact ite_eq_right_iff.mpr fun _ => by omega
+
+/-! ## Connection to `Cslib.DataStructure` and `Cslib.DataStructure.Amortized` -/
+
+/-- Doubling-array operations: append a word at the end or read an existing index. -/
+inductive Op where
+  /-- Append a word to the array. -/
+  | append (value : ℕ)
+  /-- Read the word at a zero-based index. -/
+  | get (index : ℕ)
+  deriving DecidableEq, Repr
+
+/-- Return type for each `Op`. -/
+abbrev Op.Result : Op → Type
+  | .append _ => Unit
+  | .get _ => ℕ
+
+/-- Mathematical specification of a bounded-word dynamic array.
+Appending requires the value and the worst-case doubled frontier bound `8 * vs.length + 4`
+to fit in a machine word; indexed reads require a valid index fitting a machine word. -/
+abbrev spec (w : ℕ) : DataStructure.StateTransitionSpec :=
+  DataStructure.StateTransitionSpec.ofFn (State := List ℕ) (Op := Op) (Result := Op.Result)
+    (fun vs => fun
+      | .append v => (vs ++ [v], ())
+      | .get i => (vs, vs[i]?.getD 0))
+    (fun vs => fun
+      | .append v => Fits w v ∧ Fits w (8 * vs.length + 4)
+      | .get i => i < vs.length ∧ Fits w i)
+
+/-- Fixed operation dispatcher: `dest = 0` runs `program` (append), `dest = 1` runs `getProgram`. -/
+@[expose] def dispatch : Code .standard 12 := ram[
+  zero ← #0;
+  if dest = zero then [ ⟪program⟫ ] else [ ⟪getProgram⟫ ] ]
+
+/-- Register calling convention for `dispatch`. -/
+@[expose] def implementation (w : ℕ) : DynamicProgram (spec w) 12 where
+  code := dispatch
+  output := temp
+  input i := i == dest || i == arg
+  encode o i := if i = dest then
+      match o with | .append _ => 0 | .get _ => 1
+    else
+      match o with | .append v => v | .get idx => idx
+  resultBank _ := temp
+  resultType o := match o with
+    | .append _ => .unit
+    | .get _ => .nat
+  resultType_eq o := by cases o <;> rfl
+
+@[simp] theorem decode_append (w v : ℕ) (regs : Fin 12 → ℕ) :
+    (implementation w).decode (.append v) regs = some () := rfl
+
+@[simp] theorem decode_get (w i : ℕ) (regs : Fin 12 → ℕ) :
+    (implementation w).decode (.get i) regs = some (regs temp) := rfl
+
+/-- Bounded-word doubling-array representation for `DynamicCertificate`. -/
+structure BoundedRep (w : ℕ) (vs : List ℕ) (x : Data 12) : Prop where
+  bounded : x.Bounded w
+  rep : Rep vs x
+
+/-- Amortized instruction charge per operation, including dispatch and final halt. -/
+@[expose] def charge : Op → ℕ
+  | .append _ => 52
+  | .get _ => 6
+
+/-- Encoded arguments fit the word width whenever `1` fits and the operation is valid. -/
+theorem arguments_fit {w : ℕ} (h1 : Fits w 1) {vs : List ℕ} (o : Op)
+    (hv : (spec w).valid vs o) (i : Fin 12) : Fits w ((implementation w).encode o i) := by
+  cases o with
+  | append v => by_cases hi : i = dest <;> simp [implementation, hi, fits_zero, hv.1]
+  | get idx => by_cases hi : i = dest <;> simp [implementation, hi, h1, hv.2]
+
+/-- Argument delivery preserves `Rep` because `dest` and `arg` are not persistent representation
+registers. -/
+private theorem prepare_rep {vs : List ℕ} {x : Data 12} (hr : Rep vs x) (w : ℕ) (o : Op) :
+    Rep vs ((implementation w).prepare o x) := by
+  refine hr.of_eq ?_ ?_ ?_ ?_ rfl <;> simp +decide [implementation, DynamicProgram.prepare]
+
+/-- Every admissible operation executes `dispatch`, preserves `BoundedRep`, modifies only
+cells below `y.regs frontier`, and satisfies the potential inequality with `charge o`
+(counting the final halt). -/
+theorem dispatch_exec {w : ℕ} (h1 : Fits w 1) {vs : List ℕ} {x : Data 12}
+    (hr : BoundedRep w vs x) (o : Op) (hv : (spec w).valid vs o) :
+    ∃ y n, Exec w dispatch ((implementation w).prepare o x) y n ∧
+      (implementation w).decode o y.regs = some ((spec w).stepFn vs o).2 ∧
+      BoundedRep w ((spec w).stepFn vs o).1 y ∧
+      (∀ a, y.regs frontier ≤ a → y.mem a = x.mem a) ∧
+      (n + 1) + potential ((spec w).stepFn vs o).1 y ≤ charge o + potential vs x := by
+  let x₀ := (implementation w).prepare o x
+  have hx₀_bounded : x₀.Bounded w :=
+    (implementation w).prepare_bounded hr.bounded (fun i _ => arguments_fit h1 o hv i)
+  have hx₀_rep : Rep vs x₀ := prepare_rep hr.rep w o
+  let x₁ := x₀.set zero 0
+  have hx₁_rep : Rep vs x₁ := hx₀_rep.of_eq rfl rfl rfl rfl rfl
+  have hpot₁ : potential vs x₁ = potential vs x := rfl
+  refine WP.Exact.bounded hx₀_bounded ?_
+  unfold dispatch
+  cases o with
+  | append v =>
+    have harg : x₁.regs arg = v := rfl
+    have hw : Fits w (x₁.regs frontier + 2 * x₁.regs cap) := by
+      fits [hv.2, hx₁_rep.frontier_add_two_cap_le]
+    obtain ⟨y, n, he, hy_rep, hy_frame, hy_pot, _⟩ := append_exec hx₁_rep hw
+    rw [harg] at hy_rep hy_pot
+    wram_exec * [show ((implementation w).prepare (.append v) x).regs dest = 0 from rfl]
+    refine WP.Exact.of_exec he fun hb =>
+      ⟨rfl, ⟨hb, hy_rep⟩, fun a ha => hy_frame a (.inr ha), ?_⟩
+    dsimp only [charge]; omega
+  | get idx =>
+    have harg : x₁.regs arg = idx := rfl
+    obtain ⟨y, he, htemp, hy_rep, hy_mem, hy_pot⟩ :=
+      get_exec hx₁_rep (harg ▸ hv.1) (hr.bounded.1 frontier)
+    wram_exec * [show ((implementation w).prepare (.get idx) x).regs dest = 1 from rfl]
+    refine WP.Exact.of_exec he fun hb =>
+      ⟨by simp [htemp, harg, spec], ⟨hb, hy_rep⟩, fun a _ => congrFun hy_mem a, ?_⟩
+    dsimp only [charge]; omega
+
+/-- Semantic realization certificate for the bounded-word dynamic array. -/
+@[expose] def certificate {w : ℕ} (h1 : Fits w 1) : DynamicCertificate (implementation w) w :=
+  DynamicCertificate.ofFn
+    (rep := BoundedRep w)
+    (bounded := fun h => h.bounded)
+    (arguments_fit := fun o hv i _ => arguments_fit h1 o hv i)
+    (execute := fun o hr hv => by
+      obtain ⟨y, n, he, ha, hy, _⟩ := dispatch_exec h1 hr o hv
+      exact ⟨y, n, he, ha, hy⟩)
+
+/-- Amortized instruction-cost certificate for the dynamic array (`52` per append, `6` per get,
+including dispatch and final halt). -/
+theorem amortized {w : ℕ} (h1 : Fits w 1) :
+    DataStructure.Amortized (certificate h1).impl
+      DynamicProgram.OperationTrace.instructions potential (fun _ o => charge o) :=
+  DataStructure.Amortized.ofFn fun hr hv he => by
+    obtain ⟨z, n, hz, _, _, _, hpot⟩ := dispatch_exec h1 hr _ hv
+    obtain ⟨rfl, hk⟩ := he.eq_of_exec hz
+    exact hk ▸ hpot
+
+/-- Uniform amortized instruction-cost certificate (`52` instructions per operation). -/
+theorem amortized_uniform {w : ℕ} (h1 : Fits w 1) :
+    DataStructure.Amortized (certificate h1).impl
+      DynamicProgram.OperationTrace.instructions potential (fun _ _ => 52) :=
+  DataStructure.Amortized.ofFn fun {vs c o a c' trace} hr hv he => by
+    obtain ⟨s', hstep, _, h⟩ := (amortized h1).step hr hv he
+    obtain rfl : s' = ((spec w).stepFn vs o).1 := congrArg Prod.fst hstep
+    cases o <;> simp only [charge] at h ⊢ <;> omega
+
+/-- Every concrete call modifies only cells below `y.regs frontier`. -/
+theorem modifies {w : ℕ} (h1 : Fits w 1) {vs : List ℕ} {x y : Data 12} {o : Op}
+    {a : (spec w).Result o} {trace : DynamicProgram.OperationTrace}
+    (hr : BoundedRep w vs x) (hv : (spec w).valid vs o)
+    (he : (implementation w).ExecOp w x o a y trace) :
+    Modifies (Finset.range (y.regs frontier)) x.mem y.mem := by
+  obtain ⟨_, _, hz, _, _, hf, _⟩ := dispatch_exec h1 hr o hv
+  obtain ⟨rfl, _⟩ := he.eq_of_exec hz
+  exact fun addr haddr => hf addr (Nat.le_of_not_lt (Finset.mem_range.not.mp haddr))
+
+/-- Disjoint heap assertions above `y.regs frontier` survive every dynamic-array call. -/
+theorem frame {w : ℕ} (h1 : Fits w 1) {vs : List ℕ} {x y : Data 12} {o : Op}
+    {a : (spec w).Result o} {trace : DynamicProgram.OperationTrace}
+    (hr : BoundedRep w vs x) (hv : (spec w).valid vs o)
+    (he : (implementation w).ExecOp w x o a y trace)
+    {Q : HeapAssertion} (hQ : Q.holds x.mem)
+    (hd : Disjoint Q.footprint (Finset.range (y.regs frontier))) : Q.holds y.mem :=
+  HeapAssertion.frame hQ hd (modifies h1 hr hv he)
+
+/-- Every admissible adaptive client executes with total instructions bounded by `52` per
+operation plus initial credit, retaining final credit and the `< 4 * m` space invariant. -/
+theorem run_client {w : ℕ} (h1 : Fits w 1) {α : Type} (p : (spec w).Client α)
+    {vs : List ℕ} {x : Data 12} (hr : BoundedRep w vs x)
+    (hv : (spec w).ValidHistory vs ((spec w).clientHistory vs p)) :
+    ∃ y traces, DataStructure.Executes ((implementation w).ExecOp w) p x
+        ((spec w).clientResult vs p) y traces ∧
+      BoundedRep w ((spec w).clientState vs p) y ∧
+      DataStructure.total DynamicProgram.OperationTrace.instructions traces +
+        potential ((spec w).clientState vs p) y ≤
+          ((spec w).clientHistory vs p).length * 52 + potential vs x ∧
+      (((spec w).clientState vs p) ≠ [] →
+        y.regs frontier < 4 * ((spec w).clientState vs p).length) := by
+  obtain ⟨y, traces, he, hy, hb⟩ := (amortized_uniform h1).exists_executes_const p hr hv
+  exact ⟨y, traces, he, hy, hb, fun hne => hy.rep.space hne⟩
+
+/-- Starting from arbitrary bounded machine data, run `initProgram` (15 instructions) followed
+by any admissible adaptive client `p`. Total instructions across initialization and `m` operations
+are at most `15 + 52 * m`, and the allocator frontier is `< 4 * n` whenever the final list of
+length `n` is nonempty. -/
+theorem run_initialized {w : ℕ} (h1 : Fits w 1) {α : Type} (p : (spec w).Client α)
+    {x : Data 12} (hx : x.Bounded w)
+    (hv : (spec w).ValidHistory [] ((spec w).clientHistory [] p)) :
+    ∃ ready y traces, Exec w initProgram x ready 15 ∧
+      DataStructure.Executes ((implementation w).ExecOp w) p ready
+        ((spec w).clientResult [] p) y traces ∧
+      BoundedRep w ((spec w).clientState [] p) y ∧
+      15 + DataStructure.total DynamicProgram.OperationTrace.instructions traces +
+        potential ((spec w).clientState [] p) y ≤
+          15 + ((spec w).clientHistory [] p).length * 52 ∧
+      (((spec w).clientState [] p) ≠ [] →
+        y.regs frontier < 4 * ((spec w).clientState [] p).length) := by
+  obtain ⟨ready, hi, hr_init, _, hpot_init, _, _⟩ := init_exec x h1
+  obtain ⟨y, traces, he, hy, hb, hspace⟩ := run_client h1 p ⟨hi.bounded hx, hr_init⟩ hv
+  exact ⟨ready, y, traces, hi, he, hy, by omega, hspace⟩
+
+/-- Client that appends each element of `us` in order. -/
+@[expose] def appendAll {w : ℕ} : List ℕ → (spec w).Client Unit
+  | [] => .pure ()
+  | v :: us => .liftBind (.append v) fun _ => appendAll us
+
+/-- Mathematical execution of `appendAll` appends `us` to `vs` and records `us.map Op.append`. -/
+@[simp]
+theorem runClient_appendAll (w : ℕ) (vs us : List ℕ) :
+    (spec w).runClient vs (appendAll us) = ((), vs ++ us, us.map Op.append) := by
+  induction us generalizing vs with
+  | nil => simp [appendAll]
+  | cons v us ih => simp [appendAll, spec, ih (vs ++ [v]), List.append_assoc]
+
+/-- `appendAll us` is admissible from `vs` whenever every element of `us` fits `w` and
+`8 * (vs.length + us.length) + 4` fits `w`. -/
+theorem validHistory_appendAll {w : ℕ} {vs us : List ℕ}
+    (hvals : ∀ v ∈ us, Fits w v) (hlen : Fits w (8 * (vs.length + us.length) + 4)) :
+    (spec w).ValidHistory vs ((spec w).clientHistory vs (appendAll us)) := by
+  induction us generalizing vs with
+  | nil => trivial
+  | cons v us ih =>
+    simp only [appendAll, DataStructure.StateTransitionSpec.clientHistory,
+      DataStructure.StateTransitionSpec.runClient_liftBind,
+      DataStructure.StateTransitionSpec.validHistory_cons, spec]
+    simp only [List.length_cons] at hlen
+    exact ⟨⟨hvals v (List.mem_cons_self ..), by fits⟩,
+      ih (fun u hu => hvals u (List.mem_cons_of_mem v hu))
+        (by simp only [List.length_append, List.length_cons, List.length_nil]; fits)⟩
+
+/-- Any sequence of `m = vs.length` appends starting from the charged initializer executes in at
+most `15 + 52 * m` total charged instructions and uses fewer than `4 * m` total allocated words
+whenever `vs ≠ []`. -/
+theorem run_appendAll {w : ℕ} (h1 : Fits w 1) {vs : List ℕ} {x : Data 12}
+    (hx : x.Bounded w) (hvals : ∀ v ∈ vs, Fits w v)
+    (hlen : Fits w (8 * vs.length + 4)) :
+    ∃ ready y traces, Exec w initProgram x ready 15 ∧
+      DataStructure.Executes ((implementation w).ExecOp w) (appendAll vs) ready () y traces ∧
+      BoundedRep w vs y ∧
+      15 + DataStructure.total DynamicProgram.OperationTrace.instructions traces +
+        potential vs y ≤ 15 + vs.length * 52 ∧
+      (vs ≠ [] → y.regs frontier < 4 * vs.length) := by
+  simpa [DataStructure.StateTransitionSpec.clientResult,
+    DataStructure.StateTransitionSpec.clientState,
+    DataStructure.StateTransitionSpec.clientHistory] using
+    run_initialized h1 (appendAll vs) hx (validHistory_appendAll hvals (by simpa using hlen))
+
+end Cslib.DataStructure.DynamicArray.WordRAM
+
+end

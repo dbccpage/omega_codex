@@ -1,0 +1,14 @@
+{
+  "schema": "woland.w014.archive.v1",
+  "authority_effect": null,
+  "authorized_by": null,
+  "wave_id": "W-014",
+  "w_run_certificate": false,
+  "note": "Directory move after T-W014-001 passed. This file is not a committed-source W-RUN certificate.",
+  "from": "anomalon/omega_engine/woland_versions",
+  "to": "experiments/anomalon/omega_engine_moscow/_archive/woland_versions",
+  "roadmap_text_edited": false,
+  "test_command": "py -3.12 -m pytest experiments/anomalon/omega_engine_moscow/tests/test_woland_versions_roadmap.py",
+  "test_exit": 0,
+  "tests_passed": 4
+}

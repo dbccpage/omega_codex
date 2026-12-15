@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:simplicial_group:v0.1.0
+title: Simplicial Group Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: simplicial_group
+  symbol: G_• with d_i, s_i as group homomorphisms
+  ascii_symbol: simplicial_group
+  notation: G_• with d_i, s_i as group homomorphisms
+  domain:
+  - 'groups: sequence of groups G_n for n ≥ 0'
+  - 'face_maps: group homomorphisms d_i: G_n → G_{n-1}'
+  - 'degeneracy_maps: group homomorphisms s_i: G_n → G_{n+1}'
+  codomain:
+    description: 'A sequence of groups G_n (n ≥ 0) with face maps d_i: G_n → G_{n-1} (0 ≤ i ≤ n) and degeneracy maps s_i: G_n → G_{n+1} (0 ≤ i ≤ n), all being group homomorphisms.
+
+      '
+requirements:
+  required_structures:
+  - Each G_n must be a valid group
+  - All face and degeneracy maps must be group homomorphisms
+  - Simplicial identities must be satisfied by structure maps
+  - Artifact hash must be deterministic (SHA-256)
+laws:
+- 'Face and degeneracy maps satisfy the standard simplicial identities: d_i ∘ d_j = d_{j-1} ∘ d_i if i < j, s_i ∘ s_j = s_{j+1} ∘ s_i if i ≤ j, d_i ∘ s_j = s_{j-1} ∘ d_i if i < j, d_j ∘ s_j = id = d_{j+1} ∘ s_j, d_i ∘ s_j = s_j ∘ d_{i-1} if i > j+1.
+
+  '
+- 'All face maps d_i and degeneracy maps s_i are group homomorphisms: d_i(g · h) = d_i(g) · d_i(h) and s_i(g · h) = s_i(g) · s_i(h).
+
+  '
+- 'Every horn in a simplicial group has a unique filler (automatic consequence of the group structure).
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All computations fully deterministic
+  - Validators are content-addressed
+relationships:
+- urn:math:contract:Group:v1.0.0 serves as Provides the group structure for each G_n
+- urn:math:contract:GroupHomomorphism:v1.0.0 serves as Face and degeneracy maps must be group homomorphisms
+- urn:math:contract:SimplicialObject:v1.0.0 serves as Underlying simplicial structure
+negative_tests:
+- Groups G_n are not valid groups
+- Face or degeneracy maps not respecting group operation
+- Simplicial identities do not hold
+doctrine:
+  summary: A simplicial group is a simplicial object in the category of groups. Simplicial groups model loop spaces and are automatically Kan complexes. They form a model category Quillen equivalent to topological spaces.
+  non_role:
+  - Simplicial sets without group structure
+  - Non-simplicial group objects
+  - Topological groups (unless via geometric realization)
+wip:
+- Free simplicial groups and Milnor's FK construction
+- Relationship to crossed modules
+- Simplicial Lie groups and smooth homotopy theory
+- Kan condition is automatic for simplicial groups (structural property)
+- Need to implement Moore complex normalization algorithm
+- Classifying space construction requires careful dimension handling

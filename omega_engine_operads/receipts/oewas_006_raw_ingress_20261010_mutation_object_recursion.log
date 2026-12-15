@@ -1,0 +1,22 @@
+   Compiling omega_prompt_civilization v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_prompt_civilization)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.56s
+     Running tests\pharmacy_raw_binding_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\pharmacy_raw_binding_contract-24bba29bf72b0d6a.exe)
+
+running 1 test
+test duplicate_nested_keys_are_refused_in_maps_and_arrays ... FAILED
+
+failures:
+
+---- duplicate_nested_keys_are_refused_in_maps_and_arrays stdout ----
+
+thread 'duplicate_nested_keys_are_refused_in_maps_and_arrays' (30540) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    duplicate_nested_keys_are_refused_in_maps_and_arrays
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p omega_prompt_civilization --test pharmacy_raw_binding_contract`

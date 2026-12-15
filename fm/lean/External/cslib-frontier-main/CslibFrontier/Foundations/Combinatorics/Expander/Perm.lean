@@ -1,0 +1,176 @@
+/-
+Copyright (c) 2026 Bolton Bailey, Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Bolton Bailey, Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Foundations.Combinatorics.Expander.Cheeger
+import CslibFrontier.Foundations.Data.Finset.CardFilter
+import CslibFrontier.Foundations.Data.Finset.Expect
+import CslibFrontier.Tactic.LinarithCast
+
+/-!
+# Regular multigraphs of permutations
+
+A family `σ : K → Equiv.Perm V` of permutations of the vertices gives a regular multigraph of degree
+`2 |K|` (`ofPerms`): at every vertex `v`, each permutation `σ k` contributes an edge to `σ k v` and,
+as the other end of the edge from `(σ k)⁻¹ v`, an edge to `(σ k)⁻¹ v`. Following an edge forwards
+along `σ k` and then backwards along `(σ k)⁻¹` returns to its start, so the rotation map is an
+involution. When the permutations are the actions of the generators of a group, this is the Schreier
+graph of the action with respect to the generators and their inverses
+[Hoory, Linial and Wigderson, Section 11.1.2][HooryLinialWigderson2006].
+
+The edges leaving a set `S` of vertices are counted exactly by how many points of `S` each
+permutation moves out of `S`: `σ k` moves as many points of `S` out of `S` as its inverse does, and
+each such point is the start of an edge leaving `S` (`card_interedges_compl_ofPerms`). So if every
+set of at most half of the vertices has a constant fraction of its points moved out of it by the
+permutations, the multigraph is an edge expander (`le_edgeExpansion_ofPerms`). Random permutations
+have this property (`Cslib.exists_perms_card_le_mul_card_filter_notMem`): their multigraph is the
+permutation model of random regular graphs
+[Hoory, Linial and Wigderson, Section 7.2.1][HooryLinialWigderson2006], and random regular graphs
+are expanders [Hoory, Linial and Wigderson, Theorem 4.16][HooryLinialWigderson2006]
+[Arora and Barak, Chapter 21][AroraBarak09].
+
+## Main definitions
+
+* `Cslib.RotationMap.ofPerms`: the regular multigraph of a family of permutations.
+
+## Main results
+
+* `Cslib.RotationMap.card_interedges_compl_ofPerms`: the edges leaving a set count the points the
+  permutations move out of it, twice.
+* `Cslib.RotationMap.le_edgeExpansion_ofPerms`: a lower bound on these counts for every set of at
+  most half of the vertices bounds the edge expansion.
+* `Cslib.RotationMap.expect_mul_walk_ofPerms`: the Dirichlet form of the walk is the total squared
+  change of a function along the permutations.
+* `Cslib.RotationMap.secondEigenvalue_ofPerms_le`: a Poincaré inequality for the permutations
+  bounds the second eigenvalue.
+
+## References
+
+* [S. Hoory, N. Linial, A. Wigderson, *Expander graphs and their
+  applications*][HooryLinialWigderson2006]
+* [S. Arora, B. Barak, *Computational Complexity: A Modern Approach*][AroraBarak09]
+-/
+
+@[expose] public section
+
+namespace Cslib.RotationMap
+
+open Finset
+open scoped BigOperators
+
+variable {V K : Type*}
+
+/-- The regular multigraph of a family `σ : K → Equiv.Perm V` of permutations, of degree `2 |K|`, as
+in the permutation model of random regular graphs
+[Hoory, Linial and Wigderson, Section 7.2.1][HooryLinialWigderson2006]: the edge `(k, false)` at `v`
+leads to `σ k v`, where it is the edge `(k, true)`, which leads back along the inverse permutation.
+-/
+def ofPerms (σ : K → Equiv.Perm V) : RotationMap V (K × Bool) where
+  rot
+    | (v, (k, true)) => ((σ k).symm v, (k, false))
+    | (v, (k, false)) => (σ k v, (k, true))
+  rot_involutive := by
+    rintro ⟨v, k, _ | _⟩ <;> simp
+
+variable (σ : K → Equiv.Perm V)
+
+/-- The rotation map of `ofPerms σ` on a forward edge. -/
+@[simp]
+theorem rot_ofPerms_false (v : V) (k : K) :
+    (ofPerms σ).rot (v, (k, false)) = (σ k v, (k, true)) :=
+  rfl
+
+/-- The rotation map of `ofPerms σ` on a backward edge. -/
+@[simp]
+theorem rot_ofPerms_true (v : V) (k : K) :
+    (ofPerms σ).rot (v, (k, true)) = ((σ k).symm v, (k, false)) :=
+  rfl
+
+/-- The forward edge labelled `k` at `v` leads to `σ k v`. -/
+@[simp]
+theorem neighbor_ofPerms_false (v : V) (k : K) : (ofPerms σ).neighbor v (k, false) = σ k v :=
+  rfl
+
+/-- The backward edge labelled `k` at `v` leads to `(σ k)⁻¹ v`. -/
+@[simp]
+theorem neighbor_ofPerms_true (v : V) (k : K) :
+    (ofPerms σ).neighbor v (k, true) = (σ k).symm v :=
+  rfl
+
+/-- A permutation moves as many points of a finite set out of the set as its inverse does. -/
+private theorem card_filter_symm_apply_notMem [DecidableEq V] (τ : Equiv.Perm V)
+    (S : Finset V) : #{v ∈ S | τ.symm v ∉ S} = #{v ∈ S | τ v ∉ S} := by
+  have h : #{v ∈ S | τ.symm v ∈ S} = #{v ∈ S | τ v ∈ S} := by
+    refine card_equiv τ.symm fun v => ?_
+    simp only [mem_filter, Equiv.apply_symm_apply, and_comm]
+  rw [card_filter_not, card_filter_not, h]
+
+variable [Fintype V] [DecidableEq V] [Fintype K]
+
+/-- **The edges leaving a set** in the multigraph of `σ`: each permutation `σ k` contributes twice
+the number of points of `S` it moves out of `S`, once along `σ k` and once along its inverse. -/
+theorem card_interedges_compl_ofPerms (S : Finset V) :
+    #((ofPerms σ).interedges S Sᶜ) = 2 * ∑ k, #{v ∈ S | σ k v ∉ S} := by
+  rw [interedges, card_filter, sum_product, mul_sum]
+  simp only [Fintype.sum_prod_type, Fintype.sum_bool, neighbor_ofPerms_false,
+    neighbor_ofPerms_true, mem_compl]
+  rw [sum_comm]
+  refine sum_congr rfl fun k _ ↦ ?_
+  rw [sum_add_distrib, two_mul]
+  nth_rw 1 [← card_filter_symm_apply_notMem (σ k) S]
+  rw [card_filter, card_filter]
+  rfl
+
+/-- **Edge expansion from moved points**: on at least two vertices, if the permutations together
+move at least `c |S|` points of every set `S` of at most half of the vertices out of `S`, then the
+edge expansion of their multigraph is at least `2 c`. -/
+theorem le_edgeExpansion_ofPerms [Nontrivial V] {c : ℝ}
+    (h : ∀ S : Finset V, 2 * #S ≤ Fintype.card V → c * #S ≤ ∑ k, #{v ∈ S | σ k v ∉ S}) :
+    2 * c ≤ (ofPerms σ).edgeExpansion := by
+  refine (ofPerms σ).le_edgeExpansion_iff.2 fun S hS ↦ ?_
+  rw [card_interedges_compl_ofPerms]
+  have := h S hS
+  cast_linarith
+
+omit [DecidableEq V] in
+/-- **The Dirichlet form of a permutation multigraph**: the correlation of `f` with its walk is
+`𝔼 f²` minus `1 / (2 |K|)` times the total squared change `∑ k, 𝔼 v, (f (σ k v) - f v) ^ 2` of `f`
+along the permutations. -/
+theorem expect_mul_walk_ofPerms [Nonempty K] (f : V → ℝ) :
+    𝔼 v, f v * (ofPerms σ).walk f v =
+      (𝔼 v, f v ^ 2) - (∑ k, 𝔼 v, (f (σ k v) - f v) ^ 2) / (2 * Fintype.card K) := by
+  have backward (k : K) : (𝔼 v, (f v - f ((σ k).symm v)) ^ 2) =
+      𝔼 v, (f (σ k v) - f v) ^ 2 :=
+    Fintype.expect_equiv (σ k).symm _ _ fun v ↦ by simp only [Equiv.apply_symm_apply]
+  have energy := (ofPerms σ).expect_expect_sub_sq_neighbor f
+  rw [expect_comm] at energy
+  simp only [Fintype.expect_prod_type, Fintype.expect_bool, neighbor_ofPerms_false,
+    neighbor_ofPerms_true, sub_sq_comm (f _) (f (σ _ _)), backward, add_self_div_two] at energy
+  rw [Fintype.expect_eq_sum_div_card] at energy
+  rw [mul_comm (2 : ℝ), ← div_div]
+  linarith only [energy]
+
+omit [DecidableEq V] in
+/-- **A Poincaré inequality bounds the second eigenvalue** of a permutation multigraph on at least
+two vertices: if `c 𝔼 f² ≤ ∑ k, 𝔼 v, (f (σ k v) - f v) ^ 2` for every `f` of expectation zero, then
+`λ₂ ≤ 1 - c / (2 |K|)`. -/
+theorem secondEigenvalue_ofPerms_le [Nonempty K] [Nontrivial V] {c : ℝ}
+    (h : ∀ f : V → ℝ, 𝔼 v, f v = 0 → c * (𝔼 v, f v ^ 2) ≤ ∑ k, 𝔼 v, (f (σ k v) - f v) ^ 2) :
+    (ofPerms σ).secondEigenvalue ≤ 1 - c / (2 * Fintype.card K) := by
+  refine (ofPerms σ).secondEigenvalue_le_iff.2 fun f hf ↦ ?_
+  have hK : (0 : ℝ) < 2 * Fintype.card K := by
+    have := Fintype.card_pos (α := K)
+    positivity
+  calc 𝔼 v, f v * (ofPerms σ).walk f v
+      = (𝔼 v, f v ^ 2) - (∑ k, 𝔼 v, (f (σ k v) - f v) ^ 2) / (2 * Fintype.card K) :=
+        expect_mul_walk_ofPerms σ f
+    _ ≤ (𝔼 v, f v ^ 2) - c * (𝔼 v, f v ^ 2) / (2 * Fintype.card K) := by
+        linarith [div_le_div_of_nonneg_right (h f hf) hK.le]
+    _ = (1 - c / (2 * Fintype.card K)) * 𝔼 v, f v ^ 2 := by ring
+
+end Cslib.RotationMap

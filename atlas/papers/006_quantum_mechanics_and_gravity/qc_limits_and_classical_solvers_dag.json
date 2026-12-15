@@ -3,7 +3,7 @@
   "authority_effect": "None",
   "program": "atlas/papers/006_quantum_mechanics_and_gravity",
   "target_question": "What formal Terms, physical obstructions, and complexity separations are needed to establish or refute (H1) engineering failure of MS Majorana hardware, (H2) non-scalability of fault-tolerant quantum computing, and (H3) P = NP or classical tractability of QC-target problem families?",
-  "companion_prompt": "atlas/papers/006_quantum_mechanics_and_gravity/GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md",
+  "hypothesis_register": "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_hypothesis_register.md",
   "related_dags": [
     "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.json",
     "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/derivations_dag.json"
@@ -301,7 +301,7 @@
         "QC-H3B-02"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_hypothesis_register.md",
         "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_and_classical_solvers_dag.md"
       ]
     }

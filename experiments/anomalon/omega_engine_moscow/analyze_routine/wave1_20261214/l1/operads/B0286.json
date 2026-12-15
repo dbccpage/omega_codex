@@ -1,0 +1,1463 @@
+{
+  "batch_id": "B0286",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0286-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The governance corpus loads .agents and _intelligence canon trees. Mirrors are not a second source.",
+      "scope": "governance corpus adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_governance_corpus_adapter.py",
+          "sha256": "5541c002755e96f9df19379bace57611959a74ab27249025ba97e875d5c0f2d9",
+          "lines": [
+            28,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing symbol-game runs directory is recorded as absent. If the synthesis markdown exists, it is kept as a stale pointer.",
+      "scope": "governance absent corpora",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_governance_corpus_adapter.py",
+          "sha256": "5541c002755e96f9df19379bace57611959a74ab27249025ba97e875d5c0f2d9",
+          "lines": [
+            49,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Pattern documents are markdown files whose names start with AP_ or HP_. Detection text is the Detection Signature section.",
+      "scope": "governance pattern load",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/governance_corpus_adapter_support.py",
+          "sha256": "cc4ab2d805cdcfda2db3dd6d5af70d644feb995e2387c89980a5ce853c22b414",
+          "lines": [
+            16,
+            18
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_governance_corpus_adapter.py",
+          "sha256": "5541c002755e96f9df19379bace57611959a74ab27249025ba97e875d5c0f2d9",
+          "lines": [
+            99,
+            121
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Audit files must use json, jsonl, or md and contain a lesson token. Markdown without verdict, decisive blockers, or failed claim is skipped.",
+      "scope": "governance audit filter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/governance_corpus_adapter_support.py",
+          "sha256": "cc4ab2d805cdcfda2db3dd6d5af70d644feb995e2387c89980a5ce853c22b414",
+          "lines": [
+            17,
+            18
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_governance_corpus_adapter.py",
+          "sha256": "5541c002755e96f9df19379bace57611959a74ab27249025ba97e875d5c0f2d9",
+          "lines": [
+            153,
+            177
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Governance frontmatter is a flat key-colon parse between --- markers. A missing closer returns no fields. Applicability splits a bracketed comma list.",
+      "scope": "governance frontmatter parse",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/governance_corpus_adapter_support.py",
+          "sha256": "cc4ab2d805cdcfda2db3dd6d5af70d644feb995e2387c89980a5ce853c22b414",
+          "lines": [
+            34,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Governance paths must be relative POSIX text without backslash, colon, or NUL, and must not be dot parts or a reserved trace runtime name.",
+      "scope": "governance text path",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_text_store.py",
+          "sha256": "2f519e05f5f3b0b58d314a6aa443288eb89b0faad3f4ca7dfbf8e9ec78729a77",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_text_store.py",
+          "sha256": "2f519e05f5f3b0b58d314a6aa443288eb89b0faad3f4ca7dfbf8e9ec78729a77",
+          "lines": [
+            17,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Governance parents and targets that are linked, reparse points, aliases, or non-regular files with another link are GOVERNANCE_PATH_UNSAFE.",
+      "scope": "governance path confinement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_text_store.py",
+          "sha256": "2f519e05f5f3b0b58d314a6aa443288eb89b0faad3f4ca7dfbf8e9ec78729a77",
+          "lines": [
+            30,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing governance file reads as none. Writes require str text, fsync a temporary, then replace. A failed write reports whether replacement already happened.",
+      "scope": "governance text store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_text_store.py",
+          "sha256": "2f519e05f5f3b0b58d314a6aa443288eb89b0faad3f4ca7dfbf8e9ec78729a77",
+          "lines": [
+            63,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-09",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The governance corpus barrel says it snapshots seven governance corpora and is canon host only.",
+      "scope": "governance corpus barrel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/governance_corpus_adapter.py",
+          "sha256": "22d13354ac8a887aa14d8cff66a18132b4b050fa12dd4f850ade2076e9f77a0a",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The legacy catalog reader is a dual-read adapter. A missing .agents/skills directory returns an empty tuple.",
+      "scope": "legacy catalog reader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/legacy_catalog_reader_adapter.py",
+          "sha256": "c0c2c42ca7a932e540576cfcdaed794f3e9e01a6870ddce058ab5a28d4dc02f9",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/legacy_catalog_reader_adapter.py",
+          "sha256": "c0c2c42ca7a932e540576cfcdaed794f3e9e01a6870ddce058ab5a28d4dc02f9",
+          "lines": [
+            40,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Each legacy SKILL.md becomes one unadmitted, unbound, unchecked operation named skill:invoke, with a Prompt port and authority effect and ceiling none.",
+      "scope": "legacy skill document shape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/legacy_catalog_reader_adapter.py",
+          "sha256": "c0c2c42ca7a932e540576cfcdaed794f3e9e01a6870ddce058ab5a28d4dc02f9",
+          "lines": [
+            49,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "ColourId Prompt is constructed here; this file does not check it against the admitted colour set."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-12",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Woland operand reading is a candidate-source reader, not an admission authority. AuthorityEffect is None. There is no directory crawl or .agents fallback.",
+      "scope": "Woland operand source policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/woland_operand_source.py",
+          "sha256": "83b09a6bd46a0b8f768a7bdf1a9424a3ebb1b44b708d7d1027f797b380321ead",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/woland_operand_source.py",
+          "sha256": "83b09a6bd46a0b8f768a7bdf1a9424a3ebb1b44b708d7d1027f797b380321ead",
+          "lines": [
+            24,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Operand selections must be a nonempty unique tuple of domain/id.md names. Symlinks, a missing root, escape, empty bytes, or more than 16384 bytes are refused.",
+      "scope": "Woland operand path fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/woland_operand_source.py",
+          "sha256": "83b09a6bd46a0b8f768a7bdf1a9424a3ebb1b44b708d7d1027f797b380321ead",
+          "lines": [
+            16,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Each operand document must contain one operation whose id is domain.stem. A parser error is re-raised as PlanRefusal.",
+      "scope": "Woland operand identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/woland_operand_source.py",
+          "sha256": "83b09a6bd46a0b8f768a7bdf1a9424a3ebb1b44b708d7d1027f797b380321ead",
+          "lines": [
+            63,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The estate reader barrel says it is a strict read-only filesystem and in-memory reader for the legacy WAS estate.",
+      "scope": "legacy estate reader barrel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader.py",
+          "sha256": "d33423ea207e8a65d204997fa07efc1664947c2e79757ea124014206e4003dbc",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Skill frontmatter must match an opening and closing --- block. Absence raises MissingFrontmatterError rather than supplying an empty signature.",
+      "scope": "legacy skill frontmatter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader_support.py",
+          "sha256": "8444a5dfed2079572a6d154141c17420de67d60a4779503af1a199476919b6ca",
+          "lines": [
+            28,
+            28
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader_support.py",
+          "sha256": "8444a5dfed2079572a6d154141c17420de67d60a4779503af1a199476919b6ca",
+          "lines": [
+            43,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-17",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A canonical legacy source digest is sha256: plus the hex of UTF-8 text after CR and CRLF become LF.",
+      "scope": "legacy source digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader_support.py",
+          "sha256": "8444a5dfed2079572a6d154141c17420de67d60a4779503af1a199476919b6ca",
+          "lines": [
+            37,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Strict skill operations require source colours, target, arity, and residual. Declared authority must be None, and residual must equal the admitted residual.",
+      "scope": "strict skill operation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader_support.py",
+          "sha256": "8444a5dfed2079572a6d154141c17420de67d60a4779503af1a199476919b6ca",
+          "lines": [
+            29,
+            34
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader_support.py",
+          "sha256": "8444a5dfed2079572a6d154141c17420de67d60a4779503af1a199476919b6ca",
+          "lines": [
+            68,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Non-strict operations default missing colours to State and missing residual to the admitted residual, then mark the declaration compatibility-defaulted unless every explicit field is present.",
+      "scope": "compatibility skill operation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader_support.py",
+          "sha256": "8444a5dfed2079572a6d154141c17420de67d60a4779503af1a199476919b6ca",
+          "lines": [
+            86,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Garden coverage returns scanned governed names and total names as a pair. Unenforced breaches are breaches whose names the gate does not govern.",
+      "scope": "garden skill census",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/garden_census.py",
+          "sha256": "cbe5bec21a60ceeff3f49184a9bebdbf37c854870ebb20df500fc5acdaed407f",
+          "lines": [
+            32,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "GateTerms holds the governed name set and the max line and byte limits read from the gate.",
+      "scope": "skill gate terms",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/gate_terms.py",
+          "sha256": "ce27ac96cf271184819d5855c47aad33db62cae5bd7da6937eca69067d8867f9",
+          "lines": [
+            30,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Architecture inventory requires exactly one top-level class per included Python file. tests, receipts, documentation, and __pycache__ are excluded.",
+      "scope": "architecture class inventory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/generate_architecture_inventory.py",
+          "sha256": "57bb4b08149649549d38e4bfe135860a4c978e970bec3394a310a8bb1b7a9652",
+          "lines": [
+            10,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-check architecture write sets schema 2 and source revision 966f64dd3489bf581e0db5f0fb8c4114958c2dfe. Check returns 1 when classes differ.",
+      "scope": "architecture inventory writer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/generate_architecture_inventory.py",
+          "sha256": "57bb4b08149649549d38e4bfe135860a4c978e970bec3394a310a8bb1b7a9652",
+          "lines": [
+            53,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-24",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Implementation-source groups are antiskill, typed_audit, typed_compiler, and typed_wire. Closure follows operads imports and package initializers, and check compares canonical JSON bytes.",
+      "scope": "implementation source manifest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/generate_implementation_source_manifest.py",
+          "sha256": "e905e221912ef93407dd20427aeab3a7735fd219543e79672237ffc7a390d6a7",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/generate_implementation_source_manifest.py",
+          "sha256": "e905e221912ef93407dd20427aeab3a7735fd219543e79672237ffc7a390d6a7",
+          "lines": [
+            12,
+            18
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/generate_implementation_source_manifest.py",
+          "sha256": "e905e221912ef93407dd20427aeab3a7735fd219543e79672237ffc7a390d6a7",
+          "lines": [
+            20,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Host agent sync treats canonical YAML frontmatter as the only licence source. It does not read a compatibility slice or delete untracked host files. AuthorityEffect is None.",
+      "scope": "host agent sync policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/host_agent_sync_entrypoint.py",
+          "sha256": "9f38a0f290e118e638e99ce17973b92c7d46cdfee67202993f1cfcb2d6e898e0",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Host sync copies each catalog agent from .agents onto the later host names, then writes and verifies projections. It prints authority_effect=none.",
+      "scope": "host agent sync",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/host_agent_sync_entrypoint.py",
+          "sha256": "9f38a0f290e118e638e99ce17973b92c7d46cdfee67202993f1cfcb2d6e898e0",
+          "lines": [
+            15,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-27",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The host projection entrypoint is copied byte for byte into host operad scripts. With no mode it passes --write. AuthorityEffect is None.",
+      "scope": "host projection entrypoint",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/host_projection_entrypoint.py",
+          "sha256": "4eccf7815eeecaa12e24f689c3951cbc343da0faa1bd9a75aa263f734fd36edc",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/host_projection_entrypoint.py",
+          "sha256": "4eccf7815eeecaa12e24f689c3951cbc343da0faa1bd9a75aa263f734fd36edc",
+          "lines": [
+            23,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The immune package adapts OEWAS ports with the Epistemic Immune System and exports OeeisImmuneAdapter.",
+      "scope": "immune adapter package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/immune/__init__.py",
+          "sha256": "77679e68e89e5c16928953d2dcaccee6c8a166a7f980598043b2c99a3d3e2a79",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-29",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Immune inputs must be exact DetectorMatch, HostDangerObservation, DetectorIdentity, or SensorReading values. A repeated sensor id is DUPLICATE_SENSOR.",
+      "scope": "immune evidence types",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/immune/oeeis_immune_adapter.py",
+          "sha256": "ed8f9ede4c907197e1728ef47a680440969e28b324326a45341d373a5343bec8",
+          "lines": [
+            39,
+            47
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/immune/oeeis_immune_adapter.py",
+          "sha256": "ed8f9ede4c907197e1728ef47a680440969e28b324326a45341d373a5343bec8",
+          "lines": [
+            87,
+            97
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/immune/oeeis_immune_adapter.py",
+          "sha256": "ed8f9ede4c907197e1728ef47a680440969e28b324326a45341d373a5343bec8",
+          "lines": [
+            124,
+            134
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Danger blocks when the two-signal gate is suppressed. Quorum blocks when the allosteric decision is not activated. An empty self panel is SELF_PANEL_EMPTY.",
+      "scope": "immune verdict polarity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/immune/oeeis_immune_adapter.py",
+          "sha256": "ed8f9ede4c907197e1728ef47a680440969e28b324326a45341d373a5343bec8",
+          "lines": [
+            100,
+            114
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/immune/oeeis_immune_adapter.py",
+          "sha256": "ed8f9ede4c907197e1728ef47a680440969e28b324326a45341d373a5343bec8",
+          "lines": [
+            136,
+            157
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A thymus match on the self panel is REFUSED. Any other non-admission is UNSCREENABLE. Phrases that match none of the panel are ADMITTED.",
+      "scope": "trigger tolerance verdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/immune/oeeis_immune_adapter.py",
+          "sha256": "ed8f9ede4c907197e1728ef47a680440969e28b324326a45341d373a5343bec8",
+          "lines": [
+            160,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LedgerError is a RuntimeError whose message joins code and message with a colon, and it stores the code.",
+      "scope": "colour ledger error",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ledger_error.py",
+          "sha256": "320b917c66116b67223c1f3c7fa20e51030a5c5dd3b66bf54da5952da3ff3bff",
+          "lines": [
+            30,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-33",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An agent skill binding validates both names and requires authority effect none.",
+      "scope": "agent skill binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/agent_skill_binding_v1.py",
+          "sha256": "fbc386dc088aba9fb9b234bac6b3c350dd802aad4220101126998a31e17f55d1",
+          "lines": [
+            27,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "AgentSpecV1 validates the agent name, requires str description and model, coerces licence sequences to tuples, and requires authority effect none.",
+      "scope": "agent specification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/agent_spec_v1.py",
+          "sha256": "9d3bbf903076a0d6ad47c62885f0c0400fa2466eda5070a9e12ce860d7b826d0",
+          "lines": [
+            27,
+            57
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-35",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An anti-skill reference validates hyphenated id and failure code, defaults status to PROPOSED, and requires authority effect none.",
+      "scope": "catalog anti-skill reference",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/catalog_anti_skill_ref_v1.py",
+          "sha256": "35f56da1b4a83a02a00f752836be09e65ac5733bfdc1c8e4aea5d90ec3108bf2",
+          "lines": [
+            27,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-36",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The V2 catalog does not replace .agents. It binds selected legacy-current bytes without granting execution, admission, or transition authority.",
+      "scope": "estate catalog V2 policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/catalog_v2.py",
+          "sha256": "6299cbc5ecf00a3b420dc4c417bfd275788b001a64a0fdc7809044e2f6ed1afa",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-37",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Estate catalog schema is omega.was.estate_catalog.v2. Lifecycle states are DRAFT, TYPED, BOUND, TESTED, COMPOSABLE, and ADMITTED. Source roles are LEGACY_CURRENT, SHADOW, and COMPATIBILITY.",
+      "scope": "estate catalog V2 vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/catalog_v2_support.py",
+          "sha256": "70157db724d23ca2ea634237ff861fe7118c9834b2c80a029be08c22f674c1ed",
+          "lines": [
+            16,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-38",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "V2 text is an exact string, nonempty by default, and at most 16384 bytes. Integers are exact and at least zero. Lists are unique and at most 256 items.",
+      "scope": "estate catalog field bounds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/catalog_v2_support.py",
+          "sha256": "70157db724d23ca2ea634237ff861fe7118c9834b2c80a029be08c22f674c1ed",
+          "lines": [
+            21,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-39",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A V2 digest is sha256: plus 64 lowercase hex. Canonical JSON sorts keys, forbids NaN, and uses compact separators.",
+      "scope": "estate catalog canonical bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/catalog_v2_support.py",
+          "sha256": "70157db724d23ca2ea634237ff861fe7118c9834b2c80a029be08c22f674c1ed",
+          "lines": [
+            50,
+            73
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-40",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A declared substitution binds outer id, slot, inner id, and a sha256 normalized term, with authority effect none. Its key is that triple.",
+      "scope": "declared substitution binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/declared_substitution_binding_v1.py",
+          "sha256": "1e08ba0f958509ddcb2fed6f14ca1eef843d984b900703a8320de32f7e6a5d5c",
+          "lines": [
+            27,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-41",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "EstateCatalogRepositoryProtocol exposes get_snapshot and returns an immutable catalog snapshot.",
+      "scope": "estate catalog repository",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_catalog_repository_protocol.py",
+          "sha256": "aaa300082000ce8307075e8b75f47ab3dd1059ab80d7b9b2f6ba68312b3c5552",
+          "lines": [
+            9,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-42",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "EstateCatalogV2 requires a V1 snapshot and its own schema, forces authority none, and refuses unknown skills, duplicate ids, and a digest that differs from canonical content.",
+      "scope": "estate catalog V2 construction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_catalog_v2.py",
+          "sha256": "59a7457226fd42058569e3b55045a94c170c85b31b225d6fe1fce25c9fcf439c",
+          "lines": [
+            34,
+            48
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_catalog_v2.py",
+          "sha256": "59a7457226fd42058569e3b55045a94c170c85b31b225d6fe1fce25c9fcf439c",
+          "lines": [
+            68,
+            126
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-43",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A BOUND lifecycle requires a strict explicit operation. A declared substitution must reference strictly BOUND operations. An anti-skill map key must equal anti_skill_id.",
+      "scope": "estate catalog binding law",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_catalog_v2.py",
+          "sha256": "59a7457226fd42058569e3b55045a94c170c85b31b225d6fe1fce25c9fcf439c",
+          "lines": [
+            92,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-44",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "EstateDiagnosticFindingV1 carries finding kind, subject id, and message.",
+      "scope": "estate diagnostic finding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_diagnostic_finding_v1.py",
+          "sha256": "3b56a82c3dfa11c8cff56f66a270037959be350bdad3fda028aabc7bbd29f8da",
+          "lines": [
+            27,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-45",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Estate diagnostics coerce findings to a tuple and require authority none. is_ok is true only when status is OK and there are no findings.",
+      "scope": "estate diagnostics",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_diagnostics_v1.py",
+          "sha256": "42486e9dde672b6bc4e3925525590d0fc312abe4e78f63fe791158080766c021",
+          "lines": [
+            28,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-46",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "EstateReaderProtocol reads skill frontmatter, agent specs, and workflow specs, and the protocol text says it has no write capability.",
+      "scope": "estate reader protocol",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_reader_protocol.py",
+          "sha256": "8964dcd0439762029fbc22111f6033c871ac30277aa892f2bade02544361c26a",
+          "lines": [
+            9,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-47",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An instruction-atom binding requires text ids, a non-negative ordinal, a SourceSpanV1, and authority effect none.",
+      "scope": "instruction atom binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/instruction_atom_binding_v1.py",
+          "sha256": "9cfeb59e2f7b93f766248b03dcac74258d0770d67db1ab4ecbdfec39f0921baa",
+          "lines": [
+            28,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-48",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "InstructionAtomV1 validates its name, requires exact str section and content, a non-negative int ordinal, and authority effect none.",
+      "scope": "instruction atom",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/instruction_atom_v1.py",
+          "sha256": "357b8bddc7d80ebbf2fdd308cacd9346ed6149b21ea219f3ab236bd472c408b8",
+          "lines": [
+            27,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-49",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The legacy interfaces module says it holds protocols for reading estate files and managing catalog repositories.",
+      "scope": "legacy estate interfaces",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/interfaces.py",
+          "sha256": "a0903201105e92dde530d6c11a8af433a7e98e156106163a6d6549036000ccb9",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0286-50",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "kernel_retired returns RUNTIME_RETIRED. Its message says the Python higher-operad kernel is retired and the Rust successor has no Python seam yet. AuthorityEffect is None.",
+      "scope": "retired higher-operad kernel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/kernel_retirement.py",
+          "sha256": "76b56b52121caad52e5d1e2041e42ee25d38d6b2e8bbd22e4c55ef702700fa70",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/governance_corpus_adapter.py",
+      "lines": [
+        4,
+        25
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports after the canon-host sentence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs_reader.py",
+      "lines": [
+        4,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports after the reader sentence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/garden_census.py",
+      "lines": [
+        1,
+        30
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before GardenCensus."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/gate_terms.py",
+      "lines": [
+        1,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before GateTerms."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ledger_error.py",
+      "lines": [
+        1,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before LedgerError."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/catalog_v2.py",
+      "lines": [
+        4,
+        33
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports after the V2 catalog sentence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/interfaces.py",
+      "lines": [
+        4,
+        9
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports after the protocol sentence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/interfaces_support.py",
+      "lines": [
+        1,
+        6
+      ],
+      "kind": "boilerplate",
+      "note": "Import-only support module with no local definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/estate_diagnostic_finding_v1.py",
+      "lines": [
+        1,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before EstateDiagnosticFindingV1."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/legacy/agent_skill_binding_v1.py",
+      "lines": [
+        1,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before AgentSkillBindingV1."
+    }
+  ]
+}

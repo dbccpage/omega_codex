@@ -1,0 +1,574 @@
+{
+  "batch_id": "B0050",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0050-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Satisfies the contract validator for the ContractDescriptors symbol.",
+      "scope": "omega_contracts/src/contract_descriptors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1286,
+            1286
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-02",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that primitive contract binding lookups reject unknown values.",
+      "scope": "omega_contracts/src/contract_descriptors.rs primitive_contract_binding_lookups_reject_unknown_values",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1504,
+            1504
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-03",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that primitive dependency contract urn lookup rejects unknown descriptor.",
+      "scope": "omega_contracts/src/contract_descriptors.rs primitive_dependency_contract_urn_lookup_rejects_unknown_descriptor",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1557,
+            1557
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-04",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that functional boundary dependency contract urns cover expected registry closure.",
+      "scope": "omega_contracts/src/contract_descriptors.rs functional_boundary_dependency_contract_urns_cover_expected_registry_closure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1562,
+            1562
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-05",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that functional contract binding surface lookup rejects unknown pairs.",
+      "scope": "omega_contracts/src/contract_descriptors.rs functional_contract_binding_surface_lookup_rejects_unknown_pairs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1664,
+            1664
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/contract_descriptors.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1291,
+            1292
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-07",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that functional contract bindings have nonempty rust surface.",
+      "scope": "omega_contracts/src/contract_descriptors.rs functional_contract_bindings_have_nonempty_rust_surface",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1676,
+            1676
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that functional contract registry names boundary and descriptor contracts.",
+      "scope": "omega_contracts/src/contract_descriptors.rs functional_contract_registry_names_boundary_and_descriptor_contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1771,
+            1771
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that contract symbols are nonempty.",
+      "scope": "omega_contracts/src/contract_descriptors.rs contract_symbols_are_nonempty",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1782,
+            1782
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-10",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that contract formulas are nonempty.",
+      "scope": "omega_contracts/src/contract_descriptors.rs contract_formulas_are_nonempty",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+          "sha256": "ef98b42a088b515cef7ffb2a2e6097fcde42bc5667e18b4b4ac6dfb3e46c797b",
+          "lines": [
+            1790,
+            1790
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-11",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Compile-time images of retained, validated omega.contract.v1 declarations.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Images do not establish that a Rust implementation exists or obeys the laws.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Executable realization is checked separately through explicit Rust bindings.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The generated file is emitted by build.rs after running the shared v1 validator.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-15",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "It preserves the existing public image names such as InvariantDefectProfileContract, CochainComplexContract, FiniteObstructionTrichotomyContract, and CouncilDecisionContract.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Canonical and staged images are admitted.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            14,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Archived and deprecated images are refused.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            14,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-18",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that an empty duplicate or blank image is refused.",
+      "scope": "omega_contracts/src/contract_images.rs an_empty_duplicate_or_blank_image_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            161,
+            161
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0050-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/contract_images.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+          "sha256": "57ec4bccad9a6185461f3b0e4abfc351b4308004e950b9da368927d4708b0850",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+      "lines": [
+        2,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Generated checked-invariant helper, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+      "lines": [
+        1294,
+        1378
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+      "lines": [
+        1289,
+        1289
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+      "lines": [
+        1290,
+        1290
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+      "lines": [
+        1292,
+        1292
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_descriptors.rs",
+      "lines": [
+        1899,
+        1899
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+      "lines": [
+        34,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+      "lines": [
+        35,
+        35
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+      "lines": [
+        37,
+        37
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_images.rs",
+      "lines": [
+        132,
+        132
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

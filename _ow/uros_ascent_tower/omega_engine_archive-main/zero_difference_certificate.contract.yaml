@@ -1,0 +1,102 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:zero_difference_certificate:v0.1.0
+title: ZeroDifferenceCertificate Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: witness-record
+  symbol: ZD(a, b, M) where a - b = 0_M
+  ascii_symbol: zero_difference_certificate
+  notation: ZD(a, b, M) where a - b = 0_M
+  domain:
+  - 'object_a_hash: SHA-256 hash of the first object a'
+  - 'object_b_hash: SHA-256 hash of the second object b'
+  - 'carrier_structure_hash: SHA-256 hash of the algebraic structure M'
+  - 'carrier_type: module | vector_space | chain_group | cochain_group | abelian_group'
+  - 'basis_hash: SHA-256 hash of the basis or generators of M'
+  - 'zero_element_hash: SHA-256 hash of the canonical zero element 0_M'
+  - 'subtraction_algorithm_id: string identifier for the subtraction algorithm'
+  - 'subtraction_algorithm_version: semantic version'
+  - 'difference_hash: SHA-256 hash of the computed difference a - b'
+  - 'zero_equality_trace_hash: SHA-256 hash of the trace proving difference = 0_M'
+  - 'domain_schema_hash: SHA-256 hash of M x M schema'
+  - 'codomain_schema_hash: SHA-256 hash of M schema'
+  codomain:
+    description: 'A structured record containing hashes of the two objects being compared, the carrier algebraic structure, the subtraction algorithm, the zero element, and the deterministic trace proving difference = 0.
+
+      '
+requirements:
+  required_structures:
+  - Both object_a_hash and object_b_hash reference elements of the same carrier structure M
+  - Carrier structure M supports subtraction (abelian group, module, vector space)
+  - Subtraction algorithm ID and version must be present and non-empty
+  - The computed difference hash must equal the canonical zero element hash
+  - The zero element hash must match the canonical zero of M
+  - Deterministic trace hash must be reproducible on replay
+  - Artifact hash is deterministic from inputs
+laws:
+- Both objects a and b inhabit the same algebraic structure M
+- M has a well-defined subtraction operation (abelian group or module)
+- The computed difference a - b equals the canonical zero element 0_M
+- The zero element is the canonical additive identity of M
+- The subtraction and equality check are deterministic and reproducible
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No random numbers
+  - No wall-clock data
+  - No network calls
+  - Subtraction and equality check are deterministic from canonical inputs
+  - Zero element comparison is bitwise exact
+relationships:
+- urn:math:contract:Module:v0.1.0 serves as Algebraic structure with subtraction and zero element
+- urn:math:contract:VectorSpace:v0.1.0 serves as Alternative carrier structure
+- urn:math:contract:ChainGroup:v0.1.0 serves as Alternative carrier structure for homological computations
+negative_tests:
+- Reject zero difference witness when objects are from different carriers
+- Reject witness where difference hash does not equal zero element hash
+- Reject witness where zero element hash is not the canonical zero of M
+- Reject witness with missing subtraction algorithm ID
+- Reject witness with non-deterministic trace across replays
+- Reject artifact claiming authority, admissibility, or trust
+- Reject attempt to emit a Certificate artifact (only mathematical witnesses)
+doctrine:
+  summary: ZeroDifferenceCertificate records verifiable evidence that the difference between two mathematical objects a and b is exactly zero (a - b = 0), hence that a = b. The objects must inhabit the same algebraic structure (module, vector space, chain group, cochain group) where subtraction is defined. The witness includes hashes of both objects, the carrier structure hash, the subtraction algorithm identifier, and the deterministic trace proving the difference is zero. Despite the name "certificate" (a standard mathematical term for a proof witness), this contract is purely structural and confers no authority, trust, or policy approval.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit authority certificates (the name 'certificate' is mathematical)
+  - Does not terminalize operations
+  - Does not produce customer-facing claims
+  - Does not prove inequality (only proves equality via zero difference)
+  - Does not handle approximate equality (exact zero only)
+  - Does not define the algebraic structure (see Module, VectorSpace contracts)
+wip:
+- Should approximate zero difference be supported (epsilon tolerance)?
+- Extend to non-abelian groups where difference is defined as a * b^{-1}?
+- Define interaction with CohomologyClass equality (representatives differ by coboundary)
+- 'Clarify naming: ''certificate'' is mathematical, not authority -- consider renaming to ZeroDifferenceWitness'
+- The name 'certificate' is a mathematical term of art, NOT an authority certificate
+- Currently supports exact zero difference only (no epsilon tolerance)
+- Bitwise comparison of difference_hash to zero_element_hash
+- May need to handle modular arithmetic (e.g., difference is zero mod p)
+- Consider extending to prove a - b lies in a submodule (not just zero)

@@ -1,0 +1,109 @@
+{
+  "batch_id": "B0154",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0154-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "These witnesses are exact integer or BigRational checks of the Pre-Genesis to Finite-QM derivation DAG. AuthorityEffect is None.",
+      "scope": "derivation_dag_witnesses",
+      "assumptions": ["The module names the atlas derivation_dag.json as the DAG being witnessed."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [1, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0154-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The master receipt collects 33 witness families and sets all_passed only when every family passed.",
+      "scope": "build_derivation_dag_master_witness_receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [2714, 2755]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0154-03",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The master test requires all_passed and a family count of 33, and fails if any family did not pass.",
+      "scope": "derivation_dag_witnesses tests",
+      "assumptions": [],
+      "dependencies": ["build_derivation_dag_master_witness_receipt"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [2854, 2860]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0154-C1",
+      "statement": "Batch B0154 lists derivation_dag_witnesses.rs twice with the same sha256 and line count.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [1, 5]
+        }
+      ]
+    },
+    {
+      "id": "omega_engine-B0154-C2",
+      "statement": "The master-receipt comment says 10 witness families, while the builder and its test require 33 families.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [24, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+          "sha256": "0fe3e40f31648f2018ae9956b8a5a4e090725d55e2f174d56cb1d69baefa23d1",
+          "lines": [2854, 2857]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+      "lines": [2758, 2847],
+      "kind": "boilerplate",
+      "note": "L4 origin banner and injected BoundaryRecord capacity helper are unrelated to derivation-DAG witnesses."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/derivation_dag_witnesses.rs",
+      "lines": [2904, 2929],
+      "kind": "boilerplate",
+      "note": "Boundary-record capacity test and its mutation-accounting comment are unrelated to the 33-family receipt."
+    }
+  ]
+}

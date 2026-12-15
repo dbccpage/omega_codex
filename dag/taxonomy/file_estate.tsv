@@ -15,10 +15,6 @@ atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/04_c
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/audio_transcripts/README.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/tests/test_pre_genesis_grammar.py	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySummary.lean	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lake-manifest.json	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lakefile.lean	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lean-toolchain	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/README.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/analysis_derivation_v1.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/sources/design_derivation_v0.md	atlas-archive		no-direct-reference		
@@ -27,6 +23,7 @@ atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/grammar/pre_genesis.ebnf	atlas-a
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/grammar/pre_genesis_conformance_cases.json	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/.gitkeep	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/PreGenesisOwe05Bridge.lean	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/ListedHistorySummary.lean	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/lake-manifest.json	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/lakefile.toml	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/lean-toolchain	atlas-archive		no-direct-reference		
@@ -7453,24 +7450,24 @@ atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/
 atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/tools/rebuild_release.py	atlas-archive		no-direct-reference		
 atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/verify_deposit.py	atlas-archive		no-direct-reference		
 atlas/papers/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/zenodo_metadata.json	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/LICENSE	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/README.md	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/SHA256SUMS	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.yaml	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/continuum_lorentz_causality.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/regge_relational_obstruction.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_adversarial_continuum_causality.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_adversarial_regge_relational_obstruction.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_continuum_lorentz_causality.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_regge_relational_obstruction.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/pyproject.toml	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/release_identity.json	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/scripts/build_release_zip.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/scripts/regen_sha256sums.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/scripts/release_custody.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/verify_deposit.py	atlas-archive		no-direct-reference		
-atlas/papers/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/zero_container_relational_spacetime_and_witness_holonomy.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/LICENSE	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/README.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/SHA256SUMS	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/claim_ledger.yaml	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code/continuum_lorentz_causality.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code/regge_relational_obstruction.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_adversarial_continuum_causality.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_adversarial_regge_relational_obstruction.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_continuum_lorentz_causality.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests/test_regge_relational_obstruction.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/pyproject.toml	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/release_identity.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/scripts/build_release_zip.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/scripts/regen_sha256sums.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/scripts/release_custody.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/verify_deposit.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/zero_container_relational_spacetime_and_witness_holonomy.md	atlas-archive		no-direct-reference		
 atlas/papers/003_projection_obstruction/100_end_to_end_verification_suite/__init__.py	atlas-archive		no-direct-reference		
 atlas/papers/003_projection_obstruction/100_end_to_end_verification_suite/adversarial_estate_fuzzer.py	atlas-archive		no-direct-reference		
 atlas/papers/003_projection_obstruction/100_end_to_end_verification_suite/adversarial_probe_claim_hygiene.py	atlas-archive		no-direct-reference		
@@ -33994,18 +33991,18 @@ dag/derivations/01_pregenesis/.gitkeep	derivations		no-direct-reference
 dag/derivations/01_pregenesis/CLAIM_LEDGER.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/README.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/admission_and_reports.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/checks/pgw-context-fidelity.contract.score.yaml	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/checks/pgw-context-fidelity.py.txt	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/checks/pgw-identity-convention-undecidable.contract.score.yaml	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/checks/pgw-identity-convention-undecidable.py.txt	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/checks/tfq-0374.contract.score.yaml	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/checks/tfq-0374.py.txt	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/checks/tfq-0376.py.txt	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md	derivations		direct-reference	DER-01	group-theory,relational-structures
+dag/derivations/01_pregenesis/checks_pgw-context-fidelity.contract.score.yaml	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/checks_pgw-context-fidelity.py.txt	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/checks_pgw-identity-convention-undecidable.contract.score.yaml	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/checks_pgw-identity-convention-undecidable.py.txt	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/checks_tfq-0374.contract.score.yaml	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/checks_tfq-0374.py.txt	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/checks_tfq-0376.py.txt	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_01_evidence_symmetric_primitive_difference.md	derivations		direct-reference	DER-01	group-theory,relational-structures
 dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md	derivations		direct-reference	DER-01	group-theory,relational-structures
 dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md	derivations		direct-reference	DER-02	enumeration,group-theory,relational-structures
 dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md	derivations		direct-reference	DER-03	enumeration,group-theory,relational-structures
-dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md	derivations		direct-reference	DER-04	group-theory,relational-structures
+dag/derivations/01_pregenesis/der_04_evidence_mirror_non_identification.md	derivations		direct-reference	DER-04	group-theory,relational-structures
 dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md	derivations		direct-reference	DER-04	group-theory,relational-structures
 dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md	derivations		direct-reference	DER-05	relational-structures,universal-algebra
 dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md	derivations		direct-reference	DER-06	relational-structures,sets-and-relations
@@ -34024,106 +34021,106 @@ dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md
 dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md	derivations		direct-reference	DER-16	finite-state-behavior,formal-verification
 dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md	derivations		direct-reference	DER-17	finite-state-behavior,formal-verification,logic
 dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md	derivations		direct-reference	DER-18	finite-state-behavior,order-theory
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/0_README.md	derivations		direct-reference	DER-19	finite-state-behavior,formal-verification
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py	derivations		direct-reference	DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-19,OWE-03,OWE-04,OWE-3186,OWE-3941	algebraic-topology,category-theory,chain-complexes,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,logic,order-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md	derivations		direct-reference	DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-19,IMG-01,IMG-10,OWE-3187,OWE-3188,OWE-3942	algebraic-topology,category-theory,chain-complexes,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,information-theory,logic,mechanized-proof,order-theory,proof-theory,relational-structures,sets-and-relations,type-theory
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py	derivations		direct-reference	DER-08,DER-11,DER-12,DER-14,DER-19,DER-24,DER-27,DER-28,DER-29,DER-30,OWE-09,OWE-12	algebraic-topology,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,group-theory,mechanized-proof,optimization,order-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md	derivations		direct-reference	DER-02,DER-03,DER-06,DER-07,DER-08,DER-09,DER-10,DER-11,DER-12,DER-13,DER-14,DER-15,DER-16,DER-17,DER-18,DER-19,DER-24,DER-27,DER-28,DER-30,IMG-01,IMG-09,IMG-10,OWE-09,OWE-3943,OWE-3944,OWE-3945	algebraic-topology,category-theory,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,optimization,order-theory,proof-theory,relational-structures,sets-and-relations,statistical-mechanics,type-theory
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/13_slices_and_dag_verification.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md	derivations		direct-reference	OWE-01,OWE-02,OWE-03,OWE-05,OWE-3946,OWE-3947	algebraic-topology,computability,finite-state-behavior,formal-verification,graph-theory,group-theory,mechanized-proof,philosophy-of-language,relational-structures,type-theory
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md	derivations		direct-reference	DER-01,DER-02,OWE-02,OWE-3948,OWE-3949	enumeration,finite-state-behavior,group-theory,logic,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py	derivations		direct-reference	DER-01,DER-02,DER-19,OWE-02,OWE-3950	enumeration,finite-state-behavior,formal-verification,group-theory,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py	derivations		direct-reference	DER-19,OWE-08,OWE-3189,OWE-3951,OWE-3952	enumeration,finite-state-behavior,formal-verification,information-theory,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md	derivations		direct-reference	DER-19,OWE-08,OWE-3190,OWE-3953,OWE-3954	discrete-optimization,enumeration,finite-state-behavior,formal-verification,group-theory,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py	derivations		direct-reference	DER-04,DER-19,OWE-04,OWE-06,OWE-3955	chain-complexes,enumeration,finite-state-behavior,formal-verification,group-theory,information-theory,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md	derivations		direct-reference	DER-04,OWE-04,OWE-06,OWE-3956	chain-complexes,discrete-optimization,finite-state-behavior,group-theory,information-theory,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py	derivations		direct-reference	DER-05,DER-19,OWE-10,OWE-3191	algebraic-topology,computability,enumeration,finite-state-behavior,formal-verification,metric-completion,order-theory,relational-structures,topology,universal-algebra
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md	derivations		direct-reference	DER-05,OWE-10,OWE-3009,OWE-3192	algebraic-topology,computability,discrete-optimization,logic,metric-completion,order-theory,relational-structures,topology,universal-algebra
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md	derivations		direct-reference	DER-19,OWE-03,OWE-04	algebraic-topology,finite-state-behavior,formal-verification,group-theory,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md	derivations		direct-reference	DER-19,OWE-3193,OWE-3957	computability,discrete-optimization,finite-state-behavior,formal-verification,relational-structures
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md	derivations		direct-reference	DER-03,DER-07,DER-08,DER-10,DER-11,DER-12,DER-13,DER-14,DER-19,DER-24,DER-27,DER-28,DER-30,OWE-07,OWE-12	algebraic-topology,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,group-theory,linear-algebra,mechanized-proof,optimization,order-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py	derivations		direct-reference	DER-03,DER-07,DER-10,DER-13,DER-19	algebraic-topology,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,group-theory,linear-algebra,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_0_README.md	derivations		direct-reference	DER-19	finite-state-behavior,formal-verification
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py	derivations		direct-reference	DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-19,OWE-03,OWE-04,OWE-3186,OWE-3941	algebraic-topology,category-theory,chain-complexes,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,logic,order-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md	derivations		direct-reference	DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-19,IMG-01,IMG-10,OWE-3187,OWE-3188,OWE-3942	algebraic-topology,category-theory,chain-complexes,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,information-theory,logic,mechanized-proof,order-theory,proof-theory,relational-structures,sets-and-relations,type-theory
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_11_oq05_to_oq08_checks.py	derivations		direct-reference	DER-08,DER-11,DER-12,DER-14,DER-19,DER-24,DER-27,DER-28,DER-29,DER-30,OWE-09,OWE-12	algebraic-topology,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,group-theory,mechanized-proof,optimization,order-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md	derivations		direct-reference	DER-02,DER-03,DER-06,DER-07,DER-08,DER-09,DER-10,DER-11,DER-12,DER-13,DER-14,DER-15,DER-16,DER-17,DER-18,DER-19,DER-24,DER-27,DER-28,DER-30,IMG-01,IMG-09,IMG-10,OWE-09,OWE-3943,OWE-3944,OWE-3945	algebraic-topology,category-theory,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,optimization,order-theory,proof-theory,relational-structures,sets-and-relations,statistical-mechanics,type-theory
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_13_slices_and_dag_verification.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_1_admission_ledger.md	derivations		direct-reference	OWE-01,OWE-02,OWE-03,OWE-05,OWE-3946,OWE-3947	algebraic-topology,computability,finite-state-behavior,formal-verification,graph-theory,group-theory,mechanized-proof,philosophy-of-language,relational-structures,type-theory
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md	derivations		direct-reference	DER-01,DER-02,OWE-02,OWE-3948,OWE-3949	enumeration,finite-state-behavior,group-theory,logic,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py	derivations		direct-reference	DER-01,DER-02,DER-19,OWE-02,OWE-3950	enumeration,finite-state-behavior,formal-verification,group-theory,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py	derivations		direct-reference	DER-19,OWE-08,OWE-3189,OWE-3951,OWE-3952	enumeration,finite-state-behavior,formal-verification,information-theory,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md	derivations		direct-reference	DER-19,OWE-08,OWE-3190,OWE-3953,OWE-3954	discrete-optimization,enumeration,finite-state-behavior,formal-verification,group-theory,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py	derivations		direct-reference	DER-04,DER-19,OWE-04,OWE-06,OWE-3955	chain-complexes,enumeration,finite-state-behavior,formal-verification,group-theory,information-theory,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_priced_containers.md	derivations		direct-reference	DER-04,OWE-04,OWE-06,OWE-3956	chain-complexes,discrete-optimization,finite-state-behavior,group-theory,information-theory,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py	derivations		direct-reference	DER-05,DER-19,OWE-10,OWE-3191	algebraic-topology,computability,enumeration,finite-state-behavior,formal-verification,metric-completion,order-theory,relational-structures,topology,universal-algebra
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md	derivations		direct-reference	DER-05,OWE-10,OWE-3009,OWE-3192	algebraic-topology,computability,discrete-optimization,logic,metric-completion,order-theory,relational-structures,topology,universal-algebra
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_6_minimal_chain.md	derivations		direct-reference	DER-19,OWE-03,OWE-04	algebraic-topology,finite-state-behavior,formal-verification,group-theory,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_7_adversary.md	derivations		direct-reference	DER-19,OWE-3193,OWE-3957	computability,discrete-optimization,finite-state-behavior,formal-verification,relational-structures
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_8_open.md	derivations		direct-reference	DER-03,DER-07,DER-08,DER-10,DER-11,DER-12,DER-13,DER-14,DER-19,DER-24,DER-27,DER-28,DER-30,OWE-07,OWE-12	algebraic-topology,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,group-theory,linear-algebra,mechanized-proof,optimization,order-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_9_oq01_to_oq04_checks.py	derivations		direct-reference	DER-03,DER-07,DER-10,DER-13,DER-19	algebraic-topology,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,group-theory,linear-algebra,relational-structures
 dag/derivations/01_pregenesis/der_19_audit_minimal_chain_campaigns_1_to_3.md	derivations		direct-reference	DER-19	finite-state-behavior,formal-verification
 dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md	derivations		direct-reference	DER-20	formal-verification
-dag/derivations/01_pregenesis/der_20_seed_audit/migration.md	derivations		direct-reference	DER-20	formal-verification
-dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json	derivations		direct-reference	DER-20	formal-verification
-dag/derivations/01_pregenesis/der_20_seed_audit/pr1_review_response.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md	derivations		direct-reference	DER-20	formal-verification
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/SHA256SUMS	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md	derivations		direct-reference	OWE-3194,OWE-3962,OWE-3963	finite-state-behavior,group-theory,logic,model-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py	derivations		direct-reference	OWE-3964,OWE-3965	finite-state-behavior,logic,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md	derivations		direct-reference	OWE-3966,OWE-3967,OWE-3968	finite-state-behavior,formal-verification,logic,relational-structures,rewriting
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/SHA256SUMS	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/answers.md	derivations		direct-reference	OWE-3969	logic,model-theory,proof-theory
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/01_round1_chat1.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/01_round1_chat1.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/02_round1_chat2.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/02_round1_chat2.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/03_round1_chat3.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/03_round1_chat3.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/04_round1_chat4.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/04_round1_chat4.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/05_round2_chat5.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/05_round2_chat5.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/06_round2_chat6.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/06_round2_chat6.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/07_round2_chat7.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/07_round2_chat7.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/08_round2_chat8.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/08_round2_chat8.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/09_round3_chat5.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/09_round3_chat5.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/10_round3_chat6.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/10_round3_chat6.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/11_round3_chat7.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/11_round3_chat7.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/12_round3_chat8.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/12_round3_chat8.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/13_round4_chat5.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/13_round4_chat5.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/14_round4_chat6.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/14_round4_chat6.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/15_round4_chat7.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/15_round4_chat7.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/16_round4_chat8.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/16_round4_chat8.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/17_round5_chat5.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/17_round5_chat5.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/18_round5_chat6.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/18_round5_chat6.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/19_round5_chat7.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/19_round5_chat7.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/20_round5_chat8.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/20_round5_chat8.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/21_round6_chat5.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/21_round6_chat5.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/22_round6_chat6.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/22_round6_chat6.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/23_round6_chat7.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/23_round6_chat7.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/24_round6_chat8.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/24_round6_chat8.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/25_round7_chat9.request.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/25_round7_chat9.response.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_1.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_2.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_3.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_4.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_5.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_6.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_7.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_8.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/chat_9.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/conversations.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/ledger.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/plan.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/run.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/source_protocol.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/status.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/verification.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/verify.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_migration.md	derivations		direct-reference	DER-20	formal-verification
+dag/derivations/01_pregenesis/der_20_seed_audit_migration_inventory.json	derivations		direct-reference	DER-20	formal-verification
+dag/derivations/01_pregenesis/der_20_seed_audit_pr1_review_response.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_README.md	derivations		direct-reference	DER-20	formal-verification
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_SHA256SUMS	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_audit.md	derivations		direct-reference	OWE-3194,OWE-3962,OWE-3963	finite-state-behavior,group-theory,logic,model-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_finite_checks.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_finite_checks.py	derivations		direct-reference	OWE-3964,OWE-3965	finite-state-behavior,logic,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_prompt_development_chat.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_prompt_development_chat.md	derivations		direct-reference	OWE-3966,OWE-3967,OWE-3968	finite-state-behavior,formal-verification,logic,relational-structures,rewriting
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_SHA256SUMS	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_answers.md	derivations		direct-reference	OWE-3969	logic,model-theory,proof-theory
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_01_round1_chat1.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_01_round1_chat1.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_02_round1_chat2.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_02_round1_chat2.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_03_round1_chat3.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_03_round1_chat3.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_04_round1_chat4.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_04_round1_chat4.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_05_round2_chat5.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_05_round2_chat5.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_06_round2_chat6.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_06_round2_chat6.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_07_round2_chat7.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_07_round2_chat7.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_08_round2_chat8.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_08_round2_chat8.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_09_round3_chat5.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_09_round3_chat5.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_10_round3_chat6.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_10_round3_chat6.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_11_round3_chat7.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_11_round3_chat7.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_12_round3_chat8.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_12_round3_chat8.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_13_round4_chat5.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_13_round4_chat5.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_14_round4_chat6.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_14_round4_chat6.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_15_round4_chat7.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_15_round4_chat7.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_16_round4_chat8.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_16_round4_chat8.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_17_round5_chat5.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_17_round5_chat5.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_18_round5_chat6.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_18_round5_chat6.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_19_round5_chat7.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_19_round5_chat7.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_20_round5_chat8.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_20_round5_chat8.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_21_round6_chat5.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_21_round6_chat5.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_22_round6_chat6.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_22_round6_chat6.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_23_round6_chat7.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_23_round6_chat7.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_24_round6_chat8.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_24_round6_chat8.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_25_round7_chat9.request.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_calls_25_round7_chat9.response.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_1.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_2.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_3.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_4.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_5.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_6.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_7.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_8.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_chat_9.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_conversations.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_ledger.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_plan.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_run.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_source_protocol.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_status.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_verification.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_verify.py	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/der_21_slice_ix_profile_preorder_equivalence_bridge.md	derivations		direct-reference	DER-21	order-theory,relational-structures,sets-and-relations
 dag/derivations/01_pregenesis/der_22_slice_ix_ten_stick_residual_and_phase_lift_models.md	derivations		direct-reference	DER-22	finite-state-behavior,group-theory,information-theory
 dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md	derivations		direct-reference	DER-23	discrete-optimization,finite-state-behavior,graph-theory
@@ -34136,10 +34133,10 @@ dag/derivations/01_pregenesis/der_29_slice_xiv_pair_quotient_multiplicity_and_sy
 dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md	derivations		direct-reference	DER-30	algebraic-topology,chain-complexes,optimization
 dag/derivations/01_pregenesis/der_330_exchange_character_sign_not_forced.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/der_331_pointing_floor.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md	derivations		direct-reference	OWE-3970,OWE-3971	finite-state-behavior,group-theory,proof-theory,rewriting,type-theory
-dag/derivations/01_pregenesis/der_333/beginning_record/README.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_333/beginning_record/SLICE_PROPOSAL.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/der_333/beginning_record/evidence/CosmosBeginningChecks.axioms.txt	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_333_beginning_record_FIRST_50_STEPS.md	derivations		direct-reference	OWE-3970,OWE-3971	finite-state-behavior,group-theory,proof-theory,rewriting,type-theory
+dag/derivations/01_pregenesis/der_333_beginning_record_README.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_333_beginning_record_SLICE_PROPOSAL.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/der_333_beginning_record_evidence_CosmosBeginningChecks.axioms.txt	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/der_333_beginning_one_occurrence_unglued_ends.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/der_335_morphism_classes_initiality_over_32_classes.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/der_704_unordered_pointing.md	derivations		direct-reference	DER-704,OWE-3977	category-theory,enumeration,group-theory,mechanized-proof,relational-structures
@@ -34152,142 +34149,142 @@ dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witness
 dag/derivations/01_pregenesis/der_87_identification_obstruction.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/der_90_apartness_schema_prices.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/der_91_eschaton_boundary_weights.md	derivations		direct-reference	DER-91	algebraic-topology,chain-complexes
-dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json	derivations		direct-reference	DER-9148	finite-state-behavior,formal-verification
-dag/derivations/01_pregenesis/evidence/lean_receipts/first_things_verification.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json	derivations		direct-reference	DER-112	enumeration,logic,model-theory
-dag/derivations/01_pregenesis/evidence/lean_receipts/incidence_label_exchange_verification.json	derivations		direct-reference	DER-707	group-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/evidence/lean_receipts/link_census_verification.json	derivations		direct-reference	DER-708	enumeration,graph-theory,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json	derivations		direct-reference	DER-13,DER-14,DER-15,DER-27,DER-30,OWE-09	algebraic-topology,category-theory,chain-complexes,functional-analysis,graph-theory,group-theory,linear-algebra,optimization,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json	derivations		direct-reference	DER-21,DER-22,DER-23,DER-25,DER-26	discrete-optimization,finite-state-behavior,graph-theory,group-theory,information-theory,order-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json	derivations		direct-reference	DER-9149	formal-verification,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.replay-2026-11-24.json	derivations		direct-reference	DER-9150	formal-verification,graph-theory,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json	derivations		direct-reference	DER-9143	group-theory,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/tagged_carrier_verification.json	derivations		direct-reference	DER-709	relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json	derivations		direct-reference	DER-02,DER-03,DER-29,OWE-02	enumeration,group-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json	derivations		direct-reference	DER-90	logic,proof-theory,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json	derivations		direct-reference	DER-333	category-theory,graph-theory,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json	derivations		direct-reference	DER-330	group-theory,quantum-theory
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json	derivations		direct-reference	DER-87	graph-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json	derivations		direct-reference	DER-335	category-theory,enumeration,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json	derivations		direct-reference	DER-103	enumeration,logic,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_one_way_reading_verification.json	derivations		direct-reference	DER-705	logic,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json	derivations		direct-reference	DER-102	category-theory,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json	derivations		direct-reference	DER-331	category-theory,logic,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_rebuild_oneway_verification.json	derivations		direct-reference	DER-706	relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_unordered_pointing_verification.json	derivations		direct-reference	DER-704	category-theory,group-theory,relational-structures
-dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md	derivations		direct-reference	DER-20,OWE-3972	formal-verification,relational-structures,rewriting
-dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md	derivations		direct-reference	DER-86,DER-250,OWE-3195,OWE-3973	finite-state-behavior,formal-verification,logic,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/foundation_notes/research_map.md	derivations		direct-reference	DER-20,DER-21,DER-22,DER-23,DER-24,DER-25,DER-26,DER-27,DER-28,DER-29,DER-30,DER-31,DER-32,DER-33,DER-34,DER-35,DER-36,DER-37,DER-38,DER-39,DER-40,DER-41,DER-42,DER-43,DER-44,DER-45,DER-46,DER-47,DER-48,DER-49,DER-50,DER-51,DER-52,DER-53,DER-54,DER-55,DER-56,DER-57,DER-58,DER-59,DER-60,DER-61,DER-62,DER-63,DER-64,DER-65,DER-66,DER-67,DER-68,DER-69,DER-70,DER-71,DER-72,DER-73,DER-74,DER-75,DER-76,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-86,DER-87,DER-88,DER-89,DER-90,DER-91,DER-92,DER-93,DER-94,DER-95,DER-96,DER-97,DER-98,DER-99,DER-100,DER-101,DER-102,DER-103,DER-104,DER-105,DER-106,DER-107,DER-108,DER-109,DER-110,DER-111,DER-112,DER-113,DER-114,DER-115,DER-116,DER-117,DER-118,DER-119,DER-120,DER-121,DER-122,DER-123,DER-124,DER-125,DER-126,DER-127,DER-128,DER-129,DER-130,DER-131,DER-132,DER-133,DER-134,DER-135,DER-136,DER-137,DER-138,DER-139,DER-140,DER-141,DER-142,DER-143,DER-144,DER-145,DER-146,DER-147,DER-148,DER-149,DER-150,DER-151,DER-152,DER-153,DER-154,DER-155,DER-156,DER-157,DER-158,DER-159,DER-160,DER-161,DER-162,DER-163,DER-164,DER-173,DER-174,DER-175,DER-176,DER-177,DER-178,DER-179,DER-180,DER-181,DER-195,DER-197,DER-198,DER-199,DER-200,DER-201,DER-202,DER-203,DER-204,DER-205,DER-206,DER-207,DER-208,DER-209,DER-210,DER-211,DER-212,DER-213,DER-214,DER-215,DER-216,DER-217,DER-218,DER-219,DER-250,DER-251,DER-252,DER-253,DER-254,DER-255,DER-256,DER-257,DER-258,DER-259,DER-260,DER-261,DER-262,DER-263,DER-330,DER-331,DER-332,DER-333,DER-335,DER-336,DER-337,DER-343,DER-344,DER-347,DER-348,DER-349,IMG-02,IMG-03,IMG-04,IMG-05,IMG-06,IMG-07,IMG-08,IMG-09,OWE-01,OWE-05,OWE-06,OWE-07,OWE-08,OWE-09,OWE-10,OWE-13,OWE-14,OWE-15,OWE-16,OWE-3974,OWE-3975,TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0520,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,automata-and-languages,category-theory,chain-complexes,circuit-complexity,clifford-algebra,codes,combinatorial-geometry,computability,computational-complexity,contextuality,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,graph-theory,graph-trees,group-theory,harmonic-analysis,inequalities,information-theory,linear-algebra,logic,mechanized-proof,metric-completion,model-theory,monoidal-categories,number-theory,numerical-analysis,operator-theory,optimization,order-theory,ordered-fields,philosophy-of-language,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-entanglement,quantum-formalism,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,special-relativity,statistical-mechanics,statistics,topology,type-theory,universal-algebra,variational-calculus
-dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md	derivations		direct-reference	DER-05,OWE-3196	relational-structures,sets-and-relations,universal-algebra
-dag/derivations/01_pregenesis/involution_primitive/EXISTING_WORK_AUDIT.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/involution_primitive/FINDINGS.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/involution_primitive/GEMINI_PROMPT_round3.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/involution_primitive/README.md	derivations		direct-reference	DER-9719,DER-9720	group-theory,proof-theory,relational-structures,type-theory
-dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md	derivations		direct-reference	DER-704,DER-705,DER-706,OWE-3010,OWE-3011,OWE-3197,OWE-3198,OWE-3199,OWE-3200,OWE-3201,OWE-3202,OWE-3203,OWE-3204,OWE-3205,OWE-3206,OWE-3207,OWE-3208,OWE-3209,OWE-3210,OWE-3211,OWE-3212,OWE-3213,OWE-3214,OWE-3215,OWE-3216,OWE-3976	category-theory,group-theory,logic,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_PROMPT.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/involution_primitive/evidence/InvolutionPrimitiveTrial.axioms.txt	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/involution_primitive/evidence/WirPrimitiveChecks.axioms.txt	derivations		direct-reference	OWE-3977	category-theory,enumeration,mechanized-proof
-dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json	derivations		direct-reference	DER-04	group-theory,relational-structures
-dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json	derivations		direct-reference	DER-86	finite-state-behavior,logic,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json	derivations		direct-reference	DER-01	group-theory,relational-structures
-dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json	derivations		direct-reference	DER-05	relational-structures,universal-algebra
-dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md	derivations		direct-reference	DER-9143	group-theory,relational-structures
-dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md	derivations		direct-reference	DER-9148	finite-state-behavior,formal-verification
-dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md	derivations		direct-reference	DER-9149	formal-verification,relational-structures
-dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md	derivations		direct-reference	DER-9150	formal-verification,graph-theory,relational-structures
-dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md	derivations		direct-reference	DER-707,OWE-3978	group-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/owe_05/evidence/codex_floor.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/codex_floor.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md	derivations		direct-reference	DER-708,OWE-3217,OWE-3218,OWE-3219,OWE-3979	chain-complexes,enumeration,graph-theory,group-theory,information-theory,logic,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md	derivations		direct-reference	DER-709,OWE-3220,OWE-3980,OWE-3981,OWE-3982,OWE-3983,OWE-3984	graph-theory,group-theory,information-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md	derivations		direct-reference	OWE-3985,OWE-3986,OWE-3987	enumeration,epistemology,formal-verification,group-theory,information-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md	derivations		direct-reference	OWE-3221,OWE-3988,OWE-3989,OWE-3990	computability,enumeration,group-theory,logic,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md	derivations		direct-reference	OWE-3222,OWE-3223	group-theory,logic,proof-theory,sets-and-relations
-dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json	derivations		direct-reference	DER-9143	group-theory,relational-structures
-dag/derivations/01_pregenesis/owe_05/evidence/focused_fable.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/initial_codex.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/initial_fable.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/second_codex.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/evidence/second_fable.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/extension_review_prompt.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/first_things_fable_scenario.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/first_things_scenario.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/.gitattributes	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/bridge_reconciliation.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/codex_bridge_derivations.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/spine_red_team.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_05/review.md	derivations		direct-reference	DER-9143,OWE-3224,OWE-3991	enumeration,formal-verification,group-theory,relational-structures
-dag/derivations/01_pregenesis/owe_200/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/checked_environment/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/checked_environment/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/checked_environment/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/constructor_rules/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/constructor_rules/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/constructor_rules/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/core_soundness/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/core_soundness/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/core_soundness/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/corrected_host/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/corrected_host/fork_replay.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/corrected_host/native_sort_argument.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/corrected_host/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/corrected_host/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/corrected_host/upstream_blobs.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/evidence/ChoiceComparison.axioms.txt	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/evidence/replay_4_33_1.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_conversion_receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_conversion_review.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/fork_lists/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/fork_lists/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_lists/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_primitives/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/fork_primitives/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_primitives/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_quotient_task.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_quotients/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/fork_quotients/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_quotients/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_soundness/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/fork_soundness/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/fork_soundness/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/indexed_w/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/indexed_w/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/indexed_w/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/internal_selection/NATIVE_REPLAY.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/internal_selection/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/internal_selection/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/internal_selection/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/nested_recursors/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/nested_recursors/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/nested_recursors/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/product_and_image_receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/product_and_image_review.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/proof_handoff.md	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/record_projection/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/record_projection/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/record_projection/replay.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/replay_layout.py	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/tracked_quotient/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
-dag/derivations/01_pregenesis/owe_200/tracked_quotient/receipt.json	derivations		no-direct-reference		
-dag/derivations/01_pregenesis/owe_200/tracked_quotient/replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/evidence_lean_receipts_boundary_receipt_verification.json	derivations		direct-reference	DER-9148	finite-state-behavior,formal-verification
+dag/derivations/01_pregenesis/evidence_lean_receipts_first_things_verification.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/evidence_lean_receipts_horn_soundness_transfer_verification.json	derivations		direct-reference	DER-112	enumeration,logic,model-theory
+dag/derivations/01_pregenesis/evidence_lean_receipts_incidence_label_exchange_verification.json	derivations		direct-reference	DER-707	group-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/evidence_lean_receipts_internal_metatheory_verification.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/evidence_lean_receipts_link_census_verification.json	derivations		direct-reference	DER-708	enumeration,graph-theory,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json	derivations		direct-reference	DER-13,DER-14,DER-15,DER-27,DER-30,OWE-09	algebraic-topology,category-theory,chain-complexes,functional-analysis,graph-theory,group-theory,linear-algebra,optimization,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_minimal_separation_verification.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json	derivations		direct-reference	DER-21,DER-22,DER-23,DER-25,DER-26	discrete-optimization,finite-state-behavior,graph-theory,group-theory,information-theory,order-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/evidence_lean_receipts_receipt_admission_verification.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/evidence_lean_receipts_receipt_admission_verification.replay-2026-11-24.json	derivations		direct-reference	DER-9149	formal-verification,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_receipt_partner_incidence_verification.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/evidence_lean_receipts_receipt_partner_incidence_verification.replay-2026-11-24.json	derivations		direct-reference	DER-9150	formal-verification,graph-theory,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_relocation_first_things_verification.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/evidence_lean_receipts_relocation_first_things_verification.replay-2026-11-24.json	derivations		direct-reference	DER-9143	group-theory,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_tagged_carrier_verification.json	derivations		direct-reference	DER-709	relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/evidence_lean_receipts_torsor_and_operations_verification.json	derivations		direct-reference	DER-02,DER-03,DER-29,OWE-02	enumeration,group-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_apartness_schema_prices_verification.json	derivations		direct-reference	DER-90	logic,proof-theory,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_beginning_verification.json	derivations		direct-reference	DER-333	category-theory,graph-theory,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_exchange_sign_character_verification.json	derivations		direct-reference	DER-330	group-theory,quantum-theory
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_identification_obstruction_verification.json	derivations		direct-reference	DER-87	graph-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_morphism_classes_verification.json	derivations		direct-reference	DER-335	category-theory,enumeration,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_nine_readings_verification.json	derivations		direct-reference	DER-103	enumeration,logic,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_one_way_reading_verification.json	derivations		direct-reference	DER-705	logic,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointed_initiality_verification.json	derivations		direct-reference	DER-102	category-theory,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointing_floor_verification.json	derivations		direct-reference	DER-331	category-theory,logic,relational-structures
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_rebuild_oneway_verification.json	derivations		direct-reference	DER-706	relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_unordered_pointing_verification.json	derivations		direct-reference	DER-704	category-theory,group-theory,relational-structures
+dag/derivations/01_pregenesis/foundation_notes_genesis_discussion.md	derivations		direct-reference	DER-20,OWE-3972	formal-verification,relational-structures,rewriting
+dag/derivations/01_pregenesis/foundation_notes_occurrence_ladder.md	derivations		direct-reference	DER-86,DER-250,OWE-3195,OWE-3973	finite-state-behavior,formal-verification,logic,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/foundation_notes_research_map.md	derivations		direct-reference	DER-20,DER-21,DER-22,DER-23,DER-24,DER-25,DER-26,DER-27,DER-28,DER-29,DER-30,DER-31,DER-32,DER-33,DER-34,DER-35,DER-36,DER-37,DER-38,DER-39,DER-40,DER-41,DER-42,DER-43,DER-44,DER-45,DER-46,DER-47,DER-48,DER-49,DER-50,DER-51,DER-52,DER-53,DER-54,DER-55,DER-56,DER-57,DER-58,DER-59,DER-60,DER-61,DER-62,DER-63,DER-64,DER-65,DER-66,DER-67,DER-68,DER-69,DER-70,DER-71,DER-72,DER-73,DER-74,DER-75,DER-76,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-86,DER-87,DER-88,DER-89,DER-90,DER-91,DER-92,DER-93,DER-94,DER-95,DER-96,DER-97,DER-98,DER-99,DER-100,DER-101,DER-102,DER-103,DER-104,DER-105,DER-106,DER-107,DER-108,DER-109,DER-110,DER-111,DER-112,DER-113,DER-114,DER-115,DER-116,DER-117,DER-118,DER-119,DER-120,DER-121,DER-122,DER-123,DER-124,DER-125,DER-126,DER-127,DER-128,DER-129,DER-130,DER-131,DER-132,DER-133,DER-134,DER-135,DER-136,DER-137,DER-138,DER-139,DER-140,DER-141,DER-142,DER-143,DER-144,DER-145,DER-146,DER-147,DER-148,DER-149,DER-150,DER-151,DER-152,DER-153,DER-154,DER-155,DER-156,DER-157,DER-158,DER-159,DER-160,DER-161,DER-162,DER-163,DER-164,DER-173,DER-174,DER-175,DER-176,DER-177,DER-178,DER-179,DER-180,DER-181,DER-195,DER-197,DER-198,DER-199,DER-200,DER-201,DER-202,DER-203,DER-204,DER-205,DER-206,DER-207,DER-208,DER-209,DER-210,DER-211,DER-212,DER-213,DER-214,DER-215,DER-216,DER-217,DER-218,DER-219,DER-250,DER-251,DER-252,DER-253,DER-254,DER-255,DER-256,DER-257,DER-258,DER-259,DER-260,DER-261,DER-262,DER-263,DER-330,DER-331,DER-332,DER-333,DER-335,DER-336,DER-337,DER-343,DER-344,DER-347,DER-348,DER-349,IMG-02,IMG-03,IMG-04,IMG-05,IMG-06,IMG-07,IMG-08,IMG-09,OWE-01,OWE-05,OWE-06,OWE-07,OWE-08,OWE-09,OWE-10,OWE-13,OWE-14,OWE-15,OWE-16,OWE-3974,OWE-3975,TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0520,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,automata-and-languages,category-theory,chain-complexes,circuit-complexity,clifford-algebra,codes,combinatorial-geometry,computability,computational-complexity,contextuality,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,graph-theory,graph-trees,group-theory,harmonic-analysis,inequalities,information-theory,linear-algebra,logic,mechanized-proof,metric-completion,model-theory,monoidal-categories,number-theory,numerical-analysis,operator-theory,optimization,order-theory,ordered-fields,philosophy-of-language,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-entanglement,quantum-formalism,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,special-relativity,statistical-mechanics,statistics,topology,type-theory,universal-algebra,variational-calculus
+dag/derivations/01_pregenesis/foundation_notes_zero_equivalence.md	derivations		direct-reference	DER-05,OWE-3196	relational-structures,sets-and-relations,universal-algebra
+dag/derivations/01_pregenesis/involution_primitive_EXISTING_WORK_AUDIT.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/involution_primitive_FINDINGS.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/involution_primitive_GEMINI_PROMPT_round3.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/involution_primitive_README.md	derivations		direct-reference	DER-9719,DER-9720	group-theory,proof-theory,relational-structures,type-theory
+dag/derivations/01_pregenesis/involution_primitive_WIR_PRIMITIVE_ANSWER_fable.md	derivations		direct-reference	DER-704,DER-705,DER-706,OWE-3010,OWE-3011,OWE-3197,OWE-3198,OWE-3199,OWE-3200,OWE-3201,OWE-3202,OWE-3203,OWE-3204,OWE-3205,OWE-3206,OWE-3207,OWE-3208,OWE-3209,OWE-3210,OWE-3211,OWE-3212,OWE-3213,OWE-3214,OWE-3215,OWE-3216,OWE-3976	category-theory,group-theory,logic,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/involution_primitive_WIR_PRIMITIVE_PROMPT.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/involution_primitive_evidence_InvolutionPrimitiveTrial.axioms.txt	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/involution_primitive_evidence_WirPrimitiveChecks.axioms.txt	derivations		direct-reference	OWE-3977	category-theory,enumeration,mechanized-proof
+dag/derivations/01_pregenesis/lean_receipts_mirror_non_identification_verification.json	derivations		direct-reference	DER-04	group-theory,relational-structures
+dag/derivations/01_pregenesis/lean_receipts_occurrence_ladder_verification.json	derivations		direct-reference	DER-86	finite-state-behavior,logic,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/lean_receipts_primitive_difference_verification.json	derivations		direct-reference	DER-01	group-theory,relational-structures
+dag/derivations/01_pregenesis/lean_receipts_zero_equivalence_verification.json	derivations		direct-reference	DER-05	relational-structures,universal-algebra
+dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md	derivations		direct-reference	DER-9143	group-theory,relational-structures
+dag/derivations/01_pregenesis/owe_05_der_9148_boundary_receipt.md	derivations		direct-reference	DER-9148	finite-state-behavior,formal-verification
+dag/derivations/01_pregenesis/owe_05_der_9149_receipt_admission.md	derivations		direct-reference	DER-9149	formal-verification,relational-structures
+dag/derivations/01_pregenesis/owe_05_der_9150_receipt_partner_incidence.md	derivations		direct-reference	DER-9150	formal-verification,graph-theory,relational-structures
+dag/derivations/01_pregenesis/owe_05_evidence_codex_extension.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_codex_extension.md	derivations		direct-reference	DER-707,OWE-3978	group-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/owe_05_evidence_codex_floor.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_codex_floor.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md	derivations		direct-reference	DER-708,OWE-3217,OWE-3218,OWE-3219,OWE-3979	chain-complexes,enumeration,graph-theory,group-theory,information-theory,logic,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.prompt.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md	derivations		direct-reference	DER-709,OWE-3220,OWE-3980,OWE-3981,OWE-3982,OWE-3983,OWE-3984	graph-theory,group-theory,information-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.prompt.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-design.answer.md	derivations		direct-reference	OWE-3985,OWE-3986,OWE-3987	enumeration,epistemology,formal-verification,group-theory,information-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-design.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-design.prompt.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.md	derivations		direct-reference	OWE-3221,OWE-3988,OWE-3989,OWE-3990	computability,enumeration,group-theory,logic,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/owe_05_evidence_fable_floor.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_fable_floor.md	derivations		direct-reference	OWE-3222,OWE-3223	group-theory,logic,proof-theory,sets-and-relations
+dag/derivations/01_pregenesis/owe_05_evidence_floor_census.json	derivations		direct-reference	DER-9143	group-theory,relational-structures
+dag/derivations/01_pregenesis/owe_05_evidence_focused_fable.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_initial_codex.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_initial_fable.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_second_codex.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_evidence_second_fable.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_extension_review_prompt.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_first_things_fable_scenario.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_first_things_scenario.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_floor_review_prompt.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_.gitattributes	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_B_RECIPROCAL.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_backbone.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_backbone_v2.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_bridge_reconciliation.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_codex_bridge_derivations.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_spine_red_team.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05_review.md	derivations		direct-reference	DER-9143,OWE-3224,OWE-3991	enumeration,formal-verification,group-theory,relational-structures
+dag/derivations/01_pregenesis/owe_200_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_checked_environment_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_checked_environment_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_checked_environment_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_constructor_rules_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_constructor_rules_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_constructor_rules_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_core_soundness_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_core_soundness_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_core_soundness_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_corrected_host_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_corrected_host_fork_replay.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_corrected_host_native_sort_argument.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_corrected_host_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_corrected_host_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_corrected_host_upstream_blobs.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_evidence_ChoiceComparison.axioms.txt	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_evidence_replay_4_33_1.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_conversion_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_conversion_review.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_fork_lists_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_fork_lists_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_lists_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_primitives_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_fork_primitives_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_primitives_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_quotient_task.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_quotients_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_fork_quotients_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_quotients_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_soundness_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_fork_soundness_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_fork_soundness_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_indexed_w_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_indexed_w_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_indexed_w_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_internal_selection_NATIVE_REPLAY.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_internal_selection_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_internal_selection_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_internal_selection_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_nested_recursors_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_nested_recursors_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_nested_recursors_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_product_and_image_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_product_and_image_review.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_proof_handoff.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_record_projection_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_record_projection_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_record_projection_replay.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_replay_layout.py	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_tracked_quotient_README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
+dag/derivations/01_pregenesis/owe_200_tracked_quotient_receipt.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_200_tracked_quotient_replay.py	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/tfq_0000_inert_inscription.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/tfq_0001_gap_between_and_difference_joined_with_structure.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/tfq_0361_inert_literal_inscription.md	derivations		no-direct-reference		

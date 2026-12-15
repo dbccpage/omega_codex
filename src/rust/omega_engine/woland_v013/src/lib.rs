@@ -11,7 +11,7 @@
 //!
 //! Wire differences preserved per profile:
 //! - v001–v004 refusals emit `ok` and `error` only; v005–v012 (and the
-//!   v013 default) also emit `row: null`.
+//!   v013 default) also emit `row: null`. v009 also emits `authorized_by: null`.
 //! - v001 `mine-operads` accepts `traces` alone and refuses the
 //!   `prompt_template_id` field; v011 requires both fields. Each
 //!   profile rejects the other's input.

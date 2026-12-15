@@ -1,0 +1,919 @@
+{
+  "batch_id": "B0244",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0244-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Declared workflow findings carry no authorization to run, and a report is valid only when its finding list is empty.",
+      "scope": "workflow validation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            109,
+            111
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A workflow object must carry workflow_id, name, source_colours, target_colour, pipeline, and authority_effect.",
+      "scope": "required workflow keys",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            10,
+            17
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            230,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-03",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A string source_colours value is split into one colour per character before the declared signature is parsed.",
+      "scope": "source colour parsing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            124,
+            129
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Multi-letter colour names cannot survive that character split."
+      ]
+    },
+    {
+      "id": "operads-B0244-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An authority_effect other than None is an AUTHORITY finding, and an empty pipeline is an EMPTY_PIPELINE finding rather than a composition.",
+      "scope": "workflow authority and emptiness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            244,
+            273
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Each pipeline step substitutes a garden operation into the current tree, and an unknown operation or a failed graft clears the composed tree.",
+      "scope": "pipeline substitution",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            150,
+            193
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            275,
+            278
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "If a composed pipeline remains, its source colours must equal the declared source colours or the report records INPUT_SIGNATURE_DRIFT.",
+      "scope": "input signature drift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+          "sha256": "8de3a647daabcac3243a1f18b046e8b3c7abf39ba05f8fced77eebdfbe1e3d9f",
+          "lines": [
+            196,
+            216
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Adjacent identical idempotent stages collapse to one stage, while non-idempotent duplicates and reversed order stay distinct.",
+      "scope": "workflow quotient reduction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow_quotient.rs",
+          "sha256": "461908fad45dc0de67430caf1abdb04438c432ed042e36ee7d622563ee5d37fb",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow_quotient.rs",
+          "sha256": "461908fad45dc0de67430caf1abdb04438c432ed042e36ee7d622563ee5d37fb",
+          "lines": [
+            190,
+            200
+          ]
+        }
+      ],
+      "evidence": [
+        "Tests keep two non-idempotent duplicates and give A then B a different digest from B then A."
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A stage sequence is refused when empty or when a stage output colour differs from the next stage input colour.",
+      "scope": "stage port matching",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow_quotient.rs",
+          "sha256": "461908fad45dc0de67430caf1abdb04438c432ed042e36ee7d622563ee5d37fb",
+          "lines": [
+            166,
+            188
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Equivalence classes are keyed by the SHA-256 of the reduced colour endpoints and canonical stages, preferring a baseline representative.",
+      "scope": "quotient classes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow_quotient.rs",
+          "sha256": "461908fad45dc0de67430caf1abdb04438c432ed042e36ee7d622563ee5d37fb",
+          "lines": [
+            205,
+            221
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow_quotient.rs",
+          "sha256": "461908fad45dc0de67430caf1abdb04438c432ed042e36ee7d622563ee5d37fb",
+          "lines": [
+            224,
+            269
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "When three stages chain colours, both sequential bracketings are reported associative with the same input-to-final-output colour signature.",
+      "scope": "sequential associativity witness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow_quotient.rs",
+          "sha256": "461908fad45dc0de67430caf1abdb04438c432ed042e36ee7d622563ee5d37fb",
+          "lines": [
+            74,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The witness does not compare operation identity beyond that shared colour chain, and quotienting checks only the first three reduced stages."
+      ]
+    },
+    {
+      "id": "operads-B0244-11",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The pfp_operads host answers typed JSON and calls no model; AuthorityEffect is None, and the Python adapter decides nothing.",
+      "scope": "pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-12",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Host colours come from prompt_colour, operad_colour, or task_value_colour; any other name is refused.",
+      "scope": "colour namespaces",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            80,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The prose names package core_operad_canon; this tree's canon crate is omega_operad_canon."
+      ]
+    },
+    {
+      "id": "operads-B0244-13",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "A candidate with a non-task colour is reported untyped, and that report alone does not fail the reply.",
+      "scope": "untyped candidates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            82,
+            84
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            261,
+            263
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-14",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "integer_sum_v1 licenses integer_list_sum from IntegerList to Integer; a candidate whose arity disagrees with its sources is never licensed.",
+      "scope": "licensed signature",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            85,
+            88
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/envelope.rs",
+          "sha256": "40a60407bbb38ae857d702799e7010692864021dfef26316ab6ee292e49a9771",
+          "lines": [
+            55,
+            61
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/envelope.rs",
+          "sha256": "40a60407bbb38ae857d702799e7010692864021dfef26316ab6ee292e49a9771",
+          "lines": [
+            325,
+            338
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-15",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Operation bodies are the closed list identity, sum, product, difference, pack, and sum_list; values are integers and lists, with no float.",
+      "scope": "operation bodies",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            93,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-16",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Checked laws are sequential and parallel associativity, unit, composite-equals-ordered-parts with additive cost, and declared symmetry, on the supplied panel only.",
+      "scope": "value-level operad laws",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            98,
+            100
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            249,
+            252
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-17",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A ledger rule is admitted only on its latest trial when it beat the baseline and fired on no clean case; admission means loadable, not correct.",
+      "scope": "failure ledger admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            104,
+            107
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            259,
+            260
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-18",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Repair walks C, R, E, I, M, T on a working copy and passes only for outcome REPAIRED; those letters claim no DDC descent law.",
+      "scope": "bounded repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            139,
+            148
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            268,
+            273
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-19",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A family verdict is HOST_CERTIFIED, TYPED_REFUSAL, or REFUSED, and a standing verdict requires at least one recorded predicate and every predicate passed.",
+      "scope": "family verdicts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            172,
+            186
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-20",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The sealed-value guard reads text; a prompt that paraphrases, splits, or encodes a sealed value is not caught.",
+      "scope": "sealed-value guard limit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            243,
+            247
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            283,
+            284
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "pfp_operad exits 0 on PASS, 1 on FAIL or REFUSED, and 2 when the command line or a file read or write fails.",
+      "scope": "host exit codes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/bin/pfp_operad.rs",
+          "sha256": "e8a8ea6ee90b2d7ec3213076926e2589095e1929960fcb88787ea9c74c05b60a",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/bin/pfp_operad.rs",
+          "sha256": "e8a8ea6ee90b2d7ec3213076926e2589095e1929960fcb88787ea9c74c05b60a",
+          "lines": [
+            33,
+            33
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/bin/pfp_operad.rs",
+          "sha256": "e8a8ea6ee90b2d7ec3213076926e2589095e1929960fcb88787ea9c74c05b60a",
+          "lines": [
+            131,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Only ledger append and repair write; repair is the only command that starts other programs, and a missing ledger reads as empty.",
+      "scope": "host write boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/bin/pfp_operad.rs",
+          "sha256": "e8a8ea6ee90b2d7ec3213076926e2589095e1929960fcb88787ea9c74c05b60a",
+          "lines": [
+            2,
+            2
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+          "sha256": "22de8abc141e7a06aa0873e574a85a9eac3b643c240d340eedc9ad6f63f1b4f3",
+          "lines": [
+            40,
+            42
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/bin/pfp_operad.rs",
+          "sha256": "e8a8ea6ee90b2d7ec3213076926e2589095e1929960fcb88787ea9c74c05b60a",
+          "lines": [
+            51,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Datum reads an integer only from optional minus plus digits; a fraction or exponent stays a decimal and is never an integer.",
+      "scope": "exact JSON integers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            1,
+            12
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            76,
+            83
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            96,
+            112
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "JSON nesting deeper than 64 and an object key that appears twice are refused when a datum is parsed.",
+      "scope": "datum parse bounds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            25,
+            26
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            85,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Canonical datum text sorts object keys by code point, uses no spaces, and escapes only the characters JSON requires.",
+      "scope": "datum canonical form",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            11,
+            12
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            226,
+            227
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-26",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Envelope structure errors cover slot coverage, empty provided slots, missing reasons, arity, missing quotes, unknown witnesses, and unknown DDC letters.",
+      "scope": "reply envelope errors",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/envelope.rs",
+          "sha256": "40a60407bbb38ae857d702799e7010692864021dfef26316ab6ee292e49a9771",
+          "lines": [
+            248,
+            322
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0244-27",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Envelope acceptance ignores canon typing: an untyped candidate is reported and does not by itself add a structure error.",
+      "scope": "typing versus verdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/envelope.rs",
+          "sha256": "40a60407bbb38ae857d702799e7010692864021dfef26316ab6ee292e49a9771",
+          "lines": [
+            6,
+            12
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/envelope.rs",
+          "sha256": "40a60407bbb38ae857d702799e7010692864021dfef26316ab6ee292e49a9771",
+          "lines": [
+            361,
+            383
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0244-X01",
+      "statement": "Datum::parse refuses a repeated object key, while Datum::map replaces an earlier entry when the same key is supplied twice.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            85,
+            91
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/datum.rs",
+          "sha256": "4a81eb61a20d4fedc51bd287ee96c5fa4552a8ca8d39dcf40dd6b635cfe84575",
+          "lines": [
+            141,
+            142
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+      "lines": [
+        302,
+        305
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops anomalon_main from the crate path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_operads/src/workflow.rs",
+      "lines": [
+        307,
+        418
+      ],
+      "kind": "boilerplate",
+      "note": "Dead-code L4 boundary harness and its capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+      "lines": [
+        44,
+        76
+      ],
+      "kind": "stale_path",
+      "note": "Try-it commands are rooted at code/rust, but the example JSON lives beside this crate, not at code/rust/pfp_operads/examples."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/README.md",
+      "lines": [
+        278,
+        278
+      ],
+      "kind": "stale_path",
+      "note": "The linked docs/plans/operads_redesign.md is not present at the relative path."
+    }
+  ]
+}

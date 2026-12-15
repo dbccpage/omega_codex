@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_a97afd82.prompt",
+  "composted_at": "2026-03-07T01:13:24.662185+00:00",
+  "run_id": "a97afd82-c4a0-4597-a9da-7a01dbbfb71d",
+  "fingerprint": "39e13effbb62ea2f",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**VERDICT:** {\"verdict\": \"PROMOTED\", \"epistemic_value\": 0.8, \"quality\": 0.8, \"reason\": \"The proof is well-structured, and the author has made a good effort to provide clear and concise implementations",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Verify",
+    "entropy": 0.6783403223513442,
+    "coherence": 0.867704280155642,
+    "decidability": 0.3216596776486558,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

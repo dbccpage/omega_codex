@@ -113,7 +113,7 @@ Note: the pre-edit SHA-256 above (`page_wootters_tsirelson_wigner_control.py`: `
 ### 6. Pending Package Milestones
 
 1. Export standalone package-local `code/tests/`, `lean4/finite_qm_core/` snapshot (`lakefile.toml`, `axiom_report.txt`), `docs/` companion sheets (`descriptions.md`, `references.md`, `keywords.md`), and interactive notebooks if packaging an external release deposit.
-2. Build publication LaTeX/PDF (`paper.tex`, `paper.pdf`) via `apps/codex_papers` once local verification is scheduled.
+2. Build publication LaTeX/PDF (`paper.tex`, `paper.pdf`) via `omega_engine_applications/omega_codex_apps/codex_papers` once local verification is scheduled.
 3. Generate `MANIFEST.sha256` and `SHA256SUMS` after author sign-off.
 
 ### 7. Docs Relocation (Historical `quantum_like_files` → Package `docs/`, 2026-12-03)
@@ -161,8 +161,8 @@ Sanitized and integrated the `U0 → L1–Hilbert → WDP` reading chains into `
 | Source Path (prior location) | Destination (under package root) | Dest Size (B) | Dest SHA-256 | Sanitization Notes |
 |---|---|---:|---|---|
 | `ana_001_to_l1_hilbert/07_l1_hilbert_source_map.md` (absorbed; pre-absorption `9,190` B, SHA-256 `e7bb69acb31207178b43d2b1e6249a5bca65abd41fb25d3d64404be43779a0d7`) | [`docs/sources/l1_hilbert_source_map.md`](docs/sources/l1_hilbert_source_map.md) | 9,079 | `55b92a4d98824b54c8acc57cac37e66bfbd5973bff0d1d7b1294d59e9ef49a13` | Replaced absolute host links with repo-relative `dag/derivations/` links and an explicit archival citation for the external adversary note; preserved `QM_122` SHA-256 custody hashes (`f4ef85f405ba846ddf92fd6bbd8fc7aaa86d658c4678b4b841989f2cb97ee004` v0.1.16 vs. `b9fbb3fe96d51eeffa65d4b5fb4bab27ab1a390b0b10a8e11058112f39683938` v0.2.0) and Paper 080 summary. |
-| `ana_001_to_l1_hilbert/ana_001_to_l1_hilbert.md` (absorbed; pre-absorption `7,552` B, SHA-256 `ae3c259695cca7547c152ddb795daaf81719296937a0401c7c7179549872fc22`) | [`docs/sources/u0_to_l1_hilbert.md`](docs/sources/u0_to_l1_hilbert.md) | 7,481 | `a1cd9de95417c5d72c2d9db34543e19f0b5f3cc47a297fdacc01d7bd49e8b3f0` | Adjusted relative links to `experiments/ana_001_to_dynamics/`, `l1_hilbert_source_map.md`, and `u0_to_finite_qm_wdp.md#source-connections-crosswalk`. |
-| ana_001_to_finite_qm_wdp.md (removed) | [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) | 10,148 | `644c094b409ae3a2c6b4b622d92eb65c40296d6b44a9856660a469691169a2b6` | Adjusted relative links to `experiments/ana_001_to_dynamics/` and preserved the full `Source connections crosswalk` (FQM v0.56.0, Proofs 2026-10-26, WDP v2.4.5). |
+| `ana_001_to_l1_hilbert/ana_001_to_l1_hilbert.md` (absorbed; pre-absorption `7,552` B, SHA-256 `ae3c259695cca7547c152ddb795daaf81719296937a0401c7c7179549872fc22`) | [`docs/sources/u0_to_l1_hilbert.md`](docs/sources/u0_to_l1_hilbert.md) | 7,481 | `a1cd9de95417c5d72c2d9db34543e19f0b5f3cc47a297fdacc01d7bd49e8b3f0` | Adjusted relative links to `experiments/aleph_to_dynamics/`, `l1_hilbert_source_map.md`, and `u0_to_finite_qm_wdp.md#source-connections-crosswalk`. |
+| ana_001_to_finite_qm_wdp.md (removed) | [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) | 10,148 | `644c094b409ae3a2c6b4b622d92eb65c40296d6b44a9856660a469691169a2b6` | Adjusted relative links to `experiments/aleph_to_dynamics/` and preserved the full `Source connections crosswalk` (FQM v0.56.0, Proofs 2026-10-26, WDP v2.4.5). |
 
 ### 3. R3 (`qm` Package) Pull, Provenance, and Deletion Log
 
@@ -228,7 +228,7 @@ The PDF build now handles small parenthesized matrices, long code identifiers an
 ## 2026-12-08 — Final Absorption of `ana_001_to_l1_hilbert`
 
 - Completed absorption of `07_l1_hilbert_source_map.md` (`9,190` B, SHA-256 `e7bb69acb31207178b43d2b1e6249a5bca65abd41fb25d3d64404be43779a0d7`) and `ana_001_to_l1_hilbert.md` (`7,552` B, SHA-256 `ae3c259695cca7547c152ddb795daaf81719296937a0401c7c7179549872fc22`) into [`docs/sources/l1_hilbert_source_map.md`](docs/sources/l1_hilbert_source_map.md) and [`docs/sources/u0_to_l1_hilbert.md`](docs/sources/u0_to_l1_hilbert.md) (verbatim mathematical content, sanitized host links, already integrated under `TFQM-54` in [`paper.md`](paper.md) and [`paper_claim_ledger.md`](paper_claim_ledger.md)) and retired the duplicate `ana_001_to_l1_hilbert` source folder under `experiments/`.
-- Repaired post-flatten relative links from [`docs/sources/u0_to_l1_hilbert.md`](docs/sources/u0_to_l1_hilbert.md) and [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) to [`experiments/ana_001_to_dynamics/`](../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md), updated [`paper_claim_ledger.md`](paper_claim_ledger.md) row `TFQM-54`, and regenerated [`MANIFEST.sha256`](MANIFEST.sha256) and [`SHA256SUMS`](SHA256SUMS).
+- Repaired post-flatten relative links from [`docs/sources/u0_to_l1_hilbert.md`](docs/sources/u0_to_l1_hilbert.md) and [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) to [`experiments/aleph_to_dynamics/`](../../../../experiments/aleph_to_dynamics/virtual_work_from_difference.md), updated [`paper_claim_ledger.md`](paper_claim_ledger.md) row `TFQM-54`, and regenerated [`MANIFEST.sha256`](MANIFEST.sha256) and [`SHA256SUMS`](SHA256SUMS).
 
 ---
 

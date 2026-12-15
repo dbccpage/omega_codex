@@ -1,7 +1,7 @@
 # 06 — Operational Workflows, CLI Reference, Verification Gates & Open Status
 
 - **AuthorityEffect:** None.
-- **Primary sources:** [`apps/codex_search/atlas/README.md`](../../apps/codex_search/atlas/README.md), [`apps/codex_search/atlas/controllers/cli_memory.py`](../../apps/codex_search/atlas/controllers/cli_memory.py), [`dag/taxonomy/README.md`](../../dag/taxonomy/README.md), [`dag/v2/README.md`](../../dag/v2/README.md), [`CONTRIBUTING.md`](../../CONTRIBUTING.md), [`AGENTS.md`](../../AGENTS.md).
+- **Primary sources:** [`omega_engine_applications/omega_codex_apps/codex_search/atlas/README.md`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/README.md), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/controllers/cli_memory.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/controllers/cli_memory.py), [`dag/taxonomy/README.md`](../../dag/taxonomy/README.md), [`dag/v2/README.md`](../../dag/v2/README.md), [`CONTRIBUTING.md`](../../CONTRIBUTING.md), [`AGENTS.md`](../../AGENTS.md).
 
 ---
 
@@ -11,29 +11,29 @@ Run from the repository root after committing derivation, DAG, or taxonomy chang
 
 ```sh
 # 1. Validate inputs without database writes
-python apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD --dry-run
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD --dry-run
 
 # 2. Stream committed Git edition directly into local PostgreSQL (codex_studio + omega_memory)
-python apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
 
 # 3. Assemble a bounded research packet (default 3,000 estimated tokens; cap 4,000)
-python apps/codex_search/atlas/omega_memory.py build-packet "OWE-51 DER-52" --token-budget 3000
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py build-packet "OWE-51 DER-52" --token-budget 3000
 
 # 4. Exact lookup (ID, code, descriptive slug, or Lean theorem) and source fetch
-python apps/codex_search/atlas/omega_memory.py get-result DER-52
-python apps/codex_search/atlas/omega_memory.py fetch-source dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md --revision HEAD --start-line 52 --end-line 58
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py get-result DER-52
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py fetch-source dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md --revision HEAD --start-line 52 --end-line 58
 
 # 5. Dependency cone & shared-term clustering
-python apps/codex_search/atlas/omega_memory.py get-dependencies DER-52 --depth 2 --term-cluster
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py get-dependencies DER-52 --depth 2 --term-cluster
 
 # 6. DAG v2 edge, EdgeTermsDoc, and federated locator / GateReceipt inspection
-python apps/codex_search/atlas/omega_memory.py get-edge EDGE::DER-102::derives::DER-704
-python apps/codex_search/atlas/omega_memory.py verify-locators DER-52 --target-kind node
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py get-edge EDGE::DER-102::derives::DER-704
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py verify-locators DER-52 --target-kind node
 
 # 7. Subject-scoped search & work queue triage
-python apps/codex_search/atlas/omega_memory.py search "quotient" --subject 68Q45 --limit 8
-python apps/codex_search/atlas/omega_memory.py work-queue --limit 0
-python apps/codex_search/atlas/omega_memory.py work-queue --queue Q4 --subject 68Q45 --limit 10
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py search "quotient" --subject 68Q45 --limit 8
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py work-queue --limit 0
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py work-queue --queue Q4 --subject 68Q45 --limit 10
 ```
 
 ### Disjoint Work-Queue Routing (`classify_work_queue`)
@@ -52,22 +52,22 @@ Cards are assigned deterministically by the first matching rule:
 When editing an active five-field claim dossier, check the card format and compare `embedding_text_sha256` deltas across committed editions:
 
 ```sh
-python apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md
-python apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot PREVIOUS_COMMIT --snapshot CURRENT_COMMIT --limit 25
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot PREVIOUS_COMMIT --snapshot CURRENT_COMMIT --limit 25
 ```
 
 ### Explicit Offline SQLite Cache & Standalone Studio Ingest
 
 ```sh
 # Offline SQLite cache (no automatic fallback from PostgreSQL)
-python apps/codex_search/atlas/omega_memory.py --backend sqlite --db LOCAL_CACHE.sqlite3 build-db --export-dir EXISTING_BUNDLE
-python apps/codex_search/atlas/omega_memory.py --db LOCAL_CACHE.sqlite3 get-result DER-52
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py --backend sqlite --db LOCAL_CACHE.sqlite3 build-db --export-dir EXISTING_BUNDLE
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py --db LOCAL_CACHE.sqlite3 get-result DER-52
 
 # Standalone Codex Studio 6NF ingest (without omega_memory projection)
-python -m apps.codex_studio.backend.entrypoints.ingest_cli --repo-root .
+python -m omega_engine_applications.omega_codex_apps.codex_studio.backend.entrypoints.ingest_cli --repo-root .
 
 # Ephemeral PostgreSQL schema upgrade preflight (requires uv + pgserver)
-uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
+uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python omega_engine_applications/omega_codex_apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
 ```
 
 ---
@@ -130,13 +130,13 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 
 
 ```sh
 # Compare working derivation sources against recorded Git blobs & 337 recovered hashes
-python3 apps/codex_search/atlas/verify_derivation_sources.py
+python3 omega_engine_applications/omega_codex_apps/codex_search/atlas/verify_derivation_sources.py
 
 # Rebuild top-level Atlas wall/map edition and offline ZIP (uses Python, Git, Playwright/Chromium, Inkscape)
-python3 -B apps/codex_search/atlas/refresh_wall_atlas.py --revision HEAD --zip omega-codex-wall-atlas.zip
+python3 -B omega_engine_applications/omega_codex_apps/codex_search/atlas/refresh_wall_atlas.py --revision HEAD --zip omega-codex-wall-atlas.zip
 
 # Build static thin-heatmap + 3-page pilot site from a committed revision (used by vercel.json)
-python3 -m apps.codex_search.atlas.build_reader_site --revision HEAD --out dist/derivation-atlas --site-root
+python3 -m omega_engine_applications.omega_codex_apps.codex_search.atlas.build_reader_site --revision HEAD --out dist/derivation-atlas --site-root
 ```
 
 ---
@@ -151,4 +151,4 @@ This table summarizes the live repository and local PostgreSQL 19 state separate
 | **Category-Theoretic PostgreSQL (`codex_derivations`)** | Deployed on PostgreSQL 19.0 (`vector 0.8.7`, `btree_gist 1.9`): `11,416` objects (`11,296` text + `120` binary), `63,123` sections, `4,802` claims, `11,231` `dag_morphism`, `10,854` `derivation_claim_morphism`, `1,308` relocations, `0` NULL columns, `COPY` ingest verified with `EXPLAIN (ANALYZE, BUFFERS)`. | Embedding vectors (`derivation_embedding` `vector(384)`) are ready via content-addressed HNSW and remain empty until an explicit embedding worker run; `5,584` legacy filenames retain canonical codes and slugs in DB rather than breaking disk references. |
 | **Terms & Proof Obligations** | `120` `terms_catalog` entries, `terms_ledger.md`, `next_owed.md`, `derivation_layout check` passing across `44` top-level folders (`1,921` total folders, `11,416` files). | `1,352` open proof obligations and open catalog terms awaiting retirement receipts remain incremental work. |
 | **Taxonomy & Subject Browse** | `4,802` classified claims (`4,433` statement-reviewed), `7` pluggable subject systems, `catalogue check` and `catalogue check --v2-root dag/v2` both pass (`DER-36` resolved). | Maintain reviews when claim prose edits land. |
-| **`atlas/documentation/` & Vercel Reader** | All `25` files verified under `atlas/documentation/`; `build_reader_site.py --revision HEAD --site-root` succeeds (`index.html`, `edition.json`, `./atlas/`, `./pilot/`); `middleware.js` + `pinned_source_location.mjs` route `/dag/`, `/lean4/`, `/fm/`, `/code/`, and `/lean-toolchain`; `pilot_current_manifest.json` and `reading_guides/` refreshed. | `T7-CMP` human-reader comprehension study remains `NOT_RUN`; Playwright Chromium binary and `apps/codex_reader/web/node_modules` are absent on this offline host. |
+| **`atlas/documentation/` & Vercel Reader** | All `25` files verified under `atlas/documentation/`; `build_reader_site.py --revision HEAD --site-root` succeeds (`index.html`, `edition.json`, `./atlas/`, `./pilot/`); `middleware.js` + `pinned_source_location.mjs` route `/dag/`, `/lean4/`, `/fm/`, `/code/`, and `/lean-toolchain`; `pilot_current_manifest.json` and `reading_guides/` refreshed. | `T7-CMP` human-reader comprehension study remains `NOT_RUN`; Playwright Chromium binary and `omega_engine_applications/omega_codex_apps/codex_reader/web/node_modules` are absent on this offline host. |

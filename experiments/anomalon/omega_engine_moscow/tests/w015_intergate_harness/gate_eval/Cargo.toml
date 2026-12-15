@@ -1,0 +1,22 @@
+[package]
+name = "w015_gate_eval"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Stdin adapter that compiles the existing omega_woland intergate evaluator. Not a new Woland implementation."
+
+[dependencies]
+base64 = "0.22"
+hex = "0.4"
+indexmap = { version = "2", features = ["serde"] }
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+omega_epistemic_immune_system = { path = "../eis_slice" }
+omega_types = { path = "../types_slice" }
+regex = "1.10"
+ryu = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+sha2 = "0.10"
+unicode-normalization = "0.1"

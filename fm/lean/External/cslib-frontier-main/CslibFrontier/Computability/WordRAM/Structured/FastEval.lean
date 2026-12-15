@@ -1,0 +1,331 @@
+/-
+Copyright (c) 2026 Samuel Schlesinger. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Samuel Schlesinger
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.WordRAM.MemorySlice
+public import CslibFrontier.Computability.WordRAM.Structured
+public import Std.Data.HashMap.Basic
+import Std.Data.HashMap.Lemmas
+
+/-!
+# A fast compiled interpreter for structured word-RAM programs
+
+`Cslib.WordRAM.Code.eval` keeps the registers and memory as functions, and each write wraps the
+previous function in a `Function.update`. That shape suits proofs. In compiled code, though, a
+read walks back through every earlier write, so a run of `n` instructions takes `Θ(n²)` time.
+
+`Cslib.WordRAM.Code.evalFast` is the same interpreter on `Cslib.WordRAM.FastData`, which keeps
+the registers in a `Vector` and the written memory cells in a `Std.HashMap` over the initial
+memory. `Cslib.WordRAM.Code.evalFast_toData` proves that it computes `Code.eval`, and the
+`@[csimp]` theorem `Cslib.WordRAM.Code.eval_eq_evalImpl` makes the compiler use it for
+`Code.eval`. This changes only compiled evaluation, such as `#eval` and `#guard` regressions over
+concrete runs. `Code.eval`, its lemmas and kernel reduction (`decide`, `rfl`) are unchanged.
+
+Import this module where compiled code evaluates long runs. The replacement applies only to
+callers compiled with this module imported, not to callers compiled before. This module does
+not certify a runtime bound.
+
+## Main definitions
+
+* `Cslib.WordRAM.FastData`, `Cslib.WordRAM.FastData.toData`: array-backed machine data and the
+  `Cslib.WordRAM.Data` it represents.
+* `Cslib.WordRAM.Code.evalFast`: the interpreter on `FastData`.
+* `Cslib.WordRAM.Code.evalImpl`: `Code.eval` computed with `Code.evalFast`.
+* `Cslib.WordRAM.Program.runFast`, `Cslib.WordRAM.Program.runFastList`: fast compiled
+  interpreters for flat `Program`s on `FastData`, returning scalar or length-prefixed list outputs.
+
+## Main results
+
+* `Cslib.WordRAM.Code.evalFast_toData`: `Code.evalFast` computes `Code.eval`.
+* `Cslib.WordRAM.Code.eval_eq_evalImpl`: proved compiler replacement of `Code.eval` by
+  `Code.evalImpl`.
+* `Cslib.WordRAM.Program.runFast_eq_run`: `Program.runFast` agrees identically with
+  `Cslib.WordRAM.run`.
+* `Cslib.WordRAM.Program.runFastList_sound`: a halting `Program.runFastList` result yields a
+  corresponding `Runs`/`step = .halt` execution with `readMemSlice` matching the returned array.
+-/
+
+public section
+
+namespace Cslib.WordRAM
+
+variable {B : Basis} {r : ℕ}
+
+/-- Machine data for compiled execution: the registers as a vector, and memory as the cells
+written so far over the initial memory `base`. -/
+structure FastData (r : ℕ) where
+  /-- The contents of the registers. -/
+  regs : Vector ℕ r
+  /-- The memory cells written so far. -/
+  written : Std.HashMap ℕ ℕ
+  /-- The memory before any write. -/
+  base : ℕ → ℕ
+
+namespace FastData
+
+/-- The contents of register `i`. -/
+@[inline] def reg (x : FastData r) (i : Fin r) : ℕ := x.regs[i.val]
+
+/-- The contents of memory at address `a`. The initial memory is only consulted for cells that
+were never written. -/
+@[inline] def read (x : FastData r) (a : ℕ) : ℕ :=
+  match x.written[a]? with
+  | some v => v
+  | none => x.base a
+
+/-- The data that `x` represents. -/
+def toData (x : FastData r) : Data r := ⟨x.reg, x.read⟩
+
+/-- Fast data for `x`, with nothing written yet. -/
+def ofData (x : Data r) : FastData r := ⟨Vector.ofFn x.regs, ∅, x.mem⟩
+
+/-- Set register `i` to `v`. -/
+@[inline] def set (x : FastData r) (i : Fin r) (v : ℕ) : FastData r :=
+  { x with regs := x.regs.set i v }
+
+/-- Set register `i` to `v` if `v` fits a `w`-bit word, and fault otherwise. -/
+@[inline] def put (w : ℕ) (x : FastData r) (i : Fin r) (v : ℕ) : Option (FastData r) :=
+  if Fits w v then some (x.set i v) else none
+
+/-- Set the memory cell at address `a` to `v`. -/
+@[inline] def write (x : FastData r) (a v : ℕ) : FastData r :=
+  { x with written := x.written.insert a v }
+
+/-- Fast data made from `x` represents `x`. -/
+@[simp]
+theorem toData_ofData (x : Data r) : (ofData x).toData = x := by
+  ext <;> simp [ofData, toData, reg, read]
+
+/-- Setting a register of fast data sets it in the data represented. -/
+theorem toData_set (x : FastData r) (i : Fin r) (v : ℕ) :
+    (x.set i v).toData = x.toData.set i v := by
+  ext j
+  · simp only [toData, set, reg, Data.set_regs, Function.update_apply, Vector.getElem_set,
+      Fin.val_inj, @eq_comm _ i j]
+  · rfl
+
+/-- `FastData.put` agrees with `Data.put` on the data represented. -/
+theorem toData_put (w : ℕ) (x : FastData r) (i : Fin r) (v : ℕ) :
+    (x.put w i v).map toData = x.toData.put w i v := by
+  unfold put Data.put
+  split
+  · exact congrArg some (toData_set x i v)
+  · rfl
+
+/-- Writing memory of fast data writes it in the data represented. -/
+theorem toData_write (x : FastData r) (a v : ℕ) :
+    (x.write a v).toData = x.toData.write a v := by
+  ext b
+  · rfl
+  · simp only [toData, write, read, Data.write_mem, Function.update_apply,
+      Std.HashMap.getElem?_insert, beq_iff_eq, @eq_comm _ a b]
+    split_ifs <;> rfl
+
+end FastData
+
+/-- Whether a condition holds of fast data. -/
+@[inline] def Cond.holdsFast : Cond r → FastData r → Bool
+  | .eq i j, x => decide (x.reg i = x.reg j)
+  | .lt i j, x => decide (x.reg i < x.reg j)
+
+/-- `Cond.holdsFast` decides `Cond.Holds` on the data represented. -/
+theorem Cond.holdsFast_eq (c : Cond r) (x : FastData r) :
+    c.holdsFast x = decide (c.Holds x.toData) := by
+  cases c <;> rfl
+
+/-- The effect of a data instruction on fast data, as `Op.eval`. -/
+def Op.evalFast (w : ℕ) : Op B r → FastData r → Option (FastData r)
+  | .const d v, x => x.put w d v
+  | .copy d s, x => some (x.set d (x.reg s))
+  | .alu f d args, x => do
+      let value ← B.interp w f (x.reg ∘ args)
+      x.put w d value
+  | .load d a, x => some (x.set d (x.read (x.reg a)))
+  | .store a s, x => some (x.write (x.reg a) (x.reg s))
+
+/-- `Op.evalFast` computes `Op.eval` on the data represented. -/
+theorem Op.evalFast_toData (w : ℕ) (o : Op B r) (x : FastData r) :
+    (o.evalFast w x).map FastData.toData = o.eval w x.toData := by
+  cases o with
+  | const d v => exact FastData.toData_put w x d v
+  | copy d s => exact congrArg some (FastData.toData_set x d (x.reg s))
+  | alu f d args =>
+    have h : x.toData.regs = x.reg := rfl
+    simp only [evalFast, eval, h, Option.bind_eq_bind]
+    cases B.interp w f (x.reg ∘ args) <;> simp [FastData.toData_put]
+  | load d a => exact congrArg some (FastData.toData_set x d (x.read (x.reg a)))
+  | store a s => exact congrArg some (FastData.toData_write x (x.reg a) (x.reg s))
+
+/-- The shared Word-RAM instruction set on array-backed registers and memory. -/
+private abbrev fastInstructionSet (w : ℕ) (B : Basis) (r : ℕ) : Cslib.Program.InstructionSet where
+  Data := FastData r
+  Op := GenericOp B r
+  Test := Cond r
+  eval
+    | .inl o, x => o.evalFast w x
+    | .inr _, _ => none
+  Holds t x := t.holdsFast x
+
+/-- Run the shared structured interpreter on fast data. -/
+def Code.evalFast (w fuel : ℕ) (c : Code B r) : FastData r → Option (FastData r × ℕ) :=
+  Cslib.Program.Code.eval (fastInstructionSet w B r) fuel c
+
+/-- `Code.evalFast` computes `Code.eval` with the same fuel, faults and clock. -/
+theorem Code.evalFast_toData (w fuel : ℕ) (c : Code B r) (x : FastData r) :
+    (c.evalFast w fuel x).map (Prod.map FastData.toData id) = c.eval w fuel x.toData := by
+  have ops (o : GenericOp B r) (a : FastData r) :
+      ((fastInstructionSet w B r).eval o a).map FastData.toData =
+      (instructionSet w B r).eval o a.toData := by
+    cases o with
+    | inl o => exact Op.evalFast_toData w o a
+    | inr _ => rfl
+  have tests (t : Cond r) (a : FastData r) : t.holdsFast a ↔ t.Holds a.toData := by
+    rw [Cond.holdsFast_eq, decide_eq_true_eq]
+  simpa only [Code.evalFast, Code.eval, Cslib.Program.Code.map_id] using Cslib.Program.Code.eval_map
+    (I := fastInstructionSet w B r) (J := instructionSet w B r) (op := id) (test := id)
+    (state := FastData.toData) ops tests c fuel x
+
+/-- `Code.eval`, computed with `Code.evalFast`. -/
+def Code.evalImpl (w fuel : ℕ) (c : Code B r) (x : Data r) : Option (Data r × ℕ) :=
+  (c.evalFast w fuel (.ofData x)).map (Prod.map FastData.toData id)
+
+/-- Compiled code evaluates `Code.eval` with the fast interpreter. -/
+@[csimp]
+theorem Code.eval_eq_evalImpl : @Code.eval = @Code.evalImpl := by
+  funext B r w fuel c x
+  rw [Code.evalImpl, Code.evalFast_toData, FastData.toData_ofData]
+
+/-! ## Fast compiled interpreter for flat `Program`s -/
+
+private def Program.runFastLoop (w : ℕ) (arr : Array (Instr B r)) :
+    ℕ → ℕ → FastData r → ℕ → Option (FastData r × ℕ × ℕ)
+  | 0, _, _, _ => none
+  | fuel + 1, pc, x, steps =>
+    match arr[pc]? with
+    | none => none
+    | some (.op o) =>
+      match o.evalFast w x with
+      | some x' => runFastLoop w arr fuel (pc + 1) x' (steps + 1)
+      | none => none
+    | some (.jump t) => runFastLoop w arr fuel t x (steps + 1)
+    | some (.branch c t) =>
+      runFastLoop w arr fuel (if c.holdsFast x then t else pc + 1) x (steps + 1)
+    | some (.halt i) => some (x, x.reg i, steps + 1)
+    | some (.rand _ _) => none
+
+/-- Fast compiled interpreter for a flat `Program B r` from `State.init input`, returning
+`(haltingOutput, steps)` within `fuel` instructions. -/
+def Program.runFast (w fuel : ℕ) (p : Program B r) (input : List ℕ) : Option (ℕ × ℕ) :=
+  (Program.runFastLoop w p.toArray fuel 0 (.ofData (.init input)) 0).map
+    fun (_, v, steps) => (v, steps)
+
+/-- Fast compiled list-output interpreter for a flat `Program B r` from `State.init input`,
+returning the length-prefixed array at the halting address and the exact instruction count. -/
+def Program.runFastList (w fuel : ℕ) (p : Program B r) (input : List ℕ) :
+    Option (List ℕ × ℕ) :=
+  (Program.runFastLoop w p.toArray fuel 0 (.ofData (.init input)) 0).map
+    fun (x, v, steps) => (readMemSlice x.read (v + 1) (x.read v), steps)
+
+private theorem Program.runFastLoop_map_eq_run (w : ℕ) (p : Program B r) (fuel pc : ℕ)
+    (x : FastData r) (steps : ℕ) :
+    (Program.runFastLoop w p.toArray fuel pc x steps).map (fun r => (r.2.1, r.2.2)) =
+      (run w p fuel ⟨pc, x.toData⟩).map (fun vn => (vn.1, vn.2 + steps)) := by
+  induction fuel generalizing pc x steps with
+  | zero => rfl
+  | succ fuel ih =>
+    rw [runFastLoop, run_succ, List.getElem?_toArray]
+    cases hp : p[pc]? with
+    | none => simp [step, hp]
+    | some instr =>
+      have hshift (s' : State r) :
+          (run w p fuel s').map (fun vn => (vn.1, vn.2 + (steps + 1))) =
+            ((run w p fuel s').map fun vn => (vn.1, vn.2 + 1)).map
+              fun vn => (vn.1, vn.2 + steps) := by
+        cases run w p fuel s' <;> simp [Nat.add_assoc, Nat.add_comm 1]
+      cases instr with
+      | op o =>
+        have hop := Op.evalFast_toData w o x
+        cases ho : o.evalFast w x <;> rw [ho] at hop
+        · simp [step, hp, ho, ← hop]
+        · simpa only [step, hp, ho, ← hop, Option.map_some, ih] using hshift _
+      | jump t => simpa only [step, hp, ih] using hshift _
+      | branch c t =>
+        by_cases hc : c.Holds x.toData <;>
+          simpa only [step, hp, Cond.holdsFast_eq, hc, decide_true, decide_false,
+            Bool.false_eq_true, ↓reduceIte, ih] using hshift _
+      | halt i =>
+        simp only [step, hp, Option.map_some, FastData.toData, Option.some.injEq, Prod.mk.injEq,
+          true_and]
+        omega
+      | rand _ _ =>
+        simp [step, hp]
+
+/-- `Program.runFast` agrees identically with `Cslib.WordRAM.run`. -/
+theorem Program.runFast_eq_run (w fuel : ℕ) (p : Program B r) (input : List ℕ) :
+    p.runFast w fuel input = run w p fuel (.init input) := by
+  unfold Program.runFast
+  rw [Program.runFastLoop_map_eq_run, FastData.toData_ofData]
+  change (run w p fuel (.init input)).map (fun vn => (vn.1, vn.2 + 0)) = _
+  cases run w p fuel (.init input) <;> simp
+
+private theorem Program.runFastLoop_sound {w : ℕ} {p : Program B r} {fuel pc steps : ℕ}
+    {x y : FastData r} {v n : ℕ}
+    (h : Program.runFastLoop w p.toArray fuel pc x steps = some (y, v, n)) :
+    ∃ pc' m, Runs w p ⟨pc, x.toData⟩ ⟨pc', y.toData⟩ m ∧
+      step w p ⟨pc', y.toData⟩ = .halt v ∧ n = m + 1 + steps := by
+  induction fuel generalizing pc x steps with
+  | zero => cases h
+  | succ fuel ih =>
+    rw [runFastLoop, List.getElem?_toArray] at h
+    cases hp : p[pc]? with
+    | none => simp [hp] at h
+    | some instr =>
+      rw [hp] at h
+      cases instr with
+      | op o =>
+        dsimp only at h
+        have hop := Op.evalFast_toData w o x
+        cases ho : o.evalFast w x with
+        | none => simp [ho] at h
+        | some x' =>
+          rw [ho] at h hop
+          obtain ⟨pc', m, hr, hh, rfl⟩ := ih h
+          have hnext : Next w p ⟨pc, x.toData⟩ ⟨pc + 1, x'.toData⟩ := by
+            simp [Next, step, hp, ← hop]
+          exact ⟨pc', m + 1, hr.head _ _ _ _ hnext, hh, by omega⟩
+      | jump t =>
+        obtain ⟨pc', m, hr, hh, rfl⟩ := ih h
+        have hnext : Next w p ⟨pc, x.toData⟩ ⟨t, x.toData⟩ := by simp [Next, step, hp]
+        exact ⟨pc', m + 1, hr.head _ _ _ _ hnext, hh, by omega⟩
+      | branch c t =>
+        obtain ⟨pc', m, hr, hh, rfl⟩ := ih h
+        have hnext : Next w p ⟨pc, x.toData⟩
+            ⟨if c.holdsFast x then t else pc + 1, x.toData⟩ := by
+          simp only [Next, step, hp, Cond.holdsFast_eq]
+          by_cases hc : c.Holds x.toData <;> simp [hc]
+        exact ⟨pc', m + 1, hr.head _ _ _ _ hnext, hh, by omega⟩
+      | halt i =>
+        obtain ⟨rfl, rfl, rfl⟩ := Option.some.inj h
+        exact ⟨pc, 0, .refl _, by simp [step, hp, FastData.toData], by omega⟩
+      | rand _ _ => cases h
+
+/-- A halting `Program.runFastList` result yields a corresponding halting execution of `p` from
+`State.init input` whose pre-halt memory holds `l` via `readMemSlice` at the returned address
+`v`. -/
+theorem Program.runFastList_sound {w fuel : ℕ} {p : Program B r} {input l : List ℕ} {n : ℕ}
+    (h : p.runFastList w fuel input = some (l, n)) :
+    ∃ t m v, Runs w p (.init input) t m ∧ step w p t = .halt v ∧
+      readMemSlice t.data.mem (v + 1) (t.data.mem v) = l ∧
+      n = m + 1 := by
+  obtain ⟨⟨y, v, n'⟩, hloop, hmap⟩ := Option.map_eq_some_iff.mp h
+  obtain ⟨rfl, rfl⟩ := Prod.mk.inj hmap.symm
+  obtain ⟨pc', m, hr, hh, rfl⟩ := Program.runFastLoop_sound hloop
+  rw [FastData.toData_ofData] at hr
+  exact ⟨⟨pc', y.toData⟩, m, v, hr, hh, rfl, by omega⟩
+
+end Cslib.WordRAM

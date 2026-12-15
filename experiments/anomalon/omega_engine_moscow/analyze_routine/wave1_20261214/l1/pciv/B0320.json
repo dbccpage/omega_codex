@@ -1,0 +1,410 @@
+{
+  "batch_id": "B0320",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0320-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Metabolism segments obstruction episodes and mines Unicode DDC motifs. AuthorityEffect is None, with no host I/O or promotion.",
+      "scope": "metabolism module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/metabolism.rs",
+          "sha256": "b1f0892306b8fbff5efe030ea746e71598240a9a0c78a856dbb324d2ddb17191",
+          "lines": [1, 2]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A step is obstructed when defect count is positive or phi_1 or gamma_2 is not the string 0 or 0/1.",
+      "scope": "metabolism.parse_step",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/metabolism.rs",
+          "sha256": "b1f0892306b8fbff5efe030ea746e71598240a9a0c78a856dbb324d2ddb17191",
+          "lines": [71, 142]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An open episode closes on a clear step, operation T or M, or the last step. A clear close is ExactRepair and M is Refused.",
+      "scope": "metabolism episode outcomes",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/metabolism.rs",
+          "sha256": "b1f0892306b8fbff5efe030ea746e71598240a9a0c78a856dbb324d2ddb17191",
+          "lines": [145, 159]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Nonzero gamma closes as OpenObstruction; otherwise a still-obstructed close is ClosedResidual. An episode opened on the final step is Abandoned.",
+      "scope": "metabolism.segment",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/metabolism.rs",
+          "sha256": "b1f0892306b8fbff5efe030ea746e71598240a9a0c78a856dbb324d2ddb17191",
+          "lines": [145, 218]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Motifs are Unicode-scalar n-grams, default length 6. ExactRepair and ClosedResidual count as success; other outcomes count as stall.",
+      "scope": "metabolism.motifs",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/metabolism.rs",
+          "sha256": "b1f0892306b8fbff5efe030ea746e71598240a9a0c78a856dbb324d2ddb17191",
+          "lines": [228, 314]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-06",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A JSON number that is not an integer string is truncated through f64 before it becomes a defect count.",
+      "scope": "metabolism.integer",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/metabolism.rs",
+          "sha256": "b1f0892306b8fbff5efe030ea746e71598240a9a0c78a856dbb324d2ddb17191",
+          "lines": [18, 32]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An anti-skill is a zero-authority review, not a logical negation, inverse morphism, or dual cocycle.",
+      "scope": "pharmacy module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [1, 18]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Detection is separate from repair. A finding names what is wrong and carries no patched packet.",
+      "scope": "pharmacy Finding",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [10, 13]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [124, 132]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-09",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A clean detector report means named detectors found nothing on these bytes. It does not mean the candidate is correct or admitted.",
+      "scope": "DetectorReport::is_clean",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [14, 16]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [170, 190]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Self-certification, fake receipt, and persona authority leak refuse. Schema laundering and private chain-of-thought hold. The other classes are findings.",
+      "scope": "FailureClass::disposition",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [84, 104]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Disposition strength is refuse, then hold, then finding. A model may not fill the ten listed host-only keys.",
+      "scope": "pharmacy host-only keys and severity",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [177, 204]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Authority matching strips listed zero-width marks, folds fullwidth ASCII, listed Cyrillic homoglyphs and diacritics, then lowercases.",
+      "scope": "pharmacy.normalize_for_authority_check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [302, 338]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A theorem phrase without assum is name laundering. Exhaustive wording is a finding only while unexplored branches remain.",
+      "scope": "pharmacy theorem and exhaustion scan",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [553, 574]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Objections plus proposed deltas are detect-repair coupling. Deltas without a passing host replay receipt are schema laundering.",
+      "scope": "pharmacy structural findings",
+      "assumptions": ["The receipt target must match the subject or semantic digest."],
+      "dependencies": ["pciv-B0320-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [583, 626]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Semantic duplication ignores top-level schema, schema_version, version, and version_label. A repeated subject or semantic digest is version duplication.",
+      "scope": "pharmacy semantic payload digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [452, 481]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [637, 651]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Candidate decoding fails closed on empty input, a BOM, UTF-16 or UTF-32 patterns, non-UTF-8 bytes, bad JSON, or duplicate object keys.",
+      "scope": "pharmacy.decode_candidate_bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [819, 860]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Raw receipt replay checks an exact retained receipt. It establishes detector execution and bindings, never admission or truth.",
+      "scope": "pharmacy.execute_raw_receipt",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [893, 958]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A raw receipt allows at most 8192 candidate bytes, a trimmed task key of 1 to 512 bytes, four named stages, and a lowercase sha256 request digest.",
+      "scope": "pharmacy raw receipt contract",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [885, 908]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0320-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A passing host replay receipt can suppress schema laundering. A caller boolean without that receipt cannot.",
+      "scope": "pharmacy replay binding tests",
+      "assumptions": [],
+      "dependencies": ["pciv-B0320-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/pharmacy.rs",
+          "sha256": "b7ff6125f2c5a90ed8216f41930c5036d7cb554fdcae528509437a8ea32f7b69",
+          "lines": [1274, 1312]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/metabolism.rs",
+      "lines": [317, 439],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecord9d22a6a5 capacity template and unit test."
+    }
+  ]
+}

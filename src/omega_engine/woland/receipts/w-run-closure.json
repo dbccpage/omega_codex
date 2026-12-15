@@ -1,7 +1,7 @@
 {
   "wave_id": "W-RUN",
-  "git_commit": "5871f54f6a5330257c005cefe0abe0081c2cf5d3",
-  "dirty_worktree": true,
+  "git_commit": "e07c918e20aa115a96dfa2c5a28654482831f862",
+  "dirty_worktree": false,
   "test_registry_digest": "5b9cc2ad8a5b9afc5c39fcdd4a24a40efc31025e53d38e787d1e9aaf67b65f94",
   "test_id": "w_run_closure",
   "command": "cargo test --manifest-path src/omega_engine/woland/Cargo.toml --offline --test w_run_closure",
@@ -13,16 +13,11 @@
     "src/omega_engine/woland/Cargo.toml": "cbcccd22b58e0ad810051294f584d715a4e45ce9c3147c07ae96b2264d155416",
     "src/omega_engine/woland/Cargo.lock": "0c750263418a99f37aea1660eaf294466e5491c68b90cc95826f3328efd8cfd0",
     "experiments/anomalon/omega_engine_moscow/analyze_routine/WOLAND_RETINUE_TEST_PLAN.json": "5b9cc2ad8a5b9afc5c39fcdd4a24a40efc31025e53d38e787d1e9aaf67b65f94",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/_archive/wave1_v13/cogops/moscow/contracts.py": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/_archive/wave1_v13/woland/v0000/contracts.py": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/_archive/live_remainder_20261213/symbol_game/operads/contracts.py": "623ef1f29eaf9155102581887632138cf5ff63dd530f5cb6f7cc61f1708875ce",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/_archive/wave1_v13/eis/moscow/contracts.py": "303281d0b6f9c46691003ba611d8c284b059c81faf9264f8f44cee667be8d015",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/_archive/wave1_v13/os/moscow/contracts.py": "af5049dcf069169ffe82a62d2242d9e8a291df4774ba9863462d43c2a38a902a",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/cogops/contracts.py": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/woland_v0001/contracts.py": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/operads/contracts.py": "623ef1f29eaf9155102581887632138cf5ff63dd530f5cb6f7cc61f1708875ce",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_moscow/eis/contracts.py": "303281d0b6f9c46691003ba611d8c284b059c81faf9264f8f44cee667be8d015",
-    "worktree-not-in-git:experiments/anomalon/omega_engine_os/contracts.py": "af5049dcf069169ffe82a62d2242d9e8a291df4774ba9863462d43c2a38a902a"
+    "experiments/anomalon/omega_engine_moscow/cogops/contracts.py": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+    "experiments/anomalon/omega_engine_moscow/woland_v0001/contracts.py": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
+    "experiments/anomalon/omega_engine_moscow/operads/contracts.py": "623ef1f29eaf9155102581887632138cf5ff63dd530f5cb6f7cc61f1708875ce",
+    "experiments/anomalon/omega_engine_moscow/eis/contracts.py": "303281d0b6f9c46691003ba611d8c284b059c81faf9264f8f44cee667be8d015",
+    "experiments/anomalon/omega_engine_os/contracts.py": "af5049dcf069169ffe82a62d2242d9e8a291df4774ba9863462d43c2a38a902a"
   },
   "authority_effect": "None",
   "passing": [
@@ -74,12 +69,11 @@
     "T-W-RUN-023"
   ],
   "blocked": [
-    "aleph-aggregate",
-    "branch-main-reconcile"
+    "aleph-aggregate"
   ],
   "lean_retinue_run_exit_code": 0,
   "w_run_certificate": false,
   "reported_local_execution": true,
-  "committed_source": false,
-  "note": "The five contract bytes match the recorded digests and the commit that adds them stores those bytes. The crate run recorded here was made on a dirty worktree before that commit. This receipt is not a clean-checkout certificate. T-W-RUN-021 passed on that dirty tree and that pass is not committed-source recovery. origin/main...HEAD at record time was 3 behind and 3 ahead."
+  "committed_source": true,
+  "note": "This receipt binds clean checkout e07c918e20aa115a96dfa2c5a28654482831f862. The dependency digests are the SHA-256 of the blobs at that commit. exit_code is the exit of command. w_run_certificate stays false. T-W-RUN-023 stays excluded. This record is not a committed-source W-RUN certificate. branch-main-reconcile is not blocked."
 }

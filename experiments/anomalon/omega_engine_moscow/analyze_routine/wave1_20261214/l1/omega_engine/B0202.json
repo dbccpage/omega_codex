@@ -1,0 +1,2142 @@
+{
+  "batch_id": "B0202",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0202-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Historical replay hashes remain metadata, not law proofs.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverKind: observer kind, matching \u00a7 14.1 and \u00a7 15.6.",
+      "scope": "ObserverKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            22,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverKind is Projection, Precision, SignEraser, LineageForget, BudgetBlind, WitnessBlind, and Custom.",
+      "scope": "ObserverKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            22,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverLawWitness: one replay hash per observer law. The three laws are independent, so three distinct replays are required to witness them.",
+      "scope": "ObserverLawWitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            42,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverProjectionError is PhiChanged, NotIdempotent, and RepairIncompatible.",
+      "scope": "ObserverProjectionError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            61,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Observer: an observer as a typed, declared structure. The actual map is not stored here \u2014 it is applied by the solver or evaluator.",
+      "scope": "Observer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            76,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "VerifiedObserver: an observer carrying a replay witness for each of its three laws.",
+      "scope": "VerifiedObserver",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            95,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "UntrustedVerifiedObserverWire: inbound, untrusted representation of a verified observer. Deserialization must populate this wire type first and then pass through VerifiedObserver::attest. Deriving Deserialize directly over the private fields would otherwise bypass the attestation gate.",
+      "scope": "UntrustedVerifiedObserverWire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            106,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Apply and check the map on this carrier and caller-declared repairs. This is finite execution evidence, not a theorem over unseen carriers. Replay hashes alone cannot authorize an unchecked carrier transformation.",
+      "scope": "project_checked",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            124,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "attest refuses UnsetReplay and ReusedReplay.",
+      "scope": "attest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            146,
+            171
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An observer id must be canonical.",
+      "scope": "an_observer_id_must_be_canonical",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            217,
+            223
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-12",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An unset replay is refused for each law.",
+      "scope": "an_unset_replay_is_refused_for_each_law",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            256,
+            272
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-13",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "One replay cannot witness two laws.",
+      "scope": "one_replay_cannot_witness_two_laws",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            275,
+            285
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-14",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Repair compat and lossy phi cannot share a replay.",
+      "scope": "repair_compat_and_lossy_phi_cannot_share_a_replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            288,
+            298
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-15",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "All three laws sharing one replay is refused.",
+      "scope": "all_three_laws_sharing_one_replay_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            301,
+            309
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-16",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A verified observer cannot be built from its parts.",
+      "scope": "a_verified_observer_cannot_be_built_from_its_parts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+          "sha256": "f292664d722497e6b5d8466f2bcc8fe512225b8770ef76ed3afb0c24c6755516",
+          "lines": [
+            312,
+            317
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A comparison packet records agreement, disagreement, or incomparability between two observer-visible quotients over the same source quotient.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It is diagnostic evidence only: observer agreement cannot raise the authority ceiling or recover distinctions erased by either observer.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "OBSERVER_COMPARISON_AUTHORITY_EFFECT is \"none\".",
+      "scope": "OBSERVER_COMPARISON_AUTHORITY_EFFECT",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            14,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "OBSERVER_COMPARISON_EVIDENCE_CEILING is \"ShapeOnly\".",
+      "scope": "OBSERVER_COMPARISON_EVIDENCE_CEILING",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            15,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "OBSERVER_COMPARISON_CUSTOMER_CLAIM_ALLOWED is false.",
+      "scope": "OBSERVER_COMPARISON_CUSTOMER_CLAIM_ALLOWED",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            16,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverComparisonStatus is Agreement, Disagreement, and Incomparable.",
+      "scope": "ObserverComparisonStatus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            19,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverComparisonAuthorityRequest is PromoteAgreementToAuthority, PromoteDisagreementToGlobalObstruction, RecoverHiddenDistinctions, and EmitCustomerClaim.",
+      "scope": "ObserverComparisonAuthorityRequest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            26,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverComparisonResidualKind is NoVisibleDifference, ObserverDisagreement, and IncomparableWithoutTransport.",
+      "scope": "ObserverComparisonResidualKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            54,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "validate_refs refuses EmptyPacketId, EmptyObserverRef, and IdenticalObserverComparison.",
+      "scope": "validate_refs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            130,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "validate_hashes refuses ZeroSourceQuotientHash, ZeroCarrierHash, ZeroEquivalenceRelationHash, and ZeroReplayHash.",
+      "scope": "validate_hashes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            150,
+            181
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_from_observer_quotients refuses SourceQuotientMismatch and CarrierMismatch.",
+      "scope": "try_from_observer_quotients",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            222,
+            249
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-28",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Comparison packet from same source is diagnostic only.",
+      "scope": "comparison_packet_from_same_source_is_diagnostic_only",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            376,
+            393
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-29",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Comparison packet refuses laundering attempts.",
+      "scope": "comparison_packet_refuses_laundering_attempts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            421,
+            445
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Conservative hash derivation agrees only on matching equivalence hashes.",
+      "scope": "conservative_hash_derivation_agrees_only_on_matching_equivalence_hashes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            464,
+            477
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-31",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Comparison packet rejects empty observer refs.",
+      "scope": "comparison_packet_rejects_empty_observer_refs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            557,
+            576
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-32",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Comparison packet rejects empty packet id.",
+      "scope": "comparison_packet_rejects_empty_packet_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+          "sha256": "a364c2959723ef95553b1cc811e7cb3b4693a61281263cd171fd89751c4d7033",
+          "lines": [
+            597,
+            603
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverFamilyError is DuplicateObserverId, EmptyFamilyViolation, and EmptyFamilyId.",
+      "scope": "ObserverFamilyError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            36,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverFamily: a finite, declared set of heterogeneous, repair-compatible observers.",
+      "scope": "ObserverFamily",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            47,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-35",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "NonEmptyObserverFamily: a non-empty observer family representing a stability claim.",
+      "scope": "NonEmptyObserverFamily",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            92,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-36",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Construct an observer family, rejecting an empty id and duplicate observer ids.",
+      "scope": "try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            56,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-37",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Construct an observer family, panicking on empty id or duplicate.",
+      "scope": "new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            70,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-38",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Whether the family is empty.",
+      "scope": "is_empty",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            85,
+            87
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-39",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_new refuses EmptyFamilyViolation.",
+      "scope": "try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            97,
+            103
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-40",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Non empty observer family.",
+      "scope": "test_non_empty_observer_family",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            152,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-41",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Observer family rejects empty id.",
+      "scope": "test_observer_family_rejects_empty_id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            168,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-42",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Non empty observer family rejects empty family.",
+      "scope": "test_non_empty_observer_family_rejects_empty_family",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            181,
+            187
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-43",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Observer family construction.",
+      "scope": "test_observer_family_construction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            122,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-44",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Observer family rejects duplicates.",
+      "scope": "test_observer_family_rejects_duplicates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+          "sha256": "144865d5ce1faa7dfb78e03fd8335817950170757023ecc375a6299e0c903cd7",
+          "lines": [
+            135,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-45",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverQuotientError is EmptyObserverRef, VisibleDimExceedsSource, ZeroObserverMapHash, ZeroEquivalenceRelationHash, CarrierMismatch, ZeroSourceQuotientHash, ZeroCarrierHash, and ZeroReplayHash.",
+      "scope": "ObserverQuotientError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            15,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-46",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObserverQuotient: the observer-visible quotient space.",
+      "scope": "ObserverQuotient",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            36,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-47",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "ReadoutLengthMismatch: a readout pair cannot be compared unless both name the same carrier states.",
+      "scope": "ReadoutLengthMismatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            269,
+            272
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-48",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "HiddenSeparation: two states an observer identifies and another readout distinguishes.",
+      "scope": "HiddenSeparation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            276,
+            279
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-49",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "new refuses EmptyObserverRef, VisibleDimExceedsSource, ZeroObserverMapHash, ZeroEquivalenceRelationHash, ZeroSourceQuotientHash, ZeroCarrierHash, ZeroReplayHash, and CarrierMismatch.",
+      "scope": "new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            48,
+            96
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-50",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Observer quotient visible dim cannot exceed source dim.",
+      "scope": "test_observer_quotient_visible_dim_cannot_exceed_source_dim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            174,
+            181
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-51",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Observer quotient rejects empty observer ref.",
+      "scope": "test_observer_quotient_rejects_empty_observer_ref",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            203,
+            208
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-52",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Observer quotient requires observer map hash.",
+      "scope": "test_observer_quotient_requires_observer_map_hash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            163,
+            171
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-53",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Observer quotient requires equivalence relation hash.",
+      "scope": "test_observer_quotient_requires_equivalence_relation_hash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            184,
+            192
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-54",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Observer quotient carrier matches source quotient.",
+      "scope": "test_observer_quotient_carrier_matches_source_quotient",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            195,
+            200
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-55",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Observer quotient requires source quotient hash.",
+      "scope": "test_observer_quotient_requires_source_quotient_hash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+          "sha256": "609abc144efdd534eacae740194097291af8bf0c4bbeff51d7e2bee781ba4cd4",
+          "lines": [
+            211,
+            219
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-56",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Certificate-backed obstruction mass, never an authority grant.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-57",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The versioned wire contains the complete exact primal-dual certificate.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-58",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Every deserialization replays it; a scalar and plausible hash labels cannot create a certified mass.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-59",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "WIRE_SCHEMA is \"omega.verified-obstruction-mass.v1\".",
+      "scope": "WIRE_SCHEMA",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            32,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-60",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "EvidenceBindings: caller-supplied identity labels, retained without claiming authentication.",
+      "scope": "EvidenceBindings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            37,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-61",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ObstructionMassWire: an untrusted wire must carry replayable evidence, not only a reported scalar.",
+      "scope": "ObstructionMassWire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            52,
+            57
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-62",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObstructionMass: one exact finite quotient-distance fact, with no task/authority semantics.",
+      "scope": "ObstructionMass",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            62,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-63",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObstructionMassError is UnsupportedSchema, InvalidCertificate, and ZeroCarrierHash.",
+      "scope": "ObstructionMassError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            68,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-64",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "from_verified_phi1 refuses ZeroCarrierHash.",
+      "scope": "from_verified_phi1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            86,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-65",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_from refuses UnsupportedSchema.",
+      "scope": "try_from",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            121,
+            126
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-66",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Tampered mass certificate is replayed and refused.",
+      "scope": "tampered_mass_certificate_is_replayed_and_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            197,
+            207
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-67",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Negative mass cannot be certified.",
+      "scope": "negative_mass_cannot_be_certified",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            230,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-68",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Scalar only legacy wire and missing certificate are refused.",
+      "scope": "scalar_only_legacy_wire_and_missing_certificate_are_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            242,
+            254
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-69",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Future schema and forged authority are refused.",
+      "scope": "future_schema_and_forged_authority_are_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            257,
+            282
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-70",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Zero carrier is refused on both construction paths.",
+      "scope": "zero_carrier_is_refused_on_both_construction_paths",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            285,
+            297
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-71",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Verified mass roundtrip retains certificate and labels.",
+      "scope": "verified_mass_roundtrip_retains_certificate_and_labels",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+          "sha256": "176f6a77834bdae0ec6bb9ae5d3d8b4dc136fa153c76cca689f0bcb2fbc42346",
+          "lines": [
+            183,
+            194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-72",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RegionError is Overlap, UnionMismatch, Cardinality, and Overflow.",
+      "scope": "RegionError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operad.rs",
+          "sha256": "990819c49b55260ef1a8a5810e928da0eeb23bd0cc006044338a6bebc5ddd14f",
+          "lines": [
+            25,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-73",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "disjoint_region_union refuses Overflow, Overlap, UnionMismatch, and Cardinality.",
+      "scope": "disjoint_region_union",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operad.rs",
+          "sha256": "990819c49b55260ef1a8a5810e928da0eeb23bd0cc006044338a6bebc5ddd14f",
+          "lines": [
+            46,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-74",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Overlap is refused.",
+      "scope": "overlap_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operad.rs",
+          "sha256": "990819c49b55260ef1a8a5810e928da0eeb23bd0cc006044338a6bebc5ddd14f",
+          "lines": [
+            87,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-75",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Disjoint parts recover the outer cardinality.",
+      "scope": "disjoint_parts_recover_the_outer_cardinality",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operad.rs",
+          "sha256": "990819c49b55260ef1a8a5810e928da0eeb23bd0cc006044338a6bebc5ddd14f",
+          "lines": [
+            79,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-76",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "OperatorKind: exact categorization of operator types.",
+      "scope": "OperatorKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+          "sha256": "66e416a0b8d3c3d7a3b73658af9017c547afae8226f0e07b0575b9631f49ef9e",
+          "lines": [
+            3,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-77",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "OperatorKind is Constructor, Encoder, Generator, Lambda, Reducer, and Transform.",
+      "scope": "OperatorKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+          "sha256": "66e416a0b8d3c3d7a3b73658af9017c547afae8226f0e07b0575b9631f49ef9e",
+          "lines": [
+            3,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-78",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "OperatorFailure: typed failure for operator application.",
+      "scope": "OperatorFailure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+          "sha256": "66e416a0b8d3c3d7a3b73658af9017c547afae8226f0e07b0575b9631f49ef9e",
+          "lines": [
+            14,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-79",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "OperatorFailure is ComputationFailed and DomainMismatch.",
+      "scope": "OperatorFailure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+          "sha256": "66e416a0b8d3c3d7a3b73658af9017c547afae8226f0e07b0575b9631f49ef9e",
+          "lines": [
+            14,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-80",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_new refuses DomainMismatch.",
+      "scope": "try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+          "sha256": "66e416a0b8d3c3d7a3b73658af9017c547afae8226f0e07b0575b9631f49ef9e",
+          "lines": [
+            28,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0202-81",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "compose refuses DomainMismatch.",
+      "scope": "compose",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+          "sha256": "66e416a0b8d3c3d7a3b73658af9017c547afae8226f0e07b0575b9631f49ef9e",
+          "lines": [
+            44,
+            49
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer.rs",
+      "lines": [
+        182,
+        186
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_comparison.rs",
+      "lines": [
+        310,
+        314
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_family.rs",
+      "lines": [
+        110,
+        114
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/observer_quotient.rs",
+      "lines": [
+        126,
+        130
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+      "lines": [
+        140,
+        143
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+      "lines": [
+        144,
+        144
+      ],
+      "kind": "hype",
+      "note": "Floating-point monitoring banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/obstruction_mass.rs",
+      "lines": [
+        145,
+        145
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operad.rs",
+      "lines": [
+        32,
+        35
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operad.rs",
+      "lines": [
+        71,
+        71
+      ],
+      "kind": "hype",
+      "note": "Floating-point monitoring banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operad.rs",
+      "lines": [
+        72,
+        72
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+      "lines": [
+        56,
+        59
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/operator.rs",
+      "lines": [
+        61,
+        191
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    }
+  ]
+}

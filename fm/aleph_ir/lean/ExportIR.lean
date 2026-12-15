@@ -15,7 +15,8 @@ open Lean
    type and the candidate declarations' types/telescopes can be validated
    on elaborated Expr trees rather than surface syntax.  A missing or
    undecodable name yields found=false, never a guessed record.
-   One JSON object per declaration (JSONL). Normalized trees erase binder
+   One JSON object per declaration (JSONL) on stdout. A receipt JSON
+   object is written to stderr. Normalized trees erase binder
    names/metadata and number universe params (pilot-compatible encoding);
    binder names+kinds are retained in separate type_binders/body_binders.
    Toolchain label: checked under Lean 4.35.0 (toolchain-upgraded vs the
@@ -142,16 +143,82 @@ def record (o : Opts) (file : String) (ci : ConstantInfo) : Option Json := do
     ("deps_body", match body with | some b => depsJson b | none => Json.arr #[]),
     ("extra", extra)]
 
-def scan (o : Opts) (file : String) : IO Nat := do
+def fnv1a64 (bytes : ByteArray) : UInt64 := Id.run do
+  let mut hash : UInt64 := 0xCBF29CE484222325
+  let mut index : Nat := 0
+  while index < bytes.size do
+    let byte := bytes.get! index
+    hash := hash ^^^ byte.toUInt64
+    hash := hash * 0x100000001B3
+    index := index + 1
+  return hash
+
+def hex64 (value : UInt64) : String :=
+  let digits := Nat.toDigits 16 value.toNat
+  let raw := String.ofList digits
+  if raw.length ≥ 16 then raw
+  else String.ofList (List.replicate (16 - raw.length) '0') ++ raw
+
+/-- FNV-1a 64 of the requested file, or null when those bytes cannot be read.
+    This is not SHA-256. A module name that is not a file stays unavailable. -/
+def artifactDigestFields (requested : String) : IO (Json × Json) := do
+  try
+    let bytes ← IO.FS.readBinFile requested
+    return (toJson (hex64 (fnv1a64 bytes)), toJson "fnv-1a-64")
+  catch _ =>
+    return (Json.null, toJson "unavailable")
+
+def emitReceipt (o : Opts) (requested : String) (emitted filtered : Nat)
+    (truncated : Bool) (outcome : String) (moduleComplete : Bool) : IO Unit := do
+  let moduleField :=
+    if moduleComplete then
+      match o.moduleOverride with
+      | some m => toJson m
+      | none => Json.null
+    else
+      Json.null
+  let omittedKnown := !truncated
+  let omittedField := if omittedKnown then toJson filtered else Json.null
+  let proofIncluded := o.includeProofs
+  let (digestField, digestAlg) ← artifactDigestFields requested
+  let receipt := Json.mkObj [
+    ("schema", toJson "aleph_ir.export_receipt/v1"),
+    ("kind", toJson "export_receipt"),
+    ("requested_artifact", toJson requested),
+    ("artifact_digest", digestField),
+    ("artifact_digest_alg", digestAlg),
+    ("compiler_identity", toJson Lean.versionString),
+    ("module_identity", moduleField),
+    ("module_identity_complete", toJson moduleComplete),
+    ("records_emitted", toJson emitted),
+    ("records_omitted", omittedField),
+    ("records_omitted_known", toJson omittedKnown),
+    ("filtering_policy", toJson (if o.includeInternal then "all-constants" else "skip-internal-and-private")),
+    ("truncation", toJson truncated),
+    ("proof_body_policy", toJson (if proofIncluded then "included" else "omitted")),
+    ("theorem_body_is_extracted_proof", toJson proofIncluded),
+    ("omitted_theorem_body_is_extracted_proof", toJson false),
+    ("process_outcome", toJson outcome)]
+  IO.eprintln receipt.compress
+
+def scan (o : Opts) (file : String) : IO (Nat × Nat × Bool) := do
   let (md, _) ← readModuleData file
-  let mut n := 0
+  let mut emitted : Nat := 0
+  let mut filtered : Nat := 0
+  let mut truncated : Bool := false
   for ci in md.constants do
-    if n ≥ o.maxDecls then break
-    if !o.includeInternal && (ci.name.isInternal || isPrivateName ci.name) then continue
+    if emitted ≥ o.maxDecls then
+      truncated := true
+      break
+    if !o.includeInternal && (ci.name.isInternal || isPrivateName ci.name) then
+      filtered := filtered + 1
+      continue
     if let some row := record o file ci then
       IO.println row.compress
-      n := n + 1
-  return n
+      emitted := emitted + 1
+    else
+      filtered := filtered + 1
+  return (emitted, filtered, truncated)
 
 partial def parse : List String → Opts → List String → IO (Opts × List String)
   | [], o, files => pure (o, files.reverse)
@@ -173,8 +240,14 @@ def envQuery (o : Opts) : IO Unit := do
     | throw <| IO.userError s!"undecodable module name {modName}"
   initSearchPath (← findSysroot)
   let env ← importModules #[{ module := mod }] {}
+  let mut emitted : Nat := 0
+  let mut omitted : Nat := 0
   for d in o.decls do
-    let row : Json := match Syntax.decodeNameLit ("`" ++ d) with
+    let decoded := Syntax.decodeNameLit ("`" ++ d)
+    let found : Bool := match decoded with
+      | none => false
+      | some n => (env.find? n).isSome
+    let row : Json := match decoded with
       | none => Json.mkObj [("requested_name", toJson d),
           ("found", toJson false), ("record", Json.null),
           ("error", toJson "undecodable declaration name")]
@@ -186,6 +259,8 @@ def envQuery (o : Opts) : IO Unit := do
             ("found", toJson true),
             ("record", (record o modName ci).getD Json.null)]
     IO.println row.compress
+    if found then emitted := emitted + 1 else omitted := omitted + 1
+  emitReceipt o modName emitted omitted false "emitted" true
 
 end ExportIR
 
@@ -201,4 +276,5 @@ def main (args : List String) : IO Unit := do
     IO.eprintln "usage: ExportIR [--include-proofs] [--include-internal] [--max N] [--module M] file.olean ..."
     IO.Process.exit 2
   for f in files do
-    let _ ← ExportIR.scan o f
+    let (emitted, filtered, truncated) ← ExportIR.scan o f
+    ExportIR.emitReceipt o f emitted filtered truncated "emitted" o.moduleOverride.isSome

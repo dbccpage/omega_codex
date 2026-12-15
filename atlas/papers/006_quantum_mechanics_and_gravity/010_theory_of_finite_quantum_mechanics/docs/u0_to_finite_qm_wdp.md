@@ -7,13 +7,13 @@ This is a reading line over the finite-QM and WDP crosswalk. It records the alge
 
 ## Start
 
-The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The crosswalk below (see [Source connections crosswalk](#source-connections-crosswalk)) reads later finite-QM and WDP passages against the picture sheets. Its opening sequence is declared comparisons, composable histories, signed differences, reports that may forget needed distinctions, an observer-relative pairing, a compatible quarter-turn, and conditional quantum states and transformations. Each arrow has a hypothesis. The crosswalk does not claim that the hypotheses follow from an unstructured mark.
+The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../../../../../../experiments/aleph_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The crosswalk below (see [Source connections crosswalk](#source-connections-crosswalk)) reads later finite-QM and WDP passages against the picture sheets. Its opening sequence is declared comparisons, composable histories, signed differences, reports that may forget needed distinctions, an observer-relative pairing, a compatible quarter-turn, and conditional quantum states and transformations. Each arrow has a hypothesis. The crosswalk does not claim that the hypotheses follow from an unstructured mark.
 
 The signed-mixing and quarter-turn steps of that sequence are the L1–Hilbert program. This line starts from the same comparison and then follows §§4–5 of the crosswalk, where the Hamiltonian result, Born, records, and Bell are given their limits.
 
 ## Steps
 
-1. The algebraic generator (§4 of the crosswalk, and the closing section of [math sheet v5](../../../../../../experiments/ana_001_to_dynamics/math_sheet_v5.md)). Supply the full matrix algebra M_d(Q(i)), its conjugate-linear adjoint, and a Q(i)-linear map δ that obeys the product rule δ(AB) = δ(A)B + Aδ(B) and δ(A†) = δ(A)†. The sheet sets S = Σ_j δ(E_{j1}) E_{1j}, replaces S by (S − S†) / 2, and puts H_0 = iS. Then H_0 is self-adjoint and δ = −i[H_0, ·], unique modulo a rational scalar multiple of the identity. The product rule is a substantial assumption. It is not obtained by showing two frames of an arrow. The result supplies no clock, no exponential flow, no physical energy, and no selected continuous interpolation. Proofs §4.3, as the crosswalk reports it, adds a visual limit: a two-label toggle has no half-step among two-label maps, and a fixed unitary full step has more than one logarithm. The endpoints do not determine the motion between them.
+1. The algebraic generator (§4 of the crosswalk, and the closing section of [math sheet v5](../../../../../../experiments/aleph_to_dynamics/math_sheet_v5.md)). Supply the full matrix algebra M_d(Q(i)), its conjugate-linear adjoint, and a Q(i)-linear map δ that obeys the product rule δ(AB) = δ(A)B + Aδ(B) and δ(A†) = δ(A)†. The sheet sets S = Σ_j δ(E_{j1}) E_{1j}, replaces S by (S − S†) / 2, and puts H_0 = iS. Then H_0 is self-adjoint and δ = −i[H_0, ·], unique modulo a rational scalar multiple of the identity. The product rule is a substantial assumption. It is not obtained by showing two frames of an arrow. The result supplies no clock, no exponential flow, no physical energy, and no selected continuous interpolation. Proofs §4.3, as the crosswalk reports it, adds a visual limit: a two-label toggle has no half-step among two-label maps, and a fixed unitary full step has more than one logarithm. The endpoints do not determine the motion between them.
 
 2. Direction after joining, as an obstruction to a report-only update (§5). Equal square reports can separate after the same mixing map. Population descent for integer matrices holds exactly when each row has at most one nonzero entry. The signed carrier, the report, and the mixing operation remain inputs. The crosswalk calls this a failure of a particular report, not a failure of all l1 geometry. The normalized rational example is ψ± = (3, ±4) / 5 with the orthogonal U displayed in the crosswalk's §7. The square report stays supplied.
 
@@ -43,8 +43,8 @@ Balance, the algebraic generator, Born, records, and Bell remain inputs or obstr
 
 ## Sources
 
-- [virtual_work_from_difference.md](../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
-- [math_sheet_v5.md](../../../../../../experiments/ana_001_to_dynamics/math_sheet_v5.md), the separate algebraic Hamiltonian route
+- [virtual_work_from_difference.md](../../../../../../experiments/aleph_to_dynamics/virtual_work_from_difference.md), U0 comparison
+- [math_sheet_v5.md](../../../../../../experiments/aleph_to_dynamics/math_sheet_v5.md), the separate algebraic Hamiltonian route
 - [l1_hilbert_source_map.md](l1_hilbert_source_map.md), the preceding signed-mixing line
 
 ## Source connections crosswalk

@@ -1,0 +1,142 @@
+/-
+Copyright (c) 2026 Christian Reitwiessner. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Christian Reitwiessner
+-/
+
+module
+-- upstream: candidate
+
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.BlockComputation.QueryReplayGate
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Encodings.Sum
+public import CslibFrontier.Computability.Machines.Turing.MultiTape.Complexity.LogSpace.QueryMachine.Call
+import CslibFrontier.Foundations.Data.List.Fold
+import CslibFrontier.Tactic.EncLen
+import CslibFrontier.Tactic.Space
+
+/-!
+# Total checked replay with paid rejection output
+
+A rejected call retains its actual previous-label word and halts immediately. Its final word
+zeros that stored buffer, so rejection cannot allocate a width-sized result from binary metadata.
+An accepted call delegates to the native local replay gate on the same original input.
+-/
+
+public section
+
+namespace Turing.MultiTapePTM.BlockComputation.QueryReplay.CheckedGate
+
+open MultiTapeTM MultiTapeTM.ComputableInSpace
+
+variable {k s : ℕ} {Q : Type}
+
+/-- A paid rejection buffer or an active local replay. -/
+abbrev State (k : ℕ) (Q : Type) := List Bool ⊕ Gate.State k Q
+
+/-- Rejected calls halt without querying the input; accepted calls perform the existing replay. -/
+@[expose] noncomputable def machine (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) :
+    QueryMachine (State k Q) where
+  init := .inl []
+  query := Sum.elim (fun _ => 0) (Gate.machine M e).query
+  next := fun (q, symbol) => q.elim (fun word => .inl word)
+    (fun active => .inr ((Gate.machine M e).next (active, symbol)))
+  emit _ := []
+  halted := Sum.elim (fun _ => true) (Gate.machine M e).halted
+  finish := Sum.elim (List.map (fun _ => false)) (Gate.machine M e).finish
+
+variable [Finite Q]
+
+/-- The rejection word is stored explicitly, rather than replaced by a binary length. -/
+@[expose] noncomputable def encState : State k Q ↪ List Bool :=
+  encSum encBits (Gate.encState (k := k) (Q := Q))
+
+/-- Zero an actual bit word in linear native space. -/
+theorem blank_inSpace : ComputableInSpace (List.map (fun _ : Bool => false)) encBits encBits
+    (fun word => (encBits word).length) := by
+  have hid : ComputableInSpace (fun word : List Bool => word) encBits encBits
+      (fun word => (encBits word).length) := by space
+  have hinit :=
+    budget_const (encIn := encBits) (Bs := fun word => (encBits word).length) (encB := encBits) []
+  have hstep : ComputableInSpace (fun q : List Bool × Bool => q.1 ++ [false])
+      (encProd encBits encBool) encBits (fun q => (encProd encBits encBool q).length) := by
+    space
+  have hstate (word : List Bool) (i : ℕ) (hi : i ≤ word.length) :
+      (encBits ((word.take i).foldl (fun acc _ => acc ++ [false]) [])).length ≤
+        4 * ((encBits word).length + 1) := by
+    enc_len [List.foldl_append_singleton_eq_append_map, List.nil_append,
+      List.length_map, List.length_take]
+  have hspace (word : List Bool) (i : ℕ) (hi : i < word.length) :
+      (encProd encBits encBool
+        ((word.take i).foldl (fun acc _ => acc ++ [false]) [], word[i])).length ≤
+          4 * ((encBits word).length + 1) := by
+    enc_len [List.foldl_append_singleton_eq_append_map, List.nil_append,
+      List.length_map, List.length_take, List.length_singleton]
+  have h := foldl hid hinit hstep hspace hstate
+  exact h.weaken (.of_le_linear 16 16 fun _ => by omega) |>.of_enc_eq fun word => by
+    simp only [List.foldl_append_singleton_eq_append_map, List.nil_append]
+
+/-- Queries preserve the active gate's original-input interface. -/
+theorem machine_query_inSpace (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) :
+    ComputableInSpace (machine M e).query encState encNat (fun a => (encState a).length) :=
+  sumElim (budget_const (encIn := encBits) (encB := encNat) 0)
+    (Gate.machine_query_inSpace M e)
+
+/-- A transition preserves its sum tag and charges the complete actual active state. -/
+theorem machine_next_inSpace (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) :
+    ComputableInSpace (machine M e).next (encProd encState (encSilentOption encBool)) encState
+      (fun a => (encProd encState (encSilentOption encBool) a).length) := by
+  have := Gate.machine_next_inSpace M e
+  space [machine, encState]
+
+/-- No branch emits intermediate output. -/
+theorem machine_emit_inSpace (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) :
+    ComputableInSpace (machine M e).emit (encProd encState (encSilentOption encBool)) encBits
+      (fun a => (encProd encState (encSilentOption encBool) a).length) :=
+  budget_const []
+
+/-- Rejection is immediately halted; accepted calls use the replay counter. -/
+theorem machine_halted_inSpace (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) :
+    ComputableInSpace (machine M e).halted encState encBool (fun a => (encState a).length) :=
+  sumElim (budget_const (encIn := encBits) (encB := encBool) true)
+    (Gate.machine_halted_inSpace M e)
+
+/-- Both final branches are paid by their actual stored words/windows. -/
+theorem machine_finish_inSpace (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) :
+    ComputableInSpace (machine M e).finish encState encBits (fun a => (encState a).length) :=
+  sumElim blank_inSpace (Gate.machine_finish_inSpace M e)
+
+omit [Finite Q] in
+/-- Rejection serializes exactly a FAIL word of the stored buffer's width. -/
+theorem finish_inl (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) (word : List Bool) :
+    (machine M e).finish (.inl word) = List.replicate word.length false := by
+  simp [machine]
+
+omit [Finite Q] in
+/-- A successful branch step is precisely the underlying local gate step. -/
+theorem step_inr (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) (w : List Bool)
+    (q : Gate.State k Q) :
+    (machine M e).step w (.inr q) = .inr ((Gate.machine M e).step w q) := by
+  by_cases h : (Gate.machine M e).halted q = true <;>
+    simp [QueryMachine.step, machine, QueryMachine.read, h]
+
+omit [Finite Q] in
+/-- Every accepted replay prefix lifts without changing the underlying state. -/
+theorem runFrom_inr (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) (w : List Bool)
+    (q : Gate.State k Q) (n : ℕ) :
+    (machine M e).runFrom w (.inr q) n = .inr ((Gate.machine M e).runFrom w q n) := by
+  induction n with
+  | zero => rfl
+  | succ n ih => rw [QueryMachine.runFrom_succ, ih, step_inr, QueryMachine.runFrom_succ]
+
+omit [Finite Q] in
+/-- A rejected call remains at its paid rejection buffer at every clock. -/
+theorem runFrom_inl (M : MultiTapeTM k Bool Q) (e : Q ≃ Fin s) (w : List Bool)
+    (word : List Bool) (n : ℕ) :
+    (machine M e).runFrom w (.inl word) n = .inl word := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    rw [QueryMachine.runFrom_succ, ih]
+    simp [QueryMachine.step, machine]
+
+end Turing.MultiTapePTM.BlockComputation.QueryReplay.CheckedGate

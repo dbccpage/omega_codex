@@ -1,0 +1,11 @@
+// Fracture Test F2: Unsealed Adjunction Pipe
+// Both unit and counit proofs are empty.
+// The boundary checker must catch BOTH independently.
+//
+// Expected: Coal (2x H1AdjunctionFailure)
+
+adjunction TotallyBroken where
+  left f : Request -> Response
+  right g : Response -> Request
+  unit :
+  counit :

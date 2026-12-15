@@ -1,0 +1,22 @@
+{
+  "original_file": "qo_relativistic_unruh_detector.py",
+  "composted_at": "2026-02-18T22:32:45.915370+00:00",
+  "verdict": {
+    "file_name": "qo_relativistic_unruh_detector.py",
+    "file_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\hardened_lambdas\\qo_relativistic_unruh_detector.py",
+    "survives": false,
+    "sbe_score": 1.0,
+    "code_comment_ratio": 8.73,
+    "duplication_ratio": 0.3333,
+    "morphism_count": 8,
+    "import_count": 3,
+    "code_lines": 227,
+    "total_lines": 319,
+    "domain": "physics",
+    "digest": "4966ebf1c4cd4370",
+    "reasons": [
+      "Duplication 0.33 > 0.3"
+    ],
+    "categorical_flags": []
+  }
+}
