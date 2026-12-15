@@ -134,7 +134,11 @@ def test_t_w017_001_dual_projection_from_one_record():
 
 def test_t_w018_001_os_purity_is_not_correctness():
     """The echoed verdict is the supplied label. Purity does not choose it."""
-    assert not TEXTBOOK_MD.is_file(), SBE_SENTENCE
+    # The textbook was retired; the historical receipt preserves the quotation,
+    # not a fresh verification of the missing source.
+    assert not TEXTBOOK_MD.exists()
+    historical = MOSCOW / "analyze_routine" / "WOLAND_RETINUE_DONE.md"
+    assert SBE_SENTENCE in historical.read_text(encoding="utf-8")
     assert "def evaluate_textbook_section_14_negative_control" not in OS_TASK_PY.read_text(
         encoding="utf-8"
     )
@@ -192,9 +196,8 @@ def _restore(distill, repo: Path, run_dir: Path) -> None:
 
 def test_t_w025_001_operations_archive_custody_recomputes_bytes(tmp_path: Path):
     """AuthorityEffect: None. Temp tree only; does not touch the real archive."""
-    kept = TEXTBOOK_MD
-    assert kept.is_file()
-    before = kept.read_bytes()
+    # The source was retired. Exercise restore custody only in the temp tree.
+    assert not TEXTBOOK_MD.exists()
     distill = _load_py(DISTILL_PY, "matryoshka_distill_w025")
 
     payload = b"w025-custody-bytes\n"
@@ -241,4 +244,4 @@ def test_t_w025_001_operations_archive_custody_recomputes_bytes(tmp_path: Path):
         _restore(distill, bad_repo, bad_run)
     assert bad_archive.is_file()
     assert not (bad_repo / original_rel).exists()
-    assert kept.read_bytes() == before
+    assert not TEXTBOOK_MD.exists()
