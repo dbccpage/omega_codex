@@ -1,0 +1,8 @@
+{
+  "plan_has": {
+    "bedrock_add": ["MIN_SPECIMENS=5"],
+    "latches_update": ["symmetry_latches::min_specimens(min_n=5)"],
+    "tests_update": ["tests/red_team/koroviev/* specimen_count=4 -> fail"],
+    "witness_explain_keys": ["constraint","route_id","reason"]
+  }
+}

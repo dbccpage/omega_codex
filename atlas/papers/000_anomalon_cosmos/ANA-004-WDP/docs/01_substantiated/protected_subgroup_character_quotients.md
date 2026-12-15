@@ -10,11 +10,11 @@ This is a derivation beyond [LE-1–LE-4](lane_e_character_duality_completion.md
 not a replacement for their completed scope. The actual
 [CS/CS_Q/Q maps](cs_q_presentation_completion.md) and manuscript Appendix O
 supply the image-factor setting:
-[CS-D1](source_archive/coda_component_packages/cs/coda_cs.md) defines query
+[CS-D1](../03_deletion_and_archive/source_archive/coda_component_packages/cs/coda_cs.md) defines query
 constancy on report fibers;
-[CSQ-T1](source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md)
+[CSQ-T1](../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge.md)
 equates that condition with factorization on the actual image;
-[Q-T3](source_archive/coda_component_packages/q/coda_q.md) extends uniformly
+[Q-T3](../03_deletion_and_archive/source_archive/coda_component_packages/q/coda_q.md) extends uniformly
 continuous maps into a complete metric target. These retained source bytes
 are read at the dependency head above. None supplies a local-compactness certificate.
 Algebraic image factorization, relative uniform control, closed quotient

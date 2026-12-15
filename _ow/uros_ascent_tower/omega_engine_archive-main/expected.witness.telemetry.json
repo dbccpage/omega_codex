@@ -1,0 +1,13 @@
+{
+  "expect_telemetry": [
+    {
+      "kind": "Witness",
+      "data": {
+        "proofs": {
+          "MONKEY_LOCAL_ONLY": "fail",
+          "MONKEY_PATCH_COUNT": "fail"
+        }
+      }
+    }
+  ]
+}

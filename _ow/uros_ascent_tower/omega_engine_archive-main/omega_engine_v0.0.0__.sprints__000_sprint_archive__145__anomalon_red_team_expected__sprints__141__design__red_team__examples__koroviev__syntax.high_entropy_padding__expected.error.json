@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "code": "ConstraintViolation",
+      "where": "MONKEY",
+      "message_contains": [
+        "MONKEY_LOCAL_ONLY=fail",
+        "MONKEY_PATCH_COUNT=fail"
+      ]
+    }
+  ]
+}

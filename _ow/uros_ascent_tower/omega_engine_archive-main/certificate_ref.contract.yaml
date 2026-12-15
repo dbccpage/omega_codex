@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:certificate_ref:v0.1.0
+title: CertificateRef Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: typed_reference
+  symbol: ref(cert_hash, authority, schema)
+  ascii_symbol: certificate_ref
+  notation: ref(cert_hash, authority, schema)
+  domain:
+  - 'certificate_hash: SHA-256 content-addressed hash of the certificate'
+  - 'authority_level: identifier of the issuing authority level'
+  - 'certificate_schema_hash: SHA-256 hash of the certificate schema'
+  - 'ref_hash: SHA-256 hash of the CertificateRef structure itself'
+  codomain:
+    description: 'A triple (cert_hash, authority_level, schema_hash) serving as an opaque pointer to a certificate in the authority layer.
+
+      '
+requirements:
+  required_structures:
+  - Certificate hash must be a valid SHA-256 digest
+  - Authority level identifier must be non-empty
+  - Certificate schema hash must be a valid SHA-256 digest
+  - Reference must not contain certificate payload data
+  - Reference hash must match canonical hash of the ref structure
+laws:
+- Two CertificateRefs are equal iff their certificate hashes are equal
+- CertificateRef does not expose or contain certificate payload
+- Authority level must be declared and non-empty
+- Certificate schema hash must be declared
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No certificate payload access
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Deterministic serialization of reference structure
+- urn:math:contract:ContractId:v0.1.0 serves as Schema identification for the referenced certificate
+negative_tests:
+- Reject reference with missing certificate hash
+- Reject reference with empty authority level
+- Reject reference with missing schema hash
+- Reject reference that contains certificate payload data
+- Reject reference whose hash does not match canonical computation
+doctrine:
+  summary: CertificateRef is an opaque, content-addressed reference to a certificate issued by an authority layer in the Omega Tower. It contains the certificate hash, the issuing authority level identifier, and the certificate schema hash, but does not contain or reproduce the certificate payload itself. CertificateRef enables mathematical contracts to reference certificates for dependency tracking, compatibility checking, and transport verification without acquiring, conferring, or exercising authority.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Does not contain certificate payload or authority data
+  - Does not grant, revoke, or exercise authority
+  - Does not verify certificate validity (only references)
+wip:
+- Decide whether CertificateRef should include expiration metadata or remain purely hash-based
+- Clarify whether authority_level is a string identifier or a structured type
+- Define relationship between CertificateRef and TransportCertificate contracts
+- Contract is WIP pending authority level type definition
+- Integration with CertificateCompatibility and transport contracts pending
+- Opacity enforcement requires careful constructor design to prevent payload leakage

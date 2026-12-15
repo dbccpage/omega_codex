@@ -1,0 +1,99 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/contracts/outbound/task_result.schema.json",
+  "title": "TaskResult",
+  "description": "Outbound contract for task completion results",
+  "type": "object",
+  "properties": {
+    "task_code": {
+      "type": "string",
+      "description": "Task identifier"
+    },
+    "sprint_code": {
+      "type": "string"
+    },
+    "agent_code": {
+      "type": "string",
+      "description": "Agent that completed the task"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["complete", "blocked", "failed", "partial"],
+      "description": "Final task status"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Brief summary of what was done"
+    },
+    "acceptance_criteria_met": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criterion": {"type": "string"},
+          "met": {"type": "boolean"},
+          "evidence": {"type": "string"}
+        },
+        "required": ["criterion", "met"]
+      }
+    },
+    "files_changed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {"type": "string"},
+          "action": {"type": "string", "enum": ["created", "modified", "deleted"]},
+          "lines_added": {"type": "integer"},
+          "lines_removed": {"type": "integer"}
+        },
+        "required": ["path", "action"]
+      }
+    },
+    "tests_status": {
+      "type": "object",
+      "properties": {
+        "tests_run": {"type": "integer"},
+        "tests_passed": {"type": "integer"},
+        "tests_failed": {"type": "integer"},
+        "tests_skipped": {"type": "integer"},
+        "coverage_percent": {"type": "number"}
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {"type": "string"},
+          "severity": {"type": "string", "enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW"]},
+          "suggested_resolution": {"type": "string"},
+          "escalate_to": {"type": "string"}
+        },
+        "required": ["description", "severity"]
+      }
+    },
+    "handoff": {
+      "type": ["object", "null"],
+      "description": "Handoff information if task continues",
+      "properties": {
+        "to_agent": {"type": "string"},
+        "reason": {"type": "string"},
+        "context": {"type": "string"},
+        "remaining_work": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "duration_minutes": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": ["task_code", "agent_code", "status", "summary", "completed_at"]
+}

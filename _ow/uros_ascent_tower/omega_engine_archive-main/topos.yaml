@@ -1,0 +1,70 @@
+# ═══════════════════════════════════════════════════════════════════
+# topos.yaml — Per-File Details
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Use: When you need the exact purpose and types of an ontology file.
+#
+# IMPORTANT: ENC and CODEX analyzers have their own codex files:
+#   enc.yaml   — ENC (Epistemic Natural Coding) analyzers
+#   codex.yaml — CODEX (Analyst / Cartographer) analyzers
+#
+# This file documents only the Infrastructure & Governance files.
+#
+# ── Migration Log (this session) ──
+# Math primitives moved to lambdas:
+#   invariant, symmetry, equivalence, morphism, functor,
+#   composition, entropy, chain_complex, heyting, sheaf
+# Engine files moved to engine/reasoning:
+#   mcts, proof_mcts, proof_state, reasoning_graph, etc.
+# 17 empty/stale stubs deleted.
+# construct/ layer eliminated entirely.
+
+files:
+
+  # ── Infrastructure ──
+  - file: core_types.rs
+    purpose: "Shared types re-exported from crate::ascent::topos::c64"
+    key_types: []
+
+  - file: dependency_graph.rs
+    purpose: "Lambda dependency graph: nodes, edges, ℓ¹ health metrics"
+    key_types: [DepNode, DepNodeKind, DepEdge]
+    key_functions: [build_dependency_graph]
+    uses: [l033/heyting::DepStatus, l028/coboundary::Section]
+
+  - file: topological_constraints.rs
+    purpose: "Topological Constraint Language (TCL) — constraints on tower structure"
+    key_types: [TclConstraint, TclVerdict]
+
+  # ── Governance ──
+  - file: sovereign_rules.rs
+    purpose: "Compile-time governance infrastructure"
+    key_types: [SovereignRule, RuleVerdict]
+
+  - file: lambda_hunter.rs
+    purpose: "Detects missing lambdas, orphan lambdas, registry drift"
+    key_types: [MissingLambda, OrphanLambda, RegistryDrift, KolmogorovMetrics]
+    key_functions: [hunt_missing, hunt_orphans, measure_kolmogorov]
+    consumed_by: lambda_health_guard.rs
+
+  - file: lambda_health_guard.rs
+    purpose: "Per-lambda structural health classification"
+    key_types: [LambdaHealth, TowerHealth, AuditReport]
+    key_functions: [assess_health, full_audit]
+    consumes: [lambda_hunter.rs, l108/pontius_pilate.rs]
+
+  # ── Substrate Analysis ──
+  - file: expressibility.rs
+    purpose: "Analyzes whether a mathematical structure can be expressed in the current computational substrate"
+    key_types: [MathStructure, ExpressibilityVerdict, TypeFeature, FSPComponent, SubstrateProposal]
+    key_functions: [analyze_expressibility]
+    note: "Extracted from l100/ — this is ontology (reasoning about operators), not a Morphism (computing math)"
+
+  # ── Universal Constructions ──
+  - file: colimit.rs
+    purpose: "Defines gluing mechanisms (Pushouts, Coproducts) over Posets. Formally, catamorphic aggregation of diagrams."
+    key_types: [Colimit]
+
+  - file: limit.rs
+    purpose: "Defines intersection/constraint mechanisms (Pullbacks, Equalizers) over Posets."
+    key_types: [Limit]

@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:support_sieve:v0.1.0
+title: Support Sieve Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: sieve
+  symbol: 'S_s = {f: V -> U | f*(s) satisfies support predicate} (downward closed)'
+  ascii_symbol: support_sieve
+  notation: 'S_s = {f: V -> U | f*(s) satisfies support predicate} (downward closed)'
+  domain:
+  - 'base_object_id: artifact_reference'
+  - 'category_id: artifact_reference'
+  - 'sheaf_id: artifact_reference'
+  - 'section_id: artifact_reference'
+  - 'generators: list_of_morphism_references'
+  - 'support_predicate: predicate_specification'
+  codomain:
+    description: "A Support Sieve consists of: - Base object U: an object in category C - Category context: reference to the ambient category C - Sheaf reference: reference to the presheaf/sheaf F - Section reference: reference to the section s in F(U) - Generating morphisms: a finite set of morphisms {f_i: V_i -> U}\n  generating the sieve under precomposition\n- Support predicate: the condition on pullbacks (typically non-zero)\n"
+requirements:
+  required_structures:
+  - Base object U must resolve to a valid object in C
+  - Each generator morphism must resolve and have codomain U
+  - Generators must be closed under precomposition with all morphisms in C
+  - Each generator must satisfy the support predicate on pullback
+  - StructureArtifact hash matches canonical serialization
+laws:
+- 'If f: V -> U is in S and g: W -> V is any morphism, then f o g is in S'
+- Every morphism in the sieve has codomain U
+- For each generator f_i, the pullback f_i*(s) satisfies the support predicate
+- The generators generate the full sieve under precomposition closure
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Generator morphism IDs serialized as sorted list of 32-byte hashes
+  - Support predicate serialized deterministically
+  - All validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Category:v0.1.0 serves as Provides the ambient category C and its morphism composition
+- urn:math:contract:Cover:v0.1.0 serves as Covering sieves relate to covers in Grothendieck topologies
+negative_tests:
+- Base object artifact does not resolve
+- Generator morphism has codomain V != U
+- Generator morphism artifact does not resolve
+- Precomposition of generator with morphism g yields non-member
+- Pullback of section along generator does not satisfy support condition
+- Sheaf artifact does not resolve
+- Different serialization conventions produce different hashes
+doctrine:
+  summary: 'A Support Sieve is a sieve on an object U in a category C that encodes the support of a sheaf section. A sieve on U is a collection S of morphisms f: V -> U that is closed under precomposition: if f in S and g: W -> V, then f o g in S. The support sieve of a section s in F(U) (for a presheaf/sheaf F) consists of all morphisms f: V -> U such that f*(s) (the pullback of s along f) is non-zero or satisfies a specified support condition. Support sieves are fundamental in Grothendieck topology, sheaf theory, and the definition of coverage.'
+  non_role:
+  - Does not construct the sheaf F or its sections (only references them)
+  - Does not verify the sheaf condition (gluing) for F
+  - Does not handle infinite sieves directly (only finite generating sets)
+  - Does not define the Grothendieck topology (only constructs individual sieves)
+  - Does not classify the support as a topological subspace
+wip:
+- Should the maximal sieve (all morphisms into U) and empty sieve be special cases?
+- How should the support predicate be specified for different sheaf value categories?
+- Should the contract support Grothendieck topology axioms (saturation, transitivity)?
+- How should infinite generating sets be handled for large categories?
+- Should the sieve carry a reference to the Grothendieck topology it belongs to?
+- Sieves are represented by finite generating sets, with closure computed on demand
+- For finite categories, sieve membership can be checked exhaustively
+- Support predicate is typically 'non-zero pullback' but can be generalized
+- Intersection of sieves is computed by intersecting generator sets and re-closing
+- 'Pullback sieve f*(S) = {g: W -> V | f o g in S}'
+- All operations are deterministic and content-addressed for replay

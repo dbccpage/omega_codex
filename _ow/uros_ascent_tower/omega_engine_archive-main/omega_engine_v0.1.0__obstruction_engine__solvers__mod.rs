@@ -1,0 +1,56 @@
+pub mod axiom_importance;
+pub mod solver_active_set_l1_refiner_posthoc_sparsity_sharpening;
+pub mod solver_admm_consensus;
+pub mod solver_affine_feasibility_projector;
+pub mod solver_algebraic_connectivity_gap;
+pub mod solver_cadical_unsat_core;
+pub mod solver_capacity_witness;
+pub mod solver_cdcl;
+pub mod solver_diagonal_hessian_preconditioner;
+pub mod solver_dual_decomposition_lagrangian;
+pub mod solver_exact_newton_step;
+pub mod solver_fixpoint_bounded_recursion;
+pub mod solver_fourier_transform_on_posets;
+pub mod solver_gomory_hu;
+pub mod solver_graph_flow_coevolution;
+pub mod solver_groebner_basis;
+pub mod solver_hamiltonian_graph_flow;
+pub mod solver_hilbert_basis;
+pub mod solver_hodge_primal_dual_decomp;
+pub mod solver_holographic_attention_metric;
+pub mod solver_krylov_subspace;
+pub mod solver_latent_reconstruction;
+pub mod solver_l1_obstruction_witness;
+pub mod solver_l1_projector;
+pub mod solver_langlands_automorphic_matcher;
+pub mod solver_max_flow;
+pub mod solver_mayer_vietoris_gluing;
+pub mod solver_minimal_vertex_cover_exact;
+pub mod solver_resolution_free_sheaf_cohomology;
+pub mod solver_sat_core_repair_convergence_loop;
+pub mod solver_schur_complement;
+pub mod solver_semantic_sat;
+pub mod solver_sheaf_contextuality_detector;
+pub mod solver_sheaf_svd_analysis;
+pub mod solver_spectral_lanczos_evolution_density_matrices;
+pub mod solver_spectral_lanczos_iteration;
+pub mod solver_subgradient_l1;
+pub mod solver_tqft_reasoning_path_validator;
+pub mod solver_try_fold_healing_topology;
+pub mod solver_zigzag_persistence;
+pub mod validation_dag;
+// pub mod solver_z3_interface; // Disabled: waiting for z3-sys downstream linkage fix
+
+pub mod solver_lefschetz_thimble;
+pub mod solver_adaptive_step_control;
+
+pub mod solver_complex_langevin;
+pub mod solver_gauge_cooling;
+pub mod solver_algebraic_multigrid;
+pub mod solver_hybrid_cl_thimble;
+
+pub mod solver_gnn_thimble_predictor;
+pub mod solver_topological_autoencoder;
+pub mod solver_hybrid_flow_ml_corrector;
+pub mod solver_kan_thimble_integration;
+pub mod solver_descent_evaluator;

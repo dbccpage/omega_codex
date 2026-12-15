@@ -1,0 +1,186 @@
+{
+  "description": "Council-to-Lambda mapping for governance layer. Councils sit on Meta-9 (constitution) and Meta-10 (Anomalon).",
+  "triangle_roles": ["Procurator", "Curator-1 (Jester)", "Curator-2 (Oracle)", "Secretary"],
+  "councils": [
+    {
+      "id": "L0",
+      "code": "ANNIE",
+      "name": "Anomalon",
+      "level": 0,
+      "parent": null,
+      "lambdas": ["Lambda_Ω"],
+      "meta_tier": 10,
+      "role": "Pre-distinction; the unmarked state that wants to live; the cosmic joke.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L1",
+      "code": "CUR",
+      "name": "Curious Council",
+      "level": 1,
+      "parent": "L0",
+      "lambdas": ["Lambda_scaffold_meta", "Lambda_concept", "Lambda_multilingual"],
+      "lambda_ids": [62, 61, 63],
+      "meta_tier": 5,
+      "role": "First distinction from ΛΩ; generates questions; opens manifolds; routes anomalies to ΛΩ.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L2-LGS",
+      "code": "LGS",
+      "name": "Logos Council",
+      "level": 2,
+      "parent": "L1",
+      "lambdas": ["Lambda_linalg", "Lambda_mvc", "Lambda_opt", "Lambda_pde", "Lambda_closed"],
+      "lambda_ids": [13, 11, 14, 12, 7],
+      "role": "Technical correctness; logical coherence; mathematical structure.",
+      "meta9_operator": true,
+      "invariant_class": "logical"
+    },
+    {
+      "id": "L2-MND",
+      "code": "MND",
+      "name": "Noûs Council",
+      "level": 2,
+      "parent": "L1",
+      "lambdas": ["Lambda_metaphor", "Lambda_spiral", "Lambda_assess", "Lambda_typology", "Lambda_cogarch"],
+      "lambda_ids": [53, 54, 55, 65, 74],
+      "role": "Intuition; pattern recognition; narrative coherence; cognitive architecture.",
+      "meta9_operator": true,
+      "invariant_class": "cognitive"
+    },
+    {
+      "id": "L3-SADC",
+      "code": "SADC",
+      "name": "Techne (SADC)",
+      "level": 3,
+      "parent": "L2-LGS",
+      "lambdas": ["Lambda_arch", "Lambda_algo", "Lambda_repr", "Lambda_compiler"],
+      "lambda_ids": [67, 68, 69, 57],
+      "role": "Craft.",
+      "meta9_operator": true,
+      "invariant_class": "architectural"
+    },
+    {
+      "id": "L3-DEF",
+      "code": "DEF",
+      "name": "Thanatos",
+      "level": 3,
+      "parent": "L2-LGS",
+      "lambdas": ["Lambda_ctrl", "Lambda_flow", "Lambda_consensus", "Lambda_moderncrypto"],
+      "lambda_ids": [50, 49, 87, 92],
+      "role": "Defense.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L3-ERC",
+      "code": "ERC",
+      "name": "Episteme (ERC)",
+      "level": 3,
+      "parent": "L2-LGS",
+      "lambdas": ["Lambda_meas", "Lambda_pac", "Lambda_closed", "Lambda_asymp"],
+      "lambda_ids": [15, 46, 7, 6],
+      "role": "Knowledge.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L3-FNDY",
+      "code": "FNDY",
+      "name": "Aletheia",
+      "level": 3,
+      "parent": "L2-LGS",
+      "lambdas": ["Lambda_assess", "Lambda_model_check", "Lambda_type_verify", "Lambda_abstract_interp"],
+      "lambda_ids": [55, 83, 84, 85],
+      "role": "Truth.",
+      "meta9_operator": true,
+      "invariant_class": "truth"
+    },
+    {
+      "id": "L3-NERDS",
+      "code": "NERDS",
+      "name": "Dianoia",
+      "level": 3,
+      "parent": "L2-MND",
+      "lambdas": ["Lambda_metaphor", "Lambda_spiral", "Lambda_multilingual"],
+      "lambda_ids": [53, 54, 63],
+      "role": "Thought / Narrative.",
+      "meta9_operator": true,
+      "invariant_class": "narrative"
+    },
+    {
+      "id": "L3-UNIV",
+      "code": "UNIV",
+      "name": "Panepistimion",
+      "level": 3,
+      "parent": "L2-MND",
+      "lambdas": ["Lambda_scaffold", "Lambda_spiral", "Lambda_concept"],
+      "lambda_ids": [51, 54, 61],
+      "role": "Domain expertise.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L3-MKRS",
+      "code": "MKRS",
+      "name": "Mimesis",
+      "level": 3,
+      "parent": "L2-MND",
+      "lambdas": ["Lambda_mvc", "Lambda_repr", "Lambda_rus", "Lambda_ling"],
+      "lambda_ids": [11, 69, 60, 59],
+      "role": "Creative / Visual.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L3-ECON",
+      "code": "ECON",
+      "name": "Oikonomia",
+      "level": 3,
+      "parent": "L2-MND",
+      "lambdas": ["Lambda_opt", "Lambda_ctrl", "Lambda_budget"],
+      "lambda_ids": [14, 50, 904],
+      "role": "Economy / Pricing.",
+      "meta9_operator": true,
+      "invariant_class": "resource"
+    },
+    {
+      "id": "L4-GOV",
+      "code": "GOV",
+      "name": "Kybernesis",
+      "level": 4,
+      "parent": "L2-MND",
+      "lambdas": ["Lambda_arch", "Lambda_ctrl", "Lambda_evolve"],
+      "lambda_ids": [67, 50, 905],
+      "role": "Project management.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L4-JOB",
+      "code": "JOB",
+      "name": "Ergon",
+      "level": 4,
+      "parent": "L2-MND",
+      "lambdas": ["Lambda_spiral", "Lambda_assess"],
+      "lambda_ids": [54, 55],
+      "role": "Career / Work.",
+      "meta9_operator": false
+    },
+    {
+      "id": "L4-LANG",
+      "code": "LANG",
+      "name": "Glossa",
+      "level": 4,
+      "parent": "L2-MND",
+      "lambdas": ["Lambda_multilingual", "Lambda_rus", "Lambda_typology"],
+      "lambda_ids": [63, 60, 65],
+      "role": "Pedagogy & style.",
+      "meta9_operator": false
+    }
+  ],
+  "closed_loop": [
+    "ΛΩ (Anomalon)",
+    "Triangle (Simplex-2)",
+    "Qubit (Bloch sphere)",
+    "Field (QFT / semantic field)",
+    "Cognition (hunger/fear/desire simplex)",
+    "ΛΩ (Anomalon)"
+  ]
+}

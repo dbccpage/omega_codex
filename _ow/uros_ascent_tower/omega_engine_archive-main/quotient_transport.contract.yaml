@@ -1,0 +1,32 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:quotient_transport:v1.0.0
+title: QUOTIENT_TRANSPORT_CONTRACT
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts:
+    - urn:omega:math:quotient_space:v1.0.0
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: QUOTIENT_TRANSPORT_CONTRACT
+  compact_yaml:
+    QUOTIENT_TRANSPORT_CONTRACT:
+      symbol: QUOTIENT_TRANSPORT_CONTRACT
+      ascii_symbol: QUOTIENT_TRANSPORT_CONTRACT
+      authority_effect: none
+      customer_claim_allowed: false
+      status: mathematical_definition_wip

@@ -1,0 +1,80 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:colored_operad:v0.1.0
+title: Colored Operad Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: colored_operad
+  symbol: 'P : C-Operad with P(c_1,...,c_n; c)'
+  ascii_symbol: colored_operad
+  notation: 'P : C-Operad with P(c_1,...,c_n; c)'
+  domain:
+  - 'colors: set C'
+  - 'operations: P(c_1,...,c_n; c) for each signature'
+  - 'composition: colored composition maps'
+  - 'units: id_c for each color c'
+  codomain:
+    description: 'A colored operad consists of: 1. A set C of colors 2. For each signature (c_1,...,c_n; c), a set/space P(c_1,...,c_n; c) 3. Composition maps respecting color matching 4. Identity operations for each color
+
+      '
+requirements:
+  required_structures:
+  - Colors form a valid set
+  - All operation signatures reference valid colors
+  - Composition respects color matching
+  - Each color has an identity operation
+  - Operadic composition is associative
+  - Artifact hash is deterministic and reproducible
+laws:
+- All operations reference only colors in C
+- Composition requires output colors to match input colors
+- For each color c ∈ C, there exists id_c ∈ P(c; c)
+- Operadic composition is associative
+- id_c acts as left and right unit for composition
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Colors and signatures in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Set:v1.0.0 serves as Provides set structure for colors C
+- urn:math:contract:Category:v1.0.0 serves as Colored operads generalize categories
+negative_tests:
+- Signature references non-existent color
+- Composition with incompatible output/input colors
+- Some color lacks identity operation
+- Composition violates associativity
+doctrine:
+  summary: A colored operad (or multicategory) has a set of colors C and operations P(c_1,...,c_n; c) for each sequence of input colors and output color. Composition respects colors. Colored operads encode multi-sorted algebraic structures.
+  non_role:
+  - Does not handle ∞-operads (higher categorical structure)
+  - Does not implement Boardman-Vogt resolution
+  - Does not handle cyclic operads
+wip:
+- Single-colored operads are ordinary operads - need equivalence proof
+- ∞-operads are colored operads in ∞-categories - not yet implemented
+- Boardman-Vogt resolution for cofibrant replacement - future work
+- Relationship to PROPs and other multi-colored structures
+- Current implementation focuses on discrete colors
+- Composition validator needs optimization for large operation sets
+- Consider caching frequently used composition results
+- 'Future: extend to symmetric colored operads with permutation actions'

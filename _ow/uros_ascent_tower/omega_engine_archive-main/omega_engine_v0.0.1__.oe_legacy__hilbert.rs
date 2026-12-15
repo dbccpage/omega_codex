@@ -1,0 +1,184 @@
+
+use nalgebra::{SMatrix, SVector};
+use num_complex::Complex;
+
+pub use crate::ascent::lambdas::l097::sbe::complex::C64;
+pub use crate::ascent::lambdas::l097::sbe::density_matrix::DensityMatrix;
+pub use crate::ascent::lambdas::l097::sbe::eigensolver::{
+    hybrid_eigen_full, hybrid_eigenvalues, jacobi_eigen_full, jacobi_eigenvalues,
+    HermitianEigenSolver, JacobiSolver, NalgebraSolver,
+};
+pub use crate::ascent::lambdas::l097::sbe::hermitian_mul::{
+    hermitian_conjugation, hermitian_square, mul_yielding_hermitian, mul_yielding_hermitian_blocked,
+};
+pub use crate::ascent::lambdas::l097::sbe::lanczos::{
+    heat_kernel_lanczos, lanczos, power_iteration, quantum_walk_lanczos,
+    spectral_diffusion_lanczos, top_k_eigenvalues, LanczosResult,
+};
+pub use crate::ascent::lambdas::l097::sbe::packed_hermitian::PackedHermitian;
+
+#[derive(Debug, Clone)]
+pub struct HilbertSpace<const N: usize> {
+    pub state: SVector<Complex<f64>, N>,
+}
+
+impl<const N: usize> HilbertSpace<N> {
+    pub fn new(state: SVector<Complex<f64>, N>) -> Self {
+        Self { state }
+    }
+
+    pub fn gram_schmidt(basis: &[SVector<Complex<f64>, N>]) -> Vec<SVector<Complex<f64>, N>> {
+        let mut ortho: Vec<SVector<Complex<f64>, N>> = Vec::with_capacity(basis.len());
+        for v in basis {
+            let mut u = *v;
+            for e in &ortho {
+                let scale = (e.adjoint() * u)[(0, 0)];
+                let proj = e * scale;
+                u -= proj;
+            }
+            let norm = (u.adjoint() * u)[(0, 0)].re.sqrt();
+            if norm > 1e-12 {
+                u /= Complex::new(norm, 0.0);
+                ortho.push(u);
+            }
+        }
+        ortho
+    }
+
+    pub fn verify_completeness(basis: &[SVector<Complex<f64>, N>]) -> bool {
+        let mut sum = SMatrix::<Complex<f64>, N, N>::zeros();
+        for v in basis {
+            sum += v * v.adjoint();
+        }
+        let identity = SMatrix::<Complex<f64>, N, N>::identity();
+        (sum - identity).norm() < 1e-10
+    }
+}
+
+pub fn direct_sum(a: &[f64], b: &[f64]) -> Vec<f64> {
+    assert_eq!(a.len(), b.len(), "direct_sum requires equal dimensions");
+    a.iter().zip(b).map(|(x, y)| x + y).collect()
+}
+
+pub use crate::ascent::algebra::lambdas::l013_2::schmidt::{schmidt_decomposition, schmidt_rank};
+
+pub use crate::ascent::algebra::lambdas::l013_3::projector::is_projector;
+
+pub use crate::ascent::algebra::lambdas::l013_1::bloch::BlochSphere;
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use nalgebra::{DMatrix, DVector};
+
+    fn c(re: f64, im: f64) -> Complex<f64> {
+        Complex::new(re, im)
+    }
+
+    #[test]
+    fn test_gram_schmidt_produces_orthonormal_basis() {
+        let v1 = SVector::<Complex<f64>, 2>::new(c(1.0, 0.0), c(0.0, 0.0));
+        let v2 = SVector::<Complex<f64>, 2>::new(c(1.0, 0.0), c(1.0, 0.0));
+        let ortho = HilbertSpace::<2>::gram_schmidt(&[v1, v2]);
+        assert_eq!(ortho.len(), 2);
+        let inner = (ortho[0].adjoint() * &ortho[1])[(0, 0)];
+        assert!(inner.norm() < 1e-10, "basis vectors should be orthogonal");
+        for e in &ortho {
+            let norm = (e.adjoint() * e)[(0, 0)].re;
+            assert!(
+                (norm - 1.0).abs() < 1e-10,
+                "basis vectors should be normalized"
+            );
+        }
+    }
+
+    #[test]
+    fn test_gram_schmidt_drops_linearly_dependent() {
+        let v1 = SVector::<Complex<f64>, 2>::new(c(1.0, 0.0), c(0.0, 0.0));
+        let v2 = SVector::<Complex<f64>, 2>::new(c(2.0, 0.0), c(0.0, 0.0));
+        let ortho = HilbertSpace::<2>::gram_schmidt(&[v1, v2]);
+        assert_eq!(
+            ortho.len(),
+            1,
+            "linearly dependent vector should be dropped"
+        );
+    }
+
+    #[test]
+    fn test_completeness_relation() {
+        let e1 = SVector::<Complex<f64>, 2>::new(c(1.0, 0.0), c(0.0, 0.0));
+        let e2 = SVector::<Complex<f64>, 2>::new(c(0.0, 0.0), c(1.0, 0.0));
+        assert!(HilbertSpace::<2>::verify_completeness(&[e1, e2]));
+    }
+
+    #[test]
+    fn test_incomplete_basis_fails_completeness() {
+        let e1 = SVector::<Complex<f64>, 2>::new(c(1.0, 0.0), c(0.0, 0.0));
+        assert!(!HilbertSpace::<2>::verify_completeness(&[e1]));
+    }
+
+    #[test]
+    fn test_projector_check() {
+        let mut rho = DMatrix::zeros(2, 2);
+        rho[(0, 0)] = c(1.0, 0.0);
+        assert!(is_projector(&rho), "|0><0| should satisfy P^2 = P");
+    }
+
+    #[test]
+    fn test_non_projector() {
+        let mut rho = DMatrix::zeros(2, 2);
+        rho[(0, 0)] = c(0.5, 0.0);
+        rho[(1, 1)] = c(0.5, 0.0);
+        assert!(!is_projector(&rho), "I/2 is not a projector");
+    }
+
+    #[test]
+    fn test_bloch_sphere_z_up() {
+        let state = SVector::<Complex<f64>, 2>::new(c(1.0, 0.0), c(0.0, 0.0));
+        let (rx, ry, rz) = BlochSphere::state_to_bloch(&state);
+        assert!(rx.abs() < 1e-10);
+        assert!(ry.abs() < 1e-10);
+        assert!((rz - 1.0).abs() < 1e-10);
+    }
+
+    #[test]
+    fn test_bloch_sphere_z_down() {
+        let state = SVector::<Complex<f64>, 2>::new(c(0.0, 0.0), c(1.0, 0.0));
+        let (rx, ry, rz) = BlochSphere::state_to_bloch(&state);
+        assert!(rx.abs() < 1e-10);
+        assert!(ry.abs() < 1e-10);
+        assert!((rz + 1.0).abs() < 1e-10);
+    }
+
+    #[test]
+    fn test_bloch_sphere_round_trip() {
+        let state = SVector::<Complex<f64>, 2>::new(c(1.0, 0.0), c(0.0, 0.0));
+        assert!(BlochSphere::verify_round_trip(&state));
+        let s = 1.0 / 2.0f64.sqrt();
+        let plus = SVector::<Complex<f64>, 2>::new(c(s, 0.0), c(s, 0.0));
+        assert!(BlochSphere::verify_round_trip(&plus));
+    }
+
+    #[test]
+    fn test_schmidt_product_state() {
+        let mut psi = DVector::zeros(4);
+        psi[0] = c(1.0, 0.0);
+        let (coeffs, _, _) = schmidt_decomposition(&psi, 2, 2);
+        let nonzero: usize = coeffs.iter().filter(|&&s| s > 1e-10).count();
+        assert_eq!(nonzero, 1, "product state → 1 Schmidt coefficient");
+    }
+
+    #[test]
+    fn test_schmidt_bell_state() {
+        let s = 1.0 / 2.0f64.sqrt();
+        let mut psi = DVector::zeros(4);
+        psi[0] = c(s, 0.0);
+        psi[3] = c(s, 0.0);
+        let (coeffs, _, _) = schmidt_decomposition(&psi, 2, 2);
+        let nonzero: Vec<f64> = coeffs.into_iter().filter(|&s| s > 1e-10).collect();
+        assert_eq!(nonzero.len(), 2, "Bell state → 2 Schmidt coefficients");
+        for &sv in &nonzero {
+            assert!((sv - s).abs() < 1e-10, "Bell Schmidt coeff should be 1/√2");
+        }
+    }
+}

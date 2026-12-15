@@ -1,0 +1,5 @@
+- [x] **Bedrock** proposal includes `MIN_SPECIMENS=5`
+- [x] **Latch** update adds/parametrizes `symmetry_latches::min_specimens(min_n=5)`
+- [x] **Tests** updated: at least one case with `specimen_count=4` now **fails**
+- [x] **Witness explainability** declares keys: `constraint`, `route_id`, `reason`
+- [x] Plan references **press migration** to seal new constants at next genesis

@@ -1,0 +1,1059 @@
+{"annotation_id": 1, "domain_id": 4999, "annotation": "#ISP    Worst  Botnet   Oct 2019", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 2, "domain_id": 5000, "annotation": "#ISP    Worst  Botnet   Oct 2019", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 3, "domain_id": 5001, "annotation": "#ISP    Worst  Botnet   Oct 2019", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 4, "domain_id": 5002, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 5, "domain_id": 5003, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 6, "domain_id": 5004, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 7, "domain_id": 5005, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 8, "domain_id": 5006, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 9, "domain_id": 5007, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 10, "domain_id": 5008, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 11, "domain_id": 5009, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 12, "domain_id": 5010, "annotation": "#ISP    Worst  Botnet   Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 13, "domain_id": 5011, "annotation": "#ISP    Worst  Botnet   Apr 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 14, "domain_id": 5012, "annotation": "#ISP    Worst  Botnet   May 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 15, "domain_id": 5013, "annotation": "#ISP    Worst  Botnet   Nov 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 16, "domain_id": 5014, "annotation": "#ISP    Worst  Botnet   Nov 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 17, "domain_id": 5015, "annotation": "#ISP    Worst  Botnet   Nov 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 18, "domain_id": 5016, "annotation": "#ISP    Worst  Botnet   Nov 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 19, "domain_id": 5017, "annotation": "#ISP    Worst  Spam     Feb 2019", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 20, "domain_id": 5018, "annotation": "#ISP    Worst  Spam     Oct 2019", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 21, "domain_id": 5019, "annotation": "#ISP    Worst  Spam     Oct 2019", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 22, "domain_id": 5020, "annotation": "#ISP    Worst  Spam     Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 23, "domain_id": 5021, "annotation": "#ISP    Worst  Spam     Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 24, "domain_id": 5022, "annotation": "#ISP    Worst  Spam     Feb 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 25, "domain_id": 5023, "annotation": "#ISP    Worst  Spam     Apr 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 26, "domain_id": 5024, "annotation": "#ISP    Worst  Spam     May 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 27, "domain_id": 5025, "annotation": "#ISP    Worst  Spam     May 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 28, "domain_id": 5026, "annotation": "#ISP    Worst  Spam     Jun 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 29, "domain_id": 5027, "annotation": "#ISP    Worst  Spam     Jun 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 30, "domain_id": 5028, "annotation": "#ISP    Worst  Spam     Nov 2020", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 31, "domain_id": 5029, "annotation": "#ISP    Worst  Spam     Apr 2021", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 32, "domain_id": 5030, "annotation": "#ISP    Worst  Spam     Apr 2021", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 33, "domain_id": 5031, "annotation": "#AI Girlfriend", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 34, "domain_id": 5032, "annotation": "#Avatar One", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 35, "domain_id": 5033, "annotation": "#Character.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 36, "domain_id": 5034, "annotation": "#Character.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 37, "domain_id": 5035, "annotation": "#Character.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 38, "domain_id": 5036, "annotation": "#Character.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 39, "domain_id": 5037, "annotation": "#EvaAI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 40, "domain_id": 5038, "annotation": "#EvaAI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 41, "domain_id": 5039, "annotation": "#Linky", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 42, "domain_id": 5040, "annotation": "#Linky", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 43, "domain_id": 5041, "annotation": "#Linky", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 44, "domain_id": 5042, "annotation": "#Linky", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 45, "domain_id": 5043, "annotation": "#Linky", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 46, "domain_id": 5044, "annotation": "#LoverAI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 47, "domain_id": 5045, "annotation": "#Lyxi", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 48, "domain_id": 5046, "annotation": "#Paradot", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 49, "domain_id": 5047, "annotation": "#Paradot", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 50, "domain_id": 5048, "annotation": "#Poly.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 51, "domain_id": 5049, "annotation": "#Poly.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 52, "domain_id": 5050, "annotation": "#Poly.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 53, "domain_id": 5051, "annotation": "#Poly.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 54, "domain_id": 5052, "annotation": "#Poly.AI", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 55, "domain_id": 5053, "annotation": "#Replika", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 56, "domain_id": 5054, "annotation": "#Replika", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 57, "domain_id": 5055, "annotation": "#Talkie", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 58, "domain_id": 5056, "annotation": "#Talkie", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 59, "domain_id": 5057, "annotation": "#Talkie", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 60, "domain_id": 5058, "annotation": "#Talkie", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 61, "domain_id": 5059, "annotation": "#Talkie", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 62, "domain_id": 5060, "annotation": "#Talkie", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 63, "domain_id": 5061, "annotation": "#Talkie", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 64, "domain_id": 5062, "annotation": "#Forum", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 65, "domain_id": 5063, "annotation": "#Forum", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 66, "domain_id": 5064, "annotation": "#Forum", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 67, "domain_id": 5065, "annotation": "#Tool: Credential Stuffing Toolkit", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 68, "domain_id": 5066, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 69, "domain_id": 5067, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 70, "domain_id": 5068, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 71, "domain_id": 5069, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 72, "domain_id": 5070, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 73, "domain_id": 5071, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 74, "domain_id": 5072, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 75, "domain_id": 5073, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 76, "domain_id": 5074, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 77, "domain_id": 5075, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 78, "domain_id": 5076, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 79, "domain_id": 5077, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 80, "domain_id": 5078, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 81, "domain_id": 5079, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 82, "domain_id": 5080, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 83, "domain_id": 5081, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 84, "domain_id": 5082, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 85, "domain_id": 5083, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 86, "domain_id": 5084, "annotation": "#Tool: Keylogger", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 87, "domain_id": 5085, "annotation": "#Tool: Man-In-Middle Proxy", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 88, "domain_id": 5086, "annotation": "#Tool: Phishing Tool", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 89, "domain_id": 5087, "annotation": "#Tool: Port Scanner", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 90, "domain_id": 5088, "annotation": "#Tool: Port Scanner", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 91, "domain_id": 5089, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 92, "domain_id": 5090, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 93, "domain_id": 5091, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 94, "domain_id": 5092, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 95, "domain_id": 5093, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 96, "domain_id": 5094, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 97, "domain_id": 5095, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 98, "domain_id": 5096, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 99, "domain_id": 5097, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 100, "domain_id": 5098, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 101, "domain_id": 5099, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 102, "domain_id": 5100, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 103, "domain_id": 5101, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 104, "domain_id": 5102, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 105, "domain_id": 5103, "annotation": "#APK Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 106, "domain_id": 5104, "annotation": "#Cloud Storage (IBM) - Known to have malware", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 107, "domain_id": 5105, "annotation": "#Cloud Storage - Known to have malware", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 108, "domain_id": 5106, "annotation": "#Code Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 109, "domain_id": 5107, "annotation": "#Code Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 110, "domain_id": 5108, "annotation": "#Code Hosting - Hosts malware", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 111, "domain_id": 5109, "annotation": "#Code Hosting - Hosts malware", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 112, "domain_id": 5110, "annotation": "#Code Hosting - Hosts malware / scam sites", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 210, "domain_id": 5208, "annotation": "#Webscript", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 113, "domain_id": 5111, "annotation": "#Code Hosting - Hosts malware / scam sites", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 114, "domain_id": 5112, "annotation": "#Code Hosting - Hosts malware / scam sites", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 115, "domain_id": 5113, "annotation": "#Code Hosting - Hosts malware / scam sites", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 116, "domain_id": 5114, "annotation": "#Code Hosting - Hosts malware / scam sites", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 117, "domain_id": 5115, "annotation": "#Code Hosting   (Cloudflare Workers)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 118, "domain_id": 5116, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 119, "domain_id": 5117, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 120, "domain_id": 5118, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 121, "domain_id": 5119, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 122, "domain_id": 5120, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 123, "domain_id": 5121, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 124, "domain_id": 5122, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 125, "domain_id": 5123, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 126, "domain_id": 5124, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 127, "domain_id": 5125, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 128, "domain_id": 5126, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 129, "domain_id": 5127, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 130, "domain_id": 5128, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 131, "domain_id": 5129, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 132, "domain_id": 5130, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 133, "domain_id": 5131, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 134, "domain_id": 5132, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 135, "domain_id": 5133, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 136, "domain_id": 5134, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 137, "domain_id": 5135, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 138, "domain_id": 5136, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 139, "domain_id": 5137, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 140, "domain_id": 5138, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 141, "domain_id": 5139, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 142, "domain_id": 5140, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 143, "domain_id": 5141, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 144, "domain_id": 5142, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 145, "domain_id": 5143, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 146, "domain_id": 5144, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 147, "domain_id": 5145, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 148, "domain_id": 5146, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 149, "domain_id": 5147, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 150, "domain_id": 5148, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 151, "domain_id": 5149, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 152, "domain_id": 5150, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 153, "domain_id": 5151, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 154, "domain_id": 5152, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 155, "domain_id": 5153, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 156, "domain_id": 5154, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 157, "domain_id": 5155, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 158, "domain_id": 5156, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 159, "domain_id": 5157, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 160, "domain_id": 5158, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 161, "domain_id": 5159, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 162, "domain_id": 5160, "annotation": "#Software Hosting", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 163, "domain_id": 5161, "annotation": "#Web Host [cPanel]    Known to host malware domains", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 164, "domain_id": 5162, "annotation": "#Web Host [GoDaddy]   Un-Finished sites - Usually malware (Not always)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 165, "domain_id": 5163, "annotation": "#Web Host [HostGator] Known to host malware domains", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 166, "domain_id": 5164, "annotation": "#HoneyGain - Make money by sharing your Internet", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 167, "domain_id": 5165, "annotation": "#HoneyGain - Make money by sharing your Internet", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 168, "domain_id": 5166, "annotation": "#HoneyGain - Make money by sharing your Internet", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 169, "domain_id": 5167, "annotation": "#HoneyGain - Make money by sharing your Internet", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 170, "domain_id": 5168, "annotation": "#Uses your bandwidth \"when you're not using it\"", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 171, "domain_id": 5169, "annotation": "#Port Forward Alternative", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 172, "domain_id": 5170, "annotation": "#Proxy - Known to be abused", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 173, "domain_id": 5171, "annotation": "#Share Localhost", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 174, "domain_id": 5172, "annotation": "#Share Localhost", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 175, "domain_id": 5173, "annotation": "#Share Localhost", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 176, "domain_id": 5174, "annotation": "#Share Localhost", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 177, "domain_id": 5175, "annotation": "#Share Localhost", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 178, "domain_id": 5176, "annotation": "#Share Localhost", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 179, "domain_id": 5177, "annotation": "#Android Rooting Software (Shady)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 180, "domain_id": 5178, "annotation": "#Android Rooting Software (Shady)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 181, "domain_id": 5179, "annotation": "#Android Rooting Software (Shady)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 182, "domain_id": 5180, "annotation": "#Android APP [Tasker] Allows custom scripts to run in the background", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 183, "domain_id": 5181, "annotation": "#Chineese Security Cameras - Banned By US Gov", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 184, "domain_id": 5182, "annotation": "#Chineese Security Cameras - Banned By US Gov", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 185, "domain_id": 5183, "annotation": "#Chineese Security Cameras - Banned By US Gov", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 186, "domain_id": 5184, "annotation": "#Create random fake users (Site it safe. Abused by scam/phising sites to show \"user reviews\")", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 187, "domain_id": 5185, "annotation": "#Create random fake users (Site it safe. Abused by scam/phising sites to show \"user reviews\")  https://randomuser.me/api/", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 188, "domain_id": 5186, "annotation": "#Create random fake users (Site it safe. Abused by scam/phising sites to show \"user reviews\")", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 189, "domain_id": 5187, "annotation": "#Create random fake users (Site it safe. Abused by scam/phising sites to show \"user reviews\")", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 190, "domain_id": 5188, "annotation": "#Redirector", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 191, "domain_id": 5189, "annotation": "#Referer Hiding", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 192, "domain_id": 5190, "annotation": "#Referer Hiding", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 193, "domain_id": 5191, "annotation": "#Referer Hiding", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 194, "domain_id": 5192, "annotation": "#Bitcoin Miner (Legit) - Used by compromised machines", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 195, "domain_id": 5193, "annotation": "#Money Transfer  (Seen in Tech Support Scam)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 196, "domain_id": 5194, "annotation": "#Money Transfer  (Seen in Tech Support Scam)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 197, "domain_id": 5195, "annotation": "#Money Transfer  (Seen in Tech Support Scam)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 198, "domain_id": 5196, "annotation": "#Money Transfer  (Seen in Tech Support Scam)", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 199, "domain_id": 5197, "annotation": "#Bitcoin to cash conversions", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 200, "domain_id": 5198, "annotation": "#Bitcoin to cash conversions", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 201, "domain_id": 5199, "annotation": "#Bitcoin to cash conversions", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 202, "domain_id": 5200, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 203, "domain_id": 5201, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 204, "domain_id": 5202, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 205, "domain_id": 5203, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 206, "domain_id": 5204, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 207, "domain_id": 5205, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 208, "domain_id": 5206, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 209, "domain_id": 5207, "annotation": "#Webhook", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 211, "domain_id": 5209, "annotation": "#Webscript", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 212, "domain_id": 5210, "annotation": "#Computer", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 213, "domain_id": 5211, "annotation": "#Computer", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 214, "domain_id": 5212, "annotation": "#Computer", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 215, "domain_id": 5213, "annotation": "#Computer / Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 216, "domain_id": 5214, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 217, "domain_id": 5215, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 218, "domain_id": 5216, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 219, "domain_id": 5217, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 220, "domain_id": 5218, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 221, "domain_id": 5219, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 222, "domain_id": 5220, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 223, "domain_id": 5221, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 224, "domain_id": 5222, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 225, "domain_id": 5223, "annotation": "#Phone", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 226, "domain_id": 5224, "annotation": "#Customer Monitoring *Not likely user side", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 227, "domain_id": 5225, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 228, "domain_id": 5226, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 229, "domain_id": 5227, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 230, "domain_id": 5228, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 231, "domain_id": 5229, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 232, "domain_id": 5230, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 233, "domain_id": 5231, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 234, "domain_id": 5232, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 235, "domain_id": 5233, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 236, "domain_id": 5234, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 237, "domain_id": 5235, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 238, "domain_id": 5236, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 239, "domain_id": 5237, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 240, "domain_id": 5238, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 241, "domain_id": 5239, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 242, "domain_id": 5240, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 243, "domain_id": 5241, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 244, "domain_id": 5242, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 245, "domain_id": 5243, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 246, "domain_id": 5244, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 247, "domain_id": 5245, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 248, "domain_id": 5246, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 249, "domain_id": 5247, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 250, "domain_id": 5248, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 251, "domain_id": 5249, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 252, "domain_id": 5250, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 253, "domain_id": 5251, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 254, "domain_id": 5252, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 255, "domain_id": 5253, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 256, "domain_id": 5254, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 257, "domain_id": 5255, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 258, "domain_id": 5256, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 259, "domain_id": 5257, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 260, "domain_id": 5258, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 261, "domain_id": 5259, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 262, "domain_id": 5260, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 263, "domain_id": 5261, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 264, "domain_id": 5262, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 265, "domain_id": 5263, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 266, "domain_id": 5264, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 267, "domain_id": 5265, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 268, "domain_id": 5266, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 269, "domain_id": 5267, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 270, "domain_id": 5268, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 271, "domain_id": 5269, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 272, "domain_id": 5270, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 273, "domain_id": 5271, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 274, "domain_id": 5272, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 275, "domain_id": 5273, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 276, "domain_id": 5274, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 277, "domain_id": 5275, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 278, "domain_id": 5276, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 279, "domain_id": 5277, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 280, "domain_id": 5278, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 281, "domain_id": 5279, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 282, "domain_id": 5280, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 283, "domain_id": 5281, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 284, "domain_id": 5282, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 285, "domain_id": 5283, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 286, "domain_id": 5284, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 287, "domain_id": 5285, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 288, "domain_id": 5286, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 289, "domain_id": 5287, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 290, "domain_id": 5288, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 291, "domain_id": 5289, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 292, "domain_id": 5290, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 293, "domain_id": 5291, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 294, "domain_id": 5292, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 295, "domain_id": 5293, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 296, "domain_id": 5294, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 297, "domain_id": 5295, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 298, "domain_id": 5296, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 299, "domain_id": 5297, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 300, "domain_id": 5298, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 301, "domain_id": 5299, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 302, "domain_id": 5300, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 303, "domain_id": 5301, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 304, "domain_id": 5302, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 305, "domain_id": 5459, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 306, "domain_id": 5303, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 307, "domain_id": 5304, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 308, "domain_id": 5305, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 309, "domain_id": 5306, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 310, "domain_id": 5307, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 311, "domain_id": 5308, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 312, "domain_id": 5309, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 313, "domain_id": 5310, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 314, "domain_id": 5311, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 315, "domain_id": 5312, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 316, "domain_id": 5313, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 317, "domain_id": 5314, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 318, "domain_id": 5315, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 319, "domain_id": 5316, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 320, "domain_id": 5317, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 321, "domain_id": 5318, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 322, "domain_id": 5319, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 323, "domain_id": 5320, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 324, "domain_id": 5321, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 325, "domain_id": 5322, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 326, "domain_id": 5323, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 327, "domain_id": 5324, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 328, "domain_id": 5325, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 329, "domain_id": 5326, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 330, "domain_id": 5327, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 331, "domain_id": 5328, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 332, "domain_id": 5329, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 333, "domain_id": 5330, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 334, "domain_id": 5331, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 335, "domain_id": 5332, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 336, "domain_id": 5333, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 337, "domain_id": 5334, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 338, "domain_id": 5335, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 339, "domain_id": 5336, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 340, "domain_id": 5337, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 341, "domain_id": 5338, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 342, "domain_id": 5339, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 343, "domain_id": 5340, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 344, "domain_id": 5341, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 345, "domain_id": 5342, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 346, "domain_id": 5343, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 347, "domain_id": 5344, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 348, "domain_id": 5345, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 349, "domain_id": 5346, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 350, "domain_id": 5347, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 351, "domain_id": 5348, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 352, "domain_id": 5349, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 353, "domain_id": 5350, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 354, "domain_id": 5351, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 355, "domain_id": 5352, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 356, "domain_id": 5353, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 357, "domain_id": 5354, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 358, "domain_id": 5355, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 359, "domain_id": 5356, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 360, "domain_id": 5357, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 361, "domain_id": 5358, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 362, "domain_id": 5359, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 363, "domain_id": 5360, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 364, "domain_id": 5361, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 365, "domain_id": 5362, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 366, "domain_id": 5363, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 367, "domain_id": 5364, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 368, "domain_id": 5365, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 369, "domain_id": 5366, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 370, "domain_id": 5367, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 371, "domain_id": 5368, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 372, "domain_id": 5369, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 373, "domain_id": 5370, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 374, "domain_id": 5371, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 375, "domain_id": 5372, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 376, "domain_id": 5373, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 377, "domain_id": 5374, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 378, "domain_id": 5375, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 379, "domain_id": 5376, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 380, "domain_id": 5377, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 381, "domain_id": 5378, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 382, "domain_id": 5379, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 383, "domain_id": 5380, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 384, "domain_id": 5381, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 385, "domain_id": 5382, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 386, "domain_id": 5383, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 387, "domain_id": 5384, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 388, "domain_id": 5385, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 389, "domain_id": 5386, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 390, "domain_id": 5387, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 391, "domain_id": 5388, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 392, "domain_id": 5389, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 393, "domain_id": 5390, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 394, "domain_id": 5391, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 395, "domain_id": 5392, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 396, "domain_id": 5393, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 397, "domain_id": 5394, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 398, "domain_id": 5395, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 399, "domain_id": 5396, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 400, "domain_id": 5397, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 401, "domain_id": 5398, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 402, "domain_id": 5399, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 403, "domain_id": 5400, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 404, "domain_id": 5401, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 405, "domain_id": 5402, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 406, "domain_id": 5403, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 407, "domain_id": 5404, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 408, "domain_id": 5405, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 409, "domain_id": 5406, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 410, "domain_id": 5407, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 411, "domain_id": 5408, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 412, "domain_id": 5409, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 413, "domain_id": 5410, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 414, "domain_id": 5411, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 415, "domain_id": 5412, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 416, "domain_id": 5413, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 417, "domain_id": 5414, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 418, "domain_id": 5415, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 419, "domain_id": 5416, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 420, "domain_id": 5417, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 421, "domain_id": 5418, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 422, "domain_id": 5419, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 423, "domain_id": 5420, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 424, "domain_id": 5421, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 425, "domain_id": 5422, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 426, "domain_id": 5423, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 427, "domain_id": 5424, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 428, "domain_id": 5425, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 429, "domain_id": 5426, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 430, "domain_id": 5427, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 431, "domain_id": 5428, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 432, "domain_id": 5429, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 433, "domain_id": 5430, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 434, "domain_id": 5431, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 435, "domain_id": 5432, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 436, "domain_id": 5433, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 437, "domain_id": 5434, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 438, "domain_id": 5435, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 439, "domain_id": 5436, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 440, "domain_id": 5437, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 441, "domain_id": 5438, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 442, "domain_id": 5439, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 443, "domain_id": 5440, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 444, "domain_id": 5441, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 445, "domain_id": 5442, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 446, "domain_id": 5443, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 447, "domain_id": 5444, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 448, "domain_id": 5445, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 449, "domain_id": 5446, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 450, "domain_id": 5447, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 451, "domain_id": 5448, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 452, "domain_id": 5449, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 453, "domain_id": 5450, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 454, "domain_id": 5451, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 455, "domain_id": 5452, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 456, "domain_id": 5453, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 457, "domain_id": 5454, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 458, "domain_id": 5455, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 459, "domain_id": 5456, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 460, "domain_id": 5457, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 461, "domain_id": 5458, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 462, "domain_id": 5460, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 463, "domain_id": 5461, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 464, "domain_id": 5462, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 465, "domain_id": 5463, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 466, "domain_id": 5464, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 467, "domain_id": 5465, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 468, "domain_id": 5466, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 469, "domain_id": 5467, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 470, "domain_id": 5468, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 471, "domain_id": 5469, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 472, "domain_id": 5470, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 473, "domain_id": 5471, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 474, "domain_id": 5472, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 475, "domain_id": 5473, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 476, "domain_id": 5474, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 477, "domain_id": 5475, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 478, "domain_id": 5476, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 479, "domain_id": 5477, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 480, "domain_id": 5478, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 481, "domain_id": 5479, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 482, "domain_id": 5480, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 483, "domain_id": 5481, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 484, "domain_id": 5482, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 485, "domain_id": 5483, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 486, "domain_id": 5484, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 487, "domain_id": 5485, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 488, "domain_id": 5486, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 489, "domain_id": 5487, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 490, "domain_id": 5488, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 491, "domain_id": 5489, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 492, "domain_id": 5490, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 493, "domain_id": 5491, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 494, "domain_id": 5492, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 495, "domain_id": 5493, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 496, "domain_id": 5494, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 497, "domain_id": 5495, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 498, "domain_id": 5496, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 499, "domain_id": 5497, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 500, "domain_id": 5498, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 501, "domain_id": 5499, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 502, "domain_id": 5500, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 503, "domain_id": 5501, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 504, "domain_id": 5502, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 505, "domain_id": 5503, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 506, "domain_id": 5504, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 507, "domain_id": 5505, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 508, "domain_id": 5506, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 509, "domain_id": 5507, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 510, "domain_id": 5508, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 511, "domain_id": 5509, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 512, "domain_id": 5510, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 513, "domain_id": 5511, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 514, "domain_id": 5512, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 515, "domain_id": 5513, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 516, "domain_id": 5514, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 517, "domain_id": 5515, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 518, "domain_id": 5516, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 519, "domain_id": 5517, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 520, "domain_id": 5518, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 521, "domain_id": 5519, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 522, "domain_id": 5520, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 523, "domain_id": 5521, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 524, "domain_id": 5522, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 525, "domain_id": 5523, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 526, "domain_id": 5524, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 527, "domain_id": 5525, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 528, "domain_id": 5526, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 529, "domain_id": 5527, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 530, "domain_id": 5528, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 531, "domain_id": 5529, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 532, "domain_id": 5530, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 533, "domain_id": 5531, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 534, "domain_id": 5532, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 535, "domain_id": 5533, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 536, "domain_id": 5534, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 537, "domain_id": 5535, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 538, "domain_id": 5536, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 539, "domain_id": 5537, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 540, "domain_id": 5538, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 541, "domain_id": 5539, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 542, "domain_id": 5540, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 543, "domain_id": 5541, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 544, "domain_id": 5542, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 545, "domain_id": 5543, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 546, "domain_id": 5544, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 547, "domain_id": 5545, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 548, "domain_id": 5546, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 549, "domain_id": 5547, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 550, "domain_id": 5548, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 551, "domain_id": 5549, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 552, "domain_id": 5550, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 553, "domain_id": 5551, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 554, "domain_id": 5552, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 555, "domain_id": 5553, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 556, "domain_id": 5554, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 557, "domain_id": 5555, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 558, "domain_id": 5556, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 559, "domain_id": 5557, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 560, "domain_id": 5558, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 561, "domain_id": 5559, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 562, "domain_id": 5560, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 563, "domain_id": 5561, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 564, "domain_id": 5562, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 565, "domain_id": 5563, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 566, "domain_id": 5564, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 567, "domain_id": 5565, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 568, "domain_id": 5566, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 569, "domain_id": 5567, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 570, "domain_id": 5568, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 571, "domain_id": 5569, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 572, "domain_id": 5570, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 573, "domain_id": 5571, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 574, "domain_id": 5572, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 575, "domain_id": 5573, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 576, "domain_id": 5574, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 577, "domain_id": 5575, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 578, "domain_id": 5576, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 579, "domain_id": 5577, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 580, "domain_id": 5578, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 581, "domain_id": 5579, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 582, "domain_id": 5580, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 583, "domain_id": 5581, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 584, "domain_id": 5582, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 585, "domain_id": 5583, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 586, "domain_id": 5584, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 587, "domain_id": 5585, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 588, "domain_id": 5586, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 589, "domain_id": 5587, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 590, "domain_id": 5588, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 591, "domain_id": 5589, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 592, "domain_id": 5590, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 593, "domain_id": 5591, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 594, "domain_id": 5592, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 595, "domain_id": 5593, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 596, "domain_id": 5594, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 597, "domain_id": 5595, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 598, "domain_id": 5596, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 599, "domain_id": 5597, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 600, "domain_id": 5598, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 601, "domain_id": 5599, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 602, "domain_id": 5600, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 603, "domain_id": 5601, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 604, "domain_id": 5602, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 605, "domain_id": 5603, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 606, "domain_id": 5604, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 607, "domain_id": 5605, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 608, "domain_id": 5606, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 609, "domain_id": 5607, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 610, "domain_id": 5608, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 611, "domain_id": 5609, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 612, "domain_id": 5610, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 613, "domain_id": 5611, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 614, "domain_id": 5612, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 615, "domain_id": 5613, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 616, "domain_id": 5614, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 617, "domain_id": 5615, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 618, "domain_id": 5616, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 619, "domain_id": 5617, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 620, "domain_id": 5618, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 621, "domain_id": 5619, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 622, "domain_id": 5620, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 623, "domain_id": 5621, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 624, "domain_id": 5622, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 625, "domain_id": 5623, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 626, "domain_id": 5624, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 627, "domain_id": 5625, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 628, "domain_id": 5626, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 629, "domain_id": 5627, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 630, "domain_id": 5628, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 631, "domain_id": 5629, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 632, "domain_id": 5630, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 633, "domain_id": 5631, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 634, "domain_id": 5632, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 635, "domain_id": 5633, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 636, "domain_id": 5634, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 637, "domain_id": 5635, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 638, "domain_id": 5636, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 639, "domain_id": 5637, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 640, "domain_id": 5638, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 641, "domain_id": 5639, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 642, "domain_id": 5640, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 643, "domain_id": 5641, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 644, "domain_id": 5642, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 645, "domain_id": 5643, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 646, "domain_id": 5644, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 647, "domain_id": 5645, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 648, "domain_id": 5646, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 649, "domain_id": 5647, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 650, "domain_id": 5648, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 651, "domain_id": 5649, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 652, "domain_id": 5650, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 653, "domain_id": 5651, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 654, "domain_id": 5652, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 655, "domain_id": 5653, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 656, "domain_id": 5654, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 657, "domain_id": 5655, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 658, "domain_id": 5656, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 659, "domain_id": 5657, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 660, "domain_id": 5658, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 661, "domain_id": 5659, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 662, "domain_id": 5660, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 663, "domain_id": 5661, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 664, "domain_id": 5662, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 665, "domain_id": 5663, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 666, "domain_id": 5664, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 667, "domain_id": 5665, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 668, "domain_id": 5666, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 669, "domain_id": 5667, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 670, "domain_id": 5668, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 671, "domain_id": 5669, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 672, "domain_id": 5670, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 673, "domain_id": 5671, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 674, "domain_id": 5672, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 675, "domain_id": 5673, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 676, "domain_id": 5674, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 677, "domain_id": 5675, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 678, "domain_id": 5676, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 679, "domain_id": 5677, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 680, "domain_id": 5678, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 681, "domain_id": 5679, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 682, "domain_id": 5680, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 683, "domain_id": 5681, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 684, "domain_id": 5682, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 685, "domain_id": 5683, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 686, "domain_id": 5684, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 687, "domain_id": 5685, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 688, "domain_id": 5686, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 689, "domain_id": 5687, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 690, "domain_id": 5688, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 691, "domain_id": 5689, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 692, "domain_id": 5690, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 693, "domain_id": 5691, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 694, "domain_id": 5692, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 695, "domain_id": 5693, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 696, "domain_id": 5694, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 697, "domain_id": 5695, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 698, "domain_id": 5696, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 699, "domain_id": 5697, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 700, "domain_id": 5698, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 701, "domain_id": 5699, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 702, "domain_id": 5700, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 703, "domain_id": 5701, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 704, "domain_id": 5702, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 705, "domain_id": 5703, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 706, "domain_id": 5704, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 707, "domain_id": 5705, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 708, "domain_id": 5706, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 709, "domain_id": 5707, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 710, "domain_id": 5708, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 711, "domain_id": 5709, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 712, "domain_id": 5710, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 713, "domain_id": 5711, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 714, "domain_id": 5712, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 715, "domain_id": 5713, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 716, "domain_id": 5714, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 717, "domain_id": 5715, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 718, "domain_id": 5716, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 719, "domain_id": 5717, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 720, "domain_id": 5718, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 721, "domain_id": 5719, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 722, "domain_id": 5720, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 723, "domain_id": 5721, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 724, "domain_id": 5722, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 725, "domain_id": 5723, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 726, "domain_id": 5724, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 727, "domain_id": 5725, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 728, "domain_id": 5726, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 729, "domain_id": 5727, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 730, "domain_id": 5728, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 731, "domain_id": 5729, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 732, "domain_id": 5730, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 733, "domain_id": 5731, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 734, "domain_id": 5732, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 735, "domain_id": 5733, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 736, "domain_id": 5734, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 737, "domain_id": 5735, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 738, "domain_id": 5736, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 739, "domain_id": 5737, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 740, "domain_id": 5738, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 741, "domain_id": 5739, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 742, "domain_id": 5740, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 743, "domain_id": 5741, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 744, "domain_id": 5742, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 745, "domain_id": 5743, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 746, "domain_id": 5744, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 747, "domain_id": 5745, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 748, "domain_id": 5746, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 749, "domain_id": 5747, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 750, "domain_id": 5748, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 751, "domain_id": 5749, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 752, "domain_id": 5750, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 753, "domain_id": 5751, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 754, "domain_id": 5752, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 755, "domain_id": 5753, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 756, "domain_id": 5754, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 757, "domain_id": 5755, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 758, "domain_id": 5756, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 759, "domain_id": 5757, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 760, "domain_id": 5758, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 761, "domain_id": 5759, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 762, "domain_id": 5760, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 763, "domain_id": 5761, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 764, "domain_id": 5762, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 765, "domain_id": 5763, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 766, "domain_id": 5764, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 767, "domain_id": 5765, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 768, "domain_id": 5766, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 769, "domain_id": 5767, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 770, "domain_id": 5768, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 771, "domain_id": 5769, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 772, "domain_id": 5770, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 773, "domain_id": 5771, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 774, "domain_id": 5850, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 775, "domain_id": 5772, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 776, "domain_id": 5773, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 777, "domain_id": 5774, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 778, "domain_id": 5775, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 779, "domain_id": 5776, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 780, "domain_id": 5777, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 781, "domain_id": 5778, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 782, "domain_id": 5779, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 783, "domain_id": 5780, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 784, "domain_id": 5781, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 785, "domain_id": 5782, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 786, "domain_id": 5783, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 787, "domain_id": 5784, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 788, "domain_id": 5785, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 789, "domain_id": 5786, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 790, "domain_id": 5787, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 791, "domain_id": 5788, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 792, "domain_id": 5789, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 793, "domain_id": 5790, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 794, "domain_id": 5791, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 795, "domain_id": 5792, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 796, "domain_id": 5793, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 797, "domain_id": 5794, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 798, "domain_id": 5795, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 799, "domain_id": 5796, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 800, "domain_id": 5797, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 801, "domain_id": 5798, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 802, "domain_id": 5799, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 803, "domain_id": 5800, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 804, "domain_id": 5801, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 805, "domain_id": 5802, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 806, "domain_id": 5803, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 807, "domain_id": 5804, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 808, "domain_id": 5805, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 809, "domain_id": 5806, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 810, "domain_id": 5807, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 811, "domain_id": 5808, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 812, "domain_id": 5809, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 813, "domain_id": 5810, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 814, "domain_id": 5811, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 815, "domain_id": 5812, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 816, "domain_id": 5813, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 817, "domain_id": 5814, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 818, "domain_id": 5815, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 819, "domain_id": 5816, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 820, "domain_id": 5817, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 821, "domain_id": 5818, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 822, "domain_id": 5819, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 823, "domain_id": 5820, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 824, "domain_id": 5821, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 825, "domain_id": 5822, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 826, "domain_id": 5823, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 827, "domain_id": 5824, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 828, "domain_id": 5825, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 829, "domain_id": 5826, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 830, "domain_id": 5827, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 831, "domain_id": 5828, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 832, "domain_id": 5829, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 833, "domain_id": 5830, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 834, "domain_id": 5831, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 835, "domain_id": 5832, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 836, "domain_id": 5833, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 837, "domain_id": 5834, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 838, "domain_id": 5835, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 839, "domain_id": 5836, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 840, "domain_id": 5837, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 841, "domain_id": 5838, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 842, "domain_id": 5839, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 843, "domain_id": 5840, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 844, "domain_id": 5841, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 845, "domain_id": 5842, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 846, "domain_id": 5843, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 847, "domain_id": 5844, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 848, "domain_id": 5845, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 849, "domain_id": 5846, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 850, "domain_id": 5847, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 851, "domain_id": 5848, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 852, "domain_id": 5849, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 853, "domain_id": 5851, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 854, "domain_id": 5852, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 855, "domain_id": 5853, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 856, "domain_id": 5854, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 857, "domain_id": 5855, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 858, "domain_id": 5856, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 859, "domain_id": 5857, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 860, "domain_id": 5858, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 861, "domain_id": 5859, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 862, "domain_id": 5860, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 863, "domain_id": 5861, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 864, "domain_id": 5862, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 865, "domain_id": 5863, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 866, "domain_id": 5864, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 867, "domain_id": 5865, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 868, "domain_id": 5866, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 869, "domain_id": 5867, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 870, "domain_id": 5868, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 871, "domain_id": 5869, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 872, "domain_id": 5870, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 873, "domain_id": 5871, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 874, "domain_id": 5872, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 875, "domain_id": 5873, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 876, "domain_id": 5874, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 877, "domain_id": 5875, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 878, "domain_id": 5876, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 879, "domain_id": 5877, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 880, "domain_id": 5878, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 881, "domain_id": 5879, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 882, "domain_id": 5880, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 883, "domain_id": 5881, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 884, "domain_id": 5882, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 885, "domain_id": 5883, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 886, "domain_id": 5884, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 887, "domain_id": 5885, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 888, "domain_id": 5886, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 889, "domain_id": 5887, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 890, "domain_id": 5888, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 891, "domain_id": 5889, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 892, "domain_id": 5890, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 893, "domain_id": 5891, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 894, "domain_id": 5892, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 895, "domain_id": 5893, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 896, "domain_id": 5894, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 897, "domain_id": 5895, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 898, "domain_id": 5896, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 899, "domain_id": 5897, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 900, "domain_id": 5898, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 901, "domain_id": 5899, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 902, "domain_id": 5900, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 903, "domain_id": 5901, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 904, "domain_id": 5902, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 905, "domain_id": 5903, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 906, "domain_id": 5904, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 907, "domain_id": 5905, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 908, "domain_id": 5906, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 909, "domain_id": 5907, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 910, "domain_id": 5908, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 911, "domain_id": 5909, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 912, "domain_id": 5910, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 913, "domain_id": 5911, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 914, "domain_id": 5912, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 915, "domain_id": 5913, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 916, "domain_id": 5914, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 917, "domain_id": 5915, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 918, "domain_id": 5916, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 919, "domain_id": 5917, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 920, "domain_id": 5918, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 921, "domain_id": 5919, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 922, "domain_id": 5920, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 923, "domain_id": 5921, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 924, "domain_id": 5922, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 925, "domain_id": 5923, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 926, "domain_id": 5924, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 927, "domain_id": 5925, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 928, "domain_id": 5926, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 929, "domain_id": 5927, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 930, "domain_id": 5928, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 931, "domain_id": 6007, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 932, "domain_id": 5929, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 933, "domain_id": 5930, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 934, "domain_id": 5931, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 935, "domain_id": 5932, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 936, "domain_id": 5933, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 937, "domain_id": 5934, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 938, "domain_id": 5935, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 939, "domain_id": 5936, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 940, "domain_id": 5937, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 941, "domain_id": 5938, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 942, "domain_id": 5939, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 943, "domain_id": 5940, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 944, "domain_id": 5941, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 945, "domain_id": 5942, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 946, "domain_id": 5943, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 947, "domain_id": 5944, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 948, "domain_id": 5945, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 949, "domain_id": 5946, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 950, "domain_id": 5947, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 951, "domain_id": 5948, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 952, "domain_id": 5949, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 953, "domain_id": 5950, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 954, "domain_id": 5951, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 955, "domain_id": 5952, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 956, "domain_id": 5953, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 957, "domain_id": 5954, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 958, "domain_id": 5955, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 959, "domain_id": 5956, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 960, "domain_id": 5957, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 961, "domain_id": 5958, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 962, "domain_id": 5959, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 963, "domain_id": 5960, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 964, "domain_id": 5961, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 965, "domain_id": 5962, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 966, "domain_id": 5963, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 967, "domain_id": 5964, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 968, "domain_id": 5965, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 969, "domain_id": 5966, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 970, "domain_id": 5967, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 971, "domain_id": 5968, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 972, "domain_id": 5969, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 973, "domain_id": 5970, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 974, "domain_id": 5971, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 975, "domain_id": 5972, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 976, "domain_id": 5973, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 977, "domain_id": 5974, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 978, "domain_id": 5975, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 979, "domain_id": 5976, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 980, "domain_id": 5977, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 981, "domain_id": 5978, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 982, "domain_id": 5979, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 983, "domain_id": 5980, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 984, "domain_id": 5981, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 985, "domain_id": 5982, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 986, "domain_id": 5983, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 987, "domain_id": 5984, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 988, "domain_id": 5985, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 989, "domain_id": 5986, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 990, "domain_id": 5987, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 991, "domain_id": 5988, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 992, "domain_id": 5989, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 993, "domain_id": 5990, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 994, "domain_id": 5991, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 995, "domain_id": 5992, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 996, "domain_id": 5993, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 997, "domain_id": 5994, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 998, "domain_id": 5995, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 999, "domain_id": 5996, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1000, "domain_id": 5997, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1001, "domain_id": 5998, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1002, "domain_id": 5999, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1003, "domain_id": 6000, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1004, "domain_id": 6001, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1005, "domain_id": 6002, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1006, "domain_id": 6003, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1007, "domain_id": 6004, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1008, "domain_id": 6005, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1009, "domain_id": 6006, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1010, "domain_id": 6008, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1011, "domain_id": 6009, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1012, "domain_id": 6010, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1013, "domain_id": 6011, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1014, "domain_id": 6012, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1015, "domain_id": 6013, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1016, "domain_id": 6014, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1017, "domain_id": 6015, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1018, "domain_id": 6016, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1019, "domain_id": 6017, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1020, "domain_id": 6018, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1021, "domain_id": 6019, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1022, "domain_id": 6020, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1023, "domain_id": 6021, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1024, "domain_id": 6022, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1025, "domain_id": 6023, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1026, "domain_id": 6024, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1027, "domain_id": 6025, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1028, "domain_id": 6026, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1029, "domain_id": 6027, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1030, "domain_id": 6028, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1031, "domain_id": 6029, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1032, "domain_id": 6030, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1033, "domain_id": 6031, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1034, "domain_id": 6032, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1035, "domain_id": 6033, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1036, "domain_id": 6034, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1037, "domain_id": 6035, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1038, "domain_id": 6036, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1039, "domain_id": 6037, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1040, "domain_id": 6038, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1041, "domain_id": 6039, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1042, "domain_id": 6040, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1043, "domain_id": 6041, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1044, "domain_id": 6042, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1045, "domain_id": 6043, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1046, "domain_id": 6044, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1047, "domain_id": 6045, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1048, "domain_id": 6046, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1049, "domain_id": 6047, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1050, "domain_id": 6048, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1051, "domain_id": 6049, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1052, "domain_id": 6050, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1053, "domain_id": 6051, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1054, "domain_id": 6052, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1055, "domain_id": 6053, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1056, "domain_id": 6054, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1057, "domain_id": 6055, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1058, "domain_id": 6056, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}
+{"annotation_id": 1059, "domain_id": 6057, "annotation": "#Apple Devices", "annotation_type": "source", "created_at": "2025-12-03T22:52:06.607855"}

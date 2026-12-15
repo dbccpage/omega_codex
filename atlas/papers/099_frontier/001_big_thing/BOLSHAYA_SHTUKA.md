@@ -148,10 +148,10 @@ already owned and is **not re-founded here**:
 | Concept | Canonical owner | What it already settles |
 |---|---|---|
 | Mark → Relation → Reports → Obstruction → Refinement → AuthIncompleteness → Teaching | `fm/lean/Aleph/0.0.0.0.0–0.0.0.0.6.*.lean` | Comparison/sameness/`Witnessed`; `Admission X R := X → R` (admission = report, same role); `O pi need a b := pi a = pi b ∧ need a ≠ need b`, `Factors`, `RelWitness`; `Joint` refinement leastness; authorizer blocking |
-| Observational adequacy | `fm/lean/Aleph/Discovery/ObservationalAdequacy.lean` | `piN` depth reports, coarsest adequate refinement, stabilization bound `k ≤ m − classCount`, sharpness |
-| Transformation descent | `fm/lean/Aleph/Discovery/TransformationDescent.lean` | `Descends`/`Adequate`, behavioral equivalence coarsest, quotient-step uniqueness, boundary counterexamples |
-| Fiber descent/width (PR #1274, merged) | `fm/lean/Aleph/Discovery/FiberDescent.lean`, `FiberWidth.lean` | Refinement order, checker sound+complete, stop-bit, exact side-record width, decoder boundary |
-| Partition append obstruction | `fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean` (ns `Aleph.FiniteReport.IR`) | Literal retention under append contexts |
+| Observational adequacy | `fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean` | `piN` depth reports, coarsest adequate refinement, stabilization bound `k ≤ m − classCount`, sharpness |
+| Transformation descent | `fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean` | `Descends`/`Adequate`, behavioral equivalence coarsest, quotient-step uniqueness, boundary counterexamples |
+| Fiber descent/width (PR #1274, merged) | `fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`, `0.2.1.3.1.FiberWidth.lean` | Refinement order, checker sound+complete, stop-bit, exact side-record width, decoder boundary |
+| Partition append obstruction | `fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean` (ns `Aleph.FiniteReport.IR`) | Literal retention under append contexts |
 | Two reports, one demand | `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/248_two_reports_one_demand/` | Prose owner of refine-or-create; "exactly two moves" asserted, not proved there |
 | Projection Obstruction manuscript | `atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md` (v6.9.26, per its README) | Canonical manuscript; **body (285 KB) not fetched** — cited as supplied/manuscript, interior not claimed |
 | Collision / removal needs structure | `fm/lean/Aleph/0.2.1.0.0.Collision.lean` | `removal_needs_structure`: postprocessing never removes a collision |
@@ -397,8 +397,9 @@ Terms. An upward **lift** `U : P → P'` (L in earlier receipts) adjoins structu
 **forget** `F : P' → P` discards structure (removal, §4). Both are
 relative to stated categories/packages; without them `L`, `F` are
 slogans. Owner citations: §2.1 (Obstruction core
-`0.0.0.0.3.Obstruction.lean`; ObservationalAdequacy and
-TransformationDescent in `fm/lean/Aleph/Discovery/`; PO manuscript
+`0.0.0.0.3.Obstruction.lean`; ObservationalAdequacy in
+`fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`; TransformationDescent in
+`fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean`; PO manuscript
 010, body unfetched). `KERNEL` formalisation of the section/retraction
 core: `LiftForget.IsSection`, `injective_of_section`,
 `surjective_of_retraction`, `bijective_of_mutual_inverse`.

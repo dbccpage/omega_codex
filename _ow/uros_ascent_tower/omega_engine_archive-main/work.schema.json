@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/work.schema.json",
+  "title": "Work",
+  "description": "Work output metrics for coding tasks",
+  "type": "object",
+  "properties": {
+    "files_modified": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "files_created": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "files_deleted": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "lines_added": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "lines_removed": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "functions_added": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "functions_modified": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "test_coverage_delta": {
+      "type": ["number", "null"],
+      "description": "Change in test coverage percentage"
+    }
+  },
+  "additionalProperties": false
+}

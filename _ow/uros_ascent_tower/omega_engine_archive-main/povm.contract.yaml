@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:povm:v0.1.0
+title: POVM Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: quantum_measurement_structure
+  symbol: '{E_i : i ∈ Outcomes} where E_i ≥ 0, ∑_i E_i = I'
+  ascii_symbol: povm
+  notation: '{E_i : i ∈ Outcomes} where E_i ≥ 0, ∑_i E_i = I'
+  domain:
+  - 'outcome_set: finite index set'
+  - 'effects: outcome-indexed positive operator family'
+  - 'hilbert_space: finite-dimensional complex Hilbert space'
+  codomain:
+    description: 'A finite indexed family {E_i} of positive semidefinite operators on a Hilbert space, indexed by measurement outcomes.
+
+      '
+requirements:
+  required_structures:
+  - All effects must be positive semidefinite
+  - All effects must be Hermitian
+  - Sum of all effects equals identity operator
+  - All effects must have same shape matching Hilbert space dimension
+  - Number of outcomes must match number of effects
+laws:
+- 'Each effect E_i must be positive semidefinite: E_i ≥ 0'
+- 'Each effect E_i must be Hermitian: E_i = E_i†'
+- 'Effects sum to identity: ∑_i E_i = I'
+- Outcome set must be finite
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Canonical effect matrix representation required
+  - Deterministic sum and eigenvalue computation
+relationships:
+- urn:math:contract:HilbertSpace:v1.0.0 serves as Provides underlying Hilbert space structure
+- urn:math:contract:Operator:v1.0.0 serves as Effects are operators on Hilbert space
+- urn:math:contract:Field:v1.0.0 serves as Complex field for operator entries
+negative_tests:
+- Must reject POVM with non-positive semidefinite effect
+- Must reject POVM with non-Hermitian effect
+- Must reject POVM where effects do not sum to identity
+- Must reject when outcome count does not match effect count
+- Must reject artifact attempting to claim authority or admissibility
+doctrine:
+  summary: 'Finite positive operator-valued measure: effects E_i >= 0 summing to identity. POVMs model generalized finite quantum measurements and support probability extraction from density matrices.'
+  non_role:
+  - Continuous or infinite outcome POVMs
+  - Non-finite-dimensional Hilbert spaces
+  - Measurement implementation or physical realization
+  - Dynamic measurement processes
+wip:
+- Decide exact PSD witness strategy for rational complex matrices
+- Determine optimal representation for effect families (dense vs sparse)
+- Define tolerance parameters for floating-point completeness checks
+- Initial migration from Markdown to YAML format
+- Positivity witnesses may require different strategies for rational vs floating-point matrices
+- Completeness check may need epsilon tolerance for numerical stability

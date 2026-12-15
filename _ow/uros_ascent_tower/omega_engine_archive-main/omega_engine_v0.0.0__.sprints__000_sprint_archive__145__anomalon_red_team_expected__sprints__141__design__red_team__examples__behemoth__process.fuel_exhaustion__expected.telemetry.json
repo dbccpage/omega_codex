@@ -1,0 +1,5 @@
+{
+  "expect_telemetry_contains": [
+    {"kind": "RouteStart", "data.task": "MONKEY"}
+  ]
+}

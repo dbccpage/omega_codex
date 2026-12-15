@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:group_action:v0.1.0
+title: Group Action Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: group_action
+  symbol: 'alpha : G x X -> X, or g . x'
+  ascii_symbol: group_action
+  notation: 'alpha : G x X -> X, or g . x'
+  domain:
+  - 'group_hash: group_artifact_hash'
+  - 'acted_set_hash: set_artifact_hash'
+  - 'action_map_hash: function_G_times_X_to_X'
+  - 'action_type: enum (left | right)'
+  - 'orbit_table_hash: optional_precomputed_orbit_decomposition'
+  - 'stabilizer_table_hash: optional_precomputed_stabilizer_table'
+  - 'is_faithful: optional_boolean'
+  - 'is_transitive: optional_boolean'
+  - 'is_free: optional_boolean'
+  codomain:
+    description: Group acting on a set via a compatible action map
+requirements:
+  required_structures:
+  - Group hash references a valid group artifact
+  - Acted set hash references a valid set artifact
+  - The identity element acts trivially on all elements of X
+  - The action is compatible with the group operation
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- alpha(e, x) = x for all x in X
+- alpha(g, alpha(h, x)) = alpha(g * h, x) for all g, h in G, x in X
+- alpha(g, x) is in X for all g in G, x in X
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All element and action data are fixed byte arrays
+  - Orbit and stabilizer computations are deterministic
+relationships:
+- urn:math:contract:Group:v0.1.0 serves as acting_group
+- urn:math:contract:EquivalenceRelation:v0.1.0 serves as orbit_equivalence_relation
+negative_tests:
+- Identity element not acting trivially must be rejected
+- Action incompatible with group operation must be rejected
+- Action producing element outside the set must be rejected
+- Invalid group hash must be rejected
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: 'A group action of a group (G, *, e) on a set X is a function alpha : G x X -> X satisfying: (1) alpha(e, x) = x for all x in X (identity acts trivially), and (2) alpha(g, alpha(h, x)) = alpha(g*h, x) for all g, h in G and x in X (compatibility with group operation). Equivalently, a group action is a group homomorphism G -> Aut(X). Group actions encode symmetry, give rise to orbits, stabilizers, and quotient spaces, and are fundamental in algebra, topology, and geometry. This contract defines the structure, validation, and witness requirements for group actions. The contract is purely structural and does not confer authority.'
+  non_role:
+  - Linear representations (separate contract)
+  - Continuous actions on topological spaces (separate contract)
+  - Groupoid actions (separate contract)
+  - Infinite orbit computations
+wip:
+- Support for right actions and bidirectional conversion
+- How to handle actions of infinite groups on infinite sets
+- Integration with equivariant maps and G-sets category
+- Currently targets left actions of finite groups on finite sets
+- Right actions supported structurally but less tested
+- Linear representations (actions on vector spaces) deferred to separate contract
+- Continuous group actions deferred to topological group action contract

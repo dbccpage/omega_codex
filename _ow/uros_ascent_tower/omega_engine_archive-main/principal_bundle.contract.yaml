@@ -1,0 +1,85 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:principal_bundle:v0.1.0
+title: Principal Bundle Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: principal_bundle
+  symbol: 'P = (π: E → B, G, {φ_b})'
+  ascii_symbol: principal_bundle
+  notation: 'P = (π: E → B, G, {φ_b})'
+  domain:
+  - 'total_space: finite_set E'
+  - 'base_space: finite_set B'
+  - 'projection: surjective_map π: E → B'
+  - 'structure_group: Group G'
+  - 'fiber_bijections: family {φ_b: G → π^{-1}(b)}_b∈B'
+  codomain:
+    description: 'Triple (π: E → B, G, {φ_b}) where E and B are finite sets, G is a group, and φ_b: G → π^{-1}(b) are bijections'
+requirements:
+  required_structures:
+  - bundle_id resolves to a valid Bundle artifact
+  - group_id resolves to a valid Group artifact
+  - For each base point b, |π^{-1}(b)| = |G|
+  - Each fiber_bijection list covers all group elements exactly once and all fiber points exactly once
+  - Group elements in each φ_b are listed in lexicographic order of their byte-string identifiers
+laws:
+- 'π: E → B is surjective'
+- 'Each φ_b: G → π^{-1}(b) is a bijection'
+- The right action e·g = φ_b(φ_b^{-1}(e) * g) is free and transitive on each fiber
+- π(e·g) = π(e) for all e ∈ E, g ∈ G
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - 'Canonical order of group elements: lexicographic byte-string order'
+  - 'Fixed serialization: fiber_bijections as sequence of (g_bytes, U+001F, e_bytes, U+001E) pairs'
+  - All validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Bundle:v0.1.0 serves as Provides the underlying set bundle (E, B, π)
+- urn:math:contract:Group:v0.1.0 serves as Provides the structure group G with multiplication and identity
+negative_tests:
+- bundle_id does not resolve to Bundle artifact
+- group_id does not resolve to Group artifact
+- Base point has fiber size 4, but |G| = 3
+- Fiber bijection list has 2 entries when |G| = 3
+- Bijection list omits a group element or uses same element twice
+- Pair maps group element to total point in different fiber
+- Bijection list does not cover all points in fiber
+- Group elements not in lexicographic order
+- Two implementations use different delimiters or ordering
+doctrine:
+  summary: 'A PrincipalBundle is a set-theoretic principal G-bundle: a surjective map π: E → B between finite sets (the total space and the base space), together with a right action of a group G on E that is fiber-preserving, free, and transitive on each fiber. The bundle is encoded by a Bundle artifact (providing E, B, π), a Group artifact G, and for each base point b a bijection φ_b: G → π^{-1}(b) that identifies the fiber with G. The right action is then defined by e·g = φ_b(φ_b^{-1}(e) * g), where * is the group operation. This representation automatically guarantees the principal bundle axioms.'
+  non_role:
+  - Smooth or topological principal bundles (requires separate contract)
+  - Non-trivial bundles in topological sense (all discrete bundles here are globally trivial)
+  - Continuous group actions or Lie group structures
+wip:
+- Group contract not yet fully defined; needs canonical ordering specification for elements
+- All discrete principal bundles are globally trivial (section exists via identity element); non-trivial topological bundles require separate contract
+- Associated vector bundle construction ComputationWitness specification pending
+- Transition function computation for local trivializations not yet specified
+- Future TopologicalPrincipalBundle contract for non-trivial bundles on manifolds
+- Right action derived from bijections; no separate action table stored for efficiency
+- Representation encodes global section via φ_b(identity), making all bundles trivial in discrete setting
+- Serialization uses U+001F and U+001E as delimiters for canonical hashing
+- Bijections must be provided in sorted base point order matching Bundle artifact
+- Group element order is lexicographic on byte-string identifiers from Group artifact

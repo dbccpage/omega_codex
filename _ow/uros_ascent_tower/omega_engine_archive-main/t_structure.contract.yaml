@@ -1,0 +1,71 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:t_structure:v0.1.0
+title: t-Structure Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: t-structure
+  symbol: (D^≤0, D^≥0)
+  ascii_symbol: t_structure
+  notation: (D^≤0, D^≥0)
+  domain:
+  - 'aisle: D^≤0 - full subcategory closed under shift'
+  - 'coaisle: D^≥0 - full subcategory'
+  - 'heart: D^♡ = D^≤0 ∩ D^≥0 - abelian category'
+  codomain:
+    description: Pair of full subcategories (D^≤0, D^≥0) of a triangulated category D
+requirements:
+  required_structures:
+  - Ambient category D must be triangulated or stable
+  - Aisle D^≤0 must be closed under positive shift
+  - Hom(X, Y) = 0 for X ∈ D^≤0, Y ∈ D^≥1
+  - Truncation triangles exist for all objects
+laws:
+- D^≤0[1] ⊆ D^≤0
+- Hom(X, Y) = 0 for X ∈ D^≤0, Y ∈ D^≥1
+- 'Every object X fits in a triangle: τ^≤0 X → X → τ^≥1 X'
+- D^♡ = D^≤0 ∩ D^≥0 is an abelian category
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+relationships:
+- urn:math:contract:TriangulatedCategory:v1.0.0 serves as Ambient category D must be triangulated or stable ∞-category
+- urn:math:contract:AbelianCategory:v1.0.0 serves as Heart D^♡ must be abelian
+negative_tests:
+- Category D is not triangulated
+- Aisle D^≤0 not closed under shift
+- Hom vanishing condition violated
+- Truncation triangles do not exist
+doctrine:
+  summary: A t-structure on a triangulated or stable ∞-category is a pair of full subcategories (D^≤0, D^≥0) satisfying axioms that generalize truncation. The heart is an abelian category.
+  non_role:
+  - Not concerned with derived equivalences
+  - Does not implement Bridgeland stability conditions
+  - Does not handle tilting theory
+wip:
+- t-structures on stable ∞-categories
+- Bridgeland stability conditions
+- Tilting and derived equivalences
+- Currently implements classical triangulated case
+- 'Future: extend to stable ∞-categories'
+- Need to define perverse sheaves t-structure explicitly

@@ -1,0 +1,32 @@
+// Fracture Test F4: Triple-Mode Simultaneous Fracture
+// All three fracture categories active at once:
+//   1. Dimensional stress: Dim(1) -> Dim(9)
+//   2. Unsealed pipe: adjunction with empty counit
+//   3. Concurrency collision: tensor duplicate execute
+//
+// The boundary checker must catch all three independently.
+// If any one is missed, the fracture sensor has failed.
+//
+// Expected: Coal (>= 3 obstructions across all modes)
+
+manifold Small : Dim(1) where
+  section s : Small
+  proof ps : ok
+
+manifold Large : Dim(9) where
+  section l : Large
+  proof pl : ok
+
+morphism warp : Small -> Large where
+  warp(s) = l
+  proof pw : ok
+
+adjunction BrokenIO where
+  left send : Small -> Large
+  right recv : Large -> Small
+  unit : forall x, recv(send(x)) = x
+  counit :
+
+tensor overlap(a, b) where
+  disjoint : a intersect b = empty
+  execute : a || a

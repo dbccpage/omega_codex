@@ -1,0 +1,80 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:projective_measurement:v0.1.0
+title: ProjectiveMeasurement
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: projective_measurement
+  symbol: M = {P_i}_{i ∈ Ω} on H
+  ascii_symbol: projective_measurement
+  notation: M = {P_i}_{i ∈ Ω} on H
+  domain:
+  - 'hilbert_space: finite-dimensional Hilbert space H'
+  - 'outcome_set: finite set Ω'
+  - 'projector_family: indexed family {P_i : i ∈ Ω} of projectors'
+  codomain:
+    description: 'Finite indexed family {P_i} of projection operators on a Hilbert space H, indexed by a finite outcome set Ω.
+
+      '
+requirements:
+  required_structures:
+  - Each P_i satisfies P_i² = P_i and P_i† = P_i
+  - P_i P_j = 0 for all i ≠ j
+  - Σ_i P_i = I
+  - '|{P_i}| = |Ω| (projector count equals outcome count)'
+  - All input hashes correctly reference dependent structures
+laws:
+- 'Each P_i is a projector: P_i² = P_i and P_i† = P_i'
+- P_i P_j = δ_ij P_i (mutually orthogonal)
+- Σ_i P_i = I (sum to identity)
+- One-to-one correspondence between projectors and outcomes
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Recomputing all pairwise products must reproduce witness hashes
+  - Recomputing projector sum must reproduce witness hashes
+relationships:
+- urn:math:contract:HilbertSpace:v1.0.0 serves as Underlying Hilbert space structure for projectors
+- urn:math:contract:Projector:v1.0.0 serves as Individual projection operators in the family
+- urn:math:contract:FiniteSet:v1.0.0 serves as Outcome set indexing the projector family
+- urn:math:contract:Field:v1.0.0 serves as Scalar field for Hilbert space
+negative_tests:
+- Reject operator with P² ≠ P or P† ≠ P
+- Reject P_i P_j ≠ 0 for i ≠ j
+- Reject Σ_i P_i ≠ I
+- Reject outcome/projector count mismatch
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: Finite family of mutually orthogonal projectors summing to identity on a Hilbert space. Projective measurements represent spectral/projector-valued measurement structure for finite quantum systems.
+  non_role:
+  - Continuous or infinite-dimensional spectral measures
+  - Positive operator-valued measures (POVMs)
+  - Generalized measurements beyond projection-valued
+  - Policy decisions or admissibility classification
+  - Authority or certification
+wip:
+- Define spectral measurement derivation from Observable separately
+- Specify relationship to POVM generalization
+- Clarify continuous-spectrum extension strategy
+- Currently focused on finite-dimensional projective case
+- Born probability computation assumed normalized states
+- Witness structure may need extension for unbounded operators

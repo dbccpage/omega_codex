@@ -6,7 +6,8 @@ Declarations keep their statements. Imports of retired modules name the current 
 -/
 
 namespace WitnessedDifference.LggrINgdExposure
-open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source LggrIDecomposition.Source LggrISignedBalance.Source PaperAE004
+open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source LggrIDecomposition.Source LggrISignedBalance.Source
+open PaperAE004 hiding EvalTriple isGlobalGreenTriple
 namespace Source
 def isLocalAndGlobalGreenTriple (t : EvalTriple) : Bool :=
   isLocalGreenTriple t && isGlobalGreenTriple t

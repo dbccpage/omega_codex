@@ -1,0 +1,9 @@
+  - tier: 11
+    range: "L336-L350"
+    engine: "The Atlas"
+    category: Engineering
+    subcategory: "Map-of-Maps Intelligence / Topological Search"
+    morphism_type: SEARCH
+    note: "FUTURE_ASI"
+    lambdas_implemented: [336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350]
+

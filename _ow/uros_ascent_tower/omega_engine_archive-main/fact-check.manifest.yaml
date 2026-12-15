@@ -1,0 +1,22 @@
+# --- yaml
+# title: fact_check.manifest
+# file_name: fact-check.manifest.yaml
+# file_location: ~/anomalon/anomalon_kernel/.skills/manifests/fact-check.manifest.yaml
+# status: Goo
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Omega)
+# substrate: YAML
+# ---
+
+name: fact-check
+version: 1.0.0
+description: Check claims
+council: LGS
+engine: news_engine
+inputs:
+  - name: text
+    type: string
+    description: Text to check
+    required: true
+outputs: []
+command: "python -m skills.fact_check"

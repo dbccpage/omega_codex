@@ -271,9 +271,9 @@ AuthorityEffect: None. [Moment parity][momentparity] · [Cycle partition][cyclep
 
 [obstructionroot]: ../../Aleph/0.0.0.0.3.Obstruction.lean
 [phaseblind]: ../../Aleph/1.1.0.0.161.ShadowPhaseBlindDescent.lean
-[transformationdescent]: ../../Aleph/Discovery/TransformationDescent.lean
-[observationaladequacy]: ../../Aleph/Discovery/ObservationalAdequacy.lean
-[partitionappend]: ../../Aleph/Discovery/PartitionAppendObstruction.lean
+[transformationdescent]: ../../Aleph/0.2.3.1.1.TransformationDescent.lean
+[observationaladequacy]: ../../Aleph/0.2.3.1.2.ObservationalAdequacy.lean
+[partitionappend]: ../../Aleph/0.8.1.0.8.PartitionAppendObstruction.lean
 [typedselection]: ../../Aleph/0.8.1.0.6.OccurrenceSelection.lean
 [cyclepartition]: ../../Aleph/0.4.2.3.2.SignedCutCyclePartition.lean
 [squarephase]: ../../Aleph/0.4.2.3.3.SignedCutSquarePhase.lean

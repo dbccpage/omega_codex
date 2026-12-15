@@ -14,7 +14,7 @@ open LggrIMetricDefinitions
 open LggrIMetricDefinitions.Source
 
 namespace Source
-open PaperAE004
+open PaperAE004 hiding EvalTriple isGlobalGreenTriple
 def isLocalGreenTriple (t : EvalTriple) : Bool :=
   localProduct t.e1 t.e2 == 1
 

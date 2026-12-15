@@ -1,0 +1,76 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:groupoid:v0.1.0
+title: Groupoid Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: category
+  symbol: 'G: Groupoid with Ob(G), Mor(G), ∘, id, (-)⁻¹'
+  ascii_symbol: groupoid
+  notation: 'G: Groupoid with Ob(G), Mor(G), ∘, id, (-)⁻¹'
+  domain:
+  - 'objects: Set of object identifiers'
+  - 'morphisms: Set of morphism identifiers with source and target'
+  - 'composition: Partial composition operation'
+  - 'identities: Identity morphism for each object'
+  - 'inverses: Inverse morphism for each morphism'
+  codomain:
+    description: Objects and morphisms with source/target structure
+requirements:
+  required_structures:
+  - Every morphism in Mor(G) has a two-sided inverse
+  - Associativity and identity laws hold for composition
+  - Left and right inverse laws hold for all morphisms
+laws:
+- Objects, morphisms, composition, and identities form a category
+- (h ∘ g) ∘ f = h ∘ (g ∘ f) when composable
+- 'id_B ∘ f = f for f: A → B'
+- 'f ∘ id_A = f for f: A → B'
+- Every morphism f has an inverse f⁻¹
+- 'f⁻¹ ∘ f = id_A for f: A → B'
+- 'f ∘ f⁻¹ = id_B for f: A → B'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Objects and morphisms serialized in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Provides category structure axioms and composition laws
+negative_tests:
+- Some morphism has no inverse
+- f⁻¹ ∘ f ≠ id_A
+- f ∘ f⁻¹ ≠ id_B
+- 'Category axiom failure: associativity fails'
+- 'Category axiom failure: unit law fails'
+doctrine:
+  summary: A Groupoid is a category in which every morphism is an isomorphism. It generalizes both groups (one object) and equivalence relations (at most one morphism between objects). The contract validates the category structure and invertibility of all morphisms.
+  non_role:
+  - Does not provide higher groupoid structures
+  - Does not handle infinity-groupoids or homotopy types beyond 1-type
+  - Does not optimize for large-scale graph computations
+wip:
+- Every groupoid is equivalent to a disjoint union of groups
+- Groupoid cardinality |G| = Σ_{[x]} 1/|Aut(x)| computation
+- Fundamental groupoid π₁(X) captures all homotopy 1-type information
+- Need to implement groupoid cardinality computation
+- Consider adding connected components analysis
+- Explore nerve construction for groupoid → simplicial set

@@ -1,0 +1,40 @@
+{
+  "run_id": "cfe5ad8b-fb2a-4790-9f14-70e72a3d5ed3",
+  "timestamp": "2026-03-08T21:53:11.352917+00:00",
+  "fingerprint": "18da70d4bf13c924",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! l022: Formal object definition for Smooth Manifolds.\n//!\n//! This module pro",
+      "failure_modes": [
+        "IncorrectField",
+        "NumericalApproximation",
+        "AxiomViolation",
+        "FormalismFailure"
+      ],
+      "begemot_origin": "//! l022"
+    },
+    "2": {
+      "label": "//! l022: Formal object definition for Smooth Manifolds in the UROS Ascent Tower",
+      "failure_modes": [
+        "IncorrectField",
+        "NumericalApproximation",
+        "AxiomViolation",
+        "FormalismFailure"
+      ],
+      "begemot_origin": "//! l022"
+    },
+    "3": {
+      "label": "//! l022: Formal object construction for Smooth Manifolds.\n//!\n//! This module p",
+      "failure_modes": [
+        "IncorrectField",
+        "NumericalApproximation",
+        "AxiomViolation",
+        "FormalismFailure"
+      ],
+      "begemot_origin": "//! l022"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 12
+}

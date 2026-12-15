@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/metrics_base.schema.json",
+  "title": "MetricsBase",
+  "description": "Base metrics schema composed from all base components. All role-specific schemas extend this.",
+  "type": "object",
+  "allOf": [
+    {"$ref": "agent_base.schema.json"}
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "5.0"
+    },
+    "evaluation_type": {
+      "type": "string",
+      "enum": ["self_evaluation", "peer_review", "automated", "human_review"],
+      "default": "self_evaluation"
+    },
+    "last_updated": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "envelope": {
+      "type": "object",
+      "description": "Trace and context metadata",
+      "properties": {
+        "trace_id": {"type": ["string", "null"], "format": "uuid"},
+        "parent_trace_id": {"type": ["string", "null"], "format": "uuid"},
+        "run_sequence": {"type": "integer", "minimum": 1, "default": 1},
+        "task_code": {"type": ["string", "null"]},
+        "sprint_code": {"type": ["string", "null"]},
+        "stage": {"type": ["string", "null"]},
+        "timestamp": {"type": ["string", "null"], "format": "date-time"},
+        "session_id": {"type": ["string", "null"], "format": "uuid"},
+        "user_id_hash": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "timing": {
+      "$ref": "timing.schema.json"
+    },
+    "outcome": {
+      "$ref": "outcome.schema.json"
+    },
+    "work": {
+      "$ref": "work.schema.json"
+    },
+    "epistemic": {
+      "$ref": "epistemic.schema.json"
+    },
+    "frankfurt": {
+      "$ref": "frankfurt.schema.json"
+    },
+    "skills_used": {
+      "type": "array",
+      "description": "Skills invoked during this task",
+      "items": {
+        "type": "object",
+        "properties": {
+          "skill_id": {"type": "string"},
+          "success": {"type": "boolean"}
+        },
+        "required": ["skill_id"]
+      }
+    },
+    "improvement_areas": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Self-identified areas for improvement"
+    },
+    "strengths": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Self-identified strengths demonstrated"
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Free-form notes about the evaluation"
+    }
+  },
+  "required": ["schema_version", "agent_code", "agent_type"]
+}

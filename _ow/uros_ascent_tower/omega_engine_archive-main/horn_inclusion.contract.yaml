@@ -1,0 +1,91 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:horn_inclusion:v0.1.0
+title: Horn Inclusion Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: horn_inclusion
+  symbol: Lambda^n_k -> Delta^n
+  ascii_symbol: horn_inclusion
+  notation: Lambda^n_k -> Delta^n
+  domain:
+  - 'dimension: Positive integer n >= 1'
+  - 'horn_index: Integer k with 0 <= k <= n'
+  - 'included_faces: Set {0, ..., n} \ {k} of face indices present in the horn'
+  - 'missing_face_index: The index k of the removed face'
+  - 'is_inner: Boolean: true iff 0 < k < n'
+  - 'simplex_count: Number of non-degenerate simplices in Lambda^n_k'
+  codomain:
+    description: 'A horn inclusion consists of: (1) the dimension n >= 1, (2) the horn index k with 0 <= k <= n, (3) the set of face indices {0, ..., n} \ {k} identifying the included faces, (4) the simplicial structure of Lambda^n_k (all non-degenerate simplices of Delta^n that do not require the k-th face), and (5) the inclusion map data.
+
+      '
+requirements:
+  required_structures:
+  - Dimension n must be >= 1
+  - Horn index k must be in [0, n]
+  - Included face set must be exactly {0,...,n} \ {k}
+  - Artifact hash must be correctly computed from (n, k)
+laws:
+- 'The dimension n must be at least 1 (a 0-horn is undefined since Delta^0 has no proper faces).
+
+  '
+- 'The horn index k must satisfy 0 <= k <= n.
+
+  '
+- 'The included face set must be exactly {0, ..., n} \ {k}, containing exactly n faces.
+
+  '
+- 'Lambda^n_k must be a simplicial subset of Delta^n: it is closed under face and degeneracy operations within its simplex set.
+
+  '
+- 'The horn inclusion iota: Lambda^n_k -> Delta^n is a simplicial monomorphism (injective on all simplex sets).
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Horn fully determined by (n, k)
+relationships:
+- urn:math:contract:SimplicialSet:v0.1.0 serves as Provides simplicial set framework for Delta^n and Lambda^n_k
+- urn:math:contract:Inclusion:v0.1.0 serves as Provides general inclusion map structure
+- urn:math:contract:SimplicialComplex:v0.1.0 serves as Provides face/degeneracy operations
+negative_tests:
+- Dimension n = 0 is invalid
+- Horn index k > n
+- Horn index is negative
+doctrine:
+  summary: 'A horn inclusion is the canonical simplicial map Lambda^n_k -> Delta^n embedding the k-th horn into the standard n-simplex.  The horn Lambda^n_k is obtained from the boundary partial Delta^n by removing the k-th face, leaving n out of (n+1) faces and all their sub-faces. Horn inclusions are the fundamental test maps in simplicial homotopy theory: a simplicial set X is a Kan complex iff every horn inclusion Lambda^n_k -> X extends to Delta^n -> X (for all n >= 1, 0 <= k <= n), and X is a quasi-category iff this holds for inner horns (0 < k < n). This contract manages the data of a horn inclusion: dimension, missing face index, the face set, and content-addressed identity.'
+  non_role:
+  - Horn fillers are handled by the HornFiller contract
+  - Full simplicial set structure is in the SimplicialSet contract
+  - Model category structure (cofibrations, fibrations) is separate
+  - Does not implement the generation of anodyne extensions
+  - Boundary inclusion (partial Delta^n -> Delta^n) is separate
+wip:
+- Should horn inclusions carry precomputed simplex enumeration data?
+- Relationship between horn inclusions and spine inclusions needs documentation
+- Whether to support generalized horns (missing multiple faces) in a separate contract
+- Connection to anodyne extension generation should be formalized
+- Horn inclusions are fully determined by the pair (n, k)
+- The is_inner flag is critical for distinguishing Kan vs quasi-category conditions
+- This contract provides the domain data; HornFiller provides the extension
+- SimplicialSet contract may define Lambda^n_k as a derived construction

@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_1f57ccbe.prompt",
+  "composted_at": "2026-03-07T01:05:17.461954+00:00",
+  "run_id": "1f57ccbe-b932-4fe8-bee5-2c4a61416f84",
+  "fingerprint": "28ca1dbf79d59a46",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "**SYSTEM**\n**VERDICT**\n{\"verdict\": \"COMPOSTED\", \"epistemic_value\": 0.0, \"quality\": 0.0, \"reason\": \"The proof lacks mathematical rigor and contains logical gaps. The definitions of the sets and groups ",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Verify",
+    "entropy": 0.6868309904684493,
+    "coherence": 0.8487084870848709,
+    "decidability": 0.3131690095315507,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

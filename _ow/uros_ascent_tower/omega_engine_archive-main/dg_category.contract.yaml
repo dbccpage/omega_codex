@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:dg_category:v0.1.0
+title: DGCategory Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: dg_category
+  symbol: 'Hom_A(X, Y)^n with d: Hom^n → Hom^{n-1}'
+  ascii_symbol: dg_category
+  notation: 'Hom_A(X, Y)^n with d: Hom^n → Hom^{n-1}'
+  domain:
+  - 'objects: set_of_object_identifiers'
+  - 'morphism_complexes: chain_complex_valued_bifunctor'
+  - 'composition_maps: chain_map_valued_composition'
+  - 'identities: closed_identity_elements'
+  - 'differentials: degree_minus_one_maps'
+  codomain:
+    description: 'A category where morphism spaces are chain complexes and composition is a chain map
+
+      '
+requirements:
+  required_structures:
+  - d² = 0 for each morphism complex Hom(X, Y)
+  - Composition is compatible with differentials via Leibniz rule
+  - 'Identity elements are closed under differential: d(id_X) = 0'
+  - 'Composition is associative: (f ∘ g) ∘ h = f ∘ (g ∘ h)'
+  - 'Identity elements satisfy unit laws: id ∘ f = f = f ∘ id'
+laws:
+- d² = 0 for each Hom(X, Y)
+- d(f ∘ g) = d(f) ∘ g + (-1)^|f| f ∘ d(g)
+- d(id_X) = 0 for all X
+- (f ∘ g) ∘ h = f ∘ (g ∘ h)
+- id ∘ f = f = f ∘ id
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators and computation functions are content-addressed
+  - Given same data, must produce identical artifact hash
+relationships:
+- urn:math:contract:ChainComplex:v1.0.0 serves as morphism_space_structure
+- urn:math:contract:Category:v1.0.0 serves as underlying_categorical_structure
+- urn:math:contract:BoundaryMap:v1.0.0 serves as differential_operators
+negative_tests:
+- 'd² ≠ 0: differential doesn''t square to zero'
+- 'Leibniz rule fails: composition not compatible with differential'
+- 'd(id_X) ≠ 0: identity not closed under differential'
+- Composition fails associativity
+- Identity elements don't satisfy unit laws
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: A DG-category (differential graded category) is a category enriched over chain complexes. Morphism spaces are chain complexes with a differential d satisfying d² = 0, and composition is a chain map. DG-categories provide algebraic models for stable ∞-categories.
+  non_role:
+  - Pretriangulated structure with cones and shifts (deferred)
+  - DG-enhancements of triangulated categories (separate contract)
+  - Morita theory for DG-categories (deferred)
+wip:
+- How to support pretriangulated DG-categories with cones and shifts?
+- What is the interface for DG-enhancements of triangulated categories?
+- How to handle Morita theory for DG-categories?
+- Pretriangulated structure (cones, shifts) deferred
+- DG-enhancements of triangulated categories need separate treatment
+- Morita equivalence theory for DG-categories not yet implemented
+- Currently focuses on basic DG-category structure with chain complex enrichment

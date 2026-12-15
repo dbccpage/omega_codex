@@ -1,0 +1,158 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:exact_repair_operator:v1.0.0
+title: Exact repair operator class E
+kind: math_contract
+status: active
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts:
+    - urn:omega:math:exact_repair_space:v1.0.0
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: Gauge movement inside the same quotient class.
+  symbol: E_α
+  ascii_symbol: E_alpha
+  formula: E_α(x) = x + d₀α
+  operator_class_symbol: E
+  1. Contract metadata:
+    title: Exact repair operator class E
+    version: 0.1.0
+    object_type: operator_class
+  2. Mathematical object / functional role:
+    role: Gauge movement inside the same quotient class.
+    purpose: Represents exact repair action on representatives, not structural progress on obstruction
+      mass.
+    non_role:
+    - Does not imply Φ₁ decreases.
+    - Does not imply ExactRepair unless the quotient class is already exact.
+    - Does not mutate carrier.
+    - Does not classify policy admissibility.
+    - Does not issue certificates.
+    - Does not terminalize.
+    - Does not produce customer-facing claims.
+  3. Domain and codomain:
+    domain: x ∈ C¹ and α ∈ C⁰ in a valid cochain layer
+    codomain: x + d₀α ∈ C¹ in the same carrier
+    representative_action: acts nontrivially on C¹ representatives
+    quotient_action: acts trivially on Q¹
+  4. Required structures:
+    required:
+    - valid cochain layer
+    - α ∈ C⁰
+    - 'd₀: C⁰ → C¹'
+    - x ∈ C¹
+    - coefficient domain R
+    sign_convention: plus convention; minimization contracts using x-d₀α are equivalent under α↦-α
+  5. Definition:
+    action: E_α(x) = x + d₀α
+    exact_repair_term: d₀α ∈ B¹
+    quotient_identity: '[E_α(x)] = [x] in Q¹'
+    projection_identity: π(E_α(x)) = π(x)
+  6. Laws and invariants:
+    phi1_preserved: Φ₁([E_α(x)]) = Φ₁([x])
+    quotient_class_identity: π(E_α(x)) = π(x)
+    composition: E_α ∘ E_β = E_{α+β}
+    identity: E_0 = id_C¹
+    inverse: E_α^{-1} = E_{-α} when additive inverse exists in C⁰
+    priority: E is classified before I
+    no_progress: E changes representative but not quotient obstruction mass.
+  7. Equality / equivalence rules:
+    operator_equality: E_α = E_β on C¹ iff d₀(α-β)=0
+    alpha_equivalence: α and β differing by ker(d₀) define the same E action.
+    action_equality: Outputs equal as C¹ vectors under fixed basis.
+    quotient_equality: Outputs always define the same Q¹ class as input.
+  8. Replay / determinism requirements:
+    requirements:
+    - α serialized under C⁰ basis.
+    - d₀ hash fixed.
+    - x serialized under C¹ basis when action witness is claimed.
+    - addition over R deterministic.
+    - carrier unchanged.
+    - basis ordering fixed.
+  9. Relationship to other Omega primitives:
+    relationships:
+      B1: Adds an element of B¹ = im(d₀).
+      Q1: Acts trivially on Q¹.
+      Phi1: Preserves quotient mass.
+      R: R ∘ E = R when R is deterministic over quotient class.
+      I: E is classified before I even when Φ₁ is preserved.
+      M: Carrier mutation or hidden basis change is M, not E.
+  10. Rust descriptor shape:
+    sketch: "pub struct ExactRepairOperatorDescriptor {\n    pub layer_hash: String,\n    pub d0_hash:\
+      \ String,\n    pub alpha_hash: String,\n    pub source_vector_hash: Option<String>,\n    pub sign_convention:\
+      \ ExactRepairSignConvention,\n}\n\npub enum ExactRepairSignConvention {\n    PlusD0Alpha,\n    MinusD0Alpha,\n\
+      }\n"
+  11. Negative definition tests:
+    tests:
+    - E changes quotient class.
+    - E declared without α.
+    - E changes carrier.
+    - E changes basis silently.
+    - E claimed to reduce Φ₁.
+    - E treated as structural progress.
+    - E_α and E_β treated as distinct despite d₀(α-β)=0.
+    - Action applied with α from a different layer.
+  12. Open questions / WIP status:
+    wip:
+    - Normal form for compressed E compositions.
+    - Handling ker(d₀) representatives for α.
+    - Sign convention normalization across Φ₁/R contracts.
+  compact_yaml:
+    EXACT_REPAIR_OPERATOR_CONTRACT:
+      symbol: E_α
+      ascii_symbol: E_alpha
+      operator_class_symbol: E
+      formula: E_α(x)=x+d₀α
+      status: mathematical_definition_wip
+      authority_effect: none
+      customer_claim_allowed: false
+      domain: x∈C¹ with α∈C⁰
+      codomain: C¹ representative in same Q¹ class
+      required_structures:
+      - valid layer
+      - α
+      - d₀
+      - x
+      - coefficient domain R
+      definition: exact repair/gauge action by adding d₀α
+      laws:
+      - Φ₁ preserved
+      - quotient class identity
+      - E_α∘E_β=E_{α+β}
+      - E₀=id
+      - classified before I
+      forbidden_interpretations:
+      - structural progress
+      - carrier mutation
+      - repair without α
+      - Φ₁ decrease
+      - policy decision
+      relationships:
+      - B¹ action
+      - trivial on Q¹
+      - R∘E=R when R deterministic
+      - classified before I
+      negative_tests:
+      - class changed
+      - missing α
+      - carrier changed
+      - basis changed
+      - claimed Φ₁ reduction
+      - wrong layer α
+      open_questions:
+      - composition normal form
+      - ker(d₀) α representatives
+      - sign convention normalization

@@ -1,0 +1,33 @@
+{
+  "original_file": "solve_fe8a944a.prompt",
+  "composted_at": "2026-03-05T06:25:48.781778+00:00",
+  "run_id": "fe8a944a-743f-48e8-9a24-179d847f8575",
+  "fingerprint": "823667f0380db435",
+  "failure_categories": [
+    "incomplete_proof",
+    "false_lemma"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.0,
+    "quality": 0.0,
+    "reason": "The submission contains 'sorry's for the main theorem and the key lemma. Furthermore, as the Woland correctly points out, the key lemma 'nondeg_implies_varying_generator' is mathematically false because the derivative of the generator B(x) depends on the derivative of A at m\u2080, which is completely unconstrained and can be chosen to make the derivative of B equal to the identity.",
+    "failure_modes": [
+      "incomplete_proof",
+      "false_lemma"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7381492822482599,
+    "coherence": 0.799373040752351,
+    "decidability": 0.26185071775174007,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.60731202,
+    "entropy_bits": 1.41680523,
+    "l1_coherence": 3.86847454
+  }
+}

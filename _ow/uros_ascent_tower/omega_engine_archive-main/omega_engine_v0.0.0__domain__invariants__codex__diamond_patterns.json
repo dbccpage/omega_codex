@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "updated": "2026-02-11T06:10:17.100669Z",
+  "patterns": [
+    {
+      "id": "DP-001",
+      "title": "Functional Channel Morphism",
+      "abstraction": "Channel as First-Class Data (callable morphism)",
+      "axioms": [
+        "An operator is not a state; it is a transformation of possibility."
+      ],
+      "enc_refs": [
+        "ENC-3",
+        "ENC-1"
+      ],
+      "lambda_refs": [
+        "L171"
+      ],
+      "meta_refs": [
+        "M-Witness-Path"
+      ],
+      "binds": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": [
+          "node",
+          "pre",
+          "post"
+        ]
+      },
+      "evidence": {
+        "source": "universal_structural_lambda_codex.md \u00a7Diamond Vault #1"
+      }
+    },
+    {
+      "id": "DP-002",
+      "title": "Einstein-Einsum Trace",
+      "abstraction": "Index aliasing for partial trace as manifold projection",
+      "axioms": [
+        "Traced-out information projects to a boundary, it is not deleted."
+      ],
+      "enc_refs": [
+        "ENC-1",
+        "ENC-3"
+      ],
+      "lambda_refs": [
+        "L171"
+      ],
+      "meta_refs": [
+        "M-Determinism"
+      ],
+      "binds": {
+        "latches": [
+          "src/anomalon/latches/sentinel_latches.py::no_nondeterminism"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "reason"
+        ]
+      },
+      "evidence": {
+        "source": "universal_structural_lambda_codex.md \u00a7Diamond Vault #2"
+      }
+    },
+    {
+      "id": "DP-003",
+      "title": "Composition of Senses",
+      "abstraction": "Stability proof as orchestration (colimit of witnesses)",
+      "axioms": [
+        "Truth is the colimit of independent witnesses."
+      ],
+      "enc_refs": [
+        "ENC-8",
+        "ENC-9"
+      ],
+      "lambda_refs": [
+        "L175",
+        "L246"
+      ],
+      "meta_refs": [
+        "M-Witness-Explain"
+      ],
+      "binds": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id",
+          "reason"
+        ]
+      },
+      "evidence": {
+        "source": "universal_structural_lambda_codex.md \u00a7Diamond Vault #3"
+      }
+    },
+    {
+      "id": "DP-004",
+      "title": "Calibrated ASI Signal",
+      "abstraction": "Weighted conjunction for emergence detection (\u03a9 subobject classifier)",
+      "axioms": [
+        "Emergence is where logical necessity meets statistical significance."
+      ],
+      "enc_refs": [
+        "ENC-8",
+        "ENC-5"
+      ],
+      "lambda_refs": [
+        "L246"
+      ],
+      "meta_refs": [],
+      "binds": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": []
+      },
+      "evidence": {
+        "source": "universal_structural_lambda_codex.md \u00a7Diamond Vault #4"
+      }
+    },
+    {
+      "id": "DP-005",
+      "title": "Synthesis Inversion",
+      "abstraction": "Dependency inversion: sheaf-style report synthesis",
+      "axioms": [
+        "Synthesis remains sovereign over simulation."
+      ],
+      "enc_refs": [
+        "ENC-7",
+        "ENC-8"
+      ],
+      "lambda_refs": [
+        "L170",
+        "L175"
+      ],
+      "meta_refs": [
+        "M-Witness-Explain"
+      ],
+      "binds": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id",
+          "reason"
+        ]
+      },
+      "evidence": {
+        "source": "universal_structural_lambda_codex.md \u00a7Diamond Vault #5"
+      }
+    }
+  ]
+}

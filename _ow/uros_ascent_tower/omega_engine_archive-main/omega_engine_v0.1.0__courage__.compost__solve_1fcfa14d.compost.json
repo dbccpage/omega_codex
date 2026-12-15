@@ -1,0 +1,39 @@
+{
+  "original_file": "solve_1fcfa14d.prompt",
+  "composted_at": "2026-03-08T22:47:52.284266+00:00",
+  "run_id": "1fcfa14d-afe4-45b2-90e8-d452b101aa1b",
+  "fingerprint": "300aa3418712bfc8",
+  "failure_categories": [
+    "Computational Infeasibility",
+    "Numerical Instability",
+    "Naive Implementation",
+    "Violation of Tier 3 Standards"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 2.0,
+    "quality": 1.0,
+    "reason": "The submission is a caricature of computational geometry, confusing textbook definitions with robust numerical algorithms. The foundational linear algebra primitives are implemented with O(n!) complexity (cofactor expansion), rendering them computationally infeasible for any non-trivial dimension and demonstrating a profound ignorance of standard numerical methods like LU decomposition. Furthermore, the entire structure relies on a primitive numerical differentiation scheme with a hardcoded, arbitrary step size (H=1e-6), which is a recipe for uncontrolled truncation and round-off errors. This numerically unstable and computationally naive foundation makes any higher-level construct, such as the Riemann tensor, unreliable and meaningless. The object is a fragile toy, unfit for the rigor required by the Ascent Tower.",
+    "failure_modes": [
+      "Computational Infeasibility",
+      "Numerical Instability",
+      "Naive Implementation",
+      "Violation of Tier 3 Standards"
+    ],
+    "sync_reason": "compilation_failed",
+    "sync_flag": null
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.6687026812849837,
+    "coherence": 0.933806146572104,
+    "decidability": 0.33129731871501633,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.74853957,
+    "entropy_bits": 0.83347811,
+    "l1_coherence": 2.59042888
+  }
+}

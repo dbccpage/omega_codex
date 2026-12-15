@@ -1,8 +1,8 @@
 # AlephPilot custody
 
-AuthorityEffect: None. This directory is the absorbed `_ow/AlephPilot` kit. The design note is `Aleph_IR_NF.md`. The 39-file pin is `sources.json`. The frozen receipts are under `evidence/`.
+AuthorityEffect: None. This directory is the absorbed `_ow/AlephPilot` kit. The design note is `Aleph_IR_NF.md`. The 39-file pin is `sources.json`. The frozen receipts are under `evidence/`. Three pin paths under `Aleph/Discovery/` keep their original blob IDs. Those bytes are the `source_blob` column of `fm/lean/verification/aleph_discovery_crosswalk.tsv`, not the current numbered owner files.
 
-`evidence/results.tsv`, `evidence/adjudicated.tsv`, and `evidence/laws.tsv` match the digests in `tests/reproduction_manifest.json`. `evidence/Checked.lean` and `evidence/Bridge.lean` are the pilot's checked Lean witnesses. `evidence/checked.log` and `evidence/bridge.log` are the logs from that run.
+`evidence/results.tsv`, `evidence/adjudicated.tsv`, and `evidence/laws.tsv` match the digests in `tests/reproduction_manifest.json`. `evidence/Checked.lean` and `evidence/Bridge.lean` are the pilot's checked Lean witnesses. `evidence/checked.log` and `evidence/bridge.log` are not in this tree. `git ls-tree -r HEAD -- fm/aleph_ir/pilot/evidence` lists the two Lean files and the three TSV files, and `git log -- fm/aleph_ir/pilot/evidence/bridge.log` is empty. The absent `bridge.log` is not a receipt of the retargeted `Bridge.lean` import. The receipt of the current import is the stdout of `fm/lean/verification/check_lean_statements.py`.
 
 These prototype runners were not kept. The package replaced them:
 

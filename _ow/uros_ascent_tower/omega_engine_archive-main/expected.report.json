@@ -1,0 +1,11 @@
+{
+  "baseline": {
+    "ledger_sealed": true,
+    "required_constants_present": [
+      "LEDGER_SEALED",
+      "GENESIS_EPOCH",
+      "WITNESS_REQUIRED"
+    ],
+    "missing": []
+  }
+}

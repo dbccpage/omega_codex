@@ -1,0 +1,84 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:obstruction_theory:v0.1.0
+title: Obstruction Theory Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: tower_theory
+  symbol: Obs^n(f) ∈ H^{n+1}(X; π_n(F)) for each stage n
+  ascii_symbol: obstruction_theory
+  notation: Obs^n(f) ∈ H^{n+1}(X; π_n(F)) for each stage n
+  domain:
+  - 'tower_type: string identifying tower type (postnikov, whitehead, cellular)'
+  - 'base_space_id: hash reference to base space X'
+  - 'target_id: hash reference to target/fiber'
+  - 'stages: ordered sequence of stage descriptors'
+  - 'partial_data_id: hash reference to partial map/section being extended'
+  codomain:
+    description: 'A tower structure consisting of a base space X (typically a CW complex or simplicial complex), a target space/fibration, a sequence of stages indexed by natural numbers, and at each stage an obstruction class living in an appropriate cohomology group.
+
+      '
+requirements:
+  required_structures:
+  - Tower type is recognized and stages are consecutive
+  - Base space and target references resolve to valid artifacts
+  - For Postnikov towers, coefficient groups match π_n(fiber)
+  - Obstruction at stage n is in H^{n+1}, not H^n
+  - Extension to stage n+1 exists before obstruction n+1 is computed
+  - Artifact hash is SHA-256 over contract_id, version, tower data, stages
+laws:
+- Stages are totally ordered by index and consecutive
+- Obstruction at stage n lies in H^{n+1}(X; π_n(F))
+- If Obs^n vanishes, extension to stage n+1 exists before computing Obs^{n+1}
+replay:
+  requirements:
+  - Stages processed in order
+  - Obstructions computed deterministically
+  - No external state
+  - No randomness
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:CellComplex:v1.0.0 serves as Provides base space structure for skeletal filtration
+- urn:math:contract:Fibration:v1.0.0 serves as Provides fibration structure and fiber information
+- urn:math:contract:CohomologyClass:v1.0.0 serves as Obstruction classes are cohomology classes
+- urn:math:contract:HomotopyGroup:v1.0.0 serves as Coefficient groups are homotopy groups of fiber
+negative_tests:
+- tower_type = 'unknown' must be rejected
+- base_space_id does not resolve
+- stages jump from 2 to 4
+- stage n claims π_2 but actually uses π_3
+- stage n obstruction is in H^n instead of H^{n+1}
+- obstruction at stage n is non-zero but stage n+1 is computed anyway
+doctrine:
+  summary: ObstructionTheory is the systematic study of obstructions to extending structures through a tower of stages. Given a fibration or Postnikov tower, the theory produces a sequence of obstruction classes in cohomology groups of increasing degree. The contract validates the tower structure and the sequence of obstructions.
+  non_role:
+  - Infinite Postnikov towers (only finite towers supported)
+  - Tracking indeterminacy torsor when obstructions vanish
+  - Higher obstructions (Massey products, Toda brackets)
+  - Relative obstruction theory
+wip:
+- How to handle infinite Postnikov towers (currently only finite towers supported)
+- Should we track the indeterminacy torsor when obstructions vanish? The set of extensions forms a torsor over a cohomology group
+- How to integrate the homotopy lifting property as FactEnvelope claims
+- Should higher obstructions (Massey products, Toda brackets) be part of this contract or a separate extension?
+- Current implementation handles finite towers only
+- Indeterminacy in extensions is not tracked - only existence/non-existence
+- Relationship with homotopy lifting property is a FactEnvelope topic, not validated structurally
+- Higher obstructions are out of scope for v0.1.0

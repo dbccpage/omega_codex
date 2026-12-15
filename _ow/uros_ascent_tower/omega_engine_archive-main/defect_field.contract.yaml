@@ -1,0 +1,76 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:defect_field:v0.1.0
+title: DefectField Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: defect_field
+  symbol: 'd: X -> D, d(x) in D_x, ||d|| = total defect'
+  ascii_symbol: defect_field
+  notation: 'd: X -> D, d(x) in D_x, ||d|| = total defect'
+  domain:
+  - 'carrier_space: X, the base space (simplicial complex, graph, or topological space)'
+  - 'defect_bundle: pi: D -> X, the defect bundle over X'
+  - 'defect_section: d: X -> D, the defect field (section of pi)'
+  - 'defect_value_type: The fiber type D_x at each point'
+  - 'norm: ||d||, an optional norm measuring total defect magnitude'
+  codomain:
+    description: A section of a defect bundle over a carrier space
+requirements:
+  required_structures:
+  - Carrier space X must be a valid mathematical space
+  - Defect bundle D must be a valid bundle over X
+  - Defect section d must satisfy pi(d(x)) = x for all x
+  - Zero section must exist in each fiber
+  - Artifact hash must be SHA-256 over all component hashes
+laws:
+- 'd is a well-defined section: pi(d(x)) = x for all x in X'
+- X is a well-defined carrier space
+- D is a well-defined bundle over X with consistent fibers
+- The zero section z(x) = 0 exists in each fiber D_x
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators content-addressed
+  - Given same inputs, must produce identical artifact hash
+relationships:
+- urn:math:contract:Bundle:v0.1.0 serves as defect_bundle_structure
+negative_tests:
+- Invalid carrier space must be rejected
+- Bundle not over the carrier space must be rejected
+- Section not satisfying pi(d(x)) = x must be rejected
+- Bundle without zero section must be rejected
+- Artifact claiming authority must be rejected
+doctrine:
+  summary: 'A DefectField is a section d: X -> D of a defect bundle D over a carrier space X, where D encodes the space of possible defect values. At each point x in X, d(x) measures the local obstruction to a desired property (e.g., exactness, commutativity, convergence). The zero section corresponds to the absence of defects. This contract validates the structure of defect fields, including carrier space, defect bundle, section well-definedness, and norm/measure compatibility.'
+  non_role:
+  - Does not resolve or eliminate defects (that is a solver's job)
+  - Does not classify admissibility based on defect magnitude
+  - Does not emit policy decisions about defect tolerance
+  - Does not compute cohomological obstructions (separate contract)
+wip:
+- Whether defect fields should support sheaf-valued defects
+- Relationship between defect fields and obstruction cocycles
+- Whether to support distributional (generalized) defect fields
+- Currently in WIP status - full implementation pending
+- Norm compatibility with carrier space topology needs specification
+- Integration with obstruction calculus crate needs design
