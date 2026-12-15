@@ -1,49 +1,54 @@
-# Aleph.Sciences — recomposed Mathlib-free Sciences residue (Slice C)
+# Aleph.Sciences — canonical Mathlib-free Sciences residue (Slice C)
 
-AuthorityEffect: None. Staged migration snapshot; not a canonical owner transfer. Origin:
+AuthorityEffect: None. **Canonical owner** after the PR #1428
+single-owner migration (see
+[`SINGLE_OWNER_MIGRATION.md`](SINGLE_OWNER_MIGRATION.md)). Origin:
 `fm/lean/Sciences/` at `dbccpage/omega_codex` pin
 `5eb6fab6adefea30ec142e2a336baf157911a226`. Full evidence:
 [`RECOMPOSE_RECEIPT.md`](RECOMPOSE_RECEIPT.md).
 
 58 modules: the transitive Mathlib-free closure of the 166 Sciences Lean
-files (imports resolve only to core/`Std`, one existing Aleph module, or
-other closure modules). Layout mirrors `Sciences/Physics/` with `Physics`
-dropped: `Quantum/` (34 direct + `FermionSign/` 8 + `Gauge/` 2 +
-`Majorana/` 7; `JordanQubit/` contributes 0 — all 7 excluded) and
-`Relativity/` (7). Mechanical changes only: origin banner per file and
-import rewriting to `Aleph.Sciences.*` (2 internal imports rewritten;
-2 `import Std` kept — core `Std`, boundary-allowed; 1 pre-existing
+files. Layout mirrors `Sciences/Physics/` with `Physics` dropped:
+`Quantum/` (34 direct + `FermionSign/` 8 + `Gauge/` 2 + `Majorana/` 7;
+`JordanQubit/` contributes 0) and `Relativity/` (7). Mechanical changes
+only: origin banner per file and import rewriting to `Aleph.Sciences.*`
+(2 internal imports; 2 `import Std` kept — core `Std`; 1 pre-existing
 `Aleph.«1.2.0.0.16.CoupledRelationalProjectors»` import kept).
-No statement weakened; no `sorry`/`admit` tactic/`axiom`/`native_decide`/`Float`.
+No statement weakened; no `sorry`/`admit`/`axiom`/`native_decide`/`Float`.
 
-Annex aggregate: `../Sciences.lean` (`Aleph.Sciences`) imports all 58.
+Annex aggregate: `../Sciences.lean` (`Aleph.Sciences`) imports all 58,
+and `Aleph.lean` imports `Aleph.Sciences`.
 
-## Integration fence (PR #1428 review)
+## Single-owner migration (PR #1428 review response)
 
-**Do not import `Aleph.Sciences` from `Aleph.lean` yet.** The original
-Sciences modules remain canonical and this annex contains copies with the
-same declaration namespaces, not forwarding modules.
+The review correctly identified duplicate declaration ownership: the
+annex copied declarations while the Sciences originals remained
+canonical and reachable from the aggregate (e.g.
+`Aleph.«0.5.0.0.0.QubitReadout»` → bare `import FiniteQM`, both defining
+`FiniteQM.p2_sq_eq_p4_add_two_p22`).
 
-Concrete witness: `Quantum/FiniteQM.lean` in the annex is identical
-to the original `Sciences/Physics/Quantum/FiniteQM.lean` after removing
-the provenance banner and leading whitespace. Both define
-`FiniteQM.p2_sq_eq_p4_add_two_p22`. The existing aggregate imports
-`Aleph.«0.5.0.0.0.QubitReadout»`, which imports the original bare
-`FiniteQM` (Lake target `AlephQubitMatrixSource`). Importing both
-declaration owners into the same environment is a duplicate-owner risk.
+Resolution: **the annex is now the sole declaration owner** for these
+58 modules. Each `fm/lean/Sciences/Physics/<rel>` original is replaced
+by a compatibility shim containing only
+`import Aleph.Sciences.<...>` plus a provenance comment, so every
+bare-name consumer (`import FiniteQM`, `import HappyMincut`,
+`import Majorana.ReadoutObstructions`, …) keeps working and resolves
+to the same declarations. No declaration is defined twice in any
+closure reachable from `Aleph.lean` or from the Sciences shim roots.
+Lake change is additive only: cross-library module resolution inside
+the `Eschaton` package already provided bare `FiniteQM` to
+`QubitReadout`, and the same mechanism provides `Aleph.Sciences.*`
+to the shims (verified in a synthetic miniature replicating the
+library structure, both toolchains, with a duplicate-owner positive
+control failing as required). However only 16 of the 58 bare module
+names were rooted by a library whose srcDir owns the file (5 more were
+rooted in `SpineReferenceModules`/`SpineReplays` with `srcDir="."`,
+expecting nonexistent `fm/lean/<Name>.lean`; 37 unrooted), so bare
+imports beyond the 16 did not resolve through Lake. Two libraries,
+`SciencesQuantumShims` (51 roots) and `SciencesRelativityShims`
+(7 roots), now root all 58 shims; no existing target changed.
 
-Before aggregate inclusion, choose one declaration owner per module,
-preserve necessary compatibility imports, reconcile Lake roots and
-downstream consumers, then build both the annex and the aggregate from
-the real checkout. Do not delete original sources before that audit.
-
-The historical standalone compile/axiom receipts remain scoped to the
-staged environment. The previously unfetched
-`Aleph.«1.2.0.0.16.CoupledRelationalProjectors»` dependency has identical
-Git blob SHA `d5b5e2e7d43202fdf891e047eea08de9689ee0ea` at the source
-pin and reviewed PR head `1375a66acaaf14ecea1d44fe68463e206657831c`. This establishes
-repository stability between those refs, not identity with the stale
-local copy used for the historical compile.
-
-No aggregate import, Lake configuration, or theorem statement was
-changed by this review correction.
+The remaining 108 Sciences files (39 bridge-external, 36 fenced, rest
+transitive/unresolved) are untouched and remain Sciences-owned.
+Outright deletion of the 58 shims, once bare-name consumers migrate to
+`Aleph.Sciences.*` imports, is a separate decision for Jeremy.

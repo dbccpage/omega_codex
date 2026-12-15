@@ -1,9 +1,10 @@
 /-
 Annex aggregate for the Sciences recomposition into Aleph (Slice C,
-AuthorityEffect: None; not pushed). Imports exactly the 58 Mathlib-free
+AuthorityEffect: None; canonical owner after PR #1428 single-owner migration). Imports exactly the 58 Mathlib-free
 closure modules staged under Aleph/Sciences/. Origin pin:
 dbccpage/omega_codex 5eb6fab6adefea30ec142e2a336baf157911a226
-(fm/lean/Sciences). See Sciences/README.md and RECOMPOSE_RECEIPT.md.
+(fm/lean/Sciences). Sciences/Physics originals are compatibility shims forwarding here.
+See Sciences/README.md, Sciences/SINGLE_OWNER_MIGRATION.md, RECOMPOSE_RECEIPT.md.
 -/
 import Aleph.Sciences.Quantum.AmplitudeBridge
 import Aleph.Sciences.Quantum.BuildabilitySetS

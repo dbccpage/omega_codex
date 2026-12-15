@@ -1039,3 +1039,36 @@ roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "Ge
 name = "AnomalonRelationEvidence"
 srcDir = "ProofChecks"
 roots = ["Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants"]
+
+# PR #1428 single-owner migration: bare-name compatibility shims under
+# Sciences/Physics/{Quantum,Relativity} forwarding to Aleph.Sciences.*.
+# Only 16 of the 58 bare module names were previously rooted by a library
+# whose srcDir owns the file; these two libraries root all 58 so every
+# bare-name consumer resolves to the single annex owner.
+
+[[lean_lib]]
+name = "SciencesQuantumShims"
+srcDir = "Sciences/Physics/Quantum"
+roots = [
+  "AmplitudeBridge", "BuildabilitySetS", "CabelloVertexData", "ChiralSuperconductorCore",
+  "ComponentQuantum", "ContextualityThresholds", "ContinuousTimeLocalityLimit", "ContinuumLiftBoundary",
+  "CptpChannelsStinespring", "DerivationDagQMClosure", "DiscreteDynamicsStone", "DynamicsDichotomy",
+  "EmbeddingRelativity", "EntropyDefs", "FermionGinCore", "FiniteOperationalClosureContract",
+  "FiniteQM", "GleasonRationalPlane", "GroupParameter", "HeisenbergRepresentationUniqueness",
+  "HigherDimConductorBounds", "L1ResidualSectorWeights", "LatticeGaugeManybodyBenchmark", "NoSignallingCore",
+  "OperationalAxiomSelection", "PrimToQmSelection", "QuantumReadouts", "RefinementSubsystemTower",
+  "TensorCommutingCorrelationFrontier", "TerminalPriceList", "TowerTopologicalCompletion", "WeylCcrResidual",
+  "WorldCovariantWignerYanase", "WorldRebitHiddenDirection", "FermionSign.BfLinkedFluxBraiding", "FermionSign.FermionSignCore",
+  "FermionSign.FermionSignOrbits", "FermionSign.FermionSignThetaTermComplexWeight", "FermionSign.KitaevSectorBlock", "FermionSign.LaughlinRootAmbiguity",
+  "FermionSign.MeronCharacter", "FermionSign.MeronClusterInvolution", "Gauge.GaugeAuthorForcingCore", "Gauge.RaveraDfmFiniteToContinuum",
+  "Majorana.Core", "Majorana.ExactWitnesses", "Majorana.GinAndKitaev", "Majorana.QcLimitsSchedules",
+  "Majorana.ReadoutControls", "Majorana.ReadoutObstructions", "Majorana.TorusDistance",
+]
+
+[[lean_lib]]
+name = "SciencesRelativityShims"
+srcDir = "Sciences/Physics/Relativity"
+roots = [
+  "BoxReggeAction", "BoxSubdivision", "FiniteQFTAndGravity", "HappyMincut",
+  "PatchInterval", "ReggeWdwCore", "VarietyGraphLean",
+]

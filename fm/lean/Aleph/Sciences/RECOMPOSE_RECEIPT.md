@@ -171,3 +171,69 @@ files become boundary seeds automatically.
   threads are the obvious next slice.
 - Compile is per-module standalone, not a lake build of `fm/lean`;
   lakefile lib/roots changes on landing are parent scope.
+## 6. Single-owner migration receipts (PR #1428 review response, 2026-12-15)
+
+Review verified at head `5735441711eb5f11d5d3fc7da4bdac62e846e567`:
+65 changed files, annex copies identical to originals modulo banner/imports
+(58/58 programmatic strip-and-compare; all 58 originals blob-identical to
+pin sources at head), `Aleph.lean` (467 imports) reaches bare `FiniteQM`
+via `Aleph.«0.5.0.0.0.QubitReadout»`. Duplicate-owner finding confirmed.
+Resolution: annex canonical, 58 Sciences originals replaced by forwarding
+shims, `import Aleph.Sciences` added to `Aleph.lean`; lakefile gains two
+additive shim libraries (see item 4).
+Per-module ledger: `SINGLE_OWNER_MIGRATION.md`.
+
+Verification (scope stated per item; none is an exact-tree full build):
+
+1. **Exact annex+shim compile, both toolchains.** Tree: annex 58 +
+   `Aleph/Sciences.lean` + `Aleph.«1.2.0.0.16.CoupledRelationalProjectors»`
+   fetched at PR head (blob `d5b5e2e7…`, closing the §3 stale-dependency
+   fence for QuantumReadouts) + 58 shims. `lean --root` per module in
+   dependency order: 58/58 annex, aggregate, and 58/58 shims compile on
+   Lean 4.33.0 and 4.35.0. Joint co-import file
+   (`import Aleph.Sciences`, `import FiniteQM`,
+   `import DerivationDagQMClosure`, `import HappyMincut`,
+   `import PatchInterval`, `#check @FiniteQM.p2_sq_eq_p4_add_two_p22`)
+   elaborates on both — the previously obstructed combination.
+2. **Axiom audit, both toolchains.** Environment enumeration of constants
+   in `Aleph.Sciences.*` modules: 4.33.0 total 7,785, axiom-free 5,397,
+   `sorryAx` 0; 4.35.0 total 7,737, axiom-free 5,342, `sorryAx` 0.
+   Footprints are subsets of {propext, Classical.choice, Quot.sound} on
+   both. Census theorems: 1,018 source theorems (1,002 public + 16
+   private; §1/§4 count 1,017 missed `@[ext] GaussRat.ext`); public
+   audit found 1,002/1,002, axiom-free 468 (4.33.0) / 465 (4.35.0),
+   `sorryAx` 0. Private theorems are covered by the environment audit.
+   Prior §4 headline (1,017/1,017, 472 axiom-free) is superseded by
+   these recomputed counts.
+3. **Synthetic Lake miniature** replicating library structure
+   (`Aleph` srcDir="." roots=["Aleph"]; `AlephQubitMatrixSource` and
+   `QuantumPhysics` srcDir="Sciences/Physics/Quantum", no `needs`):
+   duplicate-owner positive control fails on both toolchains with
+   `environment already contains 'FiniteQM.p2' from
+   Aleph.Sciences.Quantum.FiniteQM`; shim version passes
+   `lake build Aleph`, each shim library alone from clean, and a
+   bare-`import FiniteQM` consumer, on both toolchains.
+4. **Lake ownership gap + shim libraries.** Real lakefile analysis:
+   16/58 bare shim names rooted by an owning srcDir, 5 rooted in
+   `SpineReferenceModules`/`SpineReplays` (`srcDir="."`, missing
+   `fm/lean/<Name>.lean`), 37 unrooted. Added `SciencesQuantumShims`
+   (51 roots) + `SciencesRelativityShims` (7 roots); in the assembled
+   tree `lake build SciencesQuantumShims SciencesRelativityShims`
+   PASS (120 jobs, 4.33.0), and a 16-shim + `Aleph.Sciences` co-import
+   check passed (78 jobs).
+5. **Assembled-closure aggregate build (stale, labelled).** Copy of a
+   2026-12-13 local aggregate (Aleph.lean 440 imports vs current 467)
+   overlaid with annex + 58 shims + `import Aleph.Sciences`:
+   `lake build Aleph` PASS, 812 jobs, Lean 4.33.0. This is not the
+   exact PR tree and does not establish the current aggregate builds.
+6. **Collision/consumer sweep.** 162 sequential `search_code` queries on
+   main: no exact namespace collision between annex and pre-existing
+   Aleph (shared parents WitnessedDifference/ObserverWorld/
+   QuantumMechanics/Reasoning with disjoint sub-namespaces); bare-name
+   consumers enumerated in `SINGLE_OWNER_MIGRATION.md`, all preserved
+   by shims.
+
+Fences: full exact-tree `lake build Aleph` not run locally (no checkout;
+910-file Aleph tree not fetched); CI check-runs unreadable via connector
+(403) and prior CI logs BlobNotFound, so CI is unverified, not passing.
+Merge, shim deletion, and bridge/fenced remainder remain Jeremy's.

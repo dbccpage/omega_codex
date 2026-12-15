@@ -124,3 +124,14 @@ owner, possibly bridge-external/fenced per CROSSWALK §7.
    pair reportedly 4.35.0+Mathlib elsewhere — separate package).
 5. Intra-Sciences carrier dedupe decision (GaussRat/GaussInt/Mat2/QPhi)
    before any cross-tree move, or duplicates migrate with the files.
+## Update 2026-12-15 — single-owner migration (PR #1428 review)
+
+The 58 Mathlib-free closure modules are now **replaced** in Sciences by
+compatibility shims; canonical owner is `Aleph.Sciences.*`
+(`SINGLE_OWNER_MIGRATION.md` per-module table). This supersedes the
+"nothing authorises a move" stance above for exactly those 58 files,
+under Jeremy's forwarded review requirement; no file deleted. The
+repo-wide bare-name grep owed above was performed via `search_code`
+(162 queries, main): consumers enumerated in the migration ledger, all
+preserved by shims. All other ledger rows (bridge-external, fenced,
+residue) unchanged; deletion/retirement remains Jeremy's call.
