@@ -1,0 +1,302 @@
+[
+  {
+    "requested_model": "~z-ai/glm-latest:free",
+    "provider": "openrouter",
+    "cost_class": "free",
+    "in_llm_call_registry": false,
+    "requested_max_tokens": 943718,
+    "max_tokens_source": "openrouter-top-provider",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": false,
+    "failure": true,
+    "error": "~z-ai/glm-latest:free: HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov",
+    "traceback_type": "RuntimeError"
+  },
+  {
+    "requested_model": "qwen/qwen4-35b-a3b",
+    "provider": "openrouter",
+    "cost_class": "metered",
+    "in_llm_call_registry": true,
+    "requested_max_tokens": 65536,
+    "max_tokens_source": "openrouter-top-provider",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 18154,
+    "usage": {
+      "prompt_tokens": 1902,
+      "completion_tokens": 23914,
+      "total_tokens": 25816,
+      "cost": 0.00848402,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00848402,
+        "upstream_inference_prompt_cost": 0.00011412,
+        "upstream_inference_completions_cost": 0.0083699
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 19645,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "response_path": "responses/qwen_qwen4-35b-a3b.md"
+  },
+  {
+    "requested_model": "meta/muse-ember-1.1:free",
+    "provider": "openrouter",
+    "cost_class": "free",
+    "in_llm_call_registry": true,
+    "requested_max_tokens": 524288,
+    "max_tokens_source": "openrouter-top-provider",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 14362,
+    "usage": {
+      "prompt_tokens": 1816,
+      "completion_tokens": 15398,
+      "total_tokens": 17214,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11884,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "response_path": "responses/meta_muse-ember-1.1_free.md"
+  },
+  {
+    "requested_model": "fugu-max-v1.0",
+    "provider": "fugu",
+    "cost_class": "subscription",
+    "in_llm_call_registry": true,
+    "requested_max_tokens": 32768,
+    "max_tokens_source": "runner-default-unverified",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 12812,
+    "usage": {
+      "prompt_tokens": 1937,
+      "completion_tokens": 11557,
+      "total_tokens": 13494,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8681,
+        "orchestration_output_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "orchestration_input_tokens": 0,
+        "orchestration_input_cached_tokens": 0
+      }
+    },
+    "response_path": "responses/fugu-max-v1.0.md"
+  },
+  {
+    "requested_model": "upstage/solar-pro-4-contributor",
+    "provider": "openrouter",
+    "cost_class": "metered",
+    "in_llm_call_registry": false,
+    "requested_max_tokens": 131072,
+    "max_tokens_source": "openrouter-top-provider",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 38382,
+    "usage": {
+      "prompt_tokens": 1837,
+      "completion_tokens": 8397,
+      "total_tokens": 10234,
+      "cost": 0.00318825,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00318825,
+        "upstream_inference_prompt_cost": 0.00016533,
+        "upstream_inference_completions_cost": 0.00302292
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "response_path": "responses/upstage_solar-pro-4-contributor.md"
+  },
+  {
+    "requested_model": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "openrouter",
+    "cost_class": "metered",
+    "in_llm_call_registry": false,
+    "requested_max_tokens": 393216,
+    "max_tokens_source": "openrouter-top-provider",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 14836,
+    "usage": {
+      "prompt_tokens": 1867,
+      "completion_tokens": 14522,
+      "total_tokens": 16389,
+      "cost": 0.0059955,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0059955,
+        "upstream_inference_prompt_cost": 0.0001867,
+        "upstream_inference_completions_cost": 0.0058088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11259,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "response_path": "responses/deepseek_deepseek-v4.1-flash-1214.md"
+  },
+  {
+    "requested_model": "tencent/hy4-flash",
+    "provider": "openrouter",
+    "cost_class": "metered",
+    "in_llm_call_registry": false,
+    "requested_max_tokens": 65536,
+    "max_tokens_source": "openrouter-top-provider",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 13720,
+    "usage": {
+      "prompt_tokens": 1839,
+      "completion_tokens": 16404,
+      "total_tokens": 18243,
+      "cost": 0.004738254,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.004738254,
+        "upstream_inference_prompt_cost": 0.00012873,
+        "upstream_inference_completions_cost": 0.004609524
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13117,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "response_path": "responses/tencent_hy4-flash.md"
+  },
+  {
+    "requested_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "openrouter",
+    "cost_class": "free",
+    "in_llm_call_registry": true,
+    "requested_max_tokens": 65536,
+    "max_tokens_source": "openrouter-top-provider",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 14624,
+    "usage": {
+      "prompt_tokens": 1877,
+      "completion_tokens": 14429,
+      "total_tokens": 16306,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 10815,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "response_path": "responses/nvidia_nemotron-3-ultra-550b-a55b_free.md"
+  },
+  {
+    "requested_model": "fugu-ultra-v2.0",
+    "provider": "fugu",
+    "cost_class": "subscription",
+    "in_llm_call_registry": true,
+    "requested_max_tokens": 32768,
+    "max_tokens_source": "runner-default-unverified",
+    "timeout_s": 1200.0,
+    "prompt_path": "prompts/common.md",
+    "completion": true,
+    "failure": false,
+    "finish_reason": "stop",
+    "chars": 32170,
+    "usage": {
+      "prompt_tokens": 2010,
+      "completion_tokens": 20136,
+      "total_tokens": 22146,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13466,
+        "orchestration_output_tokens": 56477
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "orchestration_input_tokens": 45832,
+        "orchestration_input_cached_tokens": 2162
+      }
+    },
+    "response_path": "responses/fugu-ultra-v2.0.md"
+  }
+]
