@@ -2,7 +2,7 @@
 
 **Author:** Jeremy H. Carroll  
 **Date:** 2026-10-24  
-**Series:** Local Green, Global Red (Volumes I–VIII)
+**Series:** Local Green, Global Red (Volumes I–IX)
 
 | Volume | Package | Title | Version | Date |
 | --- | --- | --- | --- | --- |
@@ -14,9 +14,10 @@
 | VI | [`lggr_vi_nonlinear_aggregation_and_adjoint_probing`](../ANA-095-LGGR-VI/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Nonlinear Aggregation, Gram Kernels, and Centered Adjoint Probing | 0.1.1 | 2026-10-15 |
 | VII | [`lggr_vii_projection_residuals_and_witness_composition`](../ANA-096-LGGR-VII/lggr_vii_projection_residuals_and_witness_composition.md) | Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition | 0.1.0 | 2026-10-23 |
 | VIII | [`lggr_viii_online_streaming_discovery_and_runtime_gluing`](../ANA-097-LGGR-VIII/lggr_viii_online_streaming_discovery_and_runtime_gluing.md) | Online Streaming LGGG vs. LGGR Discovery for Agentic Swarms | 0.1.0 | 2026-10-24 |
+| IX | [`ANA-098-LGGR-IX`](../ANA-098-LGGR-IX/paper.md) | Distinction, Composition, and the Cost of Repair | 0.1.0 | 2026-12-15 |
 
 
-This repository index describes the eight current manuscripts and selected proof
+This repository index describes the nine current manuscripts and selected proof
 sources. A source pointer records a declaration and its scope; it is not a fresh
 compiler result, a full paper verification, or an empirical reliability claim.
 See the [series guide](README.md) for the foundational account. Replay commands
@@ -285,8 +286,14 @@ A directory or import is not proof that an application uses these checks.
 
 ## Evidence boundary
 
-This index is a source map, not a certification of all eight volumes. Mathematical
+This index is a source map, not a certification of all nine volumes. Mathematical
 proof, Lean theorem scope, compiler reproduction, exact finite computation,
 numerical estimation, and production integration need separate evidence.
 No test coverage percentage or publication-ready verdict is asserted here.
 Preserved package manifests and historical archives retain their own provenance.
+
+## IX. Distinction, composition, and the cost of repair
+
+[Manuscript](../ANA-098-LGGR-IX/paper.md) · [Claim ledger](../ANA-098-LGGR-IX/paper_claim_ledger.md) · [Provenance](paper.md).
+
+Volume IX consolidates the ANA-005 question tower, editable and hidden chord-square examples, and priced observation. It introduces no new theorem or proof receipt; the original mathematical spine and ownership map remain in this directory.

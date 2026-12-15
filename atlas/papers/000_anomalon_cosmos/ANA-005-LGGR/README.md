@@ -6,11 +6,13 @@ ANA-005 is the foundational account of one failure: local sufficiency does not e
 
 The consolidated manuscript is [paper.md](paper.md). The question tower and the structure boundary are stated there. The longer spine is [LGGR_MATHEMATICAL_CORE.md](LGGR_ALEPH/LGGR_MATHEMATICAL_CORE.md). The ownership map is [LGGR_ALEPH_INTEGRATION.md](LGGR_ALEPH/LGGR_ALEPH_INTEGRATION.md). Claims and this pass are recorded in [paper_claim_ledger.md](paper_claim_ledger.md) and [paper_change_log.md](paper_change_log.md).
 
-The reading index is [local_green_global_red_monograph_index.md](local_green_global_red_monograph_index.md). It points at the eight manuscripts below. It is not a certification of those deposits.
+Volume IX is the [consolidated distinction, composition, and repair manuscript](../ANA-098-LGGR-IX/paper.md), adapted from this foundational account. The original remains available as provenance.
+
+The reading index is [local_green_global_red_monograph_index.md](local_green_global_red_monograph_index.md). It points at the nine manuscripts below. It is not a certification of those deposits.
 
 ## Reading order
 
-These eight directories and manuscript filenames were present in this checkout. Each link is the file that was checked. Replay commands live in each volume's own README. This page does not recertify them.
+The eight prior volumes were present in the source checkout; Volume IX is the editorial deposit from this account. Each link is the file that was checked. Replay commands live in each volume's own README. This page does not recertify them.
 
 | Volume | Manuscript | What the volume adds |
 | --- | --- | --- |
@@ -22,6 +24,7 @@ These eight directories and manuscript filenames were present in this checkout. 
 | [VI](../ANA-095-LGGR-VI/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Blind Spots Under Nonlinear Aggregation and Adjoint Probing | Postprocessing preserves blind spots; rational Gram and full sign-cube identities. |
 | [VII](../ANA-096-LGGR-VII/lggr_vii_projection_residuals_and_witness_composition.md) | Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition | Projection residuals, observer-fiber minimax floors, and witnessed transition composition. |
 | [VIII](../ANA-097-LGGR-VIII/lggr_viii_online_streaming_discovery_and_runtime_gluing.md) | Online Streaming Discovery, Prefix Admissibility, and Runtime Gluing | Streaming collision, prefix admissibility, and runtime cycle closure. |
+| [IX](../ANA-098-LGGR-IX/paper.md) | Distinction, Composition, and the Cost of Repair | The obstruction tower and the binary chord-square repair and observation calculus. |
 
 The titles in the table are the titles carried by those files: Volume II and Volume V from their YAML title or subtitle, and the others from the manuscript heading that names the subject. The index keeps the 2026-10-24 series titles beside the same links.
 
@@ -29,7 +32,7 @@ In I–III, $\Delta_E = E_g - \prod_i E_i$ lies in $\{-1,0,1\}$. The value $-1$ 
 
 III's roles are finite obstruction, foundations, representation, observer, continuum shadow, and action alignment. Its proofs do not establish anti-collusion or truth-telling payoff dominance. IV separates classical completion theorems from its finite Lean results. V separates raw inconsistency from repair distance. VI's Gram operator remains blind on the original kernel.
 
-The previous reading-order table stopped at Volume VII and linked `lggr_i_evaluated_path_kernels/` and the other local package directories. Those directories are not in `ANA-005-LGGR`. The eight rows above replace that table.
+The previous reading-order table stopped at Volume VII and linked `lggr_i_evaluated_path_kernels/` and the other local package directories. Those directories are not in `ANA-005-LGGR`. The nine rows above replace that table.
 
 ## Where ANA-005 sits
 
