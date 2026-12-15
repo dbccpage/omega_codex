@@ -22,7 +22,7 @@ A recurring failure mode in multi-stage evaluation and distributed observation i
 3. **Linear repair distance vs. cohomological closure:** Given a linear coboundary operator $D_0 : C^0 \to C^1$ and defect $h \in C^1$, what certifies a positive weighted $\ell^1$ repair residual $\Phi(h) = \min_x \|h - D_0 x\|_{1,w} > 0$, when is $h$ a closure failure ($D_1 h \ne 0$) rather than a closed nonexact class ($D_1 h = 0, h \notin \mathrm{im}(D_0)$), and when does a representation map $(F_0, F_1)$ preserve nonrepairability?
 4. **Positive-extension projection residuals vs. signed extensions:** Given a finite context-incidence matrix $T$ and empirical behavior $p$, how do total-variation distance to the positive local polytope $\mathcal{L} = T\Delta(\Omega)$, minimum negative mass $N_{\min}(p)$ of normalized signed extensions $Tq = p$, and the contextual fraction $CF(p) = 1 - \max\{\mathbf{1}^\top \gamma : \gamma \ge 0,\, T\gamma \le p\}$ compare across symmetric and general multipartite no-signalling tables?
 
-This manuscript records the exact finite theorems answering each question, binds every claim to a sorry-free Lean 4.35.0 theorem in [`lean4/LggrVII.lean`](lean4/LggrVII.lean) and an executable Python test in [`code/tests/test_lggr_vii_core.py`](code/tests/test_lggr_vii_core.py), and maintains strict non-conflation between these four regimes.
+This manuscript records the exact finite theorems answering each question, maps claims to Lean 4.35.0 declarations with the evidence boundaries specified below in [`lean4/LggrVII.lean`](lean4/LggrVII.lean) and an executable Python test in [`code/tests/test_lggr_vii_core.py`](code/tests/test_lggr_vii_core.py), and maintains strict non-conflation between these four regimes.
 
 ---
 
@@ -119,10 +119,10 @@ $$p_* = \frac{1}{6} W + \frac{1}{3} \ell_{63} + \frac{5}{12} G + \frac{1}{12} Q_
 
 ## 6. Reproduction and Verification Commands
 
-From the repository root:
+From this paper directory:
 
 ```console
-python -m unittest discover -s papers/lggr_vii_projection_residuals_and_witness_composition/code/tests -v
+python -m unittest discover -s code/tests -v
 cd lean4 && lake build
 ```
 

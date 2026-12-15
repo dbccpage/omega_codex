@@ -30,7 +30,7 @@ Volume VIII addresses the problem of **online streaming discovery**: distinguish
 3. Incremental tracking of pairwise agent handoffs as directed edges in a 1-cochain complex, computing the exact rational $\ell^1$ repair distance and dual witness upon cycle closure.
 4. An empirical evaluation addressing the Volume I §9 benchmark specification with live OpenRouter models and deterministic offline replay receipts.
 
-All twelve mathematical theorems are machine-checked in Lean 4.35.0 ([`lean4/LggrVIII.lean`](lean4/LggrVIII.lean)) with zero `sorry` and zero custom axioms, and all algorithmic procedures are verified by reproducible unit tests ([`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py)).
+The twelve principal mathematical statements have historical Lean 4.35.0 bindings ([`lean4/LggrVIII.lean`](lean4/LggrVIII.lean)) with zero `sorry` and zero custom axioms, and the companion contains finite regression tests ([`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py)).
 
 ---
 
@@ -154,14 +154,14 @@ The live benchmark receipt ([`receipts/empirical_ngd_benchmark.json`](receipts/e
 - Mean evaluator defect: $\bar{\Delta}_E = 0.0$.
 - Partition identity: $1 - \mathrm{GPR} = \mathrm{NGD\_rate} + \mathrm{LRGR\_rate} \implies 0 = 0 + 0$ (verified).
 
-Recorded prompts and completions and a claimed receipt digest are preserved in the JSON. The offline replay recomputes verdict-derived metrics; it does not authenticate provider origin, re-execute completions, or verify the claimed digest. See in [`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py) (`test_empirical_ngd_pgd_rates`, Claim C-13).
+Recorded prompts and completions and a claimed receipt digest are preserved in the JSON. The offline replay recomputes verdict-derived metrics; it does not authenticate provider origin, re-execute completions, or verify the claimed digest. See [`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py) (`test_empirical_ngd_pgd_rates`, Claim C-13).
 
 ### 5.2 Tests 1–4 Structured Live Swarm Experiments
 
 We executed four live multi-agent swarm experiments validating online discovery across distinct operational failure modes ([`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py), Claim C-14):
 
 1. **Test 1: Online Report-Fiber Collision (`test1_fiber_collision.json`):**
-   A multi-stage agent pipeline processed database sorting requests. An intermediate agent emitted an ambiguous summary report `{"key": "user_id", "operation": "sort", "order": "asc"}` for both an arbitrary sort task (Task 1) and a stable-ties requirement sort task (Task 2). Downstream integration succeeded for Task 1 ($E_g = 1$) but failed for Task 2 ($E_g = 0$). `StreamingFiberMonitor` detected the collision at step index 1, immediately transitioned the contract from `COMPOSABLE_LGGG` to `OBSTRUCTED_LGGR`, and emitted an `online_collision.v1` receipt.
+   A multi-stage agent pipeline processed database sorting requests. An intermediate agent emitted an ambiguous summary report `{"key": "user_id", "operation": "sort", "order": "asc"}` for both an arbitrary sort task (Task 1) and a stable-ties requirement sort task (Task 2). Downstream integration succeeded for Task 1 ($E_g = 1$) but failed for Task 2 ($E_g = 0$). `StreamingFiberMonitor` detected the collision at step index 1, recorded a transition from historical `COMPOSABLE_LGGG` to `OBSTRUCTED_LGGR` (now `NO_COLLISION_OBSERVED` to `REPORT_INSUFFICIENT`), and emitted an `online_collision.v1` receipt.
 
 2. **Test 2: Online Prefix vs. Endpoint Excursion (`test2_prefix_breach.json`):**
    A multi-step agent tool chain operated under budget policy `every_prefix` with maximum total drift $B = 5$. Transition increments $\Delta x = [3, 4, -4]$ produced state trajectory $[0, 3, 7, 3]$. At step index 1, cumulative drift reached $S_2 = 7 > 5$. `StreamingAuditMonitor` fired an immediate mid-flight alert (`PREFIX_BUDGET_EXCEEDED`) and transitioned to `OBSTRUCTED_LGGR`, whereas an unmonitored endpoint check would have erroneously reported success ($S_3 = 3 \le 5$).
@@ -170,7 +170,7 @@ We executed four live multi-agent swarm experiments validating online discovery 
    A cyclic 3-agent review swarm (Agent A $\to$ Agent B $\to$ Agent C $\to$ Agent A) exchanged rational valuations $h_{AB} = 1/2$, $h_{BC} = 1/3$, and $h_{CA} = 1/2$. `StreamingCochainMonitor` verified exactness on edges 0 and 1, then detected cycle closure on edge 2 with circulation defect $D_1 h = 4/3 \ne 0$. The monitor computed the certified exact rational $\ell^1$ repair distance $\Phi(h) = 4/3$ and dual witness $z = [1, 1, 1]$.
 
 4. **Test 4: Composable LGGG Certification (`test4_composable_lggg.json`):**
-   The sorting swarm was updated to enforce a boundary-sufficient schema retaining precondition flags (`preserve_ties: true`). `StreamingFiberMonitor` processed both states without collision, maintained $\Delta_E = 0$ across all steps, and certified final contract status `COMPOSABLE_LGGG`.
+   The sorting swarm was updated to enforce a boundary-sufficient schema retaining precondition flags (`preserve_ties: true`). `StreamingFiberMonitor` processed both supplied states without a report collision. The historical receipt labels this `COMPOSABLE_LGGG`, but does not record the stage verdicts needed to recompute $\Delta_E$. The revised replay establishes only `NO_COLLISION_OBSERVED`.
 
 ### 5.3 Formal Gluing and Defect Theorems
 
@@ -259,10 +259,10 @@ From the repository root:
 
 ```console
 # 1. Run Volume VIII standalone companion Python tests:
-python -m unittest papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests/test_lggr_viii_core.py -v
+python -m unittest discover -s code/tests -v
 
 # 2. Build and verify mirrored Lean 4 package:
-cd papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4
+cd lean4
 lake build
 ```
 

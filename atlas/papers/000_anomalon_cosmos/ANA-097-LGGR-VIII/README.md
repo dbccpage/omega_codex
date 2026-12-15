@@ -28,3 +28,5 @@ cd lean4 && lake build
 ## Anomalon integration (2026-12-15)
 
 Run from this directory. The streaming fiber monitor now distinguishes `NO_COLLISION_OBSERVED` from `REPORT_INSUFFICIENT`; neither status alone certifies a global verdict. Historical receipt labels are translated on replay, not rewritten. The cochain monitor supports a simple directed chain of at most two edges and its triangle closure, with positive rational weights; other graphs are refused. Replay checks supplied records and selected derived quantities, not provider provenance or independent execution of untrusted completions. No live model calls or new Lean build are claimed.
+
+Reports and protected queries are normalized JSON data (string object keys; encode exact rationals as strings under a declared schema), with unique state IDs within each fixed-scope stream. Changing the report/query definitions requires a new stream.

@@ -1,6 +1,5 @@
 """
-Unit tests for LGGR Volume VII (`lggr_vii_core.py`) and its bridge to the root
-`lggr` package.
+Unit tests for the standalone LGGR Volume VII rational companion.
 """
 
 from __future__ import annotations

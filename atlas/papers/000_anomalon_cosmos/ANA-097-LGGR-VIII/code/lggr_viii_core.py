@@ -48,6 +48,24 @@ def canonical_json(obj: Any) -> str:
     return json.dumps(obj, sort_keys=True, separators=(",", ":"), allow_nan=False)
 
 
+def _json_snapshot(value: Any) -> Any:
+    """Normalize a declared JSON report, rejecting Python-only coercions."""
+    def validate(v):
+        if type(v) in (str, int, float, bool, type(None)):
+            return
+        if type(v) is list:
+            for item in v:
+                validate(item)
+            return
+        if type(v) is dict and all(type(key) is str for key in v):
+            for item in v.values():
+                validate(item)
+            return
+        raise TypeError("stream reports and queries must be JSON data with string object keys")
+    validate(value)
+    return json.loads(canonical_json(value))
+
+
 def sha256_digest(data: str | bytes) -> str:
     """Compute standard hex SHA256 digest."""
     if isinstance(data, str):
@@ -83,6 +101,7 @@ class StreamingFiberMonitor:
         self.scope_id = scope_id
         self.fibers: Dict[str, List[ObservedState]] = {}
         self.observed_states: List[ObservedState] = []
+        self.state_ids: Set[str] = set()
         self.collision: Optional[Dict[str, Any]] = None
         self.status: str = "NO_COLLISION_OBSERVED"
 
@@ -96,7 +115,9 @@ class StreamingFiberMonitor:
         """Observe a newly arrived state with its boundary report and protected query."""
         step_index = len(self.observed_states)
         # Store snapshots rather than references to caller-owned mutable records.
-        report, query = deepcopy(report), deepcopy(query)
+        if not isinstance(state_id, str) or not state_id or state_id in self.state_ids:
+            raise ValueError("state_id must be nonempty and unique within the stream")
+        report, query = _json_snapshot(report), _json_snapshot(query)
         report_key = canonical_json(report)
         query_key = canonical_json(query)
 
@@ -109,6 +130,7 @@ class StreamingFiberMonitor:
             query_key=query_key,
         )
         self.observed_states.append(new_state)
+        self.state_ids.add(state_id)
 
         # Check existing fiber for collisions
         fiber_states = self.fibers.setdefault(report_key, [])
@@ -172,8 +194,8 @@ class StreamingFiberMonitor:
         left_rep = self.collision["left"]["report"]
         right_rep = self.collision["right"]["report"]
         # Invariance: f(p(x)) == f(p(y)) while q(x) != q(y)
-        f_left = canonical_json(f(deepcopy(left_rep)))
-        f_right = canonical_json(f(deepcopy(right_rep)))
+        f_left = canonical_json(_json_snapshot(f(deepcopy(left_rep))))
+        f_right = canonical_json(_json_snapshot(f(deepcopy(right_rep))))
         left_q = canonical_json(self.collision["left"]["query"])
         right_q = canonical_json(self.collision["right"]["query"])
         return (f_left == f_right) and (left_q != right_q)
@@ -184,8 +206,8 @@ class StreamingFiberMonitor:
             return {"has_collision": False, "disagreement_found": False}
         left_state = self.collision["left"]
         right_state = self.collision["right"]
-        ev_left = canonical_json(evaluator(deepcopy(left_state["report"])))
-        ev_right = canonical_json(evaluator(deepcopy(right_state["report"])))
+        ev_left = canonical_json(_json_snapshot(evaluator(deepcopy(left_state["report"]))))
+        ev_right = canonical_json(_json_snapshot(evaluator(deepcopy(right_state["report"]))))
         # Because reports match, ev_left must equal ev_right
         ev_matches_report = (ev_left == ev_right)
         # At least one must disagree with the ground truth query

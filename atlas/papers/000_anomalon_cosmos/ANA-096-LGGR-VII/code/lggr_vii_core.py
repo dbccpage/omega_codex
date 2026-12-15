@@ -17,8 +17,7 @@ Implements:
 4. Constructive m-context packing transformation from a normalized signed
    extension q = u - n to a dominated local subdistribution gamma satisfying
    1 - sum(gamma) <= (m - 1) * N(q).
-5. Bridge to the root lggr package (decoder/collision, signed history composition,
-   L1 primal/dual repair, cochain classification, and chain-retraction reflection).
+5. Exact primal/dual certificate checks against the canonical Lean fixture vectors.
 """
 
 from __future__ import annotations
@@ -424,7 +423,7 @@ def verify_scaled_optima(table, certificate, dual_scale):
 
 
 def verify_pstar_separation_Summary() -> Dict[str, Any]:
-    """Verify the exact algebraic properties of p_* and its comparison with Q_{5/8}."""
+    """Verify rational primal/dual optima and compare p_* with Q_{5/8}."""
     p_star = build_pstar_behavior()
     is_ns = verify_three_party_no_signalling(p_star)
     cf_pstar, n_pstar = verify_scaled_optima(p_star, PSTAR_CERTIFICATE, 2)

@@ -358,6 +358,18 @@ class TestLggrVIIICore(unittest.TestCase):
         monitor.observe(state_id="y", report={"r": [1]}, query=False)
         self.assertEqual(monitor.collision["left"]["report"], {"r": [1]})
 
+    def test_report_json_domain_and_duplicate_state(self) -> None:
+        m = viii.StreamingFiberMonitor()
+        with self.assertRaises(TypeError):
+            m.observe(state_id="x", report={1: "coerced"}, query=True)
+        with self.assertRaises(ValueError):
+            m.observe(state_id="x", report=float("nan"), query=True)
+        m.observe(state_id="x", report={"a": 1, "b": 2}, query=True)
+        with self.assertRaises(ValueError):
+            m.observe(state_id="x", report={"b": 2, "a": 1}, query=False)
+        m.observe(state_id="y", report={"b": 2, "a": 1}, query=False)
+        self.assertEqual(m.status, "REPORT_INSUFFICIENT")
+
 
 if __name__ == "__main__":
     unittest.main()
