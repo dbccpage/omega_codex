@@ -1,9 +1,32 @@
 # 007_quantum_computing Claim Ledger
 
 **AuthorityEffect:** None.  
-**Scope:** Draft claim registry for `007_quantum_computing`.
+**Date:** 2026-12-14.
 
-| Claim ID | Statement | Status | Evidence / Witness | Unresolved Obligation |
-| --- | --- | --- | --- | --- |
-| `QC-C01` | _Pending initial claim population._ | `UNRESOLVED` | None yet | Author claim and supporting evidence |
+Statuses are the strings `evaluate_nodes` returns. `CHECK_FAILED` did not occur on the run recorded in the change log. `FINITE_PLANT_ONLY` and `NOT_DERIVED` are refusals to use a stronger label. They are not `PROVED_LEAN`.
 
+| Claim ID | Mathematical statement | Origin | Assumptions | Lean declaration | Python check | Status | Limitations |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| QC-ROOT-01 | The MUB sub-check has no derivation. A proposed value, including 3, is refused. DAG node `QC-ROOT-01` stays `ESTABLISHED_ON_DECLARED_TERMS` and was not re-proved. | This module. The DAG status was not edited. | `proposed is None`, or any other object. | Not run | `mub6_status` | `NOT_DERIVED` | The sub-check does not state a MUB count. The node is not unresolved. |
+| QC-H1-01 | Length 2, gap witness 1, twist \(+1\): on-site Pfaffian product \(+1\), intersite product \(-1\). | `algebraic_parity_or_refuse` | Those three arguments. | Existing `kitaev_ring_parity_product_separates_all_L`, not re-run | `evaluate_nodes` | `EXACT_FINITE_CHECK` | Not every \(L\ge 2\). The gap integer is not a spectrum. |
+| QC-H1-02 | The 8-edge enumeration returns 32 closed records, 8 coboundary records, 4 loop classes, minimum nontrivial weight 2. | `torus_closed_split` | That carrier. | Existing torus theorems, not re-run | `evaluate_nodes` | `EXACT_FINITE_CHECK` | Not joined to \((2-1)/2=0\). Not "8 coboundary classes." |
+| QC-H1-03-slots | Three absent M-R6 slots are named, and `OPEN` is assigned only when the missing tuple is exactly those three names. | `m_r6_bridge_or_refuse` | All three arguments `None`. | None added | `evaluate_nodes` | `OPEN` | Different from the bridge refusal. A different missing tuple is `CHECK_FAILED`. |
+| QC-H1-03-bridge | Three non-`None` placeholders still name `bridge_lemma`. | Same function | Three occupied slots. | None added | `evaluate_nodes` | `OPEN` | Not an InAs–Al bound. |
+| QC-H1-GATE | `quarter` is exposure-dominated and `sixteenth` is not. No laboratory argument is read. | `exposure_dominated` | The two imported carriers. | `QcLimitsSchedules.lean`, not re-run | `evaluate_nodes` | `OPEN` | `OPEN` only for that split. The detail is the two booleans. Domination is not the cease-point. |
+| QC-H2-01 | \(M(M-1)/2\) is 6, 3, and 0 at \(M=4,3,1\). The status requires all three returned values. | This module | Non-negative int \(M\). | Octahedron theorem not run | `unordered_pairs` | `EXACT_FINITE_CHECK` | Not a noise theorem. Not the puncture mass. The detail stores the three returned integers. |
+| QC-H2-02 | `d2Burst` decoder margin \(-8\) stops; `d2Idle` margin \(0\) does not; cooling margins agree. `d31Idle` has 15 slots and does not stop. `d7Heavy` stops. | Declared `H2Account` integers | Those five accounts. | `QcLimitsSchedules.lean`, not re-run | `decoder_margin` | `EXACT_FINITE_CHECK` | Sufficient stop, not a threshold theorem. Not Rust's error at distance 0. |
+| QC-H2-03-cool | `coolShort` cooling margin \(-19\), decoder margin \(1500\), stop true. | Same | That account. | Same Lean file, not re-run | `cooling_margin` | `EXACT_FINITE_CHECK` | The cooling disjunct, not a cryostat measurement. |
+| QC-H2-03-phase | No phase-resolution record is defined. | This module | `record is None`, or any object. | None | `phase_precision_ceiling` | `NOT_DERIVED` | Not the cooling margin. |
+| QC-H2-GATE | Distance 15 is not a named account. | `named_accounts_for_distance` | The five accounts above. | None | `evaluate_nodes` | `OPEN` | Not a \(d=7\to 15\to 31\) experiment. |
+| QC-H3A-01 | Each of the three barrier names, with no proof object, is `NOT_DERIVED`. A supplied object is not checked. | Names only | The name is one of the three. | `F2WitnessTrichotomy.lean` does not state these barriers | `barrier_status` | `NOT_DERIVED` | Three reasons, not one. Not a separation. |
+| QC-H3A-02 | LP and SDP gaps were not recomputed. | Not run |  | `ExactWitnesses.lean`, not re-run | Not run | Not run | Left open. Gap 0 on a grid is not restated as a new result. |
+| QC-H3A-GATE | The unflipped three-bit plant holds. The flip fails. `weight_match_with_parity_mismatch` fails. `parity_match_with_weight_mismatch` fails. | Recomputed weight and parity | Three booleans. | `certificateHolds`, not re-run | `certificate_holds` | `FINITE_PLANT_ONLY` | Not a polynomial-time solver. `even_weight` is separate. |
+| QC-H3B-01 | Sign-problem and Hubbard statements were not recomputed. | Not run |  | Not run | Not run | Not run | Cited only as a dependency that this pass did not check. |
+| QC-H3B-02-query | Enumeration matches the counting criterion for each \(n=1..6\). At \(n=4\), budget 2 returns false and budget 3 returns true. | Counting criterion plus the miss-only recursion | Unique marked index. \(n\le 6\) for the search. | None | `enumeration_matches_counting_bound` | `EXACT_FINITE_CHECK` | The detail is the six returned booleans and the two returned budgets. Not a quantum query bound. \(n=7\) raises `enumeration_ceiling_n_6` from both functions. |
+| QC-H3B-02-factor | `factoring_in_p(None)` returns false. A device-failure flag does not change that. | This module | `record is None`, or a supplied object. | None | `factoring_in_p` | `OPEN` | The detail is that returned false. Not `P` versus `NP`. |
+| QC-H3B-02-sim | \(K(1,0)=(1,1)\). Its Born weights are \(1/2,1/2\). The weights of \((1,0)\) are \(1,0\). \(K^\top K=2I\) and \(KXK=2Z\). | One matrix \(K\) and one \(2\times 2\) product | That one gate and those two vectors. | None | `hadamard_integer_on_zero` | `EXACT_FINITE_CHECK` | Not Gottesman–Knill. The detail stores the weights, the gram, and \(KXK\). |
+| QC-H3B-02-quantum | Quantum query lower bound is refused. Domain 0 is a `ValueError`. | This module | Positive int, or 0. | None | `quantum_query_lower_bound` | `NOT_DERIVED` | Separate from the classical count. |
+| QC-ROOT-02 | Finite Fock and Ising algebra were not recomputed. | Not run |  | Not run | Not run | Not run | The one- and two-mode CAR check is FL-COV-01 in the Majorana ledger. It does not discharge this node. |
+| QC-SYNTH-01 | Three absent witnesses yield three `OPEN` cells. Collapsing them is refused. | `regime_row` | A triple of witnesses. | None | `evaluate_nodes` | `OPEN` | Not a joint verdict. |
+
+`QC-H2-01` does not include the stabilizer octahedron. That sentence remains in `IsingMajoranaBraiding.lean` and was not run.
