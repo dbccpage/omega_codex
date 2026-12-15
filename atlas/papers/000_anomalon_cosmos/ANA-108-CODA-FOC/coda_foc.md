@@ -137,10 +137,14 @@ any mathematical classification.
 
 $\Phi_1$ and the corresponding norm on $Q_2$ are well-defined attained norms.
 
-**Proof.** In finite dimension, the repair subspace $M$ is closed. The value at $m=0$ is $\|x\|_{1,w}$. By the reverse triangle inequality, every $m\in M$ with $\|m\|_{1,w}>2\|x\|_{1,w}$ has $\|x+m\|_{1,w}>\|x\|_{1,w}$. Therefore the infimum may be restricted to the compact set $M\cap\{m:\|m\|_{1,w}\le 2\|x\|_{1,w}\}$ (the intersection of a closed subspace with a compact ball [1, 4]), on which the continuous objective attains its minimum. Definiteness ($\Phi_1([x]) = 0 \iff x \in M_1$), homogeneity, and the triangle inequality follow standard quotient norm properties [1, 4]. The identical argument applies to $(C_2, M_2)$ and $\Gamma_2$. □
+**Proof.** In finite dimension over $\mathbb R$, the repair subspace $M$ is closed. The value at $m=0$ is $\|x\|_{1,w}$. By the reverse triangle inequality, every $m\in M$ with $\|m\|_{1,w}>2\|x\|_{1,w}$ has $\|x+m\|_{1,w}>\|x\|_{1,w}$. Therefore the infimum may be restricted to the compact set $M\cap\{m:\|m\|_{1,w}\le 2\|x\|_{1,w}\}$ (the intersection of a closed subspace with a compact ball [1, 4]), on which the continuous objective attains its minimum. Definiteness ($\Phi_1([x]) = 0 \iff x \in M_1$), homogeneity, and the triangle inequality follow standard quotient norm properties [1, 4]. The identical argument applies to $(C_2, M_2)$ and $\Gamma_2$. □
+
+FOC-T1 is attainment in finite-dimensional real normed spaces. Compactness of a closed ball is not available as a theorem about rational vector spaces. When the data are rational, attainment of a rational solution is the content of the linear-programming argument in FOC-T2, not a corollary of FOC-T1. Aleph's finite integer and rational specializations, including `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`, `fm/lean/Aleph/0.4.1.13.5.ResidualDistance.lean`, and `fm/lean/Aleph/1.0.0.0.4.FiniteN3ResidualDual.lean`, were opened as finite statements. They are not a mechanized proof of unrestricted finite-dimensional strong linear-programming duality.
 
 In words: the leftover is the distance from the vector to the repair subspace,
-and in finite dimensions a nearest point exists.
+and in real finite dimensions a nearest point exists. A projection representative
+need not be that nearest point. ANA-101 records $C(a,b)=(a+2b,0)$ and $x=(0,1)$,
+where $\|x-Cx\|_1=3$ and the distance to $\operatorname{im} C$ is $1$.
 
 ### Theorem FOC-T2 — full-subspace duality
 
@@ -343,6 +347,18 @@ $\Phi_1([x])=0$, then $x\in\operatorname{im} d_0$, so $x=d_0 f$ for some $f$.
 Then $d_1 x=d_1 d_0 f=0$ by the cochain condition. Setting $u=0$ in the
 definition of $\Gamma_2$ gives $\Gamma_2([0])\le\|0+a_2 0\|_{1,w_2}=0$. Since
 $\Gamma_2\ge 0$, $\Gamma_2([d_1 x])=0$. The three cases partition the attainable value pairs and therefore classify every valid defect uniquely. □
+
+The $\Gamma_2$ of this paper is repaired closure,
+
+$$\Gamma_{\mathrm{repair}}([d_1 x])=\min_u\|d_1 x+a_2 u\|_1.$$
+
+ANA-110 uses the same printed name for a different quantity, raw closure $\Gamma_{\mathrm{raw}}([x])=\|d_1 x\|_1$. The two names are not unified here.
+
+**Counterexample.** Take $C^0=0$, $C^1=C^2=\mathbb Q$, $d_0=0$, $d_1=I$, $a_2=I$, and $x=1$. Then $\Phi_1([x])=1$, raw closure is $1$, and repaired closure is $0$. ANA-108 classifies the packet as CoherentResidual. ANA-110 classifies raw closure $1$ as ActiveClosureFailure. Both labels match their own definitions.
+
+Write $M_1=\operatorname{im} d_0$ and $M_2=\operatorname{im} a_2$. Raw closure descends to a map $\kappa:C^1/M_1\to C^2$. Repaired closure descends to $\bar\kappa:C^1/M_1\to C^2/M_2$. Then $\ker\kappa\subseteq\ker\bar\kappa$, and the kernels agree exactly when $\operatorname{im} d_1\cap M_2=\{0\}$. The exact sequence $0\to H^1_{\mathrm{raw}}\to H^1_{\mathrm{repair}}\to\operatorname{im} d_1\cap M_2\to 0$ is a proposed algebraic bridge. It is not a Lean result in this repository.
+
+Aleph already records a finite-list boundary in `fm/lean/Aleph/0.4.1.13.5.ResidualDistance.lean`: `gammaRepair_le_gammaRaw`, `zero_tests_on_image_iff`, and `intersection_eq_zero_of_hit`. Those declarations compare integer lists under their stated hypotheses. They do not construct a general differential $d_1$, and they are not the exact sequence above.
 
 A diagnostic label is not an authorization. In particular, a coherent residual
 is a vector whose next defect vanishes in the quotient. It is not an assertion

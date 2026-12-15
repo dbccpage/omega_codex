@@ -2,7 +2,7 @@
 
 **Package:** *Local Green, Global Red II: Organizational Evaluator Gluing*
 
-**Version:** 1.3.1
+**Version:** 1.3.2
 
 **Date:** 2026-10-15
 
@@ -18,7 +18,7 @@ witness checked by the suite.
 | Authority lacks accountability | refuse the declared closure | bind both owner properties |
 | Accountability lacks authority | refuse the declared closure | bind both owner properties |
 | Boundary name or token is empty | reject the malformed cut | supply nonempty fields |
-| One validator copies the global evaluator while a peer fails | compare the complete local product with `E_G` and refuse a false collapse result | require product alignment on every sampled trace |
+| One validator copies the global evaluator while a peer fails | compare the complete local product with `E_G` and refuse to call that sample product agreement | require product alignment on every sampled trace |
 | Passing agreement lacks adequacy support | keep the result non-certifying | even declared adequacy remains diagnostic |
 | Three defects are added to obtain -3 | flag departure from the defect range | use Shapley attribution for a declared value function |
 | Weak representation is offered as factorization | exhibit the finite counterexample | require product sufficiency |

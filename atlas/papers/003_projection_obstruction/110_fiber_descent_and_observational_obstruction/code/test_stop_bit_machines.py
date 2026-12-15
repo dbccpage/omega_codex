@@ -251,3 +251,44 @@ def test_state_trace_indistinguishability_defeats_state_trace_reader() -> None:
         )
         is False
     )
+
+
+def test_cross_paper_reports_horizon_and_overrefinement() -> None:
+    stop_bits = SBM.stop_bit_report(depth=64)
+    assert stop_bits == {"b_c": 1, "b_r": 1, "b_z": 0, "b_p": 0}
+    assert SBM.is_sufficient_report(stop_bits) is False
+    assert SBM.report_kernel_equals_demand(stop_bits) is False
+
+    two_bit = SBM.two_bit_disposition_report()
+    assert two_bit == {
+        "b_c": (0, 0),
+        "b_r": (0, 1),
+        "b_z": (1, 0),
+        "b_p": (1, 1),
+    }
+    assert SBM.report_image_size(two_bit) == 4
+    assert SBM.is_sufficient_report(two_bit) is True
+    assert SBM.report_kernel_equals_demand(two_bit) is True
+
+    names = SBM.identity_report()
+    assert SBM.is_sufficient_report(names) is True
+    assert SBM.report_kernel_equals_demand(names) is True
+
+    wider = SBM.identity_report(SBM.overrefined_machines())
+    assert set(wider) == {"b_c", "b_r", "b_z", "b_p", "b_silent"}
+    assert SBM.is_sufficient_report(wider, machines=SBM.overrefined_machines()) is True
+    assert SBM.report_kernel_equals_demand(wider, machines=SBM.overrefined_machines()) is False
+    assert SBM.sufficient_need_not_match_answer_kernel() is True
+
+    assert SBM.B_DELAYED.name not in SBM.ALL_MACHINES
+    assert SBM.horizon_stop_bit(SBM.B_DELAYED, 2) == 0
+    assert SBM.horizon_stop_bit(SBM.B_DELAYED, 4) == 1
+    delayed_run = SBM.run_machine(SBM.B_DELAYED, depth=4)
+    assert delayed_run.halting_step == 4
+    assert delayed_run.configurations[2] == SBM.Configuration(state="q2", tape="")
+    assert delayed_run.configurations[4] == SBM.Configuration(state=SBM.HALT_ACCEPT, tape="")
+    with pytest.raises(ValueError, match="horizon"):
+        SBM.horizon_stop_bit(SBM.B_DELAYED, -1)
+
+    assert SBM.state_trace_report_fails(SBM.B_P, SBM.B_SILENT, depth=64) is True
+    assert SBM.state_trace_report_fails(SBM.B_Z, SBM.B_P, depth=64) is False

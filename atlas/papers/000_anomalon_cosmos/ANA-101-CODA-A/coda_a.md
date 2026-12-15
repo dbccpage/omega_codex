@@ -257,14 +257,13 @@ The Lean file `T03ToyAnomalonWitness.lean` formalizes a constructible pure-resid
 
 ## 5.1. Declared boundary and finite cokernel retention
 
-### Declared commitment A-T8 — The Anomalon Boundary
+### Historical commitment A-T8 — retired from the active account
 
-A-T8 is a declared ontological commitment, not a theorem. Its formula is
-$\mathrm{Real}_0=\text{Primitive Difference}\cup\text{Structure}$.
-Here Primitive Difference names a nonzero declared obstruction, and Structure
-names what persists, composes, stabilizes, or records it. This vocabulary supplies
-no additional mathematical hypothesis or proof. The former theorem label was
-withdrawn on 2026-09-23; no external implementation is offered as evidence.
+A-T8 remains in the historical record. It is not a theorem, and it is not part of the active foundational account. Its formula was
+
+$$\mathrm{Real}_0=\text{Primitive Difference}\cup\text{Structure}.$$
+
+ANA-666 One does not supply that partition. Primitive Difference in the formula already names a nonzero obstruction posterior to a declared evaluation. It is not a witnessed difference supplied before evaluation, and it is not `Aleph.Obstruction.O`. Structure, in that historical note, names what persists, composes, stabilizes, or records that obstruction. The formula is not a hypothesis of A-T1 through A-T7 or of A-T9. The former theorem label was withdrawn on 2026-09-23.
 
 ### Theorem A-T9 — finite cokernel retention
 
@@ -297,6 +296,16 @@ $\operatorname{im}C=\operatorname{im}d_0$ and claimed invariance under arbitrary
 optimization. Its counterexample is $V=W=\mathbb Q$, $C=I$, $d_0=d_1=0$,
 $x=1$: the quotient distance is $1$ but $x-Cx=0$. Also, $\ker C$ is related
 to the quotient by an isomorphism, not a literal inclusion.
+
+Three quantities stay distinct when $\operatorname{im} C=\operatorname{im} d_0$. The class $[x]\in V/\operatorname{im} C$ is an element of a quotient. The vector $x-Cx\in\ker C$ is one representative of that class, the section of the chosen projection. The number $\min_f\|x-d_0 f\|_1$ is a magnitude. A-T9 identifies the class with $x-Cx$. It does not say that this representative realizes the minimum norm.
+
+**Regression.** Let $C:\mathbb Q^2\to\mathbb Q^2$ be $C(a,b)=(a+2b,0)$. Then $C^2=C$, and $\operatorname{im} C=\{(t,0):t\in\mathbb Q\}$. For $x=(0,1)$,
+
+$$
+Cx=(2,0),\qquad x-Cx=(-2,1),\qquad \|x-Cx\|_1=3.
+$$
+
+The distance from $x$ to $\operatorname{im} C$ is $\min_t |t|+1=1$, attained at $t=0$. A canonical representative relative to this projection is not a minimum-norm representative. If $d_0$ is chosen so that $\operatorname{im} d_0=\operatorname{im} C$, A-T9 still gives $\Phi_1([x])>0$ and $x-Cx\neq 0$, while $\Phi_1([x])=1\neq 3=\|x-Cx\|_1$.
 
 **Evidence scope.** `code/tests/test_a_t9_retention.py` checks this counterexample,
 the running example, and seeded finite rational instances. A-T9 has a prose
@@ -338,7 +347,7 @@ Adversarial tests include: leftover $(0,4)$ on the running projection; a nilpote
 
 ## 7. Limitations
 
-A-T1–A-T7 are dimension-independent algebraic statements; the Lean quotient result for A-T7 establishes the underlying unique function, while scalar linearity is established in prose. A-T9 and the Python quotient-distance solver require finite rational coordinate spaces with the coordinate $\ell^1$ norm. A-T8 is a commitment without a mathematical proof.
+A-T1–A-T7 are dimension-independent algebraic statements; the Lean quotient result for A-T7 establishes the underlying unique function, while scalar linearity is established in prose. A-T9 and the Python quotient-distance solver require finite rational coordinate spaces with the coordinate $\ell^1$ norm. A-T8 remains a historical commitment. It is not a hypothesis of the active account.
 
 A cofiber of a closure functor is not constructed. Bicategories, higher simplicial duality, and an independent physical anomalon are not proved here. The toy witness in `T03ToyAnomalonWitness.lean` establishes existence only by construction within the finite toy taxonomy.
 

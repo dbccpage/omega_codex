@@ -6,25 +6,32 @@ from fractions import Fraction
 import pytest
 
 from lggr_iv_core import (
+    FiniteStageRecord,
     WitnessClassification,
     compute_x_n,
     verify_finite_stage,
     verify_compatibility,
     get_residue_thread,
     find_failing_stage_for_integer,
+    first_failing_stage,
     p_adic_valuation_2,
     adic_distance_to_completion_solution,
     classify_rational_witness,
     find_moving_witness_collision,
     try_stage_factor,
     descent_collision_iff,
+    stage_solution,
+    minimum_repair_cost,
+    rational_witness_torsion_checks,
+    stage_residue_is_negative_of_plus_third_class,
 )
 
 
 def test_first_few_terms():
     """Verify hand-calculated terms for n = 0, 1, 2, 3, 4, 5."""
     assert compute_x_n(0) == 0
-    assert compute_x_n(-1) == 0
+    with pytest.raises(ValueError, match="nonnegative"):
+        compute_x_n(-1)
     assert compute_x_n(1) == -1
     assert compute_x_n(2) == 1
     assert compute_x_n(3) == -3
@@ -80,8 +87,11 @@ def test_integral_global_red():
         mod = 2**failing_stage
         assert (3 * x + 1) % mod != 0
 
-    # Search limit bounded test
+    # Search limit bounded test. None means the horizon did not contain a failure.
     assert find_failing_stage_for_integer(1, search_limit=0) is None
+    exact = first_failing_stage(1)
+    assert find_failing_stage_for_integer(1, search_limit=exact - 1) is None
+    assert find_failing_stage_for_integer(1, search_limit=exact) == exact
 
 
 def test_p_adic_valuation_and_distance():
@@ -217,6 +227,78 @@ def test_finite_descent_moving_witnesses():
     assert both_stages.not_finite_descent
     assert both_stages.every_stage_collides
     assert both_stages.agrees
+
+
+def test_first_failing_stage_is_exact_valuation() -> None:
+    """first_failing_stage(x) = v_2(3x+1)+1, and the two divisibility postconditions hold."""
+    with pytest.raises(TypeError, match="Expected an integer"):
+        first_failing_stage(True)  # type: ignore[arg-type]
+    for x in range(-40, 41):
+        stage = first_failing_stage(x)
+        value = 3 * x + 1
+        assert value % (2**stage) != 0
+        assert value % (2 ** (stage - 1)) == 0
+        assert stage == p_adic_valuation_2(value) + 1
+
+
+def test_original_carrier_repair_cost_finite_control() -> None:
+    """n = 1..19 matches |x_n| to (2^n - (-1)^n)/3. The loop is not a proof for all n."""
+    for n in range(1, 20):
+        x_n = stage_solution(n)
+        modulus = 2**n
+        assert x_n == compute_x_n(n)
+        assert (3 * x_n + 1) % modulus == 0
+        assert abs(x_n) == minimum_repair_cost(n)
+        assert 2 * abs(x_n) <= modulus
+        for shift in range(-10, 11):
+            assert abs(x_n) <= abs(x_n + shift * modulus)
+
+
+def test_specific_rational_class_has_order_three_arithmetic() -> None:
+    """For omega = -1/3 only: 3*omega is an integer, and omega and 2*omega are not."""
+    three_is_integral, omega_not_integral, two_not_integral = rational_witness_torsion_checks()
+    assert three_is_integral is True
+    assert omega_not_integral is True
+    assert two_not_integral is True
+    assert 3 * Fraction(-1, 3) == -1
+    assert 2 * Fraction(-1, 3) == Fraction(-2, 3)
+
+
+def test_stage_residue_matches_negative_of_plus_third_class() -> None:
+    """Finite residues of x_n match the negation of the unique solution of 3r ≡ 1.
+
+    This checks the congruence class. It does not execute the Lean definition of thirdThread.
+    """
+    for n in range(1, 13):
+        assert stage_residue_is_negative_of_plus_third_class(n) is True
+
+
+def test_finite_stage_record_rejects_inconsistent_receipt() -> None:
+    """Direct construction is an evidence receipt and must match its derived fields."""
+    good = verify_finite_stage(3)
+    assert good.x_n == -3
+    with pytest.raises(ValueError, match="lhs must equal"):
+        FiniteStageRecord(
+            stage=1,
+            x_n=-1,
+            lhs=0,
+            rhs=-2,
+            modulus=2,
+            residue=1,
+            is_exact_identity=False,
+            is_locally_green=False,
+        )
+    with pytest.raises(ValueError, match="stage must be an integer"):
+        FiniteStageRecord(
+            stage=0,
+            x_n=0,
+            lhs=1,
+            rhs=1,
+            modulus=1,
+            residue=0,
+            is_exact_identity=True,
+            is_locally_green=True,
+        )
 
 
 def test_invalid_input_guards():

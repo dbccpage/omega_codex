@@ -41,7 +41,7 @@ class TrajectorySegment:
     actions: Tuple[str, ...]
     cost: float = 0.0             # Path cost C[gamma] >= 0
     risk: float = 0.0             # Path risk R[gamma] >= 0
-    proposal_prob: float = 1.0    # Proposal probability P_theta(gamma) in (0, 1]
+    proposal_prob: float = 1.0    # Proposal mass P_theta(gamma) in [0, 1]
     raw_action: float = 0.0       # Base action A[gamma] >= 0
     metadata: Dict[str, Any] = field(default_factory=dict, hash=False)
 
@@ -52,8 +52,10 @@ class TrajectorySegment:
             raise ValueError(f"Risk must be non-negative, got {self.risk}")
         if not np.isfinite(self.raw_action) or self.raw_action < 0:
             raise ValueError(f"Raw action must be non-negative, got {self.raw_action}")
-        if not np.isfinite(self.proposal_prob) or not (0.0 < self.proposal_prob <= 1.0):
-            raise ValueError(f"Proposal probability must be in (0, 1], got {self.proposal_prob}")
+        # Zero mass is a recorded path that adds nothing to a proposal-weighted
+        # sum. It is not the absence of an admitted path.
+        if not np.isfinite(self.proposal_prob) or not (0.0 <= self.proposal_prob <= 1.0):
+            raise ValueError(f"Proposal probability must be in [0, 1], got {self.proposal_prob}")
 
     @property
     def source(self) -> State:
@@ -640,6 +642,28 @@ class EPKMetrics:
 VALID_KERNEL_MODES: Set[str] = {"action", "proposal_cost_risk", "hybrid"}
 
 
+def defect_bounds(n: int, local: int, global_: int) -> dict[str, tuple[int, int]]:
+    """Exact NGD and EGD count bounds from sample size and two pass counts.
+
+    ``local`` and ``global_`` are integer pass counts, not rates. The returned
+    pairs are ``(lower, upper)``. Equal pass counts do not force zero
+    disagreement: ``defect_bounds(100, 80, 80)`` is NGD ``(0, 20)`` and EGD
+    ``(0, 40)``. These bounds do not recover a unique contingency table.
+    """
+    assert 0 <= local <= n
+    assert 0 <= global_ <= n
+    return {
+        "ngd": (
+            max(0, local - global_),
+            min(local, n - global_),
+        ),
+        "egd": (
+            abs(local - global_),
+            min(local + global_, 2 * n - local - global_),
+        ),
+    }
+
+
 class EvaluatedPathKernel:
     """Computes evaluated path kernels Z_theta and evaluates composition error."""
 
@@ -663,6 +687,11 @@ class EvaluatedPathKernel:
         The method is deliberately algebraic: signed weight defects are
         allowed, while every supplied scalar must be finite and the evaluator
         inputs must have their stated finite ranges.
+
+        Algebraic versus realizable. ``delta_e`` is accepted in ``{-1, 0, 1}``
+        even when ``e1 * e2 + delta_e`` is not in ``{0, 1}``. Those inputs are
+        not realizable global Boolean verdicts. This function evaluates the
+        polynomial identity and does not apply that extra Boolean gate.
         """
         e1_clean = _validate_binary_verdict(e1, "e1")
         e2_clean = _validate_binary_verdict(e2, "e2")
@@ -1058,6 +1087,7 @@ class DetectorAdequacyStatus(Enum):
     CONSTANT_GLOBAL_REJECT = "CONSTANT_GLOBAL_REJECT"      # E_g == 0 on all traces
     CONSTANT_GLOBAL_ACCEPT = "CONSTANT_GLOBAL_ACCEPT"      # E_g == 1 on all traces
     CONSTANT_LOCAL_PRODUCT_ZERO = "CONSTANT_LOCAL_PRODUCT_ZERO"  # E_1 * E_2 == 0 on all traces
+    CONSTANT_LOCAL_EVALUATOR = "CONSTANT_LOCAL_EVALUATOR"  # E_1 is constant or E_2 is constant
 
 
 AdequacyWarning = DetectorAdequacyStatus
@@ -1087,6 +1117,13 @@ class DetectorAdequacyGuard:
         all_e2_fail = all(t.e2 == 0 for t in triples)
         if all_e1_fail or all_e2_fail:
             warnings.append(DetectorAdequacyStatus.ALL_REJECTING)
+
+        # One local evaluator can be constant while the other varies.
+        # Constant acceptance is not covered by ALL_REJECTING.
+        e1_constant = len({t.e1 for t in triples}) == 1
+        e2_constant = len({t.e2 for t in triples}) == 1
+        if e1_constant or e2_constant:
+            warnings.append(DetectorAdequacyStatus.CONSTANT_LOCAL_EVALUATOR)
 
         all_local_prod_zero = all(t.local_product == 0 for t in triples)
         if all_local_prod_zero and not (all_e1_fail or all_e2_fail):

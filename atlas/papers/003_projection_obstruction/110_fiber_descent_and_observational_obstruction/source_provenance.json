@@ -1,0 +1,49 @@
+{
+  "source_commit": "bc514db18c3e89eb996f310830e5a048451e6eeb",
+  "authority_effect": "None",
+  "genesis_effect": "None",
+  "recorded_before_retirement": true,
+  "hash_command": "git hash-object",
+  "files": [
+    {
+      "path": "atlas/papers/003_projection_obstruction/110_set_theoretic_fiber_descent/README.md",
+      "git_blob": "9a1d30d020141fe2c71a2fbdb46a7d3890edd080",
+      "disposition": "Navigation replaced by a relocation README after the new tests passed. Mathematical content moved into paper.md sections 1-4."
+    },
+    {
+      "path": "atlas/papers/003_projection_obstruction/110_set_theoretic_fiber_descent/set_theoretic_fiber_descent.md",
+      "git_blob": "0ae319faac9527736734d05b4f4717d926078ffd",
+      "disposition": "Retired as an active manuscript. Fiber law, selected map, six readings, TFQM population pointer, and the historical J011 fence were consolidated. The uniqueness sentence was not kept."
+    },
+    {
+      "path": "atlas/papers/003_projection_obstruction/120_indefinite_metric_split/README.md",
+      "git_blob": "dd7d04b673a682d4f4c5965dab28c86f5b32b72e",
+      "disposition": "Navigation replaced by a relocation README after the new tests passed."
+    },
+    {
+      "path": "atlas/papers/003_projection_obstruction/120_indefinite_metric_split/indefinite_metric_split.md",
+      "git_blob": "922bd7735adde3e7e2621bcea9157d24bef7cc2a",
+      "disposition": "Retired as an active manuscript. The plane split and the missing-Regge-script disclosure were consolidated into paper.md section 5. No superspace theorem was added."
+    },
+    {
+      "path": "atlas/papers/003_projection_obstruction/130_stop_bit_fiber_collisions/README.md",
+      "git_blob": "a9b66b058d676049e291f668358afe18a8ddb31c",
+      "disposition": "Navigation replaced by a relocation README after the new tests passed."
+    },
+    {
+      "path": "atlas/papers/003_projection_obstruction/130_stop_bit_fiber_collisions/stop_bit_fiber_collisions.md",
+      "git_blob": "a613961b261d36f610c860329ded787b0a0bca94",
+      "disposition": "Retired as an active manuscript. Machines, horizon witnesses, silent cycle, and the PO-023 fence were consolidated. The sentence that a sufficient report must be constant within each answer class was not kept."
+    },
+    {
+      "path": "atlas/papers/003_projection_obstruction/130_stop_bit_fiber_collisions/code/stop_bit_machines.py",
+      "git_blob": "8172a78a543a6ee295dfa9007d73cc8892bd3d89",
+      "disposition": "Moved to 110_fiber_descent_and_observational_obstruction/code/stop_bit_machines.py. Simulator behavior retained. Horizon wording, two-bit tag, kernel comparison, delayed halt, and state-trace failure were added. No second simulator remains."
+    },
+    {
+      "path": "atlas/papers/003_projection_obstruction/130_stop_bit_fiber_collisions/code/test_stop_bit_machines.py",
+      "git_blob": "3ab244bf5654e275783a074ac9d1b850b0a1661e",
+      "disposition": "Moved to 110_fiber_descent_and_observational_obstruction/code/test_stop_bit_machines.py. Original assertions retained. Cross-paper controls appended."
+    }
+  ]
+}

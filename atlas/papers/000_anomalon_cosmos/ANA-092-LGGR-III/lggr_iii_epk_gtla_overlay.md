@@ -6,7 +6,7 @@
 
 **Author:** Jeremy H. Carroll  
 **Date:** 2026-10-15  
-**Version:** 1.5.2  
+**Version:** 1.5.3  
 **License:** CC-BY-4.0  
 
 </div>
@@ -59,6 +59,20 @@ conditionally in prose, not fully mechanized in Lean. The six-role
 interpretation is a recording convention, not an empirical adequacy result,
 and the related-work comparisons do not identify this model with another
 theory. These are the standing caveats for every result below.
+
+## 2.1 One compositional failure
+
+The central failure in this package is a byte-order mismatch. Let the domain be the integers \(0,\ldots,2^{16}-1\). The producer encodes \(x=256a+b\) as the big-endian pair \(p(x)=(a,b)\). The consumer reads a pair as a little-endian integer \(c(a,b)=a+256b\). Both maps are injective on the pairs they use. Their direct composition is not the identity: \(258=256\cdot 1+2\) is encoded as \((1,2)\) and decoded as \(513\). Direct agreement holds exactly when \(a=b\), so \(256\) of the \(65536\) domain values pass and the failure fraction is \(255/256\). The transport \(\tau(a,b)=(b,a)\) reverses the two bytes. On this domain, \(c\circ\tau\circ p\) is the identity, so every transported value passes.
+
+The same picture separates three situations.
+
+1. **Incompatible transport of two injective encodings.** Here \(p\) and the little-endian reading are both injective, and the failure is the missing transport. Reversing the bytes repairs every value in this finite domain.
+2. **Fiber obstruction.** A report can identify states that require different answers. If \(x\sim y\) while the required verdicts differ, no evaluator descends to that quotient. That is Theorem 3. It is not the same fact as a missing byte swap.
+3. **Numerical collapse of a nonzero quantity to float zero.** In binary64, \(\exp(-1000)=0\) and \(\exp(-500)^2=0\). Those float zeros are not verified kernel equalities, and they are not exact mathematical zeros.
+
+The transport criterion is a specialization of existing fiber-descent mathematics, not a new theorem. Let \(p:X\to R\) and \(q:X\to S\) be realized encodings, and let \(\tau\) send the realized image of \(p\) into \(S\). Then \(q=\tau\circ p\) on that image if and only if \(p(x)=p(y)\) implies \(q(x)=q(y)\). Transport between the two realized images is invertible if and only if the kernels agree: \(p(x)=p(y)\) if and only if \(q(x)=q(y)\). The path-level composition theorem is Volume I, Theorem 1, the evaluated path-kernel identity [8]. This paper does not re-derive it.
+
+The exhaustive control is the production fixture `code/byte_order_transport.py`: encode big-endian, decode little-endian, transport by reversing bytes, on `range(2**16)`. It records `direct_pass = 256`, `transported_pass = 65536`, and failure fraction \(255/256\). The Lean companion checks the same `Nat` arithmetic. `bigEndian 1 2 = 258`, `littleEndian 1 2 = 513`, and `littleEndian 2 1 = 258`, through `LGGR3.direct_agreement_iff` and `LGGR3.transport_repairs`. Those declarations are not an additional claim-ledger row.
 
 ## 3. Finite evaluator calculus
 
@@ -159,7 +173,7 @@ $$
 D = N_+ - N_-, \qquad M = N_+ + N_- = \sum_{i=1}^n |\Delta_E(v_i)|.
 $$
 
-While $D=0$ allows interior cancellations ($N_+ = N_- > 0$), $M=0$ is strictly equivalent to pointwise agreement $\Delta_E(v_i)=0$ on every item of the observed sample. For nonnegative weights $w_i \ge 0$, the weighted sum $\sum_i w_i |\Delta_E(v_i)| = 0$ certifies agreement on the positive-weight support. This is why the implementation reports both the signed defect sum $D$ and the disagreement count $M$, alongside the pointwise defect list.
+While $D=0$ allows interior cancellations ($N_+ = N_- > 0$), $M=0$ is strictly equivalent to pointwise agreement $\Delta_E(v_i)=0$ on every item of the observed sample. Absolute disagreement \(M=N_-+N_+\) and the signed balance \(D=N_+-N_-\) are the finite forms of Volume I's `E7_egd_decomposition` and `E8_signed_defect_balance`. `E6_egd_zero_iff_all_zdr` is the corresponding statement that absolute disagreement vanishes only when every observed item agrees. This paper cites those names and does not copy that library. For nonnegative weights $w_i \ge 0$, the weighted sum $\sum_i w_i |\Delta_E(v_i)| = 0$ forces agreement only on the positive-weight support. A zero weight does not force agreement at that observation. This is why the implementation reports both the signed defect sum $D$ and the disagreement count $M$, alongside the pointwise defect list.
 
 
 ### 4.2 Worked five-trace example
@@ -193,6 +207,8 @@ $$
 For proposal-weighted paths, an additional nonnegative proposal mass is
 multiplied into each summand.
 
+A quantity can be mathematically admissible without being float-representable. Costs, proposal masses, and the decay are checked for a nonnegative sign in the original exact domain, including integers, `Fraction`, and `Decimal`, before conversion to float. The rational \(-1/10^{400}\) is negative, but its binary64 image is \(-0.0\), and \(-0.0<0\) is false, so a sign test after conversion would admit it. A positive admissible weight can also leave the float range: \(\exp(-1000)\) and \(\exp(-500)^2\) are float zeros. Structural status `EXACT_HYPOTHESES_HOLD` is separate from the float statuses `NUMERICAL_AGREEMENT`, `NUMERICAL_UNDERFLOW`, `NUMERICAL_OVERFLOW`, `NUMERICAL_UNRESOLVED`, and `NUMERICAL_DISAGREEMENT`. Underflow is a refusal. A float zero is not rewritten as an exact mathematical zero, and closeness of \(0\) to \(10^{-15}\) is not kernel agreement.
+
 The composition hypotheses are:
 
 - **G1:** composition is a bijection
@@ -201,7 +217,10 @@ The composition hypotheses are:
   \longrightarrow \Gamma_r(c,a).
   $$
   Thus every admitted composite has one compatible segment pair, and every
-  compatible pair produces exactly one admitted composite;
+  compatible pair produces exactly one admitted composite.
+  The entry \(Z_r(c\mid a)\) binds the declared source \(a\) and target \(c\).
+  The joins \(a_0\to b\to c\) and \(a_1\to b\to c\) can both be compatible and
+  still not be the single entry \(Z_r(c\mid a_0)\).
 - **G2:** cost is additive across that decomposition;
 - **G3:** the evaluator factorizes across the boundary;
 - **G4:** proposal mass factorizes across the boundary when proposal weights
@@ -272,8 +291,11 @@ if $\bar E'$ also satisfies $\bar E'(q(x))=E(x)$ for all $x$, then for every $[x
 verdicts, the evaluator does not descend to the quotient.
 
 
-The Lean companion formally mechanizes this obstruction and includes an explicit inhabited
-witness, so the hypotheses are not vacuous.
+The Lean companion's `quotient_evaluator_constant` and
+`quotient_evaluator_obstruction` cover necessity and obstruction, and
+`quotient_obstruction_has_a_witness` shows that the obstruction is inhabited.
+Constructive existence of the descended function, and uniqueness, remain this
+prose theorem. Ledger row C08 stays the narrowed constancy statement.
 
 ## 7. The six-role overlay
 
@@ -297,7 +319,11 @@ declared; it does not change the defect formula.
 
 These questions specify what context must be recorded. They do not add a
 seventh role and do not turn a declared field into evidence that a real
-evaluator is adequate.
+evaluator is adequate. A role record carries a context status, either
+descriptive or schema-validated. Descriptive is the default. The tuple
+`(("scope", "declared"),)` is descriptive context. It is not schema-validated,
+and it is not evidence-backed. PL-025-9 is unchanged: role-readiness fields
+are not theorem evidence.
 
 ### 7.1 Observation envelope
 
@@ -312,11 +338,26 @@ explicit transport rule.
 
 ### 7.2 Integration does not erase a defect
 
-**Proposition 5 (fixed observation).** If integration
-leaves $(e_1,e_2,e_g)$ unchanged, it leaves $\Delta_E$ unchanged.
+**Proposition 5 (fixed verdicts).** If a later stage leaves the verdict
+triple $(e_1,e_2,e_g)$ unchanged, it leaves $\Delta_E$ unchanged. Equal
+verdict triples are not equal observations: the carrier, the transport, and
+the context may still differ.
 
 **Proof.** $\Delta_E$ is a function of that triple. Substituting the same
-arguments gives the same value. $\square$
+arguments gives the same value. Equal triples do not identify the underlying
+observations. $\square$
+
+**Proposition 6 (transport of the defect).** Let $f:X\to Y$. If the three
+evaluators on $Y$ commute with $f$, then $\Delta_E$ commutes with $f$: for
+every supplied $x\in X$,
+
+$$
+\Delta_E^Y(f(x))=\Delta_E^X(x).
+$$
+
+**Proof.** Commutation means that each of the three verdicts at $f(x)$ equals
+the corresponding verdict at $x$. Substitute those binary values into
+$\Delta_E$. $\square$
 
 ## 8. What is recorded
 
@@ -343,8 +384,14 @@ The package contains:
 - deterministic scripts for figures, the manuscript build, checksums, and the
   release archive.
 
-An earlier omnibus snapshot is retained outside the public deposit for
-provenance. It is excluded from the archive and from current claim evidence.
+`research/legacy_omnibus/` and `docs/rt/` are not in this package. Tracked
+trees examined for this repair, including commit
+`bc514db18c3e89eb996f310830e5a048451e6eeb`, do not contain those directories.
+The version 1.5.0 change log dated 2026-09-18 is the prose that says an
+earlier omnibus was retained under `research/legacy_omnibus/` and records the
+DOI lineage `10.5281/zenodo.20675954`. The metadata in this package does not
+assert that upload. Both omitted directories are excluded from release
+evidence and are not current claim evidence.
 
 ## 10. Falsifiability
 

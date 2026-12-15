@@ -229,6 +229,8 @@ tell their images apart after it either. The coarser look $q$ still sees a
 collision. Parity of $2$ equals parity of $4$; any commuting transport of
 that look still reports a match.
 
+Transport of a collision is not transport of an obstruction. MUR-T3 preserves report agreement: $p(a)=p(b)$ yields $q(f(a))=q(f(b))$. An obstruction also requires a demand inequality $N(a)\neq N(b)$. Both conjuncts have to survive. If a target demand $N'$ satisfies $N'\circ f=h\circ N$, then $h$ has to preserve the unequal values that the obstruction uses. Injectivity of $h$ on the whole codomain is sufficient and stronger than necessary. Without a condition of that kind, the target can erase the demand as well as the report, and the obstruction does not transport.
+
 ### Theorem MUR-T4 — post-processing preserves collisions
 
 Let $p:X\to A$ and $f:A\to B$. If $p(x)=p(y)$, then $f(p(x))=f(p(y))$.
@@ -368,6 +370,8 @@ the two ledgers as the composite ledger while preserving per-leg receipts.
 Combined with Theorem MUR-T2, two lossy commuting squares paste to one
 commuting square whose recorded loss is the sum of the recorded losses.
 Loss does not reset at the join.
+
+Additivity of recorded loss charges is a fact about the ledger monoid. It is not a theorem that actual information loss adds. The Python and manuscript ledger carries a rational mass. Lean `CODA_MUR.LossLedger` stores four Boolean fields and does not store that mass. The two records are not the same type. A sum of recorded masses can increase while the forgotten distinction was already absent, and a sum of Boolean flags can stay fixed while a later presentation drops a further distinction. Those possibilities are why the mass and the forgotten content stay separately typed.
 
 The four bits are a finite Boolean algebra of labels, not an inventory of
 every way a map can forget. Richer identification closures and

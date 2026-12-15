@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "epk-gtla-overlay"
-version = "1.5.2"
+version = "1.5.3"
 description = "A finite evaluator overlay across six system roles"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -40,7 +40,7 @@ dev = [
 
 [tool.setuptools]
 package-dir = {"" = "code"}
-py-modules = ["epk_gtla_overlay_core", "generate_figures", "run_notebook"]
+py-modules = ["byte_order_transport", "epk_gtla_overlay_core", "generate_figures", "run_notebook"]
 
 [tool.pytest.ini_options]
 testpaths = ["code/tests"]

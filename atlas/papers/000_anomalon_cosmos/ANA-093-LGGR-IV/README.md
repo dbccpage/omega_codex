@@ -2,10 +2,10 @@
 
 **Author:** Jeremy H. Carroll  
 **Date:** 2026-10-15  
-**Version:** 0.1.1  
+**Version:** 0.2.0  
 **DOI:** Not assigned  
 
-Evaluator agreements across finite stages of an inverse system need not imply the existence of a solution in the original carrier. On a finite chain, one element of the last stage pulls back along the transition maps to a nonempty compatible thread. The general statement that a cofiltered inverse limit of nonempty finite sets is nonempty is cited from Stacks Tag 086J. Thread existence does not imply realization by an element of the original carrier: in an explicit $2$-adic arithmetic family, the congruence $3x+1 \equiv 0 \pmod{2^n}$ admits an exact solution $x_n = -\sum_{k=0}^{n-1}(-2)^k$ at every stage $n$ and forms a compatible thread, yet no integer satisfies all stages simultaneously because $2^n \mid 3x+1$ for all $n \ge 1$ forces $x = -1/3 \notin \mathbb{Z}$. The unique solution lives in the completion $\mathbb{Z}_2$. We formulate a general reflection image criterion: completed solutions descend to original-carrier solutions if and only if they belong to the image of the canonical reflection map $\eta$. For a finite list of families, the overlap defect $2(B-k^*)$ equals the dual value used by the rational certificate, and it vanishes when a common element exists. The general statement that the Mittag–Leffler condition implies $R^1 \varprojlim A_n = 0$ is cited from Stacks Tag 07KV.
+Evaluator agreements across finite stages of an inverse system need not imply the existence of a solution in the original carrier. On a finite chain, one element of the last stage pulls back along the transition maps to a nonempty compatible thread. The general statement that a cofiltered inverse limit of nonempty finite sets is nonempty is cited from Stacks Tag 086J. Thread existence does not imply realization by an element of the original carrier: in an explicit $2$-adic arithmetic family, the congruence $3x+1 \equiv 0 \pmod{2^n}$ admits an exact solution $x_n = -\sum_{k=0}^{n-1}(-2)^k$ at every stage $n$ and forms a compatible thread, yet no integer satisfies all stages simultaneously because $2^n \mid 3x+1$ for all $n \ge 1$ forces $x = -1/3 \notin \mathbb{Z}$. The unique solution lives in the completion $\mathbb{Z}_2$. Image faithfulness gives a valid original preimage of a completed demand exactly when some preimage exists. The definitional unfolding of the reflection predicate does not show that a preimage meets the original demand. Lean's overlap theorem is integer arithmetic: a maximum-overlap bound, a common element when the overlap is full, and agreement of the defined primal and dual expressions. The $L^1$ identity $J^* = 2(B-k^*)$ is a manuscript proof. The Mittag–Leffler vanishing theorem is cited from Stacks Tag 07KV and is not applied to the finite Heisenberg image history or the nondirected branching diagram. The PDF in this directory was not regenerated for 0.2.0 and still carries the 0.1.1 prose.
 
 ## Core Structure
 
@@ -16,8 +16,9 @@ Evaluator agreements across finite stages of an inverse system need not imply th
 │   └── tests/
 │       ├── test_finite_chain_and_overlap.py  # Finite-chain thread (M2) and overlap identity (M8)
 │       ├── test_lggr_iv_core.py         # Unit tests covering M1-M7
-│       ├── test_derived_limits.py       # Non-abelian derived limits & ML obstruction tests (M8)
-│       ├── test_rational_duality.py     # Exact rational LP/SDP duality certifier on Q[G] (M8)
+│       ├── test_derived_limits.py       # Image history and the finite compatibility obstruction
+│       ├── test_rational_duality.py     # Rational overlap certificate on Q[G]; no SDP
+│       ├── test_archive_prefix.py       # Archive prefix is the publication id
 │       └── test_notebook.py             # Headless notebook execution test
 ├── docs/
 │   ├── descriptions.md                  # Public release descriptions
@@ -29,10 +30,10 @@ Evaluator agreements across finite stages of an inverse system need not imply th
 ├── jupyter_notebooks/
 │   └── 001_finite_presentations.ipynb
 ├── lean4/
-│   ├── core.lean                        # Pure Lean 4 proofs of M1, the finite-chain M2, M3, M4, M5, M7, and the overlap M8
+│   ├── core.lean                        # Lean 4 proofs of the integer claims, including valid_reflection_iff and repair cost
 │   ├── check_axioms.lean                # Axiom census (#print axioms)
 │   ├── lakefile.lean                    # Package configuration
-│   ├── lean-toolchain                   # Toolchain pin (v4.33.1)
+│   ├── lean-toolchain                   # Toolchain pin (v4.35.0)
 │   └── axiom_report.txt                 # Recorded axiom dependencies
 ├── public_export/
 │   ├── figure_1_refinement_tower_and_completion.png

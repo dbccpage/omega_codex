@@ -11,7 +11,7 @@ This reads SHA256SUMS, re-hashes every entry, refuses to build if anything
 mismatches, and writes a deterministic zip containing exactly those files plus
 SHA256SUMS itself.
 
-    python scripts/build_deposit_zip.py            # -> <package>_2026-09-15.zip
+    python scripts/build_deposit_zip.py            # -> lggr_ii_organizational_gluing_2026-10-15.zip
     python scripts/build_deposit_zip.py --out X    # explicit output path
 
 A hash match certifies that the bytes are the bytes that were hashed. It is
@@ -28,6 +28,8 @@ from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "SHA256SUMS"
+# Stable publication id. The directory name is not the archive identity.
+PUBLICATION_ID = "lggr_ii_organizational_gluing"
 # Fixed timestamp so the archive is byte-reproducible across builds.
 ZIP_DATE = (2026, 10, 15, 0, 0, 0)
 RELEASE_DATE = "2026-10-15"
@@ -138,9 +140,9 @@ def main(argv: list[str]) -> int:
     out = (
         Path(argv[argv.index("--out") + 1])
         if "--out" in argv
-        else ROOT / f"{ROOT.name}_{RELEASE_DATE}.zip"
+        else ROOT / f"{PUBLICATION_ID}_{RELEASE_DATE}.zip"
     )
-    prefix = ROOT.name
+    prefix = PUBLICATION_ID
 
     with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for rel, _ in sorted(entries) + [("SHA256SUMS", "")]:

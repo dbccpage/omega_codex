@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "SHA256SUMS"
 # Fixed timestamp so the archive is byte-reproducible across builds.
 ZIP_DATE = (2026, 10, 15, 12, 0, 0)
+PUBLICATION_ID = "lggr_iii_epk_gtla_overlay_2026-10-15"
 ARCHIVE_NAME = "lggr_iii_epk_gtla_overlay_2026-10-15.zip"
 
 
@@ -99,7 +100,7 @@ def build_archive(out: Path, entries: list[tuple[str, str]]) -> None:
     """Write the fixed-order, fixed-metadata public archive."""
 
     out.parent.mkdir(parents=True, exist_ok=True)
-    prefix = ROOT.name
+    prefix = PUBLICATION_ID
     members = sorted(entries) + [("SHA256SUMS", "")]
     with zipfile.ZipFile(
         out, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9

@@ -34,6 +34,6 @@ This ledger records of all definitions, theorems, scope fences, and computationa
 
 1. Axiom & Verification Audit
 
-- **Lean scope:** A-T1–A-T6, internal splitting, quotient section, and the underlying unique-function part of A-T7 are formalized over additive groups. Scalar linearity of the quotient factor is a prose argument, with rational matrix checks. A-T8 is a commitment; A-T9 is a finite rational l1 theorem with prose proof and finite tests.
+- **Lean scope:** A-T1–A-T6, internal splitting, quotient section, and the underlying unique-function part of A-T7 are formalized over additive groups. Scalar linearity of the quotient factor is a prose argument, with rational matrix checks. A-T8 is a historical commitment retired from the active account; A-T9 is a finite rational l1 theorem with prose proof and finite tests. The projection representative is not the minimum-norm residual.
 - **Axiom evidence:** `lean4/axiom_report.txt` is a historical selected-declaration transcript. It reports standard kernel dependencies, including `propext` and `Quot.sound`; replay the pinned toolchain entrypoint queries for current evidence. It is not a cryptographic attestation or an exhaustive audit of every definition.
 - **Toy Witness Status:** The pure-residual object in `lean4/T03ToyAnomalonWitness.lean` (`toy_anomalon_exists`) is constructible within the declared finite taxonomy. It does not claim an independently constructed cofiber or physical particle.

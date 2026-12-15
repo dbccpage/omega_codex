@@ -30,6 +30,8 @@ from organizational_gluing_core import (
     evaluator_factorization,
     joint_carrier,
     org_delta,
+    organizational_joint_repair_example,
+    pairwise_versus_global_intersection,
     product_sufficiency,
     weak_boundary_sufficiency,
 )
@@ -125,8 +127,11 @@ class TestEvaluatorGluingDefect:
             local_evaluator_passes=(0, 1),
             local_product=0,
         )
+        assert d_unearned.is_positive_gluing_defect is True
         assert d_unearned.is_unearned_success is True
+        assert d_unearned.defect_sign == DefectSign.POSITIVE_GLUING_DEFECT
         assert d_unearned.defect_sign == DefectSign.UNEARNED_SUCCESS
+        assert d_unearned.defect_sign.name == "POSITIVE_GLUING_DEFECT"
 
     def test_invalid_defect_construction(self):
         with pytest.raises(ValueError, match="must be in"):
@@ -231,16 +236,32 @@ class TestOrganizationalClosureConditions:
     def test_conjunction_and_checked_closure_eligibility(self):
         c_all = OrganizationalClosureConditions(g_rep=True, g_auth=True, g_time=True)
         assert c_all.governance_prerequisites_satisfied is True
+        assert c_all.governance_readiness is True
 
-        # Checked closure eligibility requires BOTH governance AND evaluator agreement
+        # Passing agreement needs agreement, the supplied flags, and E_G = 1.
+        # Checked agreement is the compatibility predicate and is not success.
         defect_agree = EvaluatorGluingDefect(0, 1, (1, 1), 1)
         defect_lggr = EvaluatorGluingDefect(-1, 0, (1, 1), 1)
+        defect_joint = EvaluatorGluingDefect(0, 0, (0, 0), 0)
+        assert c_all.agreement(defect_agree) is True
+        assert c_all.checked_agreement(defect_agree) is True
+        assert c_all.passing_agreement(defect_agree) is True
         assert c_all.is_checked_closure_eligible(defect_agree) is True
-        assert c_all.is_checked_closure_eligible(defect_lggr) is False  # P0: governance alone insufficient
+        assert c_all.agreement(defect_lggr) is False
+        assert c_all.is_checked_closure_eligible(defect_lggr) is False
+        assert c_all.passing_agreement(defect_lggr) is False
+        assert c_all.agreement(defect_joint) is True
+        assert c_all.checked_agreement(defect_joint) is True
+        assert c_all.is_checked_closure_eligible(defect_joint) is True
+        assert c_all.passing_agreement(defect_joint) is False
 
         c_no_rep = OrganizationalClosureConditions(g_rep=False, g_auth=True, g_time=True)
         assert c_no_rep.governance_prerequisites_satisfied is False
+        assert c_no_rep.governance_readiness is False
+        assert c_no_rep.agreement(defect_agree) is True
+        assert c_no_rep.checked_agreement(defect_agree) is False
         assert c_no_rep.is_checked_closure_eligible(defect_agree) is False
+        assert c_no_rep.passing_agreement(defect_agree) is False
 
         c_no_auth = OrganizationalClosureConditions(g_rep=True, g_auth=False, g_time=True)
         assert c_no_auth.governance_prerequisites_satisfied is False
@@ -272,9 +293,20 @@ class TestOrganizationalClosureConditions:
         defect_comp = EvaluatorGluingDefect(0, 1, (1, 1), 1)
         audit_comp = cond_ok.audit_boundary_governance(defect_comp)
         assert audit_comp["evaluator_agrees"] is True
+        assert audit_comp["agreement"] is True
+        assert audit_comp["governance_readiness"] is True
+        assert audit_comp["checked_agreement"] is True
         assert audit_comp["closure_eligible"] is True
+        assert audit_comp["passing_agreement"] is True
         assert audit_comp["governance_prerequisites_satisfied"] is True
         assert len(audit_comp["failed_prerequisites"]) == 0
+
+        defect_joint = EvaluatorGluingDefect(0, 0, (0, 0), 0)
+        audit_joint = cond_ok.audit_boundary_governance(defect_joint)
+        assert audit_joint["agreement"] is True
+        assert audit_joint["checked_agreement"] is True
+        assert audit_joint["closure_eligible"] is True
+        assert audit_joint["passing_agreement"] is False
 
         # Case 3: Lemma 4.4 counterexample: all governance conditions True, but defect is -1
         audit_lemma = cond_ok.audit_boundary_governance(defect_lggr)
@@ -409,7 +441,34 @@ class TestDetectorAdequacyGuard:
         with pytest.raises(ValueError, match="sample_traces must be non-empty"):
             DetectorAdequacyGuard.is_aligned_validator_collapsing([v], [], lambda t: True)
         with pytest.raises(ValueError, match="validators must be non-empty"):
-            DetectorAdequacyGuard.is_aligned_validator_collapsing([], [{}], lambda t: True)
+            DetectorAdequacyGuard.observed_product_agreement([], [{}], lambda t: True)
+
+    def test_model_a_and_model_b_agree_without_showing_provenance(self):
+        unit = FunctionUnit("F", "D")
+        traces_a = [{"g": False}, {"g": True}]
+        model_a = [
+            LocalValidator("E1", unit, lambda trace: trace["g"]),
+            LocalValidator("E2", unit, lambda trace: True),
+        ]
+        assert DetectorAdequacyGuard.observed_product_agreement(
+            model_a, traces_a, lambda trace: trace["g"]
+        ) is True
+        assert DetectorAdequacyGuard.is_aligned_validator_collapsing(
+            model_a, traces_a, lambda trace: trace["g"]
+        ) is True
+
+        traces_b = [
+            {"a": left, "b": right}
+            for left in (False, True)
+            for right in (False, True)
+        ]
+        model_b = [
+            LocalValidator("E1", unit, lambda trace: trace["a"]),
+            LocalValidator("E2", unit, lambda trace: trace["b"]),
+        ]
+        assert DetectorAdequacyGuard.observed_product_agreement(
+            model_b, traces_b, lambda trace: trace["a"] and trace["b"]
+        ) is True
 
     def test_audit_verdict_asymmetry_and_diagnostics(self):
         # 1. RED verdict: Sound as detection of non-factorization
@@ -449,9 +508,10 @@ class TestDetectorAdequacyGuard:
         # 5. Unearned success (EG=1, prod=0)
         d_unearned = EvaluatorGluingDefect(1, 1, (0, 0), 0)
         r_unearned = DetectorAdequacyGuard.audit_verdict(d_unearned)
-        assert r_unearned["verdict"] == "UNEARNED_SUCCESS"
+        assert r_unearned["verdict"] == "POSITIVE_GLUING_DEFECT"
         assert r_unearned["soundness"] == "DIAGNOSTIC_ANOMALY"
         assert r_unearned["certified"] is False
+        assert r_unearned["message"] == "Δ_E = 1 means only E_G = 1 and L = 0."
 
 
 class TestCaseStudyWitnesses:
@@ -496,12 +556,18 @@ class TestObservedPerformanceTraceAndRecord:
 
         rec = CompositionRecord.from_trace(trace, claimed_ceiling=EvidenceCeiling.EmpiricalOracleRequired)
         assert rec.composed_id == "COMP-001"
+        assert rec.contract_id == "CNT-001"
         assert rec.delta_E == -1
         assert rec.evidence_ceiling == EvidenceCeiling.BoundaryChecked
+        assert rec.requested_ceiling == EvidenceCeiling.EmpiricalOracleRequired
+        assert rec.effective_ceiling == EvidenceCeiling.BoundaryChecked
 
         # Even if a caller claims CertifiedTerminal, prospective findings are capped
         rec2 = CompositionRecord.from_trace(trace, claimed_ceiling=EvidenceCeiling.CertifiedTerminal)
+        assert rec2.contract_id == "CNT-001"
         assert rec2.evidence_ceiling == EvidenceCeiling.BoundaryChecked
+        assert rec2.requested_ceiling == EvidenceCeiling.CertifiedTerminal
+        assert rec2.effective_ceiling == EvidenceCeiling.BoundaryChecked
 
     def test_trace_rejects_non_boolean_verdicts(self):
         with pytest.raises(TypeError, match="must be a bool"):
@@ -539,6 +605,28 @@ class TestObservedPerformanceTraceAndRecord:
         # Elevation via dataclasses.replace raises PermissionError
         with pytest.raises(PermissionError, match="restricted to BoundaryChecked"):
             replace(r, evidence_ceiling=EvidenceCeiling.CertifiedTerminal)
+
+        with pytest.raises(TypeError, match="contract_id must be a str"):
+            CompositionRecord(
+                "comp", "l", "r", True, True, False, -1,
+                EvidenceCeiling.BoundaryChecked, contract_id=1,  # type: ignore[arg-type]
+            )
+        with pytest.raises(TypeError, match="requested_ceiling"):
+            CompositionRecord(
+                "comp", "l", "r", True, True, False, -1,
+                EvidenceCeiling.BoundaryChecked, requested_ceiling="CertifiedTerminal",  # type: ignore[arg-type]
+            )
+        with pytest.raises(TypeError, match="effective_ceiling"):
+            CompositionRecord(
+                "comp", "l", "r", True, True, False, -1,
+                EvidenceCeiling.BoundaryChecked, effective_ceiling="BoundaryChecked",  # type: ignore[arg-type]
+            )
+        with pytest.raises(ValueError, match="effective_ceiling must equal"):
+            CompositionRecord(
+                "comp", "l", "r", True, True, False, -1,
+                EvidenceCeiling.BoundaryChecked,
+                effective_ceiling=EvidenceCeiling.CertifiedTerminal,
+            )
 
 
 class TestFiniteRegressionCases:
@@ -759,6 +847,39 @@ class TestFiniteTheoremCensus:
             FiniteTheoremCensus.negative_defect_witness(
                 first, second, pi1, pi2, stateful_e1, e2, lambda trace: trace.left[1] == 0
             )
+
+
+def test_organizational_joint_repair_specialization():
+    example = organizational_joint_repair_example()
+    assert example == {
+        "each_nonempty": True,
+        "pairs_intersect": True,
+        "global_nonempty": False,
+    }
+    with pytest.raises(ValueError, match="action_sets must be nonempty"):
+        pairwise_versus_global_intersection(())
+    one = pairwise_versus_global_intersection((frozenset({"a"}),))
+    assert one == {
+        "each_nonempty": True,
+        "pairs_intersect": True,
+        "global_nonempty": True,
+    }
+    empty_member = pairwise_versus_global_intersection((frozenset({"a"}), frozenset()))
+    assert empty_member["each_nonempty"] is False
+    assert empty_member["pairs_intersect"] is False
+    assert empty_member["global_nonempty"] is False
+    disjoint = pairwise_versus_global_intersection((frozenset({"a"}), frozenset({"b"})))
+    assert disjoint["each_nonempty"] is True
+    assert disjoint["pairs_intersect"] is False
+    assert disjoint["global_nonempty"] is False
+    shared = pairwise_versus_global_intersection((
+        frozenset({"a", "x"}),
+        frozenset({"a", "y"}),
+        frozenset({"a"}),
+    ))
+    assert shared["each_nonempty"] is True
+    assert shared["pairs_intersect"] is True
+    assert shared["global_nonempty"] is True
 
 
 def test_generate_figures(monkeypatch, tmp_path):

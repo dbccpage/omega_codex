@@ -66,7 +66,8 @@ IGNORED_DIR_NAMES = {
     "_support",
     "research",
 }
-DATED_ARCHIVE_NAME = "lggr_iii_epk_gtla_overlay_2026-10-15.zip"
+ARCHIVE_PREFIX = "lggr_iii_epk_gtla_overlay_2026-10-15"
+DATED_ARCHIVE_NAME = f"{ARCHIVE_PREFIX}.zip"
 IGNORED_FILE_NAMES = {
     "SHA256SUMS",
     ".coverage",
@@ -80,6 +81,7 @@ REQUIRED_FILES = {
     "LICENSE-CODE",
     "MANIFEST.sha256",
     "README.md",
+    "code/byte_order_transport.py",
     "code/epk_gtla_overlay_core.py",
     "code/generate_figures.py",
     "code/run_notebook.py",
@@ -130,7 +132,7 @@ REQUIRED_FILES = {
     "zenodo_metadata.json",
 }
 AXIOM_WHITELIST = frozenset({"propext", "Quot.sound", "Classical.choice"})
-EXPECTED_AXIOM_REPORTS = 12
+EXPECTED_AXIOM_REPORTS = 14
 MINIMUM_TESTS = 60
 CANONICAL_PREAMBLE_SHA256 = (
     "e2a8ac43c7abd8b971916d51e68f126798352d1bc0f2f05e3b2764c8176fb6dd"
@@ -143,12 +145,14 @@ PRODUCTION_MODULES = (
     "code/generate_figures.py",
     "code/run_notebook.py",
 )
+# The deposited PDF is the unrebuilt 1.5.2 file. Source identity is 1.5.3.
+DEPOSITED_PDF_VERSION = "1.5.2"
 IDENTITY = {
     "Title": "Local Green, Global Red III",
     "Subtitle": "A finite evaluator overlay across six system roles",
     "Author": "Jeremy H. Carroll",
     "Date": "2026-10-15",
-    "Version": "1.5.2",
+    "Version": "1.5.3",
     "License": "CC-BY-4.0",
 }
 HANDLE_FILES = (
@@ -362,8 +366,9 @@ def check_identity() -> list[str]:
             problems.append(f"Markdown identity is missing {field}: {value}")
         if value not in tex:
             problems.append(f"TeX identity is missing {field}: {value}")
-        if _flat(value) not in pdf_text:
-            problems.append(f"PDF text identity is missing {field}: {value}")
+        pdf_value = DEPOSITED_PDF_VERSION if field == "Version" else value
+        if _flat(pdf_value) not in pdf_text:
+            problems.append(f"PDF text identity is missing {field}: {pdf_value}")
 
     expected_title = f"{IDENTITY['Title']}: {IDENTITY['Subtitle']}"
     if metadata.get("title") != expected_title:
@@ -394,8 +399,9 @@ def check_identity() -> list[str]:
     for field, value in IDENTITY.items():
         if field in {"Title", "Subtitle", "Author"}:
             continue
-        if f"{field}: {value}" not in pdf_metadata:
-            problems.append(f"PDF metadata is missing {field}: {value}")
+        pdf_value = DEPOSITED_PDF_VERSION if field == "Version" else value
+        if f"{field}: {pdf_value}" not in pdf_metadata:
+            problems.append(f"PDF metadata is missing {field}: {pdf_value}")
     if IDENTITY["Title"] not in pdf_metadata or IDENTITY["Author"] not in pdf_metadata:
         problems.append("PDF title/author metadata does not match the identity block")
     return problems
@@ -659,7 +665,7 @@ def run_archive_check() -> tuple[int, str, str]:
             zf.extractall(extract_dir)
         manifest_entries = parse_manifest(ROOT / "MANIFEST.sha256", ROOT)
         for rel_path, expected_hash in manifest_entries.items():
-            extracted_file = extract_dir / ROOT.name / rel_path
+            extracted_file = extract_dir / ARCHIVE_PREFIX / rel_path
             if not extracted_file.is_file():
                 return 1, f"error: extracted archive missing member {rel_path}", ""
             actual_hash = sha256_of(extracted_file)

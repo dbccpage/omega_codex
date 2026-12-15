@@ -1,6 +1,6 @@
 schema: lggr-claim-ir-v1
 paper_id: LGGR-III
-version: 1.5.2
+version: 1.5.3
 date: 2026-10-15
 claim_count: 15
 claims:
@@ -75,9 +75,9 @@ claims:
   - claim_id: LGGR3-C12
     mechanization_class: LEAN_FULL
     kind: conditional_proof
-    statement: "Keeping (e1, e2, eg) fixed keeps Delta_E fixed."
+    statement: "Keeping (e1, e2, eg) fixed keeps Delta_E fixed. Equal verdict triples are not equal observations."
     lean: LGGR3.fixed_observation_preserves_defect
-    python: fixed_observation_preserves_defect
+    python: fixed_verdicts_preserve_defect; fixed_observation_preserves_defect
   - claim_id: LGGR3-C13
     mechanization_class: SCOPE_FENCE
     kind: scope_fence

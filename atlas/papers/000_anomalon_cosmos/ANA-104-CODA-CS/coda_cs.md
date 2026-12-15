@@ -65,6 +65,8 @@ $q:X\to Y$ cannot tell apart states that already look the same after
 forgetting, then it also cannot tell apart states that look the same
 before forgetting. Refinement preserves descent.
 
+Aleph already owns this comparison. `Aleph.Discovery.FiberDescent.Refines` in `fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean` says that $p$ distinguishes at least what $q$ distinguishes. `fiberConstant_of_refines` says fibre constancy survives refinement. `obstruction_of_refines` says an obstruction at the finer report persists at the coarser report. `refinement_destroys_obstruction` is the countermodel in the other direction. A report adequate for one immediate requirement need not preserve distinctions required by later operations. For a supplied family of deterministic total operations, future-faithful compression is owned by `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`, including `FutureEq`. This paper does not rebuild that mathematics. The declarations were opened and not recompiled. ANA-667 is the parallel account of which distinctions a representation must retain.
+
 The theory is refuted by any of: a query constant on coarse fibres that
 splits a fine fibre; two family observations that agree as functions but
 disagree at some index; a factor of the first-coordinate look that recovers
@@ -281,10 +283,9 @@ to treat the original as having been recovered from the blur.
 A named continuum object — a signal $X$, a sequence, a written limit
 $\lim_{n\to\infty}x_n$ — is a name. A query $q$ is a function you would
 like to evaluate. Finite observations may fail to determine a query
-(Theorems CS-T3 and CS-T4); a missing terminalizer blocks query authority
-within the calculus (Theorem CS-T5).
+(Theorems CS-T3 and CS-T4). A missing terminalizer flag is an operational boundary, recorded below. It is not a theorem that the query is mathematically undetermined.
 
-### Theorem CS-T5 — missing terminalizer blocks query authority
+### Operational boundary CS-T5 — missing terminalizer blocks query authority
 
 For every signal $X$, query $q$, and bridge record $b$, if
 $b.\mathrm{has\_local\_terminalizer} = \mathsf{false}$, then

@@ -1,9 +1,13 @@
 <!-- markdownlint-disable MD013 -->
 
-# Indefinite metric split
+# Relocated: indefinite metric split
 
 AuthorityEffect: None.
 
-One finite control from [`021_dewitt_superspace_case_study`](https://github.com/dbccpage/omega_codex/tree/50633c1e5bf1e8f16f48290dcf4a71a13d49c581/experiments/projection_obstruction/sources/021_dewitt_superspace_case_study) at `50633c1e5bf1e8f16f48290dcf4a71a13d49c581`. That source tree is not in this working tree. The gravitational reading is not a theorem of this note or of paper 090. The cited Regge script is not in that source folder.
+The active manuscript `indefinite_metric_split.md` was consolidated into [Fiber Descent and Observational Obstruction](../110_fiber_descent_and_observational_obstruction/paper.md), section 5.
 
-The manuscript is [indefinite_metric_split.md](indefinite_metric_split.md).
+Original path: `atlas/papers/003_projection_obstruction/120_indefinite_metric_split/indefinite_metric_split.md`.
+
+Source commit: `bc514db18c3e89eb996f310830e5a048451e6eeb`.
+
+The missing Regge script was not reconstructed. This directory is a relocation stub. It is not a second manuscript.

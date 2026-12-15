@@ -24,7 +24,7 @@
     "agentic AI governance"
   ],
   "publication_date": "2026-10-15",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "language": "eng",
   "notes": "Historical anchor: dbccpage/19L57G1 tag sealed-derivation-v1, commit 3100c4e. The anonymous public URL returned HTTP 404 on 2026-09-15; this access-controlled citation is provenance only and is non-load-bearing. At that frozen revision the recorded mechanical checks passed, but those checks are not evidence for this paper's claims or publication. Historical review files bind earlier bytes and do not review the repaired archive. No upload is asserted by this metadata file. The publication text, figures, and documentation are CC-BY-4.0; code, Lean, and tooling are Apache-2.0.",
   "related_identifiers": [

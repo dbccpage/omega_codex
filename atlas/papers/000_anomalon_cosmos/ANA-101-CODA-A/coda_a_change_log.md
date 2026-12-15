@@ -1,3 +1,11 @@
+## 2026-12-15 — Aleph alignment fence
+
+AuthorityEffect: None.
+
+Source prose was aligned with ANA-666 One and with `fm/lean/Aleph`. No `Aleph.CODA` module was added. The deposited PDF, TeX, and checksum manifests were not regenerated. Those historical checksums no longer match this source. Candidate crosswalk rows are not `EXACT`. Declarations cited here were opened and not recompiled.
+
+A-T8 is retired from the active account and kept as a historical commitment. The projection representative C(a,b)=(a+2b,0) on x=(0,1) is recorded as distinct from the minimum-norm residual.
+
 ## 2026-09-28 — External review documentation repairs (P2 & P3)
 
 - **P2 (Firewall comment scoping):** Corrected docstring comments in `T02ResidualNonCreation.lean` and `T03ToyAnomalonWitness.lean` from "no map sends every residual object to authority" to "residual possession alone does not imply object-level authority," matching the exact formal statement `¬ (∀ X : GtlaObject, HasResidual X → ObjAuth X)`.

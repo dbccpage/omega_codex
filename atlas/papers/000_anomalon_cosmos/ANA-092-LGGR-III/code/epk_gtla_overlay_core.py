@@ -26,7 +26,10 @@ class InvariantViolationError(RuntimeError):
 
 
 class NumericalRefusalError(InvariantViolationError):
-    """Numerical evaluation produced non-finite values (overflow, underflow, or NaN)."""
+    """Numerical evaluation produced overflow, underflow, or an unresolved value.
+
+    A float zero created by underflow is not an exact mathematical zero.
+    """
 
 
 class PathDataError(ValueError):
@@ -49,6 +52,19 @@ class DetectorAdequacyError(ValueError):
     """A finite output sample cannot even witness a nonconstant evaluator."""
 
 
+EXACT_HYPOTHESES_HOLD = "EXACT_HYPOTHESES_HOLD"
+NUMERICAL_AGREEMENT = "NUMERICAL_AGREEMENT"
+NUMERICAL_UNDERFLOW = "NUMERICAL_UNDERFLOW"
+NUMERICAL_OVERFLOW = "NUMERICAL_OVERFLOW"
+NUMERICAL_UNRESOLVED = "NUMERICAL_UNRESOLVED"
+NUMERICAL_DISAGREEMENT = "NUMERICAL_DISAGREEMENT"
+HYPOTHESES_FAILED = "HYPOTHESES_FAILED"
+CONTEXT_DESCRIPTIVE = "descriptive"
+CONTEXT_SCHEMA_VALIDATED = "schema_validated"
+_NUMERICAL_RELATIVE_TOLERANCE = 1e-12
+_NUMERICAL_ABSOLUTE_TOLERANCE = 1e-12
+
+
 class DefectSign(str, Enum):
     """The three possible signs of a binary evaluator defect."""
 
@@ -63,7 +79,11 @@ def _require_binary(name: str, value: int) -> None:
 
 
 def classify_defect(delta: int) -> DefectSign:
-    """Classify an integer as negative, zero, or positive."""
+    """Classify an arbitrary signed integer as negative, zero, or positive.
+
+    Binary evaluator defects lie in ``{-1, 0, 1}``. This function does not
+    enforce that restriction.
+    """
 
     if delta < 0:
         return DefectSign.NEGATIVE
@@ -172,14 +192,28 @@ def _require_name(label: str, value: str) -> None:
         raise PathDataError(f"{label} must be a nonempty string")
 
 
+def _exact_value_is_negative(value: int | float | Fraction | Decimal) -> bool:
+    """Return the sign in the value's own domain, before float conversion.
+
+    ``Fraction(-1, 10**400)`` is negative, but ``float`` of that rational is
+    ``-0.0``, and ``-0.0 < 0`` is false. The sign test must not use that image.
+    """
+
+    if isinstance(value, float) and math.isnan(value):
+        return False
+    return value < 0
+
+
 def _require_nonnegative_finite(label: str, value: object) -> None:
     if isinstance(value, bool) or not isinstance(value, (int, float, Fraction, Decimal)):
+        raise PathDataError(f"{label} must be a finite nonnegative number")
+    if _exact_value_is_negative(value):
         raise PathDataError(f"{label} must be a finite nonnegative number")
     try:
         val_float = float(value)
     except OverflowError as err:
         raise PathDataError(f"{label} must be a finite nonnegative number") from err
-    if not math.isfinite(val_float) or val_float < 0:
+    if not math.isfinite(val_float):
         raise PathDataError(f"{label} must be a finite nonnegative number")
 
 
@@ -276,11 +310,57 @@ def _unique_index(records: Sequence[T], label: str) -> dict[str, T]:
 CompatiblePair = tuple[str, str, str]
 
 
+def _matches_requested_endpoints(
+    first: PathSegment,
+    second: PathSegment,
+    source: str | None,
+    target: str | None,
+) -> bool:
+    """Boundary match, plus the declared kernel endpoints when they are supplied.
+
+    ``first.target == second.source`` is a valid pairing. It is the kernel
+    entry ``Z(target | source)`` only when the first segment starts at
+    ``source`` and the second segment ends at ``target``.
+    """
+
+    if first.target != second.source:
+        return False
+    if source is not None and first.source != source:
+        return False
+    if target is not None and second.target != target:
+        return False
+    return True
+
+
+def endpoint_group_counts(
+    first_segments: Sequence[PathSegment],
+    second_segments: Sequence[PathSegment],
+) -> tuple[tuple[str, str, int], ...]:
+    """Count compatible pairs by ``(source, target)``, ignoring a later filter."""
+
+    counts: dict[tuple[str, str], int] = {}
+    for first in first_segments:
+        for second in second_segments:
+            if first.target != second.source:
+                continue
+            key = (first.source, second.target)
+            counts[key] = counts.get(key, 0) + 1
+    return tuple((src, tgt, counts[(src, tgt)]) for src, tgt in sorted(counts))
+
+
 def compatible_segment_pairs(
     first_segments: Sequence[PathSegment],
     second_segments: Sequence[PathSegment],
+    source: str | None = None,
+    target: str | None = None,
 ) -> tuple[CompatiblePair, ...]:
-    """Return the disjoint union of compatible pairs, tagged by boundary state."""
+    """Return compatible pairs, optionally restricted to one kernel entry.
+
+    With no endpoints, every boundary match is returned. With ``source`` and
+    ``target``, the result is the pairing for ``Z(target | source)`` only.
+    The picture ``a0 → b → c`` together with ``a1 → b → c`` can be a valid
+    pairing and still not be the single entry ``Z(c | a0)``.
+    """
 
     _unique_index(first_segments, "first segment")
     _unique_index(second_segments, "second segment")
@@ -288,7 +368,7 @@ def compatible_segment_pairs(
         (first.target, second.identifier, first.identifier)
         for first in first_segments
         for second in second_segments
-        if first.target == second.source
+        if _matches_requested_endpoints(first, second, source, target)
     )
 
 
@@ -309,13 +389,21 @@ def boundary_bijection_report(
     first_segments: Sequence[PathSegment],
     second_segments: Sequence[PathSegment],
     composites: Sequence[CompositePath],
+    source: str | None = None,
+    target: str | None = None,
 ) -> BoundaryBijectionReport:
-    """Compute G1: composites biject with the disjoint union of compatible pairs."""
+    """Compute G1: composites biject with the compatible pairs for this entry.
+
+    Composites whose segments lie outside the supplied endpoints are not part
+    of this bijection. They are omitted here and reported by the kernel audit.
+    """
 
     first_by_id = _unique_index(first_segments, "first segment")
     second_by_id = _unique_index(second_segments, "second segment")
     _unique_index(composites, "composite")
-    expected = compatible_segment_pairs(first_segments, second_segments)
+    expected = compatible_segment_pairs(
+        first_segments, second_segments, source, target
+    )
     observed: list[CompatiblePair] = []
     issues: list[str] = []
 
@@ -324,6 +412,10 @@ def boundary_bijection_report(
         second = second_by_id.get(composite.second_id)
         if first is None or second is None:
             issues.append(f"G1: {composite.identifier} refers to an unknown segment")
+            continue
+        if first.target == second.source and not _matches_requested_endpoints(
+            first, second, source, target
+        ):
             continue
         pair = (first.target, second.identifier, first.identifier)
         observed.append(pair)
@@ -351,6 +443,13 @@ class KernelCompositionAudit:
     composed_value: float
     convolution_value: float
     issues: tuple[str, ...]
+    representation: str | None = None
+    source: str | None = None
+    target: str | None = None
+    endpoints_bound: bool = False
+    endpoint_groups: tuple[tuple[str, str, int], ...] = ()
+    excluded_composite_ids: tuple[str, ...] = ()
+    collapsed_positive_weight: bool = False
 
     @property
     def residual(self) -> float:
@@ -365,18 +464,6 @@ class KernelCompositionAudit:
         )
 
     @property
-    def numerical_status(self) -> str:
-        if self.is_finite:
-            return "finite"
-        if (
-            math.isnan(self.residual)
-            or math.isnan(self.composed_value)
-            or math.isnan(self.convolution_value)
-        ):
-            return "nan_residual"
-        return "overflow"
-
-    @property
     def hypotheses_hold(self) -> bool:
         return (
             self.g1_bijection
@@ -386,22 +473,144 @@ class KernelCompositionAudit:
         )
 
     @property
-    def identity_holds(self) -> bool:
+    def structural_status(self) -> str:
+        """G1--G4 on the audited entry, separate from the float comparison."""
+
+        if self.hypotheses_hold:
+            return EXACT_HYPOTHESES_HOLD
+        return HYPOTHESES_FAILED
+
+    @property
+    def numerical_status(self) -> str:
+        """Float-comparison status. It is not a proof that the kernel identity holds.
+
+        ``EXACT_HYPOTHESES_HOLD`` is ``structural_status``, not this value.
+        """
+
+        if self.representation is not None:
+            return self.representation
+        if math.isinf(self.composed_value) or math.isinf(self.convolution_value):
+            return NUMERICAL_OVERFLOW
         if not self.is_finite:
-            return False
-        return math.isclose(
-            self.composed_value,
-            self.convolution_value,
-            rel_tol=1e-12,
-            abs_tol=1e-12,
-        )
+            return NUMERICAL_UNRESOLVED
+        if _floats_agree_without_collapsed_zero(self.composed_value, self.convolution_value):
+            return NUMERICAL_AGREEMENT
+        return NUMERICAL_DISAGREEMENT
+
+    @property
+    def identity_holds(self) -> bool:
+        """Numerical agreement only. Underflow to float zero is not agreement."""
+
+        return self.numerical_status == NUMERICAL_AGREEMENT
 
 
-def _kernel_weight(
-    verdict: int, cost: float, proposal_mass: float, decay: float, weighted: bool
-) -> float:
-    mass = proposal_mass if weighted else 1.0
-    return verdict * mass * math.exp(-decay * cost)
+def _floats_agree_without_collapsed_zero(left: float, right: float) -> bool:
+    """Compare finite kernel values without treating a collapsed zero as close.
+
+    ``math.isclose(0.0, 1e-15, rel_tol=1e-12, abs_tol=1e-12)`` is true. That
+    comparison is not kernel agreement: a zero agrees only with a zero, and
+    only when the caller has not already classified a positive weight as
+    collapsed.
+    """
+
+    if not math.isfinite(left) or not math.isfinite(right):
+        return False
+    if left == 0.0 or right == 0.0:
+        return left == 0.0 and right == 0.0
+    return math.isclose(
+        left,
+        right,
+        rel_tol=_NUMERICAL_RELATIVE_TOLERANCE,
+        abs_tol=_NUMERICAL_ABSOLUTE_TOLERANCE,
+    )
+
+
+def _is_exact_zero_number(value: int | float | Fraction | Decimal) -> bool:
+    if isinstance(value, float):
+        return value == 0.0
+    return value == 0
+
+
+def _kernel_term(
+    verdict: int,
+    cost: int | float | Fraction | Decimal,
+    proposal_mass: int | float | Fraction | Decimal,
+    decay: float,
+    weighted: bool,
+) -> tuple[float, float | None]:
+    """Return the float weight and its log, without promoting float zero to exact zero.
+
+    ``None`` means the mathematical weight is exactly zero. ``-inf`` means a
+    positive weight left the float range. The float value is still returned
+    for the legacy sum; it is not an exact substitute for the log.
+    """
+
+    if verdict == 0:
+        return 0.0, None
+    if weighted and _is_exact_zero_number(proposal_mass):
+        return 0.0, None
+    mass = float(proposal_mass) if weighted else 1.0
+    if weighted and mass == 0.0:
+        return 0.0, float("-inf")
+    scaled = float(decay) * float(cost)
+    if not math.isfinite(scaled):
+        return 0.0, float("-inf")
+    return mass * math.exp(-scaled), math.log(mass) - scaled
+
+
+def _positive_term_status(weight: float, log_weight: float) -> str:
+    """Classify a term whose mathematical weight is not exactly zero.
+
+    A float image of 0 is underflow, including ``math.exp(-1000) == 0.0`` and
+    ``math.exp(-500) ** 2 == 0.0``. An infinite float image is overflow. This
+    does not call ``math.exp`` on the stored log: a large positive log raises
+    ``OverflowError`` and is already visible as an infinite weight.
+    """
+
+    if log_weight == float("-inf") or weight == 0.0:
+        return NUMERICAL_UNDERFLOW
+    if math.isinf(weight):
+        return NUMERICAL_OVERFLOW
+    return "REPRESENTABLE"
+
+
+def _product_term(
+    left: tuple[float, float | None], right: tuple[float, float | None]
+) -> tuple[float, float | None]:
+    left_weight, left_log = left
+    right_weight, right_log = right
+    if left_log is None or right_log is None:
+        return 0.0, None
+    return left_weight * right_weight, left_log + right_log
+
+
+def _side_representation(
+    terms: Sequence[tuple[float, float | None]],
+) -> tuple[float, str]:
+    weights = [weight for weight, _log_weight in terms]
+    statuses = [
+        _positive_term_status(weight, log_weight)
+        for weight, log_weight in terms
+        if log_weight is not None
+    ]
+    total = sum(weights)
+    # A sum of finite values can still overflow, as with two masses of 1e308.
+    if NUMERICAL_OVERFLOW in statuses or math.isinf(total):
+        return total, NUMERICAL_OVERFLOW
+    if NUMERICAL_UNDERFLOW in statuses:
+        return total, NUMERICAL_UNDERFLOW
+    return total, "REPRESENTABLE"
+
+
+def _outside_requested_entry(
+    first: PathSegment,
+    second: PathSegment,
+    source: str | None,
+    target: str | None,
+) -> bool:
+    return first.target == second.source and not _matches_requested_endpoints(
+        first, second, source, target
+    )
 
 
 def audit_kernel_composition(
@@ -411,24 +620,48 @@ def audit_kernel_composition(
     *,
     decay: float,
     proposal_weighted: bool = False,
+    source: str | None = None,
+    target: str | None = None,
 ) -> KernelCompositionAudit:
-    """Evaluate the finite kernel and derive each composition hypothesis from data."""
+    """Evaluate one finite kernel entry and separate structure from float status.
+
+    ``source`` and ``target`` bind ``Z(target | source)``. Omitting them sums
+    every compatible endpoint pair; that sum is not automatically one entry.
+    Log-domain weights detect collapse. They do not replace the composition
+    theorem or turn a float zero into an exact zero.
+    """
 
     _require_nonnegative_finite("decay", decay)
     first = tuple(first_segments)
     second = tuple(second_segments)
     joined = tuple(composites)
-    report = boundary_bijection_report(first, second, joined)
+    report = boundary_bijection_report(first, second, joined, source, target)
     first_by_id = _unique_index(first, "first segment")
     second_by_id = _unique_index(second, "second segment")
     issues = list(report.issues)
     valid_references = True
+    excluded: list[str] = []
+    composed_terms: list[tuple[float, float | None]] = []
 
     for composite in joined:
         left = first_by_id.get(composite.first_id)
         right = second_by_id.get(composite.second_id)
+        if left is not None and right is not None and _outside_requested_entry(
+            left, right, source, target
+        ):
+            excluded.append(composite.identifier)
+            continue
         if left is None or right is None:
             valid_references = False
+            composed_terms.append(
+                _kernel_term(
+                    composite.verdict,
+                    composite.cost,
+                    composite.proposal_mass,
+                    float(decay),
+                    proposal_weighted,
+                )
+            )
             continue
         if composite.exact_cost != left.exact_cost + right.exact_cost:
             issues.append(f"G2: cost is not additive for {composite.identifier}")
@@ -442,36 +675,43 @@ def audit_kernel_composition(
             issues.append(
                 f"G4: proposal mass does not factor for {composite.identifier}"
             )
+        composed_terms.append(
+            _kernel_term(
+                composite.verdict,
+                composite.cost,
+                composite.proposal_mass,
+                float(decay),
+                proposal_weighted,
+            )
+        )
 
-    composed_value = sum(
-        _kernel_weight(
-            item.verdict,
-            float(item.cost),
-            float(item.proposal_mass),
-            float(decay),
-            proposal_weighted,
-        )
-        for item in joined
-    )
-    convolution_value = sum(
-        _kernel_weight(
-            left.verdict,
-            float(left.cost),
-            float(left.proposal_mass),
-            float(decay),
-            proposal_weighted,
-        )
-        * _kernel_weight(
-            right.verdict,
-            float(right.cost),
-            float(right.proposal_mass),
-            float(decay),
-            proposal_weighted,
+    convolution_terms = [
+        _product_term(
+            _kernel_term(
+                left.verdict, left.cost, left.proposal_mass, float(decay), proposal_weighted
+            ),
+            _kernel_term(
+                right.verdict,
+                right.cost,
+                right.proposal_mass,
+                float(decay),
+                proposal_weighted,
+            ),
         )
         for left in first
         for right in second
-        if left.target == right.source
-    )
+        if _matches_requested_endpoints(left, right, source, target)
+    ]
+    composed_value, composed_status = _side_representation(composed_terms)
+    convolution_value, convolution_status = _side_representation(convolution_terms)
+    if composed_status == NUMERICAL_OVERFLOW or convolution_status == NUMERICAL_OVERFLOW:
+        representation = NUMERICAL_OVERFLOW
+    elif composed_status == NUMERICAL_UNDERFLOW or convolution_status == NUMERICAL_UNDERFLOW:
+        representation = NUMERICAL_UNDERFLOW
+    elif _floats_agree_without_collapsed_zero(composed_value, convolution_value):
+        representation = NUMERICAL_AGREEMENT
+    else:
+        representation = NUMERICAL_DISAGREEMENT
     g2 = valid_references and not any(issue.startswith("G2:") for issue in issues)
     g3 = valid_references and not any(issue.startswith("G3:") for issue in issues)
     g4 = (
@@ -487,6 +727,13 @@ def audit_kernel_composition(
         composed_value,
         convolution_value,
         tuple(issues),
+        representation,
+        source,
+        target,
+        source is not None and target is not None,
+        endpoint_group_counts(first, second),
+        tuple(excluded),
+        representation == NUMERICAL_UNDERFLOW,
     )
 
 
@@ -498,7 +745,15 @@ def assert_kernel_composition(
     audit = audit_kernel_composition(*args, **kwargs)  # type: ignore[arg-type]
     if not audit.hypotheses_hold:
         raise CompositionHypothesisError("; ".join(audit.issues))
-    if not audit.is_finite:
+    if audit.numerical_status == NUMERICAL_UNDERFLOW:
+        raise NumericalRefusalError(
+            "numerical representation failed (NUMERICAL_UNDERFLOW): "
+            "a nonzero mathematical weight collapsed; "
+            "a float zero is not an exact mathematical zero; "
+            f"composed={audit.composed_value!r}, convolution={audit.convolution_value!r}, "
+            f"residual={audit.residual!r}"
+        )
+    if audit.numerical_status in (NUMERICAL_OVERFLOW, NUMERICAL_UNRESOLVED):
         raise NumericalRefusalError(
             f"numerical representation failed ({audit.numerical_status}): "
             f"composed={audit.composed_value!r}, convolution={audit.convolution_value!r}, "
@@ -599,12 +854,13 @@ def descend_evaluator(
     class_of: Callable[[U], Hashable],
     evaluate: Callable[[U], int],
 ) -> Mapping[Hashable, int]:
-    """Construct the unique quotient evaluator exactly when every class is invariant.
+    """Construct the quotient evaluator on the classes realized by ``elements``.
 
-    An evaluator E descends through the quotient projection q: X -> X/~ to a
-    well-defined function \\bar{E}: X/~ -> {0, 1} with E = \\bar{E} \\circ q if and
-    only if E is constant on each equivalence class. Surjectivity of q makes
-    \\bar{E} unique when it exists.
+    An evaluator E descends through q: X -> X/~ to \\bar{E} with
+    E = \\bar{E} \\circ q on the supplied elements exactly when E is constant on
+    each realized class. The returned map does not recover a class or a carrier
+    element outside that supplied domain. Uniqueness on the whole quotient is
+    the prose theorem; this function only builds the realized classes.
     """
 
     classes = _evaluated_classes(elements, class_of, evaluate)
@@ -630,17 +886,31 @@ ROLE_NAMES = (
 
 @dataclass(frozen=True)
 class RoleOverlay:
-    """The common verdict record plus role-specific descriptive context."""
+    """The common verdict record plus role context that is not theorem evidence.
+
+    ``context_status`` is ``descriptive`` or ``schema_validated``. Neither
+    status is evidence-backed. PL-025-9 still applies: declared pairs, including
+    ``(("scope", "declared"),)``, are not trace-level evidence.
+    """
 
     role: str
     verdict: EvaluatorVerdictTriple
     context: tuple[tuple[str, str], ...]
+    context_status: str = CONTEXT_DESCRIPTIVE
 
     def __post_init__(self) -> None:
         if self.role not in ROLE_NAMES:
             raise ValueError(f"unknown role: {self.role!r}")
         if not self.context or any(not key or not value for key, value in self.context):
             raise ValueError("role context must contain nonempty key/value pairs")
+        if self.context_status not in (CONTEXT_DESCRIPTIVE, CONTEXT_SCHEMA_VALIDATED):
+            raise ValueError(f"unknown context status: {self.context_status!r}")
+
+    @property
+    def evidence_backed(self) -> bool:
+        """Role context is never theorem evidence, whatever its status field says."""
+
+        return False
 
 
 def observer_score(weight: int, residual: int) -> int:
@@ -649,14 +919,64 @@ def observer_score(weight: int, residual: int) -> int:
     return weight * residual
 
 
-def fixed_observation_preserves_defect(
+def fixed_verdicts_preserve_defect(
     before: EvaluatorVerdictTriple, after: EvaluatorVerdictTriple
 ) -> bool:
-    """Check Proposition 5 on actual pre/post triples, not a supplied truth flag."""
+    """Return whether equal verdict triples preserve the defect.
+
+    Equal triples are not equal observations. The carrier, evaluator, demand,
+    observation interval, transport, and underlying trace may all differ.
+    """
 
     if before != after:
         raise ObservationChangedError("the pre/post verdict triples are not fixed")
     return before.evaluator_defect == after.evaluator_defect
+
+
+def fixed_observation_preserves_defect(
+    before: EvaluatorVerdictTriple, after: EvaluatorVerdictTriple
+) -> bool:
+    """Alias of ``fixed_verdicts_preserve_defect``.
+
+    The historical name does not mean the observations are the same.
+    """
+
+    return fixed_verdicts_preserve_defect(before, after)
+
+
+def defect_commutes_with_transport(
+    domain: Sequence[object],
+    transport: Callable[[object], object],
+    e1_x: Callable[[object], int],
+    e2_x: Callable[[object], int],
+    eg_x: Callable[[object], int],
+    e1_y: Callable[[object], int],
+    e2_y: Callable[[object], int],
+    eg_y: Callable[[object], int],
+) -> bool:
+    """Check that evaluators commuting with ``f`` transport ``Delta_E`` on ``domain``.
+
+    The check uses only the supplied carrier. It does not recover values off
+    that domain. If any evaluator fails to commute with ``transport``, this
+    raises ``ObservationChangedError`` instead of reporting preservation.
+    """
+
+    if not domain:
+        raise ValueError("transport check requires a nonempty supplied domain")
+    evaluators_x = (e1_x, e2_x, eg_x)
+    evaluators_y = (e1_y, e2_y, eg_y)
+    for item in domain:
+        image = transport(item)
+        for index, (evaluate_x, evaluate_y) in enumerate(zip(evaluators_x, evaluators_y)):
+            left_value = evaluate_x(item)
+            right_value = evaluate_y(image)
+            _require_binary(f"evaluator {index} on the supplied domain", left_value)
+            _require_binary(f"evaluator {index} on the transported point", right_value)
+            if left_value != right_value:
+                raise ObservationChangedError(
+                    "an evaluator does not commute with the supplied transport"
+                )
+    return True
 
 
 def require_non_collapsing(outputs: Iterable[int]) -> bool:

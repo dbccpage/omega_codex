@@ -1,3 +1,11 @@
+## 2026-12-15 — Aleph alignment fence
+
+AuthorityEffect: None.
+
+Source prose was aligned with ANA-666 One and with `fm/lean/Aleph`. No `Aleph.CODA` module was added. The deposited PDF, TeX, and checksum manifests were not regenerated. Those historical checksums no longer match this source. Candidate crosswalk rows are not `EXACT`. Declarations cited here were opened and not recompiled.
+
+OR-T8 is a scope refusal, not an impossibility theorem. OR-T9 uses the FDA and GTLA standing vocabulary. The pairwise Boolean obstruction and the LGGR series are cited.
+
 ## 2026-09-28 — release candidate 1.0.1
 
 Aligned manuscript, code, citation metadata, and rebuilt release artifacts after the review corrections. Historical versions and unresolved claim obligations remain recorded below.

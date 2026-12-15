@@ -1,5 +1,49 @@
 # Change log
 
+## Version 1.2.5 — 2026-10-15
+
+Manuscript and ledger reconciliation on the existing release date. This
+revision does not assign a new DOI. Version 1.2.4 and
+`10.5281/zenodo.22881911` stay the historical Zenodo record. The PDF and TeX
+were not regenerated; those committed bytes remain the 1.2.4 build. The
+empirical falsification protocol was not executed.
+
+- Preserved the 1.2.4 `SHA256SUMS` bytes at
+  `docs/historical/SHA256SUMS-1.2.4`. Dropped `.gitignore` and
+  `lean4/.gitignore` from the 1.2.5 manifest. Those pinned files are absent,
+  and their historical bytes were not recovered, so they were not replaced.
+- Stopped deriving the deposit archive name from the directory name. The
+  archive identity is `lggr_i_evaluated_path_kernels_2026-10-15.zip`.
+- Stated the carrier factorization \(E_1=e_1\circ\pi_1\),
+  \(E_2=e_2\circ\pi_2\) before the local-product invariance claim. Did not
+  modify Lean `I3_local_product_invariant`. Added the Python negative control
+  `outside_packet_product`.
+- Separated product-decoder failure from report obstruction, including the
+  one-element carrier with \(\Delta_E=-1\) and the constant decoder \(d(r)=0\).
+  Stated the diagnostic quotient: \((L,E_G)\mapsto\Delta_E\) identifies joint
+  acceptance with joint rejection, a nonzero defect determines both absolute
+  verdicts, and the information loss is at zero defect. Pointed at the
+  existing theorem `E13_defect_packet_non_sufficiency`.
+- Distinguished C1c type equivalence, faithful finite enumeration, and
+  factorization of the weighted sum. Added a double-count example in which
+  two segment pairs concatenate to one recorded path.
+- Permitted proposal mass \(0\le P_\theta(\gamma)\le 1\). Zero proposal mass
+  remains a recorded path; it is not the absence of an admitted path.
+- Added `defect_bounds` and the paper-local Lean file
+  `lean4/23_aggregate_defect_bounds.lean` (`ngd_bounds`, `egd_bounds`,
+  `contingencyAt`). No `LggrIDecomposition` or `LggrISignedBalance` owner was
+  present. `E11_ngd_bounded_by_local_pass_count` remains the coarser bound.
+  The new file is not part of the 44-declaration root census. Its proofs use
+  only the existing whitelist (`propext`, `Classical.choice`, `Quot.sound`);
+  `bounds_attained_at_100_80_80` depends on no axioms. No `sorry` and no new
+  axiom declarations.
+- `DetectorAdequacyGuard` now flags an individually constant local evaluator.
+- Documented that `four_term_contribution` is algebraic and may name inputs
+  that are not realizable Boolean global verdicts. Did not change
+  `normalized_product_of_experts`.
+- Compared Lean declaration-and-axiom content separately from the platform
+  target triple. The stored report no longer contains that triple.
+
 ## Version 1.2.4 — 2026-10-15
 
 - Synchronized publication version (`1.2.4`), release date (`2026-10-15`), and author metadata (`Jeremy H. Carroll`) across the canonical manuscript, LaTeX/PDF build, `README.md`, `zenodo_metadata.json`, `docs/descriptions.md`, and companion ledgers.

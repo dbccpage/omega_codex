@@ -176,8 +176,11 @@ class TestInvasiveFaultInjections:
         # Attempt to create record with CertifiedTerminal authority via from_trace
         rec = CompositionRecord.from_trace(trace, claimed_ceiling=EvidenceCeiling.CertifiedTerminal)
         # Asserts prospective ceiling is strictly capped at BoundaryChecked
+        assert rec.contract_id == "C-1"
         assert rec.evidence_ceiling == EvidenceCeiling.BoundaryChecked
         assert rec.evidence_ceiling != EvidenceCeiling.CertifiedTerminal
+        assert rec.requested_ceiling == EvidenceCeiling.CertifiedTerminal
+        assert rec.effective_ceiling == EvidenceCeiling.BoundaryChecked
 
         # Direct construction or replace attempting CertifiedTerminal raises PermissionError
         with pytest.raises(PermissionError):

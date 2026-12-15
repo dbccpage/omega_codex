@@ -16,6 +16,7 @@ lean_lib «LGGR2» where
     `«04_carrier_boundary_obstruction»,
     `«05_detector_adequacy»,
     `core,
+    `organizational_examples,
     `lggr_ii_organizational_gluing,
     -- The axiom census. It must be a build root: a module nothing imports is
     -- never elaborated, so without this line `lake build` emits no

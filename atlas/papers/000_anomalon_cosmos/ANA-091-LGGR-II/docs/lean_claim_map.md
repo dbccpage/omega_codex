@@ -1,13 +1,21 @@
 # Lean claim map
 
 **Paper:** Local Green, Global Red II: Organizational Evaluator Gluing  
-**Version:** 1.3.1  
+**Version:** 1.3.2  
 **Checked:** 2026-10-15  
 **Default build target:** `LGGR2`  
 **Lean version:** `4.33.1`  
 **Build result:** 11 jobs completed successfully  
 **Axiom result:** 18 reports; 17 axiom-free; one uses only `Quot.sound`  
 **Source scan:** no `sorry` or `admit` token in any `lean4/*.lean` source
+
+Version 1.3.2 adds `lean4/organizational_examples.lean` and lists it as a
+Lake root. An import alone was not built. A package build then reports 12
+jobs, including that root. The examples stay outside the census recorded in
+the header: 11 jobs for the earlier check, and 18 axiom reports. The rows,
+statement hashes, and import hashes below are unchanged, and
+`certifiedClosurePossible` was not renamed. The teaching name
+`governancePrerequisitesSatisfied` is the existing abbreviation.
 
 The nested project formally mechanizes the finite Boolean, integer, conjunction, transport,
 and quotient statements listed below. It does not formalize an empirical model
