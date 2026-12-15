@@ -2,7 +2,7 @@
   "schema": "simplex.bqnf.obligation_map.v1",
   "authority_effect": "None",
   "contract_id": "nf.change.bqnf",
-  "contract_path": "normal_forms/nf.change.bqnf.yaml",
+  "contract_path": "omega_engine_normal_forms/nf.change.bqnf.yaml",
   "contract_sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451",
   "theory_status": "proposed",
   "contract_status": "draft",

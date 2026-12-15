@@ -17,13 +17,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.aonf.yaml",
+        "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "wiki/nf.derivation.aonf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.aonf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
           "sha256": "8377bd3c904f665b018531d029c166e7b222a1a37c68dd0c840638d6a2cb96be"
         },
         {
@@ -35,7 +35,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.aonf",
-        "path": "normal_forms/nf.derivation.aonf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "obligation_id": "aonf.two_rule_at_an_active_obstruction",
         "section": "lean4/Derivation/PrimitivePassage.lean",
         "declared_status": "upstream_theorem",
@@ -60,13 +60,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.aonf.yaml",
+        "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "wiki/nf.derivation.aonf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.aonf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
           "sha256": "8377bd3c904f665b018531d029c166e7b222a1a37c68dd0c840638d6a2cb96be"
         },
         {
@@ -78,7 +78,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.aonf",
-        "path": "normal_forms/nf.derivation.aonf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "obligation_id": "aonf.proposal_is_not_execution",
         "section": "lean4/Derivation/PrimitivePassage.lean",
         "declared_status": "upstream_theorem",
@@ -103,13 +103,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.aonf.yaml",
+        "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "wiki/nf.derivation.aonf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.aonf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
           "sha256": "8377bd3c904f665b018531d029c166e7b222a1a37c68dd0c840638d6a2cb96be"
         },
         {
@@ -121,7 +121,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.aonf",
-        "path": "normal_forms/nf.derivation.aonf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "obligation_id": "aonf.extension_resolves",
         "section": "lean4/Derivation/PrimitivePassage.lean",
         "declared_status": "upstream_theorem",
@@ -146,13 +146,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.aonf.yaml",
+        "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "wiki/nf.derivation.aonf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.aonf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
           "sha256": "8377bd3c904f665b018531d029c166e7b222a1a37c68dd0c840638d6a2cb96be"
         },
         {
@@ -164,7 +164,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.aonf",
-        "path": "normal_forms/nf.derivation.aonf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "obligation_id": "aonf.refusal_inert_terminal_absorbing",
         "section": "lean4/Derivation/PrimitivePassage.lean",
         "declared_status": "upstream_theorem",
@@ -189,13 +189,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.aonf.yaml",
+        "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "wiki/nf.derivation.aonf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.aonf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
           "sha256": "8377bd3c904f665b018531d029c166e7b222a1a37c68dd0c840638d6a2cb96be"
         },
         {
@@ -207,7 +207,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status declared_upstream still leaves the atlas status OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.aonf",
-        "path": "normal_forms/nf.derivation.aonf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
         "obligation_id": "aonf.station_order_is_supplied_not_derived",
         "section": "paper/primitive_difference_passage.md",
         "declared_status": "declared_upstream",
@@ -232,13 +232,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.apnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.apnf.yaml",
         "wiki/nf.derivation.apnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.apnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.apnf.yaml",
           "sha256": "fb00664ee3db10faeaf93e0220deab6c3a7e83d7b591b85f7478ddb88e65cbc2"
         },
         {
@@ -250,7 +250,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.apnf",
-        "path": "normal_forms/nf.derivation.apnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.apnf.yaml",
         "obligation_id": "apnf.indist_equivalence_theorem",
         "section": "lean4/Derivation/Apartness.lean",
         "declared_status": "upstream_theorem",
@@ -275,13 +275,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.apnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.apnf.yaml",
         "wiki/nf.derivation.apnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.apnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.apnf.yaml",
           "sha256": "fb00664ee3db10faeaf93e0220deab6c3a7e83d7b591b85f7478ddb88e65cbc2"
         },
         {
@@ -293,7 +293,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status finite_computation names an upstream enumeration, which is not a Python test of this node. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.apnf",
-        "path": "normal_forms/nf.derivation.apnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.apnf.yaml",
         "obligation_id": "apnf.minimal_countermodel_exhaustion",
         "section": "finite relation-table exhaustion; inspect the source enumeration bound",
         "declared_status": "finite_computation",
@@ -318,13 +318,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.obnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.obnf.yaml",
         "wiki/nf.derivation.obnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.obnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.obnf.yaml",
           "sha256": "1b45675af3eeecf88ba638754507bdcf178c2352e7f97ef540160b3ce5c3108e"
         },
         {
@@ -336,7 +336,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.obnf",
-        "path": "normal_forms/nf.derivation.obnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.obnf.yaml",
         "obligation_id": "obnf.identification_always_collides",
         "section": "paper/primitive_difference.md S3",
         "declared_status": "upstream_theorem",
@@ -361,13 +361,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.obnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.obnf.yaml",
         "wiki/nf.derivation.obnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.obnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.obnf.yaml",
           "sha256": "1b45675af3eeecf88ba638754507bdcf178c2352e7f97ef540160b3ce5c3108e"
         },
         {
@@ -379,7 +379,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.obnf",
-        "path": "normal_forms/nf.derivation.obnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.obnf.yaml",
         "obligation_id": "obnf.collision_becomes_obstruction_under_irreflexivity",
         "section": "paper/primitive_difference.md S3",
         "declared_status": "upstream_theorem",
@@ -404,13 +404,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.pdnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "wiki/nf.derivation.pdnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.pdnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
           "sha256": "8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e"
         },
         {
@@ -422,7 +422,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.pdnf",
-        "path": "normal_forms/nf.derivation.pdnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "obligation_id": "pdnf.irreflexivity_forces_distinctness",
         "section": "lean4/Derivation/PrimDiff.lean",
         "declared_status": "upstream_theorem",
@@ -447,13 +447,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.pdnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "wiki/nf.derivation.pdnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.pdnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
           "sha256": "8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e"
         },
         {
@@ -465,7 +465,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.pdnf",
-        "path": "normal_forms/nf.derivation.pdnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "obligation_id": "pdnf.no_witness_on_subsingleton",
         "section": "lean4/Derivation/PrimDiff.lean",
         "declared_status": "upstream_theorem",
@@ -490,13 +490,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.pdnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "wiki/nf.derivation.pdnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.pdnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
           "sha256": "8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e"
         },
         {
@@ -508,7 +508,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.pdnf",
-        "path": "normal_forms/nf.derivation.pdnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "obligation_id": "pdnf.two_element_realization_classification",
         "section": "lean4/Derivation/PrimDiff.lean",
         "declared_status": "upstream_theorem",
@@ -533,13 +533,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.pdnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "wiki/nf.derivation.pdnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.pdnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
           "sha256": "8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e"
         },
         {
@@ -551,7 +551,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.pdnf",
-        "path": "normal_forms/nf.derivation.pdnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "obligation_id": "pdnf.horn_axiom_lattice_classification",
         "section": "S9",
         "declared_status": "open_upstream",
@@ -576,13 +576,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.pdnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "wiki/nf.derivation.pdnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.pdnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
           "sha256": "8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e"
         },
         {
@@ -594,7 +594,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.pdnf",
-        "path": "normal_forms/nf.derivation.pdnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "obligation_id": "pdnf.morphism_class_initiality",
         "section": "S9",
         "declared_status": "open_upstream",
@@ -619,13 +619,13 @@
         "atlas/archive/05-representation-compilation-and-derivation.md"
       ],
       "sources": [
-        "normal_forms/nf.derivation.pdnf.yaml",
+        "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "wiki/nf.derivation.pdnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.derivation.pdnf.yaml",
+          "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
           "sha256": "8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e"
         },
         {
@@ -637,7 +637,7 @@
       "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
       "contract": {
         "id": "nf.derivation.pdnf",
-        "path": "normal_forms/nf.derivation.pdnf.yaml",
+        "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
         "obligation_id": "pdnf.proof_relevant_witness_types",
         "section": "S9",
         "declared_status": "open_upstream",

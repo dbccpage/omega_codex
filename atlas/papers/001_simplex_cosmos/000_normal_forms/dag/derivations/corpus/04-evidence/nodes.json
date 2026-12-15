@@ -5,7 +5,7 @@
       "id": "obl.efnf.permission_soundness_precondition",
       "statement": "Contract nf.security.efnf declares obligation efnf.permission_soundness_precondition. The YAML entry has no statement field. Its note reads: Independent verification that pi_U correctly implements declared authorization policy.",
       "assumptions": [
-        "the obligation text is the declaration in normal_forms/nf.security.efnf.yaml",
+        "the obligation text is the declaration in omega_engine_normal_forms/nf.security.efnf.yaml",
         "the entry has status open_proof_obligation, a note, and no statement field"
       ],
       "scope": "nf.security.efnf obligation efnf.permission_soundness_precondition as declared. Atlas status stays OPEN. verification_status executable does not close this row.",
@@ -17,19 +17,19 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.security.efnf.yaml"
+        "omega_engine_normal_forms/nf.security.efnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.security.efnf.yaml",
+          "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
           "sha256": "bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0"
         }
       ],
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The note is not promoted to a theorem.",
       "contract": {
         "id": "nf.security.efnf",
-        "path": "normal_forms/nf.security.efnf.yaml",
+        "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
         "obligation_id": "efnf.permission_soundness_precondition",
         "section": null,
         "declared_status": "open_proof_obligation",
@@ -42,7 +42,7 @@
       "id": "obl.efnf.typed_commutation_square",
       "statement": "Contract nf.security.efnf declares obligation efnf.typed_commutation_square. pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t} holds on all valid transitions under verified sound projections.",
       "assumptions": [
-        "the obligation text is the declaration in normal_forms/nf.security.efnf.yaml"
+        "the obligation text is the declaration in omega_engine_normal_forms/nf.security.efnf.yaml"
       ],
       "scope": "nf.security.efnf obligation efnf.typed_commutation_square as declared. This row does not prove the commutation square. verification_status executable does not close this row.",
       "status": "OPEN",
@@ -53,19 +53,19 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.security.efnf.yaml"
+        "omega_engine_normal_forms/nf.security.efnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.security.efnf.yaml",
+          "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
           "sha256": "bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0"
         }
       ],
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency.",
       "contract": {
         "id": "nf.security.efnf",
-        "path": "normal_forms/nf.security.efnf.yaml",
+        "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
         "obligation_id": "efnf.typed_commutation_square",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -78,7 +78,7 @@
       "id": "obl.sql_totality.semantic_nf4_nf5_nf6",
       "statement": "Contract nf.operational.schema-totality declares obligation sql_totality.semantic_nf4_nf5_nf6. Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.",
       "assumptions": [
-        "the obligation text is the declaration in normal_forms/nf.operational.schema-totality.yaml",
+        "the obligation text is the declaration in omega_engine_normal_forms/nf.operational.schema-totality.yaml",
         "identity.status is active",
         "theory_status, contract_status, and verification_status are absent from the identity block"
       ],
@@ -91,19 +91,19 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.operational.schema-totality.yaml"
+        "omega_engine_normal_forms/nf.operational.schema-totality.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.operational.schema-totality.yaml",
+          "path": "omega_engine_normal_forms/nf.operational.schema-totality.yaml",
           "sha256": "8caf072425236915d783fb22979b09c0bbe300041cbc6d6b76d634085f019819"
         }
       ],
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The wiki status table is not this obligation.",
       "contract": {
         "id": "nf.operational.schema-totality",
-        "path": "normal_forms/nf.operational.schema-totality.yaml",
+        "path": "omega_engine_normal_forms/nf.operational.schema-totality.yaml",
         "obligation_id": "sql_totality.semantic_nf4_nf5_nf6",
         "section": null,
         "declared_status": "open",
@@ -114,7 +114,7 @@
     },
     {
       "id": "src.evidence.hodge_failure_wording",
-      "statement": "normal_forms/nf.ddc.hodge_canonical.yaml diagnoses a nonzero curl as exact repair impossible. The canonical YAML copied in wiki/nf.ddc.hodge_canonical.md says exact repair inadmissible in this model. The two files disagree on that diagnosis sentence.",
+      "statement": "omega_engine_normal_forms/nf.ddc.hodge_canonical.yaml diagnoses a nonzero curl as exact repair impossible. The canonical YAML copied in wiki/nf.ddc.hodge_canonical.md says exact repair inadmissible in this model. The two files disagree on that diagnosis sentence.",
       "assumptions": [
         "both sentences are taken from the pinned local files",
         "the rest of the embedded YAML matches the contract"
@@ -128,13 +128,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.ddc.hodge_canonical.yaml",
+        "omega_engine_normal_forms/nf.ddc.hodge_canonical.yaml",
         "wiki/nf.ddc.hodge_canonical.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.ddc.hodge_canonical.yaml",
+          "path": "omega_engine_normal_forms/nf.ddc.hodge_canonical.yaml",
           "sha256": "7af7bf5778c041584f0df72f869b0d7f1843f1c42033239f00c1cbe9b18acd10"
         },
         {
@@ -146,7 +146,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. This row only records the wording disagreement.",
       "contract": {
         "id": "nf.ddc.hodge_canonical",
-        "path": "normal_forms/nf.ddc.hodge_canonical.yaml",
+        "path": "omega_engine_normal_forms/nf.ddc.hodge_canonical.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -157,7 +157,7 @@
     },
     {
       "id": "src.evidence.lnlf_treatise_reconstruction",
-      "statement": "The foundational treatise block in wiki/nf.ddc.lift_ledger.md says projection composed with LAMBDA recovers the coarse state identically on the supported subspace. normal_forms/nf.ddc.lift_ledger.yaml says the intermediate-state sequence is reconstructed from step adjacency, with step[i].after equal to step[i+1].before. The embedded canonical YAML matches the contract.",
+      "statement": "The foundational treatise block in wiki/nf.ddc.lift_ledger.md says projection composed with LAMBDA recovers the coarse state identically on the supported subspace. omega_engine_normal_forms/nf.ddc.lift_ledger.yaml says the intermediate-state sequence is reconstructed from step adjacency, with step[i].after equal to step[i+1].before. The embedded canonical YAML matches the contract.",
       "assumptions": [
         "the treatise sentence and the contract lossless-join sentence are both in the pinned local files"
       ],
@@ -170,13 +170,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.ddc.lift_ledger.yaml",
+        "omega_engine_normal_forms/nf.ddc.lift_ledger.yaml",
         "wiki/nf.ddc.lift_ledger.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.ddc.lift_ledger.yaml",
+          "path": "omega_engine_normal_forms/nf.ddc.lift_ledger.yaml",
           "sha256": "9494b76f86e2d32abd5e04b6374eead8a8d9096bf3c828858533a443cbfaf6af"
         },
         {
@@ -188,7 +188,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The treatise is not a proof of the contract reconstruction.",
       "contract": {
         "id": "nf.ddc.lift_ledger",
-        "path": "normal_forms/nf.ddc.lift_ledger.yaml",
+        "path": "omega_engine_normal_forms/nf.ddc.lift_ledger.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -199,7 +199,7 @@
     },
     {
       "id": "src.evidence.llnf_treatise_reconstruction",
-      "statement": "The foundational treatise block in wiki/nf.ddc.loss_ledger.md says the original state is bounded within a declared l1 ball centered at the projected state. normal_forms/nf.ddc.loss_ledger.yaml says the original vector is losslessly reconstructed by concatenating the projected vector and the dropped tail. The embedded canonical YAML matches the contract.",
+      "statement": "The foundational treatise block in wiki/nf.ddc.loss_ledger.md says the original state is bounded within a declared l1 ball centered at the projected state. omega_engine_normal_forms/nf.ddc.loss_ledger.yaml says the original vector is losslessly reconstructed by concatenating the projected vector and the dropped tail. The embedded canonical YAML matches the contract.",
       "assumptions": [
         "the treatise sentence and the contract lossless-join sentence are both in the pinned local files"
       ],
@@ -212,13 +212,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.ddc.loss_ledger.yaml",
+        "omega_engine_normal_forms/nf.ddc.loss_ledger.yaml",
         "wiki/nf.ddc.loss_ledger.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.ddc.loss_ledger.yaml",
+          "path": "omega_engine_normal_forms/nf.ddc.loss_ledger.yaml",
           "sha256": "2e4ad9af96720c444621d28761ebfaa65cb772bc6ae6b70939a5b259756aa017"
         },
         {
@@ -230,7 +230,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. A loss scalar is not this reconstruction sentence.",
       "contract": {
         "id": "nf.ddc.loss_ledger",
-        "path": "normal_forms/nf.ddc.loss_ledger.yaml",
+        "path": "omega_engine_normal_forms/nf.ddc.loss_ledger.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -241,7 +241,7 @@
     },
     {
       "id": "src.evidence.tpnf_treatise_axes",
-      "statement": "The foundational treatise block in wiki/nf.ddc.terminal_partition.md says the preserved invariant is a partition into SUCCESS, REFUSAL, HALT, and ABORT with can_continue == 0. normal_forms/nf.ddc.terminal_partition.yaml says four-axis separation DiagnosticClass != RoutingTerminal != ExtensionStatus != AuthorityStatus and a 9-way CanContinue_n predicate. The embedded canonical YAML matches the contract.",
+      "statement": "The foundational treatise block in wiki/nf.ddc.terminal_partition.md says the preserved invariant is a partition into SUCCESS, REFUSAL, HALT, and ABORT with can_continue == 0. omega_engine_normal_forms/nf.ddc.terminal_partition.yaml says four-axis separation DiagnosticClass != RoutingTerminal != ExtensionStatus != AuthorityStatus and a 9-way CanContinue_n predicate. The embedded canonical YAML matches the contract.",
       "assumptions": [
         "the treatise sentence and the contract formal statement are both in the pinned local files"
       ],
@@ -254,13 +254,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.ddc.terminal_partition.yaml",
+        "omega_engine_normal_forms/nf.ddc.terminal_partition.yaml",
         "wiki/nf.ddc.terminal_partition.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.ddc.terminal_partition.yaml",
+          "path": "omega_engine_normal_forms/nf.ddc.terminal_partition.yaml",
           "sha256": "425e520fbeb9ab514aabd3305046582403562f0c7f0888ac5a5dc8afb2a892ca"
         },
         {
@@ -272,7 +272,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. Executable verification_status does not make the treatise the contract.",
       "contract": {
         "id": "nf.ddc.terminal_partition",
-        "path": "normal_forms/nf.ddc.terminal_partition.yaml",
+        "path": "omega_engine_normal_forms/nf.ddc.terminal_partition.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -283,7 +283,7 @@
     },
     {
       "id": "src.evidence.trace_merkle_nonclaim",
-      "statement": "normal_forms/nf.ddc.trace_merkle.yaml says a valid tape does not prove truth of outside prose. The canonical YAML copied in wiki/nf.ddc.trace_merkle.md says a valid tape does not support truth of outside prose.",
+      "statement": "omega_engine_normal_forms/nf.ddc.trace_merkle.yaml says a valid tape does not prove truth of outside prose. The canonical YAML copied in wiki/nf.ddc.trace_merkle.md says a valid tape does not support truth of outside prose.",
       "assumptions": [
         "both sentences are the non-claim in the pinned local files"
       ],
@@ -296,13 +296,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.ddc.trace_merkle.yaml",
+        "omega_engine_normal_forms/nf.ddc.trace_merkle.yaml",
         "wiki/nf.ddc.trace_merkle.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.ddc.trace_merkle.yaml",
+          "path": "omega_engine_normal_forms/nf.ddc.trace_merkle.yaml",
           "sha256": "f2e857454b54d9e863c92e2cfe7dd850a69f6e7b6d1caf244eb3ac20554e5eb9"
         },
         {
@@ -314,7 +314,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The wording disagreement is not a replay theorem.",
       "contract": {
         "id": "nf.ddc.trace_merkle",
-        "path": "normal_forms/nf.ddc.trace_merkle.yaml",
+        "path": "omega_engine_normal_forms/nf.ddc.trace_merkle.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -325,7 +325,7 @@
     },
     {
       "id": "src.evidence.provenance_nonclaim",
-      "statement": "normal_forms/nf.evidence.provenance.yaml says the form does not guarantee that privacy or security policies are satisfied by provenance annotations alone. The canonical YAML copied in wiki/nf.evidence.provenance.md says it does not ensure under declared assumptions that those policies are satisfied by provenance annotations alone. Contract verification_status is absent.",
+      "statement": "omega_engine_normal_forms/nf.evidence.provenance.yaml says the form does not guarantee that privacy or security policies are satisfied by provenance annotations alone. The canonical YAML copied in wiki/nf.evidence.provenance.md says it does not ensure under declared assumptions that those policies are satisfied by provenance annotations alone. Contract verification_status is absent.",
       "assumptions": [
         "both sentences are the non-claim in the pinned local files",
         "the wiki metadata table also says verification_status absent"
@@ -339,13 +339,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.evidence.provenance.yaml",
+        "omega_engine_normal_forms/nf.evidence.provenance.yaml",
         "wiki/nf.evidence.provenance.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.evidence.provenance.yaml",
+          "path": "omega_engine_normal_forms/nf.evidence.provenance.yaml",
           "sha256": "8ccff449680e35348961f983d82e6c9fc8b8b802bc25bec13349ed52bbe66587"
         },
         {
@@ -357,7 +357,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. verification_status absent is not a certification.",
       "contract": {
         "id": "nf.evidence.provenance",
-        "path": "normal_forms/nf.evidence.provenance.yaml",
+        "path": "omega_engine_normal_forms/nf.evidence.provenance.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -368,7 +368,7 @@
     },
     {
       "id": "src.evidence.efnf_leak_nonclaim",
-      "statement": "normal_forms/nf.security.efnf.yaml says commutation failure does not automatically prove an information leak. The canonical YAML copied in wiki/nf.security.efnf.md says commutation failure does not automatically support an information leak.",
+      "statement": "omega_engine_normal_forms/nf.security.efnf.yaml says commutation failure does not automatically prove an information leak. The canonical YAML copied in wiki/nf.security.efnf.md says commutation failure does not automatically support an information leak.",
       "assumptions": [
         "both sentences are the non-claim in the pinned local files"
       ],
@@ -381,13 +381,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.security.efnf.yaml",
+        "omega_engine_normal_forms/nf.security.efnf.yaml",
         "wiki/nf.security.efnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.security.efnf.yaml",
+          "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
           "sha256": "bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0"
         },
         {
@@ -399,7 +399,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. verification_status executable does not close obl.efnf.typed_commutation_square or obl.efnf.permission_soundness_precondition.",
       "contract": {
         "id": "nf.security.efnf",
-        "path": "normal_forms/nf.security.efnf.yaml",
+        "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,
@@ -410,7 +410,7 @@
     },
     {
       "id": "src.evidence.schema_totality_status",
-      "statement": "wiki/nf.operational.schema-totality.md labels Theory Status established and Verification Status executable. normal_forms/nf.operational.schema-totality.yaml does not declare theory_status or verification_status. The wiki canonical YAML also rewrites the non-claim from does not prove that an externally supplied verifier verdict is true to does not support that an externally supplied verifier verdict is true.",
+      "statement": "wiki/nf.operational.schema-totality.md labels Theory Status established and Verification Status executable. omega_engine_normal_forms/nf.operational.schema-totality.yaml does not declare theory_status or verification_status. The wiki canonical YAML also rewrites the non-claim from does not prove that an externally supplied verifier verdict is true to does not support that an externally supplied verifier verdict is true.",
       "assumptions": [
         "the wiki summary table and the contract identity block are the pinned local texts",
         "a missing verification_status is not executable"
@@ -424,13 +424,13 @@
         "atlas/archive/04-observation-authority-and-refusal.md"
       ],
       "sources": [
-        "normal_forms/nf.operational.schema-totality.yaml",
+        "omega_engine_normal_forms/nf.operational.schema-totality.yaml",
         "wiki/nf.operational.schema-totality.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.operational.schema-totality.yaml",
+          "path": "omega_engine_normal_forms/nf.operational.schema-totality.yaml",
           "sha256": "8caf072425236915d783fb22979b09c0bbe300041cbc6d6b76d634085f019819"
         },
         {
@@ -442,7 +442,7 @@
       "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The wiki label does not fill the absent verification_status and does not close obl.sql_totality.semantic_nf4_nf5_nf6.",
       "contract": {
         "id": "nf.operational.schema-totality",
-        "path": "normal_forms/nf.operational.schema-totality.yaml",
+        "path": "omega_engine_normal_forms/nf.operational.schema-totality.yaml",
         "obligation_id": null,
         "section": null,
         "declared_status": null,

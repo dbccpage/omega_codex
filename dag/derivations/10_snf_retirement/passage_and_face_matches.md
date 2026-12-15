@@ -1,6 +1,6 @@
 # Five matches for the passage and triangle contracts
 
-The retirement intake records the AONF and BQNF declarations at simplex-normal-forms revision `32cd93e9082e0e7b522d0b7183e3fa5b5d654625`. The proof file below restates the five obligations using the local state, step and integer cochain definitions. The DAG points to the existing owners and their source-bound receipts. [AONF contract](../../../normal_forms/nf.derivation.aonf.yaml) · [BQNF contract](../../../normal_forms/nf.mssn.bqnf.yaml) · [Lean proofs and counterexamples](../../../lean4/DerivationSources/N10SnfRetirement/PassageAndFaceContracts.lean)
+The retirement intake records the AONF and BQNF declarations at simplex-normal-forms revision `32cd93e9082e0e7b522d0b7183e3fa5b5d654625`. The proof file below restates the five obligations using the local state, step and integer cochain definitions. The DAG points to the existing owners and their source-bound receipts. [AONF contract](../../../omega_engine_normal_forms/nf.derivation.aonf.yaml) · [BQNF contract](../../../omega_engine_normal_forms/nf.mssn.bqnf.yaml) · [Lean proofs and counterexamples](../../../lean4/DerivationSources/N10SnfRetirement/PassageAndFaceContracts.lean)
 
 | Target | Owner | What Lean checks |
 | --- | --- | --- |

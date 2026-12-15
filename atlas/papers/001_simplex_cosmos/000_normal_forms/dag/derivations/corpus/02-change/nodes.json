@@ -16,19 +16,19 @@
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "sources": [
-        "normal_forms/nf.coda.gbqnf.yaml"
+        "omega_engine_normal_forms/nf.coda.gbqnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.gbqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
           "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
         }
       ],
       "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is 19L57G1. That ref is not an edge. Contract verification_status executable does not close this row.",
       "contract": {
         "id": "nf.coda.gbqnf",
-        "path": "normal_forms/nf.coda.gbqnf.yaml",
+        "path": "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
         "obligation_id": "gbqnf.stokes_nilpotence_identity",
         "section": "lean4/Derivation/BoundaryCancellation.lean",
         "declared_status": "upstream_theorem",
@@ -52,19 +52,19 @@
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "sources": [
-        "normal_forms/nf.coda.gbqnf.yaml"
+        "omega_engine_normal_forms/nf.coda.gbqnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.gbqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
           "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
         }
       ],
       "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract gives no section. The contract ref is coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean. That ref is not an edge. Contract verification_status executable does not close this row.",
       "contract": {
         "id": "nf.coda.gbqnf",
-        "path": "normal_forms/nf.coda.gbqnf.yaml",
+        "path": "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
         "obligation_id": "gbqnf.coboundary_repair_soundness",
         "section": null,
         "declared_status": "upstream_theorem",
@@ -88,19 +88,19 @@
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "sources": [
-        "normal_forms/nf.mssn.bqnf.yaml"
+        "omega_engine_normal_forms/nf.mssn.bqnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         }
       ],
       "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. The invariant writes d1 . d0 == 0 and a validation criterion writes d1 . d2 == 0. This row does not choose between those readings. Contract verification_status executable does not close this row.",
       "contract": {
         "id": "nf.mssn.bqnf",
-        "path": "normal_forms/nf.mssn.bqnf.yaml",
+        "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
         "obligation_id": "mssn.bqnf.nilpotence",
         "section": "13.3 (the explicitly declared triangle face)",
         "declared_status": "theorem_shaped",
@@ -124,19 +124,19 @@
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "sources": [
-        "normal_forms/nf.mssn.bqnf.yaml"
+        "omega_engine_normal_forms/nf.mssn.bqnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         }
       ],
       "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. Contract verification_status executable does not close this row.",
       "contract": {
         "id": "nf.mssn.bqnf",
-        "path": "normal_forms/nf.mssn.bqnf.yaml",
+        "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
         "obligation_id": "mssn.bqnf.exactness_solvability",
         "section": "13 (finite examples; general exact-solver obligations remain separate)",
         "declared_status": "theorem_shaped",
@@ -160,19 +160,19 @@
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "sources": [
-        "normal_forms/nf.mssn.bqnf.yaml"
+        "omega_engine_normal_forms/nf.mssn.bqnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         }
       ],
       "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is ow/omega_engine_pfp_v0.2/grammar/README.md. That ref is not an edge. Contract verification_status executable does not close this row.",
       "contract": {
         "id": "nf.mssn.bqnf",
-        "path": "normal_forms/nf.mssn.bqnf.yaml",
+        "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
         "obligation_id": "mssn.bqnf.receipt_unverified_firewall",
         "section": "Source and wire boundaries",
         "declared_status": "theorem_shaped",
@@ -196,25 +196,25 @@
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "sources": [
-        "normal_forms/nf.change.bqnf.yaml",
+        "omega_engine_normal_forms/nf.change.bqnf.yaml",
         "wiki/nf.change.bqnf.md",
-        "normal_forms/nf.coda.gbqnf.yaml",
+        "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
         "wiki/nf.coda.gbqnf.md",
-        "normal_forms/nf.mssn.bqnf.yaml",
+        "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
         "wiki/nf.mssn.bqnf.md",
-        "normal_forms/nf.evidence.cdc.yaml",
+        "omega_engine_normal_forms/nf.evidence.cdc.yaml",
         "wiki/nf.evidence.cdc.md",
-        "normal_forms/nf.change.bqnf_fermion_sign.yaml",
+        "omega_engine_normal_forms/nf.change.bqnf_fermion_sign.yaml",
         "wiki/nf.change.bqnf_fermion_sign.md",
-        "normal_forms/nf.change.rational_quotient.yaml",
+        "omega_engine_normal_forms/nf.change.rational_quotient.yaml",
         "wiki/nf.change.rational_quotient.md",
-        "normal_forms/nf.change.sign_switching.yaml",
+        "omega_engine_normal_forms/nf.change.sign_switching.yaml",
         "wiki/nf.change.sign_switching.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.change.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.change.bqnf.yaml",
           "sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451"
         },
         {
@@ -224,7 +224,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.coda.gbqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
           "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
         },
         {
@@ -234,7 +234,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         },
         {
@@ -244,7 +244,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.evidence.cdc.yaml",
+          "path": "omega_engine_normal_forms/nf.evidence.cdc.yaml",
           "sha256": "908a93af16ff63b8027c52b6e169fc6b358939371f758768ed6c915a5c6b2bb7"
         },
         {
@@ -254,7 +254,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.change.bqnf_fermion_sign.yaml",
+          "path": "omega_engine_normal_forms/nf.change.bqnf_fermion_sign.yaml",
           "sha256": "7b02e391414833790bf544f5e111fea1a6b42198e7d3c66e4094f255e8d6d848"
         },
         {
@@ -264,7 +264,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.change.rational_quotient.yaml",
+          "path": "omega_engine_normal_forms/nf.change.rational_quotient.yaml",
           "sha256": "d6d86273e2156bd4db38e1f3b6a7e0e8125bf7df71c17096106228f5fe668191"
         },
         {
@@ -274,7 +274,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.change.sign_switching.yaml",
+          "path": "omega_engine_normal_forms/nf.change.sign_switching.yaml",
           "sha256": "669306a959b8c0351e24998f515093fb53a715be7b011ee461e6c76961de969a"
         },
         {
@@ -291,7 +291,7 @@
       "statement": "The worked example on wiki/nf.change.bqnf.md writes omega = d0(alpha) in Q1 = C1/im(d0) and calls the output an O(1) incremental cache repair with no table scan. The contract says the defect is exact when omega = d0 alpha, equivalently when its class in Q1 = C1 / im(d0) is zero, and it states neither an O(1) bound nor a scan-free repair. Atlas paper 03 says the cited simulator tests are not a general stream-complexity bound.",
       "assumptions": [
         "the worked-example table is the text on wiki/nf.change.bqnf.md",
-        "the exactness sentence is definition.formal_statement in normal_forms/nf.change.bqnf.yaml",
+        "the exactness sentence is definition.formal_statement in omega_engine_normal_forms/nf.change.bqnf.yaml",
         "atlas paper 03 says the cited simulator tests are not a general stream-complexity bound"
       ],
       "scope": "The worked-example table only. The contract definition is not changed by that table.",
@@ -304,7 +304,7 @@
       ],
       "sources": [
         "wiki/nf.change.bqnf.md",
-        "normal_forms/nf.change.bqnf.yaml",
+        "omega_engine_normal_forms/nf.change.bqnf.yaml",
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "source_anchors": [
@@ -315,7 +315,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.change.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.change.bqnf.yaml",
           "sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451"
         },
         {
@@ -344,7 +344,7 @@
       ],
       "sources": [
         "wiki/nf.mssn.bqnf.md",
-        "normal_forms/nf.mssn.bqnf.yaml",
+        "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "source_anchors": [
@@ -355,7 +355,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.mssn.bqnf.yaml",
+          "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         },
         {
@@ -384,7 +384,7 @@
       ],
       "sources": [
         "wiki/nf.evidence.cdc.md",
-        "normal_forms/nf.evidence.cdc.yaml",
+        "omega_engine_normal_forms/nf.evidence.cdc.yaml",
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
       ],
       "source_anchors": [
@@ -395,7 +395,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.evidence.cdc.yaml",
+          "path": "omega_engine_normal_forms/nf.evidence.cdc.yaml",
           "sha256": "908a93af16ff63b8027c52b6e169fc6b358939371f758768ed6c915a5c6b2bb7"
         },
         {

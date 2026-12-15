@@ -171,7 +171,7 @@
           "passage": "combine_normalizeColumn proves that combining the normal forms of u and v equals the normal form of u ++ v. A literal found in the right dictionary takes its final-occurrence order from that dictionary; the left dictionary contributes its remaining literals in original order."
         },
         {
-          "paper": "normal_forms/nf.change.bqnf.yaml#L47-L61",
+          "paper": "omega_engine_normal_forms/nf.change.bqnf.yaml#L47-L61",
           "passage": "A change stream is in boundary-quotient normal form when each write is classified against a declared boundary before any cache is patched; qualifies_as_true_normal_form is false because reconstruction is cache equality rather than a relational join."
         }
       ],

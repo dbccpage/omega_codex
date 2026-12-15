@@ -16,19 +16,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.1nf.yaml"
+        "omega_engine_normal_forms/nf.classical.1nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.1nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.1nf.yaml",
           "sha256": "69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain implied_by 2NF, 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
       "contract": {
         "id": "nf.classical.1nf",
-        "path": "normal_forms/nf.classical.1nf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.1nf.yaml",
         "obligation_id": "1nf.set_semantics_and_domain_admissibility",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -52,19 +52,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.2nf.yaml"
+        "omega_engine_normal_forms/nf.classical.2nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.2nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.2nf.yaml",
           "sha256": "14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF and implied_by 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
       "contract": {
         "id": "nf.classical.2nf",
-        "path": "normal_forms/nf.classical.2nf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.2nf.yaml",
         "obligation_id": "2nf.partial_dependency_elimination",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -88,19 +88,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.3nf.yaml"
+        "omega_engine_normal_forms/nf.classical.3nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.3nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.3nf.yaml",
           "sha256": "ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF and implied_by EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation.",
       "contract": {
         "id": "nf.classical.3nf",
-        "path": "normal_forms/nf.classical.3nf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.3nf.yaml",
         "obligation_id": "3nf.zaniolo_membership",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -124,19 +124,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.4nf.yaml"
+        "omega_engine_normal_forms/nf.classical.4nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.4nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.4nf.yaml",
           "sha256": "6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires BCNF and implied_by ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
       "contract": {
         "id": "nf.classical.4nf",
-        "path": "normal_forms/nf.classical.4nf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.4nf.yaml",
         "obligation_id": "4nf.fagin_multivalued_dependency_theorem",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -160,19 +160,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.5nf.yaml"
+        "omega_engine_normal_forms/nf.classical.5nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.5nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.5nf.yaml",
           "sha256": "4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires SKNF, RFNF, ETNF, 4NF, BCNF and implied_by 6NF. That is a declared chain, not a depends_on edge.",
       "contract": {
         "id": "nf.classical.5nf",
-        "path": "normal_forms/nf.classical.5nf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.5nf.yaml",
         "obligation_id": "5nf.fagin_project_join_theorem",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -196,19 +196,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.6nf.yaml"
+        "omega_engine_normal_forms/nf.classical.6nf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.6nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.6nf.yaml",
           "sha256": "b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires 5NF and implied_by an empty list. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation.",
       "contract": {
         "id": "nf.classical.6nf",
-        "path": "normal_forms/nf.classical.6nf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.6nf.yaml",
         "obligation_id": "6nf.trivial_jd_characterization",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -232,19 +232,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.bcnf.yaml"
+        "omega_engine_normal_forms/nf.classical.bcnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.bcnf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.bcnf.yaml",
           "sha256": "21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF, 3NF, EKNF and implied_by 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation.",
       "contract": {
         "id": "nf.classical.bcnf",
-        "path": "normal_forms/nf.classical.bcnf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.bcnf.yaml",
         "obligation_id": "bcnf.functional_dependency_superkey_condition",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -268,19 +268,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.dknf.yaml"
+        "omega_engine_normal_forms/nf.classical.dknf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.dknf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.dknf.yaml",
           "sha256": "d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (implies_when_join_dependencies_are_constraints, does_not_imply, not_implied_by) are not a depends_on edge.",
       "contract": {
         "id": "nf.classical.dknf",
-        "path": "normal_forms/nf.classical.dknf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.dknf.yaml",
         "obligation_id": "dknf.fagin_ultimate_normal_form",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -304,19 +304,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.eknf.yaml"
+        "omega_engine_normal_forms/nf.classical.eknf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.eknf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.eknf.yaml",
           "sha256": "36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires 3NF and implied_by BCNF, 4NF, ETNF, 5NF, 6NF, with strict_gap_below BCNF and strict_gap_above 3NF. That is a declared chain, not a depends_on edge.",
       "contract": {
         "id": "nf.classical.eknf",
-        "path": "normal_forms/nf.classical.eknf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.eknf.yaml",
         "obligation_id": "eknf.subsumption_of_3nf",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -340,19 +340,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.etnf.yaml"
+        "omega_engine_normal_forms/nf.classical.etnf.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.etnf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.etnf.yaml",
           "sha256": "4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain requires 4NF, BCNF and implied_by RFNF, SKNF, 5NF, 6NF, with strict_gap_below 5NF and strict_gap_above 4NF. That is a declared chain, not a depends_on edge.",
       "contract": {
         "id": "nf.classical.etnf",
-        "path": "normal_forms/nf.classical.etnf.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.etnf.yaml",
         "obligation_id": "etnf.between_4nf_and_5nf",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -376,19 +376,19 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.nf2.yaml"
+        "omega_engine_normal_forms/nf.classical.nf2.yaml"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.nf2.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.nf2.yaml",
           "sha256": "841ed95a49d2038f0f1c2d0420e4545b6a9a2a57c37acbbd91fa2862a124ba4b"
         }
       ],
       "notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (orthogonal_to) are not a depends_on edge.",
       "contract": {
         "id": "nf.classical.nf2",
-        "path": "normal_forms/nf.classical.nf2.yaml",
+        "path": "omega_engine_normal_forms/nf.classical.nf2.yaml",
         "obligation_id": "nf2.nest_unnest_algebraic_isomorphism",
         "section": null,
         "declared_status": "theorem_shaped",
@@ -399,7 +399,7 @@
     },
     {
       "id": "src.classical.etnf_inclusion_verb",
-      "statement": "wiki/nf.classical.etnf.md embeds obligation etnf.between_4nf_and_5nf ending with this tree does not support those inclusions. normal_forms/nf.classical.etnf.yaml ends the same obligation with this tree does not prove those inclusions. The two sources disagree on that verb. Neither sentence discharges the obligation.",
+      "statement": "wiki/nf.classical.etnf.md embeds obligation etnf.between_4nf_and_5nf ending with this tree does not support those inclusions. omega_engine_normal_forms/nf.classical.etnf.yaml ends the same obligation with this tree does not prove those inclusions. The two sources disagree on that verb. Neither sentence discharges the obligation.",
       "assumptions": [
         "both texts are quoted from the pinned files"
       ],
@@ -412,13 +412,13 @@
         "atlas/archive/02-classical-relational-normal-forms.md"
       ],
       "sources": [
-        "normal_forms/nf.classical.etnf.yaml",
+        "omega_engine_normal_forms/nf.classical.etnf.yaml",
         "wiki/nf.classical.etnf.md"
       ],
       "source_anchors": [
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.etnf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.etnf.yaml",
           "sha256": "4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609"
         },
         {
@@ -445,25 +445,25 @@
       ],
       "sources": [
         "wiki/nf.classical.0nf.md",
-        "normal_forms/nf.classical.0nf.yaml",
+        "omega_engine_normal_forms/nf.classical.0nf.yaml",
         "wiki/nf.classical.1nf.md",
-        "normal_forms/nf.classical.1nf.yaml",
+        "omega_engine_normal_forms/nf.classical.1nf.yaml",
         "wiki/nf.classical.2nf.md",
-        "normal_forms/nf.classical.2nf.yaml",
+        "omega_engine_normal_forms/nf.classical.2nf.yaml",
         "wiki/nf.classical.3nf.md",
-        "normal_forms/nf.classical.3nf.yaml",
+        "omega_engine_normal_forms/nf.classical.3nf.yaml",
         "wiki/nf.classical.4nf.md",
-        "normal_forms/nf.classical.4nf.yaml",
+        "omega_engine_normal_forms/nf.classical.4nf.yaml",
         "wiki/nf.classical.5nf.md",
-        "normal_forms/nf.classical.5nf.yaml",
+        "omega_engine_normal_forms/nf.classical.5nf.yaml",
         "wiki/nf.classical.6nf.md",
-        "normal_forms/nf.classical.6nf.yaml",
+        "omega_engine_normal_forms/nf.classical.6nf.yaml",
         "wiki/nf.classical.bcnf.md",
-        "normal_forms/nf.classical.bcnf.yaml",
+        "omega_engine_normal_forms/nf.classical.bcnf.yaml",
         "wiki/nf.classical.dknf.md",
-        "normal_forms/nf.classical.dknf.yaml",
+        "omega_engine_normal_forms/nf.classical.dknf.yaml",
         "wiki/nf.classical.eknf.md",
-        "normal_forms/nf.classical.eknf.yaml"
+        "omega_engine_normal_forms/nf.classical.eknf.yaml"
       ],
       "source_anchors": [
         {
@@ -473,7 +473,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.0nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.0nf.yaml",
           "sha256": "102a6c8f157d59a0e93bf7e585954c29f401778a9fba313d2d0c164bb7f2ba0e"
         },
         {
@@ -483,7 +483,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.1nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.1nf.yaml",
           "sha256": "69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170"
         },
         {
@@ -493,7 +493,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.2nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.2nf.yaml",
           "sha256": "14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93"
         },
         {
@@ -503,7 +503,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.3nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.3nf.yaml",
           "sha256": "ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866"
         },
         {
@@ -513,7 +513,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.4nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.4nf.yaml",
           "sha256": "6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496"
         },
         {
@@ -523,7 +523,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.5nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.5nf.yaml",
           "sha256": "4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f"
         },
         {
@@ -533,7 +533,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.6nf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.6nf.yaml",
           "sha256": "b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8"
         },
         {
@@ -543,7 +543,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.bcnf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.bcnf.yaml",
           "sha256": "21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912"
         },
         {
@@ -553,7 +553,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.dknf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.dknf.yaml",
           "sha256": "d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e"
         },
         {
@@ -563,7 +563,7 @@
         },
         {
           "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
-          "path": "normal_forms/nf.classical.eknf.yaml",
+          "path": "omega_engine_normal_forms/nf.classical.eknf.yaml",
           "sha256": "36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808"
         }
       ],

@@ -285,7 +285,7 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, M6_END,
         "--", "*.py", OUTSIDE_ARCHIVE]);
     assert!(added.is_empty(), "M6 introduced Python outside the archive: {added:?}");
-    let package = ":(glob)normal_forms/**/*.py";
+    let package = ":(glob)omega_engine_normal_forms/**/*.py";
     let retirement = ":(glob)dag/derivations/10_snf_retirement/**/*.py";
     let added_now = git_lines(&["diff", "--name-only", "--diff-filter=A", M6_END,
         "--", package, retirement]);

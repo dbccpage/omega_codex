@@ -4,7 +4,7 @@ Milestone m6 receipts the package around the contract triples: catalog code, dom
 
 Python sources are receipted and were not copied into this repo.
 
-The fermion-sign file normal_forms/bqnf/bqnf_fsign_contract.yaml is a schema copy of nf.physics.bqnf_fsign. That contract was read in m4 and has no proof_obligations key, so this copy does not allocate an id. src.physics.bqnf_fsign_wiki_formal_statement stays a wording note on the m4 rows and is not a node.
+The fermion-sign file omega_engine_normal_forms/bqnf/bqnf_fsign_contract.yaml is a schema copy of nf.physics.bqnf_fsign. That contract was read in m4 and has no proof_obligations key, so this copy does not allocate an id. src.physics.bqnf_fsign_wiki_formal_statement stays a wording note on the m4 rows and is not a node.
 
 loss_ledgers.md is a schema note for an append-only loss record. The evidence loss-ledger contract has an empty proof_obligations list, recorded in m5, so the note does not allocate an id.
 
