@@ -21,8 +21,8 @@ recorded historical Mathlib results below come from their stated builds.
 
 ## v6.9.14 canonical trace addition (2026-10-11)
 
-The current scoped target contains `Po000JordanLie.lean`,
-`Po000JordanLieImage.lean` and `Po000JordanTrace.lean` on the same pinned
+The current scoped target contains `JordanLie.lean`,
+`JordanLieImage.lean` and `JordanTrace.lean` on the same pinned
 Lean 4.34.0 / Mathlib v4.34.0 toolchain below. The trace module constructs
 `trace(a) = Tr_R(L_a)` and `form(a,b) = trace(a ∘ b)` from real bilinear
 operations. Derivation and signed associator identities imply trace
@@ -42,7 +42,7 @@ this package.
 ## v6.9.1 E.1 bridge (2026-10-08)
 
 The original scoped Lake target contained
-`Po000JordanLie.lean` and `Po000JordanLieImage.lean`. It is separate from
+`JordanLie.lean` and `JordanLieImage.lean`. It is separate from
 the historical mirror and standalone checks below. That target was built
 with Lean **4.34.0** and Mathlib **v4.34.0**, commit
 `5ed2965256430c3649e86755f9576b54eca72435`.
@@ -63,7 +63,7 @@ the package does not include Mathlib's source or binaries. In this cloud
 environment the remote Mathlib cache was unavailable, so the required
 dependencies were built from source.
 
-`Po000JordanLie.Data` assumes a complex inner-product space with conjugation,
+`JordanLie.Data` assumes a complex inner-product space with conjugation,
 two complex-bilinear operations, and the complexified displayed B1 identities.
 Associativity, the anti-multiplicative involution, faithful multiplicative
 left representation, adjoint identity and positive squares are derived.
@@ -150,14 +150,14 @@ context.
 
 | File | Status | `#print axioms` reports | Claims / role |
 | --- | --- | --- | --- |
-| `L001ReplicaHierarchy.lean` | GREEN | 2 (propext, Classical.choice, Quot.sound) | D2, D5 |
-| `L001ProjectionTransfer.lean` | GREEN | 4 (propext, Classical.choice, Quot.sound) — own block added 2026-08-31 | E8 |
-| `L002AffineObstruction.lean` | GREEN | 1 (no axioms) | **LEAN_TOY** residual; not full C1 |
-| `L003DoubleCommutatorEstimates.lean` | GREEN | 5 (within allowed set) | E4-commutator — **arithmetic factors only**; the commutator inequalities are a structured hypothesis record, and `second_deriv_from_double_factor` is `rfl` |
-| `L003DoubleCommutatorRate.lean` | GREEN | 2 (within allowed set) | **LEAN_TOY** residual; not the E4 quantum bound |
-| `L003SecondDerivBound.lean` | GREEN | 2 (within allowed set) | E4-second |
-| `L004ObserverVisibility.lean` | GREEN | 14 (within allowed set) | H3--H9: §7.4, 7.4.7-B, §7.4.10 |
-| `L005WeightedHierarchy.lean` | GREEN | 7 (within allowed set) | D3, D4 singleton cores; D6 instances |
+| `ReplicaHierarchy.lean` | GREEN | 2 (propext, Classical.choice, Quot.sound) | D2, D5 |
+| `ProjectionTransfer.lean` | GREEN | 4 (propext, Classical.choice, Quot.sound) — own block added 2026-08-31 | E8 |
+| `AffineObstruction.lean` | GREEN | 1 (no axioms) | **LEAN_TOY** residual; not full C1 |
+| `DoubleCommutatorEstimates.lean` | GREEN | 5 (within allowed set) | E4-commutator — **arithmetic factors only**; the commutator inequalities are a structured hypothesis record, and `second_deriv_from_double_factor` is `rfl` |
+| `DoubleCommutatorRate.lean` | GREEN | 2 (within allowed set) | **LEAN_TOY** residual; not the E4 quantum bound |
+| `SecondDerivBound.lean` | GREEN | 2 (within allowed set) | E4-second |
+| `ObserverVisibility.lean` | GREEN | 14 (within allowed set) | H3--H9: §7.4, 7.4.7-B, §7.4.10 |
+| `WeightedHierarchy.lean` | GREEN | 7 (within allowed set) | D3, D4 singleton cores; D6 instances |
 | `PaperConstants.lean` | GREEN | 2 (within allowed set) | paper constants arithmetic |
 | `ProjectionFactor.lean` | GREEN | 4 (no axioms) | finite experiment; not D2/D5/E8, not Thm 5.1 |
 | `AuthorizationBoundary.lean` | GREEN | 5 (no axioms) | report-factorization obstruction; not T1 |
@@ -174,7 +174,7 @@ any file (text scan and kernel check).
 ## Residual honesty
 
 - **Aggregator gap, closed for E8:** `AxiomAudit.lean` was the only
-  audit surface for `L001ProjectionTransfer.lean`, and it does not
+  audit surface for `ProjectionTransfer.lean`, and it does not
   compile anywhere at present; E8's axiom report was therefore uncovered by
   any green receipt. Fixed 2026-08-31 by giving the transfer file its own
   trailing block (compiled: exit 0, 4 reports, all within the allowed set).

@@ -1,0 +1,654 @@
+{
+  "authority_effect": "None",
+  "files": [
+    {
+      "bytes": 5831,
+      "path": "baseline_driver.py",
+      "sha256": "6a4fbb316f812915c336ac72a1a2666aa38c631a52fc0565bda46fd5b407a887"
+    },
+    {
+      "bytes": 0,
+      "path": "legacy/pytest-batch.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 147,
+      "path": "legacy/pytest-batch.stdout.log",
+      "sha256": "acc06346e9b0a7abf547bcabd4f4f29a442eccd411b52bbe53197a97bb670b2c"
+    },
+    {
+      "bytes": 3786,
+      "path": "legacy/pytest.junit.xml",
+      "sha256": "dfc0c2d2fb96b77a83d5566fa1d3dce871024c458337e5b628675e0a1be2fd3f"
+    },
+    {
+      "bytes": 140,
+      "path": "legacy/pytest.session.json",
+      "sha256": "e44e6ad7ee2235fb1620e582912ab473a13e080ff6c9e05ba6e5f6d56a20be82"
+    },
+    {
+      "bytes": 8116,
+      "path": "legacy/receipt.json",
+      "sha256": "ec101bbeeb5d80ead6cb8427b19413697636e8277be159f321394fef27aa2c4d"
+    },
+    {
+      "bytes": 13012,
+      "path": "mutation_driver.py",
+      "sha256": "b051be6aa53c4da2665b4ada6e8c95a55d15e32bd858546720ed792eaca8fa34"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/aggregate-proposal-wiring/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1097,
+      "path": "mutations/aggregate-proposal-wiring/pytest-witness.stdout.log",
+      "sha256": "a1eee695b0649076816d29820d944a838e839fdf7fc510b66707839866e4fd2f"
+    },
+    {
+      "bytes": 940,
+      "path": "mutations/aggregate-proposal-wiring/pytest.junit.xml",
+      "sha256": "76baef94418b7c2c479a5910b9b97ecc92f138a58ce879534ee396fab0f49a5f"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/aggregate-proposal-wiring/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5719,
+      "path": "mutations/aggregate-proposal-wiring/receipt.json",
+      "sha256": "2b8eeb83414760515dc87611a77f1e0591a3d574eb1cb61925ee6adfd9353bbd"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/baseline/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 148,
+      "path": "mutations/baseline/pytest-witness.stdout.log",
+      "sha256": "63596e41d47590d6a9f5a9bebccf857ae53a3c736898358151e9d30a75065b7c"
+    },
+    {
+      "bytes": 4524,
+      "path": "mutations/baseline/pytest.junit.xml",
+      "sha256": "b7b2f8b644693cccbf951c7bd653dd7cd4f98d7e2b0931c22e69fb96c432a460"
+    },
+    {
+      "bytes": 140,
+      "path": "mutations/baseline/pytest.session.json",
+      "sha256": "ff2474e498671fea002de5a640a6824973fda9a8b05e83739432a00cde34823b"
+    },
+    {
+      "bytes": 5024,
+      "path": "mutations/baseline/receipt.json",
+      "sha256": "753d96687d2f9fc464aafb1256be877fb6325430bba5627077aad6c6d8e2b1df"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/fidelity-check/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1097,
+      "path": "mutations/fidelity-check/pytest-witness.stdout.log",
+      "sha256": "bda248cc223050a105815f25519bdbf40b37f69bb66d73902b27f164beea282f"
+    },
+    {
+      "bytes": 940,
+      "path": "mutations/fidelity-check/pytest.junit.xml",
+      "sha256": "5305adc22235dd0f89aa49b85be2c3659f8a2875b5000129810c5eb60780fc97"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/fidelity-check/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5650,
+      "path": "mutations/fidelity-check/receipt.json",
+      "sha256": "d475492a1320a507a30d325cb2ba1db115712cbfacde04112f7d0440901c97e1"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/fidelity-exact-class/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1273,
+      "path": "mutations/fidelity-exact-class/pytest-witness.stdout.log",
+      "sha256": "a13ff7bb2c0690ceff32a361cb792de8c2767232c5437f2a3bc2a407b0c065f2"
+    },
+    {
+      "bytes": 1116,
+      "path": "mutations/fidelity-exact-class/pytest.junit.xml",
+      "sha256": "75592c8cfce72e14b6a46961e516203dcba4e4143bde1bfc98a2a27ad3c56725"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/fidelity-exact-class/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5691,
+      "path": "mutations/fidelity-exact-class/receipt.json",
+      "sha256": "58e11830d131178995537890b1c86c92ff425cd55ef3dabc3a65c8dec9dfb0c9"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/frontend-proposal-wiring/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1127,
+      "path": "mutations/frontend-proposal-wiring/pytest-witness.stdout.log",
+      "sha256": "ffd96f98a12ca2e41ef4d35b8833e5ac2eced7dfd3ced0000cb4c66b473cca84"
+    },
+    {
+      "bytes": 966,
+      "path": "mutations/frontend-proposal-wiring/pytest.junit.xml",
+      "sha256": "1af67d646e15402c58d1c758c719f6a767168569ae883b833e0fabbe9f3eb221"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/frontend-proposal-wiring/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5803,
+      "path": "mutations/frontend-proposal-wiring/receipt.json",
+      "sha256": "b5c81f47979d49567467b999c63e8fb79c281414f201eb7e1043684ed4c6d296"
+    },
+    {
+      "bytes": 5397,
+      "path": "mutations/journal.json",
+      "sha256": "09f0fe759dd5dcc58be2428b724ade9c7461137235b10391bce8ef1f2b703a8f"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/obstruction-check/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1100,
+      "path": "mutations/obstruction-check/pytest-witness.stdout.log",
+      "sha256": "3ab8b54d7e00365112b19edf71a4f9e55f62db400ba2c08d64f746cdd65da12c"
+    },
+    {
+      "bytes": 943,
+      "path": "mutations/obstruction-check/pytest.junit.xml",
+      "sha256": "ca0f4f6b38f959f73477862c02111d367f6812474f3012f6034137b5ac4456b7"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/obstruction-check/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5679,
+      "path": "mutations/obstruction-check/receipt.json",
+      "sha256": "cce24731f4c9042899a0f1162ff9a0ad7157a261243055eb7e428ce667e51791"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/obstruction-exact-class/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1276,
+      "path": "mutations/obstruction-exact-class/pytest-witness.stdout.log",
+      "sha256": "f13c7d271bdcbc6d5061dc165bd3fb439a74a52d6cce8766bee72cc4d9a58300"
+    },
+    {
+      "bytes": 1119,
+      "path": "mutations/obstruction-exact-class/pytest.junit.xml",
+      "sha256": "aab12e6292ecbd02881a399f8bb5d6a237efc9d8a2fcbd3324a5547e112849ce"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/obstruction-exact-class/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5731,
+      "path": "mutations/obstruction-exact-class/receipt.json",
+      "sha256": "4eabc798b546e84abe50c6f2636680fc2dbf8bda6af6656fbe68c41b7027ab5c"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/optimized-refusal/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2659,
+      "path": "mutations/optimized-refusal/pytest-witness.stdout.log",
+      "sha256": "99740fcdb8e01838668c6767d0adb49664eb5acbd5e2369908fa6fa1db95fd94"
+    },
+    {
+      "bytes": 4508,
+      "path": "mutations/optimized-refusal/pytest.junit.xml",
+      "sha256": "fd13de5e55ec5ac441a3d997320e755c08c912149f6e6a9ac8658b59e4f19003"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/optimized-refusal/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5766,
+      "path": "mutations/optimized-refusal/receipt.json",
+      "sha256": "88964fe441c23d1833500512ae534f342fc4285a7cfa9bc8e8d6d5cc8303b30f"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/proposal-check/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1097,
+      "path": "mutations/proposal-check/pytest-witness.stdout.log",
+      "sha256": "1ad88999e3c42fad19a82339541484df38453d29266e2c18ff01c6cfeb898e12"
+    },
+    {
+      "bytes": 940,
+      "path": "mutations/proposal-check/pytest.junit.xml",
+      "sha256": "ee979266dcfddbc63c17daa5b3310259b5d6f38d4a13827a61db9eb51f491068"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/proposal-check/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5655,
+      "path": "mutations/proposal-check/receipt.json",
+      "sha256": "ea13e8796ea73cd9c25db5da76f02422e3436ae6033d357b16941ddeca2d7b00"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/proposal-exact-class/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1273,
+      "path": "mutations/proposal-exact-class/pytest-witness.stdout.log",
+      "sha256": "dbeb434e77a3172f8d8a47c07eb88a60f5957fe4598488b484f3dc32463e3511"
+    },
+    {
+      "bytes": 1116,
+      "path": "mutations/proposal-exact-class/pytest.junit.xml",
+      "sha256": "b79734a8cd10cecc6284486a87bf0ea3f672529f768826869492b2a83a0d04fd"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/proposal-exact-class/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5701,
+      "path": "mutations/proposal-exact-class/receipt.json",
+      "sha256": "47171fbb23740ba9c81522d984f362a5e2d58fad8a5b5bf19bd7837436638a9e"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/refusal-code/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1432,
+      "path": "mutations/refusal-code/pytest-witness.stdout.log",
+      "sha256": "61235cee809d7c2309fc165385ac950045c3dd99ee058968996f78e4ea88cf47"
+    },
+    {
+      "bytes": 1379,
+      "path": "mutations/refusal-code/pytest.junit.xml",
+      "sha256": "37d988b0e0e12e799ba6fe876ecacad4c56224fcd04f02e09dd2fc1ec4c1894e"
+    },
+    {
+      "bytes": 139,
+      "path": "mutations/refusal-code/pytest.session.json",
+      "sha256": "57747bb8b3e70e63485ea1da2e53b145bbe712def273f9f5ec9105997b6a12aa"
+    },
+    {
+      "bytes": 5666,
+      "path": "mutations/refusal-code/receipt.json",
+      "sha256": "8112bb39d78c8d5087e8270981560001ebec5349d7b8355ffdd004749547ba31"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/restored/pytest-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 148,
+      "path": "mutations/restored/pytest-witness.stdout.log",
+      "sha256": "b6e95ba2cb36b3b856e32b3d49164c8c35314686c0bc7d9e7367c689b99b54d1"
+    },
+    {
+      "bytes": 4524,
+      "path": "mutations/restored/pytest.junit.xml",
+      "sha256": "01c816c5fb3d56d12dc33fd2efd03f192b6cbbf89ea9ad2491ca8b3e88a3be90"
+    },
+    {
+      "bytes": 140,
+      "path": "mutations/restored/pytest.session.json",
+      "sha256": "ff2474e498671fea002de5a640a6824973fda9a8b05e83739432a00cde34823b"
+    },
+    {
+      "bytes": 5031,
+      "path": "mutations/restored/receipt.json",
+      "sha256": "60d157a656355fb1c844d8a70d1350efb600b1cae6e8cb03f0c06600f5712822"
+    },
+    {
+      "bytes": 0,
+      "path": "pre-repair/normal.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1201,
+      "path": "pre-repair/normal.stdout.log",
+      "sha256": "1ab6997cbf04806e3dffe2742f10b2a129ce3e2c32af007068e65027692615b5"
+    },
+    {
+      "bytes": 0,
+      "path": "pre-repair/optimized-no-docstrings.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1158,
+      "path": "pre-repair/optimized-no-docstrings.stdout.log",
+      "sha256": "6436551a540605bbd5fa56f740433a43121ed95fefba451e68232133539e2196"
+    },
+    {
+      "bytes": 0,
+      "path": "pre-repair/optimized.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1158,
+      "path": "pre-repair/optimized.stdout.log",
+      "sha256": "9ef80f678d3e7784513dfb7fdc563ea4c79aa170e7a045bc79ccbdfb9144e78d"
+    },
+    {
+      "bytes": 11910,
+      "path": "pre-repair/receipt.json",
+      "sha256": "1ea9a7b80ea29d0938b8701c0564e58e212bbf3d4f865e25caf8f68b57088978"
+    },
+    {
+      "bytes": 10299,
+      "path": "publish_receipts.py",
+      "sha256": "1d0a5fe83c4b0eb918c0bdb872be02bdeb75001faa54040f685c09168ab3bf80"
+    },
+    {
+      "bytes": 0,
+      "path": "python/pytest-batch.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 148,
+      "path": "python/pytest-batch.stdout.log",
+      "sha256": "1779dbf736df1b879a83b7201437877e6c0f92b7c9cefce43916cf65c1a61b7b"
+    },
+    {
+      "bytes": 5641,
+      "path": "python/pytest.junit.xml",
+      "sha256": "af6136593d1128b7e4f0dd87f840d3cf195c07e24e9c8c72dfa76698c4aa1129"
+    },
+    {
+      "bytes": 140,
+      "path": "python/pytest.session.json",
+      "sha256": "efdac1d2500534c03db88da50dd60335d2633901a3f461d9c2599d5ab98b3531"
+    },
+    {
+      "bytes": 8268,
+      "path": "python/receipt.json",
+      "sha256": "ddf79392643cdfa98b475fb83f01bd29fecaa3ba38ba11971c1fd10ffc2fe7da"
+    },
+    {
+      "bytes": 3341,
+      "path": "report.md",
+      "sha256": "bfaaeebc4b1af30a51c09d6e302ae941ff1df8f856a41a73e3c7b5e2180ba37e"
+    },
+    {
+      "bytes": 1426,
+      "path": "setup-byte-rejection/byte-precondition.stderr.log",
+      "sha256": "56d7b3f8908f235bba13ed70ce4063172bda8193271e54062bba4d7103218b00"
+    },
+    {
+      "bytes": 0,
+      "path": "setup-byte-rejection/byte-precondition.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 2016,
+      "path": "setup-byte-rejection/receipt.json",
+      "sha256": "05dd45e6d28eeee839d8672ff81860bbc7cc62bbd82a870f9241922aa2a1b1e7"
+    },
+    {
+      "bytes": 3211,
+      "path": "setup_driver.py",
+      "sha256": "72f6605f8b13c306bdf9e0adbdd803f31a508eecd81bb1932a886682d86350f7"
+    },
+    {
+      "bytes": 0,
+      "path": "surface-initial-failed/baseline-reference-0.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 491,
+      "path": "surface-initial-failed/baseline-reference-0.stdout.log",
+      "sha256": "31a90c14ff3fcb21dd341aa003fbf1917ff2db80b204cbec89960d0bd554f20e"
+    },
+    {
+      "bytes": 0,
+      "path": "surface-initial-failed/baseline-reference-1.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 283,
+      "path": "surface-initial-failed/baseline-reference-1.stdout.log",
+      "sha256": "1e890aee7335abe8400a8c717464d9b8897d89c2c6a545f5258a53dae87f1ff6"
+    },
+    {
+      "bytes": 0,
+      "path": "surface-initial-failed/baseline-reference-2.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 588,
+      "path": "surface-initial-failed/baseline-reference-2.stdout.log",
+      "sha256": "589ae78612b400c44e1e06cfba666ce3d488e3cec05a651674b16f82ef42a1ac"
+    },
+    {
+      "bytes": 7364,
+      "path": "surface-initial-failed/receipt.json",
+      "sha256": "4ee91c0eeee0fb2b64d112efd853d4ab5e0313cf5e26a075101e9704a91aab53"
+    },
+    {
+      "bytes": 0,
+      "path": "surface/baseline-reference-0.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 491,
+      "path": "surface/baseline-reference-0.stdout.log",
+      "sha256": "31a90c14ff3fcb21dd341aa003fbf1917ff2db80b204cbec89960d0bd554f20e"
+    },
+    {
+      "bytes": 0,
+      "path": "surface/baseline-reference-1.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 283,
+      "path": "surface/baseline-reference-1.stdout.log",
+      "sha256": "1e890aee7335abe8400a8c717464d9b8897d89c2c6a545f5258a53dae87f1ff6"
+    },
+    {
+      "bytes": 0,
+      "path": "surface/baseline-reference-2.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 588,
+      "path": "surface/baseline-reference-2.stdout.log",
+      "sha256": "589ae78612b400c44e1e06cfba666ce3d488e3cec05a651674b16f82ef42a1ac"
+    },
+    {
+      "bytes": 10319,
+      "path": "surface/receipt.json",
+      "sha256": "075724d9696bacb3fc5a591d794098108702c2a5db139ec51cab951eff366822"
+    },
+    {
+      "bytes": 6273,
+      "path": "surface_driver.py",
+      "sha256": "8c5a7b12daba518ea41f10520b03abbfa4dfcbe23f98ae9b1fe1fa186aaee6b0"
+    },
+    {
+      "bytes": 6157,
+      "path": "surface_failed_driver.py",
+      "sha256": "aebc5f1cecae451814817aff824d8a44458ebdf566b729b690395a2680d2c650"
+    }
+  ],
+  "runs": [
+    {
+      "driver": "baseline_driver.py",
+      "path": "pre-repair",
+      "source_commit": "1c14a480965c68607fe533672bb3ad77da9e9894",
+      "source_tree": "73610348b8dd4b49dd7624cb807704ac4d29c074",
+      "status": "BASELINE_BYPASS_REPRODUCED"
+    },
+    {
+      "driver": null,
+      "path": "python",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "PASS"
+    },
+    {
+      "driver": null,
+      "path": "legacy",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "PASS"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/aggregate-proposal-wiring",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/fidelity-check",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/fidelity-exact-class",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/frontend-proposal-wiring",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/obstruction-check",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/obstruction-exact-class",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/optimized-refusal",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/proposal-check",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/proposal-exact-class",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/refusal-code",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "EXPECTED_BYPASS_REJECTED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/baseline",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "UNMODIFIED_BASELINE_PASSED"
+    },
+    {
+      "driver": "mutation_driver.py",
+      "path": "mutations/restored",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "BYTE_IDENTICAL_RESTORATION_PASSED"
+    },
+    {
+      "driver": "setup_driver.py",
+      "path": "setup-byte-rejection",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "SETUP_BYTE_MISMATCH_REFUSED_NO_TEST_CREDIT"
+    },
+    {
+      "driver": "surface_failed_driver.py",
+      "path": "surface-initial-failed",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "FAILED"
+    },
+    {
+      "driver": "surface_driver.py",
+      "path": "surface",
+      "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+      "status": "SCOPED_TYPE_FENCE_WITH_OPEN_PACKET_OBLIGATIONS"
+    }
+  ],
+  "schema": "omega.dda-packet-fence.custody.v1",
+  "sources": [
+    {
+      "commit": "1c14a480965c68607fe533672bb3ad77da9e9894",
+      "tree": "73610348b8dd4b49dd7624cb807704ac4d29c074"
+    },
+    {
+      "commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+      "tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "verdict": "PASS",
+  "results": [
+    {
+      "name": "rustfmt --check (incremental)",
+      "status": "PASS"
+    },
+    {
+      "name": "v1 contract gate",
+      "status": "PASS"
+    },
+    {
+      "name": "packet-registry integrity",
+      "status": "PASS"
+    },
+    {
+      "name": "claim-ID bijection (001_coda)",
+      "status": "PASS"
+    },
+    {
+      "name": "gate-truth table",
+      "status": "PASS"
+    },
+    {
+      "name": "operad validation",
+      "status": "PASS"
+    },
+    {
+      "name": "tautology ratchet",
+      "status": "PASS"
+    },
+    {
+      "name": "lean target resolution",
+      "status": "PASS"
+    },
+    {
+      "name": "receipt truth",
+      "status": "PASS"
+    },
+    {
+      "name": "gate falsifiers",
+      "status": "PASS"
+    }
+  ]
+}

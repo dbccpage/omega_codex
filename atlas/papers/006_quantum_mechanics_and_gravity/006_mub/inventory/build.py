@@ -131,7 +131,7 @@ def source_register(revision, archive_zip, lfs_objects):
     kit = project_in_rev / PROGRAMS[2] / "One_equator_three_axes_verification"
     manifest_path = (kit / "manifest.json").as_posix()
     manifest_bytes = git("cat-file", "blob", paths[manifest_path])
-    integrity_path = "experiments/product_paper_ripper/one_equator_three_axes/evidence/integrity.json"
+    integrity_path = "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/one-equator-three-axes/evidence/integrity.json"
     integrity = json.loads((ROOT / integrity_path).read_bytes())
     assert hashlib.sha256(manifest_bytes).hexdigest() == integrity["manifest_sha256"]
     kit_inputs = {(kit / p).as_posix(): v for p, v in json.loads(manifest_bytes)["files"].items()}

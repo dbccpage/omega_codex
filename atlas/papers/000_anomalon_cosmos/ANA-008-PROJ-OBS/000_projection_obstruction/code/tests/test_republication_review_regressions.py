@@ -651,7 +651,7 @@ def test_C21_real_scalar_commutator_rate_bracket_vanishes_identically() -> None:
 
     # Verify source file is labeled as LEAN_TOY / zero-commutator control
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    rate_file = package_root / "lean4" / "L003DoubleCommutatorRate.lean"
+    rate_file = package_root / "lean4" / "DoubleCommutatorRate.lean"
     assert rate_file.exists()
     rate_content = rate_file.read_text(encoding="utf-8")
     assert "zero-commutator" in rate_content.lower() or "toy" in rate_content.lower()
@@ -665,7 +665,7 @@ def test_C22_double_commutator_bounds_scoped_to_factor_nonnegativity_arithmetic(
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    estimates_file = package_root / "lean4" / "L003DoubleCommutatorEstimates.lean"
+    estimates_file = package_root / "lean4" / "DoubleCommutatorEstimates.lean"
     assert estimates_file.exists()
     content = estimates_file.read_text(encoding="utf-8")
 

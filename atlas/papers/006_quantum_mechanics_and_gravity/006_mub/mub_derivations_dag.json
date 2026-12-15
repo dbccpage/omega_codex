@@ -5,7 +5,7 @@
   "baseline_git_head": "436db19bbf4a61ff4bef50d4aeebfa0d5f2f43ed",
   "merged_prs": [848, 881, 892, 900, 901, 903, 943, 945],
   "related_dags": [
-    "experiments/product_paper_ripper/mub6_classification/2_dag.json",
+    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/2_dag.json",
     "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_roadmap.md",
     "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv"
   ],
@@ -80,7 +80,7 @@
         "fm/lean/MUB/CenterGramBridge.lean",
         "code/rust/math/mub/t1_center_gram.rs",
         "code/rust/math/mub/family_bounds.rs",
-        "experiments/product_paper_ripper/one_equator_three_axes/evidence/center-integer.json"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/one-equator-three-axes/evidence/center-integer.json"
       ],
       "depends_on": ["DAG-01"]
     },
@@ -97,7 +97,7 @@
       "evidence_paths": [
         "fm/lean/MUB/ExceptionalCorners.lean",
         "code/rust/math/mub/exceptional_corners.rs",
-        "experiments/product_paper_ripper/mub6_classification/8_checks.py"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py"
       ],
       "depends_on": []
     },
@@ -166,10 +166,10 @@
         "Retained balls.tsv, seed-summary.json, and fourier-shell.json digests at NoFourMUBS commit ab10f340db18562797139a8e8cd2abc72aaf9fb4"
       ],
       "evidence_paths": [
-        "experiments/product_paper_ripper/mub6_classification/8_checks.py",
-        "experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv",
-        "experiments/product_paper_ripper/mub6_classification/evidence/seed-summary.json",
-        "experiments/product_paper_ripper/mub6_classification/evidence/fourier-shell.json"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/balls.tsv",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/seed-summary.json",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/fourier-shell.json"
       ],
       "depends_on": ["DAG-05"]
     },
@@ -184,7 +184,7 @@
         "Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations",
         "Negative control mutating a valid leaf and confirming verifier refusal"
       ],
-      "evidence_paths": ["experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json", "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md", "code/rust/math/mub/ct_seed_geometry.rs", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/ct_seed_geometry.py", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/side-bridge.json"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312-replay.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/geometry.md", "code/rust/math/mub/ct_seed_geometry.rs", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/ct_seed_geometry.py", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/side-bridge.json"],
       "depends_on": ["CT-01"]
     },
     {
@@ -225,8 +225,8 @@
         "Deposited jaswal-assembly-lists.zip under CC BY 4.0"
       ],
       "evidence_paths": [
-        "experiments/product_paper_ripper/mub6_classification/8_checks.py",
-        "experiments/product_paper_ripper/mub6_classification/evidence/jaswal-assembly-lists.zip"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/8_checks.py",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/jaswal-assembly-lists.zip"
       ],
       "depends_on": ["DAG-06"]
     },

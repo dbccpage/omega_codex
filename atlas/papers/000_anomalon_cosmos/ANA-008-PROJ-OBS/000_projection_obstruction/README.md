@@ -317,7 +317,7 @@ Paper claim (ledger row, typed status)
         ├─► Historical Lean cores lean4/*.lean  (per-file historical scope)
         ├─► Signed-cut sign products lean4/SignedCutCycle.lean  (Lean 4.35.0, Std)
         ├─► Supplemental real bounds lean4/ProjectionBounds.lean  (Lean 4.35.0, pinned Mathlib)
-        └─► E.1/E.6 scoped Lake build lean4/Po000JordanLie*.lean + Po000JordanTrace.lean
+        └─► E.1/E.6 scoped Lake build lean4/JordanLie*.lean + JordanTrace.lean
 ```
 
 | Surface | Path | Notes |
@@ -430,7 +430,7 @@ Lean 4 sources live under [`lean4/`](lean4/) (they are not built by this
 deposit's Python test suite). The historical mirrored files certify the algebraic RE
 hierarchy, abstract defect transfer, the Theorem 4.2 weighted/orbit singleton
 cores, and the §7.4 observer-visibility layer
-(`L004ObserverVisibility.lean`, `L005WeightedHierarchy.lean`);
+(`ObserverVisibility.lean`, `WeightedHierarchy.lean`);
 the short-time quantum bound is paper-proved with Python finite replays —
 **not** a Lean quantum theorem. The `l002` / `l003_double_commutator_rate`
 files are **LEAN_TOY** residuals, not Theorem 5.1; two files are

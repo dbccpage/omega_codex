@@ -605,7 +605,7 @@ mod tests {
                         .ancestors()
                         .find(|p| p.join("experiments/product_paper_ripper").is_dir())
                         .expect("repo root")
-                        .join("experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv")
+                        .join("atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/balls.tsv")
                 }),
         };
         std::fs::read_to_string(&path)

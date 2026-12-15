@@ -1,7 +1,7 @@
 # U0 to Everettian Quantum Mechanics: Source Integration (`'<>'` to Relative States)
 
 **AuthorityEffect:** None.  
-**Scope:** Integrates the end-to-end reading and Python-only derivation chain from the bare mark `'<>'` (`S0`), through `U0` dynamics ([`experiments/ana_001_to_dynamics/`](../../../../../../experiments/ana_001_to_dynamics/paper.md)) and double-slit overlap/erasure ([`u0_to_double_slit.md`](u0_to_double_slit.md)), to Everettian relative states and the worlds verdict in this note, alongside the Hamilton–Jacobi boundary ([`experiments/ana_001_to_hamilton_jacobi/`](../../../../../../experiments/ana_001_to_hamilton_jacobi/paper.md)) and the Finite QM & WDP crosswalk ([`u0_to_finite_qm_wdp.md`](u0_to_finite_qm_wdp.md)).
+**Scope:** Integrates the end-to-end reading and Python-only derivation chain from the bare mark `'<>'` (`S0`), through `U0` dynamics ([`experiments/aleph_to_dynamics/`](../../../../../../experiments/aleph_to_dynamics/paper.md)) and double-slit overlap/erasure ([`u0_to_double_slit.md`](u0_to_double_slit.md)), to Everettian relative states and the worlds verdict in this note, alongside the Hamilton–Jacobi boundary ([`experiments/aleph_to_dynamics/`](../../../../../../experiments/aleph_to_dynamics/paper.md)) and the Finite QM & WDP crosswalk ([`u0_to_finite_qm_wdp.md`](u0_to_finite_qm_wdp.md)).
 
 ---
 
@@ -32,8 +32,8 @@ Every transition below states its supplied `Terms` (`holds_on`), refuses conflat
 
 | Working Paper / Source | Ledger Range | Core Contribution Integrated into TFQM | Link |
 |---|---|---|---|
-| `ana_001_to_dynamics` | `DYN-01`–`DYN-08` | `U0` comparison, discrete momentum balance, Euler–Lagrange/Hamilton, area-preserving planar flow, Noether translation, and observer pairing / $J$ bridge | [`experiments/ana_001_to_dynamics/paper.md`](../../../../../../experiments/ana_001_to_dynamics/paper.md) |
-| `ana_001_to_hamilton_jacobi` | `HJ-01`–`HJ-07` | Layered finite optimal-action recurrence (`best_append`), coarse-report extension countermodel, smooth endpoint HJ PDE, 1D free-particle witness | [`experiments/ana_001_to_hamilton_jacobi/paper.md`](../../../../../../experiments/ana_001_to_hamilton_jacobi/paper.md) |
+| `aleph_to_dynamics` | `DYN-01`–`DYN-08` | `U0` comparison, discrete momentum balance, Euler–Lagrange/Hamilton, area-preserving planar flow, Noether translation, and observer pairing / $J$ bridge | [`experiments/aleph_to_dynamics/paper.md`](../../../../../../experiments/aleph_to_dynamics/paper.md) |
+| `aleph_to_dynamics` | `HJ-01`–`HJ-07` | Layered finite optimal-action recurrence (`best_append`), coarse-report extension countermodel, smooth endpoint HJ PDE, 1D free-particle witness | [`experiments/aleph_to_dynamics/paper.md`](../../../../../../experiments/aleph_to_dynamics/paper.md) |
 | `u0_to_double_slit` | `DS-01`–`DS-07` | Phase-blindness, overlap-weighted interference, $V^2+D^2=1$ (unequal priors & mixed noise), rational unitary dilation, non-establishments | [`u0_to_double_slit.md`](u0_to_double_slit.md) |
 | `u0_to_everettian_qm` | `EVE-00`–`EVE-07` | Python-only `S0`–`S5` derivation from `'<>'` to Everettian relative states, branch-counting irrationality, and $\mathcal{W}\notin\operatorname{args}(\operatorname{Pred})$ | [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md) |
 | `u0_to_finite_qm_wdp` | `FQW-01`–`FQW-07` | Algebraic generator $\delta = -i[H_0,\cdot]$, mixing non-descent, $(3/5)^p+(4/5)^p=1$, records, Bell $2 < 14/5 < 2\sqrt{2}$, Paper 080 resolutions | [`u0_to_finite_qm_wdp.md`](u0_to_finite_qm_wdp.md) |

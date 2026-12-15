@@ -24,7 +24,7 @@ $$
 h=r_\ell-r(1+\varepsilon)>0,\qquad h^2>d\cdot d .
 $$
 
-If $\|u-m\|_2\le1+\varepsilon$, the distance from the corresponding phase point to the actual child center in that frame is $\|d+r(u-m)\|_2\le\|d\|_2+r(1+\varepsilon)<r_\ell$. Thus the entire nominal closed ball of radius $1+\varepsilon$ lies inside the empty child record. The parent and child branches agree on their intersection. The strict containment test for twice this padding fails on address `0000`. [Exact containment check](check_pattern_evidence.py) · [Parent–child identification](../../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md#matching-parent-and-child-branches)
+If $\|u-m\|_2\le1+\varepsilon$, the distance from the corresponding phase point to the actual child center in that frame is $\|d+r(u-m)\|_2\le\|d\|_2+r(1+\varepsilon)<r_\ell$. Thus the entire nominal closed ball of radius $1+\varepsilon$ lies inside the empty child record. The parent and child branches agree on their intersection. The strict containment test for twice this padding fails on address `0000`. [Exact containment check](check_pattern_evidence.py) · [Parent–child identification](../../../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312/geometry.md#matching-parent-and-child-branches)
 
 For the eight empty children $m_3=-1/2$ and the other three signs are free. The least squared distance to one of their centers is therefore
 

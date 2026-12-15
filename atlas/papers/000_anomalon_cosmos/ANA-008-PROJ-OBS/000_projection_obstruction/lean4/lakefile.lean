@@ -21,4 +21,4 @@ require mathlib from mathlibCache
 
 @[default_target]
 lean_lib Po000Bridge where
-  roots := #[`Po000JordanLie, `Po000JordanLieImage, `Po000JordanTrace]
+  roots := #[`JordanLie, `JordanLieImage, `JordanTrace]

@@ -7,7 +7,7 @@ This is a reading line over the folder's relative-state route. It is separate fr
 
 ## Start
 
-The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. A mark and that zero test do not, in this folder, produce complex amplitudes, the exponent 2, a tensor product, or a partial trace.
+The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../../../../../../../experiments/aleph_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. A mark and that zero test do not, in this folder, produce complex amplitudes, the exponent 2, a tensor product, or a partial trace.
 
 The Everett notes start once those structures are imported. [everett_from_weights_math_only.md](../ana_001_to_everettian_qm/everett_from_weights_math_only.md) labels complex amplitudes, the exponent 2, unitary mixing, the tensor product, the partial trace, and the prediction map's trace rule as imports. The package bound is repeated below. The route that the notes do trace is weights, then amplitudes, then records, then relative states, and then the question whether worlds are required.
 
@@ -53,7 +53,7 @@ The double-slit account, including the three non-establishments for that experim
 
 ## Sources
 
-- [virtual_work_from_difference.md](../../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
+- [virtual_work_from_difference.md](../../../../../../../experiments/aleph_to_dynamics/virtual_work_from_difference.md), U0 comparison
 - [everett/README.md](../ana_001_to_everettian_qm/README.md), two-route records
 - [everett_from_weights_math_only.md](../ana_001_to_everettian_qm/everett_from_weights_math_only.md), §§0–7
 - [everett_draft_audit.md](../ana_001_to_everettian_qm/everett_draft_audit.md), worlds verdict

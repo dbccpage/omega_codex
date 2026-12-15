@@ -79,9 +79,9 @@ def expected_rust_files():
     files[CODE / "DESIGN.md"] = COVER / "DESIGN.md"
     for name in ("LICENSE", "seed-chart.json", "parent-phases.json", "tree.json", "leaves.tar"):
         files[HERE / "evidence/ct/b2312" / name] = (
-            ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/b2312" / name
+            ROOT / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence/b2312" / name
         )
-    records = ROOT / "experiments/product_paper_ripper/mub6_classification/evidence"
+    records = ROOT / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_classification/evidence"
     for name in ("balls.tsv", "fourier-shell.json", "seed-summary.json", "jaswal-assembly-lists.zip"):
         files[HERE / "evidence/classification" / name] = records / name
     return files

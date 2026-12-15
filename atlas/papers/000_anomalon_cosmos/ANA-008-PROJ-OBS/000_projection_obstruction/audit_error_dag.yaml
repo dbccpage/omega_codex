@@ -482,10 +482,10 @@ defects:
   source_snippet: 'paper_version: ''6.9.1'', modules: [...], axiom_reports: 17'
   downstream_dependencies:
   - Lean 4 release manifest
-  - Po000JordanTrace.lean
-  remediation_instruction: Add Po000JordanTrace.lean to modules, update axiom_reports
+  - JordanTrace.lean
+  remediation_instruction: Add JordanTrace.lean to modules, update axiom_reports
     to 26, update paper_version to 6.9.14.
-  resolution_note: Added Po000JordanTrace.lean to current_bridge.modules, updated axiom_reports
+  resolution_note: Added JordanTrace.lean to current_bridge.modules, updated axiom_reports
     to 26, and updated paper_version to 6.9.14 in lean4/manifest.json.
   status: RESOLVED
 - id: ERR-LEAN-002
@@ -506,11 +506,11 @@ defects:
   - 87
   - 90
   severity: HIGH
-  source_snippet: REQUIRED_FILES omits lean4/Po000JordanTrace.lean
+  source_snippet: REQUIRED_FILES omits lean4/JordanTrace.lean
   downstream_dependencies:
   - verify_deposit.py
-  remediation_instruction: Add lean4/Po000JordanTrace.lean to REQUIRED_FILES in verify_deposit.py.
-  resolution_note: Added lean4/Po000JordanTrace.lean to REQUIRED_FILES in verify_deposit.py.
+  remediation_instruction: Add lean4/JordanTrace.lean to REQUIRED_FILES in verify_deposit.py.
+  resolution_note: Added lean4/JordanTrace.lean to REQUIRED_FILES in verify_deposit.py.
   status: RESOLVED
 - id: ERR-LEAN-004
   file: lean4/BeyondPaperAdvancements.lean
