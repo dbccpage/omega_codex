@@ -10,6 +10,8 @@ The [document collection](docs/) holds the original readings, [companion evidenc
 
 ## Which information must the next step retain?
 
+[From report collisions to universal computation](papers/paper.md#17-from-report-collisions-to-universal-computation) follows the same test through the universal Turing machine, Shannon's bit, and Conway's Game of Life. It uses exact shortcuts and indistinguishable continuations to test what universality can establish about irreducibility and the Ruliad.
+
 Jeremy H. Carroll’s projection paper gives the DAG a test at every proposed step that forgets something. Specify the allowed inputs, what gets recorded, and the next question. If two inputs give the same record and different answers, keeping that record prevents exact recovery. When the answer is determined, its computation still has to be priced. [Projection paper and applications from binary naming to quantum measurement](dag/derivations/projection_obstruction.md)
 
 | Retained record | Next question | Checked example |
