@@ -128,4 +128,4 @@ The CODA research estate is organized into separate packages under [`atlas/finit
 
 ## Curriculum Tracks & Interactive Laboratories
 
-- [**Curriculum Master Index**](../../curriculum/coda_reading_route.md): Interactive laboratory notebooks, concept lessons, narration scripts, and media assets.
+- [**Curriculum Master Index**](../../education/curriculum/coda_reading_route.md): Interactive laboratory notebooks, concept lessons, narration scripts, and media assets.

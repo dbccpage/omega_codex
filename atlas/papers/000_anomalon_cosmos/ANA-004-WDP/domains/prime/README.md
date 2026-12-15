@@ -161,4 +161,4 @@ For detailed navigational charts and state machine diagrams, consult the [**Leve
 
 ## Curriculum Tracks & Interactive Laboratories
 
-- [**Curriculum Master Index**](../../curriculum/prime_reading_route.md): Interactive laboratory notebooks, concept lessons, narration scripts, and media assets.
+- [**Curriculum Master Index**](../../education/curriculum/prime_reading_route.md): Interactive laboratory notebooks, concept lessons, narration scripts, and media assets.
