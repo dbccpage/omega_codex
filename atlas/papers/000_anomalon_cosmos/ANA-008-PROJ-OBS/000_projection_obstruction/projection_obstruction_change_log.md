@@ -9,6 +9,13 @@
 **Status:** Canonical repository changelog
 **Date:** 2026-11-15
 
+## Optimal observable coefficient (2026-12-15)
+
+Not a release. Deposit hashes, the PDF, the TeX, and the YAML ledger were not regenerated.
+
+- State Theorem 5.10.C, the finite-dimensional equality for $q_{uw}$, with the single-site partial-trace hypothesis required for a cluster. Record the §6.1 saturation identity and the two-edge path $X_1X_2+X_2X_3$ as exact checks. The Heisenberg operator is $e^{itH}Oe^{-itH}$, so the $Y\otimes X$ coefficient is $+\sin(2Jt)$. The absolute integral equals the error only on $0\le 2\lvert J\rvert t\le\pi/2$. The path equality is not a general saturation theorem.
+- Add the chordless-preparation argument, the spanning-forest switching step, and the enumerated $K_{2,3}$ table to the existing PRA draft. Extend `SignedCutCycle.signProduct_pair_cancels` only for a supplied doubled edge. Do not compile `LocalityLeanEdge.lean`.
+
 ## Endpoint-resolved bridge (2026-12-15)
 
 Not a release. Deposit hashes, the PDF, and the TeX were not regenerated.

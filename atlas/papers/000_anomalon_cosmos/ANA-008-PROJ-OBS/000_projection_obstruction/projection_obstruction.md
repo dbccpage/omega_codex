@@ -34,7 +34,7 @@ Projection-based approximations are central to many-body quantum physics and num
 
 The main results concern local quantum lattice dynamics and the limits of the resulting observations.
 
-1. **Exact Short-Time Local Defect Bounds, TDVP Duhamel Enclosures, and Connected Cumulant Onset (§5 and §6):** For any finite one- and two-local Hamiltonian with incident interaction norm $g$ evolving from a product state, Theorem 5.1 establishes the exact two-site correlation-defect lower bound $D_e(t)\ge\nu_e t-24g^2t^2$ (extended to open Lindblad dynamics in §5.4.1), where $\nu_e=\lVert Q_e\dot\rho_e(0)\rVert_1$ isolates the normal component of the initial two-site velocity after projecting out one-local tangent motion (Lemma 5.3). Sections 5.8--5.10 extend this estimate to all Taylor orders, establish all-time local dynamical limits under a uniform incident bound and spatial density limits under the additional translation-invariance hypotheses, without invoking Lieb--Robinson bounds, and derive an edge-decomposed Duhamel observable error bound along TDVP trajectories weighted by Lieb--Robinson light-cone factors (Theorem 5.10.A) together with a cut-edge Pythagorean cluster rate law (Theorem 5.10.B). Sections 5.11--5.17 compare the marginal retraction $\Pi$ with nearest-product trace distance, establish pure-state Pythagorean rate identities, establish the Steiner-tree onset bound $m_{\mathrm{onset}}\ge\tau_G(S)$ for $k$-body connected cumulants $\kappa_S(t)$, and classify algebraic cancellation strata and local persistent-zero certificates.
+1. **Exact Short-Time Local Defect Bounds, TDVP Duhamel Enclosures, and Connected Cumulant Onset (§5 and §6):** For any finite one- and two-local Hamiltonian with incident interaction norm $g$ evolving from a product state, Theorem 5.1 establishes the exact two-site correlation-defect lower bound $D_e(t)\ge\nu_e t-24g^2t^2$ (extended to open Lindblad dynamics in §5.4.1), where $\nu_e=\lVert Q_e\dot\rho_e(0)\rVert_1$ isolates the normal component of the initial two-site velocity after projecting out one-local tangent motion (Lemma 5.3). Sections 5.8--5.10 extend this estimate to all Taylor orders, establish all-time local dynamical limits under a uniform incident bound and spatial density limits under the additional translation-invariance hypotheses, without invoking Lieb--Robinson bounds, and derive an edge-decomposed Duhamel observable error bound along TDVP trajectories weighted by Lieb--Robinson light-cone factors (Theorem 5.10.A) together with a cut-edge Pythagorean cluster rate law (Theorem 5.10.B). Theorem 5.10.C identifies the smallest finite-dimensional coefficient of a Hermitian observable against a residual whose single-site partial traces vanish. Sections 5.11--5.17 compare the marginal retraction $\Pi$ with nearest-product trace distance, establish pure-state Pythagorean rate identities, establish the Steiner-tree onset bound $m_{\mathrm{onset}}\ge\tau_G(S)$ for $k$-body connected cumulants $\kappa_S(t)$, and classify algebraic cancellation strata and local persistent-zero certificates.
 2. **Local Marginal Geometry and 0-Cochain Representations (§2--§4):** In §2 and §3, we establish the smooth product retraction geometry on the affine space of trace-one Hermitian operators, isolating tangent and normal projectors $P_e$ and $Q_e=I-P_e$. In §4, Theorem 4.3.A represents the two-site correlation defect $D_e(t)=\lVert\rho_{uv}(t)-\rho_u(t)\otimes\rho_v(t)\rVert_1$ as the fiber norm of the 0-cochain difference $s_{\mathrm{true}}-s_{\mathrm{prod}}$ of two closed marginal sections, whose unweighted $\ell^1$ summation $C(t)=\sum_e D_e(t)$ is characterized by replica additivity (RE3) and singleton calibration (RE5).
 3. **Physical Visibility Gaps and Graph-State Minimax Separation (§7):** Section 7 separates raw projection residuals, induced 1-cochains, and quotient cohomology classes $\Phi([\omega])=\inf_\alpha\lVert\omega-d_0\alpha\rVert_1$. In §7.4, we formalize projection-limited local observer families and exhibit a three-patch carrier with full edge coverage where every local observer reports zero defect ("Local Green") while the global compatibility defect norm is $I(s)=6>0$ ("Global Red"). In §7.8, we construct an explicit three-site stabilizer cochain adapter on an $n$-qubit Ising ring ($n\ge 5$) and establish the Higher-Degree Graph-State Minimax Theorem (Theorem 7.12) on $d$-regular graphs ($d \ge 2$, girth $\ge 4$): at the exact graph-state formation time $t_*=\pi/(4|J|)$, every two-body edge defect $D_e(t_*)$ vanishes identically because $\rho_{uv}(t_*)=I_4/4$, yet the ring cycle quotient class $\Phi(\omega(t_*))=1$ and the product-state minimax defect ($r_2\approx0.6823278038$ on the ring, and $r_d^{\mathrm{Q}} > 0$ on $d$-regular graphs) remain strictly positive.
 
@@ -1249,6 +1249,48 @@ LocalityLean is Apache-2.0. Its `LICENSE` and `NOTICE` stay in `fm/lean/External
 
 Companion package **PO-033** (*Certified Adaptive Quantum Dynamics from Projection Residuals*, v1.0.1) analyzes conditional analytic bounds and supplies an adaptive cluster prototype. However, as documented in its release manifest, that prototype is uncertified (heuristic_uncertified / `HEURISTIC_UNCERTIFIED`): it samples ideal tangent residuals at recorded times without bounding continuous-time integration, numerical quadrature, or floating-point error, and its formal Lean 4 mechanization formalizes conditional finite-sum inequalities over an abstract discrete carrier (`Nat`/`Int`), not continuous-time density-matrix dynamics. Validated continuous-time ODE integration and conservative quadrature enclosures on honeycomb lattices or general graphs remain open work.
 
+### 5.10.5 The optimal two-site coefficient
+
+Theorem 5.10.A bounds the pairing of $\tau_\tau(O)$ against $n_e(s)\otimes\widetilde\rho_{V\setminus e}(s)$ by $\lVert O\rVert_\infty\nu_e(s)$, and by any certified operator-norm distance from $\tau_\tau(O)$ to an operator that is the identity on $e$. Section 5.10.4 uses each partial-trace relation separately. The smallest coefficient that uses only those two relations is a distance on the effective edge operator.
+
+Let the spectators be in the current product state, and define the Hermitian operator $A_e(\tau)$ on $\mathcal H_u\otimes\mathcal H_w$ by
+$$
+\operatorname{Tr}\bigl(\tau_\tau(O)\,(n\otimes\widetilde\rho_{V\setminus e})\bigr)=\operatorname{Tr}\bigl(A_e(\tau)\,n\bigr)
+$$
+for every Hermitian $n$ on the edge. Then $A_e(\tau)$ is the expectation of $\tau_\tau(O)$ in that spectator state. Both partial traces of $n_e(s)$ vanish, so every $B\otimes I+I\otimes C$ drops out of the pairing.
+
+**Theorem 5.10.C (Optimal coefficient).** Let $\mathcal H_u$ and $\mathcal H_w$ be finite-dimensional complex Hilbert spaces, and let $A$ be Hermitian on their tensor product. Define
+$$
+q_{uw}(A)=\inf\bigl\{\lVert A-B\otimes I_w-I_u\otimes C\rVert_\infty:B=B^\dagger,\ C=C^\dagger\bigr\}.
+$$
+Let $\mathcal K_{uw}$ be the real vector space of Hermitian $n$ with $\operatorname{Tr}_u n=\operatorname{Tr}_w n=0$. Both the infimum and the maximum are attained, and
+$$
+q_{uw}(A)=\max\bigl\{\lvert\operatorname{Tr}(A n)\rvert:n\in\mathcal K_{uw},\ \lVert n\rVert_1\le 1\bigr\}.
+$$
+The same statement holds for a Hermitian operator on a finite cluster $S$, with the subtracted space equal to the sum of the one-site embeddings and with $\mathcal K_S$ the Hermitian operators whose partial trace on every individual site vanishes. Vanishing of the full trace is a weaker hypothesis and does not put a residual in $\mathcal K_S$. The norm $\lVert\cdot\rVert_\infty$ is the operator norm and $\lVert\cdot\rVert_1$ is the trace norm. An entrywise bound on the entries of a matrix exponential is not either of these norms.
+
+*Proof.* The real vector space $V$ of Hermitian operators is finite-dimensional. For Hermitian $n=\sum_j\mu_j\lvert j\rangle\langle j\rvert$ and Hermitian $M$, $\lvert\operatorname{Tr}(M n)\rvert=\bigl\lvert\sum_j\mu_j\langle j\rvert M\lvert j\rangle\bigr\rvert\le\lVert M\rVert_\infty\sum_j\lvert\mu_j\rvert=\lVert M\rVert_\infty\lVert n\rVert_1$, because $\lvert\langle j\rvert M\lvert j\rangle\rvert\le\lVert M\rVert_\infty$. If $n\in\mathcal K_{uw}$ and $\lVert n\rVert_1\le 1$, then for every admissible $B,C$
+$$
+\lvert\operatorname{Tr}(A n)\rvert=\lvert\operatorname{Tr}((A-B\otimes I-I\otimes C)n)\rvert\le\lVert A-B\otimes I-I\otimes C\rVert_\infty,
+$$
+since $\operatorname{Tr}((B\otimes I)n)=\operatorname{Tr}(B\operatorname{Tr}_w n)$ and $\operatorname{Tr}((I\otimes C)n)=\operatorname{Tr}(C\operatorname{Tr}_u n)$. Thus the maximum is at most $q_{uw}(A)$.
+
+For the reverse, let $L$ be the subspace of operators $B\otimes I+I\otimes C$. The quotient norm of the class of $A$ is $q_{uw}(A)$. On a finite-dimensional real normed space $W$, every vector $w$ admits a linear functional $\varphi$ with $\varphi(w)=\lVert w\rVert$ and $\lvert\varphi(x)\rvert\le\lVert x\rVert$. This holds on the line through $w$ by $\varphi(tw)=t\lVert w\rVert$. To extend it from a subspace $W_0$ across one new vector $x$, the value $\alpha=\varphi(x)$ must satisfy
+$$
+\sup_y\bigl(-\lVert x+y\rVert-\varphi(y)\bigr)\le\alpha\le\inf_y\bigl(\lVert x+y\rVert-\varphi(y)\bigr).
+$$
+The interval is nonempty: for every $y,z$,
+$$
+\lVert x+y\rVert+\lVert x+z\rVert\ge\lVert y-z\rVert\ge\varphi(y-z).
+$$
+Induction on dimension produces the functional on $W$. Applying it to the quotient and composing with the quotient map gives a linear $\varphi$ on $V$ with $\varphi|_L=0$, $\varphi(A)=q_{uw}(A)$, and $\lvert\varphi(M)\rvert\le\lVert M\rVert_\infty$.
+
+The trace pairing is a nondegenerate real bilinear form on $V$: $\operatorname{Tr}(n^2)=0$ forces $n=0$. Dimensions therefore match, and $\varphi(M)=\operatorname{Tr}(M n)$ for a unique Hermitian $n$. The bound on $\varphi$ forces $\lVert n\rVert_1\le 1$: if $n=\sum\mu_j\lvert j\rangle\langle j\rvert$ and $M=\sum_j\operatorname{sign}(\mu_j)\lvert j\rangle\langle j\rvert$, then $\lVert M\rVert_\infty\le 1$ and $\operatorname{Tr}(M n)=\lVert n\rVert_1$. Vanishing of $\varphi$ on $L$ is exactly $\operatorname{Tr}_u n=\operatorname{Tr}_w n=0$. Hence $\operatorname{Tr}(A n)=q_{uw}(A)$.
+
+The infimum is attained because a minimizing sequence in $L$ is bounded—otherwise the operator norm would tend to infinity—and $L$ is a closed finite-dimensional subspace. The cluster case is the same argument with one partial-trace condition for each site of $S$. $\square$
+
+In the edge integral of Theorem 5.10.A, the scalar $q_{uw}(A_e(t-s))$ may replace $w_{O,e}(t-s)$. It is at most $\lVert O\rVert_\infty$, and it is the smallest coefficient determined by the two vanishing marginals of $n_e$. A larger explicit distance, including $\lVert O\rVert_\infty$ and any certified $b_{O,e}$, remains a valid upper bound. Computing $q_{uw}$ is a separate step; an upper bound on $q_{uw}$ is enough to keep the integral an upper bound.
+
 ### 5.10.3 Cut-Edge Pythagorean Cluster Rate Law
 
 **Theorem 5.10.B (Cut-Edge Pythagorean Cluster Rate Law for Site-Factorized Pure States).** Let $G=(V,E)$ be a finite graph with 2-local Hamiltonian $H = \sum_{e\in E} h_e$. Let $\mathcal{C} = \{V_1, V_2, \dots, V_K\}$ be a partition of $V$ into disjoint clusters ($V = \bigsqcup_{k=1}^K V_k$). Let $\mathcal{M}_{\mathcal{C}} = \{\bigotimes_{k=1}^K \rho_{V_k} : \rho_{V_k} \in \mathcal{S}(\bigotimes_{v\in V_k} \mathcal{H}_v)\}$ be the cluster-product state family, using the affine product-extension tangent of §5.10.2, and let $E_{\mathrm{cut}}(\mathcal{C}) = \{\{u,w\} \in E : u \in V_k, w \in V_l, k \ne l\}$ be the set of cut edges crossing between distinct clusters.
@@ -2313,6 +2355,36 @@ for theta in (np.pi / 8, -np.pi / 8):  # Jt > 0 and Jt < 0
 ```
 
 The defect is positive and computed in closed form, witnessing non-product structure that the marginal retraction cannot represent.
+
+The same Hamiltonian, with $\hbar=1$, fixes the product trajectory and saturates the observable form of Theorem 5.10.C for one named measurement. The initial state $\lvert 00\rangle$ is an eigenstate of neither factor of $X\otimes X$, but
+$$
+-i[J X\otimes X,\lvert 00\rangle\langle 00\rvert]
+$$
+has both partial traces zero, so the product tangent projection removes nothing and the mean-field state remains $\lvert 00\rangle$. The trace norm of that residual is $2\lvert J\rvert$. With $\tau_t(O)=e^{itH}Oe^{-itH}$,
+$$
+\tau_t(Z\otimes I)=\cos(2Jt)\,Z\otimes I+\sin(2Jt)\,Y\otimes X.
+$$
+The one-site term pairs to zero against the residual. Subtracting it leaves $\sin(2Jt)\,Y\otimes X$, whose operator norm is $\lvert\sin(2Jt)\rvert$. The witness $n=(Y\otimes X)/\lVert Y\otimes X\rVert_1$ lies in $\mathcal K_{12}$ and has trace norm one. Its pairing is $\operatorname{Tr}(\tau_t(Z\otimes I)\,n)=\sin(2Jt)$, so the absolute pairing equals that operator norm and Theorem 5.10.C gives
+$$
+q_{12}(\tau_{t}(Z\otimes I))=\lvert\sin(2Jt)\rvert.
+$$
+The exact expectation is $\langle Z\otimes I\rangle=\cos(2Jt)$, while the product trajectory predicts $1$. For $0\le 2\lvert J\rvert t\le\pi/2$,
+$$
+1-\cos(2Jt)=\int_0^t 2\lvert J\rvert\,\lvert\sin(2J\tau)\rvert\,d\tau.
+$$
+On that window $\lvert\sin(2J\tau)\rvert=\sin(2\lvert J\rvert\tau)$. The checked antiderivative is $\int_0^{t} a\sin(a\tau)\,d\tau=1-\cos(at)$ for $a=2\lvert J\rvert>0$. The absolute integrand equals this value on the window: at $J=1$ the integral is $1-\cos(2t)$ for $t=\pi/8$ and $t=\pi/4$. It does not hold for every later time. At $J=1$ and $t=\pi$ the absolute integral equals $4$, while $1-\cos(2\pi)=0$. The coefficient $\lVert Z\otimes I\rVert_\infty=1$ instead produces the integral $2\lvert J\rvert t$. The observable-specific integral equals the error on the window. Its Taylor opening is $2J^2t^2+O(t^4)$, whereas $2\lvert J\rvert t$ is linear. This is one observable on one edge, not a claim that every pairing saturates Hölder’s inequality.
+
+#### 6.1.1 Two edges of the same bond
+
+Keep the same bond, the same initial state, and the measured observable $Z_1$, and add one edge:
+$$
+H=J(X_1X_2+X_2X_3),\qquad \rho(0)=\lvert 000\rangle\langle 000\rvert,\qquad \hbar=1.
+$$
+The two bonds commute, and $Z_1$ commutes with $X_2X_3$, so $\tau_t(Z_1)=e^{itH}Z_1e^{-itH}$ is still $\cos(2Jt)Z_1+\sin(2Jt)Y_1X_2$, supported on the first edge. Each bond residual on $\lvert 000\rangle$ has trace norm $2\lvert J\rvert$, and every one-site marginal of their sum vanishes, so the product trajectory again stays at $\lvert 000\rangle$. The exact expectation remains $\cos(2Jt)$.
+
+Spectator contraction in $\lvert 0\rangle$ produces the effective edge operators. On edge $\{1,2\}$ the coefficient of $Y\otimes X$ is $+\sin(2Jt)$. The local projection leaves a remainder of operator norm $\lvert\sin(2Jt)\rvert$, and the normalized remainder meets that value, so the optimal coefficient is $\lvert\sin(2Jt)\rvert$. On edge $\{2,3\}$ the contraction is a scalar multiple of the identity, so the optimal coefficient is $0$. The resulting integral is again $1-\cos(2Jt)$ on the same window, and it equals the error. Past the window the absolute integral and the error separate: at $J=1$ and $t=\pi$ they are $4$ and $0$. Charging $\lVert Z_1\rVert_\infty=1$ to both edges instead produces $4\lvert J\rvert t$. At $J=1$ and $t=\pi/4$ those two upper bounds are $1$ and $\pi$.
+
+The zero coefficient on the second edge is exact for this observable: that edge’s leakage is real, and this measurement does not see it. The equality of the integral with the error is a property of this path, this product trajectory, and $Z_1$ on the stated window. It is not a general saturation theorem for Theorem 5.10.A. The trace norms here are sums of absolute eigenvalues, and the operator norms are maxima of absolute eigenvalues. [Exact check](code/optimal_observable.py) · [Tests](code/tests/test_optimal_observable.py)
 
 ### 6.2 Example 2: Transverse-Field Ising Model
 
@@ -3695,7 +3767,7 @@ The package consists of the following components:
 
 - **Manuscript and Claim Ledgers:** `projection_obstruction.md`, together with the structured claim ledgers `projection_obstruction_claim_ledger.md`, `projection_obstruction_claim_ledger.yaml`, `docs/claim_dependencies.json`, and `projection_obstruction_change_log.md`.
 - **Lean 4 Formalization Suite (25 `.lean` files in `lean4/`):**
-  - *Signed cut-cycle sign products (Lean 4.35.0, `Std` only; v6.9.26):* `lean4/SignedCutCycle.lean` proves `SignedCutCycle.signProduct_append`, `sameProductOfAgreeingCycles` and `agreementBelowShortestChangedCycle`. These state that integer-valued sign products agree on the concatenation of a supplied list of edge-index lists whenever they agree on each listed list. The graph, simple-cycle predicate, cycle decomposition, reduction $s_e^{m_e}=s_e^{m_e\bmod 2}$ for $s_e=\pm1$, and analytic coefficient of §6.6.1 are written proofs. Axiom reports (`propext` only) are recorded in `lean4/signed_cut_cycle_census.json`.
+  - *Signed cut-cycle sign products (Lean 4.35.0, `Std` only; v6.9.26):* `lean4/SignedCutCycle.lean` proves `SignedCutCycle.signProduct_append`, `sameProductOfAgreeingCycles`, `agreementBelowShortestChangedCycle`, and `signProduct_pair_cancels`. The first three state that integer-valued sign products agree on the concatenation of a supplied list of edge-index lists whenever they agree on each listed list. The fourth deletes one supplied repeated edge when that sign squares to 1. The graph, simple-cycle predicate, cycle decomposition, the general reduction $s_e^{m_e}=s_e^{m_e\bmod 2}$, and analytic coefficient of §6.6.1 are written proofs. Axiom reports (`propext` only) are recorded in `lean4/signed_cut_cycle_census.json`.
   - *Supplemental real/normed bounds (Lean 4.35.0, pinned Mathlib):* `lean4/ProjectionBounds.lean`, `lean4/ProjectionCensus.lean`, and `lean4/projection_lakefile.lean`, with the 20-theorem census described under "Supplemental formalization" below.
   - *Scoped Lake build modules (Lean 4.34.0 / Mathlib v4.34.0):* `lean4/JordanLie.lean` and `lean4/JordanLieImage.lean` (formalizing the complexified associative $C^*$-algebra construction and positive cone of the operational Jordan--Lie algebra), `lean4/JordanTrace.lean` (formalizing the canonical trace witness, idempotent polynomial projections, and positive definiteness of the central trace), `lean4/Census.lean`, and `lean4/lakefile.lean`.
   - *Arithmetic jet constants:* `lean4/ShortTimeJets.lean` (checking support-factor and factorial-normalization arithmetic, including the constants $24$, $64$, and $160$ in §§5.8 and 6.3).
@@ -3705,6 +3777,7 @@ The package consists of the following components:
   - *Short-Time Jets, Metric Optimality, Connected Cumulants, and Polynomial Onset (§§5.8, 5.11–5.17, 6.3, 7.5–7.7):* `code/short_time_jets.py`, `code/feasible_tangent_cone.py`, `code/derivation_replays.py`, `code/polynomial_onset.py`, `code/local_persistent_zero.py`, and their corresponding pytest suites in `code/tests/`.
   - *Physical Cycle Adapter, Higher-Degree Graph-State Minimax, and Finite Witnesses (§§7.8–7.9):* `code/physical_obstruction.py`, `code/verify_finite_certificates.py`, `code/verify_certificate.py`, `code/replay.py`, and test suites `code/tests/test_physical_obstruction.py`, `code/tests/test_sharp_onset.py`, and `code/tests/test_po000_e2e_extension.py` (checking selected finite instances related to Theorems 4.3.A, 5.10.B and 7.12, along with the explicitly non-certifying numerical demonstrations described above; no twenty-witness unconstrained certificate is claimed).
   - *Signed cut-cycle purity (§6.6.1):* `code/signed_cut_purity.py` (exact integer phase histograms and Gaussian-integer purity contractions), `code/tests/test_signed_cut_purity.py`, `docs/republication_evidence/signed_cut_receipt.json`, and the *Physical Review A* companion draft `docs/physical_review_a/manuscript.md` (`code/republication/bond_sign_swap.py` and the historical two-copy Aer square receipt).
+  - *Optimal coefficient (§§5.10.5 and 6.1):* `code/optimal_observable.py` and `code/tests/test_optimal_observable.py`. The finite-dimensional equality is the written proof of Theorem 5.10.C. The tests integrate the sine antiderivative and the absolute integrand, and check the Pauli witness, the §6.1 coefficient, the two-edge path, and the $K_{2,3}$ purity table. It does not mechanize the quotient argument, and it does not compile `LocalityLeanEdge.lean`.
 - **Rust Numerical Pilots and Republication Drivers (`code/rust/` and `code/republication/`):** `code/rust/entropy_taylor.rs` and `code/rust/graph_state_timing.rs` (built against Anomalon's `linear_algebra` checked Hermitian eigensolver as documented in `code/rust/README.md`), together with the §§6.4–6.6 and 7.8.1–7.8.3 scripts under `code/republication/`, `code/republication/verify_evidence.py`, and the prepared 117-circuit QPU runner `code/republication/qpu_experiment.py` paired with `docs/republication_evidence/qpu_protocol.md` and `docs/republication_evidence/qpu_plan.json` (design pilot not executed on hardware).
 
 To execute the verification suite from the package root:
@@ -3715,7 +3788,7 @@ python -m pytest -q code/tests/test_metric_phase_derivations.py code/tests/test_
 python -m pytest -q code/tests/test_short_time_jets.py code/tests/test_polynomial_onset.py
 python -m pytest -q code/tests/test_physical_obstruction.py code/tests/test_sharp_onset.py
 python -m pytest -q code/tests/test_honeycomb_tdvp_duhamel_integration.py code/tests/test_po000_e2e_extension.py
-python -m pytest -q code/tests/test_signed_cut_purity.py
+python -m pytest -q code/tests/test_signed_cut_purity.py code/tests/test_optimal_observable.py
 python -I -B code/signed_cut_purity.py --check
 python -I -B code/republication/verify_evidence.py
 lean lean4/SignedCutCycle.lean

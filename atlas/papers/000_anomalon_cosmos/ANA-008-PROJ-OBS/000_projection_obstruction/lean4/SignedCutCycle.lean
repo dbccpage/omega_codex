@@ -45,8 +45,19 @@ theorem agreementBelowShortestChangedCycle (s t : Nat → Int)
   obtain ⟨valid, short⟩ := decomposition cycle member
   exact agree cycle valid short
 
+/-- Deleting one supplied repeated edge leaves the sign product unchanged when
+that sign squares to 1. The edge and the remaining list are inputs. This does
+not decide which cycles exist, and it does not force every sign to be ±1. -/
+theorem signProduct_pair_cancels (signs : Nat → Int) (edge : Nat) (rest : List Nat)
+    (square : signs edge * signs edge = 1) :
+    signProduct signs (edge :: edge :: rest) = signProduct signs rest := by
+  unfold signProduct
+  change signs edge * (signs edge * signProduct signs rest) = signProduct signs rest
+  rw [← Int.mul_assoc, square, Int.one_mul]
+
 #print axioms signProduct_append
 #print axioms sameProductOfAgreeingCycles
 #print axioms agreementBelowShortestChangedCycle
+#print axioms signProduct_pair_cancels
 
 end SignedCutCycle

@@ -3,8 +3,8 @@
   "toolchain": "leanprover/lean4:v4.35.0",
   "compiler": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
   "source": "lean4/SignedCutCycle.lean",
-  "source_sha256": "4e59b808c083905d88bc78e722a78f5890264facbf35951deb7344a868c04a8a",
-  "scope": "Sign product equality under an explicitly supplied short-cycle decomposition",
+  "source_sha256": "cc2bc8d87c9d29b3c8c4a9ec5fc026ce468343010afc9f2d255f4317815ab7cd",
+  "scope": "Sign product equality under an explicitly supplied decomposition, plus deletion of one supplied repeated edge whose sign squares to 1",
   "axioms": {
     "SignedCutCycle.signProduct_append": [
       "propext"
@@ -13,6 +13,9 @@
       "propext"
     ],
     "SignedCutCycle.agreementBelowShortestChangedCycle": [
+      "propext"
+    ],
+    "SignedCutCycle.signProduct_pair_cancels": [
       "propext"
     ]
   }

@@ -5,6 +5,20 @@
 **Legacy Paper Identity:** `Paper 000` / `Paper 001` / `000_projection_obstruction_v5_6.md` (v5.6 / v5.7 / v5.8 / v6.0)  
 **Authority:** None.
 
+## Optimal coefficient (2026-12-15)
+
+Not a release. The PDF, TeX, YAML ledger, and deposit hashes were not regenerated. `LocalityLeanEdge.lean` was not compiled. Entrywise bounds were not used as operator or trace norms.
+
+| ID | Statement | Status | Evidence |
+|---|---|---|---|
+| Q-DUAL | For finite-dimensional Hilbert spaces, $q_{uw}(A)$ equals the maximum of $\lvert\operatorname{Tr}(A n)\rvert$ over Hermitian $n$ with trace norm at most 1 and both partial traces zero. Both sides are attained. The cluster form requires every single-site partial trace to vanish. | PROVED | Written argument in §5.10.5. Not mechanized. The Python witness below is not this proof. |
+| Q-WITNESS | On two qubits, $q(Y\otimes X)=1$. For $H=JX\otimes X$, $\tau_t(Z\otimes I)=e^{itH}(Z\otimes I)e^{-itH}$ equals $\cos(2Jt)\,Z\otimes I+\sin(2Jt)\,Y\otimes X$. With $n=(Y\otimes X)/\lVert Y\otimes X\rVert_1$, $\operatorname{Tr}(\tau_t(Z\otimes I)\,n)=\sin(2Jt)$, so $q=\lvert\sin(2Jt)\rvert$. | CHECKED | `code/tests/test_optimal_observable.py`. The sign is read from the spectral conjugation. Eigenvalue norms, not entrywise bounds. |
+| Q-SAT | For $H=JX\otimes X$, $\lvert 00\rangle$, and $Z\otimes I$, the product state is fixed, the leakage is $2\lvert J\rvert$, the coefficient is $\lvert\sin(2Jt)\rvert$, and $1-\cos(2Jt)=\int_0^t 2\lvert J\rvert\lvert\sin(2J\tau)\rvert\,d\tau$ on $0\le 2\lvert J\rvert t\le\pi/2$. The comparison bound is $2\lvert J\rvert t$. | CHECKED | Same test. It integrates $a\sin(a\tau)$ for $a>0$ and integrates the absolute integrand at $t=\pi/8$, $\pi/4$, and $\pi$ with $J=1$. The last value is $4$, not the error $0$. One edge and one observable. |
+| Q-PATH | On $H=J(X_1X_2+X_2X_3)$ with $\lvert 000\rangle$ and $Z_1$, both leakages are $2\lvert J\rvert$, the coefficients are $\lvert\sin(2Jt)\rvert$ and $0$, the $Y\otimes X$ coefficient is $+\sin(2Jt)$, and the absolute integral equals the error $1-\cos(2Jt)$ on $0\le 2\lvert J\rvert t\le\pi/2$. The coefficient-one sum is $4\lvert J\rvert t$. | CHECKED | Same test, by exact diagonalization. At $J=1$, $t=\pi$ the absolute integral is $4$ and the error is $0$. Equality on this path is not a general saturation theorem. |
+| Q-CYCLE | For a known cut graph and known positive cut magnitudes, $|+\rangle$ on each chordless basis cycle and $|0\rangle$ elsewhere makes the cut purity the isolated-cycle purity. A sufficiently small positive time separates each basis sign. Those signs determine the cut-bond switching class. Internal signs are not read. | PROVED | Written argument in `docs/physical_review_a/manuscript.md`, §VI. Section II gives purity agreement when cycle products agree. The switching step is the spanning-forest argument in §VI, not a sentence of §II. The small-time condition is sufficient, not necessary. |
+| Q-K23 | At equal magnitudes and $\theta=\pi/8$, the four gauge classes of $K_{2,3}$ have all-$|+\rangle$ purities $7/16,5/16,5/16,5/16$ and basis-square purities $(1/2,1/2)$, $(1/2,3/8)$, $(3/8,1/2)$, $(3/8,3/8)$. | CHECKED | Exact five-spin enumeration in the same test. The square columns match `ring_purity_at_pi_over_8`. One graph and one angle. |
+| Q-LEAN | Deleting one supplied repeated edge leaves an integer sign product unchanged when that sign squares to 1. | PROVED | `SignedCutCycle.signProduct_pair_cancels`. Lean 4.35.0, `propext` only. Not a graph theorem and not the purity statement. |
+
 ## Endpoint-resolved bridge (2026-12-15)
 
 Not a release. The PDF, TeX, YAML ledger, and deposit hashes were not regenerated.

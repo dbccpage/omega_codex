@@ -19,10 +19,12 @@ Compile the new module with Lean 4.35.0 from the package root.
 lean lean4/SignedCutCycle.lean
 ~~~
 
-The three declarations and their axiom reports are pinned in
+The four declarations and their axiom reports are pinned in
 [signed_cut_cycle_census.json](signed_cut_cycle_census.json). This module
 uses only Std. It proves that agreeing sign products on all constituent
 short cycles give the same sign product for the supplied decomposition.
+`signProduct_pair_cancels` deletes one supplied repeated edge when that
+sign squares to 1. It does not prove that a chordless basis exists.
 Edges are natural-number indices, signs are arbitrary integers and the
 cycle predicate is an arbitrary proposition; the facts that signs are
 $\pm1$ and that the listed pieces are simple cycles of a cut graph are
