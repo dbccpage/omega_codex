@@ -22,9 +22,9 @@
   "truncation": true,
   "literature_access": false,
   "unverified_references": "no-response",
-  "finish_reason": "unknown",
+  "finish_reason": "length",
   "exit_code": 1,
-  "stdout_path": "receipts/stdout/R1_mathematical_ir__recursive_flint-v1.1_free.txt",
+  "stdout_path": "receipts/failures/R1_flint_empty_6000.txt",
   "ok_line": "",
   "note": "empty content; finish=length; provider usage parsed from the dispatcher stderr line"
 }

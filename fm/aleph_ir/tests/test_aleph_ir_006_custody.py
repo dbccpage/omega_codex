@@ -48,7 +48,15 @@ def _sha(path: Path) -> str:
 
 def _load_receipts():
     folder = PACKAGE / "receipts"
-    return [json.loads(path.read_text(encoding="utf-8")) for path in sorted(folder.glob("*.json"))]
+    # Include receipts/failures. A top-level glob never opened those files,
+    # so a failure receipt could cite a later retry's body and stdout.
+    return [json.loads(path.read_text(encoding="utf-8")) for path in sorted(folder.rglob("*.json"))]
+
+
+def _token_in_stdout(stdout: str, key: str, value) -> bool:
+    # Dispatcher success lines are JSON. Failure lines are a Python repr
+    # sliced to 300 characters. Either spelling is the invocation's own log.
+    return f'"{key}": {value}' in stdout or f"'{key}': {value}" in stdout
 
 
 class AlephIr006CustodyTests(unittest.TestCase):
@@ -60,7 +68,26 @@ class AlephIr006CustodyTests(unittest.TestCase):
             self.assertEqual(receipt["prompt_digest"], _sha(prompt), receipt["prompt_path"])
             if receipt.get("response_path"):
                 body = PACKAGE / receipt["response_path"]
+                self.assertTrue(body.is_file(), receipt["response_path"])
                 self.assertEqual(receipt["response_digest"], _sha(body), receipt["response_path"])
+            stdout_path = PACKAGE / receipt["stdout_path"]
+            self.assertTrue(stdout_path.is_file(), receipt["stdout_path"])
+            stdout = stdout_path.read_text(encoding="utf-8", errors="replace")
+            finish = receipt.get("finish_reason")
+            if finish and finish != "unknown":
+                self.assertIn(f"finish={finish}", stdout, receipt["stdout_path"])
+            for field, key in (
+                ("input_tokens", "prompt_tokens"),
+                ("output_tokens", "completion_tokens"),
+                ("reasoning_tokens", "reasoning_tokens"),
+            ):
+                value = receipt[field]
+                if value == "unknown":
+                    continue
+                self.assertTrue(
+                    _token_in_stdout(stdout, key, value),
+                    f"{receipt['stdout_path']} missing {key}={value}",
+                )
 
     def test_empty_success_is_rejected(self):
         for receipt in _load_receipts():
@@ -114,10 +141,13 @@ class AlephIr006CustodyTests(unittest.TestCase):
                     continue
                 self.assertNotEqual(value, 0, receipt["assignment"] + " " + field)
                 self.assertIsInstance(value, int)
-                self.assertIn(f'"{key}": {value}', stdout)
+                self.assertTrue(
+                    _token_in_stdout(stdout, key, value),
+                    f"{receipt['stdout_path']} missing {key}={value}",
+                )
             cost = receipt["cost"]
             if cost != "unknown-cost":
-                self.assertIn(f'"cost": {cost}', stdout)
+                self.assertTrue(_token_in_stdout(stdout, "cost", cost), receipt["stdout_path"])
 
     def test_second_wave_is_bounded_and_targeted(self):
         wave = [receipt for receipt in _load_receipts() if str(receipt["assignment"]).startswith("W2")]
