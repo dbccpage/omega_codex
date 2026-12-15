@@ -170,8 +170,9 @@ The chain to investigate, not a theorem:
 - The compressed language permits further investigation.
 
 The v0.0.0 copies under `code/rust/historical/omega_engine_v0/`
-remain the finite algorithms named in `recovery.md`.
-They are not this compiler, and they are not the 1,333 algebra files.
+were removed. The finite pieces that were borrowed live in
+`src/omega_engine_v0`. They are not this compiler, and they are not
+the 1,333 algebra files.
 
 The file inventory and this review set are matched in
 `12-v0-file-review-match.md`.

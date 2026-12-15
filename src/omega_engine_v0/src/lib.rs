@@ -6,6 +6,8 @@
 //! Phi, epsilon, and operation cost are different quantities.
 
 mod experiments;
+pub mod finite;
+pub mod kan;
 mod measure;
 mod signed;
 pub mod uros_tower;

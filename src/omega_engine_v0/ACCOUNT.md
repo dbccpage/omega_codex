@@ -4,6 +4,8 @@ Package `_v0` in `src/omega_engine_v0`. The white barn is `src/white_barn`. The 
 
 The signed-graph section below is the 2×2 repair fixture. It is not the tower, and it is not a 420-slot lambda table. The YAML files do not replace `_ow/uros_ascent_tower/ascent_tower/registry.md` or `registry.json`.
 
+`src/finite.rs` is the finite-category law check borrowed from the historical catkit copies. `src/kan.rs` is the finite left and right Kan size calculation from those copies. A missing tuple index is a refusal. The calculation is not a universal-property certificate. The historical Burnside estimate was not borrowed. Files that needed Python bindings or serde, the float Fock magnitudes, and the magic-state step that deletes a node were not borrowed.
+
 ## Three quantities
 
 These stay different types.
