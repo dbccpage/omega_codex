@@ -10,11 +10,12 @@ Mechanized Cancellation Lemmas, and a Pilot That Exposes Answer Leakage".
 - `paper.md` (with `paper.tex` and `paper.pdf`): the manuscript.
 - `paper_claim_ledger.md`: each claim, its status, and the evidence behind it.
   `paper_change_log.md`: what changed and what was withdrawn.
-- `results/`: the retained record of the pilot run, including one output from
+- `docs/results/`: the retained record of the pilot run, including one output from
   an anonymous model. These files are kept as recorded.
 - `lean4/`: Lean 4 proofs of the per-orbit cancellation lemmas.
 - `docs/`: dated release-validation and replay records, the finite witness
-  protocol, references and figure descriptions.
+  protocol, references and figure descriptions. The pilot records are in
+  `docs/results/`.
 
 The oracle, the prompt builders, the scorer, the pilot harness and their tests
 are not in this repository. The claim ledger cites each of those files by the
