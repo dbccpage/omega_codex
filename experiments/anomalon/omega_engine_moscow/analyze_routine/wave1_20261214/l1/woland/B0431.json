@@ -1,0 +1,318 @@
+{
+  "batch_id": "B0431",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0431-01",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A malformed or unknown-cost critique reply cannot reach the code oracle or start another round.",
+      "scope": "critique PFP boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_critique_pfp_boundary.py",
+          "sha256": "9b7e0f51ccbd5c3572887cc9e7cab084668e5eedcf39c8c6f9c4f8f09a4aee66",
+          "lines": [1, 16]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The default live critique model refuses without accounting before credentials, and a forged public input is rejected before send.",
+      "scope": "critique live adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_critique_pfp_boundary.py",
+          "sha256": "9b7e0f51ccbd5c3572887cc9e7cab084668e5eedcf39c8c6f9c4f8f09a4aee66",
+          "lines": [185, 206]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Diamond seed 7202 is a completed singleton fiber; seed 7200 is not in the pullback square and stays blocked unresolved.",
+      "scope": "diamond wave-0 pullback gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_diamond_pullback_gate.py",
+          "sha256": "68a24c9c26838235bf3231b1e85c12e7ef3ce3f22e15ca27bab505632f508654",
+          "lines": [1, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_diamond_pullback_gate.py",
+          "sha256": "68a24c9c26838235bf3231b1e85c12e7ef3ce3f22e15ca27bab505632f508654",
+          "lines": [17, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-04",
+      "kind": "obstruction",
+      "modality": "test",
+      "statement": "A host residual that is not omega minus d0 alpha is NOT_MEASURED and cannot launder a curl.",
+      "scope": "evidence gate cochain measurement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_evidence_gate_review_findings.py",
+          "sha256": "115a8f5be35032a27ca831e2e022f89ec01141233ee8d149d310889ae7250591",
+          "lines": [151, 162]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A host residual with a nonzero gauge that matches the cochain can be MEASURED and accepted.",
+      "scope": "evidence gate measured residual",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_evidence_gate_review_findings.py",
+          "sha256": "115a8f5be35032a27ca831e2e022f89ec01141233ee8d149d310889ae7250591",
+          "lines": [165, 174]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-06",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "WolandBoutOutcomeV1 rejects authorization whose status, check flag, and evidence disagree.",
+      "scope": "bout outcome authorization consistency",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_evidence_gate_review_findings.py",
+          "sha256": "115a8f5be35032a27ca831e2e022f89ec01141233ee8d149d310889ae7250591",
+          "lines": [202, 233]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-07",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A finite Natasha projection keeps ordered UTF-8 bytes, including alpha, while coordinate identity uses sets.",
+      "scope": "gate 14 transport projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate14_finite_bridge.py",
+          "sha256": "91fd3e71757a2f6ed9ad0ffee6f150b796e966738eec85b2eac8d37f973c0c71",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate14_finite_bridge.py",
+          "sha256": "91fd3e71757a2f6ed9ad0ffee6f150b796e966738eec85b2eac8d37f973c0c71",
+          "lines": [21, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Finite Natasha projection retains actual bytes, and trust remains with the host.",
+      "scope": "gate 14 finite bridge",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate14_finite_bridge.py",
+          "sha256": "91fd3e71757a2f6ed9ad0ffee6f150b796e966738eec85b2eac8d37f973c0c71",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate14_finite_bridge.py",
+          "sha256": "91fd3e71757a2f6ed9ad0ffee6f150b796e966738eec85b2eac8d37f973c0c71",
+          "lines": [67, 67]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Typed gate contracts export all 22 discriminated schemas, and malformed payload fields refuse before native execution.",
+      "scope": "typed gate contract wires",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate_contracts.py",
+          "sha256": "cfcbd6451d3f99b363c8bf8c7ee94ce7f8c6f1a73e037fc1c82b09b3cac0bf3c",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate_contracts.py",
+          "sha256": "cfcbd6451d3f99b363c8bf8c7ee94ce7f8c6f1a73e037fc1c82b09b3cac0bf3c",
+          "lines": [40, 67]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-10",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A kernel witness schema carries an explicit audit and does not mark sandbox or general theorem verification.",
+      "scope": "kernel gate witness shape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate_contracts.py",
+          "sha256": "cfcbd6451d3f99b363c8bf8c7ee94ce7f8c6f1a73e037fc1c82b09b3cac0bf3c",
+          "lines": [272, 281]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "All 22 gate capabilities are immutable, and missing evidence is MISSING_WITNESS with grade UNAVAILABLE, not a rejection.",
+      "scope": "gate occurrence capabilities",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate_occurrences.py",
+          "sha256": "6cccc405dbde5ac7b3fff768f793ddcaa7618d244e7e7a40bc3e561ef1855e22",
+          "lines": [234, 245]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-12",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "The pure classifier keeps policy-failure and finite-predicate grades distinct and does not promote forwarded, untrusted, or invalid wire.",
+      "scope": "classify_gate_outcome",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate_occurrences.py",
+          "sha256": "6cccc405dbde5ac7b3fff768f793ddcaa7618d244e7e7a40bc3e561ef1855e22",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate_occurrences.py",
+          "sha256": "6cccc405dbde5ac7b3fff768f793ddcaa7618d244e7e7a40bc3e561ef1855e22",
+          "lines": [252, 272]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0431-13",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A stale candidate, JSON metadata, or an operator pin mismatch cannot reuse a rejection or activate the host checker.",
+      "scope": "native gate occurrence reuse",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_gate_occurrences.py",
+          "sha256": "6cccc405dbde5ac7b3fff768f793ddcaa7618d244e7e7a40bc3e561ef1855e22",
+          "lines": [92, 135]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "woland-B0431-X01",
+      "note": "The evidence-gate module says each of nine review findings has a falsifier, but sections 7 and 8 are empty banners and only four tests are defined.",
+      "records": ["woland-B0431-04", "woland-B0431-05", "woland-B0431-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_evidence_gate_review_findings.py",
+          "sha256": "115a8f5be35032a27ca831e2e022f89ec01141233ee8d149d310889ae7250591",
+          "lines": [1, 20]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_evidence_gate_review_findings.py",
+          "sha256": "115a8f5be35032a27ca831e2e022f89ec01141233ee8d149d310889ae7250591",
+          "lines": [177, 189]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_evidence_gate_review_findings.py",
+      "lines": [177, 189],
+      "kind": "boilerplate",
+      "note": "Empty numbered section banners for findings 7 and 8, with no assertions."
+    }
+  ]
+}

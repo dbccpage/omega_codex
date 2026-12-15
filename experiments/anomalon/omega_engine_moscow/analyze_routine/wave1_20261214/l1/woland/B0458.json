@@ -1,0 +1,475 @@
+{
+  "batch_id": "B0458",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0458-01",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Sprint 2 contracts carry AuthorityEffect None. They certify and promote nothing. LocalGreen never implies GlobalGreen.",
+      "scope": "OEAS sprint 2 plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [4, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [198, 199]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-02",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Keep every prompt, mutation, turn, failed round, and dead candidate verbatim and content-addressed. Nothing decision-relevant is summarized away.",
+      "scope": "sprint 2 lossless capture",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [30, 30]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [111, 111]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A critic must supply a non-empty evidence witness. An opinion without a counterexample is unconstructible. The loop stops on two dry rounds or a cap of ten.",
+      "scope": "sprint 2 critique loop",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [86, 90]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-04",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Correctness, safety, and quality gates stay disjoint and must not collapse into one scalar.",
+      "scope": "sprint 2 bout topology",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [64, 64]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [91, 91]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-05",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A reply authority effect must equal None, or the turn is refused. Exact colour without a dual witness downgrades to Open.",
+      "scope": "sprint 2 turn contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [100, 100]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [160, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-06",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A skill aside is detect-only and never self-admits. A recurring failure becomes an antibody only after three occurrences.",
+      "scope": "sprint 2 ports and re-entry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [101, 105]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-07",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The swarm proposes and a separate human-flagged step commits. Success promotion requires an explicit auto-promote flag.",
+      "scope": "sprint 2 promotion firewall",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [65, 67]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-08",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "A state-changing circuit that emits no information event fails the run. A killed candidate with no headstone fails the run.",
+      "scope": "sprint 2 no-loss test",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [123, 123]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [157, 157]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-09",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Three residual-colour namespaces must be projected explicitly. Seat capability colours stay orthogonal to residual codes that gate scene transitions.",
+      "scope": "sprint 2 colour vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [136, 142]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-10",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The sprint smoke test passes only when a rich adversarial argument is captured, not when the function merely returns a sum. Fixture mode uses zero agents and zero API calls.",
+      "scope": "sprint 2 acceptance demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [148, 148]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+          "sha256": "fe64e47335ecacace4c6199b734742a2da8a846f5442ad379be10ffce70754c0",
+          "lines": [161, 161]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-11",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The index carries AuthorityEffect None. It does not claim test passes after proposed consolidation, and it records zero offline delivery delta for regulated gating.",
+      "scope": "master design index claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [3, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [29, 31]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-12",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Proposed consolidation must not weaken host gates. The observed code keeps AuthorityEffect None, human-only promotion, and exact rational certifiers.",
+      "scope": "master design index narrowest claim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [33, 34]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-13",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Forbidden authority field names include passed, verified, promotion_eligible, and trusted. Stage 10 authorized_by is fixed to None.",
+      "scope": "cross-document authority parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [82, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-14",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Promoted-only operand injection is bounded by three operands, 1200 tokens, and 1600 bytes. A segment with Gamma_2 above zero is never marked Resolved.",
+      "scope": "operad injection and witness dominance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [24, 24]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [26, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-15",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Four canonical JSON encodings coexist. The proposed cut keeps two live encodings and retains sorted ASCII JSON only as a legacy replay decoder.",
+      "scope": "JSON canon cut",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [85, 85]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-16",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Seven-act, eight-stage, and eleven-stage counts name distinct pipelines. The index says that distinction is not a contradiction.",
+      "scope": "pipeline stage-count clarification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [98, 101]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-17",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "A legacy immune path locks down on Signal 2 alone. The registered falsifier requires diagnostic-only instead, and modeled Signal 2 alone is a two-signal collapse.",
+      "scope": "open residual OR-08",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [121, 121]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-18",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The adequacy checker never returns Adequate. The connected-context converse remains unproved, and the seam review marks disk implementation as an obstruction.",
+      "scope": "open residual OR-10 and seam review",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [57, 57]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [123, 123]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0458-19",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The 14.30x compressed-template ratio is non-semantic and non-authoritative. LittleDisksConfiguration still uses floating point and stays an open residual.",
+      "scope": "retained empirical and numeric exceptions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [31, 31]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+          "sha256": "934d7746f399fe36de9af7ca9a349327c09a221260768d5787ff48d3dec22e20",
+          "lines": [84, 84]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+      "lines": [19, 23],
+      "kind": "hype",
+      "note": "Theatrical overlay that the swarm exposes bullshit and that wrong answers are gold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+      "lines": [67, 67],
+      "kind": "hype",
+      "note": "Names a consecration gate and the slogan promoted is not consecrated."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/oeas_woland_swarm_sprint2_plan_20260819.md",
+      "lines": [193, 193],
+      "kind": "stale_path",
+      "note": "Cross-reference points at an external omega_engine_archive repository, not this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+      "lines": [1, 1],
+      "kind": "stale_path",
+      "note": "Title locates the index under experiments/woland/design, not this v0000 file."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+      "lines": [46, 46],
+      "kind": "stale_path",
+      "note": "Inventory links target 00_DESIGN_INDEX.md siblings under a design directory that is not this file."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/00_design_index.md",
+      "lines": [61, 61],
+      "kind": "hype",
+      "note": "Upstream link summary brands the review as five-layer sovereignty."
+    }
+  ]
+}

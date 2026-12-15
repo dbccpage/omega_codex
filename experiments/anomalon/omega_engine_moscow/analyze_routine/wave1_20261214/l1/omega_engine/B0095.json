@@ -1,0 +1,563 @@
+{
+  "batch_id": "B0095",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0095-01",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The strong-corpus supported verdict is NumericallySupported, the global carrier is not closed, and value 0.8 is NumericalCounterevidence.",
+      "scope": "omega_local_green_global_red_lggr::adequacy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/adequacy.rs",
+          "sha256": "40b51db448deea04b46f330562e7fd51d72b5d79d1d8a35ce023f88be319aeaa",
+          "lines": [
+            1838,
+            1883
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-02",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "NaN and infinity detector magnitudes stay numerically unresolved with reason NonFiniteFloat, and authority effect stays None.",
+      "scope": "omega_local_green_global_red_lggr::adequacy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/adequacy.rs",
+          "sha256": "40b51db448deea04b46f330562e7fd51d72b5d79d1d8a35ce023f88be319aeaa",
+          "lines": [
+            1902,
+            1946
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-03",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Missing declaration is an undeclared verdict, and a value inside the threshold band is numerically unresolved.",
+      "scope": "omega_local_green_global_red_lggr::adequacy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/adequacy.rs",
+          "sha256": "40b51db448deea04b46f330562e7fd51d72b5d79d1d8a35ce023f88be319aeaa",
+          "lines": [
+            1950,
+            1979
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The calculations here remain useful as diagnostics; they must not gate.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            1,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Here it is admissible only if the corpus is ledger-backed: every composition record's local_left_pass / local_right_pass must agree with the corresponding TraceRecord::evaluator_pass in the supplied trace ledger.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            1,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Schema tag for the canonical encoding this module hashes.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement::BOUND_MEASUREMENT_SCHEMA",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            82,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Every field contributes len(tag) \u2016 tag \u2016 len(value) \u2016 value, with lengths as big-endian u64.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement::CanonicalHasher",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            87,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Because both tag and value are length-prefixed, no choice of field contents can be re-partitioned into a different field sequence \u2014 the delimiter-collision surface of a NUL-separated encoding does not exist here.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement::CanonicalHasher",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            87,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The only way to obtain bound EPK evidence.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement::measure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            239,
+            244
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Consumes one (records, trace_ledger, boundary) triple and derives metrics, per-row defects, the adequacy verdict, the corpus digest, and the provenance admissibility check from it.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement::measure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            239,
+            244
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Callers cannot supply a defect; they can only name a row.",
+      "scope": "omega_local_green_global_red_lggr::bound_measurement::defect",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+          "sha256": "c574a8aa9649a1f1e74988eeb345ecd26702ea7b32e2141280a576611cfb1f4d",
+          "lines": [
+            359,
+            361
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The native receipt covers the finite collision or decoder result.",
+      "scope": "omega_local_green_global_red_lggr::descent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/descent.rs",
+          "sha256": "41a9033071f3481987def35d736dd4fd66905ecb555e704b9e32383979f074e2",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The Python certificate's wire format and replay protocol belong to a separate layer.",
+      "scope": "omega_local_green_global_red_lggr::descent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/descent.rs",
+          "sha256": "41a9033071f3481987def35d736dd4fd66905ecb555e704b9e32383979f074e2",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A state and its report and query values.",
+      "scope": "omega_local_green_global_red_lggr::descent::DescentRow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/descent.rs",
+          "sha256": "41a9033071f3481987def35d736dd4fd66905ecb555e704b9e32383979f074e2",
+          "lines": [
+            13,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Two distinct states with equal reports and different queries.",
+      "scope": "omega_local_green_global_red_lggr::descent::DescentCollision",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/descent.rs",
+          "sha256": "41a9033071f3481987def35d736dd4fd66905ecb555e704b9e32383979f074e2",
+          "lines": [
+            34,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Find a report collision or build a decoder on the realized reports.",
+      "scope": "omega_local_green_global_red_lggr::descent::analyze_descent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/descent.rs",
+          "sha256": "41a9033071f3481987def35d736dd4fd66905ecb555e704b9e32383979f074e2",
+          "lines": [
+            78,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses scope_id must be a nonempty string; state_id must be a nonempty string; duplicate state ID; report and query values require exact integers or rational strings.",
+      "scope": "omega_local_green_global_red_lggr::descent::DescentError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/descent.rs",
+          "sha256": "41a9033071f3481987def35d736dd4fd66905ecb555e704b9e32383979f074e2",
+          "lines": [
+            23,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Spread on a fiber is max target minus min target.",
+      "scope": "omega_local_green_global_red_lggr::finite_cases",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/finite_cases.rs",
+          "sha256": "49cc8a7c81b28b801acfe8d36572d33feee56535091a42d2b2ef60ceece231be",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The floor is the max spread, or 0 when the table is empty.",
+      "scope": "omega_local_green_global_red_lggr::finite_cases",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/finite_cases.rs",
+          "sha256": "49cc8a7c81b28b801acfe8d36572d33feee56535091a42d2b2ef60ceece231be",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0095-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Ragged shapes and incompatible dimensions are rejected before the product is formed.",
+      "scope": "omega_local_green_global_red_lggr::finite_geometry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/finite_geometry.rs",
+          "sha256": "08038459a2684875108f1cd50ac4f427d68386fea5839ed5eb39b5fa61dad4c3",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/adequacy.rs",
+      "lines": [
+        3147,
+        3147
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+      "lines": [
+        63,
+        66
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+      "lines": [
+        496,
+        496
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/bound_measurement.rs",
+      "lines": [
+        498,
+        507
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/descent.rs",
+      "lines": [
+        7,
+        11
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/finite_geometry.rs",
+      "lines": [
+        7,
+        8
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    }
+  ]
+}

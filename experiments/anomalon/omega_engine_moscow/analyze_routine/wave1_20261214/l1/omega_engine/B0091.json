@@ -1,0 +1,427 @@
+{
+  "batch_id": "B0091",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0091-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Level Engine gate, freeze, pin, preflight, injection and Lean-audit decisions.",
+      "scope": "omega_lifts::checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Python runs the subprocesses (git, pytest, coverage, lake) and lists the files; every comparison, digest, threshold and summary is decided here.",
+      "scope": "omega_lifts::checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "100 * a / b rounded half to even at two decimals, as Python's :.2f prints it.",
+      "scope": "omega_lifts::checks::percent_text",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            90,
+            91
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The number of tests a pytest --collect-only -q run reports.",
+      "scope": "omega_lifts::checks::collected",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            119,
+            120
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The checker's answer: (verdict, code), ERROR for anything unreadable.",
+      "scope": "omega_lifts::checks::op_checker_output",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            434,
+            435
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The listed files whose bytes differ from the expected bytes (or are missing).",
+      "scope": "omega_lifts::checks::op_drifted",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            466,
+            467
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "SHA-256 (bare hex) of each blob, in order.",
+      "scope": "omega_lifts::checks::op_digests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            479,
+            480
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "SHA-256 of each listed file under a root; with expected, whether they match it.",
+      "scope": "omega_lifts::checks::op_file_hashes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+          "sha256": "ca02ce029d024ed666746aa6634c3f37e5e284934fdcff1683f8ba3c409bb740",
+          "lines": [
+            568,
+            569
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A rung reads a key of fixed width: the active datum and the entries before it on the record; a key that would reach before the first entry repeats the earliest entry it can reach.",
+      "scope": "omega_lifts::ladder",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A program fixes at most one operation per key.",
+      "scope": "omega_lifts::ladder",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A Refused is the Python Refusal family (callers may catch it); a Crash is any other Python exception, which no caller caught.",
+      "scope": "omega_lifts::ladder::Fault",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            32,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Python's seqi position for a sequence of this length.",
+      "scope": "omega_lifts::ladder::py_index",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            75,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A finite carrier and its operations in index order.",
+      "scope": "omega_lifts::ladder::Setting",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            97,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One class of programs: those agreeing on the keys this run read.",
+      "scope": "omega_lifts::ladder::Leaf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            130,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The key a rung of this width reads when the active datum is tapei.",
+      "scope": "omega_lifts::ladder::key_at",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            144,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0091-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "With strict, a key the table does not mention is refused instead of read as none.",
+      "scope": "omega_lifts::ladder::run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+          "sha256": "5a3a45c568f9f871c61df0622fb3a82ffab0cb09f572e64856fede68e8c1c83a",
+          "lines": [
+            195,
+            197
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/checks.rs",
+      "lines": [
+        11,
+        20
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_lifts/src/level_engine/ladder.rs",
+      "lines": [
+        20,
+        26
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    }
+  ]
+}

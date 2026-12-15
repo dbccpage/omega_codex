@@ -1,0 +1,1378 @@
+{
+  "batch_id": "B0297",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0297-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Persisted verification refuses a foreign colour, schema, validator, or their digests and keeps that catalog invalid.",
+      "scope": "catalog composition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_catalog_composition_contract.py",
+          "sha256": "39e9450527dfbcc7e5387fdeee50d4482d322a52e584ce65b55f2528f5e4ed81",
+          "lines": [
+            71,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A reopened epoch-2 catalog verifies, while the foreign epoch-1 catalog stays invalid.",
+      "scope": "catalog composition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_catalog_composition_contract.py",
+          "sha256": "39e9450527dfbcc7e5387fdeee50d4482d322a52e584ce65b55f2528f5e4ed81",
+          "lines": [
+            99,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-03",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Removing compositions from stored JSON loads an empty composition tuple and does not rewrite the payload.",
+      "scope": "catalog composition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_catalog_composition_contract.py",
+          "sha256": "39e9450527dfbcc7e5387fdeee50d4482d322a52e584ce65b55f2528f5e4ed81",
+          "lines": [
+            109,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Migrated bytes start with the stripped legacy document, and leaf spans reconstruct the migrated bytes.",
+      "scope": "schema migration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_e2e_schema_migration_lossless.py",
+          "sha256": "a826b47a1ee60649193a7b92c20c8d216d71d8cb43dfb3dfc7e265f37cd753ff",
+          "lines": [
+            70,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Three migrated skills compile to epoch 1 with three operations, and a second compile keeps the catalog id and digest.",
+      "scope": "schema migration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_e2e_schema_migration_lossless.py",
+          "sha256": "a826b47a1ee60649193a7b92c20c8d216d71d8cb43dfb3dfc7e265f37cd753ff",
+          "lines": [
+            107,
+            135
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-06",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The live migration manifest has 41 entries and verify_manifest_hashes reports those 41 hashes.",
+      "scope": "migration manifest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_goo_migration_manifest_parity.py",
+          "sha256": "fbc1d21e68b81f4415f495ec5c2e3b0a9832c1ce71364a9d3b2aa3e8c09b95ea",
+          "lines": [
+            18,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-07",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A tampered .codex mirror fails hash verification and names .codex/example-successor.",
+      "scope": "migration manifest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_goo_migration_manifest_parity.py",
+          "sha256": "fbc1d21e68b81f4415f495ec5c2e3b0a9832c1ce71364a9d3b2aa3e8c09b95ea",
+          "lines": [
+            26,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Compiled migration slices include blackrod and rip-python, each with at least one operation.",
+      "scope": "migration slices",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_goo_migration_manifest_parity.py",
+          "sha256": "fbc1d21e68b81f4415f495ec5c2e3b0a9832c1ce71364a9d3b2aa3e8c09b95ea",
+          "lines": [
+            68,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-09",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A generated v3 migration block is Unbound, Unchecked, and Unadmitted, with residual status unknown.",
+      "scope": "migration document",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_goo_migration_manifest_parity.py",
+          "sha256": "fbc1d21e68b81f4415f495ec5c2e3b0a9832c1ce71364a9d3b2aa3e8c09b95ea",
+          "lines": [
+            84,
+            96
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Cycles of length 2 through 8 produce an Ok report that is invalid, with cycles recorded and empty stages.",
+      "scope": "workflow cycles",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_higher_operad_laws_and_cyclic_graphs.py",
+          "sha256": "12f8f18eb7d292c023308aea9c6db2cb723b837831e0d8150857a5d1b1954786",
+          "lines": [
+            66,
+            101
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-11",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Binding a child at slot 99 returns Err SLOT_INDEX_OUT_OF_BOUNDS.",
+      "scope": "higher operad slots",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_higher_operad_laws_and_cyclic_graphs.py",
+          "sha256": "12f8f18eb7d292c023308aea9c6db2cb723b837831e0d8150857a5d1b1954786",
+          "lines": [
+            103,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "OpenAPI title is OEWAS V3 API version 3.0.0 and lists the eight catalog, term, workflow, and health routes.",
+      "scope": "OpenAPI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_openapi_schema_and_swagger_docs.py",
+          "sha256": "866ae3709a2e2b571bf7aeda9a98512758d863cc9c9d5f66ae4538e1f43bacb9",
+          "lines": [
+            16,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-13",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Swagger UI and ReDoc return HTML, and /healthz returns status ok for service oewas-v3.",
+      "scope": "OpenAPI docs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_openapi_schema_and_swagger_docs.py",
+          "sha256": "866ae3709a2e2b571bf7aeda9a98512758d863cc9c9d5f66ae4538e1f43bacb9",
+          "lines": [
+            47,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-14",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Prior-art controls do not interpret PICARD, and the ephemeral SSH key is not an installed governance key.",
+      "scope": "prior-art binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_prior_art_contract_binding.py",
+          "sha256": "f9c2a433a46e37295885b980e906699493afa3bcafd3ab3174c171e716eaee79",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The retained task inputs are findings/Audit and subject/Contract, and the verified admission has authority none.",
+      "scope": "prior-art binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_prior_art_contract_binding.py",
+          "sha256": "f9c2a433a46e37295885b980e906699493afa3bcafd3ab3174c171e716eaee79",
+          "lines": [
+            43,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-16",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "The selected plan digest is sha256:74600e20b1451218dfd011ad0dfd9cbea6a28e391ce0f1932f61619e2427ffcc and admission stays Unadmitted.",
+      "scope": "prior-art binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_prior_art_contract_binding.py",
+          "sha256": "f9c2a433a46e37295885b980e906699493afa3bcafd3ab3174c171e716eaee79",
+          "lines": [
+            50,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-17",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Swapped, omitted, or foreign-schema inputs raise PlanRefusal NO_APPLICABLE_PLAN.",
+      "scope": "prior-art binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_prior_art_contract_binding.py",
+          "sha256": "f9c2a433a46e37295885b980e906699493afa3bcafd3ab3174c171e716eaee79",
+          "lines": [
+            64,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-18",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A signed admission recheck of swapped, omitted, output, or empty-effect context returns PLAN_OR_SCOPE_MISMATCH.",
+      "scope": "prior-art binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_prior_art_contract_binding.py",
+          "sha256": "f9c2a433a46e37295885b980e906699493afa3bcafd3ab3174c171e716eaee79",
+          "lines": [
+            78,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A fresh foreign source digest or candidate body returns PLAN_OR_SCOPE_MISMATCH.",
+      "scope": "prior-art binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_prior_art_contract_binding.py",
+          "sha256": "f9c2a433a46e37295885b980e906699493afa3bcafd3ab3174c171e716eaee79",
+          "lines": [
+            98,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-20",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The example process reports VERIFIED_FIXTURE_SIGNATURE and leaves the retained contract bytes unchanged.",
+      "scope": "prior-art binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_prior_art_contract_binding.py",
+          "sha256": "f9c2a433a46e37295885b980e906699493afa3bcafd3ab3174c171e716eaee79",
+          "lines": [
+            121,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-21",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Receipt chain bytes are domain omega.oewas.receipt_ledger.v1, sequence, previous digest, and payload, hashed with BLAKE3.",
+      "scope": "receipt ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_receipt_completion_contract.py",
+          "sha256": "9e3a36bc545ad5a4cdcb9342c6b7466561b7895bc6569276d5251c3c158d811a",
+          "lines": [
+            13,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-22",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A one-row copy is internally intact but incomplete against the retained two-row tip and against a foreign tip.",
+      "scope": "receipt ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_receipt_completion_contract.py",
+          "sha256": "9e3a36bc545ad5a4cdcb9342c6b7466561b7895bc6569276d5251c3c158d811a",
+          "lines": [
+            31,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-23",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Calling complete_against the prefix's own current tip reports that prefix complete.",
+      "scope": "receipt ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_receipt_completion_contract.py",
+          "sha256": "9e3a36bc545ad5a4cdcb9342c6b7466561b7895bc6569276d5251c3c158d811a",
+          "lines": [
+            66,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-24",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Parent-dot, double-slash, and backslash source paths raise PlanRefusal SOURCE_PATH_INVALID.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            51,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-25",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A projection path that climbs out of v3 raises PlanRefusal PROJECTION_INVALID.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            70,
+            93
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The woland strict-input lesson is Unadmitted and its instruction body contains BAD_STEP.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            96,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-27",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Rewriting a skill as retired stores admission Retired and replacement route.new, and changes the catalog digest.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            264,
+            282
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-28",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Selecting the retired operation raises OPERATION_RETIRED, and forcing admission back to Unadmitted raises PROJECTION_REFUSED.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            283,
+            299
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "After retirement, signed pre-dispatch of the old route returns OEWAS_OPERATION_RETIRED.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            304,
+            319
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-30",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A retired skill whose replacement is absent makes document reading raise PlanRefusal that the replacement is missing.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            334,
+            342
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-31",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A re-signed admission that drops projection returns NATIVE_INSTRUCTION_ADMISSION_INVALID and writes no ledger.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            395,
+            443
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-32",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A live native bout without that omission returns WOLAND_REQUEST_INVALID for live execution settings.",
+      "scope": "route projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_retired_route_projection_contract.py",
+          "sha256": "bba59cd665b675f5ae70e73cabc6ca861287363ad3814d92cd65247290c127de",
+          "lines": [
+            400,
+            404
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Duplicate catalog ids fail with UOW_COMMIT_FAILED and leave the stored epoch at 1.",
+      "scope": "SQL unit of work",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_sql_constraint_rejection_matrix.py",
+          "sha256": "f3dbf0e6cf064735f8e069386fa9591e3d15c58c429842bbc406e81cf91f2938",
+          "lines": [
+            86,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-34",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Reusing an event id fails with UOW_COMMIT_FAILED and does not create the second catalog.",
+      "scope": "SQL unit of work",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_sql_constraint_rejection_matrix.py",
+          "sha256": "f3dbf0e6cf064735f8e069386fa9591e3d15c58c429842bbc406e81cf91f2938",
+          "lines": [
+            104,
+            119
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-35",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The same idempotency key with a different request digest returns IDEMPOTENCY_CONFLICT before the second save.",
+      "scope": "SQL unit of work",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_sql_constraint_rejection_matrix.py",
+          "sha256": "f3dbf0e6cf064735f8e069386fa9591e3d15c58c429842bbc406e81cf91f2938",
+          "lines": [
+            121,
+            154
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-36",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The public bundle reader evaluates a written fixture bundle as clean.",
+      "scope": "structurebench boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_bundle_reader_boundary.py",
+          "sha256": "6b036d7b881074a89099ab98336be34e05427ee24f59d3a1f82f0d2a2196d758",
+          "lines": [
+            11,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-37",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The production proof-hash token is a structural fixture, not a checked Lean proof.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-38",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A current persisted run binds uns, uts, ddc, and summary hashes and evaluates clean with coverage 11 of 11.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            55,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-39",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A missing phi, gamma, proof hash, or terminal verdict is UNVERIFIABLE with coverage 10 of 11.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            127,
+            137
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-40",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A REFUSED verdict makes the pass-to-master constraint NOT_APPLICABLE and the report not clean.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            140,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-41",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Transplanting another run's receipt violates receipt-summary bijection and hash binding.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            151,
+            163
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-42",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A missing or altered ddc or uts file violates hash binding until the original bytes return.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            166,
+            189
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-43",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A duplicated phi token violates one-object-per-line and pass-to-master obligations.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            192,
+            203
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-44",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A violated bundle records a candidate antibody with authority none and leaves admitted guidance empty.",
+      "scope": "structurebench pharmacy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            206,
+            253
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-45",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Updating a historical copy's ddc digest to the changed bytes still violates hash binding.",
+      "scope": "structurebench bundle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_structurebench_production_bundle_contract.py",
+          "sha256": "58dd4322d4be740aba9dbeebd0b3ea7f23ff56beafbd21a0e8be3f874fb3a0fb",
+          "lines": [
+            256,
+            265
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-46",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A domain module importing infrastructure yields CLEAN_DEPENDENCY_INVERSION.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            39,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-47",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An exact consumer-provider exception with a rationale suppresses that edge, and a sibling import does not.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            70,
+            125
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-48",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A blank rationale and a duplicated consumer-provider pair raise ValueError.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            127,
+            143
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-49",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Malformed architecture JSON raises ValueError for an invalid architecture config.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            170,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-50",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The scanned production targets have no unregistered dependency inversions, and every registered exception is a live import.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            198,
+            266
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-51",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A domain import of sqlalchemy yields DDD_DOMAIN_IMPURE.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            268,
+            290
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-52",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A presentation controller recorded at 650 lines yields MVC_FAT_CONTROLLER.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            292,
+            307
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0297-53",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A presentation view importing sqlalchemy yields MVC_VIEW_DIRECT_ORM.",
+      "scope": "architecture rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/python_development_office/test_architecture_rules.py",
+          "sha256": "968386973b7507f382b2452576bb24b01a05153fab0953d4353ca960ec106ca8",
+          "lines": [
+            309,
+            330
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0297-X01",
+      "statement": "The cycle docstring requires Err CYCLIC_WORKFLOW_DEPENDENCY for N from 2 through 10, but the test accepts Ok invalid graphs for N from 2 through 8.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_higher_operad_laws_and_cyclic_graphs.py",
+          "sha256": "12f8f18eb7d292c023308aea9c6db2cb723b837831e0d8150857a5d1b1954786",
+          "lines": [
+            3,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_higher_operad_laws_and_cyclic_graphs.py",
+          "sha256": "12f8f18eb7d292c023308aea9c6db2cb723b837831e0d8150857a5d1b1954786",
+          "lines": [
+            66,
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operads-B0297-X02",
+      "statement": "The SQL docstring names STORAGE_TRANSACTION_FAILED, but duplicate catalog and event saves assert UOW_COMMIT_FAILED.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_sql_constraint_rejection_matrix.py",
+          "sha256": "f3dbf0e6cf064735f8e069386fa9591e3d15c58c429842bbc406e81cf91f2938",
+          "lines": [
+            3,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/tests/integration/test_sql_constraint_rejection_matrix.py",
+          "sha256": "f3dbf0e6cf064735f8e069386fa9591e3d15c58c429842bbc406e81cf91f2938",
+          "lines": [
+            95,
+            116
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

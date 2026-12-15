@@ -1,0 +1,860 @@
+{
+  "batch_id": "B0351",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0351-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "act_capture owns seat provenance and the checked candidate-list witness bytes.",
+      "scope": "omega_woland act_capture",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/act_capture.rs",
+          "sha256": "c1dc3c870b6c42d0b8847fad29ff9f11acb50c9180763aa4bbd4cdbf2c8f9a9a",
+          "lines": [1, 1]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Seat provenance records model and provider, using NOT_REPORTED when either is empty, plus parameters, usage, and request_digest.",
+      "scope": "act_capture reply provenance",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/act_capture.rs",
+          "sha256": "c1dc3c870b6c42d0b8847fad29ff9f11acb50c9180763aa4bbd4cdbf2c8f9a9a",
+          "lines": [10, 31]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Checked candidate ids are lowercase SHA references rendered as a Python single-quoted list, and an independent length census must match that rendering.",
+      "scope": "act_capture candidate id witness",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/act_capture.rs",
+          "sha256": "c1dc3c870b6c42d0b8847fad29ff9f11acb50c9180763aa4bbd4cdbf2c8f9a9a",
+          "lines": [33, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-04",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A candidate-id representation overflow or a length mismatch is refused as WOLAND_GATE_RECORD_INVALID.",
+      "scope": "act_capture candidate id witness",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/act_capture.rs",
+          "sha256": "c1dc3c870b6c42d0b8847fad29ff9f11acb50c9180763aa4bbd4cdbf2c8f9a9a",
+          "lines": [51, 66]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "act_capture declares AuthorityEffect None and does not claim authority promotion outside declared finite bounds.",
+      "scope": "act_capture scope fence",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/act_capture.rs",
+          "sha256": "c1dc3c870b6c42d0b8847fad29ff9f11acb50c9180763aa4bbd4cdbf2c8f9a9a",
+          "lines": [73, 74]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ActionObservationChecker checks the v2 action-set owner: the request is host-supplied and trusted, and only the certificate comes from the candidate.",
+      "scope": "action observation checker",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [1, 2]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A checker verdict is not authority: ACCEPTED lets Act VII report CHECK_PASSED and never a mandate.",
+      "scope": "action observation checker verdict",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [4, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-08",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "The checker id is omega_wdp.action_observation.v2, and owner_source_sha256 is the sha256 of the included action_observation.rs bytes.",
+      "scope": "action observation checker identity",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [14, 16]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-09",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An unparseable certificate, including any float, is REJECTED with CERTIFICATE_UNPARSEABLE.",
+      "scope": "action observation certificate parse",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [66, 86]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A verify error rejects with that code; certified_actionable accepts; impossible_witness_family rejects; unresolved_budget is NOT_MEASURED.",
+      "scope": "action observation status map",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [67, 110]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-11",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Any other certificate status is REJECTED as CERTIFICATE_STATUS_UNEXPECTED.",
+      "scope": "action observation status map",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [112, 119]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-12",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A measured verdict stores receipt bytes and their sha256; NOT_MEASURED stores neither.",
+      "scope": "action observation candidate check",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [42, 50]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A status receipt carries authority_effect None, certificate and request digests, checker id, owner source hash, and certificate status.",
+      "scope": "action observation receipt",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/action_observation_checker.rs",
+          "sha256": "a47cbe55951a6043611a767c5e02136693073e3390334ff53531fb1cec1a3bed",
+          "lines": [54, 62]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Algorithm metadata validation is scoped exact cochain checking and makes no claim about a global cover.",
+      "scope": "algorithm_metadata",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [1, 1]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-15",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "The metadata input is ddc_trace_hash, joint_kernel_status, phi1, gamma2, and carrier_degree.",
+      "scope": "algorithm metadata input",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [9, 15]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Each CODA measurement is null or a nonnegative canonical rational string.",
+      "scope": "algorithm metadata CODA values",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [19, 38]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "phi1 and gamma2 must be null together or supplied together.",
+      "scope": "algorithm metadata CODA consistency",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [45, 47]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A joint-kernel status other than NOT_MEASURED requires measured CODA values, and measured values require declared cochain degree one.",
+      "scope": "algorithm metadata joint kernel",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [48, 58]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-19",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "ZERO_ON_DECLARED_CARRIER holds exactly when both measured CODA values are the canonical text 0.",
+      "scope": "algorithm metadata joint kernel",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [59, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-20",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Allowed joint-kernel statuses are NOT_MEASURED, OPEN_RESIDUAL, and ZERO_ON_DECLARED_CARRIER.",
+      "scope": "algorithm metadata joint kernel",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [68, 77]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ddc_trace_hash is a sha256 reference or null, and carrier_degree is a nonnegative exact integer or null.",
+      "scope": "algorithm metadata hash and degree",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [81, 93]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "algorithm_metadata declares AuthorityEffect None and does not claim authority promotion outside declared finite bounds.",
+      "scope": "algorithm_metadata scope fence",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+          "sha256": "4ae6553d0d4f77cab4f135a090073bff08e2fb4cc81a95b84799cd9a35480c14",
+          "lines": [102, 103]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Act VII selects over checked evidence and injected sinks; it consumes checker facts and does not authenticate them.",
+      "scope": "authorization gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [1, 3]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-24",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Carrier status is DECLARED or NOT_DECLARED; evidence kinds are checker-only or checker plus an exact-zero carrier.",
+      "scope": "authorization carrier vocabulary",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [21, 24]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-25",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Selection nonclaims state that a selection is a candidate proposal only and that AuthorityEffect is strictly None.",
+      "scope": "authorization selection proposal",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [26, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ablation and admission flags are JSON booleans; absent or null means false, and any other type is refused as WOLAND_ABLATION_FLAG_NOT_BOOL.",
+      "scope": "authorization ablation flags",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [31, 33]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-27",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Flag parsing refuses non-booleans, unlike Python truthiness that read yes as true; carrier-context markers keep that looser truthiness.",
+      "scope": "authorization flag parsing",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [33, 36]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-28",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Fixture seats count as live only when fixture_seats is exactly false.",
+      "scope": "authorization fixture seats",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [36, 37]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [658, 658]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A nonempty caller now_utc overrides only the DDA timestamp.",
+      "scope": "authorization clocks",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [55, 56]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Act VII requires an exact ObstructionMeasurementV1.",
+      "scope": "authorization preconditions",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [229, 233]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-31",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "carrier_status must be DECLARED or NOT_DECLARED, and an undeclared carrier cannot carry a measurement.",
+      "scope": "authorization carrier status",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-24"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [235, 240]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Candidate checks must be exact CandidateCheckV1 values keyed by candidate id.",
+      "scope": "authorization checker contract",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [242, 248]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-33",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A protected mutation, a refuted zero-claim without no_authorization_boundary, or an empty selected id yields REFUSED and HOLD.",
+      "scope": "authorization status resolution",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [433, 436]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "no_authorization_boundary or no_independent_witness yields ABLATED_WOULD_PASS_CHECK and SELECT only when the checker accepted and the candidate was critiqued.",
+      "scope": "authorization ablation statuses",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [429, 442]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-35",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An open obstruction or Regge deficit yields BOUNDED_RESIDUAL and SELECT, unless no_residual_ledger, which yields REFUSED and HOLD.",
+      "scope": "authorization measured status",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-30"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [464, 469]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-36",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A declared but unmeasured carrier yields NOT_MEASURED and SELECT; verified fixture seats yield FIXTURE_ONLY; other verified cases yield CHECK_PASSED.",
+      "scope": "authorization measured status",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-24"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [462, 475]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-37",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A SELECT with no critique or checker receipt is refused as WOLAND_SELECTION_EVIDENCE_ABSENT; a HOLD with none proposes nothing.",
+      "scope": "authorization evidence requirement WH-02",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [67, 67]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [498, 508]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-38",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A proposal uses schema omega.oeas.candidate-selection-proposal.v1, selector agent_the_master, authority_effect None, and the selection nonclaims.",
+      "scope": "authorization selection proposal",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [510, 515]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-39",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A descent-gate abstention is applied before the Act VII event and forces both status and disposition to HOLD.",
+      "scope": "authorization descent coupling",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [644, 646]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [686, 695]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0351-40",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "authorization declares AuthorityEffect None and does not claim authority promotion outside declared finite bounds.",
+      "scope": "authorization scope fence",
+      "assumptions": [],
+      "dependencies": ["woland-B0351-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+          "sha256": "f06cac812863cfd8fc03761feae1d017fbe1d81373747704e29e08c8a08eea64",
+          "lines": [754, 755]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/act_capture.rs",
+      "lines": [71, 71],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/act_capture.rs",
+      "lines": [76, 187],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord56ea7f72 capacity scaffold and its overflow test, not seat provenance."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+      "lines": [100, 100],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/algorithm_metadata.rs",
+      "lines": [105, 216],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord21f40702 capacity scaffold and its overflow test, not cochain metadata."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+      "lines": [752, 752],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/authorization.rs",
+      "lines": [757, 874],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord98f4ade5 capacity scaffold and its overflow test, not Act VII."
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "batch_id": "B0432",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0432-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Graph turns use actual PFP accounting and the original native byte judges, and a rejected exchange stops later dispatch.",
+      "scope": "graph PFP boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_graph_pfp_boundary.py",
+          "sha256": "7921a115243e02e772527be5def9652ef88a0d0a05a91be7e8dffbb71e995365",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_graph_pfp_boundary.py",
+          "sha256": "7921a115243e02e772527be5def9652ef88a0d0a05a91be7e8dffbb71e995365",
+          "lines": [79, 91]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An unaccounted or wrong graph provider is refused before dispatch, and cancellation keeps the unknown attempt.",
+      "scope": "graph provider admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_graph_pfp_boundary.py",
+          "sha256": "7921a115243e02e772527be5def9652ef88a0d0a05a91be7e8dffbb71e995365",
+          "lines": [184, 221]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Terminal-gate verdicts come only from bound exact evidence; an unverified certificate is not a measurement.",
+      "scope": "honest gate falsifiers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_honest_gate_falsifiers.py",
+          "sha256": "4bdf787b3ab8da74ec3e8fd446c65dd83471492701146ca0f276783d013af3c4",
+          "lines": [1, 16]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_honest_gate_falsifiers.py",
+          "sha256": "4bdf787b3ab8da74ec3e8fd446c65dd83471492701146ca0f276783d013af3c4",
+          "lines": [108, 116]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-04",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A host payload whose phi1 disagrees with its residual is refused, and a failed native solve is not replaced by a Python solver.",
+      "scope": "honest cochain scoring",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_honest_gate_falsifiers.py",
+          "sha256": "4bdf787b3ab8da74ec3e8fd446c65dd83471492701146ca0f276783d013af3c4",
+          "lines": [119, 136]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-05",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Legacy rip star agent manifests are absent from four host roots, and replanting one fails closed.",
+      "scope": "legacy rip manifest absence gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_legacy_rip_manifest_absence_gate.py",
+          "sha256": "446bff481716a2e8f135b28aa4aca9bc096748ac52081053261fb889b7ea0109",
+          "lines": [1, 22]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-06",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Typed primary outcomes retain native evidence, and a contradictory pass is not a typed gate outcome.",
+      "scope": "native gate outcome wires",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_native_gate_outcomes.py",
+          "sha256": "bf737db60c327c6865751dd98bfe13d1387064b3a1e7df624e1e390149fe06b0",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_native_gate_outcomes.py",
+          "sha256": "bf737db60c327c6865751dd98bfe13d1387064b3a1e7df624e1e390149fe06b0",
+          "lines": [85, 91]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An absent native gate receipt requires all thirty-five gates and never passes, and a malformed receipt is refused rather than coerced.",
+      "scope": "native gate summary projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_native_gate_summary_native.py",
+          "sha256": "a5291041c4b05924842b5850f73d6e61d223c0dba37dfd04891519ea01611ecd",
+          "lines": [1, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_native_gate_summary_native.py",
+          "sha256": "a5291041c4b05924842b5850f73d6e61d223c0dba37dfd04891519ea01611ecd",
+          "lines": [94, 122]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-08",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An unregistered native support port fails closed when summarizing an absent receipt.",
+      "scope": "native gate summary support port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_native_gate_summary_native.py",
+          "sha256": "a5291041c4b05924842b5850f73d6e61d223c0dba37dfd04891519ea01611ecd",
+          "lines": [125, 128]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-09",
+      "kind": "operation",
+      "modality": "test",
+      "statement": "Nomos contract compliance scans real Omega contracts and logs synthetic defects through Blackrod.",
+      "scope": "Council Nomos compliance scanner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_nomos_contract_compliance.py",
+          "sha256": "c0142f65c434319f3a8ac6c384c099eeecc342490c21164b630d583d6e64b5e1",
+          "lines": [1, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_nomos_contract_compliance.py",
+          "sha256": "c0142f65c434319f3a8ac6c384c099eeecc342490c21164b630d583d6e64b5e1",
+          "lines": [49, 108]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-10",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Replay-evidence tests run the Python diff oracle and do not substitute for native producer or seal replay.",
+      "scope": "retained replay evidence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_replay_evidence_contracts.py",
+          "sha256": "75dc64d129e70a297b82b5a123fd82e51af5e9c237f41252798d354d68cdc2d0",
+          "lines": [1, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-11",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A rehashed, ambiguous, or rewritten cemetery identity refuses, and a headstone symlink loop is a typed refusal.",
+      "scope": "replay evidence headstone custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_replay_evidence_contracts.py",
+          "sha256": "75dc64d129e70a297b82b5a123fd82e51af5e9c237f41252798d354d68cdc2d0",
+          "lines": [147, 153]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_replay_evidence_contracts.py",
+          "sha256": "75dc64d129e70a297b82b5a123fd82e51af5e9c237f41252798d354d68cdc2d0",
+          "lines": [218, 258]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The cochain adapter has no SciPy fallback, rejects float cochains, and is NOT_MEASURED without a native host.",
+      "scope": "Rust cochain adapter parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_rust_cochain_adapter_parity.py",
+          "sha256": "09fc11364df636f5404c27f20acc38557ec1fbde2412ce6d2acf7a5ed39f6940",
+          "lines": [1, 13]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_rust_cochain_adapter_parity.py",
+          "sha256": "09fc11364df636f5404c27f20acc38557ec1fbde2412ce6d2acf7a5ed39f6940",
+          "lines": [327, 352]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-13",
+      "kind": "design_decision",
+      "modality": "test",
+      "statement": "The Soviet gate CLI is the composition root, and the operations entrypoint must stay outside Woland.",
+      "scope": "soviet gate CLI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_soviet_gate_cli.py",
+          "sha256": "6cfafd3f41554aa9789fcc21d97f62e9d672fb72ec9584e19bc36945b331d022",
+          "lines": [1, 50]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "V1 bout and symbol-game requests bind exact JSON, refuse a non-None authority effect, and refuse float claim tokens.",
+      "scope": "SPEC-OE-WOLAND-001 exact admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_spec_001_exact_admission.py",
+          "sha256": "c5344b0b19a183d6f62c436c8a2235c7a6f1f199728ce2f721359b7a09c193ae",
+          "lines": [1, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_spec_001_exact_admission.py",
+          "sha256": "c5344b0b19a183d6f62c436c8a2235c7a6f1f199728ce2f721359b7a09c193ae",
+          "lines": [31, 67]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0432-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A false applicable auxiliary sample blocks; a missing or true auxiliary defers, and a nonterminal false sample does not block.",
+      "scope": "public swarm-lab auxiliary admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_swarm_lab_admission.py",
+          "sha256": "9fa68cb747638a857bed329c38f4a27a24e26ff3cae51c04cabdf35cae2fe403",
+          "lines": [1, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_swarm_lab_admission.py",
+          "sha256": "9fa68cb747638a857bed329c38f4a27a24e26ff3cae51c04cabdf35cae2fe403",
+          "lines": [28, 59]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "woland-B0432-X01",
+      "note": "SPEC-001's module lists Act VII float-bypass and Act I actor-id requirements, but the only test checks V1 exports, exact request binding, and float tokens on SymbolGameRequestV1.",
+      "records": ["woland-B0432-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_spec_001_exact_admission.py",
+          "sha256": "c5344b0b19a183d6f62c436c8a2235c7a6f1f199728ce2f721359b7a09c193ae",
+          "lines": [4, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_spec_001_exact_admission.py",
+          "sha256": "c5344b0b19a183d6f62c436c8a2235c7a6f1f199728ce2f721359b7a09c193ae",
+          "lines": [31, 31]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

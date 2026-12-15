@@ -1,0 +1,2899 @@
+{
+  "batch_id": "B0051",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0051-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Counts of the five operator classes.",
+      "scope": "omega_contracts/src/contract_property_witnesses.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+          "sha256": "48dbb74d43e4412dc39c070ed82e0f4b93e9476649ba02d5bb6d35a41f9feedb",
+          "lines": [
+            19,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Every code is in 0..5 and the tallies sum to the input length.",
+      "scope": "omega_contracts/src/contract_property_witnesses.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+          "sha256": "48dbb74d43e4412dc39c070ed82e0f4b93e9476649ba02d5bb6d35a41f9feedb",
+          "lines": [
+            36,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-03",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Copy of the five tallies.",
+      "scope": "omega_contracts/src/contract_property_witnesses.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+          "sha256": "48dbb74d43e4412dc39c070ed82e0f4b93e9476649ba02d5bb6d35a41f9feedb",
+          "lines": [
+            59,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-04",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_contracts/src/contract_property_witnesses.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+          "sha256": "48dbb74d43e4412dc39c070ed82e0f4b93e9476649ba02d5bb6d35a41f9feedb",
+          "lines": [
+            176,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/contract_property_witnesses.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+          "sha256": "48dbb74d43e4412dc39c070ed82e0f4b93e9476649ba02d5bb6d35a41f9feedb",
+          "lines": [
+            65,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-06",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Disallows parameters that degenerate into a native identity mapping, ensuring the transform functionally mutates the domain.",
+      "scope": "omega_contracts/src/contracts_contract.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+          "sha256": "dfb4543b9754b8aec6f2f3de518151b8896a56db6def8afa593c41ff003f17c8",
+          "lines": [
+            262,
+            263
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-07",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Associates a contract struct with its generated semantic metadata instance.",
+      "scope": "omega_contracts/src/contracts_contract.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+          "sha256": "dfb4543b9754b8aec6f2f3de518151b8896a56db6def8afa593c41ff003f17c8",
+          "lines": [
+            302,
+            303
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_contracts/src/contracts_contract.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+          "sha256": "dfb4543b9754b8aec6f2f3de518151b8896a56db6def8afa593c41ff003f17c8",
+          "lines": [
+            407,
+            407
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/contracts_contract.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+          "sha256": "dfb4543b9754b8aec6f2f3de518151b8896a56db6def8afa593c41ff003f17c8",
+          "lines": [
+            310,
+            311
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Contract-id uniqueness over the canonical contract corpus.",
+      "scope": "omega_contracts/src/corpus_ids.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/corpus_ids.rs",
+          "sha256": "cf9c99fdb0508c692572c20a90e926c657def9022cb18a1a024bca9256398463",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A contract_id that appears in two corpus files is refused by name; the build never picks a winner.",
+      "scope": "omega_contracts/src/corpus_ids.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/corpus_ids.rs",
+          "sha256": "cf9c99fdb0508c692572c20a90e926c657def9022cb18a1a024bca9256398463",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-12",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Also compiled into build.rs through #[path], so no crate:: paths.",
+      "scope": "omega_contracts/src/corpus_ids.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/corpus_ids.rs",
+          "sha256": "cf9c99fdb0508c692572c20a90e926c657def9022cb18a1a024bca9256398463",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "files is (corpus-relative path, file text).",
+      "scope": "omega_contracts/src/corpus_ids.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/corpus_ids.rs",
+          "sha256": "cf9c99fdb0508c692572c20a90e926c657def9022cb18a1a024bca9256398463",
+          "lines": [
+            8,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Council canon: checked relational projection (keys, functional dependencies, BCNF).",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Nothing here admits a council; it refuses a canon whose declared keys, functional dependencies or foreign keys do not hold.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The functional-dependency mathematics is the finite kernel in omega_category_theory::finite_functional_dependencies, the same kernel the surviving BCNF compiler (auto_p::compiler::sql_normal_form) calls.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This module does not call auto_p itself; it shares the kernel.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The old cycle auto_p -> omega_wdp -> omega_policy -> omega_contracts is gone now that auto_p no longer depends on omega_wdp.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-19",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The file is also compiled into build.rs through #[path], so it uses no crate:: paths.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Relation attribute -> canon field.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            36,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A named reason the canon is refused.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            64,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Check the canon against the declared projection.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            232,
+            232
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An absent parent-style field is read as null only when the spec names it nullable through the foreign key; otherwise absence is a refusal.",
+      "scope": "omega_contracts/src/council_canon.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_canon.rs",
+          "sha256": "7f7dd675c8902d74ed0ac47b5d13e2e2362b0a49222f6266e44401ac98dde847",
+          "lines": [
+            199,
+            200
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-24",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Wire form of the OEGOV003 decision rule and its defenses.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This module decodes JSON, calls council_standard_decision and [defend_decision]/[reassess], and encodes the result.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-26",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The wire form is the one the frozen Python capture (tests/omega_contracts/fixtures/python_council_standard_decision_v1.json) uses, so the parity test and the runtime actions council_standard_decision and council_decision_defend run this same code.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-27",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Decoding applies the checks in the order the Python constructors applied them, so a refusal code is part of the parity claim.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-28",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A malformed request is refused with a typed code; nothing here panics.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-29",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "* Weights are [numerator, denominator] integer pairs.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-30",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No float is read or written.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-31",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "* Every result is {\"ok\": ...} or {\"error\": {\"code\": ..., \"detail\": ...}}.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-32",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The weight as the wire gives it: an exact pair, or a value Python would have received as a non-Fraction and refused.",
+      "scope": "omega_contracts/src/council_decision_wire.rs WireWeight",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            41,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-33",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Decide standard-proposal-v1 for {policy_id, seats, ballots}.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            130,
+            133
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-34",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "{\"ok\": {electorate, participating, aye, outcome, pivotal_seats}} or {\"error\": {\"code\"}}; the code is the Python DomainInvariantError code.",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            130,
+            133
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-35",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Apply the decision defenses to {seats, ballots, k, prior} and, when current is present, re-assess the stored decision on it (current_ballots: the ballots now in force, or absent for the same ballots).",
+      "scope": "omega_contracts/src/council_decision_wire.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            261,
+            265
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-36",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that a malformed request is refused not panicked.",
+      "scope": "omega_contracts/src/council_decision_wire.rs a_malformed_request_is_refused_not_panicked",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            342,
+            342
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-37",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that a float weight is refused as not exact.",
+      "scope": "omega_contracts/src/council_decision_wire.rs a_float_weight_is_refused_as_not_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_decision_wire.rs",
+          "sha256": "a78834b1e8312883a08986ba1c7e9a985fa47f38f996718c5dc39c62744693cf",
+          "lines": [
+            357,
+            357
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-38",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "OEGOV003 standard-proposal-v1: the exact council decision rule, and pivotality.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-39",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This is the Rust port of the Python rule in omega_engine_governance/domain/council_deliberation/decision.py and of its pivotality report in decision_pivotality.py (retired 2026-11-08, readable at git 7616a1e03).",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-40",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The rule, over exact rational weights:.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-41",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "* the electorate E is the sum of every seat weight, recused seats included.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-42",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "* the participating weight P is the sum of the weights of the seats that cast a ballot (aye, nay or abstain).",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-43",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "* quorum holds iff 2 * P > E.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-44",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "otherwise the outcome is NO_QUORUM.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-45",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "* approval holds iff 2 * AYE > P.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-46",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "otherwise the outcome is REJECTED.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-47",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "* otherwise the outcome is SUPPORTED_PROPOSAL.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-48",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Only a seat with role VOTER has positive weight, and only a VOTER that is not recused may cast a ballot.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-49",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Observer and Blackrod seats carry weight zero.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-50",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Weights are BigRational, so there is no overflow to refuse and no rounding to explain.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-51",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Every refusal is a typed [DecisionRefusal] whose code is the Python DomainInvariantError code.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-52",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A seat that may vote is *pivotal* iff changing only its position to some other position changes the outcome.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-53",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The positions are AYE, NAY, ABSTAIN and NOT_CAST (no ballot).",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-54",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A recused seat, an observer and a Blackrod seat cannot vote and are never pivotal.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-55",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The pivotal seats are the attack surface of a vote.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-56",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Scope: weights, roles, recusal, ballots, quorum, approval, outcome and pivotality.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-57",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The context digest, jurisdiction, appeal binding, signatures and receipt digest stay in Python.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            1,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-58",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The only policy this module decides.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            41,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-59",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Longest accepted identifier, in characters.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            44,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-60",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The positions a voting seat can take, in the order pivotality tries them.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            47,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-61",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "code is the Python DomainInvariantError code.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            55,
+            55
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-62",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The identifier has leading or trailing whitespace.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            58,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-63",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The identifier is the empty string.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            60,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-64",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The identifier is longer than 256 characters or has a character outside [A-Za-z0-9_ -.:/].",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            62,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-65",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The seat role or the recusal flag is not a recognised value.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            65,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-66",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A weight was not an exact rational.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            67,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-67",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A stored weight has a denominator that is not positive.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            69,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-68",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A voter's weight is not positive, or a non-voter's weight is not zero.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            71,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-69",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The policy id is not standard-proposal-v1.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            73,
+            73
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-70",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The roster has no seat.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            75,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-71",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Two seats share an id.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            77,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-72",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The seat weights sum to zero or less.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            79,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-73",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The vote choice is not AYE, NAY or ABSTAIN.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            81,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-74",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A ballot names a seat that is unknown, not a voter, or recused.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            83,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-75",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Two ballots name the same seat.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            85,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-76",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The refusal code, identical to the Python DomainInvariantError.code.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            90,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-77",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Python's str.isspace set: Unicode white space plus the four separators U+001C..U+001F.",
+      "scope": "omega_contracts/src/council_standard_decision.rs is_python_space",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            119,
+            120
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-78",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Validate a seat or ballot identifier exactly as the Python require_identifier does.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            124,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-79",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "May hold positive weight and cast a ballot.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            146,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-80",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Parse the wire spelling; any other string is InvalidSeatRole.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            155,
+            155
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-81",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Participates in quorum, adds no affirmative weight.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            182,
+            182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-82",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Parse the wire spelling; any other string is InvalidVoteChoice.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            187,
+            187
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-83",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A position a voting seat can hold: a cast ballot, or no ballot.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            198,
+            198
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-84",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The seat cast this ballot.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            201,
+            201
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-85",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The seat cast no ballot.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            203,
+            203
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-86",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The decision outcome under standard-proposal-v1.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            207,
+            207
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-87",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "2 * P <= E.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            210,
+            210
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-88",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Quorum, but 2 * AYE <= P.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            212,
+            212
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-89",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Quorum and 2 * AYE > P.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            214,
+            214
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-90",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The wire spelling, identical to the Python outcome string.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            219,
+            219
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-91",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The outcome from the three exact weights: electorate, participating and aye.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            229,
+            229
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-92",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Build an exact weight from a stored [numerator, denominator] pair.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            249,
+            251
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-93",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A denominator that is not positive is InvalidStoredWeight, as in the Python codec.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            249,
+            251
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-94",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "One seat of a frozen roster.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            262,
+            262
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-95",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Admit a seat: a valid identifier, positive weight for a voter, zero otherwise.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            272,
+            272
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-96",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Whether the seat is recused (it keeps its weight in the electorate).",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            310,
+            310
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-97",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The seat that cast it.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            323,
+            323
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-98",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The three exact weights and the outcome they decide.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            329,
+            329
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-99",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Sum of every seat weight.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            332,
+            332
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-100",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Sum of the weights of the seats that cast a ballot.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            334,
+            334
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-101",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Sum of the weights of the seats that cast AYE.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            336,
+            336
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-102",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A validated decision: a frozen roster and the ballots cast against it.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            342,
+            342
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-103",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Admit a roster and its ballots under policy_id.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            350,
+            354
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-104",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refusals are raised in the order the Python rule raises them: the policy, an empty roster, a duplicate seat, an empty electorate, then each ballot in turn (identifier, eligibility, duplicate).",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            350,
+            354
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-105",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The seats, sorted by id.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            393,
+            393
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-106",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The exact weights and the outcome.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            398,
+            398
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-107",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Ids of the seats whose single-position change alters the outcome, sorted by id.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            425,
+            429
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-108",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Recused seats, observers and Blackrod seats cannot vote and are never pivotal.",
+      "scope": "omega_contracts/src/council_standard_decision.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            425,
+            429
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-109",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that nonpositive and misplaced weights are refused.",
+      "scope": "omega_contracts/src/council_standard_decision.rs nonpositive_and_misplaced_weights_are_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            552,
+            552
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-110",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that unsupported policy empty roster and duplicates are refused in order.",
+      "scope": "omega_contracts/src/council_standard_decision.rs unsupported_policy_empty_roster_and_duplicates_are_refused_in_order",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            590,
+            590
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-111",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that ineligible and repeated ballots are refused.",
+      "scope": "omega_contracts/src/council_standard_decision.rs ineligible_and_repeated_ballots_are_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            620,
+            620
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0051-112",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that a dummy seat and a recused seat are never pivotal.",
+      "scope": "omega_contracts/src/council_standard_decision.rs a_dummy_seat_and_a_recused_seat_are_never_pivotal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/council_standard_decision.rs",
+          "sha256": "f6dceb65142f843ae26070227fd5a886afb354ba0aee4cd19175220cdb8a8189",
+          "lines": [
+            679,
+            679
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+      "lines": [
+        68,
+        152
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+      "lines": [
+        63,
+        63
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+      "lines": [
+        64,
+        64
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+      "lines": [
+        66,
+        66
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contract_property_witnesses.rs",
+      "lines": [
+        172,
+        172
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+      "lines": [
+        313,
+        397
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+      "lines": [
+        308,
+        308
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+      "lines": [
+        309,
+        309
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+      "lines": [
+        311,
+        311
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/contracts_contract.rs",
+      "lines": [
+        403,
+        403
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

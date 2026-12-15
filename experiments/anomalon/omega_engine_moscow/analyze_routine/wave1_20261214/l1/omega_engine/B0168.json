@@ -1,0 +1,331 @@
+{
+  "batch_id": "B0168",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0168-01",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Workflow dispatch walks prime scoring, then driver and epics, then transport and challenge. An unmatched action is an unsupported runtime error.",
+      "scope": "invoke/workflow dispatch",
+      "assumptions": ["Orchestration consumes supplied values."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+          "sha256": "3dc251fb11677e286b9de54ae76dc760a2e8340c121945fc3905e052617b52ab",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+          "sha256": "3dc251fb11677e286b9de54ae76dc760a2e8340c121945fc3905e052617b52ab",
+          "lines": [712, 765]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Challenge score status is CHECKER_DEFECT_PAUSE on a checker pause, else the string VERIFIED when every case is correct, else REFUSED. Authority is None.",
+      "scope": "challenge_score",
+      "assumptions": ["A failed commitment binding returns outcome_err."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+          "sha256": "3dc251fb11677e286b9de54ae76dc760a2e8340c121945fc3905e052617b52ab",
+          "lines": [647, 699]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-03",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A structural cost of -1 is illegal and nulls efficiency. Zero cost stays legal. Ranking refuses a client row that marks the negative cost legal.",
+      "scope": "score and rank proposals",
+      "assumptions": ["The host result matches the scorer result."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+          "sha256": "3dc251fb11677e286b9de54ae76dc760a2e8340c121945fc3905e052617b52ab",
+          "lines": [858, 1068]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Context admission is 1048576 bytes, depth 8, and 32768 nodes. Verification allows 16 MiB and keeps the same depth and node caps. Solve admission stays at 1 MiB.",
+      "scope": "jcs context limits",
+      "assumptions": ["AuthorityEffect on this screen is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/jcs.rs",
+          "sha256": "86bbfd41e1ecd151d1519e2ddc5a27645dfe8d495c23648b3602777f20288f9b",
+          "lines": [1, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Evaluator defect is Eg minus the product of E1 and E2, classified negative, positive, or zero. The receipt authority is None.",
+      "scope": "lggr_classify",
+      "assumptions": ["Boolean products are 0 or 1, so delta is in -1, 0, 1."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lggr.rs",
+          "sha256": "77bde27183157267de752942d9968acf2b995913de6f8180b3a92faa3e20cfe3",
+          "lines": [1, 19]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lggr.rs",
+          "sha256": "77bde27183157267de752942d9968acf2b995913de6f8180b3a92faa3e20cfe3",
+          "lines": [109, 134]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A k-cell requires k at least 2 and a vertex list of that length. Soundness refuses an unknown budget, a dimension mismatch, or an empty matrix.",
+      "scope": "lggr k-cell and soundness",
+      "assumptions": ["Soundness compares rank of Q times D with rank of D."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lggr.rs",
+          "sha256": "77bde27183157267de752942d9968acf2b995913de6f8180b3a92faa3e20cfe3",
+          "lines": [136, 235]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lggr.rs",
+          "sha256": "77bde27183157267de752942d9968acf2b995913de6f8180b3a92faa3e20cfe3",
+          "lines": [329, 371]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The host keeps solve receipts and permits in one process. JSON carries commitments and rational summaries. Every outcome has authority None; promotion stays outside this crate.",
+      "scope": "omega_symbol_game host",
+      "assumptions": ["Contract shapes are compiled from governance packet files."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lib.rs",
+          "sha256": "2237a9032cb0fec027afe57d13adf00733a21ab6e9425406e882024967b73995",
+          "lines": [1, 12]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lib.rs",
+          "sha256": "2237a9032cb0fec027afe57d13adf00733a21ab6e9425406e882024967b73995",
+          "lines": [92, 107]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A laboratory envelope parses only effect None, a three-part schema without leading zeros, and a 64-character packet hex.",
+      "scope": "LaboratoryOutcomeEnvelope",
+      "assumptions": ["A schema component is an unsigned 16-bit integer."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lib.rs",
+          "sha256": "2237a9032cb0fec027afe57d13adf00733a21ab6e9425406e882024967b73995",
+          "lines": [131, 201]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Classify-board refuses a request above MAX_HOST_REQUEST_BYTES. Context-replay uses no socket and refuses input above MAX_REPLAY_INPUT.",
+      "scope": "symbol game CLI intake",
+      "assumptions": ["Context-replay reads one extra byte only to detect overflow."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+          "sha256": "e1982779c418a48783f4d23131ab25ad56b5361cc63c7f925b6dff8f6db98c93",
+          "lines": [48, 76]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+          "sha256": "e1982779c418a48783f4d23131ab25ad56b5361cc63c7f925b6dff8f6db98c93",
+          "lines": [261, 274]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Serve binds 127.0.0.1 when PFP_ENGINE_LOOPBACK is 1, otherwise 0.0.0.0. Invoke uses the prompt-artifact byte limit; other stdin operations use MAX_HOST_REQUEST_BYTES.",
+      "scope": "symbol game CLI routing",
+      "assumptions": ["A typed woland refusal exits with the command code."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+          "sha256": "e1982779c418a48783f4d23131ab25ad56b5361cc63c7f925b6dff8f6db98c93",
+          "lines": [243, 314]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0168-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The stdin reader returns the limit plus one witness byte and leaves the tail unread. An I/O failure propagates and does not become an empty request.",
+      "scope": "read_request_prefix",
+      "assumptions": ["Limits at or below the fixture length are inclusive."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+          "sha256": "e1982779c418a48783f4d23131ab25ad56b5361cc63c7f925b6dff8f6db98c93",
+          "lines": [42, 46]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+          "sha256": "e1982779c418a48783f4d23131ab25ad56b5361cc63c7f925b6dff8f6db98c93",
+          "lines": [323, 380]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+      "lines": [3, 26],
+      "kind": "boilerplate",
+      "note": "CheckedInvariantExt panics through unreachable."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+      "lines": [767, 857],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+      "lines": [1070, 1101],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test for BoundaryRecorde5294e95."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/workflow.rs",
+      "lines": [1072, 1072],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lggr.rs",
+      "lines": [238, 328],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lggr.rs",
+      "lines": [373, 398],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test for BoundaryRecorde80dca2a."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lggr.rs",
+      "lines": [375, 375],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lib.rs",
+      "lines": [14, 19],
+      "kind": "boilerplate",
+      "note": "Unused hashed BoundaryError alias."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/lib.rs",
+      "lines": [102, 102],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+      "lines": [1, 24],
+      "kind": "boilerplate",
+      "note": "CheckedInvariantExt panics through unreachable."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+      "lines": [317, 320],
+      "kind": "boilerplate",
+      "note": "Origin banner with no executable boundary helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/main.rs",
+      "lines": [321, 321],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    }
+  ]
+}

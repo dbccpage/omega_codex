@@ -1,0 +1,2363 @@
+{
+  "batch_id": "B0208",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0208-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Canonical routing axis for the Omega Engine.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+          "sha256": "d2ade0d8a01736b97c42b77570e6346db1b0969694f8b3e7060890ae04f0835f",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The routing axis is a closed set: CheckPassed, RequiresLift, Repair, Refusal, NoRule, BudgetUnknown, Refused.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+          "sha256": "d2ade0d8a01736b97c42b77570e6346db1b0969694f8b3e7060890ae04f0835f",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "It is disjoint from the diagnostic classes.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+          "sha256": "d2ade0d8a01736b97c42b77570e6346db1b0969694f8b3e7060890ae04f0835f",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RoutingTerminal: the seven canonical routing terminal values.",
+      "scope": "RoutingTerminal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+          "sha256": "d2ade0d8a01736b97c42b77570e6346db1b0969694f8b3e7060890ae04f0835f",
+          "lines": [
+            15,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RoutingTerminal is CheckPassed, RequiresLift, Repair, Refusal, NoRule, BudgetUnknown, and Refused.",
+      "scope": "RoutingTerminal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+          "sha256": "d2ade0d8a01736b97c42b77570e6346db1b0969694f8b3e7060890ae04f0835f",
+          "lines": [
+            15,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PfpTerminal: the PFP terminal statuses (omega_engine_pfp.domain.shared_kernel.result.TerminalStatus). Each one routes to exactly one RoutingTerminal. The same map is data in omega_engine_pfp/infrastructure/yaml/stages/terminal_routing.json, and the test below checks the two agree. BudgetExhausted routes to BudgetUnknown.",
+      "scope": "PfpTerminal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+          "sha256": "d2ade0d8a01736b97c42b77570e6346db1b0969694f8b3e7060890ae04f0835f",
+          "lines": [
+            59,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "S(N) Symbolic-Context Tower Subsystem Port of the Lean 4 SLevel and LicensedLift types for runtime enforcement.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SLevel: defines the structural constraints and budget of a specific symbolic context level.",
+      "scope": "SLevel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            10,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LiftRefusal: a refusal returned when a licensed lift fails its mathematical constraints.",
+      "scope": "LiftRefusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            34,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LiftRefusal is InvalidLevelIncrement, BudgetNotDecremented, MassNotIncreased, and BudgetExhausted.",
+      "scope": "LiftRefusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            34,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A certificate verifying that a lift between two levels satisfies the strict mathematical constraints defined in the Lean 4 proof (LicensedLift). This type cannot be forged by deserialization; it routes through RawLicensedLift.",
+      "scope": "LicensedLift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            51,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "RawLicensedLift: deserialization transport for LicensedLift.",
+      "scope": "RawLicensedLift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            86,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "certify refuses BudgetExhausted, InvalidLevelIncrement, BudgetNotDecremented, and MassNotIncreased.",
+      "scope": "certify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            58,
+            73
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Certify valid lift.",
+      "scope": "certify_valid_lift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            132,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Certify budget exhausted.",
+      "scope": "certify_budget_exhausted",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            169,
+            177
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-16",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Forged json fails deserialization.",
+      "scope": "forged_json_fails_deserialization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            180,
+            184
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-17",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Certify invalid n.",
+      "scope": "certify_invalid_n",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            139,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-18",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Certify budget not decremented.",
+      "scope": "certify_budget_not_decremented",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            149,
+            156
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Certify mass not increased.",
+      "scope": "certify_mass_not_increased",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+          "sha256": "06260cf800904252cbca5ab701cbf29b0fbd2c650e14ac68edd9731c502d5653",
+          "lines": [
+            159,
+            166
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SafeDimensionWitness: positive width and height with a positive rational spectral ceiling. The area is the checked product of the two dimensions.",
+      "scope": "SafeDimensionWitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/safe_step_result.rs",
+          "sha256": "b11b6f377c9345ef365037d03aa6127cf7cf893d743d9b41a894bd203454c59b",
+          "lines": [
+            11,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SafeDimensionError is NonPositiveDimension, DimensionOverflow, NonPositiveSpectrum, and AreaOverflow.",
+      "scope": "SafeDimensionError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/safe_step_result.rs",
+          "sha256": "b11b6f377c9345ef365037d03aa6127cf7cf893d743d9b41a894bd203454c59b",
+          "lines": [
+            20,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_new refuses NonPositiveDimension, NonPositiveSpectrum, and AreaOverflow.",
+      "scope": "try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/safe_step_result.rs",
+          "sha256": "b11b6f377c9345ef365037d03aa6127cf7cf893d743d9b41a894bd203454c59b",
+          "lines": [
+            41,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SignCancellationPattern is HighFrequencyOscillation, LargeTermCancellation, TopologicalObstruction, KoszulAccumulation, and None.",
+      "scope": "SignCancellationPattern",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+          "sha256": "ee1e6ace67874bfb33df6bfc5b49ad73c6a73ed1014f530a50d5cae14ef9b3b2",
+          "lines": [
+            4,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CancellationBalance: checked private-field witness. Existing constructors are unchanged.",
+      "scope": "CancellationBalance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+          "sha256": "ee1e6ace67874bfb33df6bfc5b49ad73c6a73ed1014f530a50d5cae14ef9b3b2",
+          "lines": [
+            21,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CancellationBalanceError is BothZero, StepsOnClearPattern, MissingSteps, PatternMismatch, and Overflow.",
+      "scope": "CancellationBalanceError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+          "sha256": "ee1e6ace67874bfb33df6bfc5b49ad73c6a73ed1014f530a50d5cae14ef9b3b2",
+          "lines": [
+            29,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "validate_pattern_steps refuses StepsOnClearPattern, MissingSteps, and PatternMismatch.",
+      "scope": "validate_pattern_steps",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+          "sha256": "ee1e6ace67874bfb33df6bfc5b49ad73c6a73ed1014f530a50d5cae14ef9b3b2",
+          "lines": [
+            51,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "certify refuses BothZero.",
+      "scope": "certify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+          "sha256": "ee1e6ace67874bfb33df6bfc5b49ad73c6a73ed1014f530a50d5cae14ef9b3b2",
+          "lines": [
+            76,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-28",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Exact witness holds.",
+      "scope": "exact_witness_holds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+          "sha256": "ee1e6ace67874bfb33df6bfc5b49ad73c6a73ed1014f530a50d5cae14ef9b3b2",
+          "lines": [
+            95,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Filling is HalfFilled and Custom.",
+      "scope": "Filling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_graph_types.rs",
+          "sha256": "274aa1e840c9e38fc636dcc0ac3f3c6974972ac8a00a8069b7979b156d80e917",
+          "lines": [
+            4,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "TriangleSign: product of three signs in {+1, -1}. The triangle is frustrated exactly when the product is -1.",
+      "scope": "TriangleSign",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_graph_types.rs",
+          "sha256": "274aa1e840c9e38fc636dcc0ac3f3c6974972ac8a00a8069b7979b156d80e917",
+          "lines": [
+            47,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-31",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SignBalanceError is Empty, VertexSign, EdgeSign, EndpointOutOfRange, DuplicateEdge, Unbalanced, and ProductOverflow.",
+      "scope": "SignBalanceError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+          "sha256": "99e18c582fa84e1ac5a1afd15b3e340b34b723713acb5155f2a35e6359bebad8",
+          "lines": [
+            27,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_from_signed_edges refuses EndpointOutOfRange.",
+      "scope": "try_from_signed_edges",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+          "sha256": "99e18c582fa84e1ac5a1afd15b3e340b34b723713acb5155f2a35e6359bebad8",
+          "lines": [
+            51,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-33",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "endpoint_sign refuses EndpointOutOfRange.",
+      "scope": "endpoint_sign",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+          "sha256": "99e18c582fa84e1ac5a1afd15b3e340b34b723713acb5155f2a35e6359bebad8",
+          "lines": [
+            79,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "validate_edge refuses EdgeSign, DuplicateEdge, and Unbalanced.",
+      "scope": "validate_edge",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+          "sha256": "99e18c582fa84e1ac5a1afd15b3e340b34b723713acb5155f2a35e6359bebad8",
+          "lines": [
+            87,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-35",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_check refuses Empty and VertexSign.",
+      "scope": "try_check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+          "sha256": "99e18c582fa84e1ac5a1afd15b3e340b34b723713acb5155f2a35e6359bebad8",
+          "lines": [
+            110,
+            127
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-36",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Refuses a sign that disagrees.",
+      "scope": "refuses_a_sign_that_disagrees",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+          "sha256": "99e18c582fa84e1ac5a1afd15b3e340b34b723713acb5155f2a35e6359bebad8",
+          "lines": [
+            153,
+            159
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-37",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An edge sign matches the vertex product.",
+      "scope": "an_edge_sign_matches_the_vertex_product",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+          "sha256": "99e18c582fa84e1ac5a1afd15b3e340b34b723713acb5155f2a35e6359bebad8",
+          "lines": [
+            145,
+            150
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-38",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SignValue is Negative, Zero, and Positive.",
+      "scope": "SignValue",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            4,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-39",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SignValueError is InvalidValue and Overflow.",
+      "scope": "SignValueError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            11,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-40",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "from_i8 refuses InvalidValue.",
+      "scope": "from_i8",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            19,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-41",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "sign_of_product refuses Overflow and InvalidValue.",
+      "scope": "sign_of_product",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            54,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-42",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "sign_of_difference refuses Overflow.",
+      "scope": "sign_of_difference",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            65,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-43",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Two negatives multiply to positive.",
+      "scope": "two_negatives_multiply_to_positive",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            86,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-44",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A difference of equals is zero.",
+      "scope": "a_difference_of_equals_is_zero",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            97,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-45",
+      "kind": "law",
+      "modality": "test",
+      "statement": "I128 min times minus one overflows.",
+      "scope": "i128_min_times_minus_one_overflows",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+          "sha256": "1b60ee547a459247600758d03863a6530fefcb87b3019f2735b5bdff7ec10d51",
+          "lines": [
+            105,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-46",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_new refuses Window and Tolerance.",
+      "scope": "try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_config.rs",
+          "sha256": "e0a6664f9fbc29ee62be2efc079c38ea3f695162bc71ca80918b6101cdb71f69",
+          "lines": [
+            40,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-47",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A zero window and a unit tolerance are refused.",
+      "scope": "a_zero_window_and_a_unit_tolerance_are_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_config.rs",
+          "sha256": "e0a6664f9fbc29ee62be2efc079c38ea3f695162bc71ca80918b6101cdb71f69",
+          "lines": [
+            67,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-48",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A window of ten inside two hundred steps is admitted.",
+      "scope": "a_window_of_ten_inside_two_hundred_steps_is_admitted",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_config.rs",
+          "sha256": "e0a6664f9fbc29ee62be2efc079c38ea3f695162bc71ca80918b6101cdb71f69",
+          "lines": [
+            61,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-49",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SolverError is NonFiniteInput, InvalidTopology, NumericalFailure, and InvalidParameter.",
+      "scope": "SolverError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_error.rs",
+          "sha256": "f1b50afcadbf6ff0dfacf3289bb8ac563a7d7b57fea3ac0a2efbf7d01eae545e",
+          "lines": [
+            2,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-50",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Status vocabulary map across Anomalon crates.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+          "sha256": "e6510e6142a7ff3bf7493171e0487f02fde61cccd3987f666dedc9681015d63f",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-51",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Provides a unified mapping registry for translating between: omega_policy::trichotomy::ObstructionDiagnosticClass omega_types::q_continuum::TerminalStatus ProductTerminalTarget (replacing BPA PacketTerminalTarget) SweepDecision (mirroring sweep kernel Decision)",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+          "sha256": "e6510e6142a7ff3bf7493171e0487f02fde61cccd3987f666dedc9681015d63f",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-52",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ProductTerminalTarget: product terminal targets (prose classifiers).",
+      "scope": "ProductTerminalTarget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+          "sha256": "e6510e6142a7ff3bf7493171e0487f02fde61cccd3987f666dedc9681015d63f",
+          "lines": [
+            15,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-53",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ProductTerminalTarget is Repaired, ExactRepair, ClosedSurvivor, LiftNeeded, OracleNeeded, NoRule, Refusal, and Accepted.",
+      "scope": "ProductTerminalTarget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+          "sha256": "e6510e6142a7ff3bf7493171e0487f02fde61cccd3987f666dedc9681015d63f",
+          "lines": [
+            15,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-54",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SweepDecision is Certified, Killed, Obligation, DeferredToValidator, RefusedHostAuthority, and NotGated.",
+      "scope": "SweepDecision",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+          "sha256": "e6510e6142a7ff3bf7493171e0487f02fde61cccd3987f666dedc9681015d63f",
+          "lines": [
+            28,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-55",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "StatusVocabularyMap: a unified mapping registry for translating status vocabulary across Anomalon crates.",
+      "scope": "StatusVocabularyMap",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+          "sha256": "e6510e6142a7ff3bf7493171e0487f02fde61cccd3987f666dedc9681015d63f",
+          "lines": [
+            38,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-56",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PolygonError is TooFewVertices, LengthMismatch, Overflow, and MissingVertex.",
+      "scope": "PolygonError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+          "sha256": "e625d3ae6a2d11ba65595bd65077fc4288a6df6a0eec4f07fff509c636fab61a",
+          "lines": [
+            20,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-57",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_new refuses LengthMismatch and TooFewVertices.",
+      "scope": "try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+          "sha256": "e625d3ae6a2d11ba65595bd65077fc4288a6df6a0eec4f07fff509c636fab61a",
+          "lines": [
+            41,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-58",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "twice_area refuses MissingVertex and Overflow.",
+      "scope": "twice_area",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+          "sha256": "e625d3ae6a2d11ba65595bd65077fc4288a6df6a0eec4f07fff509c636fab61a",
+          "lines": [
+            54,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-59",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A digon is refused.",
+      "scope": "a_digon_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+          "sha256": "e625d3ae6a2d11ba65595bd65077fc4288a6df6a0eec4f07fff509c636fab61a",
+          "lines": [
+            101,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-60",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Unit square has twice area two.",
+      "scope": "unit_square_has_twice_area_two",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+          "sha256": "e625d3ae6a2d11ba65595bd65077fc4288a6df6a0eec4f07fff509c636fab61a",
+          "lines": [
+            92,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-61",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Structural Intake Rust twin (INTAKE-S6 / LIB4-005 / D-LIB-06).",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-62",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Schema-driven Rust twin for intake observatory.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-63",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "AuthorityEffect: None on all intake operations.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-64",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "IntakeMatchKind is CandidateAlignment, DefinitionalIdentity, WitnessedEquivalence, Refinement, Conflict, NonEquivalent, Incommensurable, and MissingAdapter.",
+      "scope": "IntakeMatchKind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            15,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-65",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "IntakeCertError is Empty, Authority, Endpoint, Flag, AlreadyJoined, and Depth.",
+      "scope": "IntakeCertError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            112,
+            119
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-66",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CertifiedIntake: merge-eligible spans are unions. A conflict inside one class is refused.",
+      "scope": "CertifiedIntake",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            136,
+            139
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-67",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "find_root refuses Depth.",
+      "scope": "find_root",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            141,
+            162
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-68",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "validate_span_header refuses Authority, Endpoint, and Flag.",
+      "scope": "validate_span_header",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            165,
+            180
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-69",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "apply_span refuses AlreadyJoined.",
+      "scope": "apply_span",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            182,
+            202
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-70",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_certified refuses Empty and Depth.",
+      "scope": "try_certified",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            204,
+            220
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-71",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A conflict inside one class is refused.",
+      "scope": "a_conflict_inside_one_class_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            231,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-72",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Intake span merge eligibility.",
+      "scope": "test_intake_span_merge_eligibility",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            85,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-73",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Two identities form one class.",
+      "scope": "two_identities_form_one_class",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+          "sha256": "923dab1ed25b183183f90034f365f7d8941e0aba9e0bcdcbb933bf16976e5fad",
+          "lines": [
+            242,
+            249
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-74",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CurveConstraint: a constraint on a J-holomorphic curve (finite algebraic proxy).",
+      "scope": "CurveConstraint",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            19,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-75",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CurveConstraint is Point and Tangency.",
+      "scope": "CurveConstraint",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            19,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-76",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "CurveCountWitness: a finite witness recording a curve count with constraints. This is algebraic bookkeeping, not analytic curve existence. MUST NOT be used for acceptance, ranking, scoring, or descent.",
+      "scope": "CurveCountWitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            34,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-77",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "HigherCapacityWitness: canonical representative of the admissible witness set at order k. Extracted from a collection of CurveCountWitness records. Action is used ONLY to break symmetry among admissible witnesses, not as a functional.",
+      "scope": "HigherCapacityWitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            63,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-78",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ExactCurveAction: exact action numerator/denominator with positive denominator and tangency order at least 1.",
+      "scope": "ExactCurveAction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            111,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-79",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ExactCurveActionError is NonPositiveDenominator, TangencyBelowOne, and Overflow.",
+      "scope": "ExactCurveActionError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            118,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-80",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_new refuses NonPositiveDenominator and TangencyBelowOne.",
+      "scope": "try_new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            138,
+            154
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-81",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "action_at_most refuses Overflow.",
+      "scope": "action_at_most",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            156,
+            164
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-82",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Point and tangency are distinct.",
+      "scope": "point_and_tangency_are_distinct",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            80,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0208-83",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Curve count witness construction.",
+      "scope": "curve_count_witness_construction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+          "sha256": "5f163e0d8a31d6f064bd232ff45077d5fd7c6d78ecc863e8b37793913606ad5f",
+          "lines": [
+            93,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+      "lines": [
+        105,
+        108
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/routing.rs",
+      "lines": [
+        110,
+        273
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/s_level.rs",
+      "lines": [
+        99,
+        103
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/safe_step_result.rs",
+      "lines": [
+        27,
+        30
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/safe_step_result.rs",
+      "lines": [
+        76,
+        76
+      ],
+      "kind": "hype",
+      "note": "Floating-point monitoring banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/safe_step_result.rs",
+      "lines": [
+        77,
+        77
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/safe_step_result.rs",
+      "lines": [
+        82,
+        87
+      ],
+      "kind": "boilerplate",
+      "note": "Canned boundary or checked-invariant helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+      "lines": [
+        37,
+        40
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+      "lines": [
+        87,
+        87
+      ],
+      "kind": "hype",
+      "note": "Floating-point monitoring banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_cancellation.rs",
+      "lines": [
+        88,
+        88
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_graph_types.rs",
+      "lines": [
+        65,
+        68
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_graph_types.rs",
+      "lines": [
+        70,
+        195
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+      "lines": [
+        15,
+        18
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+      "lines": [
+        37,
+        40
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_topology.rs",
+      "lines": [
+        138,
+        138
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/sign_value.rs",
+      "lines": [
+        71,
+        75
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_config.rs",
+      "lines": [
+        25,
+        28
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_config.rs",
+      "lines": [
+        53,
+        53
+      ],
+      "kind": "hype",
+      "note": "Floating-point monitoring banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_config.rs",
+      "lines": [
+        54,
+        54
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_error.rs",
+      "lines": [
+        101,
+        104
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/solver_error.rs",
+      "lines": [
+        106,
+        341
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+      "lines": [
+        79,
+        82
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/status_vocabulary.rs",
+      "lines": [
+        84,
+        216
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+      "lines": [
+        27,
+        30
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+      "lines": [
+        84,
+        84
+      ],
+      "kind": "hype",
+      "note": "Floating-point monitoring banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/string_topology.rs",
+      "lines": [
+        85,
+        85
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+      "lines": [
+        78,
+        78
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/structural_intake.rs",
+      "lines": [
+        121,
+        124
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+      "lines": [
+        72,
+        72
+      ],
+      "kind": "hype",
+      "note": "Floating-point monitoring banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+      "lines": [
+        73,
+        73
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/symplectic_witnesses.rs",
+      "lines": [
+        124,
+        127
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    }
+  ]
+}

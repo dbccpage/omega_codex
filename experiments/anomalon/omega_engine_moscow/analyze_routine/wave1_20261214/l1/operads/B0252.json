@@ -1,0 +1,507 @@
+{
+  "batch_id": "B0252",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0252-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Integer-sum grounding rechecks four slots: concrete spans, instantiated arguments, parameter bindings, and preservation obligations. JSON 17.0 is not the integer 17.",
+      "scope": "grounded slots",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/grounding.rs",
+          "sha256": "fc59033c44aef83c9b28c5e57ee4a018826b41566e8e3bf7ffbb810f2f0d8bd8",
+          "lines": [
+            1,
+            9
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/grounding.rs",
+          "sha256": "fc59033c44aef83c9b28c5e57ee4a018826b41566e8e3bf7ffbb810f2f0d8bd8",
+          "lines": [
+            21,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Preservation requires every operand once, signed integers, and rounding forbidden. An unlicensed operation is UNBOUND_INTEGER_LIST_OPERATION, and a checker with no slots is UNKNOWN_CHECKER.",
+      "scope": "grounding recheck",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/grounding.rs",
+          "sha256": "fc59033c44aef83c9b28c5e57ee4a018826b41566e8e3bf7ffbb810f2f0d8bd8",
+          "lines": [
+            38,
+            39
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/grounding.rs",
+          "sha256": "fc59033c44aef83c9b28c5e57ee4a018826b41566e8e3bf7ffbb810f2f0d8bd8",
+          "lines": [
+            120,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Host entry points take text and return one typed outcome. This module touches no file. A candidate is HostVerified, UnverifiedCandidate, or Refused.",
+      "scope": "host command surface",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/host.rs",
+          "sha256": "a943817984cfc129d12aba667257c87e6424c184422ee1778d69861bb95fbcac",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/host.rs",
+          "sha256": "a943817984cfc129d12aba667257c87e6424c184422ee1778d69861bb95fbcac",
+          "lines": [
+            105,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A judge runs the licensed operation on the public input and accepts the reply only when the answers are equal. Fractions and exponents are not integers.",
+      "scope": "host judge",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/judge.rs",
+          "sha256": "95cb46b8bd21d02ce3d105b31cedc1f80c141867d8de1181f3c49d55dc47d6e9",
+          "lines": [
+            1,
+            9
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/judge.rs",
+          "sha256": "95cb46b8bd21d02ce3d105b31cedc1f80c141867d8de1181f3c49d55dc47d6e9",
+          "lines": [
+            19,
+            20
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/judge.rs",
+          "sha256": "95cb46b8bd21d02ce3d105b31cedc1f80c141867d8de1181f3c49d55dc47d6e9",
+          "lines": [
+            103,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Terms agree only when values or refusal codes match on every panel assignment, costs are equal, and normal forms are equal. One battery compares at most 100000 pairs.",
+      "scope": "operad law agreement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            6,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            24,
+            25
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            73,
+            86
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Composition is evaluation: running the composite equals running the inner term first and feeding the outer term, and the composite cost is the sum of the two costs.",
+      "scope": "composition cost",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            9,
+            10
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            100,
+            113
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The ledger is an append-only hash chain of failure, candidate, trial, admission, and retirement. Admission means the rule may be loaded, not that it is correct.",
+      "scope": "failure ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/ledger.rs",
+          "sha256": "ceccf79dfc83e676ba4e24a6f68948fdacf6af5a435ec76cec42277e5bea2323",
+          "lines": [
+            1,
+            17
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/ledger.rs",
+          "sha256": "ceccf79dfc83e676ba4e24a6f68948fdacf6af5a435ec76cec42277e5bea2323",
+          "lines": [
+            31,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Admission is allowed only on the latest trial, when that trial beat the baseline and the rule fired on no clean case. A held-out case of a source failure refuses the trial.",
+      "scope": "ledger admission fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/ledger.rs",
+          "sha256": "ceccf79dfc83e676ba4e24a6f68948fdacf6af5a435ec76cec42277e5bea2323",
+          "lines": [
+            11,
+            12
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/ledger.rs",
+          "sha256": "ceccf79dfc83e676ba4e24a6f68948fdacf6af5a435ec76cec42277e5bea2323",
+          "lines": [
+            19,
+            21
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/ledger.rs",
+          "sha256": "ceccf79dfc83e676ba4e24a6f68948fdacf6af5a435ec76cec42277e5bea2323",
+          "lines": [
+            155,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-09",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A pass over the supplied operations and panel is not a proof for all terms. This crate has no float, and only the workshop module writes files or starts processes.",
+      "scope": "crate limit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/lib.rs",
+          "sha256": "96ed1a31ba8e09f1ae2f9933dfc5af882051b5e0d87c3280b790d526d27d6bf3",
+          "lines": [
+            8,
+            9
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/lib.rs",
+          "sha256": "96ed1a31ba8e09f1ae2f9933dfc5af882051b5e0d87c3280b790d526d27d6bf3",
+          "lines": [
+            31,
+            32
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/lib.rs",
+          "sha256": "96ed1a31ba8e09f1ae2f9933dfc5af882051b5e0d87c3280b790d526d27d6bf3",
+          "lines": [
+            42,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Vocabulary is said to be read from core_operad_canon; B0241 records the crate name omega_operad_canon."
+      ]
+    },
+    {
+      "id": "operads-B0252-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A run loads rules from the ledger seed and nowhere else. With no rule, the seed returns byte for byte, and the seed carries 16 hex digits of the ledger head.",
+      "scope": "seed loading",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/loading.rs",
+          "sha256": "cac05a7fea0278818d70152a45c6e00e6f63f6bd89ff2dbacc1a4dfb34211a94",
+          "lines": [
+            1,
+            10
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/loading.rs",
+          "sha256": "cac05a7fea0278818d70152a45c6e00e6f63f6bd89ff2dbacc1a4dfb34211a94",
+          "lines": [
+            18,
+            19
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/loading.rs",
+          "sha256": "cac05a7fea0278818d70152a45c6e00e6f63f6bd89ff2dbacc1a4dfb34211a94",
+          "lines": [
+            72,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-11",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Mining refuses a digit outside a source quote, a malformed or ungrounded candidate, or guidance that misses a grounded slot. A screened candidate stays unverified.",
+      "scope": "mining screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/mining.rs",
+          "sha256": "72a459448148db4c5141b020cbfffde21544392c063b012ab4b0492981de3c6a",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0252-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The host judges every answer itself. A rejected exact result is class CounterfeitExactness, and the host adds DDC letter M. The workflow does not report the failure.",
+      "scope": "host-written learning records",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/learning.rs",
+          "sha256": "16026bb73c84591e694d12471fd343b8d0da7dd1d25f65f711a3fdec61cc9631",
+          "lines": [
+            1,
+            9
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/learning.rs",
+          "sha256": "16026bb73c84591e694d12471fd343b8d0da7dd1d25f65f711a3fdec61cc9631",
+          "lines": [
+            19,
+            23
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/learning.rs",
+          "sha256": "16026bb73c84591e694d12471fd343b8d0da7dd1d25f65f711a3fdec61cc9631",
+          "lines": [
+            61,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0252-X01",
+      "statement": "Agreement requires the same refusal code, while the composition check treats any refusal as equal to any other refusal.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            14,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            73,
+            77
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            100,
+            102
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            115,
+            116
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operads-B0252-X02",
+      "statement": "The architecture text says evaluation is strictly planar and non-symmetric, while the laws module checks a declared Symmetric operation under a neighbour swap.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/01_architecture_v0.md",
+          "sha256": "9abe89492d9196e79792b2aeeab81b29f4cd8d6764c764baa6707bf79d3a888d",
+          "lines": [
+            124,
+            129
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

@@ -1,0 +1,375 @@
+{
+  "batch_id": "B0421",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0421-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Literature receipts have authority None and claim no GlobalGreen. The store is not an append-only authority ledger. An export that aliases its own database is refused.",
+      "scope": "literature store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/literature_store.py",
+          "sha256": "e874e46d3757da09061d015867922765b8c71d5637637b3c837d5613f120ea5a",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/literature_store.py",
+          "sha256": "e874e46d3757da09061d015867922765b8c71d5637637b3c837d5613f120ea5a",
+          "lines": [
+            60,
+            99
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/literature_store.py",
+          "sha256": "e874e46d3757da09061d015867922765b8c71d5637637b3c837d5613f120ea5a",
+          "lines": [
+            117,
+            126
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "literature export destination aliases its database"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Reference policy bytes are editable here. Host evaluation and admission never enter this surface.",
+      "scope": "reference harness policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/reference_harness.py",
+          "sha256": "118e4d2bfd90815efa9a7eccc22315dc7a32018379aae1da8ade9632ef155b5f",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Skeleton search is fail-closed on an empty query and limits results to 1 through 200. Authority is None. BM25 order is transport, not a ranking claim.",
+      "scope": "skeleton database",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/skeleton_db.py",
+          "sha256": "859bff29bbc36edc471cd2958f5ebaef2f6a73d59feb9809e5e6a0fed0bf786a",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/skeleton_db.py",
+          "sha256": "859bff29bbc36edc471cd2958f5ebaef2f6a73d59feb9809e5e6a0fed0bf786a",
+          "lines": [
+            175,
+            190
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "query required (empty search refused)",
+        "limit must be in 1..200"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Skill resolution reads the current package bytes and does not execute them. An invalid id or a source over 131072 bytes is refused. Historical labels keep their requested name beside the package read.",
+      "scope": "skill source resolution",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/skill_resolution.py",
+          "sha256": "aaf7911e17ad0a460720d45bdf5aa3c7c4a3036a403c7c85beabb724e7a01503",
+          "lines": [
+            1,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "SKILL_ID_INVALID",
+        "SKILL_SOURCE_TOO_LARGE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Stage routes apply no package diff and mint no GlobalGreen. A proposal route must carry authority None. Reading a route declares it not executed.",
+      "scope": "stage routes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/stage_routes.py",
+          "sha256": "8f1b08669a52aa4d67d901f3a8cf6df523adf247ab6f61f95168be9636ad9421",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/stage_routes.py",
+          "sha256": "8f1b08669a52aa4d67d901f3a8cf6df523adf247ab6f61f95168be9636ad9421",
+          "lines": [
+            96,
+            105
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/stage_routes.py",
+          "sha256": "8f1b08669a52aa4d67d901f3a8cf6df523adf247ab6f61f95168be9636ad9421",
+          "lines": [
+            294,
+            315
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "proposal route authority_effect must be None",
+        "proposal route must be an exact StageRoute"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The job store has authority None and does not mint it. ACCEPT stays fenced until the external validator. Legacy mutation apply is refused. A ZIP export is not promotion.",
+      "scope": "OEARS job store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/store.py",
+          "sha256": "650ab969e1f6119ed53d6f9f409b3da027d0dfcf452fc787b47fd27be81cae46",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/store.py",
+          "sha256": "650ab969e1f6119ed53d6f9f409b3da027d0dfcf452fc787b47fd27be81cae46",
+          "lines": [
+            132,
+            135
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/store.py",
+          "sha256": "650ab969e1f6119ed53d6f9f409b3da027d0dfcf452fc787b47fd27be81cae46",
+          "lines": [
+            213,
+            218
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/store.py",
+          "sha256": "650ab969e1f6119ed53d6f9f409b3da027d0dfcf452fc787b47fd27be81cae46",
+          "lines": [
+            272,
+            317
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "ACCEPT is fenced until the external decision validator P3-07D",
+        "apply refused"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Tree paths have authority None. A mutation target must be a canonical relative path below the paper root. Aliases, case drift, and escapes are refused.",
+      "scope": "tree content addressing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/tree_hash.py",
+          "sha256": "11824a1b6934a0f31266594b9b90a997519dd1946498f7f3ae27b05f5f8057a2",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/tree_hash.py",
+          "sha256": "11824a1b6934a0f31266594b9b90a997519dd1946498f7f3ae27b05f5f8057a2",
+          "lines": [
+            58,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "path alias refused",
+        "path escape refused",
+        "path alias refused: component case is not canonical"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Typed harness repair uses a fresh source copy and host-owned checks. An empty patch is INEFFECTIVE. The returned flag is true only when the runtime outcome is REPAIRED.",
+      "scope": "typed harness check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/typed_harness_check.py",
+          "sha256": "80a7d755c32ce64c54b7675edce959cfe0bb9d948832d91050ce8cf45f758dfa",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/typed_harness_check.py",
+          "sha256": "80a7d755c32ce64c54b7675edce959cfe0bb9d948832d91050ce8cf45f758dfa",
+          "lines": [
+            19,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Research-loop adapters cover the native controller and run custody. Authority is None.",
+      "scope": "researcher package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/researcher/__init__.py",
+          "sha256": "dabfaf4ce4357851a1ca912649bf6f7613951c7d5420af51203cefb8ae49def4",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0421-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The research loop calls the Rust controller and sends the whole checkpoint. Authority is None. A failed dispatch or native refusal stays a typed refusal. The packet digest hashes the stored file bytes.",
+      "scope": "native research host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/researcher/native_research_host.py",
+          "sha256": "e433c7387436bf3f89dbf9396f8b2e33fa6426745e67960e9d272a50596bd820",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/researcher/native_research_host.py",
+          "sha256": "e433c7387436bf3f89dbf9396f8b2e33fa6426745e67960e9d272a50596bd820",
+          "lines": [
+            30,
+            50
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/researcher/native_research_host.py",
+          "sha256": "e433c7387436bf3f89dbf9396f8b2e33fa6426745e67960e9d272a50596bd820",
+          "lines": [
+            86,
+            93
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "RESEARCH_NATIVE_DISPATCH_FAILED",
+        "RESEARCH_PACKET_UNREADABLE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

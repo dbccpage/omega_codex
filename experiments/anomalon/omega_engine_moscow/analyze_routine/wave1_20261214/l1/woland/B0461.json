@@ -1,0 +1,534 @@
+{
+  "batch_id": "B0461",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0461-01",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Woland is an untrusted proposer and diagnostic layer. It never certifies or promotes, and its authority effect is None.",
+      "scope": "woland component design",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [3, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [11, 11]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-02",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Specialization refuses any widening of ports, terminals, or budgets. An exact int rejects bool, and max rounds lie from 1 through 10.",
+      "scope": "SwarmSpecializationV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [47, 48]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-03",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A pre-seal refusal routes the result to Refused and keeps the bout outcome. A failing estate port never alters the native outcome.",
+      "scope": "bout claim screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [41, 41]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-04",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A mined detector is kept only if it matches every cited observation, predicts where it fires, is not vacuous, and has support on two runs.",
+      "scope": "self digestion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [75, 75]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-05",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Replay checks host-recorded facts and does not show that mined guidance improves live model runs. This page does not claim executed test passes.",
+      "scope": "design claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [98, 98]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [125, 125]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-06",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A pre-dispatch refusal releases the reserved budget and adds no model call. An unknown post-dispatch outcome charges conservatively and blocks automatic refund.",
+      "scope": "budget ledger split",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+          "sha256": "b336fdf17d890807e8f1d7029dcbb01c7dc15d6fe8d4685d67d2a6396108a19f",
+          "lines": [104, 104]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-07",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "A density matrix must be Hermitian, have nonnegative eigenvalues, and unit trace, or construction is rejected.",
+      "scope": "quantum deliberation epic",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/epic_oe_woland_rust_005_quantum_deliberation_and_density_geometry_plan.md",
+          "sha256": "f10e0df650bf3b84986177dc6cbbfb1cea4739874d55a5e47a8a6ad9546360a1",
+          "lines": [7, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/epic_oe_woland_rust_005_quantum_deliberation_and_density_geometry_plan.md",
+          "sha256": "f10e0df650bf3b84986177dc6cbbfb1cea4739874d55a5e47a8a6ad9546360a1",
+          "lines": [85, 88]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-08",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "POVM elements are positive and sum to identity. Fidelity lies between 0 and 1 and equals 1 on a state with itself.",
+      "scope": "quantum deliberation epic",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/epic_oe_woland_rust_005_quantum_deliberation_and_density_geometry_plan.md",
+          "sha256": "f10e0df650bf3b84986177dc6cbbfb1cea4739874d55a5e47a8a6ad9546360a1",
+          "lines": [89, 95]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-09",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The epic does not run physical quantum hardware, does not simulate Hilbert spaces of dimension 2 to the N for N above 30, and does not claim continuous quantum gravity.",
+      "scope": "quantum deliberation epic",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/epic_oe_woland_rust_005_quantum_deliberation_and_density_geometry_plan.md",
+          "sha256": "f10e0df650bf3b84986177dc6cbbfb1cea4739874d55a5e47a8a6ad9546360a1",
+          "lines": [159, 163]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-10",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Family none supplies no setting and no background. Calibration problems use only the problem statement and the contract.",
+      "scope": "family none",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/families/none.md",
+          "sha256": "0677d26d892ff2226aed40f000a27fbc4c95c1b73086b49d0c451cb92e4efb89",
+          "lines": [1, 2]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-11",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The v001 prompt carries AuthorityEffect None. New Rust is written only under woland_v001, and the named archive is never edited, linked, built, or tested.",
+      "scope": "v001 build prompt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+          "sha256": "f4f0d956b973736b3b8526a03ae342a4666252ed3e6e7bb625afa792e13d06cb",
+          "lines": [17, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+          "sha256": "f4f0d956b973736b3b8526a03ae342a4666252ed3e6e7bb625afa792e13d06cb",
+          "lines": [42, 45]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-12",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "A v001 antibody status is always CANDIDATE. Each run receipt must record cost zero, authority effect None, and a null authorizer.",
+      "scope": "v001 antibody and receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+          "sha256": "f4f0d956b973736b3b8526a03ae342a4666252ed3e6e7bb625afa792e13d06cb",
+          "lines": [73, 74]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-13",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "A critique seat must not grade output from its own model. A swarm transcript does not establish mathematics, and the prompt claims no built code or run result.",
+      "scope": "v001 live run and hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+          "sha256": "f4f0d956b973736b3b8526a03ae342a4666252ed3e6e7bb625afa792e13d06cb",
+          "lines": [115, 115]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+          "sha256": "f4f0d956b973736b3b8526a03ae342a4666252ed3e6e7bb625afa792e13d06cb",
+          "lines": [141, 141]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+          "sha256": "f4f0d956b973736b3b8526a03ae342a4666252ed3e6e7bb625afa792e13d06cb",
+          "lines": [176, 176]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-14",
+      "kind": "law",
+      "modality": "design",
+      "statement": "This witnessed swarm has AuthorityEffect None. Its execution path is independent of Woland, and each run returns a replayable finding, refusal, or stop.",
+      "scope": "non-Woland witnessed swarm",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/non_woland_swarm_design.md",
+          "sha256": "fdbf0db14d7fc47c21c70dcb8d66e05657baf3084298cc399bbc947880e76635",
+          "lines": [5, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-15",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Acceptance needs the demanded evidence. Refutation needs a failure witness. Refusal records an invalid envelope or prohibited operation. Every terminal carries AuthorityEffect None.",
+      "scope": "witnessed swarm terminals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/non_woland_swarm_design.md",
+          "sha256": "fdbf0db14d7fc47c21c70dcb8d66e05657baf3084298cc399bbc947880e76635",
+          "lines": [87, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-16",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The catalogue check records 27073 members against a 27109-node snapshot. Switching the snapshot or altering a row must yield the matching typed mismatch.",
+      "scope": "DER-10568 deciding example",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/non_woland_swarm_design.md",
+          "sha256": "fdbf0db14d7fc47c21c70dcb8d66e05657baf3084298cc399bbc947880e76635",
+          "lines": [121, 121]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-17",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Each of these three problems is frozen as claim_v1. A swarm3 run modifies no file in dag or lean4, and selected axioms stay inside propext and Quot.sound.",
+      "scope": "frozen cohomology and higher-category problems",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/cohomology_02_z2_cech_contextuality.md",
+          "sha256": "bcb0f42d1a03aacf5a86dee474244258aab0ceedee7d701bc58a123a7ba75edb",
+          "lines": [5, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/cohomology_02_z2_cech_contextuality.md",
+          "sha256": "bcb0f42d1a03aacf5a86dee474244258aab0ceedee7d701bc58a123a7ba75edb",
+          "lines": [18, 18]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/cohomology_03_unified_obstruction_schema_owe28_owe33.md",
+          "sha256": "7e55be13a7bae7f034ee60ca3b590d3ab58396251c611f2744b67ae432db7cdc",
+          "lines": [5, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/cohomology_03_unified_obstruction_schema_owe28_owe33.md",
+          "sha256": "7e55be13a7bae7f034ee60ca3b590d3ab58396251c611f2744b67ae432db7cdc",
+          "lines": [17, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/higher_categories_03_z2_associator_monoidal_strictification.md",
+          "sha256": "ba566b7226d6c59ff208812baa551285366203a2615d052cbdba66ff90f92100",
+          "lines": [5, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/higher_categories_03_z2_associator_monoidal_strictification.md",
+          "sha256": "ba566b7226d6c59ff208812baa551285366203a2615d052cbdba66ff90f92100",
+          "lines": [19, 19]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-18",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Gluing holds exactly when the cohomology class is zero. A true parity evaluation implies that the class is nonzero.",
+      "scope": "Z/2 Cech contextuality claim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/cohomology_02_z2_cech_contextuality.md",
+          "sha256": "bcb0f42d1a03aacf5a86dee474244258aab0ceedee7d701bc58a123a7ba75edb",
+          "lines": [19, 19]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-19",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The required finite ranks give Mermin-Peres first cohomology dimension 1, GHZ dimension 1, and the open 3-path dimension 0.",
+      "scope": "Z/2 finite census",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/cohomology_02_z2_cech_contextuality.md",
+          "sha256": "bcb0f42d1a03aacf5a86dee474244258aab0ceedee7d701bc58a123a7ba75edb",
+          "lines": [26, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-20",
+      "kind": "law",
+      "modality": "design",
+      "statement": "OWE-33 is discharged by constructive equivalence of loop witnesses across closures. Unrouted sign-family gluing is equivalent to WLEM.",
+      "scope": "unified obstruction schema",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/cohomology_03_unified_obstruction_schema_owe28_owe33.md",
+          "sha256": "7e55be13a7bae7f034ee60ca3b590d3ab58396251c611f2744b67ae432db7cdc",
+          "lines": [22, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-21",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "The xyz associator is not strictifiable. Any strictifiable coherent replacement changes the monoidal parity readout.",
+      "scope": "Bool-graded monoidal strictification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/higher_categories_03_z2_associator_monoidal_strictification.md",
+          "sha256": "ba566b7226d6c59ff208812baa551285366203a2615d052cbdba66ff90f92100",
+          "lines": [29, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0461-22",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Of 256 associators, 16 meet the pentagon: 8 coboundaries read false and 8 in the xyz class read true.",
+      "scope": "Bool-graded finite census",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/problems/higher_categories_03_z2_associator_monoidal_strictification.md",
+          "sha256": "ba566b7226d6c59ff208812baa551285366203a2615d052cbdba66ff90f92100",
+          "lines": [34, 34]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+      "lines": [46, 46],
+      "kind": "stale_path",
+      "note": "Specialization pointer is an absolute path outside this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/design.md",
+      "lines": [72, 72],
+      "kind": "stale_path",
+      "note": "Audit-squad pointers are absolute paths outside this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/epic_oe_woland_rust_005_quantum_deliberation_and_density_geometry_plan.md",
+      "lines": [156, 156],
+      "kind": "hype",
+      "note": "Says the epic supports verified verification of POVM checks."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+      "lines": [15, 15],
+      "kind": "hype",
+      "note": "Prompt headline says build it fast, then mine and open a pull request."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/grok.md",
+      "lines": [46, 46],
+      "kind": "stale_path",
+      "note": "Python source pointer is an absolute checkout or a GitHub tree, not this worktree."
+    }
+  ]
+}

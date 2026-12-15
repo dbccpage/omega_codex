@@ -1,0 +1,550 @@
+{
+  "batch_id": "B0311",
+  "structure": "os",
+  "records": [
+    {
+      "id": "os-B0311-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The daemon bearer exists only on the in-memory handle. daemon-state.json stores schema omega.oeos.daemon-state.v1, host, pid, port, and the token digest, never the token.",
+      "scope": "LocalOeosDaemon state",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [28, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [247, 257]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The daemon requires an exact TaskService whose checkout lease is CheckoutLeaseManager, a file named daemon-state.json, and the same OEOS state root as that lease.",
+      "scope": "LocalOeosDaemon construction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [143, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Start binds 127.0.0.1 on an OS-chosen port, mints token_urlsafe(48), disables access logs and websockets, and refuses reparse paths or an existing state file.",
+      "scope": "daemon start",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [36, 49]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [202, 246]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "State is published by fsync, owner-only protection, and hard link. Replay or ACL failure refuses the file. Stop deletes it only if the digest and owner-only ACL still match, then clears the token.",
+      "scope": "daemon state publication and stop",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [105, 137]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/entrypoints/daemon.py",
+          "sha256": "b580037eb85cf01c6f0c40eb6c439632aaa2e2e880ef759d3a0ab18c1ecdced3",
+          "lines": [164, 200]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The infrastructure package lazily exports the checkout lease, encrypted CAS, migration runner, and SQLite agentic and task stores.",
+      "scope": "infrastructure package surface",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/__init__.py",
+          "sha256": "3b4d2c1bc71a0d2e1b8b7e12ed863af9fa8585dfd4ebb51e7506160fec68f8af",
+          "lines": [1, 42]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The checkout lease measures identity, HEAD, ignored state, and cleanliness. It has no repair operation. Git commands are limited to check-ignore, remote, rev-parse, and status.",
+      "scope": "CheckoutLeaseManager",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [26, 26]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [177, 182]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The state root must be repository/_ic/odni/oeos_control. The writer lock is _ic/odni/migration/checkout-writer.lock. Reparse ancestors are refused.",
+      "scope": "OEOS checkout paths",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [44, 48]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [147, 158]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A snapshot must match Git top-level, a github.com origin, and the task HEAD. Mutating claims also require empty porcelain before and after the exclusive byte lock.",
+      "scope": "checkout snapshot",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [50, 59]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [238, 267]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [346, 379]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Read-only claims take no writer lock. Migration claims may be dirty but still take the exclusive lock and never clean or repair the checkout.",
+      "scope": "checkout claim modes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [356, 361]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [381, 403]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Git measurement uses shell false, a ten-second timeout, prompt disabled, and a fixed environment. A busy lock returns CHECKOUT_LEASE_BUSY. Lost file identity is CHECKOUT_LEASE_LOST.",
+      "scope": "git measurement and lock",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [98, 117]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [183, 236]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/checkout_lease.py",
+          "sha256": "234d1577805e370646469aee345109665f19c6f540ec7e41e200e9aa49da351c",
+          "lines": [315, 342]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Encrypted CAS writes only canonical envelopes. Plaintext is never a filename. Payloads must be exact bytes no larger than 64 MiB. Reparse roots are refused.",
+      "scope": "EncryptedArtifactCas",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/encrypted_artifact_cas.py",
+          "sha256": "5c97cf058dce8f70e1ab379a4aae536b5168d4210588310cb5364077bf0a0244",
+          "lines": [1, 29]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/encrypted_artifact_cas.py",
+          "sha256": "5c97cf058dce8f70e1ab379a4aae536b5168d4210588310cb5364077bf0a0244",
+          "lines": [76, 97]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/encrypted_artifact_cas.py",
+          "sha256": "5c97cf058dce8f70e1ab379a4aae536b5168d4210588310cb5364077bf0a0244",
+          "lines": [131, 138]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Put protects bytes with entropy bound to schema, length, plaintext digest, and protector, fsyncs a temp file, hard-links it, and refuses a racing envelope that differs.",
+      "scope": "encrypted CAS put",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/encrypted_artifact_cas.py",
+          "sha256": "5c97cf058dce8f70e1ab379a4aae536b5168d4210588310cb5364077bf0a0244",
+          "lines": [114, 129]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/encrypted_artifact_cas.py",
+          "sha256": "5c97cf058dce8f70e1ab379a4aae536b5168d4210588310cb5364077bf0a0244",
+          "lines": [141, 227]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Get replays envelope digest, canonical metadata, authority None, protector id, canonical base64, recovered length, and plaintext SHA-256 before returning bytes.",
+      "scope": "encrypted CAS get",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/encrypted_artifact_cas.py",
+          "sha256": "5c97cf058dce8f70e1ab379a4aae536b5168d4210588310cb5364077bf0a0244",
+          "lines": [229, 306]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The migration package exports two ordered definitions, initial_task_store and agentic_program_records, plus apply, status, and rollback.",
+      "scope": "migration package surface",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/__init__.py",
+          "sha256": "994308128dc5afca674e22704f4961c986b68ef286fb329b6d15188ef42d9ac1",
+          "lines": [1, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/definitions.py",
+          "sha256": "f2f39aeb2971c48ff09f1a1f3ee0277815faa34697a37aeafa3665ebf8adb34d",
+          "lines": [343, 356]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-15",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A migration checksum is sha256 of stripped sql_up. Receipts are APPLIED or ROLLED_BACK, authority None, and schema omega.oeos.migration-receipt.v1.",
+      "scope": "MigrationDefinitionV1 and MigrationReceiptV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/definitions.py",
+          "sha256": "f2f39aeb2971c48ff09f1a1f3ee0277815faa34697a37aeafa3665ebf8adb34d",
+          "lines": [22, 80]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Task events cannot be updated or deleted. Outbox rows cannot be deleted, and only a first delivery timestamp may change. Route, skill, experience, and trial tables are append-only.",
+      "scope": "SQLite migration triggers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/definitions.py",
+          "sha256": "f2f39aeb2971c48ff09f1a1f3ee0277815faa34697a37aeafa3665ebf8adb34d",
+          "lines": [144, 174]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/definitions.py",
+          "sha256": "f2f39aeb2971c48ff09f1a1f3ee0277815faa34697a37aeafa3665ebf8adb34d",
+          "lines": [212, 313]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Apply refuses a changed migration name or checksum, then runs pending sql_up in version order and records the receipt. Rollback runs sql_down above the target and deletes those rows.",
+      "scope": "migration runner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/runner.py",
+          "sha256": "7d01226aef7f3cb9ea030b2754b5f4bcbdb97f0ce020ec80fd74e2e6da5ebaa3",
+          "lines": [92, 182]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-18",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "On-disk agentic stores use WAL and synchronous FULL. Initialization applies the canonical migrations with foreign keys on and a 30-second busy timeout.",
+      "scope": "SqliteAgenticStore initialization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_agentic_store.py",
+          "sha256": "b97b77ba200cdbcd45fde62215171ed3e17613edf745a00b6c0f80876e0b1029",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_agentic_store.py",
+          "sha256": "b97b77ba200cdbcd45fde62215171ed3e17613edf745a00b6c0f80876e0b1029",
+          "lines": [62, 69]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Route plans, experience records, and trial receipts must be exact domain types. Integrity conflicts become ROUTE_PLAN_CONFLICT or the matching store error. Skill events are append-only.",
+      "scope": "SqliteAgenticStore writes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_agentic_store.py",
+          "sha256": "b97b77ba200cdbcd45fde62215171ed3e17613edf745a00b6c0f80876e0b1029",
+          "lines": [75, 113]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_agentic_store.py",
+          "sha256": "b97b77ba200cdbcd45fde62215171ed3e17613edf745a00b6c0f80876e0b1029",
+          "lines": [143, 183]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An episode budget requires one retained on-disk database. Losing or replacing it is not a supported resume, and a row confers no authorization.",
+      "scope": "SQLiteEpisodeBudget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_episode_budget.py",
+          "sha256": "9cf613fe9494bd1c3e81ff02b38621a088b09edae17a56d7f70ce45ebd5f25c5",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_episode_budget.py",
+          "sha256": "9cf613fe9494bd1c3e81ff02b38621a088b09edae17a56d7f70ce45ebd5f25c5",
+          "lines": [27, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0311-21",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Episode identity is 1 to 128 characters, the request is 64 hex digits, and allowance is 1 to 64. The binding is immutable. Consumption past allowance is EPISODE_EXHAUSTED.",
+      "scope": "episode reservation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/sqlite_episode_budget.py",
+          "sha256": "9cf613fe9494bd1c3e81ff02b38621a088b09edae17a56d7f70ce45ebd5f25c5",
+          "lines": [30, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "os-B0311-x01",
+      "statement": "The migration runner docstring says transactions use BEGIN IMMEDIATE, but apply_migrations and rollback_migration use sqlite3's default with-conn transaction and do not issue BEGIN IMMEDIATE.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/runner.py",
+          "sha256": "7d01226aef7f3cb9ea030b2754b5f4bcbdb97f0ce020ec80fd74e2e6da5ebaa3",
+          "lines": [1, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/runner.py",
+          "sha256": "7d01226aef7f3cb9ea030b2754b5f4bcbdb97f0ce020ec80fd74e2e6da5ebaa3",
+          "lines": [121, 130]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/infrastructure/migrations/runner.py",
+          "sha256": "7d01226aef7f3cb9ea030b2754b5f4bcbdb97f0ce020ec80fd74e2e6da5ebaa3",
+          "lines": [168, 173]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

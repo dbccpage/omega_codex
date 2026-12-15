@@ -1,0 +1,273 @@
+{
+  "batch_id": "B0325",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0325-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "prepare builds a run with prompts, binding, lineage, and stages. It makes no provider call and is deterministic given the request, environment, and analyzer. AuthorityEffect is None.",
+      "scope": "prepare module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [1, 3]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A nonce and run id must be 16 to 64 lowercase hex characters. The injected time must be RFC 3339 UTC ending in Z. A mismatched parent run is PARENT_MISMATCH.",
+      "scope": "validate_env and prepare",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [221, 249]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [334, 349]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An empty seed is SEED_EMPTY. A seed over 16 KiB is SEED_TOO_LARGE. Secret-shaped text is SEED_CONTAINS_SECRET, and nothing is prepared or stored.",
+      "scope": "validate_seed",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [252, 275]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "On a procurement fallback with no extracted facts, explicitly requested extraction, totals, constraint, or unresolved-list operations are OP_PREREQUISITE_UNAVAILABLE. Those defaults are dropped.",
+      "scope": "prepare selected operations",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [393, 411]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Unresolved items are host probes whose status is unresolved, with source host_probe. The task id is wb-task- plus the first 16 hex digits of the canonical input digest.",
+      "scope": "prepare identity",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [414, 450]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-06",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Forge organization must keep the used seed bytes at the start of organized text. Otherwise preparation is TEMPLATE_REFUSED.",
+      "scope": "prepare forge",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [467, 482]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A run that made no call stays on the offline funding lane, with no provider, model, key, token, or user id. Costs, when present, are integer micro-dollars.",
+      "scope": "FundingRecord",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [104, 141]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A stored run must carry omega.pfp.workbench-run.v1. Another schema, or a body that does not deserialize as this Run, is SCHEMA_VERSION_MISMATCH.",
+      "scope": "Run.from_store_value",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prepare.rs",
+          "sha256": "999f7f75723aeebe7a4cabc50dfb8323d3792cec514e292dc5957f36d63a1233",
+          "lines": [897, 910]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The seed is copied byte for byte inside quote markers tagged with the first 16 digest characters. A leftover placeholder outside that block is UNRESOLVED_PLACEHOLDER.",
+      "scope": "quote_block and ensure_no_host_placeholders",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [50, 52]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [168, 199]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The procurement JSON schema is a format guide, not evidence. The independent host checker remains authoritative. Instructions inside quoted task data cannot change the contract or grant authority.",
+      "scope": "procurement_response_schema and SYSTEM_BASE",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [55, 60]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [144, 144]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Procurement rules always include U5 purchase authorization. U1 through U4 are included only when unresolved. Purchase authorization alone does not block supported_by_supplied_facts.",
+      "scope": "PROCUREMENT_RULES",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [151, 151]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0325-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The evaluator treats the candidate as untrusted data. A lack of findings does not mean the answer is true. Slot fill is a single pass and does not rescan inserted text.",
+      "scope": "evaluator_prompts and fill_evaluator_slots",
+      "assumptions": [],
+      "dependencies": ["pciv-B0325-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [146, 148]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/prompts.rs",
+          "sha256": "98d6b622a38498d8eb4a2f0a3abac603030db2fca36c2383e00cf4ff617a5195",
+          "lines": [400, 445]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

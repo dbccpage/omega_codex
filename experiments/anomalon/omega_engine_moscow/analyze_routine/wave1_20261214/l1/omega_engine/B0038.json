@@ -1,0 +1,277 @@
+{
+  "batch_id": "B0038",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0038-01",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "lib-literature-lookup searches papers or verifies citations via arXiv, OpenAlex, and Crossref, and returns a receipt.",
+      "scope": "lib-literature-lookup skill",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-02",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The literature lookup skill never invents citations.",
+      "scope": "lib-literature-lookup citation rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-03",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Operad source colours are Ledger and Paper, the target colour is Ledger, and the arity is 2.",
+      "scope": "lib-literature-lookup operad frontmatter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            5,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-04",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The skill declares its operad residual unknown.",
+      "scope": "lib-literature-lookup operad frontmatter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            8,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-05",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "No paywall bypass and no Sci-Hub.",
+      "scope": "lib-literature-lookup harvest limits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            12,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-06",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Harvest is not published promotion.",
+      "scope": "lib-literature-lookup harvest limits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            12,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-07",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Purge SciSpace hosts before operator attention because they are mostly pending noise.",
+      "scope": "lib-literature-lookup harvest pipeline",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            12,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-08",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Empirical note: arXiv is about 99 percent; claimed DOI PDF URLs are about 50 to 75 percent, but valid bytes are often about 10 to 40 percent.",
+      "scope": "lib-literature-lookup empirical note",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            12,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-09",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "AuthorityEffect is None: retrieval is not endorsement, and abstracts are untrusted third-party text.",
+      "scope": "lib-literature-lookup activation boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            18,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0038-10",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The skill is a retrieval-contract pattern only, and was reimplemented Anomalon-native.",
+      "scope": "lib-literature-lookup status note",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+          "sha256": "a627d78c1e23a65f4ec42d528dff97ccdc980a1bdc20913eda6cb091a96d011f",
+          "lines": [
+            20,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+      "lines": [
+        12,
+        12
+      ],
+      "kind": "stale_path",
+      "note": "Retired omega_engine_university CLI and pre-split root; the recorded command does not run here."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/agents/.agents/skills/lib-literature-lookup/SKILL.md",
+      "lines": [
+        22,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Markdown delint and mojibake housekeeping, not a literature-lookup law."
+    }
+  ]
+}

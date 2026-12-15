@@ -1,0 +1,385 @@
+{
+  "batch_id": "B0256",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0256-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The expected monic polynomial is the expanded product, highest degree first. Noncanonical writing is reported before any value is compared.",
+      "scope": "monic classification tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/monic.rs",
+          "sha256": "fbb41c736c022d29c41b31e913d1c375b2f2465bc9fc4e038035a8cb201c4ad6",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/monic.rs",
+          "sha256": "fbb41c736c022d29c41b31e913d1c375b2f2465bc9fc4e038035a8cb201c4ad6",
+          "lines": [
+            69,
+            81
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/monic.rs",
+          "sha256": "fbb41c736c022d29c41b31e913d1c375b2f2465bc9fc4e038035a8cb201c4ad6",
+          "lines": [
+            226,
+            247
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A leading coefficient other than one is nonmonic, right magnitudes with a wrong sign are a sign mismatch, and any other numeric mismatch is a wrong value.",
+      "scope": "monic epitope order",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/monic.rs",
+          "sha256": "fbb41c736c022d29c41b31e913d1c375b2f2465bc9fc4e038035a8cb201c4ad6",
+          "lines": [
+            248,
+            281
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A hunk applies only at the line it names. A changed context line is refused, and a missing final newline is part of the line.",
+      "scope": "strict patch tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/patch.rs",
+          "sha256": "1dabf7525d3c4526fb9b88da2d35a63f18ca66af8b367fce18d53c9f70c15128",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/patch.rs",
+          "sha256": "1dabf7525d3c4526fb9b88da2d35a63f18ca66af8b367fce18d53c9f70c15128",
+          "lines": [
+            60,
+            133
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-04",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Only edits to existing text files are supported. A patch does not change text it does not name, and an empty patch names no file.",
+      "scope": "patch scope tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/patch.rs",
+          "sha256": "1dabf7525d3c4526fb9b88da2d35a63f18ca66af8b367fce18d53c9f70c15128",
+          "lines": [
+            143,
+            184
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/patch.rs",
+          "sha256": "1dabf7525d3c4526fb9b88da2d35a63f18ca66af8b367fce18d53c9f70c15128",
+          "lines": [
+            270,
+            287
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A product applies the left permutation first. The matrix of a product equals the product of the matrices, and compose is not commutative.",
+      "scope": "permutation product tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/perm.rs",
+          "sha256": "cf6fda873f933219279c6fd5e7b83e4cfe7cb193070d2393930044257dd124d0",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/perm.rs",
+          "sha256": "cf6fda873f933219279c6fd5e7b83e4cfe7cb193070d2393930044257dd124d0",
+          "lines": [
+            67,
+            76
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/perm.rs",
+          "sha256": "cf6fda873f933219279c6fd5e7b83e4cfe7cb193070d2393930044257dd124d0",
+          "lines": [
+            145,
+            156
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-06",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A general matrix product that does not fit in 64 bits stays at the largest u64 value instead of refusing.",
+      "scope": "saturating matrix product",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/perm.rs",
+          "sha256": "cf6fda873f933219279c6fd5e7b83e4cfe7cb193070d2393930044257dd124d0",
+          "lines": [
+            134,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A worked repair leaves the source untouched. A patch outside the write set is refused before anything is written, and a hash mismatch stops at capture.",
+      "scope": "repair capture tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/repair.rs",
+          "sha256": "fa3e12dbdb399d16d7594a4cc17b7b00144c6bc22d6f0f30ac220823123113bb",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/repair.rs",
+          "sha256": "fa3e12dbdb399d16d7594a4cc17b7b00144c6bc22d6f0f30ac220823123113bb",
+          "lines": [
+            244,
+            286
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/repair.rs",
+          "sha256": "fa3e12dbdb399d16d7594a4cc17b7b00144c6bc22d6f0f30ac220823123113bb",
+          "lines": [
+            476,
+            514
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/repair.rs",
+          "sha256": "fa3e12dbdb399d16d7594a4cc17b7b00144c6bc22d6f0f30ac220823123113bb",
+          "lines": [
+            568,
+            598
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A clean baseline needs no repair and the patch is not applied. The host passes only a repair. A source that changes during the run refuses it even after a repair.",
+      "scope": "repair negative controls",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/repair.rs",
+          "sha256": "fa3e12dbdb399d16d7594a4cc17b7b00144c6bc22d6f0f30ac220823123113bb",
+          "lines": [
+            449,
+            475
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/repair.rs",
+          "sha256": "fa3e12dbdb399d16d7594a4cc17b7b00144c6bc22d6f0f30ac220823123113bb",
+          "lines": [
+            614,
+            711
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/repair.rs",
+          "sha256": "fa3e12dbdb399d16d7594a4cc17b7b00144c6bc22d6f0f30ac220823123113bb",
+          "lines": [
+            839,
+            879
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A sealed value of four or more characters leaks anywhere. A shorter value leaks only as a whole word under an answer key, and a sentence-closing mark is not part of that word.",
+      "scope": "sealed leak tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/sealed.rs",
+          "sha256": "48633ce38b270edd89f317f9b634a879d0cc4946dbd9e87687dfaaecd4e21f24",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/sealed.rs",
+          "sha256": "48633ce38b270edd89f317f9b634a879d0cc4946dbd9e87687dfaaecd4e21f24",
+          "lines": [
+            18,
+            51
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/sealed.rs",
+          "sha256": "48633ce38b270edd89f317f9b634a879d0cc4946dbd9e87687dfaaecd4e21f24",
+          "lines": [
+            145,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0256-10",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Booleans, null, and empty text are not guarded. An empty sealed part guards nothing.",
+      "scope": "sealed non-guards",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/sealed.rs",
+          "sha256": "48633ce38b270edd89f317f9b634a879d0cc4946dbd9e87687dfaaecd4e21f24",
+          "lines": [
+            114,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0256-X01",
+      "statement": "Term arithmetic refuses OVERFLOW past 64 bits, while the permutation matrix product saturates at the largest u64.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/term.rs",
+          "sha256": "e4a8adca583127e6c4b00050b6dc1923d5e4ed48181895b937b70829efce7d79",
+          "lines": [
+            84,
+            85
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/perm.rs",
+          "sha256": "cf6fda873f933219279c6fd5e7b83e4cfe7cb193070d2393930044257dd124d0",
+          "lines": [
+            134,
+            142
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

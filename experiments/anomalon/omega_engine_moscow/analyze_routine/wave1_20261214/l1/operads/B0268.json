@@ -1,0 +1,1503 @@
+{
+  "batch_id": "B0268",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0268-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "OEOP loads public exports only on request, keeps existing OEWAS schema identifiers, and states AuthorityEffect None. Immune ports need no web or kernel runtime.",
+      "scope": "OEOP package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/__init__.py",
+          "sha256": "0a9fe311c9ccf88b4f0831f3d318b1d8225e73274a7348636e9c240b44d06e4d",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/__init__.py",
+          "sha256": "0a9fe311c9ccf88b4f0831f3d318b1d8225e73274a7348636e9c240b44d06e4d",
+          "lines": [
+            12,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CandidateInstructionPlanV01 is frozen. Admission defaults to Unadmitted, and the canonical payload defaults to empty bytes.",
+      "scope": "candidate instruction plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/candidate_instruction_plan_v01.py",
+          "sha256": "5a4e255a0d41d4dd3500d33bd944f3148c8e1744f5050f20f2e7c67015f7bcee",
+          "lines": [
+            36,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SignedManifestEnvelopeDTO freezes manifest id, catalog id, epoch, target format, content digest, signer, signature algorithm, signature hex, and payload.",
+      "scope": "signed manifest envelope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/dtos/signed_manifest_envelope_dto.py",
+          "sha256": "1152f1a6f2d07e230d1acfdfed10d19c1bc4461a0a24c3e98519d6c7a135e07b",
+          "lines": [
+            7,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A harvest row mode is only live, scripted, or replay, and authority_effect must be the string None.",
+      "scope": "antimorphism harvest row",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/mssn_sn_demos/antimorphism_farm/harvest_row_v2.py",
+          "sha256": "8127fdb39c74c747471527469291a1e670690e7e11f25bb8f8f1a3440b33f9f5",
+          "lines": [
+            15,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PlanNodeV01 is a frozen operation id with ordered child slots, each a slot index paired with a child node.",
+      "scope": "plan tree node",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/plan_node_v01.py",
+          "sha256": "a7c1d5960e0b1402062fd71c173289f33dea889e778277efea6b8205a6ffe2c3",
+          "lines": [
+            36,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The application plan_refusal module re-exports PlanRefusal from the domain plan refusal.",
+      "scope": "plan refusal re-export",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/plan_refusal.py",
+          "sha256": "18d60d9f4fce50c8400ea95305cae4ac62e45a076540df6e327649ef984a472f",
+          "lines": [
+            35,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PlanSearchResult freezes status, whether enumeration completed, expanded state count, planned workflows, and excluded operation pairs.",
+      "scope": "plan search result",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/plan_search_result.py",
+          "sha256": "8daf163649f5b14fc5ab4e2c845472fd13351a0236559db98e3817bc28c9bf0f",
+          "lines": [
+            22,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PlannedWorkflow freezes a typed workflow, its syntax digest, and the compiled object.",
+      "scope": "planned workflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/planned_workflow.py",
+          "sha256": "046e4597615bc100f28095c2c5267016cc96c35799eeff62f1c75f9c2f0a1de8",
+          "lines": [
+            21,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Application ports are inward interfaces. Named exports load lazily, and an unknown name raises AttributeError.",
+      "scope": "application ports package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/__init__.py",
+          "sha256": "871b39ebee54688988a4ee69f93a4f3f5d8505cb312a34f91120f4b175099c4a",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/__init__.py",
+          "sha256": "871b39ebee54688988a4ee69f93a4f3f5d8505cb312a34f91120f4b175099c4a",
+          "lines": [
+            21,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ClockPort.now_utc returns the current UTC datetime.",
+      "scope": "clock port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/clock_port.py",
+          "sha256": "248cf46ada01ea80ce3b82a599ce714ba2cd12d5f53fc35ab1b3c7012f0e7713",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Derivation-map verification has AuthorityEffect None. Compiled Rust verification sets verification_scope to native_verified.",
+      "scope": "derivation map verification port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/derivation_map_verification_port.py",
+          "sha256": "2b760738aa39261a6eb7bfe501b953b16f3d2146f9e9a34aff4a1a122b229395",
+          "lines": [
+            1,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "DetectorIdentity stores a detector id, a frozenset of string predicates, and an exact bool for whether offsets locate content.",
+      "scope": "detector identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/detector_identity.py",
+          "sha256": "4ea86f40b01d4ab6774438a1229947ddaaf81e42895baa1e9d554f78950ff86e",
+          "lines": [
+            8,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A detector match is one Signal 1 hit: epitope label, matched text, and a non-negative offset.",
+      "scope": "detector match",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/detector_match.py",
+          "sha256": "7934bb601bc8cf2bbdb35cb6a377f172d0cccf168bdf9eec58024843c7665c0a",
+          "lines": [
+            8,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "EstateSourcePort lists skill paths and reads skill bytes. Its compiled-document read returns Ok of None for the Markdown parser.",
+      "scope": "estate source port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/estate_source_port.py",
+          "sha256": "80763422a0dd6ff66bf435dab434b509dfd83177c04dce6ae67266d0d0776744",
+          "lines": [
+            1,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Governance corpus writes go through the apply store. Anti-pattern files are included only when the corpus is loaded.",
+      "scope": "governance corpus port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/governance_corpus_port.py",
+          "sha256": "c94bc2f51a4355b16800fd1a824ecba13623057f1019271eee88135310d4d13a",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A host danger observation is Signal 2 from a named host check. Severity is LOW, MEDIUM, HIGH, or CRITICAL, and evidence spans are a tuple.",
+      "scope": "host danger observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/host_danger_observation.py",
+          "sha256": "c68dfad0bfa6b39d411fad5cc5e7145cfcc70d1c43d33d579d0a58f876ccf94d",
+          "lines": [
+            8,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/immune_screen_port_support.py",
+          "sha256": "b3849602622dc3ca43787e703406ad2091d45ffccd3fa00a97531182c01b4ef4",
+          "lines": [
+            7,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "IdGeneratorPort.generate_id returns a string and may take a prefix.",
+      "scope": "id generator port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/id_generator_port.py",
+          "sha256": "af685a075f10b37837d61057d017a3bc5abdfbf07c289786b101cfe2a2044944",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A danger verdict must name its detector. A Signal 2 that is not independent of that detector is refused as ImmuneEvidenceRefusal. There is no unchecked path.",
+      "scope": "immune screen port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/immune_screen_port.py",
+          "sha256": "4217f57073d1e0ae5e1e2dbbe1d9a247eb4cdf872e5c5f9cb8fe0b87b063746c",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ImmuneScreenPort exposes three decisions: a two-signal danger gate, an allosteric quorum over sensors, and a thymus screen of trigger phrases.",
+      "scope": "immune screen decisions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/immune_screen_port_immune_screen_port.py",
+          "sha256": "9a0a41963584014c21e5b69dc6ddec1c4187f2647d198185fc8e961e13f3ded9",
+          "lines": [
+            10,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Screen text must be a non-empty string. A count must be an exact int of at least zero.",
+      "scope": "immune screen field checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/immune_screen_port_support.py",
+          "sha256": "b3849602622dc3ca43787e703406ad2091d45ffccd3fa00a97531182c01b4ef4",
+          "lines": [
+            10,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ImmuneVerdict.blocks is an exact bool. When true, the guarded transition must not proceed. Decision and rationale are non-empty text.",
+      "scope": "immune verdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/immune_verdict.py",
+          "sha256": "9d3cd94251581976578b6f08df87724ad9194b209316b38d70722b51dbe1e8a7",
+          "lines": [
+            8,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "JournalPort checks whether an idempotency key already ran, then appends domain events and returns the new stream version.",
+      "scope": "journal port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/journal_port.py",
+          "sha256": "67f8b7d4b31a6bbe24bff8cdf71c7b3cde6c3ad68559fad53211624727564345",
+          "lines": [
+            1,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LegacyCatalogReaderPort reads legacy V1 and V2 skills into V3 skill-document aggregates.",
+      "scope": "legacy catalog reader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/legacy_catalog_reader_port.py",
+          "sha256": "282686000f3c6968ee3016b8136cb3ca442751d398f1074c1c3214974f88df0a",
+          "lines": [
+            1,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "ProjectionManifestPort emits a projection manifest string for a catalog and a target compatibility format.",
+      "scope": "projection manifest port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/projection_manifest_port.py",
+          "sha256": "6eba163bf90c0e9d9eef5ae8bce55b32a211995e205e9ad46b2f364250a6b346",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A sensor reading carries a sensor id and an exact int or Fraction for the allosteric gate.",
+      "scope": "sensor reading",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/sensor_reading.py",
+          "sha256": "fa7d904b903411cc181091e53c78a0032a4a306fafa1139e16b3bc79088284ed",
+          "lines": [
+            8,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "SkillDocumentParserPort parses raw markdown bytes into a lossless SkillDocumentV3 aggregate.",
+      "scope": "skill document parser port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/skill_document_parser_port.py",
+          "sha256": "58322790dc2ec322354cbd0da7fc7f26424d16d691f3bae42146c1adb1305f2e",
+          "lines": [
+            1,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-27",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "StrictOperadPort verifies substitution and colour agreement, then authorizes a term against an agent license and returns its normalized digest.",
+      "scope": "strict operad port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/strict_operad_port.py",
+          "sha256": "3dc5a97f5c828c87d7df1e6f8f88a365c852df0a917e44ac61e13b503f1dd1a9",
+          "lines": [
+            1,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "OeopUnitOfWorkPort loads a catalog by id or the latest catalog, and atomically saves the catalog, events, outbox, and idempotency receipt.",
+      "scope": "unit of work port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/unit_of_work_port.py",
+          "sha256": "d6f9bc7e7356e5c2fe303b43fd3bc38fefce24e038045506dbda626d80622874",
+          "lines": [
+            1,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "WorkflowValidationRuntimePort invokes the runtime with an action and payload to validate workflow graphs.",
+      "scope": "workflow validation port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/ports/workflow_validation_port.py",
+          "sha256": "3076e703a16c1bd3e4d3ef721bd5875132de1314cf564352a05802e1fdb866f1",
+          "lines": [
+            1,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ProjectScanner requires an absolute root. It scans AST pitfalls, then architecture rules, and sorts findings by path, line, column, and rule id. Scan authority effect is None.",
+      "scope": "project scanner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/project.py",
+          "sha256": "1c53b003c9f7b003dab4f50e9a201a5ad43b01df93402c0d88bbf8bdd39acfc8",
+          "lines": [
+            28,
+            48
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/project.py",
+          "sha256": "1c53b003c9f7b003dab4f50e9a201a5ad43b01df93402c0d88bbf8bdd39acfc8",
+          "lines": [
+            103,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A file that cannot be read is an UNPARSEABLE_FILE finding and is skipped. Package names drop the py suffix and a trailing __init__.",
+      "scope": "project scanner file identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/project.py",
+          "sha256": "1c53b003c9f7b003dab4f50e9a201a5ad43b01df93402c0d88bbf8bdd39acfc8",
+          "lines": [
+            73,
+            101
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/project.py",
+          "sha256": "1c53b003c9f7b003dab4f50e9a201a5ad43b01df93402c0d88bbf8bdd39acfc8",
+          "lines": [
+            118,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The rules package lazily exports base rule types, the clean-architecture rule, the domain-purity rule, the thin-controller rule, all pitfall rules, and the registry.",
+      "scope": "python development office rules package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/__init__.py",
+          "sha256": "5c2bb8f1846b7a080ce370aa9a357ae70eda5f9240c9e708ed008caee2a9e121",
+          "lines": [
+            1,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The rules base module re-exports RuleContext, BaseRule, AstRule, and ArchitectureRule.",
+      "scope": "rules base barrel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/base.py",
+          "sha256": "c15c817348a0fbe8be059b19db65a1fb5f1d5fc46d9b514a626bd364113251a7",
+          "lines": [
+            3,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "BaseRule defaults to an unknown pitfall. AstRule supplies empty single-file hooks. ArchitectureRule checks layer boundaries on the module graph.",
+      "scope": "rule base types",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/base_rule.py",
+          "sha256": "efdb0956cab8ca9d8732ef62598e842eda447767b3f0504ce70ccfce741a0df2",
+          "lines": [
+            16,
+            23
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/ast_rule.py",
+          "sha256": "3a11b4c459a819d7631ac7bed4d9d961d10661e833539512f341cf1c71d1937e",
+          "lines": [
+            17,
+            53
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/architecture_rule.py",
+          "sha256": "b0344148b07eb60bb3ae2f0cb156871335a1fe0bf5abe1bcaf08eacaf7a97548",
+          "lines": [
+            17,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-35",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-test layer may import only configured allowed layers. A registered consumer-provider exception is skipped. An illegal outer import is an error.",
+      "scope": "clean architecture dependency rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/clean_arch.py",
+          "sha256": "57834a09cc89ea5dba51ee54469ff7abce763aade4162d31fb101c4531dd6ad1",
+          "lines": [
+            18,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-36",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-test domain module must not import a forbidden framework root. The finding severity is error.",
+      "scope": "domain purity rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/ddd.py",
+          "sha256": "8598279ead3af2edf35a3eb6ec68c924a53819b960e3ea30f7aee8bd28eb4d94",
+          "lines": [
+            18,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-37",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Outside tests and outside __eq__, an assert is a finding because optimization can disable it.",
+      "scope": "assert in production rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/assert_in_production_rule.py",
+          "sha256": "bc3b4600058ebd5713acbf557542302beb887a6ee7471a52d7a81d4fcb871b7a",
+          "lines": [
+            15,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-38",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Assigning a name that is in the builtin shadow set is a finding.",
+      "scope": "builtin shadowing rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/builtin_shadowing_rule.py",
+          "sha256": "b6ff251e7adc6ede981f8d1302a936f30f5aac822284d089dbaa00c0239889a0",
+          "lines": [
+            15,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-39",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Assigning one list, dict, or set to several targets is a mutable chain-assignment finding.",
+      "scope": "chained assignment rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/chained_assignment_rule.py",
+          "sha256": "513a08b1627d0cf88a5c564234432f9d70ec248a217abe8a700a81ce9e3cf2e7",
+          "lines": [
+            15,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-40",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A lambda whose walk exceeds fifteen nodes is an overly complex lambda finding.",
+      "scope": "complex lambda rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/complex_lambda_rule.py",
+          "sha256": "025ab9d1aa9c90d18b3a3a0e6614f0fa447775a3adc043f0376af5375d426b14",
+          "lines": [
+            15,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-41",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A membership test against a keys call is an unnecessary keys finding.",
+      "scope": "dict keys membership rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/dict_keys_membership_rule.py",
+          "sha256": "1beabfef66c035dd9430df25b099775b5d06465407638c09b89ba93d4c0cc4d5",
+          "lines": [
+            15,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-42",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A bare except is a finding. Catching Exception or BaseException is a finding, and an empty pass swallows failures.",
+      "scope": "exception hygiene rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/exception_hygiene_rule.py",
+          "sha256": "104b409c9327570f3e8530d98214fe92cfd47b027c19a8b1b45cb4f56a44619a",
+          "lines": [
+            15,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-43",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Outside tests, equality with a boolean constant is a redundant comparison finding.",
+      "scope": "explicit boolean comparison rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/explicit_boolean_comparison_rule.py",
+          "sha256": "28794f68e755d7eabe16ba6674e70f3c342003734e6bf163668d0c9fde023a9b",
+          "lines": [
+            15,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-44",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A function that declares three or more global names is an excessive-global finding.",
+      "scope": "global declaration rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/global_declaration_rule.py",
+          "sha256": "22034614b7b1458e3295c3f3976ca9e741ade96fcbe4f0cbd9735d7a291d9b02",
+          "lines": [
+            15,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-45",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Augmented addition of a list literal is a list-concatenation finding.",
+      "scope": "list concatenation rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/list_concat_aug_assign_rule.py",
+          "sha256": "6b777f8aaf7fc936fcfc0d7501a2d892f002aa35aaeb01e5cf04707d47be61e7",
+          "lines": [
+            15,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-46",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Identity comparison with an int, str, bytes, or float literal is a finding. Boolean identity outside tests is an explicit boolean finding.",
+      "scope": "literal identity rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/literal_identity_rule.py",
+          "sha256": "eac86f9aadc567b56cfba60db38513da9c60540fec47ab34fd9aa8aefc6b7e95",
+          "lines": [
+            15,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-47",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An instance method without staticmethod or classmethod, and with no positional parameters, is a missing-self finding.",
+      "scope": "missing self rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/missing_self_rule.py",
+          "sha256": "38bcf2252285976b3547b3c853379e7a14b7245f144c50250bcef94e6f3dbb81",
+          "lines": [
+            15,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-48",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A subclass __init__ that is not a lone pass and does not call super is a missing-super finding.",
+      "scope": "missing super init rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/missing_super_init_rule.py",
+          "sha256": "b3765cff75c82e26100ee0700c7aee4bf23e5f14e8a759f4dcc8787a5f05a89f",
+          "lines": [
+            15,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-49",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A class-body assignment of a list, dict, or set is a mutable class-attribute finding.",
+      "scope": "mutable class attribute rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/mutable_class_attribute_rule.py",
+          "sha256": "96349de337cb05506a038143675bb66de0f4e3d923ff0a91000942bd880e7e40",
+          "lines": [
+            15,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-50",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A default that is a list, dict, set, or a list, dict, or set call is a mutable-default finding.",
+      "scope": "mutable default rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/mutable_default_rule.py",
+          "sha256": "3333a9791a3e3c34570f3d5163c9965d1655bb6decccf6fe86e7bea450f5ff13",
+          "lines": [
+            15,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-51",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Assigning a name to the result of that same name's mutating method is a finding.",
+      "scope": "mutating method assignment rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/mutating_method_assignment_rule.py",
+          "sha256": "4bd09de343569838dd57facc8bc575b5eb6023d286e8371171ed88529b5ff64a",
+          "lines": [
+            15,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-52",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The MVC module re-exports ThinControllerRule and ViewDoesNotImportOrmRule.",
+      "scope": "MVC rule barrel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/mvc.py",
+          "sha256": "640a18d75d5f53be801dc3590affcac73e759e57d9d6ecb6cca581bd7a8324b6",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-53",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A call of datetime.now with no arguments and no keywords is a naive-datetime finding.",
+      "scope": "naive datetime rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/naive_datetime_now_rule.py",
+          "sha256": "55eb1df1fdae013bdff3d4b37ed74e0086ecd5ca2661a555e36da10e5a555a98",
+          "lines": [
+            15,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-54",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Equality or inequality with None is a finding, and the recorded replacement is an identity check.",
+      "scope": "none equality rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/none_equality_rule.py",
+          "sha256": "f21f95c46a052681d87a7bda9263f295b6a39a857c315e2641aa8a2aae1452cb",
+          "lines": [
+            15,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0268-55",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A call of os.system is a finding because that call is insecure and unescaped.",
+      "scope": "os.system rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/os_system_deprecated_rule.py",
+          "sha256": "867b6b2ea99ee769607fe796e70db425f5b63a5c37cab320aa1332c3b9f54ec2",
+          "lines": [
+            15,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/candidate_instruction_plan_v01.py",
+      "lines": [
+        1,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Unused imports copied ahead of the frozen plan dataclass."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/plan_node_v01.py",
+      "lines": [
+        1,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Unused imports copied ahead of the frozen plan node."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/plan_refusal.py",
+      "lines": [
+        1,
+        33
+      ],
+      "kind": "boilerplate",
+      "note": "Unused imports copied ahead of the domain re-export."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/plan_search_result.py",
+      "lines": [
+        4,
+        19
+      ],
+      "kind": "boilerplate",
+      "note": "Unused imports copied ahead of the frozen search result."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/planned_workflow.py",
+      "lines": [
+        4,
+        19
+      ],
+      "kind": "boilerplate",
+      "note": "Unused imports copied ahead of the frozen planned workflow."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/base_support.py",
+      "lines": [
+        1,
+        13
+      ],
+      "kind": "boilerplate",
+      "note": "Import-only module with no rule, export, or check."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/application/python_development_office/rules/mvc_support.py",
+      "lines": [
+        1,
+        11
+      ],
+      "kind": "boilerplate",
+      "note": "Import-only module with no rule, export, or check."
+    }
+  ]
+}

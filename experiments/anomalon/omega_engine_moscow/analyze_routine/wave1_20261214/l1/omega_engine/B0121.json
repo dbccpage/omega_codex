@@ -1,0 +1,529 @@
+{
+  "batch_id": "B0121",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0121-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded DPO rewriting of one fixed attributed directed-graph schema.",
+      "scope": "omega_solvers::finite_dpo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/finite_dpo.rs",
+          "sha256": "c058ed47ef0f96a18acf344e2e07cb4d477d83a004b209576d80df3cbffa4ea2",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Explicit injective matches and identity-key monic interface inclusions only; there is no match search and no semantic judge.",
+      "scope": "omega_solvers::finite_dpo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/finite_dpo.rs",
+          "sha256": "c058ed47ef0f96a18acf344e2e07cb4d477d83a004b209576d80df3cbffa4ea2",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A null element stands for a Python value that was not a Part or Link.",
+      "scope": "omega_solvers::finite_dpo::decode_graph",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/finite_dpo.rs",
+          "sha256": "c058ed47ef0f96a18acf344e2e07cb4d477d83a004b209576d80df3cbffa4ea2",
+          "lines": [
+            126,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The canonical wire form, which is also what the digest hashes.",
+      "scope": "omega_solvers::finite_dpo::graph_json",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/finite_dpo.rs",
+          "sha256": "c058ed47ef0f96a18acf344e2e07cb4d477d83a004b209576d80df3cbffa4ea2",
+          "lines": [
+            185,
+            186
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Execute one restricted DPO step on request: state, registry, rule_id, part_match, link_match, fuel, protected_parts, protected_links.",
+      "scope": "omega_solvers::finite_dpo::apply_registered_rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/finite_dpo.rs",
+          "sha256": "c058ed47ef0f96a18acf344e2e07cb4d477d83a004b209576d80df3cbffa4ea2",
+          "lines": [
+            308,
+            311
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Meron involutive cancellation normal form (MIC-NF) over exact rationals.",
+      "scope": "omega_solvers::micnf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/micnf.rs",
+          "sha256": "7fc08bb96dcc3e701f9d23ae235a08c97d84d648960171ae10073d9ab6c8f29c",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Checks the involution law, fixed-point freedom, sign reversal, weight preservation and non-negative survivors.",
+      "scope": "omega_solvers::micnf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/micnf.rs",
+          "sha256": "7fc08bb96dcc3e701f9d23ae235a08c97d84d648960171ae10073d9ab6c8f29c",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Parse an exact rational: an integer, p/q, or a finite decimal string.",
+      "scope": "omega_solvers::micnf::parse_rational",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/micnf.rs",
+          "sha256": "7fc08bb96dcc3e701f9d23ae235a08c97d84d648960171ae10073d9ab6c8f29c",
+          "lines": [
+            39,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-09",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Finite normal-form checks and bounded graph rewriting moved from the PFP Python mathematics context.",
+      "scope": "omega_solvers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/mod.rs",
+          "sha256": "c700b49c1a558f95f771ee87d7806a3a08c73192a5ec7729409ae6873d5540bf",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A refusal is a decided answer, never a fallback.",
+      "scope": "omega_solvers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/mod.rs",
+          "sha256": "c700b49c1a558f95f771ee87d7806a3a08c73192a5ec7729409ae6873d5540bf",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A typed refusal with a stable code and the retired Python message.",
+      "scope": "omega_solvers::Refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/mod.rs",
+          "sha256": "c700b49c1a558f95f771ee87d7806a3a08c73192a5ec7729409ae6873d5540bf",
+          "lines": [
+            19,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Python-style renderings used in refusal and violation messages.",
+      "scope": "omega_solvers::pyrepr",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/pyrepr.rs",
+          "sha256": "746b28ae3823608d2f48e2fbad35f8b6d1b875fa90db9a2c769456744781993b",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Sets render sorted, so a message no longer depends on hash order.",
+      "scope": "omega_solvers::pyrepr",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/pyrepr.rs",
+          "sha256": "746b28ae3823608d2f48e2fbad35f8b6d1b875fa90db9a2c769456744781993b",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Functional dependencies over named attributes: closure, candidate keys, 1NF to BCNF checks, minimal cover, FD projection, Bernstein 3NF synthesis and the BCNF decomposition tree.",
+      "scope": "omega_solvers::relational",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/relational.rs",
+          "sha256": "1689a65b2e51ed55674535f3eb7e347f6e75f08d591ac1a7f80aeeba4382fa1a",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Dependency lists keep their given order; every set is sorted, so the first violation reported is the first in that order.",
+      "scope": "omega_solvers::relational",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/relational.rs",
+          "sha256": "1689a65b2e51ed55674535f3eb7e347f6e75f08d591ac1a7f80aeeba4382fa1a",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "All size-element combinations of items, in lexicographic index order.",
+      "scope": "omega_solvers::relational::combinations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/relational.rs",
+          "sha256": "1689a65b2e51ed55674535f3eb7e347f6e75f08d591ac1a7f80aeeba4382fa1a",
+          "lines": [
+            82,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Dependencies implied on each sub-schema, before the preservation test.",
+      "scope": "omega_solvers::relational::projected_dependencies",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/relational.rs",
+          "sha256": "1689a65b2e51ed55674535f3eb7e347f6e75f08d591ac1a7f80aeeba4382fa1a",
+          "lines": [
+            494,
+            495
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-18",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Topological simplex normal form (TSNF) on a cell complex up to dimension three: canonical simplex order, boundary nilpotency, Smith invariant factors, Betti numbers and the Euler-Poincare check.",
+      "scope": "omega_solvers::tsnf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/tsnf.rs",
+          "sha256": "aea6aae28e0c15b3cb1259c27fdea740472c0f32ff2f14f1040255914bb4f12f",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0121-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Integer arithmetic is checked; an overflow is a refusal, not a wrap.",
+      "scope": "omega_solvers::tsnf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/tsnf.rs",
+          "sha256": "aea6aae28e0c15b3cb1259c27fdea740472c0f32ff2f14f1040255914bb4f12f",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/finite_dpo.rs",
+      "lines": [
+        9,
+        12
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/micnf.rs",
+      "lines": [
+        8,
+        14
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/pyrepr.rs",
+      "lines": [
+        6,
+        7
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/relational.rs",
+      "lines": [
+        8,
+        11
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/tsnf.rs",
+      "lines": [
+        7,
+        9
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    }
+  ]
+}

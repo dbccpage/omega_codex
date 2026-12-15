@@ -1,0 +1,468 @@
+{
+  "batch_id": "B0303",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0303-01",
+      "kind": "design_decision",
+      "modality": "test",
+      "statement": "This host suite imports operad_host and integer_sum_judge from pfp.infrastructure, and WF2 and WF3 from pfp.workflows.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            13,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The host binary is a file. Its identity keys are name, version, and canon. The name is pfp_operads and the canon is core.operad-canon.v1.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            31,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "The module docstring names a cargo build in code/rust. The tests do not check that directory."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The binary is taken from the environment, then from PATH by name, then from a checkout build. If none exist the error is OPERAD_HOST_NOT_FOUND.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            38,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-04",
+      "kind": "obstruction",
+      "modality": "test",
+      "statement": "A missing binary is OPERAD_HOST_DID_NOT_RUN. Non-JSON output, or judge with no outcome, is OPERAD_HOST_NO_OUTCOME. A NaN case raises ValueError.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            55,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Integer sum 17, 25, and -4 accepts total 38 as PASS and rejects 39 as FAIL with reason Incorrect integer sum. An unknown checker is REFUSED.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            69,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-06",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The Python integer-sum judge agrees on exact sums, including values past 10 to the 120. A float, string, bool, extra field, bare int, or None is incorrect.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            80,
+            86
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "WF2 records HOST_ACCEPTED, no structure errors, operation sum typed as integer_list_sum, and ddc trace T.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            89,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Source colours Z and target Z stay HOST_ACCEPTED with no structure errors, but the operation is untyped and licensed_as is null.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            97,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-09",
+      "kind": "obstruction",
+      "modality": "test",
+      "statement": "A ddc move naming operad product reports UNKNOWN_OPERAD_REF:t1. Status is PROVIDER_COMPLETED and WF2_OPERAD_STRUCTURE, while the task stays HOST_ACCEPTED.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            105,
+            111
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-10",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A prepared run manifest binds operad_host to the live identity, and its sources include infrastructure/operad_host.py.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            114,
+            119
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A schema-valid mining answer is accepted. Its first candidate is typed as integer_list_sum at pointer /answer/operad_candidates/0.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            126,
+            137
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Mining errors follow the reply order: numerical guidance is forbidden first in failure_triggers, then in the candidate operation.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            140,
+            149
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-13",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A mining reply that failed its schema is not screened. Freezing that attachment raises WF3_MINING_NOT_SCREENED.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            152,
+            156
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The solver schema pins operad_id sum when a licensed integer-list candidate is present. A list without that license raises WF3_MINED_INTEGER_LIST_OPERATION_REQUIRED.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            159,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "L2 recheck matches the workflow's grounded slots. An invented operad id is UNBOUND_INTEGER_LIST_OPERATION. An invalid schema leaves grounding validity null.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            168,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-16",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Host reuse returns the repeated id again. Typing licenses the mined integer-list candidate and leaves the binary Integer pair unlicensed.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            181,
+            188
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-17",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Witness total 4 against values 1 and 2 is PASS with record kind failure. Total 3 is REFUSED with code NOT_A_FAILURE.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            191,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0303-18",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Only the host ledger writes the file. The first append is seq 0. The same id is REFUSED DUPLICATE_ID, leaving one line and an empty admitted list.",
+      "scope": "symbol-game pfp operad host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/symbol_game/pfp/workflows/tests/test_operad_host.py",
+          "sha256": "12434fda7a889e96ed8d6c6b42f83169a06fa5365b5df3fcf758304379cc621e",
+          "lines": [
+            199,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

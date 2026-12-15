@@ -1,0 +1,570 @@
+{
+  "batch_id": "B0373",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0373-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One round runs eight PFP stages. The host evaluates stage 5 and routes after stage 8. A refused command leaves state unchanged.",
+      "scope": "research state machine",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A checkpoint carries the whole state and its digest. Resume re-verifies mission, ledger, and tape. A model cannot supply the checkpoint.",
+      "scope": "checkpoint",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            9,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-03",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A finished run refuses RUN_FINISHED. Commands that need an open round refuse ROUND_NOT_OPEN.",
+      "scope": "live run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            266,
+            281
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Next action is finish, begin the next round, host-evaluate stage 5, route after stage 8, or dispatch the expected stage.",
+      "scope": "next action",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            284,
+            308
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Host evaluation runs only after stage 4, against a frozen candidate, and a pass without evidence refuses PASS_WITHOUT_EVIDENCE.",
+      "scope": "host evaluation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            609,
+            669
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A route is stale when the candidate, source, checker policy, frozen digest, or mission digest differs from the review binding.",
+      "scope": "stale binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            770,
+            787
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A stale round does not raise the stall count or replace the residual key used by the next fresh round.",
+      "scope": "stale stall",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            685,
+            686
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Resume accepts only schema omega.woland.research_loop.checkpoint.v1 with authority_effect None and a matching unkeyed state digest.",
+      "scope": "resume",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            980,
+            1008
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The state-machine fence denies authority promotion outside declared finite bounds.",
+      "scope": "state fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+          "sha256": "0fa71c82170f18d90dd40d0980b8942fef9cb17fa72f731ce30d12404f025d46",
+          "lines": [
+            1078,
+            1079
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Research policy classifies claims, derives obligations, plans stages, and validates transitions. Its receipt check refuses and never accepts.",
+      "scope": "research policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_policy.rs",
+          "sha256": "a488a65d23c4fed6584a92c0675a317463e211f6c6611046a2b7ecf99b6a7407",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-toy LEAN class is mechanization with ceiling MECHANIZED_CORE_ONLY. Scope, fence, and nonclaim classes use ceiling SCOPE_FENCE.",
+      "scope": "claim classification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_policy.rs",
+          "sha256": "a488a65d23c4fed6584a92c0675a317463e211f6c6611046a2b7ecf99b6a7407",
+          "lines": [
+            84,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Obligations follow claim kind. A toy class or a nonempty lean_na_reason marks lean obligations not_applicable.",
+      "scope": "obligations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_policy.rs",
+          "sha256": "a488a65d23c4fed6584a92c0675a317463e211f6c6611046a2b7ecf99b6a7407",
+          "lines": [
+            118,
+            169
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A transition with authority_effect other than None refuses ILLEGAL_AUTHORITY_EFFECT. The first failing rule wins.",
+      "scope": "transition authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_policy.rs",
+          "sha256": "a488a65d23c4fed6584a92c0675a317463e211f6c6611046a2b7ecf99b6a7407",
+          "lines": [
+            276,
+            289
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-14",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A proposer cannot emit PASS, an evaluator cannot mutate or promote, and only an authorizer may promote or ACCEPT.",
+      "scope": "role separation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_policy.rs",
+          "sha256": "a488a65d23c4fed6584a92c0675a317463e211f6c6611046a2b7ecf99b6a7407",
+          "lines": [
+            311,
+            325
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "ACCEPT is fenced until external validator P3-07D. An agent or sentinel operator is refused, and GlobalGreen is refused.",
+      "scope": "authorization receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_policy.rs",
+          "sha256": "a488a65d23c4fed6584a92c0675a317463e211f6c6611046a2b7ecf99b6a7407",
+          "lines": [
+            358,
+            398
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A REJECT receipt answers HUMAN_PROMOTION_REFUSED. A HOLD with an empty result token answers AWAITING_HUMAN_PROMOTION.",
+      "scope": "authorization result",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_policy.rs",
+          "sha256": "a488a65d23c4fed6584a92c0675a317463e211f6c6611046a2b7ecf99b6a7407",
+          "lines": [
+            411,
+            419
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Act VI records residual declarations and injected failure history. Recorded history is not host-reproduced antibody admission.",
+      "scope": "residual ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_ledger.rs",
+          "sha256": "e86e61da6fdae27b9c1dc371b85ad12eb862cd5f6930bf253b97d01725449571",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The residual ledger is built before any failure history is written, so a refused run leaves no antibody records.",
+      "scope": "act VI order",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_ledger.rs",
+          "sha256": "e86e61da6fdae27b9c1dc371b85ad12eb862cd5f6930bf253b97d01725449571",
+          "lines": [
+            46,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An exact joint zero is CLEARED, a measured obstruction is BOUNDED_RESIDUAL, and an unmeasured one is NOT_MEASURED.",
+      "scope": "measurement status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_ledger.rs",
+          "sha256": "e86e61da6fdae27b9c1dc371b85ad12eb862cd5f6930bf253b97d01725449571",
+          "lines": [
+            113,
+            120
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An obstruction record uses exact repair letter E. Its schema records authority_effect None.",
+      "scope": "obstruction record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_ledger.rs",
+          "sha256": "e86e61da6fdae27b9c1dc371b85ad12eb862cd5f6930bf253b97d01725449571",
+          "lines": [
+            172,
+            188
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0373-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The residual-ledger fence denies authority promotion outside declared finite bounds.",
+      "scope": "residual fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_ledger.rs",
+          "sha256": "e86e61da6fdae27b9c1dc371b85ad12eb862cd5f6930bf253b97d01725449571",
+          "lines": [
+            223,
+            224
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+      "lines": [
+        1076,
+        1076
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/state.rs",
+      "lines": [
+        1081,
+        1198
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord7dadc81e capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_ledger.rs",
+      "lines": [
+        221,
+        221
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_ledger.rs",
+      "lines": [
+        226,
+        343
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord8ed96f37 capacity scaffold."
+    }
+  ]
+}

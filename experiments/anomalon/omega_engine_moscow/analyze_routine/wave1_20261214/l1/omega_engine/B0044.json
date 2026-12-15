@@ -1,0 +1,783 @@
+{
+  "batch_id": "B0044",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0044-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Liu-Chandrasekharan-Kaul loop sign: eta(l) = (-1)^(n_t + n_b/2 + 1).",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            12,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Unsupported Hamiltonian family: family id.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            404,
+            404
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "LCK loop extraction requires a bipartite lattice declaration.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            406,
+            406
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Loop bond count must be even, got bond count.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            408,
+            408
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Global site shuttle path_length must be positive, got path length.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            414,
+            414
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Meron mask meron mask is outside loop_count loop count.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            416,
+            416
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Expected orientation entries, got actual.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            418,
+            418
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Loop graph edge targets target, outside vertex count vertex count.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            420,
+            420
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Loop graph vertex has indegree, expected 1.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            426,
+            426
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Expected loop sign-evidence entries, got actual.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            428,
+            428
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Loop index temporal-boundary parity is actual, expected.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            436,
+            436
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Loop index bond-permutation parity is actual, expected.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            442,
+            442
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Loop index closure-permutation parity is actual, expected 1.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            448,
+            448
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Operator packet row source vertex is outside vertex count vertex count.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            450,
+            452
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Operator packet source vertex source vertex appears multiplicity times, expected 1.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            458,
+            460
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Operator packet row has non-positive local absolute matrix element weight.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            465,
+            465
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Operator packet local absolute weight product overflowed at row.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            467,
+            467
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Symbolic local row has invalid state role two-site spin state.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            469,
+            469
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Symbolic H_U onsite row must declare onsite_site.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            480,
+            480
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Symbolic H_U onsite row has invalid onsite_site site.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            482,
+            482
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Physical transport row targets vertex target vertex; spin target state row target state does not match successor source state successor source state.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            484,
+            486
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Global transport row has role occupancy length actual, expected site_count expected.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            494,
+            496
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Global transport row local site is outside site_count site count.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            510,
+            510
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-24",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Global H_U row must declare hu_site.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            522,
+            522
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-25",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Global H_U row hu_site hu site is not one of local sites left site, right site.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            524,
+            526
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-26",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Global non-H_U row must not declare hu_site.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            533,
+            533
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-27",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Global transport row targets vertex target vertex; spin site target occupancy row target occupancy does not match successor source occupancy successor source occupancy.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            535,
+            537
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-28",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Orientation has non-positive absolute weight.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            546,
+            546
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-29",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Orientation weight is actual, expected.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            548,
+            548
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-30",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Orientation sign is actual, expected.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            554,
+            554
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0044-31",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Observable is not invariant under candidate meron flip: left -> right.",
+      "scope": "omega_certifiers/src/meron_hamiltonian_bridge.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "aa781e9cfb07804a50936b204b7bb585f897a960ba47de92eccf2254b7479797",
+          "lines": [
+            562,
+            562
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

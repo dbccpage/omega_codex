@@ -1,0 +1,860 @@
+{
+  "batch_id": "B0069",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0069-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Adapter classifications are advisory; only host-observed evidence selects DetectorInadequate, NoRule, or RequiresLift terminal envelopes.",
+      "scope": "omega_engines/src/multipath_iterator.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+          "sha256": "20f013086bea0e60069fd3548c430d08ed36932f24fdf28eddde508689fb7759",
+          "lines": [
+            4068,
+            4069
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-02",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that rejects invalid boundary mutant.",
+      "scope": "omega_engines/src/multipath_iterator.rs rejects_invalid_boundary_mutant",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+          "sha256": "20f013086bea0e60069fd3548c430d08ed36932f24fdf28eddde508689fb7759",
+          "lines": [
+            4506,
+            4506
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_engines/src/multipath_iterator.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+          "sha256": "20f013086bea0e60069fd3548c430d08ed36932f24fdf28eddde508689fb7759",
+          "lines": [
+            4499,
+            4500
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-04",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Obstruction-native branch search over candidate residual transitions.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-05",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "This is the GOMC search surface that sits above the quantum diagnostics: candidates are evaluated by lexicographic obstruction descent (Phi_1, Gamma_2, Xi), then the positive improvement mass is mirrored into the residual-density branch proposal report.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The branch density is proposal bookkeeping only; every report carries AuthorityEffect::None.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-07",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Lower is better when both sides are present.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            18,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-08",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "One-based rank among branch proposals.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            121,
+            121
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that invalid points and labels reject.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs invalid_points_and_labels_reject",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            471,
+            471
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-10",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            512,
+            512
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_engines/src/obstruction_branch_search.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+          "sha256": "a05459a53f2a92f7a493e6c78ec1400f0a775e9264c865f4cf970e1f30f9f492",
+          "lines": [
+            266,
+            267
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-12",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Obstruction metrics types shared across the omega engine.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-13",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Extracted from obstruction_calculus::obstruction_runtime to allow both omega_governance and omega_engines to depend on these types without forbidden cross-crate import violations.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-14",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Joint obstruction metrics used by the runtime.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            7,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-15",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "phi_1 is not VerifiedExactPhi1 and gamma_2 is not ExactGamma2Result; exact CODA replay is required before assigning ObstructionDiagnosticClass or attempting authority certification.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            7,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Check that metric values are in their expected ranges.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            62,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-17",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Combined check: all values are finite AND in valid ranges.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            72,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Candidate-search verdict emitted by the floating evaluator.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            78,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-19",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "It is not an exact repair verdict and carries no authority.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            78,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A worse phi1 that still sits inside the diagnostic float band.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            85,
+            86
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-21",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This is not search acceptance and not authority.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            85,
+            86
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Thresholds used by the default evaluator.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            100,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-23",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Validate that all threshold values are finite and in expected ranges.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            130,
+            130
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-24",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Converts metrics into a scalar search score.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            152,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-25",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that is valid range rejects bad xi.",
+      "scope": "omega_engines/src/obstruction_metrics.rs is_valid_range_rejects_bad_xi",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            282,
+            282
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-26",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that thresholds validate rejects invalid.",
+      "scope": "omega_engines/src/obstruction_metrics.rs thresholds_validate_rejects_invalid",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            296,
+            296
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-27",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that score weights reject negative lambda gamma.",
+      "scope": "omega_engines/src/obstruction_metrics.rs score_weights_reject_negative_lambda_gamma",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            313,
+            313
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-28",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_engines/src/obstruction_metrics.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            341,
+            341
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0069-29",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_engines/src/obstruction_metrics.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+          "sha256": "df1d4f98a78a3075149605e1cee95ac63b7a33f168a479279560ed406b51f277",
+          "lines": [
+            186,
+            187
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+      "lines": [
+        4497,
+        4497
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+      "lines": [
+        4498,
+        4498
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+      "lines": [
+        4500,
+        4500
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/multipath_iterator.rs",
+      "lines": [
+        4501,
+        4501
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+      "lines": [
+        269,
+        353
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+      "lines": [
+        264,
+        264
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+      "lines": [
+        265,
+        265
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+      "lines": [
+        267,
+        267
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_branch_search.rs",
+      "lines": [
+        508,
+        508
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+      "lines": [
+        189,
+        273
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+      "lines": [
+        184,
+        184
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+      "lines": [
+        185,
+        185
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+      "lines": [
+        187,
+        187
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_engines/src/obstruction_metrics.rs",
+      "lines": [
+        337,
+        337
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

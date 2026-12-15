@@ -1,0 +1,238 @@
+{
+  "batch_id": "B0179",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0179-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Phi_1 zero and Gamma_2 zero is ExactCoboundary. Phi_1 positive and Gamma_2 zero is ClosedNonExactClass. Gamma_2 positive with Phi_1 positive is NonClosedEdgeData. Phi_1 zero with Gamma_2 positive is IMPOSSIBLE_PROFILE.",
+      "scope": "prompt cochain disposition",
+      "assumptions": ["The complex already satisfies d1 times d0 equals zero."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/cochain.rs",
+          "sha256": "b52d0ffd934db1ae04e8a48a335921d68dad7b62a0a3efc100b340311cdf278c",
+          "lines": [1, 21]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/cochain.rs",
+          "sha256": "b52d0ffd934db1ae04e8a48a335921d68dad7b62a0a3efc100b340311cdf278c",
+          "lines": [612, 661]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0179-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Prime 000 refuses a declared source hash whose bytes are missing or whose SHA-256 disagrees. Prime 001 refuses a changed or omitted protected answer. Prime 002 refuses a zero remaining budget.",
+      "scope": "cochain prime triad",
+      "assumptions": ["AuthorityEffect on this module is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/cochain.rs",
+          "sha256": "b52d0ffd934db1ae04e8a48a335921d68dad7b62a0a3efc100b340311cdf278c",
+          "lines": [286, 380]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0179-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Evaluation admits the triad, checks dimensions, requires d1 times d0 equals zero, then classifies Phi_1 and Gamma_2. A failed Phi_1 certificate is PHI1_CERTIFICATE_INVALID.",
+      "scope": "prompt cochain evaluate",
+      "assumptions": ["A present remaining budget spends one unit inside admission."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/cochain.rs",
+          "sha256": "b52d0ffd934db1ae04e8a48a335921d68dad7b62a0a3efc100b340311cdf278c",
+          "lines": [664, 730]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0179-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Task and run-root digests are keyless. The host keeps no state, so a caller who rebuilds the root and both expected digests is unconstrained. AuthorityEffect is None.",
+      "scope": "code-change run root",
+      "assumptions": ["Woland is the intended holder of the create-time digest."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change.rs",
+          "sha256": "0a162b4edf2edd5a9c6b5be02002b97db83d73d39ac59d1ddf98992b4e1ece92",
+          "lines": [1, 30]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change.rs",
+          "sha256": "0a162b4edf2edd5a9c6b5be02002b97db83d73d39ac59d1ddf98992b4e1ece92",
+          "lines": [203, 227]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0179-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "verify_run_root_binding re-derives the task digest and the rolling patch chain. A foreign schema, authority_effect other than None, or a mismatched expected task digest is refused.",
+      "scope": "code-change binding check",
+      "assumptions": ["Candidate ids, patch ids, and recorded digests must correspond one to one."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change.rs",
+          "sha256": "0a162b4edf2edd5a9c6b5be02002b97db83d73d39ac59d1ddf98992b4e1ece92",
+          "lines": [251, 322]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0179-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Owned paths must be nonempty and disjoint from protected paths. Required gates must be a nonempty sorted unique subset of gate_ownership, gate_protected, and gate_syntax.",
+      "scope": "code-change create validation",
+      "assumptions": ["Unknown required gates are request-invalid."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change/commands.rs",
+          "sha256": "6273498c556551524cfe3ff531d0cf140002de91ae834e7d92d0ae59cb2317d5",
+          "lines": [1, 49]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0179-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Gate evaluation rechecks the caller's task digest and rolling digest, then hashes patch bytes against the digest recorded at submit. Each native receipt carries authority_effect None.",
+      "scope": "code-change gate evaluation",
+      "assumptions": ["The artifact's own patch_sha256 is caller-supplied."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change/commands.rs",
+          "sha256": "6273498c556551524cfe3ff531d0cf140002de91ae834e7d92d0ae59cb2317d5",
+          "lines": [194, 219]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change/commands.rs",
+          "sha256": "6273498c556551524cfe3ff531d0cf140002de91ae834e7d92d0ae59cb2317d5",
+          "lines": [301, 367]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0179-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An empty or unowned touch fails gate_ownership as REFUSAL_TOUCHED_OUTSIDE_OWNED. A touch inside a protected root fails gate_protected as REFUSAL_PROTECTED_FILE_PATCHED.",
+      "scope": "native patch gates",
+      "assumptions": ["Containment uses is_path_contained_in_root."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change/commands.rs",
+          "sha256": "6273498c556551524cfe3ff531d0cf140002de91ae834e7d92d0ae59cb2317d5",
+          "lines": [222, 299]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change.rs",
+      "lines": [33, 62],
+      "kind": "boilerplate",
+      "note": "Unused BoundaryError alias and CheckedInvariantExt panicking through unreachable."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change.rs",
+      "lines": [328, 418],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord1add80d6 try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change.rs",
+      "lines": [419, 444],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change.rs",
+      "lines": [421, 421],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change/commands.rs",
+      "lines": [369, 459],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord1f23c82a try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change/commands.rs",
+      "lines": [460, 491],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/code_change/commands.rs",
+      "lines": [462, 462],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/cochain.rs",
+      "lines": [733, 737],
+      "kind": "boilerplate",
+      "note": "Origin banner immediately before real disposition tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/cochain.rs",
+      "lines": [737, 737],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    }
+  ]
+}

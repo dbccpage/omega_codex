@@ -1,0 +1,563 @@
+{
+  "batch_id": "B0362",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0362-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The source-contract profile is finite. Host observations are signed against a pinned policy, not as mathematical truth or execution authority.",
+      "scope": "source contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates_source_contract.rs",
+          "sha256": "a8afb9ca6f3a050bc4608be91847e0c9b026cc406542fd4d80954cd9d766401b",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A signed witness must be real SignedEvidence, match the configured issuer and outcome, and cover the exact evidence bytes.",
+      "scope": "signed evidence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates_source_contract.rs",
+          "sha256": "a8afb9ca6f3a050bc4608be91847e0c9b026cc406542fd4d80954cd9d766401b",
+          "lines": [
+            374,
+            409
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-03",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "On a repeated edge, a missing descent observation is INTERGATE_DESCENT_UNMEASURED. An explicit false observation is CURVATURE_OBSTRUCTION_DETECTED.",
+      "scope": "descent observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates_source_contract.rs",
+          "sha256": "a8afb9ca6f3a050bc4608be91847e0c9b026cc406542fd4d80954cd9d766401b",
+          "lines": [
+            845,
+            871
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A malformed supplied operand blocks before missing measurements can hide it. Absent required observations hold with no transition admission.",
+      "scope": "measured source output",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates_source_contract.rs",
+          "sha256": "a8afb9ca6f3a050bc4608be91847e0c9b026cc406542fd4d80954cd9d766401b",
+          "lines": [
+            1101,
+            1132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The source contract does not claim authority promotion outside declared finite bounds.",
+      "scope": "source contract fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates_source_contract.rs",
+          "sha256": "a8afb9ca6f3a050bc4608be91847e0c9b026cc406542fd4d80954cd9d766401b",
+          "lines": [
+            1177,
+            1178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "JCS here is an RFC 8785 subset: sorted objects, no insignificant whitespace, and no IEEE numbers. AuthorityEffect is None.",
+      "scope": "JCS subset",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/jcs.rs",
+          "sha256": "6fad6b5500536e713583e384d62c0e23426483ba3d3ddf41ede27fa69089e993",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Dialectic limits are 65536 bytes, depth 32, and 4096 nodes. Each limit must be positive and fit the byte budget, including twice the depth.",
+      "scope": "dialectic JCS limits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/jcs.rs",
+          "sha256": "6fad6b5500536e713583e384d62c0e23426483ba3d3ddf41ede27fa69089e993",
+          "lines": [
+            6,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. JCS does not claim authority promotion outside declared finite bounds.",
+      "scope": "JCS fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/jcs.rs",
+          "sha256": "6fad6b5500536e713583e384d62c0e23426483ba3d3ddf41ede27fa69089e993",
+          "lines": [
+            51,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The journal is a pure write-ahead vocabulary and an ordered crash inventory for a single writer.",
+      "scope": "bout journal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal.rs",
+          "sha256": "df420581775ba14263dbde3f1db3eee7857932011c2ed3a7cebbb53ce3fb63a6",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A new journal entry starts at sequence zero with authority_effect None. Checkpoint reporting does not grant dispatch permission.",
+      "scope": "journal entry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal.rs",
+          "sha256": "df420581775ba14263dbde3f1db3eee7857932011c2ed3a7cebbb53ce3fb63a6",
+          "lines": [
+            49,
+            58
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal.rs",
+          "sha256": "df420581775ba14263dbde3f1db3eee7857932011c2ed3a7cebbb53ce3fb63a6",
+          "lines": [
+            65,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A started bout with no terminal entry is unterminated. Its crash record is CRASHED_UNKNOWN and assumes a single writer.",
+      "scope": "unterminated bouts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal.rs",
+          "sha256": "df420581775ba14263dbde3f1db3eee7857932011c2ed3a7cebbb53ce3fb63a6",
+          "lines": [
+            94,
+            154
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The journal vocabulary does not claim authority promotion outside declared finite bounds.",
+      "scope": "journal fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal.rs",
+          "sha256": "df420581775ba14263dbde3f1db3eee7857932011c2ed3a7cebbb53ce3fb63a6",
+          "lines": [
+            159,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The JSONL journal is fsynced. A damaged line is read and is not promoted to an event.",
+      "scope": "journal store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Append writes authority effect, bout, detail, kind, clock time, sequence, and task, then flushes and syncs the line.",
+      "scope": "journal append",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            74,
+            89
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            92,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing journal reads as empty. A non-UTF-8, non-object, or unknown-kind line becomes JournalLineUnreadable with its digest.",
+      "scope": "damaged journal lines",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            101,
+            113
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            200,
+            211
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            120,
+            127
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Replay keeps completed act ids, the latest sequence and state digest, and sets crash_detected when any line is unreadable.",
+      "scope": "WAL bout replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            260,
+            296
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-17",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A torn final line does not erase committed acts. Replay still reports those acts and crash_detected.",
+      "scope": "torn journal test",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            318,
+            342
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0362-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The journal store does not claim authority promotion outside declared finite bounds.",
+      "scope": "journal store fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+          "sha256": "8457692933a191faf6b8bf9853f05a129e3cab25d2dd4ff6c6defe0a92782e12",
+          "lines": [
+            301,
+            302
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates_source_contract.rs",
+      "lines": [
+        1175,
+        1175
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates_source_contract.rs",
+      "lines": [
+        1180,
+        1343
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordfb93ae90 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/jcs.rs",
+      "lines": [
+        49,
+        49
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/jcs.rs",
+      "lines": [
+        54,
+        179
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecorded43b783 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal.rs",
+      "lines": [
+        157,
+        157
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal.rs",
+      "lines": [
+        162,
+        273
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord5ec621d7 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+      "lines": [
+        299,
+        299
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/journal_store.rs",
+      "lines": [
+        304,
+        315
+      ],
+      "kind": "hype",
+      "note": "Mutation-accounting stamp and dummy mutant test are not journal laws."
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "batch_id": "B0109",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0109-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Each control's observation must carry the expectation's exact custody binding; outputs are compared as sorted, unique, non-zero SHA-256 digest lists.",
+      "scope": "omega_policy::refute",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/refute.rs",
+          "sha256": "51da69d3acdaa73caa65d1d5fda0e7606007efc9c3819716197b84de5c0ba471",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The disposition is SURVIVED only when every control matched, and a bank must hold both polarities.",
+      "scope": "omega_policy::refute",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/refute.rs",
+          "sha256": "51da69d3acdaa73caa65d1d5fda0e7606007efc9c3819716197b84de5c0ba471",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Lowercase 64-hex digest that is not all zeros.",
+      "scope": "omega_policy::refute::require_sha256",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/refute.rs",
+          "sha256": "51da69d3acdaa73caa65d1d5fda0e7606007efc9c3819716197b84de5c0ba471",
+          "lines": [
+            57,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Join the control plan to its observations and derive one disposition.",
+      "scope": "omega_policy::refute::assess",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/refute.rs",
+          "sha256": "51da69d3acdaa73caa65d1d5fda0e7606007efc9c3819716197b84de5c0ba471",
+          "lines": [
+            168,
+            169
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A refusal is a decided answer (status REFUSED with its code), not a transport failure.",
+      "scope": "omega_policy::refute::assess_wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/refute.rs",
+          "sha256": "51da69d3acdaa73caa65d1d5fda0e7606007efc9c3819716197b84de5c0ba471",
+          "lines": [
+            250,
+            254
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "VERIFY: replay a surviving subject under a bound preflight.",
+      "scope": "omega_policy::verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/verify.rs",
+          "sha256": "8d2ef442ea1fb5fd20812775f215e2eec6e0d5fa31f15c32a30b0a258c1b6503",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The preflight digest is recomputed from the request and decision, so a decision flipped to ALLOW after binding is refused as INVALID_PREFLIGHT.",
+      "scope": "omega_policy::verify",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/verify.rs",
+          "sha256": "8d2ef442ea1fb5fd20812775f215e2eec6e0d5fa31f15c32a30b0a258c1b6503",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Derive the disposition from the observation; the caller never names it.",
+      "scope": "omega_policy::verify::assess",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/verify.rs",
+          "sha256": "8d2ef442ea1fb5fd20812775f215e2eec6e0d5fa31f15c32a30b0a258c1b6503",
+          "lines": [
+            318,
+            319
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The checks run before the verification runtime may be called.",
+      "scope": "omega_policy::verify::gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/verify.rs",
+          "sha256": "8d2ef442ea1fb5fd20812775f215e2eec6e0d5fa31f15c32a30b0a258c1b6503",
+          "lines": [
+            372,
+            375
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "None means proceed; otherwise the refused assessment to record.",
+      "scope": "omega_policy::verify::gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/verify.rs",
+          "sha256": "8d2ef442ea1fb5fd20812775f215e2eec6e0d5fa31f15c32a30b0a258c1b6503",
+          "lines": [
+            372,
+            375
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "{\"request\", \"decision\", \"preflight_digest\"?} -> recomputed digest and integrity.",
+      "scope": "omega_policy::verify::preflight_wire_outcome",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/verify.rs",
+          "sha256": "8d2ef442ea1fb5fd20812775f215e2eec6e0d5fa31f15c32a30b0a258c1b6503",
+          "lines": [
+            524,
+            525
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Object with exactly the named keys, or the given refusal code.",
+      "scope": "omega_policy::wire::exact_object",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/wire.rs",
+          "sha256": "4c5e14b879ba81e18663a6e2451943f0ab8fdeb1570604f2cd7d50791ffe83a6",
+          "lines": [
+            24,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact authority is emitted only from replayed finite rational evidence.",
+      "scope": "omega_policy::trichotomy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+          "sha256": "7e08b8d02cabd1900e609cdf253be25c181b39442d86a1f5f80b301422986bd4",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Downstream packet code can require this type and therefore cannot promote a floating heuristic to exact trichotomy.",
+      "scope": "omega_policy::trichotomy::CertifiedExactTrichotomy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+          "sha256": "7e08b8d02cabd1900e609cdf253be25c181b39442d86a1f5f80b301422986bd4",
+          "lines": [
+            35,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Digest the canonical residual and repair map, without floating-point conversion.",
+      "scope": "omega_policy::trichotomy::phi1_evidence_digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+          "sha256": "7e08b8d02cabd1900e609cdf253be25c181b39442d86a1f5f80b301422986bd4",
+          "lines": [
+            74,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The Gamma2 evidence must be computed from the same residual and repair map as the verified Phi1 certificate.",
+      "scope": "omega_policy::trichotomy::classify_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+          "sha256": "7e08b8d02cabd1900e609cdf253be25c181b39442d86a1f5f80b301422986bd4",
+          "lines": [
+            94,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_policy::trichotomy::BoundaryRecordbbecb7f7",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+          "sha256": "7e08b8d02cabd1900e609cdf253be25c181b39442d86a1f5f80b301422986bd4",
+          "lines": [
+            128,
+            131
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-18",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_policy::trichotomy::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+          "sha256": "7e08b8d02cabd1900e609cdf253be25c181b39442d86a1f5f80b301422986bd4",
+          "lines": [
+            155,
+            156
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-19",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_policy::trichotomy::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+          "sha256": "7e08b8d02cabd1900e609cdf253be25c181b39442d86a1f5f80b301422986bd4",
+          "lines": [
+            175,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact guards for using a computed Xi diagnostic.",
+      "scope": "omega_policy::xi_gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+          "sha256": "6267dcb9412bba7fa722be86e92da6f1a25df293e963dababc5059737e1022c9",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_policy::xi_gate::BoundaryRecord0cb6fa68",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+          "sha256": "6267dcb9412bba7fa722be86e92da6f1a25df293e963dababc5059737e1022c9",
+          "lines": [
+            27,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-22",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_policy::xi_gate::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+          "sha256": "6267dcb9412bba7fa722be86e92da6f1a25df293e963dababc5059737e1022c9",
+          "lines": [
+            54,
+            55
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0109-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_policy::xi_gate::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+          "sha256": "6267dcb9412bba7fa722be86e92da6f1a25df293e963dababc5059737e1022c9",
+          "lines": [
+            74,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/refute.rs",
+      "lines": [
+        9,
+        11
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/verify.rs",
+      "lines": [
+        10,
+        12
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/pr_audit/wire.rs",
+      "lines": [
+        8,
+        11
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+      "lines": [
+        7,
+        14
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+      "lines": [
+        123,
+        123
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+      "lines": [
+        124,
+        124
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+      "lines": [
+        125,
+        125
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+      "lines": [
+        126,
+        126
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/trichotomy.rs",
+      "lines": [
+        473,
+        473
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+      "lines": [
+        22,
+        22
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+      "lines": [
+        23,
+        23
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+      "lines": [
+        24,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+      "lines": [
+        25,
+        25
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_policy/src/xi_gate.rs",
+      "lines": [
+        163,
+        163
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

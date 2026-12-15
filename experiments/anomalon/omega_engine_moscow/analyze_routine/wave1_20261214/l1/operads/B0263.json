@@ -1,0 +1,148 @@
+{
+  "batch_id": "B0263",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0263-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A boundary reply takes exactly one action. Unclosed values admit a refusal naming that face, closed non-exact values admit a lift, and exact values admit a restart.",
+      "scope": "WF40 boundary tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf40.rs",
+          "sha256": "f8dc3565435f54ba80579898a8c3faed237a0f048ab08e954cdee3fe9e5775a6",
+          "lines": [
+            380,
+            413
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf40.rs",
+          "sha256": "f8dc3565435f54ba80579898a8c3faed237a0f048ab08e954cdee3fe9e5775a6",
+          "lines": [
+            502,
+            540
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf40.rs",
+          "sha256": "f8dc3565435f54ba80579898a8c3faed237a0f048ab08e954cdee3fe9e5775a6",
+          "lines": [
+            640,
+            692
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0263-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A seed with other measured values is a new problem. A restart must keep at least one shown receipt and no receipt that was not shown.",
+      "scope": "WF40 restart seed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf40.rs",
+          "sha256": "f8dc3565435f54ba80579898a8c3faed237a0f048ab08e954cdee3fe9e5775a6",
+          "lines": [
+            782,
+            875
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0263-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A trace of eight steps is read and one of nine is not. A hidden obstruction and a false obstruction are both refused. A conclusion is read from the second name to the first.",
+      "scope": "WF42 trace tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf42.rs",
+          "sha256": "2f3df417075487e9e69d745d254b2a9722f18c7de759cdf3a29b52edca6dbca9",
+          "lines": [
+            236,
+            254
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf42.rs",
+          "sha256": "2f3df417075487e9e69d745d254b2a9722f18c7de759cdf3a29b52edca6dbca9",
+          "lines": [
+            290,
+            306
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf42.rs",
+          "sha256": "2f3df417075487e9e69d745d254b2a9722f18c7de759cdf3a29b52edca6dbca9",
+          "lines": [
+            420,
+            442
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0263-04",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A decimal anywhere in the certificate is refused before the types are read. A right solution that is not in lowest terms is refused.",
+      "scope": "WF44 type-before-equation tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf44.rs",
+          "sha256": "407c13f0bde5cb04c34bd36890543dbf48da1fa5148e1b930cf471babbb8dd94",
+          "lines": [
+            380,
+            406
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf44.rs",
+          "sha256": "407c13f0bde5cb04c34bd36890543dbf48da1fa5148e1b930cf471babbb8dd94",
+          "lines": [
+            431,
+            475
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

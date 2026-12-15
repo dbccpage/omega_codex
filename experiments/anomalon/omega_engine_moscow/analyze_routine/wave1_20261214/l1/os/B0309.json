@@ -1,0 +1,843 @@
+{
+  "batch_id": "B0309",
+  "structure": "os",
+  "records": [
+    {
+      "id": "os-B0309-01",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "OEOS is the host substrate under the Woland stage. domain/arena.py is solver admission, not that stage arena. OEOS is canonical; OE-OS is legacy spelling.",
+      "scope": "OEOS package identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [1, 12]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-02",
+      "kind": "law",
+      "modality": "design",
+      "statement": "OEOS owns filesystem, CAS, network, database, and provider adapters; process, quota, cancellation, and sandbox profiles; composition roots, entrypoints, deployment, and host capabilities.",
+      "scope": "OEOS ownership",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [14, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "OEOS does not own mathematical objects, evidence promotion, evaluator verdicts, kernel ActionLicense values, or Engine transition authority. Host capabilities do not convert into ActionLicense values.",
+      "scope": "OEOS non-ownership",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [7, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [25, 33]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-04",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The package map marks domain as the implemented v1 kernel, application as effect-free, infrastructure and entrypoints as local V1, and live composition as still staged.",
+      "scope": "OEOS package map",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [35, 46]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Table paths say omega_engine_operating_system, not os/anomalon_main."]
+    },
+    {
+      "id": "os-B0309-05",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "TaskEnvelopeV1 binds repository, exact HEAD, encrypted request reference, requested skills, action limits, idempotency key, and policy digest.",
+      "scope": "governed task envelope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [48, 52]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-06",
+      "kind": "law",
+      "modality": "design",
+      "statement": "State changes, hash-chained events, and outbox intents persist atomically. Executor success enters VERIFYING, and only an injected independent verifier can produce COMPLETED.",
+      "scope": "governed task lifecycle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [52, 54]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-07",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "A bounded FIFO never evicts an older task to admit a new one. Cancellation stays distinct from failure or unknown worker status.",
+      "scope": "task queue and cancellation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [54, 56]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-08",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "The loopback factory exposes only task create, get, event stream, input, cancel, outcome, capabilities, and doctor. The old internal control plane and direct Woland or SBE routes are removed.",
+      "scope": "loopback API surface",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [58, 71]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-09",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "EncryptedArtifactRefV1 carries only plaintext SHA-256, encrypted-envelope digest, artifact schema, protector identity, and exact byte length.",
+      "scope": "encrypted artifact reference",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [73, 76]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-10",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The encrypted CAS writes canonical envelopes atomically under ignored _intelligence/_oeos/artifacts and replays envelope digest, metadata, protector authentication, length, and plaintext digest.",
+      "scope": "encrypted artifact CAS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [77, 80]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-11",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Raw prompts, responses, and worker streams are not task-record fields. Live composition accepts only the Windows DPAPI CurrentUser protector and rejects the fixture-only protector.",
+      "scope": "local custody seam",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [80, 85]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-12",
+      "kind": "law",
+      "modality": "design",
+      "statement": "LocalOeosDaemon requires the OS checkout lease, binds an OS-chosen IPv4 loopback port, mints a new 384-bit bearer, and reads a body only after one exact bearer header.",
+      "scope": "local daemon authentication",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [87, 90]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-13",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Daemon state records only token digest, port, PID, epoch, and schema under a replayed current-user Windows DACL. Interactive API documentation routes are disabled.",
+      "scope": "daemon state file",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [91, 92]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-14",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A mutating lease checks Git top-level, GitHub origin, task HEAD, ignored OEOS state, and empty porcelain before and after the exclusive lock, and holds that lock through verification.",
+      "scope": "checkout lease",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [94, 97]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-15",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A read-only task gets READ_ONLY_NONCLAIM and no writer range. The Git adapter has no cleanup, stash, reset, checkout, branch, commit, or worktree operation.",
+      "scope": "checkout adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [97, 100]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-16",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The eight-stage artifact waist belongs to the whole Omega Engine system, not this package. Nineteen v1 host contracts stay proposed with runtime_enforcement false.",
+      "scope": "contract authority boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [102, 114]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-17",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Compiling the host-contract registry grants no runtime, evidentiary, licensing, or transition authority. The three program bridges do not move semantic, evaluation, or admission ownership into OEOS.",
+      "scope": "proposed host contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [111, 118]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-18",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Agent and skill YAML frontmatter is the only licence and operad declaration source. The compiler writes byte-identical catalog, signature, and slice files under the three operad roots.",
+      "scope": "capability catalog",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [120, 131]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-19",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Catalog executor bindings stay UNBOUND. Registration is not configuration, reachability, health, or authorization. Body prose cannot change the frontmatter licence digest.",
+      "scope": "capability catalog admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [132, 137]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-20",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The OEWAS adapter is not silently reinterpreted into the neutral OEOS raw-byte and semantic-ID domains. Its reader verifies the tracked capability catalog.",
+      "scope": "OEWAS compatibility boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/README.md",
+          "sha256": "3f922a0448aca7033c43c6242d65a145c280fc1ee967d00f8547235430f30d13",
+          "lines": [139, 144]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "OEWAS CAS proves byte integrity only. Digests are sha256 of the domain omega.oewas.cas.blob.v1 NUL plus exact payload bytes, rendered as sha256 and 64 hex digits.",
+      "scope": "FileSystemCas digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/oeop/cas.py",
+          "sha256": "6c916fe83a9b9e9af9ec3f5e686be71b032d4d621c38a399a1a1ddd46d5a3f79",
+          "lines": [1, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "CAS put writes a same-directory temp file, fsyncs it, replaces atomically, and rereads. An existing object that does not match the payload and digest is refused.",
+      "scope": "FileSystemCas put",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/oeop/cas.py",
+          "sha256": "6c916fe83a9b9e9af9ec3f5e686be71b032d4d621c38a399a1a1ddd46d5a3f79",
+          "lines": [44, 93]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-23",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "CAS get refuses a missing object or a payload whose recomputed digest differs. contains is true only when get succeeds.",
+      "scope": "FileSystemCas read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/oeop/cas.py",
+          "sha256": "6c916fe83a9b9e9af9ec3f5e686be71b032d4d621c38a399a1a1ddd46d5a3f79",
+          "lines": [95, 109]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Native event-chain verification calls oeos_verify_event_chain. Rust owns the eleven-state lifecycle. A transport failure is EVENT_CHAIN_VERIFIER_UNAVAILABLE, with no Python fallback.",
+      "scope": "NativeEventChainVerifier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/rust_host/native_event_chain.py",
+          "sha256": "cfa356a59e0d8fb047be0969a79edc44d00abc15f64ed9e108f7a1d4e36de10f",
+          "lines": [1, 46]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-25",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The native verdict schema, event count, and chain tip must equal the sent HarnessEventV1 tuple, or the answer is EVENT_CHAIN_VERDICT_MISMATCH.",
+      "scope": "event-chain verdict binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/rust_host/native_event_chain.py",
+          "sha256": "cfa356a59e0d8fb047be0969a79edc44d00abc15f64ed9e108f7a1d4e36de10f",
+          "lines": [25, 26]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/rust_host/native_event_chain.py",
+          "sha256": "cfa356a59e0d8fb047be0969a79edc44d00abc15f64ed9e108f7a1d4e36de10f",
+          "lines": [48, 65]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Checkout modes are READ_ONLY_NONCLAIM and MUTATION_EXCLUSIVE. Evidence is claimed exactly when the mode is exclusive, and its HEAD must be 40 lowercase hex digits.",
+      "scope": "CheckoutLeaseEvidenceV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/application/ports.py",
+          "sha256": "03653f87daa12dcf2257b722c8b7948752d229cebea14157fbbafd3da3887ecd",
+          "lines": [46, 84]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-27",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Lease evidence authority_effect must be None. Execution dispositions are SUCCEEDED, NEEDS_INPUT, REFUSED, FAILED, or STATUS_UNKNOWN.",
+      "scope": "application port results",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/application/ports.py",
+          "sha256": "03653f87daa12dcf2257b722c8b7948752d229cebea14157fbbafd3da3887ecd",
+          "lines": [81, 84]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/application/ports.py",
+          "sha256": "03653f87daa12dcf2257b722c8b7948752d229cebea14157fbbafd3da3887ecd",
+          "lines": [136, 141]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-28",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Execution and verification digest tuples and finding codes must be sorted and unique. Verification accepted must be an exact bool.",
+      "scope": "ExecutionResultV1 and VerificationResultV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/application/ports.py",
+          "sha256": "03653f87daa12dcf2257b722c8b7948752d229cebea14157fbbafd3da3887ecd",
+          "lines": [148, 231]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Driven ports separate lease, key protector, encrypted artifact store, executor, independent verifier, capability snapshot, native event-chain verifier, and task store.",
+      "scope": "OEOS application ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/application/ports.py",
+          "sha256": "03653f87daa12dcf2257b722c8b7948752d229cebea14157fbbafd3da3887ecd",
+          "lines": [97, 281]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-30",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "EventChainVerifierPort returns the native final state or raises the native refusal. It never falls back to the Python verifier. Rust owns the lifecycle.",
+      "scope": "EventChainVerifierPort",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/application/ports.py",
+          "sha256": "03653f87daa12dcf2257b722c8b7948752d229cebea14157fbbafd3da3887ecd",
+          "lines": [260, 267]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-31",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Production Python under omega_engine, api, or src roots must not call OearsLlmGateway.builtin. Tests are skipped. Absent roots, unreadable source, or an empty scan are errors.",
+      "scope": "architecture fitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/architecture_fitness.py",
+          "sha256": "eda939498866fd0f298c28c6c6cd3796258b4e063ede76e327de89eb7b8a84d0",
+          "lines": [1, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The domain package lazily exports task, route, receipt, arena, and experience symbols, and raises AttributeError for any other name.",
+      "scope": "domain public surface",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/__init__.py",
+          "sha256": "684f64f078e381d7685b809fffd54901b8ed22af3d34adbd73469ee1ceffef15",
+          "lines": [1, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-33",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Competitors and corpora bind exact digests. Holdout scoring uses independent deterministic tests, not an LLM judge. AuthorityEffect stays None.",
+      "scope": "solver arena policy bridge",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [1, 17]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-34",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A competitor budget is 1 through 1000000000000 microunits. Anti-skill digests are sorted and unique. A corpus case count is 1 through 1000000.",
+      "scope": "CompetitorSpecV1 and CorpusManifestV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [62, 97]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [188, 206]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-35",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A trial receipt refuses passed cases above the total. A scorecard needs a non-empty sorted unique receipt set and does not admit a runtime policy.",
+      "scope": "TrialReceiptV1 and ScorecardV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [287, 316]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [389, 427]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-36",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Routing proposals cannot self-admit: is_admitted must be false, and proposed time cannot follow expiry. Only a human approver URN can instantiate AdmittedPolicyV1.",
+      "scope": "arena policy admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [11, 15]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [503, 529]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/arena.py",
+          "sha256": "13580d97894cb7c42b9e7ff2ba41ce8ad3f80f48c6d688a0b1e3fc120c308211",
+          "lines": [615, 644]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-37",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Only a terminal HarnessRunReceiptV1 can project an experience record. Disposable indexes are not evidence authorities. Retrieved hits grant no tool, policy, license, or execution authority.",
+      "scope": "redacted experience memory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/experience.py",
+          "sha256": "48ab023a723fbb073c18b20770880b1e8e23480f2ae591c7c4c8441e60dd08b3",
+          "lines": [1, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/experience.py",
+          "sha256": "48ab023a723fbb073c18b20770880b1e8e23480f2ae591c7c4c8441e60dd08b3",
+          "lines": [166, 196]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-38",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A redacted summary is 1 to 4096 characters and refuses private-key blocks, ghp_, sk-, and Bearer markers. Raw prompts, responses, credentials, and file contents are excluded.",
+      "scope": "experience redaction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/experience.py",
+          "sha256": "48ab023a723fbb073c18b20770880b1e8e23480f2ae591c7c4c8441e60dd08b3",
+          "lines": [14, 14]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/experience.py",
+          "sha256": "48ab023a723fbb073c18b20770880b1e8e23480f2ae591c7c4c8441e60dd08b3",
+          "lines": [44, 103]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0309-39",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Memory queries limit 1 to 1000. Hit scores are exact rationals in the closed unit interval. Index record_count must equal the sorted unique source-receipt count.",
+      "scope": "memory query, hit, and index receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/experience.py",
+          "sha256": "48ab023a723fbb073c18b20770880b1e8e23480f2ae591c7c4c8441e60dd08b3",
+          "lines": [249, 263]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/experience.py",
+          "sha256": "48ab023a723fbb073c18b20770880b1e8e23480f2ae591c7c4c8441e60dd08b3",
+          "lines": [340, 369]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/domain/experience.py",
+          "sha256": "48ab023a723fbb073c18b20770880b1e8e23480f2ae591c7c4c8441e60dd08b3",
+          "lines": [458, 495]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

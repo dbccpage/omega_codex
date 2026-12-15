@@ -1,0 +1,1813 @@
+{
+  "batch_id": "B0065",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0065-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Witness directive trait for configuring witness generation.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Other contracts require only the witness properties declared by their contract.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A directive requests evidence; it does not verify, certify, evaluate, license, terminalize, or execute.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Generate phi-monotonicity witnesses for Lambda operators.",
+      "scope": "omega_contracts/src/witness_directive.rs GENERATE_LAMBDA_WITNESSES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            15,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Generate idempotence witnesses for Reducer operators.",
+      "scope": "omega_contracts/src/witness_directive.rs GENERATE_REDUCER_WITNESSES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            20,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Generate determinism witnesses for Transform operators.",
+      "scope": "omega_contracts/src/witness_directive.rs GENERATE_TRANSFORM_WITNESSES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            25,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Require totality: operator must not fail on any valid input.",
+      "scope": "omega_contracts/src/witness_directive.rs REQUIRE_TOTAL",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            34,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Require determinism: operator must produce same output for same input.",
+      "scope": "omega_contracts/src/witness_directive.rs REQUIRE_DETERMINISTIC",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            37,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Require phi-monotonicity: phi must not increase.",
+      "scope": "omega_contracts/src/witness_directive.rs REQUIRE_PHI_MONOTONIC",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            40,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Require idempotence: applying twice equals applying once.",
+      "scope": "omega_contracts/src/witness_directive.rs REQUIRE_IDEMPOTENT",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            43,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Require explicit source artifact references.",
+      "scope": "omega_contracts/src/witness_directive.rs REQUIRE_SOURCE_ARTIFACTS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            52,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Properties that must be witnessed for this contract.",
+      "scope": "omega_contracts/src/witness_directive.rs required_witness_properties",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            62,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "They are not proof that the properties hold until a declared checker boundary validates them.",
+      "scope": "omega_contracts/src/witness_directive.rs required_witness_properties",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            62,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Standard witness properties from YAML canonical definitions.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            71,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Totality: operator succeeds on all valid inputs.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            79,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Replay integrity: trace can be replayed to same result.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            81,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-17",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Hash verification: hash matches expected value.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            83,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Source artifacts: witness records bind explicit source artifacts.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            85,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-19",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Schema hash: witness records bind the declared schema hash.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            87,
+            87
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Basis linear independence: basis vectors are linearly independent.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            89,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-21",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Vector space admissibility: type forms a valid vector space.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            91,
+            91
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Requirement flags paired with the property names they request.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            95,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-23",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Each requirement flag is on exactly when its witness-property name is in the slice.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            167,
+            168
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-24",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "WitnessDirective declares GENERATE_LAMBDA_WITNESSES, GENERATE_REDUCER_WITNESSES, GENERATE_TRANSFORM_WITNESSES, REQUIRE_TOTAL, REQUIRE_DETERMINISTIC, REQUIRE_PHI_MONOTONIC, REQUIRE_IDEMPOTENT, REQUIRE_REPLAY_INTEGRITY, REQUIRE_HASH_VERIFICATION, REQUIRE_SOURCE_ARTIFACTS, REQUIRE_SCHEMA_HASH.",
+      "scope": "omega_contracts/src/witness_directive.rs WitnessDirective",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            10,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-25",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that a flag without its name is refused.",
+      "scope": "omega_contracts/src/witness_directive.rs a_flag_without_its_name_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            241,
+            241
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-26",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/witness_directive.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+          "sha256": "a148adca3a17abbb7e5a58703ff78da660cd7368ea751a45f32e4f217180ec7f",
+          "lines": [
+            208,
+            209
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-27",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Produce empirical phi-monotonicity evidence over an explicit finite sample set.",
+      "scope": "omega_contracts/src/witness_empirical.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+          "sha256": "c1d80311a1311e575cd8cac323f6d7dd1419b0b7506880d0d2a45a01935df28f",
+          "lines": [
+            27,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-28",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "This function does not certify phi-monotonicity.",
+      "scope": "omega_contracts/src/witness_empirical.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+          "sha256": "c1d80311a1311e575cd8cac323f6d7dd1419b0b7506880d0d2a45a01935df28f",
+          "lines": [
+            27,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-29",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It emits an EvidenceOnly witness record that a later checker, evaluator, or certificate boundary may consume.",
+      "scope": "omega_contracts/src/witness_empirical.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+          "sha256": "c1d80311a1311e575cd8cac323f6d7dd1419b0b7506880d0d2a45a01935df28f",
+          "lines": [
+            27,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-30",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Produce empirical idempotence evidence over an explicit finite sample set.",
+      "scope": "omega_contracts/src/witness_empirical.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+          "sha256": "c1d80311a1311e575cd8cac323f6d7dd1419b0b7506880d0d2a45a01935df28f",
+          "lines": [
+            106,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-31",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Produce empirical determinism evidence over an explicit finite sample set.",
+      "scope": "omega_contracts/src/witness_empirical.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+          "sha256": "c1d80311a1311e575cd8cac323f6d7dd1419b0b7506880d0d2a45a01935df28f",
+          "lines": [
+            157,
+            157
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-32",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_contracts/src/witness_empirical.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+          "sha256": "c1d80311a1311e575cd8cac323f6d7dd1419b0b7506880d0d2a45a01935df28f",
+          "lines": [
+            485,
+            485
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-33",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/witness_empirical.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+          "sha256": "c1d80311a1311e575cd8cac323f6d7dd1419b0b7506880d0d2a45a01935df28f",
+          "lines": [
+            210,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-34",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Check all laws against a subject and collect reports.",
+      "scope": "omega_contracts/src/witness_law_checker.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            177,
+            177
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-35",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Returns true if no report of severity HardFailure failed.",
+      "scope": "omega_contracts/src/witness_law_checker.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            217,
+            217
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-36",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Returns the IDs of all failing law reports.",
+      "scope": "omega_contracts/src/witness_law_checker.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            224,
+            224
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-37",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Returns true if no laws of severity HardFailure fail.",
+      "scope": "omega_contracts/src/witness_law_checker.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            233,
+            233
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-38",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Returns the IDs of all failing laws.",
+      "scope": "omega_contracts/src/witness_law_checker.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            238,
+            238
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-39",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Since it's only warning-level severity, all_laws_hold should still return true!",
+      "scope": "omega_contracts/src/witness_law_checker.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            753,
+            753
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-40",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that test matrix basis and boundary checks.",
+      "scope": "omega_contracts/src/witness_law_checker.rs test_matrix_basis_and_boundary_checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            718,
+            718
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-41",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_contracts/src/witness_law_checker.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            828,
+            828
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-42",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/witness_law_checker.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+          "sha256": "827e09e82ed006d715ba2dc90fb55ca232b891b38c8e69fb30222c8053b02c9b",
+          "lines": [
+            247,
+            248
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-43",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Generates test-time lambda property checks.",
+      "scope": "omega_contracts/src/witness_property_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+          "sha256": "4bce8b224d4827d509cb7931f6ce466b9169d38d12c38bd66f488d4614798d84",
+          "lines": [
+            7,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-44",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This macro does not emit persisted ValidationWitness artifacts.",
+      "scope": "omega_contracts/src/witness_property_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+          "sha256": "4bce8b224d4827d509cb7931f6ce466b9169d38d12c38bd66f488d4614798d84",
+          "lines": [
+            7,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-45",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Generates test-time reducer property checks.",
+      "scope": "omega_contracts/src/witness_property_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+          "sha256": "4bce8b224d4827d509cb7931f6ce466b9169d38d12c38bd66f488d4614798d84",
+          "lines": [
+            74,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-46",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Generates test-time transform determinism checks.",
+      "scope": "omega_contracts/src/witness_property_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+          "sha256": "4bce8b224d4827d509cb7931f6ce466b9169d38d12c38bd66f488d4614798d84",
+          "lines": [
+            133,
+            135
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-47",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Input and output must expose phi for phi monotonicity checks.",
+      "scope": "omega_contracts/src/witness_property_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+          "sha256": "4bce8b224d4827d509cb7931f6ce466b9169d38d12c38bd66f488d4614798d84",
+          "lines": [
+            21,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-48",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_contracts/src/witness_property_macros.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+          "sha256": "4bce8b224d4827d509cb7931f6ce466b9169d38d12c38bd66f488d4614798d84",
+          "lines": [
+            289,
+            289
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-49",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/witness_property_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+          "sha256": "4bce8b224d4827d509cb7931f6ce466b9169d38d12c38bd66f488d4614798d84",
+          "lines": [
+            194,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-50",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Generates test-time totality checks for contracts that explicitly require totality.",
+      "scope": "omega_contracts/src/witness_totality_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+          "sha256": "a2bedf947256731a152e9b1790d409c4f3c9896abaff2754b5c3ff4d51ac450e",
+          "lines": [
+            7,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-51",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Use this macro only when the contract's WitnessDirective::REQUIRE_TOTAL is true.",
+      "scope": "omega_contracts/src/witness_totality_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+          "sha256": "a2bedf947256731a152e9b1790d409c4f3c9896abaff2754b5c3ff4d51ac450e",
+          "lines": [
+            7,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-52",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It does not emit persisted ValidationWitness artifacts.",
+      "scope": "omega_contracts/src/witness_totality_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+          "sha256": "a2bedf947256731a152e9b1790d409c4f3c9896abaff2754b5c3ff4d51ac450e",
+          "lines": [
+            7,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-53",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that admits within capacity and refuses overflow.",
+      "scope": "omega_contracts/src/witness_totality_macros.rs admits_within_capacity_and_refuses_overflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+          "sha256": "a2bedf947256731a152e9b1790d409c4f3c9896abaff2754b5c3ff4d51ac450e",
+          "lines": [
+            230,
+            230
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-54",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/witness_totality_macros.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+          "sha256": "a2bedf947256731a152e9b1790d409c4f3c9896abaff2754b5c3ff4d51ac450e",
+          "lines": [
+            135,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-55",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Witness module for law enforcement.",
+      "scope": "omega_contracts/src/witness_witness.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+          "sha256": "5d98bd9b63e96f9242ab672c23c27798318638366b03d3f7125b262693698dbe",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-56",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Canonical witness types live in crate::witness::evidence.",
+      "scope": "omega_contracts/src/witness_witness.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+          "sha256": "5d98bd9b63e96f9242ab672c23c27798318638366b03d3f7125b262693698dbe",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-57",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Test-time property macros live beside the persistent evidence producers but do not emit persisted witness artifacts.",
+      "scope": "omega_contracts/src/witness_witness.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+          "sha256": "5d98bd9b63e96f9242ab672c23c27798318638366b03d3f7125b262693698dbe",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-58",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The forbidden-capability fence named by WITNESS_FORBIDDEN_CAPABILITIES.",
+      "scope": "omega_contracts/src/witness_witness.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+          "sha256": "5d98bd9b63e96f9242ab672c23c27798318638366b03d3f7125b262693698dbe",
+          "lines": [
+            10,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-59",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The slice is exactly the ten capabilities the evidence module names, once each.",
+      "scope": "omega_contracts/src/witness_witness.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+          "sha256": "5d98bd9b63e96f9242ab672c23c27798318638366b03d3f7125b262693698dbe",
+          "lines": [
+            41,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-60",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that forbidden slice is the named set.",
+      "scope": "omega_contracts/src/witness_witness.rs forbidden_slice_is_the_named_set",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+          "sha256": "5d98bd9b63e96f9242ab672c23c27798318638366b03d3f7125b262693698dbe",
+          "lines": [
+            109,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0065-61",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_contracts/src/witness_witness.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+          "sha256": "5d98bd9b63e96f9242ab672c23c27798318638366b03d3f7125b262693698dbe",
+          "lines": [
+            29,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+      "lines": [
+        206,
+        206
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+      "lines": [
+        207,
+        207
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+      "lines": [
+        209,
+        209
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_directive.rs",
+      "lines": [
+        210,
+        210
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+      "lines": [
+        213,
+        297
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+      "lines": [
+        208,
+        208
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+      "lines": [
+        209,
+        209
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+      "lines": [
+        211,
+        211
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_empirical.rs",
+      "lines": [
+        481,
+        481
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+      "lines": [
+        250,
+        334
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+      "lines": [
+        245,
+        245
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+      "lines": [
+        246,
+        246
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+      "lines": [
+        248,
+        248
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_law_checker.rs",
+      "lines": [
+        824,
+        824
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        197,
+        281
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        15,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        80,
+        80
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        139,
+        139
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        192,
+        192
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        193,
+        193
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        195,
+        195
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_property_macros.rs",
+      "lines": [
+        285,
+        285
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+      "lines": [
+        138,
+        222
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated generated L4 boundary-admission stub, not a module law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+      "lines": [
+        133,
+        133
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+      "lines": [
+        134,
+        134
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+      "lines": [
+        136,
+        136
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_totality_macros.rs",
+      "lines": [
+        226,
+        226
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+      "lines": [
+        27,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+      "lines": [
+        28,
+        28
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+      "lines": [
+        30,
+        30
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_contracts/src/witness_witness.rs",
+      "lines": [
+        102,
+        102
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

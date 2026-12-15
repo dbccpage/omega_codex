@@ -1,0 +1,547 @@
+{
+  "batch_id": "B0187",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0187-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Supplement rules C01 through C17 scan Python files under code/, skipping archive directories. Each finding list stops at 50. AuthorityEffect is None.",
+      "scope": "supplement republication rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            1,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            86,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-comment line matching the weakened curvature term, and containing neither 6 * nor 24 *, is a finding against the named proved bound.",
+      "scope": "supplement rule C01",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            30,
+            33
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            117,
+            137
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A verify_certificate or verify_finite file that accepts a witness dict without an emptiness check, or reads raw_I without a listed non-negativity guard, is a finding.",
+      "scope": "supplement rule C02",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            34,
+            36
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            140,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "verify_state_validity without np.isfinite is a finding. A difference-set check that mentions trace_norm and omits 2.0 is a finding for a missing cap of 2.",
+      "scope": "supplement rule C07",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            49,
+            51
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            278,
+            300
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A calibration verifier that stores mean_circulation without expected_mean is a finding. Mentioning authority_effect without comparing it to None is a finding.",
+      "scope": "supplement rule C08",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            52,
+            54
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            303,
+            330
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Fraction(str( coercion that never mentions np.floating or numpy.floating is a finding for silent stringification of a binary float.",
+      "scope": "supplement rule C11",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            61,
+            63
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            392,
+            407
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An observer PassivityCertificate must check observed_J <= watched_raw_tally <= raw_I. ObserverTallies must reject negative I or Lambda. Joint injectivity must reject a negative rank.",
+      "scope": "supplement rule C12",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            64,
+            66
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            410,
+            448
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "AdmittedComplex in cochain_presentation without a d1 times d0, matmul, or d1._data mention is a nilpotency finding. induce without an AdmittedComplex type check is a finding.",
+      "scope": "supplement rule C14",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            70,
+            72
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            481,
+            510
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "no_report_decision under authorization_boundary must contain factors=True or BoundaryResult(True. Absence is a finding that the unsplit fiber was not reported.",
+      "scope": "supplement rule C17",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            79,
+            81
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/supplement.rs",
+          "sha256": "b13faa4a716c10a9a03d973f244266c1ae902cbf1aaaa6a24c5f7a266dcb53c8",
+          "lines": [
+            557,
+            574
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Look-around patterns are handwritten for leftmost non-overlapping matches. U+001C through U+001F count as space. splitlines also breaks on VT, FF, NEL, LS, and PS. line_of counts only LF.",
+      "scope": "Python-compatible paper-rule text",
+      "assumptions": [
+        "AuthorityEffect is None."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/text.rs",
+          "sha256": "d130130b57e1fc10046305693800272b259b44d8ff17b84e27beba3da030901a",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/text.rs",
+          "sha256": "d130130b57e1fc10046305693800272b259b44d8ff17b84e27beba3da030901a",
+          "lines": [
+            21,
+            24
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/text.rs",
+          "sha256": "d130130b57e1fc10046305693800272b259b44d8ff17b84e27beba3da030901a",
+          "lines": [
+            35,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "JSON truthiness follows Python: null and false are false, empty string, array, and object are false, and a number is false only when every digit is zero.",
+      "scope": "paper-rule JSON truthiness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/text.rs",
+          "sha256": "d130130b57e1fc10046305693800272b259b44d8ff17b84e27beba3da030901a",
+          "lines": [
+            222,
+            236
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A seed admits only when grammar, equality_test, and coefficient_profile are nonempty strings and no unknown key remains. Otherwise status is needs_declaration. Repair status refuse stays refuse.",
+      "scope": "PFP stage 1 admission",
+      "assumptions": [
+        "AuthorityEffect is None."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            13,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            31,
+            63
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            70,
+            123
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            470,
+            516
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Selection requires host verdict PASS and exact checks passed. More than one unobstructed survivor needs a master turn. No survivor with an empty obstruction list fails. One survivor selects.",
+      "scope": "PFP stage 8 selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            125,
+            161
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            518,
+            535
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The receipt terminal string is BLOCKED_BY_EVIDENCE, OPEN_OBSTRUCTION, VERIFIED, or VERIFIED_WITH_RESIDUALS. diagnostic_only is false only for VERIFIED. A missing obligation rule is SCHEMA_VIOLATION.",
+      "scope": "PFP stage 9 receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            14,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            164,
+            221
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            536,
+            557
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0187-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "execute returns a py_error object for a Python TypeError or KeyError. Any other failure, including an unknown operation, stays an error. Golden cases number more than 300.",
+      "scope": "PFP host-stage dispatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            251,
+            316
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            366,
+            370
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/pfp_gate/host_stages.rs",
+          "sha256": "f80d1f95987a2b6b6da06eee88fde0730e11275dc63c588525ae1098151f4533",
+          "lines": [
+            441,
+            452
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

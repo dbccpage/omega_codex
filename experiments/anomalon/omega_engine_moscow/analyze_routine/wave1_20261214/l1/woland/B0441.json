@@ -1,0 +1,367 @@
+{
+  "batch_id": "B0441",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0441-01",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The phase-2 gatekeeper writes a StructureBench bundle in reverse write order with hash bindings and AuthorityEffect None.",
+      "scope": "HCT swarm phase 2",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase2_run.py",
+          "sha256": "5d921cc20a48354c0fc1deae41c8b2ae3a4421d88b266c6d7f6c387b4e941c3c",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-02",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Recorded phase-2 controls MUT-P2-01 through MUT-P2-06 are marked killed by typed HigherCategoryError refusals.",
+      "scope": "phase 2 mutation controls",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase2_run.py",
+          "sha256": "5d921cc20a48354c0fc1deae41c8b2ae3a4421d88b266c6d7f6c387b4e941c3c",
+          "lines": [
+            695,
+            700
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The recorded phase-2 suite is 84 of 84 tests passed, six of six mutations killed, and zero budget spent.",
+      "scope": "phase 2 recorded census",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase2_run.py",
+          "sha256": "5d921cc20a48354c0fc1deae41c8b2ae3a4421d88b266c6d7f6c387b4e941c3c",
+          "lines": [
+            748,
+            753
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Phase-2 novella, cemetery, obstruction, packet, and report text is refused if it contains a forbidden hype word.",
+      "scope": "phase 2 claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase2_run.py",
+          "sha256": "5d921cc20a48354c0fc1deae41c8b2ae3a4421d88b266c6d7f6c387b4e941c3c",
+          "lines": [
+            710,
+            712
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase2_run.py",
+          "sha256": "5d921cc20a48354c0fc1deae41c8b2ae3a4421d88b266c6d7f6c387b4e941c3c",
+          "lines": [
+            781,
+            816
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The phase-3 gatekeeper writes a StructureBench bundle in reverse write order with AuthorityEffect None.",
+      "scope": "HCT swarm phase 3",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase3_run.py",
+          "sha256": "a29820689a39ebb1d0f1dc4db5dcfe930edb2f8630a73b94086b500b5701589f",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-06",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Recorded phase-3 controls MUT-P3-01 through MUT-P3-06 are marked killed, covering lifting, horns, and compactness.",
+      "scope": "phase 3 mutation controls",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase3_run.py",
+          "sha256": "a29820689a39ebb1d0f1dc4db5dcfe930edb2f8630a73b94086b500b5701589f",
+          "lines": [
+            149,
+            183
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The narrowest phase-3 claim rejects named invalid structures and does not construct general homotopy categories Ho(M).",
+      "scope": "phase 3 claim limit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase3_run.py",
+          "sha256": "a29820689a39ebb1d0f1dc4db5dcfe930edb2f8630a73b94086b500b5701589f",
+          "lines": [
+            486,
+            488
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The recorded phase-3 census is ten cargo tests, zero sorry, and zero floating-point operations.",
+      "scope": "phase 3 checker census",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase3_run.py",
+          "sha256": "a29820689a39ebb1d0f1dc4db5dcfe930edb2f8630a73b94086b500b5701589f",
+          "lines": [
+            140,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The digestion package lazily exports named miners and raises AttributeError for an unmapped name.",
+      "scope": "intelligence digestion exports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/__init__.py",
+          "sha256": "09ed2c23ba18c059124ca1fbc682d5aaca2d1319955d44fff0a95c2862ffb950",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/__init__.py",
+          "sha256": "09ed2c23ba18c059124ca1fbc682d5aaca2d1319955d44fff0a95c2862ffb950",
+          "lines": [
+            33,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Custody checks reject existing redirects and are not an OS sandbox against replacement between check, read, and move.",
+      "scope": "archive custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/archive_custody.py",
+          "sha256": "85dc0a3a30bd09ab964bf02f93fb8ca028b03f453f4f758ce39faa652fac1b0e",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A custody digest must be sha256 hex, and paths refuse backslash, dots, reserved names, and links.",
+      "scope": "archive path and digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/archive_custody.py",
+          "sha256": "85dc0a3a30bd09ab964bf02f93fb8ca028b03f453f4f758ce39faa652fac1b0e",
+          "lines": [
+            17,
+            18
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/archive_custody.py",
+          "sha256": "85dc0a3a30bd09ab964bf02f93fb8ca028b03f453f4f758ce39faa652fac1b0e",
+          "lines": [
+            29,
+            43
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/archive_custody.py",
+          "sha256": "85dc0a3a30bd09ab964bf02f93fb8ca028b03f453f4f758ce39faa652fac1b0e",
+          "lines": [
+            58,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0441-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Protected historical and migration trees are refused, and a sealed manifest requires authority_effect None and unique paths.",
+      "scope": "archive manifest seal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/archive_custody.py",
+          "sha256": "85dc0a3a30bd09ab964bf02f93fb8ca028b03f453f4f758ce39faa652fac1b0e",
+          "lines": [
+            67,
+            73
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/intelligence_digestion/archive_custody.py",
+          "sha256": "85dc0a3a30bd09ab964bf02f93fb8ca028b03f453f4f758ce39faa652fac1b0e",
+          "lines": [
+            116,
+            141
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase2_run.py",
+      "lines": [
+        50,
+        57
+      ],
+      "kind": "hype",
+      "note": "Task objective uses formal-verify and sovereign branding."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/hct_swarm_phase3_run.py",
+      "lines": [
+        51,
+        57
+      ],
+      "kind": "hype",
+      "note": "Task objective uses formal-verify and sovereign branding beyond the narrowest claim."
+    }
+  ]
+}

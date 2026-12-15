@@ -1,0 +1,1137 @@
+{
+  "batch_id": "B0285",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0285-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Trace cutover is an explicit administrative input, never inferred from missing reports. Interrupted issuance is held for repair, not reissued.",
+      "scope": "trace registration cutover",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Establishing cutover requires an exact source dict. It refuses when the cutover, index, or issuances path already exists, then writes schema 1 files.",
+      "scope": "trace cutover establishment",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            50,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An issuance record is schema 1 with a UUID trace id, skill, signature, source digest, and mode NEW or ADOPT.",
+      "scope": "trace issuance record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            79,
+            91
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Cutover and index bytes must equal their canonical encodings. The index digest must match the cutover. NEW excludes cutover skills, and ADOPT must match the cutover digest.",
+      "scope": "trace issuance inventory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            93,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A skill may be issued once. NEW refuses a cutover skill. ADOPT requires the cutover source digest. The index is replaced before the per-skill file is created.",
+      "scope": "trace issuance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            144,
+            191
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Reading a missing index entry is TRACE_NOT_REGISTERED. Per-skill bytes that differ from the canonical index entry require TRACE_PROVISIONING_REPAIR.",
+      "scope": "trace issuance read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            194,
+            211
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Activation requires the issued trace id and intact issuance bytes, then appends that id once to the monotonic activated list.",
+      "scope": "trace activation latch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            214,
+            241
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Repair restores only an unactivated NEW identity. Reviewed index and issuance digests must still match. Initialized history is never reset.",
+      "scope": "trace issuance repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+          "sha256": "487e189cd267bb31c0cdac36de0d39c0063e9aefc8b4bd979f37e59dcca3944d",
+          "lines": [
+            243,
+            319
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-09",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "NullMorphismEvaluator.is_bound returns false. describe and evaluate return NOT_EXECUTABLE for every skill.",
+      "scope": "default morphism evaluator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/null_morphism_evaluator.py",
+          "sha256": "a2a194a196a3555f41160b34ae3fc65825be5c8d600df475f26e93ee2b515624",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/null_morphism_evaluator.py",
+          "sha256": "a2a194a196a3555f41160b34ae3fc65825be5c8d600df475f26e93ee2b515624",
+          "lines": [
+            7,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A registry skill id must match [a-z0-9][a-z0-9_-]*, or resolution raises UnknownMorphismError.",
+      "scope": "operad registry skill id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/registry.py",
+          "sha256": "19269a82dbef65cd9a7dc8afec945f0012dd2fc0d1bc08080312e41aeb859d0f",
+          "lines": [
+            23,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Registry JSON refuses duplicate keys. Files over 1 MiB, a non-object root, or a read failure become OPERAD_REGISTRY_UNAVAILABLE.",
+      "scope": "operad registry JSON reader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/registry.py",
+          "sha256": "19269a82dbef65cd9a7dc8afec945f0012dd2fc0d1bc08080312e41aeb859d0f",
+          "lines": [
+            29,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Operations must be a unique list. Colours must be admitted, arity an int equal to the source count, equivariance bool, and name and residual effect non-blank.",
+      "scope": "operad signature resolution",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/registry.py",
+          "sha256": "19269a82dbef65cd9a7dc8afec945f0012dd2fc0d1bc08080312e41aeb859d0f",
+          "lines": [
+            51,
+            53
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/registry.py",
+          "sha256": "19269a82dbef65cd9a7dc8afec945f0012dd2fc0d1bc08080312e41aeb859d0f",
+          "lines": [
+            75,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing agent id skips the licence check. Any other agent must list the skill, or the registry raises PermissionDeniedError.",
+      "scope": "agent skill licence check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/registry.py",
+          "sha256": "19269a82dbef65cd9a7dc8afec945f0012dd2fc0d1bc08080312e41aeb859d0f",
+          "lines": [
+            120,
+            125
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The execution composition root uses an explicitly unavailable default evaluator.",
+      "scope": "meta operad runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/runtime.py",
+          "sha256": "b57dfb0ec6424d38edbaa4735b432f87ba2b8dd13fb17c7722507fd990f0a2f9",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The repo root is the nearest ancestor that contains .git and an omega_engine_operads directory. Otherwise the search raises OPERAD_ROOT_UNAVAILABLE.",
+      "scope": "operad repository root",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/runtime_support.py",
+          "sha256": "33d4bfeb14cd16103a92f06c75f96af95bd2ff878a1a8cff2772aee622e0ebc0",
+          "lines": [
+            17,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "compute_file_sha256 returns the hex SHA-256 of a file read in 65536-byte chunks.",
+      "scope": "runtime file digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/runtime_support.py",
+          "sha256": "33d4bfeb14cd16103a92f06c75f96af95bd2ff878a1a8cff2772aee622e0ebc0",
+          "lines": [
+            25,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "build_meta_operad_engine wires the file registry, trace storage, null evaluator, artifact custody, input snapshots, and a UTC ISO clock.",
+      "scope": "meta operad engine assembly",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/runtime_support.py",
+          "sha256": "33d4bfeb14cd16103a92f06c75f96af95bd2ff878a1a8cff2772aee622e0ebc0",
+          "lines": [
+            33,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "guard_path forbids NUL, linked or non-directory ancestors, alias or UNC roots, escape, the root itself, dot or colon parts, links, and hard-linked targets.",
+      "scope": "trace path guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_files.py",
+          "sha256": "360b2ae1add56a29385438a0dec51eb419449289394c8c656384dc782c282fca",
+          "lines": [
+            12,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A required missing trace file is TRACE_EVIDENCE_LOST. An optional miss returns none. Unsafe identity or growth past the limit is refused. Opens use O_NOFOLLOW.",
+      "scope": "bounded trace read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_files.py",
+          "sha256": "360b2ae1add56a29385438a0dec51eb419449289394c8c656384dc782c282fca",
+          "lines": [
+            75,
+            92
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "replace_bytes publishes through an exclusive fsynced temporary. create_bytes is exclusive create-only, and an interrupted partial file needs explicit repair.",
+      "scope": "trace byte publication",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_files.py",
+          "sha256": "360b2ae1add56a29385438a0dec51eb419449289394c8c656384dc782c282fca",
+          "lines": [
+            95,
+            125
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-21",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Trace locks are local OS locks. The module promises neither stale-lock deletion nor a network filesystem.",
+      "scope": "trace lock contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_lock.py",
+          "sha256": "7192faf87bbcdb55c1aab2cfe3bcb69095ccbd559045a35102a4a4d73b909610",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "trace_lock takes a thread lock and then a non-blocking OS lock, with TRACE_LOCK_TIMEOUT on expiry. The descriptor is not inheritable. A child after fork drops the tables.",
+      "scope": "trace lock acquisition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_lock.py",
+          "sha256": "7192faf87bbcdb55c1aab2cfe3bcb69095ccbd559045a35102a4a4d73b909610",
+          "lines": [
+            18,
+            31
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_lock.py",
+          "sha256": "7192faf87bbcdb55c1aab2cfe3bcb69095ccbd559045a35102a4a4d73b909610",
+          "lines": [
+            35,
+            80
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-23",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A published trace journal is an irrevocable commit. Recovery completes it forward. The contract covers local crashes and does not infer history from missing evidence.",
+      "scope": "three-mirror trace custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-24",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Trace mirrors are .agents, .claude, and .codex. Existing targets that share a device and inode are refused as TRACE_PATH_UNSAFE.",
+      "scope": "trace mirror identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            63,
+            64
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            80,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A pending journal is completed forward after the issuance is activated and the mode matches. A failure after that decision is TRACE_COMMIT_PENDING.",
+      "scope": "trace journal recovery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            187,
+            212
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Observed report and control bytes must equal the old or new journal snapshot. A missing report is allowed only for INIT, and a missing control only for ADOPT.",
+      "scope": "trace recovery observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            214,
+            239
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Commit publishes the pending journal before replacing mirrors. A change before publication is TRACE_RECOVERY_CONFLICT. Failure after publication is TRACE_COMMIT_PENDING.",
+      "scope": "trace commit publication",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            264,
+            325
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-28",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "register_trace requires empty mirrors and no control, issues mode NEW, and writes control state NEW.",
+      "scope": "new trace registration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            327,
+            359
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "initialize_trace refuses a different trace id. An initialized trace returns its status. Otherwise it activates and commits INIT with an empty run report.",
+      "scope": "trace initialization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            361,
+            379
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Adoption requires three equal digest-pinned reports and no control. It issues ADOPT, activates, records legacy operations, and commits ADOPT.",
+      "scope": "legacy trace adoption",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            381,
+            430
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "NEW provisioning repair refuses any existing report, requires the reviewed control digest, never resets initialized control, and keeps the same unactivated identity.",
+      "scope": "trace provisioning repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            433,
+            498
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Reserve requires immutable byte inputs and an initialized matching trace. A reused operation id with a different request conflicts. The grant secret is 32 random bytes.",
+      "scope": "trace reservation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            594,
+            661
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-33",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Completion requires this adapter's consumed ExecutionGrant and the reserved grant digest. Append from RESERVED enforces path and row budgets, then marks COMMITTED.",
+      "scope": "trace append",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            664,
+            737
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "record_refusal marks a reserved operation REFUSED. close_unknown needs a pinned reservation and a 1 to 1024 byte explanation, and does not assert an outcome.",
+      "scope": "trace refusal and operator close",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/trace_storage.py",
+          "sha256": "a7c238096274894405595833f26809df231088635f7b4644ef3bf51402b277ae",
+          "lines": [
+            739,
+            814
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-35",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "WorkflowDdcTapeParser.parse and compress delegate to DdcOperadParser. Errors pass through _refusal, and a successful parse becomes OperadCompositionReceipt.",
+      "scope": "workflow DDC tape parser",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/workflow_ddc_tape_parser.py",
+          "sha256": "ab0e9855257a2dd021176494b55f39edb3f586a8c6cbf2bcdf83757aca650113",
+          "lines": [
+            30,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-36",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "EvalBankIndex names case ids from the eval bank. executed must be exactly False, or construction raises BANK_NOT_RUN. It is not a run or a pass count.",
+      "scope": "eval bank index",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/eval_bank_index.py",
+          "sha256": "b8a85a6709c9648e2563ecc5f902405a5c585c3a1d21a78ebc031ac5a87778fa",
+          "lines": [
+            30,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-37",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An implementation manifest must use SOURCE_POLICY and only schema_version plus groups. Group paths must be unique, sorted, nonempty, and at most 4096.",
+      "scope": "implementation source manifest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/file_implementation_sources.py",
+          "sha256": "c461919925dd5415bd81aba3a13177391d91f63eef6483724e0ebdfd8c7bd223",
+          "lines": [
+            15,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-38",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "FilePathResolver returns the resolved path only when it stays under the resolved root. Escape is PATH_ESCAPE. OS and value failures are PATH_RESOLUTION_FAILED.",
+      "scope": "filesystem path resolution",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/file_path_resolver.py",
+          "sha256": "4da90205bf43d7c64f26552a999e2e550fd18bf64f9fa04c5a4e7dc42bcb60d8",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/file_path_resolver.py",
+          "sha256": "4da90205bf43d7c64f26552a999e2e550fd18bf64f9fa04c5a4e7dc42bcb60d8",
+          "lines": [
+            8,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-39",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "FileSkillSource maps read failures to SKILL_SOURCE_UNREADABLE. Discovery requires a directory and returns paths sorted by UTF-8 POSIX form.",
+      "scope": "filesystem skill source",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/file_skill_source.py",
+          "sha256": "965b4dbb2dd8efa298252405a5c662cc03af7bdcd7b363d8e31e61135e2d3e6c",
+          "lines": [
+            8,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-40",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The estate prefix is omega_engine_operads/ when that skills or skill_operad directory exists; otherwise it is .agents/. A missing catalog is CAPABILITY_CATALOG_MISSING.",
+      "scope": "estate catalog location",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_estate_source_adapter.py",
+          "sha256": "90b0884aa146e1870a70e0222e50654de5c64ac7bf8a9248740193d5a992c1c7",
+          "lines": [
+            21,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "A canonical estate with .agents/skills may list SKILL.md paths when no catalog file exists."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-41",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A compiled skill must be in the loaded catalog. Generated or canonical contract bytes must match the recompile, and each resource length and SHA-256 must match.",
+      "scope": "estate compiled skill read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_estate_source_adapter.py",
+          "sha256": "90b0884aa146e1870a70e0222e50654de5c64ac7bf8a9248740193d5a992c1c7",
+          "lines": [
+            79,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0285-42",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Skill byte reads refuse a backslash, an absolute path, empty or dot parts, or escape. A missing file is FILE_NOT_FOUND. A symlink or reparse point is SOURCE_ALIAS_REFUSED.",
+      "scope": "estate skill byte read",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/fs/fs_estate_source_adapter.py",
+          "sha256": "90b0884aa146e1870a70e0222e50654de5c64ac7bf8a9248740193d5a992c1c7",
+          "lines": [
+            125,
+            150
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/runtime.py",
+      "lines": [
+        4,
+        20
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports the runtime after the module sentence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/eval_bank_index.py",
+      "lines": [
+        1,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before EvalBankIndex."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/workflow_ddc_tape_parser.py",
+      "lines": [
+        3,
+        26
+      ],
+      "kind": "boilerplate",
+      "note": "Unused import preamble before WorkflowDdcTapeParser."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ddc_execution/file_trace_registration.py",
+      "lines": [
+        7,
+        28
+      ],
+      "kind": "boilerplate",
+      "note": "Import preamble before FileTraceRegistration."
+    }
+  ]
+}

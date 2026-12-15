@@ -1,0 +1,413 @@
+{
+  "batch_id": "B0418",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0418-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The OEARS gateway orders allowlist, budget, then transport, with authority None. An unknown provider has no fixture transport. Admitted evidence is the exact wire bytes.",
+      "scope": "OEARS LLM gateway",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/gateway.py",
+          "sha256": "864f85a111592366eaccdcbd44cd1e079dce6eb1f8758085d759f97efd46b33b",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/gateway.py",
+          "sha256": "864f85a111592366eaccdcbd44cd1e079dce6eb1f8758085d759f97efd46b33b",
+          "lines": [
+            55,
+            75
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/gateway.py",
+          "sha256": "864f85a111592366eaccdcbd44cd1e079dce6eb1f8758085d759f97efd46b33b",
+          "lines": [
+            169,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "no fixture transport"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Generation reconciliation has authority None. Invalid generation cost stays UNRECONCILED. Settlement without the reservation controller is refused. A different record for the same generation conflicts.",
+      "scope": "generation cost reconciler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/generation_reconciler.py",
+          "sha256": "583b0b0ed88b19a7398d3d56dd38c7a8b8fc11f3bda28d2ed4ff7a67fd6ea147",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/generation_reconciler.py",
+          "sha256": "583b0b0ed88b19a7398d3d56dd38c7a8b8fc11f3bda28d2ed4ff7a67fd6ea147",
+          "lines": [
+            84,
+            112
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "settlement requires the reservation's budget controller",
+        "generation reconciliation conflict"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Python opens no provider socket. Headers, including keys, travel only in the host environment. An invalid timeout, missing host, or pre-send refusal is terminal and NOT_SENT. An unknown send outcome stays unknown.",
+      "scope": "provider HTTP relay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/http.py",
+          "sha256": "48b1804f2c39210afe5918167cf2c7cadeb4340ca63545d6763a3caec63b80a4",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/http.py",
+          "sha256": "48b1804f2c39210afe5918167cf2c7cadeb4340ca63545d6763a3caec63b80a4",
+          "lines": [
+            51,
+            93
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "PROVIDER_TIMEOUT_INVALID",
+        "PROVIDER_RELAY_UNAVAILABLE",
+        "PROVIDER_TRANSPORT_OUTCOME_UNKNOWN",
+        "PROVIDER_RELAY_HOST_STALE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The facade enforces authority None. Live completion needs an accounted PFP gateway. Residual memory and keys are both required or both absent. A separate legacy budget conflicts, and a failure never selects another model.",
+      "scope": "LLM gateway facade",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/llm_gateway.py",
+          "sha256": "5112a81d75857f969b582c757efe9f4aa7846478a138c0097706730dd69c74a6",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/llm_gateway.py",
+          "sha256": "5112a81d75857f969b582c757efe9f4aa7846478a138c0097706730dd69c74a6",
+          "lines": [
+            107,
+            114
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/llm_gateway.py",
+          "sha256": "5112a81d75857f969b582c757efe9f4aa7846478a138c0097706730dd69c74a6",
+          "lines": [
+            169,
+            193
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "PFP_ACCOUNTED_GATEWAY_REQUIRED",
+        "EXACT_RESIDUAL_MEMORY_REQUIRED",
+        "MEMORY_AND_KEYS_REQUIRED_TOGETHER",
+        "PFP_LEGACY_BUDGET_CONFLICT"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The memory CLI prints checked context and never calls a provider. A source over 1048576 bytes, or JSON that is not exactly a facts object, is refused. Input errors print a failure and exit 2.",
+      "scope": "local memory CLI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/memory_cli.py",
+          "sha256": "f5d46cd53a582f654cdc64cfd332b2b519a44e2b7d282180088f7189573dc512",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/memory_cli.py",
+          "sha256": "f5d46cd53a582f654cdc64cfd332b2b519a44e2b7d282180088f7189573dc512",
+          "lines": [
+            32,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "SOURCE_TOO_LARGE",
+        "SOURCE_SCHEMA_INVALID",
+        "MEMORY_INPUT_INVALID"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The filesystem loader reads one JSON file into the pure model registry.",
+      "scope": "model registry composition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/model_registry.py",
+          "sha256": "fc2d465f1b6ce176828b779a97c4914761fa1ab7af488efb6eb88a284e102f33",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ollama authority is None. Fixture and gateway paths do not require a running daemon. A failed probe or a missing required model raises OllamaNotRunning. An omitted tag means exactly :latest.",
+      "scope": "local Ollama probe",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/ollama_local.py",
+          "sha256": "ac372c1cc36b53f45cdf9493681890f2d7f9717b23d4e46f23f4e9cf5991ba4d",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/ollama_local.py",
+          "sha256": "ac372c1cc36b53f45cdf9493681890f2d7f9717b23d4e46f23f4e9cf5991ba4d",
+          "lines": [
+            163,
+            191
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "OllamaNotRunning"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "OpenAI-compatible fixture paths open no sockets, and live key values are never logged. Authority is None. A missing live key names the variable and never the value.",
+      "scope": "OpenAI-compatible codec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openai_compat.py",
+          "sha256": "ae8a1a4fc1f07831a11db85e3577ebe66191be301e53559fa5e0297d5f2ab454",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openai_compat.py",
+          "sha256": "ae8a1a4fc1f07831a11db85e3577ebe66191be301e53559fa5e0297d5f2ab454",
+          "lines": [
+            166,
+            192
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "CREDENTIAL_MISSING",
+        "api_key required for OpenAI-compat live call"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Text-only OpenRouter reserves the full context plus the output cap before sending and never retries. A direct call requires budgeted admission. Unsupported deployment, pricing, or a mismatched admission is refused.",
+      "scope": "bounded OpenRouter transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openrouter_bounded.py",
+          "sha256": "cbf6a07539307c5b9e8d299f6ba81ee84b40cf9781edb108089ea437d887f757",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openrouter_bounded.py",
+          "sha256": "cbf6a07539307c5b9e8d299f6ba81ee84b40cf9781edb108089ea437d887f757",
+          "lines": [
+            52,
+            107
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "BUDGETED_ADMISSION_REQUIRED",
+        "HARD_BUDGET_DEPLOYMENT_UNSUPPORTED",
+        "HARD_BUDGET_ADMISSION_MISMATCH",
+        "HARD_BUDGET_PRICE_CAP_EXCEEDED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The public catalog fetch transmits no prompt or credential. A nonpositive or nonfinite timeout is refused.",
+      "scope": "OpenRouter model catalog",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openrouter_catalog.py",
+          "sha256": "73bf5332d169405a54ca9bdf38e2e01ae3ae738da9160b301b056cb861f208d0",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "CATALOG_TIMEOUT_INVALID"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0418-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "One OpenRouter attempt runs in a killable worker bounded by the parent timeout. A nonzero worker status is PROVIDER_WORKER_FAILED. Missing transport credentials are CREDENTIAL_UNAVAILABLE.",
+      "scope": "OpenRouter deadline worker",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openrouter_deadline.py",
+          "sha256": "3c846326d1757d9a17fc996e4af502f7cc5569ca94b32cb8f9b98f203205b9bc",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openrouter_deadline.py",
+          "sha256": "3c846326d1757d9a17fc996e4af502f7cc5569ca94b32cb8f9b98f203205b9bc",
+          "lines": [
+            12,
+            35
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/openrouter_deadline.py",
+          "sha256": "3c846326d1757d9a17fc996e4af502f7cc5569ca94b32cb8f9b98f203205b9bc",
+          "lines": [
+            39,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "PROVIDER_WORKER_FAILED",
+        "CREDENTIAL_UNAVAILABLE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

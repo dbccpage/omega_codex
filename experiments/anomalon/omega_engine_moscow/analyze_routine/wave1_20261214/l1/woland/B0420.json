@@ -1,0 +1,254 @@
+{
+  "batch_id": "B0420",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0420-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Public search is graded afterward in isolation, with no private feedback in search. A proposal must be an SPK-001 envelope. A disabled ablation switch that still changes the packet is refused.",
+      "scope": "harness evaluator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_evaluator.py",
+          "sha256": "febe060c72e8bab5c137a03cc803712687ed2b74475fbff5d26453fc5d2995c0",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_evaluator.py",
+          "sha256": "febe060c72e8bab5c137a03cc803712687ed2b74475fbff5d26453fc5d2995c0",
+          "lines": [
+            24,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "SPK001_ENVELOPE_REQUIRED",
+        "SUBSTANTIVE_OUTPUT_REQUIRED",
+        "DIVERSIFICATION_SWITCH_IGNORED",
+        "MEMORY_SWITCH_IGNORED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0420-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Source, checkers, partitions, prices, and analysis freeze before discovery. A changed source, binding, price, execution, or checker adapter is refused, including adding judges after preparation.",
+      "scope": "harness protocol",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_protocol.py",
+          "sha256": "d5a9da878e00609e2bc07d553e5baefa9356ff7c8c08c0c77c786036c9a72a93",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_protocol.py",
+          "sha256": "d5a9da878e00609e2bc07d553e5baefa9356ff7c8c08c0c77c786036c9a72a93",
+          "lines": [
+            162,
+            183
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_protocol.py",
+          "sha256": "d5a9da878e00609e2bc07d553e5baefa9356ff7c8c08c0c77c786036c9a72a93",
+          "lines": [
+            216,
+            236
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "FROZEN_SOURCE_CHANGED",
+        "FROZEN_PRICING_CHANGED",
+        "FROZEN_CHECKER_ADAPTER_CHANGED",
+        "FROZEN_EXECUTION_CHANGED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0420-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Replay verifies custody offline from retained observations only. A foreign split, a mistyped execution receipt, or a checker that disagrees with the stored pass is refused.",
+      "scope": "harness replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_replay.py",
+          "sha256": "ecde6ef088c75b111e2bc302b84616cc6e6883e6adee5314b826ea493e0a162a",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_replay.py",
+          "sha256": "ecde6ef088c75b111e2bc302b84616cc6e6883e6adee5314b826ea493e0a162a",
+          "lines": [
+            70,
+            91
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "FOREIGN_SPLIT_RECEIPT",
+        "EXECUTION_RECEIPT_TYPE",
+        "CHECKER_REPLAY_DISAGREEMENT"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0420-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Evidence is content-addressed exact bytes, journaled in order under synchronous FULL. Different bytes at one digest collide. A broken seal or changed candidate bytes is refused.",
+      "scope": "harness evidence store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_store.py",
+          "sha256": "38f00633a0af1931019f16052a4956b400713f925633977b740a471575023656",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_store.py",
+          "sha256": "38f00633a0af1931019f16052a4956b400713f925633977b740a471575023656",
+          "lines": [
+            23,
+            55
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_store.py",
+          "sha256": "38f00633a0af1931019f16052a4956b400713f925633977b740a471575023656",
+          "lines": [
+            81,
+            103
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "EXACT_BYTES_REQUIRED",
+        "OBJECT_COLLISION",
+        "JOURNAL_CHAIN_MISMATCH",
+        "CANDIDATE_BYTES_CHANGED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0420-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Task projections are answer-free and checkers stay on the host. Only an injected digest-checked adapter judges corpus kinds. A missing adapter fails before execution or billing.",
+      "scope": "harness tasks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_tasks.py",
+          "sha256": "13d2e5f1eeff52e945301be32898d43f74553ad78aa95b2f8f22541d3426e179",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/harness_tasks.py",
+          "sha256": "13d2e5f1eeff52e945301be32898d43f74553ad78aa95b2f8f22541d3426e179",
+          "lines": [
+            35,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "HARNESS_CHECKER_CORPUS_UNAVAILABLE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0420-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The default increment is plan-only. An opened pad is not a public object and never auto-merges. A proposer cannot stamp an adversary pass. Legacy merge stays refused.",
+      "scope": "increment pad",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/increment_pad.py",
+          "sha256": "a36f014df5bf8e4e7f2c14de41f2721e61d78b1897b790f825518660f0040533",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/increment_pad.py",
+          "sha256": "a36f014df5bf8e4e7f2c14de41f2721e61d78b1897b790f825518660f0040533",
+          "lines": [
+            64,
+            72
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/research/increment_pad.py",
+          "sha256": "a36f014df5bf8e4e7f2c14de41f2721e61d78b1897b790f825518660f0040533",
+          "lines": [
+            290,
+            319
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "merge refused",
+        "expected proposer self-pass to be refused"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

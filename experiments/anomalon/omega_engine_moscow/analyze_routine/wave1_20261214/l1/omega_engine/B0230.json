@@ -1,0 +1,1208 @@
+{
+  "batch_id": "B0230",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0230-01",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Synthetic boundary values shared by two unit-test fixture constructors.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+          "sha256": "5f7da78264ebd2a216a930d7b32977e3eb164216fe2240ecc98a8b940a958004",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-02",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "None of these identity labels records an actual witness or author decision.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+          "sha256": "5f7da78264ebd2a216a930d7b32977e3eb164216fe2240ecc98a8b940a958004",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-03",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "BoundaryWitnessError is EmptyRole, DuplicateRole, and PermissionNotPackedZero.",
+      "scope": "BoundaryWitnessError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+          "sha256": "5f7da78264ebd2a216a930d7b32977e3eb164216fe2240ecc98a8b940a958004",
+          "lines": [
+            35,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "pack_boundary_permissions refuses PermissionNotPackedZero.",
+      "scope": "pack_boundary_permissions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+          "sha256": "5f7da78264ebd2a216a930d7b32977e3eb164216fe2240ecc98a8b940a958004",
+          "lines": [
+            54,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "try_role_witness refuses EmptyRole and DuplicateRole.",
+      "scope": "try_role_witness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+          "sha256": "5f7da78264ebd2a216a930d7b32977e3eb164216fe2240ecc98a8b940a958004",
+          "lines": [
+            66,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-06",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Refuses a repeated role.",
+      "scope": "refuses_a_repeated_role",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+          "sha256": "5f7da78264ebd2a216a930d7b32977e3eb164216fe2240ecc98a8b940a958004",
+          "lines": [
+            118,
+            125
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The synthetic boundary has four distinct roles and zero permissions.",
+      "scope": "the_synthetic_boundary_has_four_distinct_roles_and_zero_permissions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+          "sha256": "5f7da78264ebd2a216a930d7b32977e3eb164216fe2240ecc98a8b940a958004",
+          "lines": [
+            109,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-08",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Exact historical byte controls, separate from synthetic protocol inputs.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/upstream_fixture_custody.rs",
+          "sha256": "31259a871cb944797fde47ed3e7199470580f6685279eaf113a5295a473b82ab",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Every pinned source replays its declared bytes.",
+      "scope": "every_pinned_source_replays_its_declared_bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/upstream_fixture_custody.rs",
+          "sha256": "31259a871cb944797fde47ed3e7199470580f6685279eaf113a5295a473b82ab",
+          "lines": [
+            9,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Changed missing or rebound sources fail closed.",
+      "scope": "changed_missing_or_rebound_sources_fail_closed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/upstream_fixture_custody.rs",
+          "sha256": "31259a871cb944797fde47ed3e7199470580f6685279eaf113a5295a473b82ab",
+          "lines": [
+            18,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Coda1 checkout materialization is explicit and hash checked.",
+      "scope": "coda1_checkout_materialization_is_explicit_and_hash_checked",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/upstream_fixture_custody.rs",
+          "sha256": "31259a871cb944797fde47ed3e7199470580f6685279eaf113a5295a473b82ab",
+          "lines": [
+            42,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-12",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Unavailable publication sources do not count as historical replay.",
+      "scope": "unavailable_publication_sources_do_not_count_as_historical_replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/upstream_fixture_custody.rs",
+          "sha256": "31259a871cb944797fde47ed3e7199470580f6685279eaf113a5295a473b82ab",
+          "lines": [
+            65,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-13",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Contract tests for the CODA three-layer seam and the adapter quarantine.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-14",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Fourth consecutive epic with an unfalsifiable gate, so the criteria come from the invariants: > Strict 3-Layer Seam: Parity =/=> Physical =/=> Algorithmic.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-15",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "> > Quarantine Protocol: speculative adapters cannot author verified > receipts without explicit formal certificates.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-16",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Parity evidence cannot admit a physical claim.",
+      "scope": "parity_evidence_cannot_admit_a_physical_claim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            50,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-17",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Parity evidence cannot admit an algorithmic claim.",
+      "scope": "parity_evidence_cannot_admit_an_algorithmic_claim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            70,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-18",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An empty statement is refused.",
+      "scope": "an_empty_statement_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            131,
+            139
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-19",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Bridging between any two layers is refused.",
+      "scope": "bridging_between_any_two_layers_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            146,
+            160
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-20",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The refusal names both sides of the seam.",
+      "scope": "the_refusal_names_both_sides_of_the_seam",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            163,
+            170
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-21",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An uncertified adapter cannot author a receipt.",
+      "scope": "an_uncertified_adapter_cannot_author_a_receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            226,
+            236
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-22",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A certificate without a reviewer is refused.",
+      "scope": "a_certificate_without_a_reviewer_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            252,
+            266
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-23",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An adapter without a hypothesis is refused.",
+      "scope": "an_adapter_without_a_hypothesis_is_refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            269,
+            278
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-24",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A sweep separates certified adapters from refusing ones.",
+      "scope": "a_sweep_separates_certified_adapters_from_refusing_ones",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            324,
+            336
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-25",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An empty sandbox is refused rather than reported sound.",
+      "scope": "an_empty_sandbox_is_refused_rather_than_reported_sound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            339,
+            346
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Parity evidence admits a parity claim.",
+      "scope": "parity_evidence_admits_a_parity_claim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            43,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-27",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Each evidence kind admits exactly one layer.",
+      "scope": "each_evidence_kind_admits_exactly_one_layer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+          "sha256": "3b4745778e85a587a286e4afbda60baa1b0ee8b3d6d436b66cc468102c0cf138",
+          "lines": [
+            81,
+            111
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-28",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "Native contract and runtime dispatch tests for Stages 1-7 single-carrier, coupled bipartite (D_2 x D_3, D_3 x D_3), and tripartite (D_3 x D_3 x D_3) relational operad projector, holonomy, and Schur-Weyl identities in omega_symbol_game.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+          "sha256": "ace3f863dde4f954f97cbd86cf7ce1b5b1016eab31246631e441b666cbfbde86",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-29",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Runtime dispatch coupled relational operad verify passes and refuses mutations.",
+      "scope": "runtime_dispatch_coupled_relational_operad_verify_passes_and_refuses_mutations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+          "sha256": "ace3f863dde4f954f97cbd86cf7ce1b5b1016eab31246631e441b666cbfbde86",
+          "lines": [
+            79,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Stage1 to 4 single carrier relational tower swap diamond and d3 are exact.",
+      "scope": "stage1_to_4_single_carrier_relational_tower_swap_diamond_and_d3_are_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+          "sha256": "ace3f863dde4f954f97cbd86cf7ce1b5b1016eab31246631e441b666cbfbde86",
+          "lines": [
+            16,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-31",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Stage5 d2 x d3 prism trees and four sector projectors are exact.",
+      "scope": "stage5_d2_x_d3_prism_trees_and_four_sector_projectors_are_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+          "sha256": "ace3f863dde4f954f97cbd86cf7ce1b5b1016eab31246631e441b666cbfbde86",
+          "lines": [
+            47,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-32",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Stage6 d3 x d3 five sector split and rational involution are exact.",
+      "scope": "stage6_d3_x_d3_five_sector_split_and_rational_involution_are_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+          "sha256": "ace3f863dde4f954f97cbd86cf7ce1b5b1016eab31246631e441b666cbfbde86",
+          "lines": [
+            59,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Stage7 d3 cubed schur weyl obstruction and levi civita are exact.",
+      "scope": "stage7_d3_cubed_schur_weyl_obstruction_and_levi_civita_are_exact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+          "sha256": "ace3f863dde4f954f97cbd86cf7ce1b5b1016eab31246631e441b666cbfbde86",
+          "lines": [
+            69,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-34",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Empty observations cannot forge nonempty exhaustion.",
+      "scope": "empty_observations_cannot_forge_nonempty_exhaustion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            47,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-35",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Dda composition has identities associativity and boundary refusals.",
+      "scope": "dda_composition_has_identities_associativity_and_boundary_refusals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            334,
+            385
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-36",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Dda refuses protected loss and replay mismatch.",
+      "scope": "dda_refuses_protected_loss_and_replay_mismatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            388,
+            431
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-37",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Primitive difference is nullary.",
+      "scope": "primitive_difference_is_nullary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            41,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-38",
+      "kind": "law",
+      "modality": "test",
+      "statement": "R1 has priority and r2 requires positive checked exhaustion.",
+      "scope": "r1_has_priority_and_r2_requires_positive_checked_exhaustion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            69,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-39",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Conservative extension checks roundtrip and detector preservation.",
+      "scope": "conservative_extension_checks_roundtrip_and_detector_preservation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            122,
+            141
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-40",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Extension assessment is scoped bound and tie preserving.",
+      "scope": "extension_assessment_is_scoped_bound_and_tie_preserving",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            144,
+            193
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-41",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Packet identity binds all four fields and normalizes object order.",
+      "scope": "packet_identity_binds_all_four_fields_and_normalizes_object_order",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            200,
+            238
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-42",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Packet id matches python canonical golden vector.",
+      "scope": "packet_id_matches_python_canonical_golden_vector",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            241,
+            258
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-43",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Semantic comparison requires an explicit projection.",
+      "scope": "semantic_comparison_requires_an_explicit_projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            261,
+            287
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0230-44",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Canonical json bytes matches python canonical for exact integers.",
+      "scope": "canonical_json_bytes_matches_python_canonical_for_exact_integers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+          "sha256": "e50d1132510baf5c3ea5b305e5cb082eef8e3074e1322ee371a86c4e35c3bc1e",
+          "lines": [
+            434,
+            456
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+      "lines": [
+        23,
+        26
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+      "lines": [
+        41,
+        44
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/support/synthetic_program_boundary.rs",
+      "lines": [
+        102,
+        102
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/upstream_fixture_custody.rs",
+      "lines": [
+        79,
+        82
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_state/upstream_fixture_custody.rs",
+      "lines": [
+        84,
+        182
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+      "lines": [
+        414,
+        417
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coda_contract.rs",
+      "lines": [
+        419,
+        517
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+      "lines": [
+        125,
+        128
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/coupled_relational_operad.rs",
+      "lines": [
+        130,
+        228
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+      "lines": [
+        458,
+        461
+      ],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp or mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_symbol_game/foundation_contract.rs",
+      "lines": [
+        463,
+        561
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary-admission record and canned capacity tests."
+    }
+  ]
+}

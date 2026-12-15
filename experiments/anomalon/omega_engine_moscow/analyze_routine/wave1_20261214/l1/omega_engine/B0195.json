@@ -1,0 +1,426 @@
+{
+  "batch_id": "B0195",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0195-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This typestate sketch uses schema omega.oeos.task-machine-sketch-event.v0. It does not own omega.oeos.harness-event.v1, which belongs to the eleven-state verifier.",
+      "scope": "task_machine event schema",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [46, 51]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The comment says this machine has no caller outside its own tests."]
+    },
+    {
+      "id": "omega_engine-B0195-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The sketch transitions are SUBMITTED to ADMITTED, REFUSED, or CANCELLED; ADMITTED to EXECUTING, REFUSED, or CANCELLED; EXECUTING to COMPLETED, FAILED, REFUSED, or CANCELLED.",
+      "scope": "is_valid_task_transition",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [429, 441]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "COMPLETED, FAILED, REFUSED, and CANCELLED are terminal. A later event from a terminal state is an illegal transition.",
+      "scope": "task_machine event chain",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [429, 431]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [459, 463]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Action limits require max_steps in 1 through 1000000 and max_wall_seconds in 1 through 604800.",
+      "scope": "ActionLimitsV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [108, 112]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-05",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A capability is operational only when both healthy and authorized are ObservedTrue.",
+      "scope": "CapabilityRecordV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [271, 275]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Admission refuses a requested skill that is missing or not operational. Execution refuses a route whose task id or envelope digest differs.",
+      "scope": "TaskMachine admit and start_execution",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [646, 656]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [768, 779]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Only a Terminalized machine can seal. The comment says a terminal state cannot transition further, and seal emits the run receipt.",
+      "scope": "TaskMachine<Terminalized>::seal",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [959, 967]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The first sketch event must be TASK_SUBMITTED with no from-state and to-state SUBMITTED. Later events must match sequence, previous digest, and recomputed digest.",
+      "scope": "verify_event_state_step and verify_event_chain",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [449, 456]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+          "sha256": "3926c0d4e3e38d2092e73afe02df9a4a5f6d9de21fba6ef8dbf35918eba76d49",
+          "lines": [488, 511]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "phi zero and gamma zero is ExactRepair. gamma zero with positive phi is StabilizedSurvivor. Both positive is OpenObstruction. phi zero with positive gamma is refused.",
+      "scope": "FOC-T3 terminalize",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_terminalizers/src/pointed_classifier.rs",
+          "sha256": "273cbf2b3b67a828c63a80a59b865ea9a588b74f704df38fbd9a96c6089dacf5",
+          "lines": [21, 47]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Obstruction mass is phi plus gamma. Adding two exact or two stabilized scores must stay in that same status cell, or the sum is refused.",
+      "scope": "add_obstructions",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_terminalizers/src/pointed_classifier.rs",
+          "sha256": "273cbf2b3b67a828c63a80a59b865ea9a588b74f704df38fbd9a96c6089dacf5",
+          "lines": [70, 104]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "classify_mass requires the four FOC-T3 cells to mark exactly one cell, and that cell must agree with terminalize.",
+      "scope": "classify_mass",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_terminalizers/src/pointed_classifier.rs",
+          "sha256": "273cbf2b3b67a828c63a80a59b865ea9a588b74f704df38fbd9a96c6089dacf5",
+          "lines": [107, 134]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A descent refuses a rise in phi or gamma, a zero drop, an overflow, or a status rank that increases. Open rank is 2, survivor 1, and exact 0.",
+      "scope": "ObstructionDescent::try_step",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_terminalizers/src/lib.rs",
+          "sha256": "6c2f8aca8f84a65eeb91e289bcbeedb3da21310962eb8a23c9866b38d13f99f3",
+          "lines": [51, 77]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-13",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Clearing gamma from (4, 3) to (4, 0) drops rank from 2 to 1 by 3. Raising phi is not a descent.",
+      "scope": "obstruction descent tests",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_terminalizers/src/lib.rs",
+          "sha256": "6c2f8aca8f84a65eeb91e289bcbeedb3da21310962eb8a23c9866b38d13f99f3",
+          "lines": [86, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "analysis_kernel declares f64 carriers for growth order, series comparison, alternating series, samples, jets, and a Jacobian.",
+      "scope": "omega_types analysis_kernel data carriers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/analysis_kernel.rs",
+          "sha256": "a0105c67a44920802d5ce63d1114b8fc72d427769d77a905276a1b20fbabce26",
+          "lines": [1, 81]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["This file does not implement comparison or jet operations on those carriers."]
+    },
+    {
+      "id": "omega_engine-B0195-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A Leibniz tail needs nonempty positive nonincreasing magnitudes. The remainder is the last term, and the partial is the sum of the earlier terms.",
+      "scope": "LeibnizTail",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/analysis_kernel.rs",
+          "sha256": "a0105c67a44920802d5ce63d1114b8fc72d427769d77a905276a1b20fbabce26",
+          "lines": [103, 128]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-16",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Magnitudes 4, 3, 1 have partial 7 and remainder 1. An increase is Monotone, and a zero is Positive.",
+      "scope": "LeibnizTail tests",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/analysis_kernel.rs",
+          "sha256": "a0105c67a44920802d5ce63d1114b8fc72d427769d77a905276a1b20fbabce26",
+          "lines": [142, 151]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-17",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A closed architecture loop starts and ends on the same state, that state is the basepoint, and operations number one less than the states.",
+      "scope": "ArchitectureLoop::try_closed",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/architecture_loop.rs",
+          "sha256": "e0caf7d31f9642d3dba3d5751a192d080d042ce1d04f49ca54a01ec59004357a",
+          "lines": [31, 58]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0195-18",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Path a, b, a with two operations has step count 2. Path a, b with one operation is an open path.",
+      "scope": "ArchitectureLoop tests",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0195-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/architecture_loop.rs",
+          "sha256": "e0caf7d31f9642d3dba3d5751a192d080d042ce1d04f49ca54a01ec59004357a",
+          "lines": [72, 83]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+      "lines": [9, 32],
+      "kind": "boilerplate",
+      "note": "Generated CheckedInvariantExt_2bf424e5 unwrap helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_task_harness/src/task_machine.rs",
+      "lines": [1025, 1034],
+      "kind": "boilerplate",
+      "note": "Canned Ok/Err mutant check that does not exercise the task machine."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_terminalizers/src/lib.rs",
+      "lines": [80, 80],
+      "kind": "boilerplate",
+      "note": "Mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_terminalizers/src/pointed_classifier.rs",
+      "lines": [137, 141],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp and mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/analysis_kernel.rs",
+      "lines": [135, 136],
+      "kind": "hype",
+      "note": "Banner claims floating-point monitoring; the witness below is an exact integer tail."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/architecture_loop.rs",
+      "lines": [18, 21],
+      "kind": "boilerplate",
+      "note": "Injected origin stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_types/src/architecture_loop.rs",
+      "lines": [66, 66],
+      "kind": "boilerplate",
+      "note": "Mutation-accounting banner."
+    }
+  ]
+}

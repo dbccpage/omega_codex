@@ -1,0 +1,1097 @@
+{
+  "batch_id": "B0385",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0385-01",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Unreadable or mis-offset DDC tape refuses WOLAND_DDC_TAPE_UNAVAILABLE or WOLAND_DDC_OFFSET_MISMATCH at DDC_PREFLIGHT before any scheduler, seat, or artifact call.",
+      "scope": "complete bout DDC preflight",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            254,
+            336
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-02",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A noncanonical caller time or clock refuses WOLAND_TIME_NOT_CANONICAL or WOLAND_CLOCK_NOT_CANONICAL before any port call, with empty progress and no run folder.",
+      "scope": "complete bout time entry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            339,
+            435
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Frozen python_complete_bout_v1 digest is pinned at freeze before-native-composition. Each vector keeps one terminal journal row and the frozen checker port calls.",
+      "scope": "complete bout v1 inputs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            438,
+            639
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An accepted v1 bundle has six entries including mam/, recomputes receipt_id, uses schema omega.woland.run-bundle.v3, terminal COMPLETED, and authority None.",
+      "scope": "complete bout bundle custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            608,
+            611
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            1075,
+            1116
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Stable v1 receipt and summary keys match the frozen summary. Artifact count equals the budget, content is the Begemot reply, and content_sha256 hashes those bytes.",
+      "scope": "complete bout stable v1 contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            610,
+            611
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            1118,
+            1158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-06",
+      "kind": "design_decision",
+      "modality": "test",
+      "statement": "Post-live v2 semantics differ from the frozen Python v1 artifact hashes. Tests reuse only immutable inputs and state the new public-port contract.",
+      "scope": "complete bout post-live contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            641,
+            643
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A preflight bout stored by the real scheduler matches DeterministicScheduler::advance of the RUNNING state it was handed, and that terminal status is COMPLETED.",
+      "scope": "complete bout real scheduler",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            882,
+            926
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Without a declared carrier, an authorized bout is CHECK_PASSED, SELECT, ACCEPTED, PASS_TO_MASTER, CHECKER_ACCEPTED, NOT_MEASURED, and records no genealogy.",
+      "scope": "complete bout no carrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            875,
+            880
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            928,
+            945
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A declared exact-zero carrier stays CHECK_PASSED and PASS_TO_MASTER with CHECKER_VERDICT_AND_EXACT_ZERO_CARRIER and ZERO_ON_DECLARED_CARRIER, and records no genealogy.",
+      "scope": "complete bout declared zero",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            947,
+            962
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "After authorized completion, requesting external admission yields only PROPOSED_FOR_EXTERNAL_ADMISSION with authority None and no genealogy.",
+      "scope": "complete bout external admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            964,
+            978
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-11",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Fixture-only and ablated bouts stay COMPOSTED with COMPOSTED_WITH_REENTRY_GUIDANCE even when external admission is requested.",
+      "scope": "complete bout fixture and ablation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            980,
+            1002
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-12",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A rejected or missing checker stays COMPOSTED with nonempty blockers for both external flags, and never becomes a pass or external proposal.",
+      "scope": "complete bout checker refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            1004,
+            1019
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-13",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An accepted checker does not promote a declared carrier that is BOUNDED_RESIDUAL with OPEN_OBSTRUCTION or NOT_MEASURED with CARRIER_NOT_MEASURED.",
+      "scope": "complete bout open carrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            1021,
+            1037
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The sandbox seat receives the summary objective and exact candidate bytes, including combining e plus U+0301, and the checker sees those same bytes.",
+      "scope": "complete bout sandbox bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            1039,
+            1068
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-15",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A reporting failure keeps CHECK_PASSED, ACCEPTED, and COMPLETED, records REPORTING_FAILED and RUN_FOLDER_EXISTS, and omits receipt_id.",
+      "scope": "complete bout reporting failure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            1161,
+            1177
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-16",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "AuthorityEffect is None. The fence denies authority promotion outside declared finite bounds.",
+      "scope": "complete bout parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+          "sha256": "fd836aea25485bbb6ec101865c8b27a829ab3845ecbadeeb7607e0b416176e21",
+          "lines": [
+            1181,
+            1182
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-17",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Frozen before-native and canonical-catalog-v2 assemblies match records and a scheduler, or refuse WOLAND_COUNCIL_PROFILE_INVALID with the frozen message.",
+      "scope": "council frozen catalogs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+          "sha256": "9f7b17d331ca13dc2323a1977c6c053597a5e818e7ffeae73723e428fa8d34e5",
+          "lines": [
+            8,
+            24
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+          "sha256": "9f7b17d331ca13dc2323a1977c6c053597a5e818e7ffeae73723e428fa8d34e5",
+          "lines": [
+            80,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-18",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Current retinue and scenes bind sha256:34add1d3d9fcb5473826da33cfdf94c64e19d33cdf1d1f137b9689bae58a18de. Only that commitment is rebound; seats and authority stay exact.",
+      "scope": "council catalog v3",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+          "sha256": "9f7b17d331ca13dc2323a1977c6c053597a5e818e7ffeae73723e428fa8d34e5",
+          "lines": [
+            31,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-19",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "AuthorityEffect is None. The fence denies authority promotion outside declared finite bounds.",
+      "scope": "council parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+          "sha256": "9f7b17d331ca13dc2323a1977c6c053597a5e818e7ffeae73723e428fa8d34e5",
+          "lines": [
+            104,
+            105
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-20",
+      "kind": "law",
+      "modality": "test",
+      "statement": "CORE_SEATS equals the SeatId enum of stage_models.yaml as a set. YAML order may differ, and the lengths are equal.",
+      "scope": "council core seats",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+          "sha256": "9f7b17d331ca13dc2323a1977c6c053597a5e818e7ffeae73723e428fa8d34e5",
+          "lines": [
+            207,
+            229
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-21",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "AuthorityEffect is None for the residual-law and research-policy parity tests.",
+      "scope": "domain law parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-22",
+      "kind": "law",
+      "modality": "test",
+      "statement": "licensing_propose matches the frozen admissible flag, token, and reasons.",
+      "scope": "residual licensing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            24,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-23",
+      "kind": "law",
+      "modality": "test",
+      "statement": "valuation_classify matches frozen is_measured, is_exact_coboundary, and has_defects.",
+      "scope": "research valuation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            34,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-24",
+      "kind": "law",
+      "modality": "test",
+      "statement": "residual_absorb equals the frozen absorbed value.",
+      "scope": "residual absorb",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            47,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-25",
+      "kind": "law",
+      "modality": "test",
+      "statement": "claims_classify matches the frozen kind and claim_ceiling.",
+      "scope": "claim classification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            58,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "obligations_derive, stages_recompute, and stages_for_obligations match the frozen rows, required and skipped stages, notes, and kinds.",
+      "scope": "obligations and stages",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            70,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-27",
+      "kind": "law",
+      "modality": "test",
+      "statement": "transition_validate leaves refusal null when none is expected, and otherwise matches the frozen code and message.",
+      "scope": "research transitions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            99,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-28",
+      "kind": "law",
+      "modality": "test",
+      "statement": "authorization_check matches the frozen result_token and refusal message.",
+      "scope": "research authorization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            113,
+            120
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "oears job_step matches the frozen destination and refusal.",
+      "scope": "oears job steps",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/domain_laws_parity.rs",
+          "sha256": "f875970774dbd77a38cec7808b838e4d3cddd392ae1916baa1d391f03b0af2cf",
+          "lines": [
+            123,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Fifty-seven frozen evidence vectors match measurement, candidate-check, and exact-rational results.",
+      "scope": "evidence parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parity.rs",
+          "sha256": "623fbe8ffb0d556298a9f511f57aa75fcf3ea77a210c915e28858d63670c0434",
+          "lines": [
+            58,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-31",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Boolean, float, or serde Number defect counts are WOLAND_EVIDENCE_TYPE_ERROR. Duplicate or extra fields and bad hex are WOLAND_EVIDENCE_WIRE_INVALID.",
+      "scope": "evidence ingress",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parity.rs",
+          "sha256": "623fbe8ffb0d556298a9f511f57aa75fcf3ea77a210c915e28858d63670c0434",
+          "lines": [
+            79,
+            112
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-32",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "AuthorityEffect is None. The fence denies authority promotion outside declared finite bounds.",
+      "scope": "evidence parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parity.rs",
+          "sha256": "623fbe8ffb0d556298a9f511f57aa75fcf3ea77a210c915e28858d63670c0434",
+          "lines": [
+            116,
+            117
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Ninety-three frozen parser vectors match checker-receipt and structured-critique results.",
+      "scope": "evidence parser parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+          "sha256": "0ab4c4eb8cd3a172f9510bc6a7955240676066c9b9a88a7bb88832f6e8ca536f",
+          "lines": [
+            48,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-34",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A malformed nonblocking critique returns WOLAND_EVIDENCE_VALUE_ERROR. A bad fence is blocking Malformed, and a 0xff receipt is refused.",
+      "scope": "structured critique construction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+          "sha256": "0ab4c4eb8cd3a172f9510bc6a7955240676066c9b9a88a7bb88832f6e8ca536f",
+          "lines": [
+            70,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-35",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A duplicate verdict key is refused as MODEL_JSON_DUPLICATE_KEY and the message names verdict. A duplicate blocking key is a blocking Malformed critique.",
+      "scope": "model json duplicate keys",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+          "sha256": "0ab4c4eb8cd3a172f9510bc6a7955240676066c9b9a88a7bb88832f6e8ca536f",
+          "lines": [
+            105,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-36",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Decimals, exponents, negative zero, and 9007199254740992 are MODEL_JSON_NUMERAL_REFUSED. The integer 9007199254740991 is admitted.",
+      "scope": "model json numerals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+          "sha256": "0ab4c4eb8cd3a172f9510bc6a7955240676066c9b9a88a7bb88832f6e8ca536f",
+          "lines": [
+            125,
+            137
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-37",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Forty nested brackets are refused as MODEL_JSON_TOO_DEEP.",
+      "scope": "model json depth",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+          "sha256": "0ab4c4eb8cd3a172f9510bc6a7955240676066c9b9a88a7bb88832f6e8ca536f",
+          "lines": [
+            139,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-38",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Serde private Number object keys, including a unicode-escaped dollar, are MODEL_JSON_RESERVED_KEY. The same text inside a string is an admitted object.",
+      "scope": "model json reserved keys",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+          "sha256": "0ab4c4eb8cd3a172f9510bc6a7955240676066c9b9a88a7bb88832f6e8ca536f",
+          "lines": [
+            153,
+            170
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0385-39",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "AuthorityEffect is None. The fence denies authority promotion outside declared finite bounds.",
+      "scope": "evidence parser parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+          "sha256": "0ab4c4eb8cd3a172f9510bc6a7955240676066c9b9a88a7bb88832f6e8ca536f",
+          "lines": [
+            149,
+            150
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+      "lines": [
+        1179,
+        1179
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/complete_bout_parity.rs",
+      "lines": [
+        1183,
+        1183
+      ],
+      "kind": "hype",
+      "note": "Mutation-accounting stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+      "lines": [
+        102,
+        102
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+      "lines": [
+        107,
+        203
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordde9a8138 scaffold through the dummy capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/council_parity.rs",
+      "lines": [
+        205,
+        205
+      ],
+      "kind": "hype",
+      "note": "Mutation-accounting stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parity.rs",
+      "lines": [
+        114,
+        114
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parity.rs",
+      "lines": [
+        118,
+        118
+      ],
+      "kind": "hype",
+      "note": "Mutation-accounting stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+      "lines": [
+        147,
+        147
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/evidence_parser_parity.rs",
+      "lines": [
+        151,
+        151
+      ],
+      "kind": "hype",
+      "note": "Mutation-accounting stamp."
+    }
+  ]
+}

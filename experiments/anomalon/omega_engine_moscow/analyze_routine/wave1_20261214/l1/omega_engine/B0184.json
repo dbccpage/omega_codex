@@ -1,0 +1,181 @@
+{
+  "batch_id": "B0184",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0184-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Only Promoted operands are injected. One operand is at most 1600 bytes and 400 tokens. Selection stops at three operands or 1200 tokens. The checked selector refuses unpromoted operands and colour mismatches.",
+      "scope": "skill operand injection",
+      "assumptions": ["AuthorityEffect on operands is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operand.rs",
+          "sha256": "71824531f7f33c851a243637411a6fa371c8c2a223e51fbfe50e9f624b2f2cd6",
+          "lines": [1, 19]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operand.rs",
+          "sha256": "71824531f7f33c851a243637411a6fa371c8c2a223e51fbfe50e9f624b2f2cd6",
+          "lines": [67, 221]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operand.rs",
+          "sha256": "71824531f7f33c851a243637411a6fa371c8c2a223e51fbfe50e9f624b2f2cd6",
+          "lines": [236, 300]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0184-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Canonical nodes are three-item omega-canonical-v1 arrays. Mapping keys must be unique and ordered. Python float hex uses a 13-digit mantissa. This codec is not the digest envelope.",
+      "scope": "packet wire codec",
+      "assumptions": ["AuthorityEffect on the codec is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packet_wire.rs",
+          "sha256": "8f1a92df4d2b58aec2609514bfebfaf12eb4a577212305e4532178d90f4a4a91",
+          "lines": [1, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packet_wire.rs",
+          "sha256": "8f1a92df4d2b58aec2609514bfebfaf12eb4a577212305e4532178d90f4a4a91",
+          "lines": [142, 183]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packet_wire.rs",
+          "sha256": "8f1a92df4d2b58aec2609514bfebfaf12eb4a577212305e4532178d90f4a4a91",
+          "lines": [320, 341]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0184-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "U+2028 and U+2029 stay raw UTF-8 in sorted JSON bytes. They are not written as backslash-u escapes.",
+      "scope": "sorted JSON separators",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packet_wire.rs",
+          "sha256": "8f1a92df4d2b58aec2609514bfebfaf12eb4a577212305e4532178d90f4a4a91",
+          "lines": [434, 455]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0184-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A candidate packet has no field for a digest, receipt, or terminal decision. RoundRecord::seal computes the digest and never accepts one from the caller. PASS names one local procedure.",
+      "scope": "candidate and round record",
+      "assumptions": ["AuthorityEffect throughout this module is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packets.rs",
+          "sha256": "75013a6f7865d0c76620a7ebb2071bc89fee2a4d5cfc48775d04d0da5310c63e",
+          "lines": [1, 18]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packets.rs",
+          "sha256": "75013a6f7865d0c76620a7ebb2071bc89fee2a4d5cfc48775d04d0da5310c63e",
+          "lines": [233, 298]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0184-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Exhausted is underivable unless every branch was inspected and the budget is unspent. Otherwise the stop is BoundedWithOpenFrontier. The caller cannot supply that reason. A proposal carries authority None.",
+      "scope": "frontier stop classification",
+      "assumptions": ["all_branches_inspected comes from the scheduler record."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packets.rs",
+          "sha256": "75013a6f7865d0c76620a7ebb2071bc89fee2a4d5cfc48775d04d0da5310c63e",
+          "lines": [300, 309]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packets.rs",
+          "sha256": "75013a6f7865d0c76620a7ebb2071bc89fee2a4d5cfc48775d04d0da5310c63e",
+          "lines": [399, 457]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operand.rs",
+      "lines": [54, 58],
+      "kind": "boilerplate",
+      "note": "Origin banner between the error enum and its display impl."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operand.rs",
+      "lines": [223, 234],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutant stub asserting only Ok versus Err."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/operand.rs",
+      "lines": [223, 223],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packet_wire.rs",
+      "lines": [343, 433],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecordd342ccbd try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packet_wire.rs",
+      "lines": [457, 482],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packet_wire.rs",
+      "lines": [459, 459],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/packets.rs",
+      "lines": [460, 460],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "batch_id": "B0118",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0118-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An OUT_OF_SCOPE answer must name a defect that the C011 or C012 input really has.",
+      "scope": "omega_solvers::cert_cohomology_c011",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "UNKNOWN is a refusal, never a pass, and C012..C020 SOLVED answers are not certified here.",
+      "scope": "omega_solvers::cert_cohomology_c011",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Python repr of a JSON value, used inside error messages.",
+      "scope": "omega_solvers::cert_cohomology_c011::py_repr",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            25,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "An exact JSON integer, read from its literal text (no float detour).",
+      "scope": "omega_solvers::cert_cohomology_c011::json_integer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            100,
+            101
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Digits with single underscores between them, as Python's numeric grammar allows.",
+      "scope": "omega_solvers::cert_cohomology_c011::py_digit_run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            117,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A sparse exact vector; an unknown coordinate is refused, not ignored.",
+      "scope": "omega_solvers::cert_cohomology_c011::exact_values",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            237,
+            238
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The validated C011 carrier: nodes, edges, claims and weights.",
+      "scope": "omega_solvers::cert_cohomology_c011::C011Case",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            256,
+            257
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Defects the C011 or C012 input really has; other challenges are refused.",
+      "scope": "omega_solvers::cert_cohomology_c011::scope_violations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+          "sha256": "3ca1df5c76d2afcab90cdce0ef9b8b291036eff78b6a14f3e2d02585ac25299c",
+          "lines": [
+            556,
+            557
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This checker binds the potentials and all three components to the supplied cochain maps and input flow; it does not trust solver residuals or status.",
+      "scope": "omega_solvers::cert_hodge_decomp",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_hodge_decomp.rs",
+          "sha256": "32c3831c6df90d15229d39700af994ad5d1b0166d88f22f77fac4a1c28672e2d",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Orthogonality and reconstruction imply uniqueness of the components.",
+      "scope": "omega_solvers::cert_hodge_decomp",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_hodge_decomp.rs",
+          "sha256": "32c3831c6df90d15229d39700af994ad5d1b0166d88f22f77fac4a1c28672e2d",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Theorem 3 there classifies the carriers on which every sound full-coverage observer family must have trivial joint kernels: exactly those where each edge's isolation space .",
+      "scope": "omega_solvers::cert_lggr_soundness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            1,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Diagnostic only: a NEC verdict says every sound family over this carrier has trivial kernels; it does not certify any particular family, and no verdict mints authority.",
+      "scope": "omega_solvers::cert_lggr_soundness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            1,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A finite covering-edge carrier with uniform fiber dimension.",
+      "scope": "omega_solvers::cert_lggr_soundness::CoveringCarrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            41,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Edge (a, b, r): lower endpoint a, upper endpoint b, and the matrix r of the restriction r_{b,a} : F(b) \u2192 F(a) (dim \u00d7 dim).",
+      "scope": "omega_solvers::cert_lggr_soundness::CoveringCarrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            41,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Numerical rank threshold used by the finite f64 routines in this module.",
+      "scope": "omega_solvers::cert_lggr_soundness::BLIND_SPOT_NUMERICAL_TOLERANCE",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            68,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This is a disclosed convention, not an exact algebraic threshold.",
+      "scope": "omega_solvers::cert_lggr_soundness::BLIND_SPOT_NUMERICAL_TOLERANCE",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            68,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Literal evidence label carried by every blind-spot output.",
+      "scope": "omega_solvers::cert_lggr_soundness::BLIND_SPOT_EVIDENCE_KIND",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            75,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0118-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Literal authority ceiling carried by every blind-spot output.",
+      "scope": "omega_solvers::cert_lggr_soundness::BLIND_SPOT_AUTHORITY",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+          "sha256": "68fc50e956c90aaa4e65a2f0fb198a5fd1b80f55f3ad49b5ef9cff0b9044d566",
+          "lines": [
+            78,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_cohomology_c011.rs",
+      "lines": [
+        15,
+        21
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_hodge_decomp.rs",
+      "lines": [
+        9,
+        14
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_hodge_decomp.rs",
+      "lines": [
+        184,
+        184
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_hodge_decomp.rs",
+      "lines": [
+        185,
+        185
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_hodge_decomp.rs",
+      "lines": [
+        186,
+        186
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_hodge_decomp.rs",
+      "lines": [
+        187,
+        187
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+      "lines": [
+        26,
+        30
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+      "lines": [
+        957,
+        957
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+      "lines": [
+        958,
+        958
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+      "lines": [
+        959,
+        959
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+      "lines": [
+        960,
+        960
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_lggr_soundness.rs",
+      "lines": [
+        962,
+        962
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}
