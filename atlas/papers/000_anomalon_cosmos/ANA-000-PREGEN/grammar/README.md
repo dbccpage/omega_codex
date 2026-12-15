@@ -36,11 +36,11 @@ to [`genesis.ebnf`](../../ANA-003-GEN/education/primitives/grammar/genesis.ebnf)
 | `pre_genesis_regime` | `{}`, `{<>}`, `{<>,<a>}` | `""`, `<>`, `{<>,}`, `{`, `{ <> }`, `{supply(<>)}` |
 
 The cases live in `pre_genesis_conformance_cases.json` and are replayed by
-[`../education/code/check_pre_genesis.py`](../education/code/check_pre_genesis.py) and
-[`../education/code/tests/test_pre_genesis_grammar.py`](../education/code/tests/test_pre_genesis_grammar.py).
+[`../code/check_pre_genesis.py`](../code/check_pre_genesis.py) and
+[`../code/test/test_pre_genesis_grammar.py`](../code/test/test_pre_genesis_grammar.py).
 
 ```bash
-py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py
+py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py
 ```
 
 This grammar describes inscriptions. It does not assert that any model

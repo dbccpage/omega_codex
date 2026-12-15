@@ -39,7 +39,7 @@ Printed axiom lines from the second adapter build:
 | `python check_canonical_aleph_alignment.py --self-test` | repo root | 0 | 56 rows; mutations rejected |
 | `python replay_report_need_obstruction.py` | repo root | 0 | 3 checks, including the status-flag refusal |
 | `python classify_ana_education.py` and `--check` | repo root | 0 | 880 files classified, none as a canonical adapter |
-| `python ANA-000-PREGEN/education/code/check_pre_genesis.py` | repo root | 0 | 30 cases, 3 starts |
+| `python ANA-000-PREGEN/code/check_pre_genesis.py` | repo root | 0 | 30 cases, 3 starts |
 | `python ANA-001-SN/education/code/check_sn.py` | repo root | 0 | 85 cases, 12 starts |
 | `python ANA-002-MSSN/education/code/check_mssn.py` | repo root | 0 | 39 cases, 22 starts |
 
