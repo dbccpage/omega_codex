@@ -2,11 +2,11 @@ CODA-theory_of_finite_quantum_mechanics axiom dependency report
 Verification date: 2026-12-15
 Lean toolchain: leanprover/lean4:v4.35.0
 Build command: lake build
-Inspection result: actual #print axioms output from successful Lean invocation(s).
+Inspection result: contributor-reported #print axioms output from the 2026-12-15 invocation; not independently replayed on the reviewed repository tree.
 Scope: Named declaration census for FiniteQM (lean4/finite_qm_core/FiniteQM.lean, Witnesses.lean, ObserverQM.lean, EverettAndSlit.lean, ExternalGates.lean).
 Declarations listed: 48
 Declarations with no axioms: 35
-Note: The named census was replayed on 2026-12-15 with lake build and lake env lean Census.lean under leanprover/lean4:v4.35.0. rotation_population_split depends on no axioms. The ExternalGates additions use only propext and Quot.sound, or no axioms. The other dependency lines matched that replay.
+Note: The contributor reports replay on 2026-12-15 with lake build and lake env lean Census.lean under leanprover/lean4:v4.35.0. rotation_population_split depends on no axioms. The ExternalGates additions use only propext and Quot.sound, or no axioms. The other dependency lines matched that replay.
 Declarations with axiom dependencies: 13
 Distinct axioms: Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._native.native_decide.ax_1_1, propext
 

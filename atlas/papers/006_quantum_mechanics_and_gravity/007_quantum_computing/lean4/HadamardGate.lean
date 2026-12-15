@@ -54,8 +54,9 @@ def pauliZ : Mat2 := ((1, 0), (0, -1))
 
 def eye2 : Mat2 := ((1, 0), (0, 1))
 
-/-- Born weight of an entry as an explicit reduced numerator-denominator pair.
-    The pair `(1, 2)` is the fraction `1/2`. -/
+/-- Raw squared-entry / total-square pairs. They represent probabilities
+    only on nonzero vectors; they are not generally reduced fractions.
+    The zero vector has denominator zero and is outside the Born domain. -/
 def bornWeightPair (v : Vec2) : (Int × Int) × (Int × Int) :=
   ((v.1 * v.1, v.1 * v.1 + v.2 * v.2), (v.2 * v.2, v.1 * v.1 + v.2 * v.2))
 

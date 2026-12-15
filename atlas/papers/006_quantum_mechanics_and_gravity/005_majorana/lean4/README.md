@@ -34,3 +34,5 @@ lake build FermionicLean
 ```
 
 A Track A reconstruction of the finite covariance rows is [FermionicCovarianceCore.lean](FermionicCovarianceCore.lean), a `MajoranaPaper` root (Init-only, zero Mathlib). It reconstructs FL-COV-01, FL-COV-02, FL-COV-03, FL-COV-07, and FL-COV-08 on Gaussian-integer list matrices from the blueprint above without importing it, with the covariance cleared to `Re(i * Tr(rho [c_a, c_b]))`. `lake build MajoranaPaper` includes it.
+
+Review scope: the finite covariance source includes explicit nonempty square CAR shape checks and an exact 2×2 admission gate. Unsupported shapes return `false` in this local Boolean profile (not a physical inadmissibility theorem). The raw `covScaled` formula is not a density-matrix validator. The FL-COV-03 matrices use the same clearing scalar 2. The edited package requires a fresh Lean replay. The existing `CarJordanWigner.lean` has all-mode symbolic CAR results; this new module is a finite matrix regression, not a replacement.

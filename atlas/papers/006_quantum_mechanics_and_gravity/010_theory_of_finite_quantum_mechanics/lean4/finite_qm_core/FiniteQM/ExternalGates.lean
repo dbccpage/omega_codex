@@ -19,8 +19,8 @@
   4-tuples, where the local Hadamard is `(a, b) ↦ (a + b, a - b)` and CNOT
   with the first factor as control swaps the last two entries. The
   normalization, the complex entries, and the ket-bra notation are not
-  reconstructed. The Born weights are explicit reduced numerator-denominator
-  pairs, not `Rat` divisions. This is one circuit, not the Gottesman-Knill
+  reconstructed. The Born weights are explicit numerator-denominator pairs on the
+  nonzero fixtures, not `Rat` divisions or necessarily reduced pairs. This is one circuit, not the Gottesman-Knill
   theorem and not a device claim.
 
   Local FiniteQM plus Init only. No Mathlib, no `sorry`, no `native_decide`,
@@ -63,8 +63,8 @@ theorem cnot_is_an_involution (v : Int × Int × Int × Int) :
   | (a, b, c, d) => rfl
 
 /-- The local Hadamard applied twice scales the tuple by 2: the unnormalized
-    integer reading of `hadamard * hadamard = 2 • 1` in the blueprint's
-    normalized convention. -/
+    integer identity `K * K = 2 • 1`. The blueprint's normalized
+    Hadamard instead squares to the identity. -/
 theorem hadamard_first_doubles (v : Int × Int × Int × Int) :
     hFirst (hFirst v) = scale4 2 v := by
   match v with
@@ -107,8 +107,9 @@ theorem bell_population_is_fixed_points : pop4 (1, 0, 0, 1) = (1, 0, 0, 1) := by
 theorem product_population_is_fixed_points : pop4 (1, 1, 0, 0) = (1, 1, 0, 0) := by
   rfl
 
-/-- Born weights of an amplitude 4-tuple as explicit reduced
-    numerator-denominator pairs. The pair `(1, 2)` is the fraction `1/2`. -/
+/-- Raw squared-entry / total-square pairs. They represent Born weights
+    only on nonzero tuples and are not generally reduced fractions.
+    The zero tuple has denominator zero and is outside the Born domain. -/
 def born4 (v : Int × Int × Int × Int) :=
   let (a, b, c, d) := v
   ((a * a, a * a + b * b + c * c + d * d),

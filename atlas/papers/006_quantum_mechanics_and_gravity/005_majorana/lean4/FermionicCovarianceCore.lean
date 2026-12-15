@@ -13,7 +13,7 @@
   (`IsAdmissible` via `Matrix.PosSemidef` over Mathlib). The paper's own
   independent Python calculations of the same definitions are
   `code/python/omega_engine_majorana/engines/gaussian_covariance.py` and
-  `tests/test_gaussian_covariance.py`.
+  `code/tests/test_gaussian_covariance.py`.
 
   Scope differences, per the Omega Codex intake policy
   (atlas/documentation/external_lean_sources.md, Track A): this module
@@ -62,7 +62,10 @@ instance : Add C := ⟨cAdd⟩
 theorem cI_mul_cI : cMul cI cI = cNegOne := by
   decide
 
-/-! ## List matrices over the exact carrier -/
+/-! ## List matrices over the exact carrier
+These helpers operate on well-formed square matrices of matching positive
+size. They are not a general rectangular matrix API; zip truncation and
+out-of-range defaults are not evidence of valid input. -/
 
 def matAddC (A B : List (List C)) : List (List C) :=
   A.zipWith (fun r s => r.zipWith cAdd s) B
@@ -144,7 +147,8 @@ def carHoldsOn (ops : List (List (List C))) : Bool :=
   let twoEye := (eyeOfDim dim).map (fun row => row.map (fun c => cAdd c c))
   let zeroM := (eyeOfDim dim).map (fun row => row.map (fun _ => cZero))
   let n := ops.length
-  (List.finRange n).all (fun i =>
+  if dim == 0 || ops.isEmpty || !(ops.all (fun M => M.length == dim && M.all (fun r => r.length == dim))) then false
+  else (List.finRange n).all (fun i =>
     (List.finRange n).all (fun j =>
       decide (
         matAddC (matMulC (ops.get i) (ops.get j))
@@ -164,10 +168,16 @@ theorem three_mode_car_holds : carHoldsOn majoranaOps3 = true := by
   decide
 
 /-- The negative control of the engine: the list `(X, X)` does not satisfy
-    the relation, because the positional anticommutator `{X, X} = 2X` is not
-    `2I`. -/
+    the relation, because the off-diagonal positional anticommutator `{X, X} = 2I`
+    is nonzero, whereas different indices require zero. -/
 theorem duplicate_x_pair_fails : carHoldsOn [pauliXC, pauliXC] = false := by
   decide
+
+theorem empty_ops_rejected : carHoldsOn [] = false := by decide
+
+theorem zero_dimension_ops_rejected : carHoldsOn [[]] = false := by decide
+
+theorem ragged_ops_rejected : carHoldsOn [[[cOne], []]] = false := by decide
 
 /-! ## Vacuum covariance, cleared of the i/2 prefactor -/
 
@@ -176,7 +186,10 @@ def ket0C : List (List C) := [[⟨1, 0⟩, ⟨0, 0⟩], [⟨0, 0⟩, ⟨0, 0⟩]
 
 /-- Cleared covariance: `Re(i * Tr(rho [c_a, c_b])) = 2 * Gamma_ab` on the
     integer carrier, so the `1/2` of the trace prefactor is a division of the
-    recorded integers rather than a matrix entry. -/
+    recorded integers rather than a matrix entry. This raw trace expression
+    assumes well-formed square matrices of matching size and does not validate
+    density-matrix normalization, positivity, Hermiticity or the vanishing of
+    the imaginary part. -/
 def covScaled (rho : List (List C)) (ops : List (List (List C))) : List (List Int) :=
   ops.map (fun a =>
     ops.map (fun b =>
@@ -195,12 +208,14 @@ theorem vacuum_covariance_is_minus_omega_cleared :
   decide
 
 /-- FL-COV-03, cleared: the doubled plus projector `I + X` and the doubled
-    maximally mixed state `2 * I` are different integer matrices whose cleared
-    covariances both vanish, so they collide on the report. -/
+    maximally mixed state `I` both have trace 2. Dividing both by the same
+    scalar 2 recovers the distinct normalized density matrices in the paper.
+    Their cleared covariances both vanish. The plus projector is outside the
+    parity-preserving state sector; this is not a Gaussian uniqueness counterexample. -/
 theorem plus_and_mixed_covariances_collide_cleared :
     covScaled (matAddC eyeC2 pauliXC) majoranaOps1 = [[0, 0], [0, 0]] ∧
-      covScaled (matAddC eyeC2 eyeC2) majoranaOps1 = [[0, 0], [0, 0]] ∧
-      matAddC eyeC2 pauliXC ≠ matAddC eyeC2 eyeC2 := by
+      covScaled eyeC2 majoranaOps1 = [[0, 0], [0, 0]] ∧
+      matAddC eyeC2 pauliXC ≠ eyeC2 := by
   decide
 
 /-! ## Real matrices: block order and 2x2 admissibility -/
@@ -263,8 +278,11 @@ def symmetric2x2Psd (M : List (List Int)) : Bool :=
   | _ => false
 
 def admissible2x2 (M : List (List Int)) : Bool :=
-  isAntisymmetric M &&
-    symmetric2x2Psd (matSubR (eyeOfDimR M.length) (matMulR (transposeR M) M))
+  match M with
+  | [[_, _], [_, _]] =>
+      isAntisymmetric M &&
+        symmetric2x2Psd (matSubR (eyeOfDimR M.length) (matMulR (transposeR M) M))
+  | _ => false
 
 def squaresToNegId (M : List (List Int)) : Bool :=
   decide (matMulR M M = negR (eyeOfDimR M.length))
@@ -294,5 +312,11 @@ theorem direct_sum_outside_the_2x2_test :
     isAntisymmetric (directSumR [[0, 0], [0, 0]] (scaleR 3 (omegaN 1))) = true ∧
       admissible2x2 (directSumR [[0, 0], [0, 0]] (scaleR 3 (omegaN 1))) = false := by
   decide
+
+theorem zero3_outside_the_2x2_test :
+    admissible2x2 [[0, 0, 0], [0, 0, 0], [0, 0, 0]] = false := by decide
+
+theorem ragged_covariance_rejected :
+    admissible2x2 [[0, 0], [0]] = false := by decide
 
 end FermionicCovarianceCore
