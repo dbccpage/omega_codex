@@ -6,6 +6,8 @@ proof compression.
 """
 from __future__ import annotations
 
+import hashlib
+
 from .ir import CHILD_POS
 
 DECLARED_ENCODING_COSTS = {
@@ -40,13 +42,47 @@ def _nodes(trees):
     return sum(node_count(tree) for tree in trees)
 
 
+def _positive_int(value):
+    return isinstance(value, int) and not isinstance(value, bool) and value > 0
+
+
+def _certificate_refusal(item, relation):
+    """Refuse a certificate that is not a checked payload for ``relation``."""
+    if not isinstance(item, dict):
+        return "bogus-certificate"
+    if item.get("stale") is True:
+        return "stale-certificate"
+    axioms = item.get("axioms") or []
+    if any("sorryAx" in str(axiom) for axiom in axioms):
+        return "sorryAx"
+    if item.get("relation") != relation:
+        return "unrelated-certificate"
+    if item.get("replay") == "failed-rfl":
+        return "failed-rfl"
+    payload = item.get("payload")
+    digest = item.get("digest")
+    if not isinstance(payload, str) or not isinstance(digest, str):
+        return "bogus-certificate"
+    actual = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+    if actual != digest:
+        return "bogus-certificate"
+    return None
+
+
 def compression_account(*, source_bytes, expressions, statements, proofs,
-                        certificates, relation, statements_before=None):
+                        certificates, relation, statements_before=None,
+                        collection_cost=None, generator_cost=None,
+                        substitution_cost=None, adapter_cost=None,
+                        residual_cost=None, replay_cost=None):
     """Report one account. ``kolmogorov_claimed`` stays false.
 
-    ``proofs is None`` means the bodies were not extracted.
-    ``certificates is None`` or empty means the consolidation ratio is
-    unmeasured. A shared statement schema is not verified consolidation.
+    ``proofs is None`` means the bodies were not extracted, so proof
+    savings stay unmeasured. A bare string is not a certificate. A
+    numeric consolidation ratio is ``collection / (generator +
+    substitutions + adapters + certificate + residual)`` and is reported
+    only when each of those costs is a positive integer on a checked
+    certificate. ``replay_cost`` is recorded separately and is not folded
+    into that ratio.
     """
     costs = dict(DECLARED_ENCODING_COSTS)
     source_cost = None if source_bytes is None else (
@@ -78,19 +114,36 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         consolidation_status = "certificates-absent"
         certificate_cost = None
     else:
-        certificate_cost = sum(
-            len(item.encode("utf-8")) * costs["certificate_byte"]
-            for item in certificates)
-        consolidation = {
-            "certificate_cost": certificate_cost,
-            "statement_cost": statement_cost,
-            "relation": relation,
-        }
-        if statement_cost:
-            consolidation_ratio = certificate_cost / statement_cost
-        else:
+        refusals = [_certificate_refusal(item, relation) for item in certificates]
+        refusal = next((item for item in refusals if item), None)
+        if refusal is not None:
+            consolidation = None
             consolidation_ratio = "unmeasured"
-        consolidation_status = "verified-relation"
+            consolidation_status = refusal
+            certificate_cost = None
+        else:
+            certificate_cost = sum(
+                len(item["payload"].encode("utf-8")) * costs["certificate_byte"]
+                for item in certificates)
+            parts = (collection_cost, generator_cost, substitution_cost,
+                     adapter_cost, residual_cost)
+            if (certificate_cost and all(_positive_int(part) for part in parts)):
+                denominator = (generator_cost + substitution_cost + adapter_cost
+                               + certificate_cost + residual_cost)
+                consolidation_ratio = collection_cost / denominator
+            else:
+                consolidation_ratio = "unmeasured"
+            consolidation = {
+                "certificate_cost": certificate_cost,
+                "statement_cost": statement_cost,
+                "relation": relation,
+                "collection_cost": collection_cost,
+                "generator_cost": generator_cost,
+                "substitution_cost": substitution_cost,
+                "adapter_cost": adapter_cost,
+                "residual_cost": residual_cost,
+            }
+            consolidation_status = "verified-relation"
     return {
         "source_bytes": source_bytes,
         "source_cost": source_cost,
@@ -108,5 +161,11 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         "certificate_cost": certificate_cost,
         "encoding_costs": costs,
         "relation": relation,
+        "collection_cost": collection_cost,
+        "generator_cost": generator_cost,
+        "substitution_cost": substitution_cost,
+        "adapter_cost": adapter_cost,
+        "residual_cost": residual_cost,
+        "replay_cost": replay_cost,
         "kolmogorov_claimed": False,
     }

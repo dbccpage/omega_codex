@@ -143,6 +143,31 @@ def record (o : Opts) (file : String) (ci : ConstantInfo) : Option Json := do
     ("deps_body", match body with | some b => depsJson b | none => Json.arr #[]),
     ("extra", extra)]
 
+def fnv1a64 (bytes : ByteArray) : UInt64 := Id.run do
+  let mut hash : UInt64 := 0xCBF29CE484222325
+  let mut index : Nat := 0
+  while index < bytes.size do
+    let byte := bytes.get! index
+    hash := hash ^^^ byte.toUInt64
+    hash := hash * 0x100000001B3
+    index := index + 1
+  return hash
+
+def hex64 (value : UInt64) : String :=
+  let digits := Nat.toDigits 16 value.toNat
+  let raw := String.ofList digits
+  if raw.length ≥ 16 then raw
+  else String.ofList (List.replicate (16 - raw.length) '0') ++ raw
+
+/-- FNV-1a 64 of the requested file, or null when those bytes cannot be read.
+    This is not SHA-256. A module name that is not a file stays unavailable. -/
+def artifactDigestFields (requested : String) : IO (Json × Json) := do
+  try
+    let bytes ← IO.FS.readBinFile requested
+    return (toJson (hex64 (fnv1a64 bytes)), toJson "fnv-1a-64")
+  catch _ =>
+    return (Json.null, toJson "unavailable")
+
 def emitReceipt (o : Opts) (requested : String) (emitted filtered : Nat)
     (truncated : Bool) (outcome : String) (moduleComplete : Bool) : IO Unit := do
   let moduleField :=
@@ -155,11 +180,13 @@ def emitReceipt (o : Opts) (requested : String) (emitted filtered : Nat)
   let omittedKnown := !truncated
   let omittedField := if omittedKnown then toJson filtered else Json.null
   let proofIncluded := o.includeProofs
+  let (digestField, digestAlg) ← artifactDigestFields requested
   let receipt := Json.mkObj [
     ("schema", toJson "aleph_ir.export_receipt/v1"),
     ("kind", toJson "export_receipt"),
     ("requested_artifact", toJson requested),
-    ("artifact_digest", Json.null),
+    ("artifact_digest", digestField),
+    ("artifact_digest_alg", digestAlg),
     ("compiler_identity", toJson Lean.versionString),
     ("module_identity", moduleField),
     ("module_identity_complete", toJson moduleComplete),

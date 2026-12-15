@@ -2067,18 +2067,29 @@ def _class_counts(rows):
 
 
 def _persist_batch_receipt(workdir, rows):
-    """Write the batch receipt before another replay starts."""
-    payload = {"row_count": len(rows), "classes": _class_counts(rows)}
+    """Write the batch receipt before another replay starts.
+
+    ``row_count`` stays. ``rows`` keeps each pair outcome after the
+    temporary workdir is left behind.
+    """
+    payload = {"row_count": len(rows), "classes": _class_counts(rows),
+               "rows": rows}
     path = Path(workdir) / "batch_receipt.json"
-    path.write_text(json.dumps(payload, sort_keys=True) + "\n",
+    path.write_text(json.dumps(payload, sort_keys=True, default=str) + "\n",
                     encoding="utf-8", newline="\n")
     return path
 
 
 def _unresolved_failure_rows(pairs, *, note, toolchain, env_digest):
+    schema_version = _schemas.EVIDENCE_SCHEMA_VERSION if _schemas else 2
+    toolchain_version = (_schemas.normalize_toolchain(toolchain)
+                         if _schemas else None)
     rows = []
     for pair in pairs:
         rows.append({
+            "schema_version": schema_version,
+            "evidence": "UNRESOLVED",
+            "toolchain_version": toolchain_version,
             "left": pair.left,
             "right": pair.right,
             "class": "unresolved",
@@ -2105,7 +2116,7 @@ def _unresolved_failure_rows(pairs, *, note, toolchain, env_digest):
 
 
 def _failure_result(pairs, *, note, outcome, workdir, toolchain="",
-                    env_digest="", env_manifest=None):
+                    env_digest="", env_manifest=None, checked_log=""):
     rows = _unresolved_failure_rows(
         pairs, note=note, toolchain=toolchain, env_digest=env_digest)
     report = {
@@ -2116,8 +2127,15 @@ def _failure_result(pairs, *, note, outcome, workdir, toolchain="",
         "inequivalence": False,
         "persisted": False,
     }
+    path = Path(workdir)
+    if path.is_dir():
+        (path / "failure_receipt.json").write_text(
+            json.dumps({"row_count": len(rows), "rows": rows,
+                        "checked_log": checked_log, "outcome": outcome},
+                       sort_keys=True, default=str) + "\n",
+            encoding="utf-8", newline="\n")
     return VerifyResult(rows=rows, toolchain=toolchain, env_digest=env_digest,
-                        workdir=str(workdir),
+                        checked_log=checked_log, workdir=str(workdir),
                         env_manifest=env_manifest or {},
                         batch_reports=[report])
 
@@ -2160,7 +2178,14 @@ _ISOLATED_NOTE = (
     "inequivalence")
 _BUDGET_NOTE = (
     "recovery budget exhausted before the clean-recompile failure was "
-    "isolated; this is not mathematical inequivalence")
+    "isolated; a compiler error remains unresolved and is not "
+    "mathematical inequivalence")
+_NEVER_REPLAYED_NOTE = (
+    "recovery budget exhausted; these pairs were not replayed; "
+    "this is not a clean-recompile failure and not mathematical inequivalence")
+_TIMEOUT_NOTE = (
+    "lean timed out; the pair stays unresolved and this is not "
+    "mathematical inequivalence")
 
 
 def _recover_chunk(pairs, env, workdir, state):
@@ -2172,22 +2197,28 @@ def _recover_chunk(pairs, env, workdir, state):
     workdir = Path(workdir)
     if state["used"] >= state["budget"]:
         return _failure_result(
-            pairs, note=_BUDGET_NOTE, outcome="budget-exhausted",
+            pairs, note=_NEVER_REPLAYED_NOTE, outcome="budget-exhausted",
             workdir=workdir)
     workdir.mkdir(parents=True, exist_ok=True)
     replay_env = replace(env, workdir=workdir)
     state["used"] += 1
     try:
         result = _verify_pairs_once(pairs, env=replay_env, out_path=None)
+    except subprocess.TimeoutExpired:
+        return _failure_result(
+            pairs, note=_TIMEOUT_NOTE, outcome="timeout", workdir=workdir)
     except CleanRecompileFailure as exc:
         if len(pairs) <= 1 or state["used"] >= state["budget"]:
             outcome = ("clean-recompile-isolated" if len(pairs) <= 1
                        else "budget-exhausted")
             note = _ISOLATED_NOTE if len(pairs) <= 1 else _BUDGET_NOTE
+            detail = str(exc).strip()
+            if detail:
+                note = f"{note} {detail}"
             return _failure_result(
                 pairs, note=note, outcome=outcome, workdir=workdir,
                 toolchain=exc.toolchain, env_digest=exc.env_digest,
-                env_manifest=exc.env_manifest)
+                env_manifest=exc.env_manifest, checked_log=exc.checked_log)
         mid = len(pairs) // 2
         left_dir = workdir / f"split-{state['split']}"
         state["split"] += 1

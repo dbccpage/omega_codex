@@ -5,6 +5,8 @@ generalization and it is not an unconditional symmetric edge.
 """
 from __future__ import annotations
 
+import json
+
 RELATION_KINDS = (
     "exact structural agreement",
     "definitional equality",
@@ -109,11 +111,48 @@ def _refused(code, detail, *, discovered):
         "unconditional_symmetric": False,
         "reconstructs": False,
         "discovered": discovered,
+        "certified": False,
+        "type_obligations_certified": False,
     }
 
 
-def _hole(left, right, holes, thetas):
+def _term_key(tree):
+    return json.dumps(tree, separators=(",", ":"), ensure_ascii=False)
+
+
+def _escapes(tree, depth):
+    """A binder outside this subterm is named by a de Bruijn index below ``depth``."""
+    if not isinstance(tree, list) or not tree:
+        return False
+    tag = tree[0]
+    if tag == "v" and len(tree) >= 2 and isinstance(tree[1], int) and tree[1] < depth:
+        return True
+    if tag in ("pi", "lam") and len(tree) >= 4:
+        return _escapes(tree[2], depth) or _escapes(tree[3], depth + 1)
+    for part in tree[1:]:
+        if isinstance(part, list) and _escapes(part, depth):
+            return True
+    return False
+
+
+def _hole(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth):
+    if _escapes(left, depth) or _escapes(right, depth):
+        raise _Refuse("capture", "substitution captures a surrounding binder")
+    left_key = _term_key(left)
+    right_key = _term_key(right)
+    if left_key in left_to_right and left_to_right[left_key] != right_key:
+        raise _Refuse("inconsistent-substitution",
+                      "one term would map to two images")
+    if right_key in right_to_left and right_to_left[right_key] != left_key:
+        raise _Refuse("inconsistent-substitution",
+                      "one term would map to two images")
+    left_to_right[left_key] = right_key
+    right_to_left[right_key] = left_key
+    pair_key = left_key + "\n" + right_key
+    if pair_key in reuse:
+        return ["hole", reuse[pair_key]]
     name = f"h{len(holes)}"
+    reuse[pair_key] = name
     holes.append({
         "name": name,
         "type": None,
@@ -124,7 +163,7 @@ def _hole(left, right, holes, thetas):
     return ["hole", name]
 
 
-def _walk(left, right, holes, thetas):
+def _walk(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth):
     if left == right:
         return left
     reason = _unsupported(left, right)
@@ -133,29 +172,40 @@ def _walk(left, right, holes, thetas):
     left_tag = _tag(left)
     right_tag = _tag(right)
     if left_tag == right_tag == "@" and len(left) == 3 and len(right) == 3:
+        if (left[1] != right[1] and _tag(left[1]) in _FIRST_ORDER
+                and _tag(right[1]) in _FIRST_ORDER):
+            raise _Refuse("incompatible-types",
+                          "function positions differ")
         return ["@",
-                _walk(left[1], right[1], holes, thetas),
-                _walk(left[2], right[2], holes, thetas)]
+                _walk(left[1], right[1], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth),
+                _walk(left[2], right[2], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth)]
     if left_tag == right_tag and left_tag in ("pi", "lam"):
         return [left_tag, left[1],
-                _walk(left[2], right[2], holes, thetas),
-                _walk(left[3], right[3], holes, thetas)]
+                _walk(left[2], right[2], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth),
+                _walk(left[3], right[3], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth + 1)]
     if left_tag not in _FIRST_ORDER or right_tag not in _FIRST_ORDER:
         raise _Refuse("unsupported-fragment",
                       f"tag {left_tag!r}/{right_tag!r} is outside the fragment")
-    return _hole(left, right, holes, thetas)
+    return _hole(left, right, holes, thetas, reuse, left_to_right,
+                 right_to_left, depth)
 
 
 def anti_unify(left, right):
     """Propose one template and two substitutions, or a refusal.
 
-    Every hole carries an unresolved type obligation. Each substitution
-    is checked by rebuilding the expression it came from.
+    The same ordered mismatch in compatible contexts reuses one hole.
+    Every hole carries an unresolved type obligation, so the proposal
+    is not a certified result. Each substitution is checked by
+    rebuilding the expression it came from.
     """
     holes = []
     thetas = [{}, {}]
     try:
-        template = _walk(left, right, holes, thetas)
+        template = _walk(left, right, holes, thetas, {}, {}, {}, 0)
     except _Refuse as exc:
         return _refused(exc.code, exc.detail, discovered=True)
     substitutions = [dict(thetas[0]), dict(thetas[1])]
@@ -177,6 +227,8 @@ def anti_unify(left, right):
             "shared statement schema"),
         "reconstructs": True,
         "discovered": True,
+        "certified": False,
+        "type_obligations_certified": False,
     }
 
 

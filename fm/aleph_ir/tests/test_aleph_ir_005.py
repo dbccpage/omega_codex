@@ -577,12 +577,11 @@ class TestCompression(unittest.TestCase):
             source_bytes=4, expressions=[small], statements=[small],
             proofs=[big], certificates=["cert"],
             relation="definitional equality")
-        self.assertEqual(certified["certificate_cost"],
-                         len("cert".encode("utf-8")) * costs["certificate_byte"])
-        self.assertGreater(certified["certificate_cost"], 0)
-        self.assertEqual(
-            certified["verified_mathematical_consolidation"]["relation"],
-            "definitional equality")
+        self.assertIsNone(certified["certificate_cost"])
+        self.assertIsNone(certified["verified_mathematical_consolidation"])
+        self.assertEqual(certified["consolidation_status"], "bogus-certificate")
+        self.assertEqual(certified["consolidation_ratio"], "unmeasured")
+        self.assertEqual(certified["proof_compression"], "unmeasured")
 
         empty = compression_account(
             source_bytes=None, expressions=None, statements=None,
@@ -695,9 +694,15 @@ class TestVerificationBatches(unittest.TestCase):
             self.assertTrue((root / "Trial.lean").is_file())
             receipts = list(root.rglob("batch_receipt.json"))
             self.assertGreaterEqual(len(receipts), 1)
-            persisted = sum(json.loads(path.read_text())["row_count"]
-                            for path in receipts)
+            persisted = 0
+            saw_rows = False
+            for path in receipts:
+                payload = json.loads(path.read_text())
+                persisted += payload["row_count"]
+                self.assertEqual(len(payload["rows"]), payload["row_count"])
+                saw_rows = saw_rows or payload["row_count"] > 0
             self.assertEqual(persisted, 2)
+            self.assertTrue(saw_rows)
 
     def test_budget_one_does_not_promote(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -735,6 +740,11 @@ class TestVerificationBatches(unittest.TestCase):
             self.assertFalse(got.rows[0]["edge_promoted"])
             self.assertFalse(got.rows[0]["inequivalence"])
             self.assertIn("budget", got.rows[0]["note"])
+            self.assertIn("not replayed", got.rows[0]["note"])
+            self.assertIn("not a clean-recompile failure", got.rows[0]["note"])
+            self.assertEqual(got.rows[0]["schema_version"], 2)
+            self.assertEqual(got.rows[0]["evidence"], "UNRESOLVED")
+            self.assertIn("toolchain_version", got.rows[0])
 
     def test_preamble_error_is_not_split(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -836,14 +846,9 @@ class TestHistoryAndExperiments(unittest.TestCase):
         self.assertEqual(report["lean_replay"], "not-run")
         self.assertEqual(report["one_derivation"], "not-manufactured")
         self.assertFalse(report["papers_changed"])
-        weights = [1, 2]
-        values = [2, 2]
-        total_w = sum(weights)
-        total_v = sum(values)
-        expected = [weights[i] * total_v == values[i] * total_w
-                    for i in range(len(weights))]
-        self.assertEqual(same_profile_holds(weights, values), expected)
-        self.assertIn(False, expected)
+        self.assertEqual(same_profile_holds([1, 2], [2, 4]), [True, True])
+        self.assertIs(same_profile_holds([1, 2], [2, 2])[0], False)
+        self.assertEqual(same_profile_holds([0, 0], [1, 1]), [True, True])
         with self.assertRaises(ValueError):
             same_profile_holds([1], [1, 2])
 
@@ -934,6 +939,222 @@ class TestFalsification(unittest.TestCase):
         self.assertEqual(decision.provenance, "exploratory")
         self.assertNotEqual(decision.provenance, "verified")
         self.assertIn("package-absent", decision.reasons)
+
+
+class TestRepairs(unittest.TestCase):
+    def test_same_ordered_mismatch_reuses_one_hole(self):
+        left = _app(_app(_const("f"), _const("a")), _const("a"))
+        right = _app(_app(_const("f"), _const("b")), _const("b"))
+        got = anti_unify(left, right)
+        self.assertEqual(got["status"], "proposed")
+        self.assertEqual(len(got["holes"]), 1)
+        self.assertIsNone(got["holes"][0]["type"])
+        self.assertEqual(got["holes"][0]["type_obligation"], "unresolved")
+        self.assertFalse(got["certified"])
+        self.assertFalse(got["type_obligations_certified"])
+        self.assertEqual(substitute(got["template"], got["substitutions"][0]), left)
+        self.assertEqual(substitute(got["template"], got["substitutions"][1]), right)
+
+    def test_capture_incompatible_types_and_inconsistent_substitution(self):
+        captured = anti_unify(
+            ["lam", 0, _const("Nat"), _app(_const("f"), ["v", 0])],
+            ["lam", 0, _const("Nat"), _app(_const("f"), _const("a"))])
+        self.assertEqual(captured["refusal"], "capture")
+        self.assertFalse(captured["certified"])
+
+        incompatible = anti_unify(
+            _app(_const("f"), _const("1")),
+            _app(_const("g"), _const("2")))
+        self.assertEqual(incompatible["refusal"], "incompatible-types")
+        self.assertIsNone(incompatible["template"])
+
+        inconsistent = anti_unify(
+            _app(_app(_const("f"), _const("a")), _const("a")),
+            _app(_app(_const("f"), _const("b")), _const("c")))
+        self.assertEqual(inconsistent["refusal"], "inconsistent-substitution")
+
+    def test_cap_equal_to_eligible_stays_exhaustive(self):
+        names = [("Aleph", f"Aleph.f{i}") for i in range(3)]
+        names += [("Math", f"Math.g{i}") for i in range(3)]
+        rows = []
+        for group, name in names:
+            rows.append(dfn_record(
+                f"out/{group}/F.lean", name, "def", 0,
+                ["pi", 0, _const("X"), _const("X")],
+                ["lam", 0, _const("X"), _app(_const(name), ["v", 0])]))
+        for cap in (9, 10):
+            got = bucket_pairs(rows, mode="cross", max_scores=cap)
+            self.assertEqual(got["retrieval"], "exhaustive-reference")
+            self.assertEqual(got["scores_evaluated"], 9)
+            self.assertEqual(got["generated_candidates"], 9)
+            self.assertFalse(got["incomplete_recall"])
+            self.assertIsNone(got["continuation"])
+
+    def test_tiny_cap_records_a_continuation(self):
+        names = [("Aleph", f"Aleph.f{i}") for i in range(8)]
+        names += [("Math", f"Math.g{i}") for i in range(8)]
+        rows = []
+        for group, name in names:
+            rows.append(dfn_record(
+                f"out/{group}/F.lean", name, "def", 0,
+                ["pi", 0, _const("X"), _const("X")],
+                ["lam", 0, _const("X"), _app(_const(name), ["v", 0])]))
+        first = bucket_pairs(rows, mode="cross", max_scores=1)
+        self.assertEqual(first["eligible_pairs"], 64)
+        self.assertLessEqual(first["scores_evaluated"], 1)
+        self.assertEqual(first["emitted_pairs"], 1)
+        self.assertTrue(first["incomplete_recall"])
+        self.assertEqual(len(first["continuation"]), 1)
+        self.assertLess(first["visited_pairs"], first["eligible_pairs"])
+        second = bucket_pairs(rows, mode="cross", max_scores=1,
+                              resume_from=first["continuation"])
+        self.assertLessEqual(second["scores_evaluated"], 1)
+        self.assertEqual(second["emitted_pairs"], 1)
+        self.assertNotEqual(
+            [(pair.left.name, pair.right.name) for pair in first["pairs"]],
+            [(pair.left.name, pair.right.name) for pair in second["pairs"]])
+
+    def test_one_posting_can_emit(self):
+        names = [("Aleph", f"Aleph.f{i}") for i in range(3)]
+        names += [("Math", f"Math.g{i}") for i in range(3)]
+        rows = []
+        for group, name in names:
+            rows.append(dfn_record(
+                f"out/{group}/F.lean", name, "def", 0,
+                ["pi", 0, _const("X"), _const("X")],
+                ["lam", 0, _const("X"), _app(_const(name), ["v", 0])]))
+        got = bucket_pairs(rows, mode="cross", max_scores=2, max_postings=1)
+        self.assertGreater(got["emitted_pairs"], 0)
+        self.assertLessEqual(got["scores_evaluated"], 2)
+        self.assertLessEqual(got["postings_visited"], 1)
+        self.assertEqual(got["verified_pairs"], 0)
+
+    def test_checked_certificate_ratio_and_sorry(self):
+        payload = "checked-rfl"
+        digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+        small = ["c", [None, "a"], []]
+        certificate = {
+            "relation": "definitional equality",
+            "payload": payload,
+            "digest": digest,
+            "axioms": [],
+            "stale": False,
+        }
+        good = compression_account(
+            source_bytes=4, expressions=[small], statements=[small],
+            proofs=None, certificates=[certificate],
+            relation="definitional equality",
+            collection_cost=10, generator_cost=5, substitution_cost=2,
+            adapter_cost=1, residual_cost=1)
+        self.assertEqual(good["consolidation_status"], "verified-relation")
+        self.assertEqual(good["proof_compression"], "unmeasured")
+        self.assertEqual(good["consolidation_ratio"], 10 / (5 + 2 + 1 + len(payload) + 1))
+        sorry = dict(certificate)
+        sorry["axioms"] = ["sorryAx"]
+        refused = compression_account(
+            source_bytes=4, expressions=[small], statements=[small],
+            proofs=None, certificates=[sorry],
+            relation="definitional equality")
+        self.assertEqual(refused["consolidation_status"], "sorryAx")
+        self.assertIsNone(refused["verified_mathematical_consolidation"])
+        stale = dict(certificate)
+        stale["stale"] = True
+        stale_account = compression_account(
+            source_bytes=4, expressions=[small], statements=[small],
+            proofs=None, certificates=[stale],
+            relation="definitional equality")
+        self.assertEqual(stale_account["consolidation_status"], "stale-certificate")
+        unrelated = dict(certificate)
+        unrelated["relation"] = "logical equivalence"
+        unrelated_account = compression_account(
+            source_bytes=4, expressions=[small], statements=[small],
+            proofs=None, certificates=[unrelated],
+            relation="definitional equality")
+        self.assertEqual(unrelated_account["consolidation_status"],
+                         "unrelated-certificate")
+        failed = dict(certificate)
+        failed["replay"] = "failed-rfl"
+        failed_account = compression_account(
+            source_bytes=4, expressions=[small], statements=[small],
+            proofs=None, certificates=[failed],
+            relation="definitional equality")
+        self.assertEqual(failed_account["consolidation_status"], "failed-rfl")
+
+    def test_timeout_stays_unresolved(self):
+        import subprocess
+        with tempfile.TemporaryDirectory() as tmp:
+            def fake(pairs, env=None, out_path=None):
+                raise subprocess.TimeoutExpired(cmd="lean", timeout=1)
+
+            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+                got = verify_pairs(
+                    [CandidatePair("A.a", "A.other")],
+                    env=LeanEnv(workdir=tmp), recovery_budget=2)
+            self.assertEqual(got.rows[0]["class"], "unresolved")
+            self.assertFalse(got.rows[0]["inequivalence"])
+            self.assertFalse(got.rows[0]["edge_promoted"])
+            self.assertIn("timed out", got.rows[0]["note"])
+            self.assertEqual(got.rows[0]["evidence"], "UNRESOLVED")
+
+
+class TestBall(unittest.TestCase):
+    def test_run_verify_restart_and_tamper(self):
+        from aleph_ir.ball import run_ball, verify_ball
+        root = Path(__file__).resolve().parents[3]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            first = run_ball(out, repo_root=root)
+            self.assertTrue(first["reconstructs"])
+            candidates = json.loads((out / "01-candidates.json").read_text(encoding="utf-8"))
+            self.assertEqual(candidates["emitted_pairs"], 1)
+            self.assertEqual(candidates["verified_pairs"], 0)
+            cost = json.loads((out / "04-cost.json").read_text(encoding="utf-8"))
+            self.assertEqual(cost["statement_nodes_before"], 10)
+            self.assertEqual(cost["reconstruction_nodes"], 7)
+            self.assertEqual(cost["proof_compression"], "unmeasured")
+            self.assertFalse(first["certified"])
+            self.assertEqual(first["lean_replay"], "not-run")
+            self.assertEqual(first["proof_compression"], "unmeasured")
+            checked = verify_ball(out)
+            self.assertTrue(checked["ok"], checked)
+            self.assertGreaterEqual(checked["verification_peak_bytes"], 0)
+            saved = json.loads((out / "02-generator.json").read_text(encoding="utf-8"))
+            saved["kept"] = "restart-marker"
+            (out / "02-generator.json").write_text(
+                json.dumps(saved, indent=2, sort_keys=True) + "\n",
+                encoding="utf-8", newline="\n")
+            for name in ("03-substitutions.json", "04-cost.json",
+                         "experiments.json", "result.json"):
+                (out / name).unlink()
+            checkpoint = json.loads((out / "checkpoint.json").read_text(encoding="utf-8"))
+            checkpoint["completed"] = [
+                "00-workload.json", "01-candidates.json", "02-generator.json"]
+            (out / "checkpoint.json").write_text(
+                json.dumps(checkpoint), encoding="utf-8", newline="\n")
+            run_ball(out, resume=True, repo_root=root)
+            reloaded = json.loads((out / "02-generator.json").read_text(encoding="utf-8"))
+            self.assertEqual(reloaded["kept"], "restart-marker")
+            self.assertTrue(verify_ball(out)["ok"])
+            stored = json.loads((out / "03-substitutions.json").read_text(encoding="utf-8"))
+            hole = next(iter(stored["substitutions"][0]))
+            stored["substitutions"][0][hole] = ["c", [None, "tampered"], []]
+            (out / "03-substitutions.json").write_text(
+                json.dumps(stored, indent=2, sort_keys=True) + "\n",
+                encoding="utf-8", newline="\n")
+            refused = verify_ball(out)
+            self.assertFalse(refused["ok"])
+            self.assertIn("tampered-substitution", refused["reasons"])
+            experiments = json.loads((out / "experiments.json").read_text(encoding="utf-8"))
+            self.assertEqual(experiments["order"], ["C", "A", "B"])
+            self.assertEqual(experiments["C"]["proportional_1_2_vs_2_4"], [True, True])
+            self.assertTrue(experiments["C"]["index0_1_2_vs_2_2_is_false"])
+            self.assertFalse(experiments["C"]["zero_scale_called_inequivalent"])
+            self.assertTrue(experiments["A"]["decoders_distinct"])
+            self.assertFalse(experiments["A"]["descends_erases_image_or_quotient"])
+            self.assertEqual(experiments["A"]["lean_replay"], "not-run")
+            self.assertTrue(experiments["B"]["triangle_residual_is_3"])
+            self.assertFalse(experiments["B"]["triangle_has_global_potential"])
+            self.assertEqual(experiments["B"]["lean_transport"], "not-run")
 
 
 if __name__ == "__main__":

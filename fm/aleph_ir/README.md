@@ -111,7 +111,10 @@ python3 -m aleph_ir.detect decl.jsonl --mode cross --out detect.json
 python3 -m aleph_ir.index init --db ir.db
 python3 -m aleph_ir.index ingest --db ir.db decl.jsonl
 python3 -m aleph_ir.index query --db ir.db --limit 10
-lean --run lean/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. A basename is a complete module identity only when --module supplies it. An omitted theorem body is not an extracted proof. Same-version artifacts only. This Lean file was not compiled by the dependency-fingerprint change.
+lean --run lean/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. Module identity is the --module string, or null when --module is absent. A file basename is not a module identity. An omitted theorem body is not an extracted proof. Same-version artifacts only. The receipt's artifact_digest is FNV-1a-64 of the file bytes, or null with artifact_digest_alg "unavailable" when those bytes cannot be read. It is not SHA-256. This Lean file was not compiled by the dependency-fingerprint change.
+python -m aleph_ir.ball run --out <dir>          # bounded Ball reconstruction; Lean replay stays not-run
+python -m aleph_ir.ball verify --out <dir>       # recompute the digest and the substitutions
+python ballc.py run --out <dir>                  # same runner
 ```
 
 Pilot reproduction (39 files) uses `pilot/sources.json` and the design

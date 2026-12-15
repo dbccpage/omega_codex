@@ -847,7 +847,8 @@ def bucket_pairs(records, mode: str = "cross",
                  max_rare_df: int = 4,
                  hash_fn: Callable[[str], str] = key_hash,
                  max_scores: Optional[int] = None,
-                 max_postings: Optional[int] = None) -> dict:
+                 max_postings: Optional[int] = None,
+                 resume_from=None) -> dict:
     """Definitional-equality candidate pairs from elaborated type buckets.
 
     mode: "cross" (different groups; pilot Aleph/Math join), "within"
@@ -869,6 +870,7 @@ def bucket_pairs(records, mode: str = "cross",
         if bound is not None and (isinstance(bound, bool)
                                   or not isinstance(bound, int) or bound < 0):
             raise ValueError(f"{label} must be an int >= 0 or None")
+    skipped = {tuple(item) for item in (resume_from or ())}
     records = [as_record(r) for r in records]
     eligible = [r for r in records
                 if r.kind in include_kinds
@@ -894,6 +896,7 @@ def bucket_pairs(records, mode: str = "cross",
                                    expanded_type[index_of[id(r)]])
     pairs: list[CandidatePair] = []
     buckets: list[BucketStats] = []
+    rejected_candidates = 0
     for _h, tkey, group in _partition_by_full_key(eligible, key_fn, hash_fn):
         if len(group) < 2:
             continue
@@ -951,7 +954,8 @@ def bucket_pairs(records, mode: str = "cross",
         built_pairs, accounting = _indexed_bucket_pairs(
             group, grouped, mode, tkey, index_of, expanded_body, alias_meta,
             rare_per_record, pair_cap=pair_cap, score_cap=score_cap,
-            posting_cap=posting_cap)
+            posting_cap=posting_cap, resume_from=skipped)
+        rejected_candidates += accounting["rejected_candidates"]
         built_pairs.sort(key=lambda p: p.rank_key())
         emitted_n = len(built_pairs)
         omitted = eligible_n - emitted_n
@@ -988,6 +992,10 @@ def bucket_pairs(records, mode: str = "cross",
         "omitted_establishes_inequivalence": False,
         "retrieval": ("indexed" if any(s.retrieval == "indexed" for s in buckets)
                       else "exhaustive-reference"),
+        "rejected_candidates": rejected_candidates,
+        "continuation": (
+            [[p.left.name, p.left.file, p.right.name, p.right.file] for p in pairs]
+            if any(s.incomplete for s in buckets) else None),
     }
 
 
@@ -1026,34 +1034,49 @@ def _candidate_from_pair(a, b, mode, tkey, index_of, expanded_body,
 
 def _indexed_bucket_pairs(group, grouped, mode, tkey, index_of, expanded_body,
                           alias_meta, rare_per_record, *, pair_cap, score_cap,
-                          posting_cap):
+                          posting_cap, resume_from=()):
     """Select candidates from postings until the score or posting budget.
 
     Same-body postings of size at least 2 come first, then rare-subterm
     postings, then group postings. Singleton postings are not visited.
+    A posting is counted when it is opened, and pairs inside that posting
+    are not refused by the posting cap. Mode-rejected pairs and duplicate
+    hits count toward the score cap. ``resume_from`` idents are skipped
+    and do not consume the new budget.
     """
     seen = set()
     built = []
     scores = 0
     visited = 0
     duplicates = 0
+    rejected = 0
     postings = 0
+    resume = set(resume_from)
 
     def room():
-        if score_cap is not None and scores >= score_cap:
+        charged = scores + duplicates + rejected
+        if score_cap is not None and charged >= score_cap:
             return False
         if pair_cap is not None and len(built) >= pair_cap:
             return False
+        return True
+
+    def posting_open():
+        nonlocal postings
         if postings >= posting_cap:
             return False
+        postings += 1
         return True
 
     def take(a, b):
-        nonlocal scores, visited, duplicates
+        nonlocal scores, visited, duplicates, rejected
         if not room():
             return False
         left, right = sorted((a, b), key=lambda r: (r.name, r.file))
         ident = (left.name, left.file, right.name, right.file)
+        if ident in resume:
+            seen.add(ident)
+            return room()
         visited += 1
         if ident in seen:
             duplicates += 1
@@ -1063,19 +1086,20 @@ def _indexed_bucket_pairs(group, grouped, mode, tkey, index_of, expanded_body,
             left, right, mode, tkey, index_of, expanded_body, alias_meta,
             rare_per_record)
         if candidate is None:
+            rejected += 1
             return room()
         scores += 1
         built.append(candidate)
         return room()
 
     def combinations_until(members):
-        nonlocal postings
         if not room():
             return
         ordered = sorted(members, key=lambda r: (r.name, r.file))
         if len(ordered) < 2:
             return
-        postings += 1
+        if not posting_open():
+            return
         for a, b in itertools.combinations(ordered, 2):
             if not take(a, b):
                 return
@@ -1111,7 +1135,8 @@ def _indexed_bucket_pairs(group, grouped, mode, tkey, index_of, expanded_body,
         for left_name, right_name in sections:
             if not room():
                 break
-            postings += 1
+            if not posting_open():
+                break
             if left_name == right_name:
                 iterator = itertools.combinations(
                     sorted(grouped[left_name], key=lambda r: (r.name, r.file)), 2)
@@ -1127,6 +1152,7 @@ def _indexed_bucket_pairs(group, grouped, mode, tkey, index_of, expanded_body,
         "postings_visited": postings,
         "visited_pairs": visited,
         "duplicate_candidates": duplicates,
+        "rejected_candidates": rejected,
     }
 
 
