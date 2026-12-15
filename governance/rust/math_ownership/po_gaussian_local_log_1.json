@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 576,
-  "raw_stdout_sha256": "a51b955954672046c20129b6a0652666983f2a434bda03aabb3802db1ea820e5",
-  "stdout": "   Compiling engine_number_theory v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\number_theory)\n    Finished `test` profile [unoptimized] target(s) in 7.88s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_number_theory-e24c8a8a0896e874.exe)\n\nrunning 2 tests\ntest cyclotomic::tests::test_gaussian_rationals ... ok\ntest cyclotomic::tests::test_gaussian_rational_field_element ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 272 filtered out; finished in 0.00s\n\n"
-}

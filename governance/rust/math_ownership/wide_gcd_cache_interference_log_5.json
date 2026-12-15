@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 1047,
-  "raw_stdout_sha256": "6d462c614d765e2e6aac0447c0ee54492b0e94a957b652fc4ad0de0260fc5e69",
-  "stdout": "    Blocking waiting for file lock on build directory\n   Compiling omega_economics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\sciences\\economics)\nerror[E0425]: cannot find function `checked_positive_gcd_i128` in module `engine_number_theory::rational`\n   --> sciences\\economics\\information_economics.rs:165:45\n    |\n165 |     let g = engine_number_theory::rational::checked_positive_gcd_i128(numerator, total)\n    |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^\n    |\n   --> number_theory\\rational.rs:188:0\n    |\n    = note: similarly named function `checked_positive_gcd_i64` defined here\nhelp: a function with a similar name exists\n    |\n165 -     let g = engine_number_theory::rational::checked_positive_gcd_i128(numerator, total)\n165 +     let g = engine_number_theory::rational::checked_positive_gcd_i64(numerator, total)\n    |\n\nFor more information about this error, try `rustc --explain E0425`.\nerror: could not compile `omega_economics` (lib test) due to 1 previous error\n"
-}
