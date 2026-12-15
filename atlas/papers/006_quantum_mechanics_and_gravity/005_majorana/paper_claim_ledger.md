@@ -187,3 +187,50 @@ The file `claim_ledger.yaml` was removed on 2026-12-11. These three notes are th
 - **MAJ-ISING-BRAID-CHECK** (TFQ-1171, 2026-10-21). Monograph section 7.2 and ledger row MAJ-C7 present the Q(zeta_16) Ising braid identities as exact. The paper's Python check is floating point: `verify_yang_baxter_braid` builds complex numpy arrays with 1/sqrt 2 and tests `np.allclose(..., atol=1e-12)`, and `verify_quantum_dimensions` compares a float sqrt(2). F^2 = I and the hexagon are not checked in the paper code. Audited status OPEN for the exactness claim; the exact Majorana braid Yang-Baxter check is the crate twin MAJ-MAJORANA-BRAID-YB (TFQ-1172).
 - **README-CLAIM-RANGE** (2026-10-21). The README described the claim ledger as MAJ-C1 through MAJ-C17. The ledger runs MAJ-C1 through MAJ-C20. Corrected in the README.
 - **MAJ-LEAN-COVERAGE** (TFQ-1146/1154/1158/1161/1177-1179, 2026-10-21). Ledger rows MAJ-C11, C13, C15, C17, C18, C19 and C20 carry [VERIFIED] but their Lean declarations are definitional restatements, `rfl`, or Nat positivity facts (for C20 `multiterminal_crosstalk_channels_pos` gives M(M-1)/2 > 0 for M >= 4, not >= 6). The original labels are kept; the audited statuses are in the table.
+
+## Absorbed source ledgers
+
+On 15 December 2026 the other claim ledgers in this paper were removed. This file is the only claim ledger. The manuscripts [the_majorana_problem.md](the_majorana_problem.md) and [microsoft_majorana_problem.md](microsoft_majorana_problem.md) stay.
+
+The removed files were `the_majorana_problem_claim_ledger.md` (19 September 2026), `qm_212_microsoft_majorana_problem_claim_ledger.md` (1 August 2026), `code/python/omega_engine_majorana/docs/tetron_homology_claim_ledger_20260805.md` (5 August 2026), and `code/python/omega_engine_majorana/docs/polynomial_algebraic_terminalization_of_finite_majorana_parity_verification_obstructions_claim_ledger.md` (29 July 2026). Their identifiers are the rows above: MAJ-C1 through MAJ-C20 together with QM_212-C1 through QM_212-C17, CLM-MJ-001 through CLM-MJ-006, and tetron rows A1 through F5. A `[VERIFIED]` label in a removed file is the label that file carried. Where the 21 October audit is lower, the audited column is the disposition. The TFQ notes for that audit remain under `dag/derivations/28_majorana/`.
+
+### Monograph assessment, as filed on 19 September 2026
+
+What the monograph supports, on its own terms: the $\mathbb{F}_2$ trichotomy and Gaussian elimination; equality of $\ell^1$ and $\ell^2$ on binary carriers; tetron fixtures with $\dim H^1 \in \{0,1,2\}$; generic $\Phi_1$ minimization as NP-hard syndrome decoding, with budget capping; analytical transfer envelopes for Lindblad poisoning, non-Markovian baths, and multi-terminal disorder, each keeping a positive model minimum that is not an unconditional physical lower bound; and the vocabulary that separates transport reports from algebraic obligations.
+
+What it does not support: physical Majorana zero modes or topological memory in semiconductor-superconductor hardware; vendor claims of topological gap protection or fault-tolerant scaling; a solution of the generic fermion sign problem; or a universal gate set from Ising braiding alone.
+
+The narrowest claim filed that day: for a declared finite complex over $\mathbb{F}_2$ with $d_1 \circ d_0 = 0$, the three residual classes are decidable in $O(n^3)$ bit operations and $\Phi_1$ bounds are computable by Gray-code traversal. A connection to a laboratory device needs a separate realization packet.
+
+The next test still open from that list is a self-consistent 3D Poisson-Schrödinger solver for gate geometry, dielectric screening, and subband pinning. That obligation is `MAJ-OPEN-POISSON-SCHRODINGER` (TFQ-1183). The 8 December 2026 discharge of the exact Ising braid check, the odd-parity-cut dual, and the kernel/twist audits is recorded in MAJ-C7, MAJ-C15, and the change log. It does not close the device term.
+
+### QM-212 controls, as filed on 1 August 2026
+
+The QM-212 ledger counted 17 source-qualified claims and refused any upgrade to FOC ExactRepair, AuthorityEffect, PROVED, or a vendor endorsement. Its provenance was a rewrite of archive `023 - Majorana Topological QC/v003/majorana_topological_qc_v003.md`. `QM_212-C1` hardware realization stayed an open external term. Later evidence for the same identifiers is in the crosswalk above.
+
+### Named checks from the 5 August tetron ledger
+
+The tetron table above states the results. The removed ledger also named the checks.
+
+| ID | Named check |
+|---|---|
+| A1 | `test_cochain_relation_holds`; mutation M7 |
+| A2 | `test_dim_h1_matches_topology`, `test_dim_h1_agrees_with_euler_characteristic`; mutation M6 |
+| A3 | `test_the_old_carrier_is_homologically_trivial` |
+| A4 | `test_matches_brute_force_over_all_alpha` |
+| A5 | `test_phi1_is_constant_on_a_cohomology_class`; mutation M2 |
+| A6 | `test_representative_lies_in_the_coset`; mutation C4 |
+| A7 | `test_class_coordinates_are_a_homomorphism`, `test_class_coordinates_are_constant_on_a_class`; mutation C5 |
+| A8 | `test_torus_code_distance_is_min_of_the_two_extents`; mutation M4 |
+| A10 | `test_analytic_census_matches_brute_force` |
+| A11 | `test_capped_search_falls_back_and_never_claims_exactness`; mutations C1 and C2 |
+| A12 | `test_ledger_rows_cover_every_terminal_and_replay` and the tamper tests |
+| B1 | Tripwire `test_rref_already_attains_phi1_on_closed_residuals`. Held on 16 closed cosets of four small carriers. Not a theorem. A genus-2 carrier was the proposed next test and was not built. |
+| B3 | Private-Majorana coupler plaquettes were not built. |
+| F1 | `harmonic::tests::structure_matches_the_python_face` |
+| F2 | `harmonic::tests::per_class_weights_match_the_python_face` |
+| F3 | `harmonic::tests::matches_brute_force_over_all_alpha` |
+| F4 | `classify::tests::capped_search_falls_back_and_never_claims_exactness` |
+| F5 | The originating Rust note recorded 79 tests and eight killed mutations. |
+
+Genus 2, a private-mode coupler model, a stronger exact search, a Rust timing harness, and a live cross-language run were left open in that ledger. The July terminalization ledger's six rows are CLM-MJ-001 through CLM-MJ-006 above, including the open formalization obligation CLM-MJ-005.

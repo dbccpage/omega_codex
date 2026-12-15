@@ -14,7 +14,7 @@ The package provides:
 
 1. **Mathematical Monograph**:
    - [`the_majorana_problem.md`](../the_majorana_problem.md): Core research monograph.
-   - [`the_majorana_problem_claim_ledger.md`](../the_majorana_problem_claim_ledger.md): Epistemic claim ledger (`MAJ-C1` through `MAJ-C17`).
+   - [`paper_claim_ledger.md`](../paper_claim_ledger.md): The only claim ledger (`MAJ-C1` through `MAJ-C20`).
    - [`the_majorana_problem_change_log.md`](../the_majorana_problem_change_log.md): Version history from v0.1.0 to v1.0.0.
 2. **Computational Engine (`code/`)**:
    - GF(2) row reduction and Gaussian elimination.
@@ -37,7 +37,7 @@ The package provides:
 026_microsoft_majorana_problem/
 ├── the_majorana_problem.md
 ├── the_majorana_problem_change_log.md
-├── the_majorana_problem_claim_ledger.md
+├── paper_claim_ledger.md
 ├── README.md
 ├── docs/
 │   └── majorana_problem_overview.md
