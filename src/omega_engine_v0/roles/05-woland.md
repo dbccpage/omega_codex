@@ -6,7 +6,7 @@ The four passes on the current crate were separate spawned agents. The second cl
 
 ## Closes
 
-1. **Accept.** `merge_euler_with_syndrome` returns `ConstructionsDisagree` on the even triangle (Euler rank 1, syndrome weight 0) and `RankIsNotTheSyndrome` on the odd triangle (rank 1, weight 1). There is no `Ok` path. Test: `retrospective_merge_requires_values_and_refuses_euler_alias`.
+1. **Accept.** `merge_euler_with_syndrome` returns `ConstructionsDisagree` on the even triangle (Euler rank 1, syndrome weight 0) and `RankIsNotTheSyndrome` on the odd triangle (rank 1, weight 1). That function has no `Ok` path. `retrospective_merge` on the bowtie returns `Ok` for a different comparison: the odd bit and the cycle rank agree. The receipt names both. Test: `retrospective_merge_requires_values_and_refuses_euler_alias`.
 2. **Accept.** A gauge is not the lift. `gauge_preserves_the_class_and_is_not_the_lift` keeps `class_delta = 0` while `heal_once` changes the obstruction id. An isolated vertex is a counterexample: `gauge_vertex` flips nothing, so `Separation.epsilon` is 0, and `Separation::label` refuses.
 3. **Accept.** The shipped tower is the 2×2 bowtie grid from `square_grid`. There is no 420-slot table and no object named `One`. The grid does not scan every edge. Test: `square_grid_is_monotone_and_separated_by_lifts` calls `admit_lambda` on edge 0 of the healed bottom cell and gets `IncreasesPhi`.
 4. **Accept.** `Phi.residual` is the constant 1. `Separation.epsilon` is the Hamming distance of the sign vectors. Neither is `h1_dimension`. Test: `representative_entry_is_stable` (both labels start with `0+` and are not equal).

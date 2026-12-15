@@ -8,7 +8,7 @@ Spawned subagent `01a2778e-e789-7ca3-87c6-65977d034deb` (`pr-review-toolkit:code
 
 `apply_generator` calls `clear_unprotected_odd_cycles`. `investigate(None)` is `brute_clear` only, and that search stops at the first clearing mask. Test: `crystallization_beats_brute_and_repetition_is_not_a_law` asserts `apply_generator.ops < brute_clear.ops`.
 
-`merge_euler_with_syndrome` returns `ConstructionsDisagree` on the even triangle and `RankIsNotTheSyndrome` on the odd triangle. There is no `Ok` path. The duplicate column in `measure_report` is `duplicate_extras` only.
+`retrospective_merge` of `construction_basis("spanning-tree")` and `construction_simple("simple-cycles")` on the bowtie returns `Ok`. The simple-cycle construction stores `euler_cycle_rank` in the field named `h1_dimension`. On the bowtie that rank equals the basis length, so the `Ok` is agreement of the odd bit and of the cycle rank. It is not an identification of the rank with the syndrome weight. `merge_euler_with_syndrome` compares those two and returns `ConstructionsDisagree` on the even triangle and `RankIsNotTheSyndrome` on the odd triangle. That function has no `Ok` path. The receipt names both calls. Test: `retrospective_merge_requires_values_and_refuses_euler_alias`. The duplicate column in `measure_report` is `duplicate_extras` only.
 
 No high-confidence defect. Overall **Accept**.
 

@@ -175,6 +175,12 @@ fn retrospective_merge_requires_values_and_refuses_euler_alias() {
         merge_euler_with_syndrome(&odd),
         Err(ExperimentRefuse::RankIsNotTheSyndrome)
     );
+    let receipt = experiment_receipts().unwrap();
+    assert!(receipt.contains("constructions=Ok(())"));
+    assert!(receipt.contains("negative_control_euler_even=Err(ConstructionsDisagree)"));
+    assert!(receipt.contains("negative_control_euler_odd=Err(RankIsNotTheSyndrome)"));
+    assert!(!receipt.contains("euler_even=Ok"));
+    assert!(!receipt.contains("euler_odd=Ok"));
 }
 
 #[test]

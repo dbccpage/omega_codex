@@ -574,6 +574,7 @@ pub fn experiment_receipts() -> Result<String, Refuse> {
     };
     let name_only = retrospective_merge(&named, &named);
     let euler = merge_euler_with_syndrome(&even);
+    let euler_odd = merge_euler_with_syndrome(&odd_triangle());
     let repeated = repetition_as_law(5);
     let burnside_line = match burnside {
         OrbitReport::Counted {
@@ -589,7 +590,7 @@ pub fn experiment_receipts() -> Result<String, Refuse> {
         OrbitReport::Counted { .. } => "counted".to_string(),
     };
     Ok(format!(
-        "workflow result used_prior_next={} ops_fresh_bowtie={} ops_next={} ops_disconnected={} negative_control=disconnected_used_prior={}\nsymmetry result basis_ops={} naive_ops={} agree={} h1={} negative_control_vanished={:?} negative_control_large_group={large_line} burnside={burnside_line}\nretrospective result merge={:?} negative_control_name_only={:?} negative_control_euler={:?}\ncrystallization result held_out_ops={} uncrystallized_ops={} phi_after={} negative_control_repetition={:?}\n",
+        "workflow result used_prior_next={} ops_fresh_bowtie={} ops_next={} ops_disconnected={} negative_control=disconnected_used_prior={}\nsymmetry result basis_ops={} naive_ops={} agree={} h1={} negative_control_vanished={:?} negative_control_large_group={large_line} burnside={burnside_line}\nretrospective result constructions={:?} negative_control_name_only={:?} negative_control_euler_even={:?} negative_control_euler_odd={:?}\ncrystallization result held_out_ops={} uncrystallized_ops={} phi_after={} negative_control_repetition={:?}\n",
         next.used_prior,
         connected.ops,
         next.ops,
@@ -603,6 +604,7 @@ pub fn experiment_receipts() -> Result<String, Refuse> {
         merged,
         name_only,
         euler,
+        euler_odd,
         next.ops,
         disconnected.ops,
         next.phi.label(),
