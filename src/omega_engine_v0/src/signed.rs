@@ -1,11 +1,9 @@
 //! Signed graphs over GF(2), the sign syndrome, and the square lift grid.
 //!
 //! A vertex gauge flips the two ends of each incident edge and leaves every
-//! cycle sum unchanged. A lift flips one edge of an odd unprotected cycle and
-//! therefore changes that syndrome bit. The protected cycle's sum is a
-//! declared distinction. Φ's integer part is the number of odd unprotected
-//! basis cycles. Epsilon is a representative separation on one level. Neither
-//! number is H¹(G; ℤ₂).
+//! cycle sum unchanged. A repair adds an edge vector x. Φ is the unprotected
+//! obstruction magnitude, epsilon is a remaining distinction between inputs,
+//! and operation counts are cost. None of the three is H¹(G; ℤ₂).
 
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -17,6 +15,8 @@ pub enum Refuse {
     /// The sign class is the zero class and the cycle space is still nonzero.
     /// That pair is not the statement H¹ = 0.
     VanishedClassIsNotH1Zero,
+    /// `(B; P) x = (b_target + B s; 0)` has no solution over GF(2).
+    Infeasible,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -208,16 +208,17 @@ fn protected_edges(graph: &SignedGraph, vertices: &[usize]) -> Result<BTreeSet<u
     Ok(set)
 }
 
-/// Integer defect plus a residual flag. Not a cohomology group.
+/// Declared obstruction magnitude. Not a cohomology group and not epsilon.
 ///
-/// `residual` is 1 on every successful report. Dropping the protected cycle is
-/// `Refuse::ErasedDistinction`, not a zero stored here. The Hamming separation
-/// between two lambdas on one level is `Separation.epsilon`, a different number.
+/// `floor` is the weight of the syndrome after protected-cycle coordinates are
+/// eliminated. `residual` is 1 on every successful report, because the protected
+/// cycle is still in the report. It is not a Hamming weight. Dropping the
+/// protected cycle is `Refuse::ErasedDistinction`, not a zero stored here.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct Phi {
-    /// Odd basis cycles that are not the protected cycle.
+    /// Unprotected obstruction magnitude after eliminating protected coordinates.
     pub floor: u32,
-    /// 1 when `identify` still returns the protected sign. Never used as H¹.
+    /// 1 when `identify` still returns the protected sign. Not a norm.
     pub residual: u32,
 }
 
@@ -253,6 +254,231 @@ impl Identity {
     }
 }
 
+fn edge_rows(cycles: &[Vec<usize>], edges: usize) -> Vec<Vec<u8>> {
+    cycles
+        .iter()
+        .map(|cycle| {
+            let mut row = vec![0u8; edges];
+            for &edge in cycle {
+                if edge < edges {
+                    row[edge] ^= 1;
+                }
+            }
+            row
+        })
+        .collect()
+}
+
+pub(crate) fn fundamental_cycle_rows(graph: &SignedGraph) -> Vec<Vec<u8>> {
+    let basis = fundamental_basis(graph);
+    edge_rows(&basis.cycles, graph.edge_count())
+}
+
+/// One particular solution of `matrix x = target` over GF(2). Free variables are 0.
+/// An empty matrix solves only the empty target and returns no variables.
+pub(crate) fn gf2_solve(matrix: &[Vec<u8>], target: &[u8], ops: &mut u64) -> Option<Vec<u8>> {
+    if matrix.len() != target.len() {
+        return None;
+    }
+    let n = matrix.first().map(|row| row.len()).unwrap_or(0);
+    if matrix.iter().any(|row| row.len() != n) {
+        return None;
+    }
+    if matrix.is_empty() {
+        return Some(Vec::new());
+    }
+    let mut rows: Vec<Vec<u8>> = matrix
+        .iter()
+        .zip(target.iter())
+        .map(|(row, &bit)| {
+            let mut augmented = row.clone();
+            augmented.push(bit & 1);
+            augmented
+        })
+        .collect();
+    let mut pivot_of_row = vec![None; rows.len()];
+    let mut next = 0usize;
+    for col in 0..n {
+        *ops += 1;
+        if next >= rows.len() {
+            break;
+        }
+        let mut chosen = None;
+        for i in next..rows.len() {
+            *ops += 1;
+            if rows[i][col] == 1 {
+                chosen = Some(i);
+                break;
+            }
+        }
+        let Some(chosen) = chosen else {
+            continue;
+        };
+        rows.swap(next, chosen);
+        for i in 0..rows.len() {
+            if i != next && rows[i][col] == 1 {
+                *ops += 1;
+                for j in col..=n {
+                    rows[i][j] ^= rows[next][j];
+                }
+            }
+        }
+        pivot_of_row[next] = Some(col);
+        next += 1;
+    }
+    for row in &rows {
+        *ops += 1;
+        if row[..n].iter().all(|&bit| bit == 0) && row[n] == 1 {
+            return None;
+        }
+    }
+    let mut solution = vec![0u8; n];
+    for (row_index, pivot) in pivot_of_row.iter().enumerate() {
+        if let Some(col) = pivot {
+            solution[*col] = rows[row_index][n];
+        }
+    }
+    Some(solution)
+}
+
+fn dot(left: &[u8], right: &[u8]) -> u8 {
+    left.iter()
+        .zip(right.iter())
+        .fold(0u8, |acc, (a, b)| acc ^ (a & b))
+}
+
+fn supports_in_span(rows: &[Vec<u8>], span: &[Vec<u8>], ops: &mut u64) -> bool {
+    if rows.is_empty() {
+        return true;
+    }
+    let width = rows[0].len();
+    if rows.iter().any(|row| row.len() != width) {
+        return false;
+    }
+    if span.is_empty() {
+        return rows.iter().all(|row| row.iter().all(|&bit| bit == 0));
+    }
+    if span.iter().any(|row| row.len() != width) {
+        return false;
+    }
+    let columns = span.len();
+    let matrix: Vec<Vec<u8>> = (0..width)
+        .map(|entry| (0..columns).map(|col| span[col][entry]).collect())
+        .collect();
+    rows.iter()
+        .all(|row| gf2_solve(&matrix, row, ops).is_some())
+}
+
+pub(crate) fn same_cycle_span(left: &[Vec<u8>], right: &[Vec<u8>]) -> bool {
+    let mut ops = 0u64;
+    supports_in_span(left, right, &mut ops) && supports_in_span(right, left, &mut ops)
+}
+
+/// Coordinates of each protected support in the fundamental cycle basis.
+/// A support outside that span is not a cycle.
+fn protected_coordinates(
+    cycle_rows: &[Vec<u8>],
+    supports: &[Vec<usize>],
+    edge_count: usize,
+    ops: &mut u64,
+) -> Result<Vec<Vec<u8>>, Refuse> {
+    let rank = cycle_rows.len();
+    let mut matrix = vec![vec![0u8; rank]; edge_count];
+    for (cycle, row) in cycle_rows.iter().enumerate() {
+        for (edge, &bit) in row.iter().enumerate() {
+            matrix[edge][cycle] = bit;
+        }
+    }
+    let mut coords = Vec::new();
+    for support in supports {
+        let mut indicator = vec![0u8; edge_count];
+        for &edge in support {
+            if edge >= edge_count {
+                return Err(Refuse::BadGraph("edge out of range"));
+            }
+            indicator[edge] ^= 1;
+        }
+        match gf2_solve(&matrix, &indicator, ops) {
+            Some(coordinate) => coords.push(coordinate),
+            None => return Err(Refuse::BadGraph("protected cycle is not in the cycle space")),
+        }
+    }
+    Ok(coords)
+}
+
+fn quotient_weight(syndrome: &[u8], coords: &[Vec<u8>], ops: &mut u64) -> u32 {
+    let mut rows = coords.to_vec();
+    let mut reduced = syndrome.to_vec();
+    let rank = syndrome.len();
+    let mut pivot_row = 0usize;
+    for col in 0..rank {
+        *ops += 1;
+        if pivot_row >= rows.len() {
+            break;
+        }
+        let mut chosen = None;
+        for i in pivot_row..rows.len() {
+            if rows[i].get(col).copied().unwrap_or(0) == 1 {
+                chosen = Some(i);
+                break;
+            }
+        }
+        let Some(chosen) = chosen else {
+            continue;
+        };
+        rows.swap(pivot_row, chosen);
+        if reduced[col] == 1 {
+            *ops += 1;
+            for j in 0..rank {
+                reduced[j] ^= rows[pivot_row][j];
+            }
+        }
+        for i in 0..rows.len() {
+            if i != pivot_row && rows[i][col] == 1 {
+                *ops += 1;
+                for j in 0..rank {
+                    rows[i][j] ^= rows[pivot_row][j];
+                }
+            }
+        }
+        pivot_row += 1;
+    }
+    reduced.iter().filter(|&&bit| bit == 1).count() as u32
+}
+
+fn target_in_span(coords: &[Vec<u8>], syndrome: &[u8], ops: &mut u64) -> Result<Vec<u8>, Refuse> {
+    let rank = syndrome.len();
+    if coords.is_empty() {
+        return Ok(vec![0u8; rank]);
+    }
+    let k = coords.len();
+    let mut parity = vec![0u8; k];
+    let mut gram = vec![vec![0u8; k]; k];
+    for i in 0..k {
+        parity[i] = dot(&coords[i], syndrome);
+        for j in 0..k {
+            gram[i][j] = dot(&coords[i], &coords[j]);
+        }
+    }
+    let Some(coefficients) = gf2_solve(&gram, &parity, ops) else {
+        return Err(Refuse::Infeasible);
+    };
+    let mut target = vec![0u8; rank];
+    for (index, &bit) in coefficients.iter().enumerate() {
+        if bit == 1 {
+            for coord in 0..rank {
+                target[coord] ^= coords[index][coord];
+            }
+        }
+    }
+    for (index, &bit) in parity.iter().enumerate() {
+        if dot(&coords[index], &target) != bit {
+            return Err(Refuse::Infeasible);
+        }
+    }
+    Ok(target)
+}
+
 fn identity_from_basis(
     graph: &SignedGraph,
     protected: &[usize],
@@ -263,24 +489,18 @@ fn identity_from_basis(
         return Err(Refuse::BadGraph("basis rank disagrees with euler"));
     }
     let protected_sign = cycle_sign(graph, protected)?;
-    let p_edges = protected_edges(graph, protected)?;
-    let mut floor = 0u32;
-    for (cycle, &bit) in basis.cycles.iter().zip(basis.syndrome.iter()) {
-        if bit == 0 {
-            continue;
-        }
-        let is_protected = cycle.len() == p_edges.len() && cycle.iter().all(|e| p_edges.contains(e));
-        if !is_protected {
-            floor += 1;
-        }
-    }
+    let support: Vec<usize> = protected_edges(graph, protected)?.into_iter().collect();
+    let rows = edge_rows(&basis.cycles, graph.edge_count());
+    let mut ops = basis.ops;
+    let coords = protected_coordinates(&rows, &[support], graph.edge_count(), &mut ops)?;
+    let floor = quotient_weight(&basis.syndrome, &coords, &mut ops);
     Ok(Identity {
         h1_dimension: basis.cycles.len(),
         syndrome: basis.syndrome.clone(),
         protected_sign,
         phi: Phi { floor, residual: 1 },
         euler,
-        ops: basis.ops,
+        ops,
     })
 }
 
@@ -288,8 +508,192 @@ pub fn identify(graph: &SignedGraph, protected: &[usize]) -> Result<Identity, Re
     identity_from_basis(graph, protected, &fundamental_basis(graph))
 }
 
-/// Flip the least edge of each odd fundamental cycle that is not the protected
-/// cycle. The cost is that one basis plus one confirming `identify`.
+fn with_signs(graph: &SignedGraph, signs: &[u8]) -> Result<SignedGraph, Refuse> {
+    if signs.len() != graph.edge_count() {
+        return Err(Refuse::BadGraph("sign vector length"));
+    }
+    let edges: Vec<(usize, usize, u8)> = graph
+        .edges
+        .iter()
+        .zip(signs.iter())
+        .map(|(&(u, v, _), &sign)| (u, v, sign))
+        .collect();
+    SignedGraph::try_new(graph.n, &edges)
+}
+
+/// Certificate that `x` meets the stacked system. The evaluation and the
+/// protected image are recomputed from the graph; they are not the solver row.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RepairCertificate {
+    pub solution: Vec<u8>,
+    pub target: Vec<u8>,
+    pub evaluated: Vec<u8>,
+    pub protected_image: Vec<u8>,
+    pub target_met: bool,
+    pub protected_clear: bool,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct StackedRepair {
+    pub graph: SignedGraph,
+    pub before: Identity,
+    pub after: Identity,
+    pub certificate: RepairCertificate,
+    pub ops: u64,
+}
+
+fn support_image(support: &[usize], solution: &[u8]) -> u8 {
+    support.iter().fold(0u8, |acc, &edge| {
+        acc ^ solution.get(edge).copied().unwrap_or(0)
+    })
+}
+
+/// Recompute `B(s+x)` from a fresh fundamental basis and `Px` from the supports.
+pub fn audit_stacked_certificate(
+    graph: &SignedGraph,
+    protected: &[usize],
+    certificate: &RepairCertificate,
+) -> Result<bool, Refuse> {
+    let repaired = with_signs(graph, &{
+        let mut signs = graph.signs();
+        if certificate.solution.len() != signs.len() {
+            return Err(Refuse::BadGraph("solution length"));
+        }
+        for (sign, &bit) in signs.iter_mut().zip(&certificate.solution) {
+            *sign ^= bit;
+        }
+        signs
+    })?;
+    let evaluated = fundamental_basis(&repaired).syndrome;
+    let support: Vec<usize> = protected_edges(graph, protected)?.into_iter().collect();
+    let protected_image = vec![support_image(&support, &certificate.solution)];
+    let target_met = evaluated == certificate.target;
+    let protected_clear = protected_image.iter().all(|&bit| bit == 0);
+    let reported = cycle_sign(&repaired, protected)?
+        == cycle_sign(graph, protected)? ^ protected_image[0];
+    Ok(target_met
+        && protected_clear
+        && reported
+        && certificate.evaluated == evaluated
+        && certificate.protected_image == protected_image
+        && certificate.target_met
+        && certificate.protected_clear)
+}
+
+fn solve_stacked(
+    cycle_rows: &[Vec<u8>],
+    syndrome: &[u8],
+    target: &[u8],
+    supports: &[Vec<usize>],
+    frozen_edges: &[usize],
+    edge_count: usize,
+    ops: &mut u64,
+) -> Result<Vec<u8>, Refuse> {
+    let mut matrix = cycle_rows.to_vec();
+    let mut rhs: Vec<u8> = syndrome
+        .iter()
+        .zip(target.iter())
+        .map(|(current, goal)| current ^ goal)
+        .collect();
+    for support in supports {
+        let mut row = vec![0u8; edge_count];
+        for &edge in support {
+            row[edge] ^= 1;
+        }
+        matrix.push(row);
+        rhs.push(0);
+    }
+    for &edge in frozen_edges {
+        if edge >= edge_count {
+            return Err(Refuse::BadGraph("edge out of range"));
+        }
+        let mut row = vec![0u8; edge_count];
+        row[edge] = 1;
+        matrix.push(row);
+        rhs.push(0);
+    }
+    gf2_solve(&matrix, &rhs, ops).ok_or(Refuse::Infeasible)
+}
+
+/// Solve `(B; P) x = (b_target + B s; 0)`. `b_target` lies in the span of the
+/// protected-cycle coordinates and preserves their parities. One feasible `x`
+/// is returned. Frozen edges are extra rows forcing those coordinates of `x` to 0.
+pub fn stacked_cycle_repair_edges(
+    graph: &SignedGraph,
+    protected: &[usize],
+    frozen_edges: &[usize],
+) -> Result<StackedRepair, Refuse> {
+    let basis = fundamental_basis(graph);
+    let before = identity_from_basis(graph, protected, &basis)?;
+    let mut ops = before.ops;
+    let rows = edge_rows(&basis.cycles, graph.edge_count());
+    let support: Vec<usize> = protected_edges(graph, protected)?.into_iter().collect();
+    let coords = protected_coordinates(&rows, &[support.clone()], graph.edge_count(), &mut ops)?;
+    let target = target_in_span(&coords, &basis.syndrome, &mut ops)?;
+    let solution = solve_stacked(
+        &rows,
+        &basis.syndrome,
+        &target,
+        &[support.clone()],
+        frozen_edges,
+        graph.edge_count(),
+        &mut ops,
+    )?;
+    let mut signs = graph.signs();
+    for (sign, &bit) in signs.iter_mut().zip(&solution) {
+        *sign ^= bit;
+    }
+    let repaired = with_signs(graph, &signs)?;
+    let rebuilt = fundamental_basis(&repaired);
+    ops += rebuilt.ops;
+    let evaluated = rebuilt.syndrome;
+    let protected_image = vec![support_image(&support, &solution)];
+    let fresh_protected = cycle_sign(&repaired, protected)?;
+    let target_met = evaluated == target;
+    let protected_clear = protected_image.iter().all(|&bit| bit == 0)
+        && fresh_protected == before.protected_sign;
+    if !target_met || !protected_clear {
+        return Err(Refuse::BadGraph("independent check disagreed"));
+    }
+    let certificate = RepairCertificate {
+        solution,
+        target,
+        evaluated,
+        protected_image,
+        target_met,
+        protected_clear,
+    };
+    if !audit_stacked_certificate(graph, protected, &certificate)? {
+        return Err(Refuse::BadGraph("independent check disagreed"));
+    }
+    let after = identify(&repaired, protected)?;
+    ops += after.ops;
+    if after.protected_sign != before.protected_sign || after.h1_dimension != before.h1_dimension {
+        return Err(Refuse::ErasedDistinction);
+    }
+    if after.phi.floor != 0 {
+        return Err(Refuse::BadGraph("repair did not clear the floor"));
+    }
+    Ok(StackedRepair {
+        graph: repaired,
+        before,
+        after,
+        certificate,
+        ops,
+    })
+}
+
+pub fn stacked_cycle_repair(
+    graph: &SignedGraph,
+    protected: &[usize],
+) -> Result<StackedRepair, Refuse> {
+    stacked_cycle_repair_edges(graph, protected, &[])
+}
+
+/// Old regression: flip the least edge of each odd fundamental cycle whose
+/// edge set is not literally the protected set. This is not the stacked repair.
+/// The confirming floor is the quotient weight, so a swap that keeps an odd
+/// class does not report a clear.
 pub fn clear_unprotected_odd_cycles(
     graph: &SignedGraph,
     protected: &[usize],
@@ -451,9 +855,11 @@ pub fn gauge_vertex(graph: &SignedGraph, vertex: usize) -> Result<SignedGraph, R
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Separation {
-    /// Hamming weight of the syndrome difference. Zero on one level.
+    /// Syndrome disagreement. Zero when the two signings lie on one level.
     pub class_delta: u32,
-    /// Hamming weight of the sign vectors. Positive between distinct lambdas.
+    /// A remaining distinction between the two inputs. On a vertex gauge this
+    /// is the number of edges whose signs differ. That count is one example of
+    /// epsilon, not a norm that defines it.
     pub epsilon: u32,
 }
 
@@ -470,9 +876,19 @@ impl Separation {
     }
 }
 
+fn same_incidence(left: &SignedGraph, right: &SignedGraph) -> bool {
+    left.n == right.n
+        && left.edges.len() == right.edges.len()
+        && left
+            .edges
+            .iter()
+            .zip(right.edges.iter())
+            .all(|(a, b)| a.0 == b.0 && a.1 == b.1)
+}
+
 pub fn separate(left: &SignedGraph, right: &SignedGraph, protected: &[usize]) -> Result<Separation, Refuse> {
-    if left.edge_count() != right.edge_count() || left.vertex_count() != right.vertex_count() {
-        return Err(Refuse::BadGraph("graphs differ in size"));
+    if !same_incidence(left, right) {
+        return Err(Refuse::BadGraph("incidence differs"));
     }
     let a = identify(left, protected)?;
     let b = identify(right, protected)?;
@@ -495,6 +911,33 @@ pub fn separate(left: &SignedGraph, right: &SignedGraph, protected: &[usize]) ->
         class_delta,
         epsilon,
     })
+}
+
+/// `vertex_image[v]` is the vertex of `right` corresponding to vertex `v` of `left`.
+/// Signs are pulled back onto `left`'s ordered endpoints before the comparison.
+pub fn separate_transported(
+    left: &SignedGraph,
+    right: &SignedGraph,
+    protected: &[usize],
+    vertex_image: &[usize],
+) -> Result<Separation, Refuse> {
+    if vertex_image.len() != left.vertex_count() || right.vertex_count() != left.vertex_count() {
+        return Err(Refuse::BadGraph("transport does not cover the vertices"));
+    }
+    let mut seen = vec![false; vertex_image.len()];
+    for &image in vertex_image {
+        if image >= right.vertex_count() || seen[image] {
+            return Err(Refuse::BadGraph("transport is not a vertex bijection"));
+        }
+        seen[image] = true;
+    }
+    let mut signs = Vec::with_capacity(left.edge_count());
+    for &(u, v, _) in &left.edges {
+        let edge = right.edge_index(vertex_image[u], vertex_image[v])?;
+        signs.push(right.edges[edge].2);
+    }
+    let pulled = with_signs(left, &signs)?;
+    separate(left, &pulled, protected)
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -646,16 +1089,24 @@ fn bit_set(mask: &[u64], vertex: usize) -> Vec<u64> {
     next
 }
 
-/// Every simple cycle parity. Cost is the number of edge steps in the search.
+/// Parities and edge supports of simple cycles. Cost is the number of edge steps.
 /// The visited set is a word vector, so a vertex index past 63 does not panic.
-pub fn simple_cycle_signs(graph: &SignedGraph) -> (Vec<u8>, u64) {
+fn simple_cycle_search(graph: &SignedGraph) -> (Vec<u8>, Vec<Vec<usize>>, u64) {
     let adj = adjacency(graph);
     let words = graph.n.div_ceil(64);
     let mut found = Vec::new();
+    let mut cycles = Vec::new();
     let mut ops = 0u64;
     for start in 0..graph.n {
-        let mut stack = vec![(start, 0usize, 0u8, bit_set(&vec![0u64; words], start), Vec::<usize>::new())];
-        while let Some((u, via, sign, mask, path)) = stack.pop() {
+        let mut stack = vec![(
+            start,
+            0usize,
+            0u8,
+            bit_set(&vec![0u64; words], start),
+            Vec::<usize>::new(),
+            Vec::<usize>::new(),
+        )];
+        while let Some((u, via, sign, mask, path, path_edges)) = stack.pop() {
             for &(v, e) in &adj[u] {
                 ops += 1;
                 if !path.is_empty() && e == via {
@@ -666,6 +1117,9 @@ pub fn simple_cycle_signs(graph: &SignedGraph) -> (Vec<u8>, u64) {
                     let closes = path.iter().all(|x| *x > start) && path[0] < *path.last().unwrap();
                     if closes {
                         found.push(next_sign);
+                        let mut cycle = path_edges.clone();
+                        cycle.push(e);
+                        cycles.push(cycle);
                     }
                     continue;
                 }
@@ -674,11 +1128,25 @@ pub fn simple_cycle_signs(graph: &SignedGraph) -> (Vec<u8>, u64) {
                 }
                 let mut next_path = path.clone();
                 next_path.push(v);
-                stack.push((v, e, next_sign, bit_set(&mask, v), next_path));
+                let mut next_edges = path_edges.clone();
+                next_edges.push(e);
+                stack.push((v, e, next_sign, bit_set(&mask, v), next_path, next_edges));
             }
         }
     }
+    (found, cycles, ops)
+}
+
+/// Every simple cycle parity. Cost is the number of edge steps in the search.
+/// The visited set is a word vector, so a vertex index past 63 does not panic.
+pub fn simple_cycle_signs(graph: &SignedGraph) -> (Vec<u8>, u64) {
+    let (found, _, ops) = simple_cycle_search(graph);
     (found, ops)
+}
+
+pub(crate) fn simple_cycle_edge_rows(graph: &SignedGraph) -> Vec<Vec<u8>> {
+    let (_, cycles, _) = simple_cycle_search(graph);
+    edge_rows(&cycles, graph.edge_count())
 }
 
 /// Search cost of the fundamental basis, not the sum of cycle lengths.

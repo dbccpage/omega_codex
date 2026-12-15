@@ -1,6 +1,7 @@
-//! Omega Engine V0*. Finite signed graphs, a 2×2 lift grid, and one repair generator.
+//! Finite signed-graph experiment. A 2×2 repair grid and one GF(2) repair.
 //!
-//! AuthorityEffect is None. A residual epsilon is not a cohomology group.
+//! AuthorityEffect is None. This crate is not the Omega Engine and not a tower.
+//! Phi, epsilon, and operation cost are different quantities.
 
 mod experiments;
 mod measure;

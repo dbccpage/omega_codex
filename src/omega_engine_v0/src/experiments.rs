@@ -14,6 +14,8 @@ pub enum ExperimentRefuse {
     NotBurnside(&'static str),
     NameOnlyMerge,
     ConstructionsDisagree,
+    /// Odd-cycle flags and cycle rank agree, and nothing else was compared.
+    ReadoutIsNotEquivalence,
     RankIsNotTheSyndrome,
     RepetitionIsNotALaw,
 }
@@ -133,16 +135,26 @@ pub fn large_group_generator_average(symmetry_order: u64) -> OrbitReport {
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Construction {
     pub name: &'static str,
-    pub compared_values: bool,
+    /// Edge-order or cycle-space correspondence. Empty when nothing was aligned.
+    pub correspondence: &'static str,
+    pub signs: Option<Vec<u8>>,
+    pub cycle_rows: Option<Vec<Vec<u8>>>,
     pub obstruction_odd: bool,
     pub h1_dimension: usize,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct MergeCorrespondence {
+    pub statement: &'static str,
 }
 
 pub fn construction_basis(name: &'static str, graph: &SignedGraph) -> Construction {
     let (odd, h1_dimension, _) = basis_cycle_cost(graph);
     Construction {
         name,
-        compared_values: true,
+        correspondence: "ordered edge endpoints",
+        signs: Some(graph.signs()),
+        cycle_rows: Some(fundamental_cycle_rows(graph)),
         obstruction_odd: odd,
         h1_dimension,
     }
@@ -152,24 +164,47 @@ pub fn construction_simple(name: &'static str, graph: &SignedGraph) -> Construct
     let (odd, _) = naive_cycle_cost(graph);
     Construction {
         name,
-        compared_values: true,
+        correspondence: "ordered edge endpoints",
+        signs: Some(graph.signs()),
+        cycle_rows: Some(simple_cycle_edge_rows(graph)),
         obstruction_odd: odd,
         h1_dimension: euler_cycle_rank(graph),
     }
 }
 
-/// Equal names, or a pair that never compared values, are not a shared generator.
+/// Ok only when produced signings or cycle-space rows agree under the stated
+/// correspondence. Matching odd-cycle flags and cycle rank are not enough.
 pub fn retrospective_merge(
     left: &Construction,
     right: &Construction,
-) -> Result<(), ExperimentRefuse> {
-    if !left.compared_values || !right.compared_values || left.name == right.name {
+) -> Result<MergeCorrespondence, ExperimentRefuse> {
+    if left.name == right.name {
         return Err(ExperimentRefuse::NameOnlyMerge);
     }
-    if left.obstruction_odd != right.obstruction_odd || left.h1_dimension != right.h1_dimension {
-        return Err(ExperimentRefuse::ConstructionsDisagree);
+    let spaces = match (&left.cycle_rows, &right.cycle_rows) {
+        (Some(a), Some(b)) => Some(same_cycle_span(a, b)),
+        (None, None) => None,
+        _ => Some(false),
+    };
+    let signings = match (&left.signs, &right.signs) {
+        (Some(a), Some(b))
+            if !left.correspondence.is_empty() && left.correspondence == right.correspondence =>
+        {
+            Some(a == b)
+        }
+        (None, None) => None,
+        _ => Some(false),
+    };
+    match (spaces, signings) {
+        (None, None) => Err(ExperimentRefuse::ReadoutIsNotEquivalence),
+        (Some(false), _) | (_, Some(false)) => Err(ExperimentRefuse::ConstructionsDisagree),
+        (Some(true), _) => Ok(MergeCorrespondence {
+            statement: "cycle spaces agree on the same ordered edges",
+        }),
+        (_, Some(true)) => Ok(MergeCorrespondence {
+            statement: "produced signings agree under the stated edge correspondence",
+        }),
     }
-    Ok(())
 }
 
 /// Euler's cycle rank and the sign syndrome are different numbers.
@@ -183,14 +218,57 @@ pub fn merge_euler_with_syndrome(graph: &SignedGraph) -> Result<(), ExperimentRe
     Err(ExperimentRefuse::RankIsNotTheSyndrome)
 }
 
+pub const STACKED_METHOD: &str = "GF(2) stacked cycle repair";
+
+pub const STACKED_APPLICABILITY: &str = "each protected cycle lies in the GF(2) cycle space and (B; P) x = (b_target + B s; 0) has a solution";
+
+#[derive(Clone, Copy)]
+pub struct StackedOperation {
+    pub method: &'static str,
+    pub applicability: &'static str,
+    pub solve: fn(&SignedGraph, &[usize]) -> Result<StackedRepair, Refuse>,
+}
+
+impl PartialEq for StackedOperation {
+    fn eq(&self, other: &Self) -> bool {
+        self.method == other.method && self.applicability == other.applicability
+    }
+}
+
+impl Eq for StackedOperation {}
+
+impl std::fmt::Debug for StackedOperation {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        formatter
+            .debug_struct("StackedOperation")
+            .field("method", &self.method)
+            .field("applicability", &self.applicability)
+            .field("solve", &(self.solve as usize))
+            .finish()
+    }
+}
+
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct VerifiedGenerator {
-    verified: bool,
+    pub method: &'static str,
+    pub applicability: &'static str,
+    pub operation: StackedOperation,
+    pub certificates: Vec<RepairCertificate>,
 }
 
 impl VerifiedGenerator {
     pub fn is_verified(&self) -> bool {
-        self.verified
+        self.certificates.len() >= 2
+            && self.method == STACKED_METHOD
+            && self.applicability == STACKED_APPLICABILITY
+            && self.operation.method == self.method
+            && self.operation.applicability == self.applicability
+            && self.certificates.iter().all(|certificate| {
+                certificate.target_met
+                    && certificate.protected_clear
+                    && certificate.evaluated == certificate.target
+                    && certificate.protected_image.iter().all(|&bit| bit == 0)
+            })
     }
 }
 
@@ -198,6 +276,7 @@ pub fn discover(train: &[(&SignedGraph, &[usize])]) -> Result<VerifiedGenerator,
     if train.len() < 2 {
         return Err(ExperimentRefuse::ConstructionsDisagree);
     }
+    let mut certificates = Vec::new();
     for &(graph, protected) in train {
         let id = identify(graph, protected).map_err(|_| ExperimentRefuse::ConstructionsDisagree)?;
         let basis = construction_basis("spanning-tree", graph);
@@ -206,8 +285,25 @@ pub fn discover(train: &[(&SignedGraph, &[usize])]) -> Result<VerifiedGenerator,
         if id.h1_dimension != basis.h1_dimension {
             return Err(ExperimentRefuse::ConstructionsDisagree);
         }
+        let solved = stacked_cycle_repair(graph, protected)
+            .map_err(|_| ExperimentRefuse::ConstructionsDisagree)?;
+        let agreed = audit_stacked_certificate(graph, protected, &solved.certificate)
+            .map_err(|_| ExperimentRefuse::ConstructionsDisagree)?;
+        if !agreed {
+            return Err(ExperimentRefuse::ConstructionsDisagree);
+        }
+        certificates.push(solved.certificate);
     }
-    Ok(VerifiedGenerator { verified: true })
+    Ok(VerifiedGenerator {
+        method: STACKED_METHOD,
+        applicability: STACKED_APPLICABILITY,
+        operation: StackedOperation {
+            method: STACKED_METHOD,
+            applicability: STACKED_APPLICABILITY,
+            solve: stacked_cycle_repair,
+        },
+        certificates,
+    })
 }
 
 pub fn repetition_as_law(_successes: u32) -> Result<VerifiedGenerator, ExperimentRefuse> {
@@ -219,6 +315,8 @@ pub struct Repair {
     pub graph: SignedGraph,
     pub ops: u64,
     pub identity: Identity,
+    /// Present when the repair was the stacked solver. The mask search has none.
+    pub certificate: Option<RepairCertificate>,
 }
 
 pub fn apply_generator(
@@ -226,20 +324,21 @@ pub fn apply_generator(
     protected: &[usize],
     generator: &VerifiedGenerator,
 ) -> Result<Repair, Refuse> {
-    if !generator.verified {
-        return Err(Refuse::BadGraph("generator was not verified"));
+    let solved = (generator.operation.solve)(graph, protected)?;
+    if !audit_stacked_certificate(graph, protected, &solved.certificate)? {
+        return Err(Refuse::BadGraph("independent check disagreed"));
     }
-    let cleared = clear_unprotected_odd_cycles(graph, protected)?;
-    if cleared.after.phi.increases_over(cleared.before.phi) {
+    if solved.after.phi.increases_over(solved.before.phi) {
         return Err(Refuse::IncreasesPhi);
     }
-    if cleared.after.protected_sign != cleared.before.protected_sign {
+    if solved.after.protected_sign != solved.before.protected_sign {
         return Err(Refuse::ErasedDistinction);
     }
     Ok(Repair {
-        graph: cleared.graph,
-        ops: cleared.ops,
-        identity: cleared.after,
+        graph: solved.graph,
+        ops: solved.ops,
+        identity: solved.after,
+        certificate: Some(solved.certificate),
     })
 }
 
@@ -334,6 +433,7 @@ pub fn brute_clear(graph: &SignedGraph, protected: &[usize]) -> Result<Repair, R
         graph,
         ops,
         identity,
+        certificate: None,
     })
 }
 
@@ -568,11 +668,22 @@ pub fn experiment_receipts() -> Result<String, Refuse> {
     let merged = retrospective_merge(&basis, &simple);
     let named = Construction {
         name: "h1",
-        compared_values: false,
-        obstruction_odd: false,
-        h1_dimension: 0,
+        correspondence: "",
+        signs: None,
+        cycle_rows: None,
+        obstruction_odd: basis.obstruction_odd,
+        h1_dimension: basis.h1_dimension,
+    };
+    let named_other = Construction {
+        name: "h1-alias",
+        correspondence: "",
+        signs: None,
+        cycle_rows: None,
+        obstruction_odd: basis.obstruction_odd,
+        h1_dimension: basis.h1_dimension,
     };
     let name_only = retrospective_merge(&named, &named);
+    let readout_only = retrospective_merge(&named, &named_other);
     let euler = merge_euler_with_syndrome(&even);
     let euler_odd = merge_euler_with_syndrome(&odd_triangle());
     let repeated = repetition_as_law(5);
@@ -590,7 +701,7 @@ pub fn experiment_receipts() -> Result<String, Refuse> {
         OrbitReport::Counted { .. } => "counted".to_string(),
     };
     Ok(format!(
-        "workflow result used_prior_next={} ops_fresh_bowtie={} ops_next={} ops_disconnected={} negative_control=disconnected_used_prior={}\nsymmetry result basis_ops={} naive_ops={} agree={} h1={} negative_control_vanished={:?} negative_control_large_group={large_line} burnside={burnside_line}\nretrospective result constructions={:?} negative_control_name_only={:?} negative_control_euler_even={:?} negative_control_euler_odd={:?}\ncrystallization result held_out_ops={} uncrystallized_ops={} phi_after={} negative_control_repetition={:?}\n",
+        "workflow result used_prior_next={} ops_fresh_bowtie={} ops_next={} ops_disconnected={} negative_control=disconnected_used_prior={}\nsymmetry result basis_ops={} naive_ops={} agree={} h1={} negative_control_vanished={:?} negative_control_large_group={large_line} burnside={burnside_line}\nretrospective result constructions_correspondence={:?} negative_control_name_only={:?} negative_control_readout={:?} negative_control_euler_even={:?} negative_control_euler_odd={:?}\ncrystallization result held_out_ops={} uncrystallized_ops={} phi_after={} negative_control_repetition={:?}\n",
         next.used_prior,
         connected.ops,
         next.ops,
@@ -603,6 +714,7 @@ pub fn experiment_receipts() -> Result<String, Refuse> {
         vanished,
         merged,
         name_only,
+        readout_only,
         euler,
         euler_odd,
         next.ops,

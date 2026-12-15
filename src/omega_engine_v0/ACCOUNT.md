@@ -1,87 +1,65 @@
-# Omega Engine V0*
+# Finite signed-graph experiment
 
-V0* is the executable residue of the White Barn pipeline and of the UROS ascent grid. It is one crate, `src/omega_engine_v0`, package and binary `_v0`. AuthorityEffect is None. It does not restore the Meta-10–20 tower, the 420-slot lambda table, or the character retinue.
+Package `_v0` in `src/omega_engine_v0`. AuthorityEffect is None. This is not the Omega Engine, not a Meta tower, and not a 420-slot lambda table. The 2×2 grid is a repair-grid regression fixture. It is not the tower.
 
-## What is computed
+## Three quantities
 
-A finite undirected graph carries an edge sign in {0, 1}. The cycle space over GF(2) has dimension |E| − |V| + c. A spanning tree produces one fundamental cycle per extra edge. The sign syndrome is the parity of each of those cycles. That syndrome is the obstruction identity.
+These stay different types.
 
-Two facts are kept apart.
+- Phi is the declared obstruction magnitude. `floor` is the weight of the fundamental-cycle syndrome after the protected-cycle coordinates are eliminated. `residual` is 1 while that protected cycle is still in the report. The label `floor+residual` is not Separation's `0+ε`. `residual` is not a Hamming weight.
+- Epsilon is a remaining distinction between constructions or inputs. The number of edges whose signs differ under a vertex gauge is one example. It is not the definition of every epsilon, and it is not a norm.
+- C is operation cost: the `ops` counts returned by the basis walk, the elimination, the mask search, and the simple-cycle search. Cost is not Phi and not epsilon.
 
-- [σ] = 0 means every fundamental cycle is even. The signing is a coboundary.
-- H¹(G; ℤ₂) = 0 means there are no cycles. The dimension is the cycle rank.
+Changing a signing is not discovering cohomology. Two gauge-equivalent signings are two inputs on one level, not two lambdas. A gauge preserves cycle sums. A repair may change an unprotected class. It must preserve the declared protected distinction. Healing does not claim to preserve the cohomology class.
 
-An even triangle has syndrome 0 and rank 1. Reporting that vanished class as H¹ = 0 is refused (`VanishedClassIsNotH1Zero`). A single edge has rank 0. Those are different graphs.
+## Representation
 
-Φ is a pair, not a cohomology group. `floor` is the number of odd basis cycles that are not the protected cycle. `residual` is 1 while that protected cycle is still reported. The string `0+1` means the unprotected floor is gone and the distinction is still there. It is not the equation H¹ = 0 + ε, and ε is not a scalar standing in for the group.
+The initial presentation is the edge-sign vector `s` in F2^E. The old regression still searches edge flips: the least index of each odd fundamental cycle whose edge set literally equals the protected set is skipped, and the uncrystallized path is an exponential mask on unprotected edges. Literal edge-set equality is the wrong test for membership in the protected subspace. A protected cycle may be a sum of basis cycles.
 
-On one level, two lambdas are a signing and a vertex gauge of that signing. A gauge flips both ends of each incident edge, so every cycle sum is unchanged (`class_delta = 0`) while the sign vectors differ by a positive Hamming distance ε. Their separation label is `0+ε`. A gauge is not a lift.
+The richer presentation is the fundamental-cycle evaluation matrix `B: F2^E -> F2^r`. The obstruction is `b = B s`. `P` has one row per declared protected cycle, the edge support of that cycle. Extra frozen edges are further rows. A permitted repair `x` satisfies
 
-A lift flips one unprotected edge that lowers `floor`, leaves the protected sign unchanged, and leaves the cycle rank unchanged. The obstruction identity changes. The grid shipped here is two levels by two lambdas on the bowtie (an odd triangle and an even triangle sharing a vertex). The four stored cells do not raise Φ relative to the first cell on their level. The grid does not try every edge of every cell. `IncreasesPhi` is returned only when a tried flip raised Φ. A protected flip that would lower the floor is `ErasedDistinction`. If no flip lowers the floor and none raised Φ, the refusal is `BadGraph`.
+```
+B(s + x) = b_target
+P x = 0
+```
 
-The same repair, once the spanning-tree syndrome and the simple-cycle search agree inside `discover` on two training graphs, is a verified generator. On a held-out graph it flips the least edge of each unprotected odd basis cycle and confirms the result. That operation count is strictly below the uncrystallized path, which stops at the first clearing mask and does not score the rest of the power set. The simple-cycle search is not added on top of that mask search. A public `compared_values` flag is not that comparison. Repeating a success is not a law. A shared file name is not a shared construction. Euler's rank is not the syndrome, including when the two integers happen to be equal.
+which is the stacked system `(B; P) x = (b_target + B s; 0)`. `b_target` is a vector in the span of the protected-cycle coordinates that reproduces the current protected parities. Feasibility is Gaussian elimination over F2. One solution is returned. Hamming weight is not minimized. If a protected support is not in the cycle space, the result is `BadGraph`. If the system is infeasible, the result is `Infeasible`. That is not reported as a clear.
 
-A carried `VerifiedGenerator` is the only way one run changes the next. A call with `None` does not read any other result.
+Descent sets `s' = s + x` and recomputes the fundamental syndrome and the protected image from the new signing. `discover` runs that independent check on the two training graphs and refuses when it disagrees. `apply_generator` calls the solver stored on the generator. It does not call `heal_once`.
 
-The large-group branch of historical `orbit_reduction.rs` (`symmetry_order > 5000`, average of generator fixed points divided by the claimed order) returns `NotBurnside` and no orbit count. Burnside is used only for the full rotation group on 3-bit signings, and only when the average equals an enumeration of the orbits.
+## What the fixtures do
 
-## White Barn, compressed
+Overlapping triangles `(0,1,2)` and `(0,1,3)`, with sign 1 only on `(0,2)`, plus an even protected triangle on `4,5,6`. The least-index flip selects the shared edge `(0,1)`, moves the odd parity onto the other triangle, and leaves the floor positive, so that regression does not report a clear. The stacked repair flips an edge that lies on only the odd triangle. Both unprotected triangles become even, the protected triangle stays even, and the floor is 0.
 
-The textbook pipeline was perceive → retinue → Everett → healing → verdict → trace → crystallization. The parts that remain are ordinary functions.
+K4 with sign 1 only on `(0,2)` and protected cycle `(0,2,3)`. That triangle is the sum of two fundamental cycles, and the parity constraint is not in the image of the Gram matrix of its coordinate. The repair returns `Infeasible`. It does not succeed by making the protected cycle even.
 
-| Act | What remains |
-|---|---|
-| Perception | `identify` |
-| Healing | `heal_once`, and only when Φ does not increase |
-| Verdict | the `Refuse` variants; nothing is authorized |
-| Trace | `investigate(..., Option<&VerifiedGenerator>)` |
-| Crystallization | `discover` then `apply_generator` |
+The bowtie is unchanged as a fixture: odd triangle `(0,1,2)`, even protected triangle `(0,3,4)`. A lawful repair clears the odd triangle and leaves the protected triangle even. `admit_lambda` checks the protected sign before Phi, so a protected edge is `ErasedDistinction`. After the floor is 0, flipping a repaired edge back is `IncreasesPhi`. `heal_once` on a triangle whose every edge is protected is `ErasedDistinction`, because every flip that would lower the floor changes the protected sign.
 
-Refused as mathematics of this residue: the 28-bin bigram density matrix (purity of a character Gram matrix is not a sign class); motif counts as laws; the LLM retinue; QUIP unitaries; the Meta stack; preallocated lambda slots.
+`separate` requires the same ordered edge endpoints, or an explicit vertex transport that pulls signs back onto those endpoints. Equal vertex count, edge count, and syndrome length are not enough.
 
-## Crosswalk
+`retrospective_merge` returns Ok only when the cycle-space rows span the same space on the same ordered edges, or when produced signings agree under a stated correspondence. Equal odd-cycle flags and equal cycle rank are `ReadoutIsNotEquivalence`. The receipt names that correspondence and the euler controls. It does not print `merge=Ok`. `merge_euler_with_syndrome` still never returns Ok. `repetition_as_law` always returns `RepetitionIsNotALaw`. `vanished_class_as_h1_zero` is unchanged. `large_group_generator_average` and a generator list still return `NotBurnside` with no orbit count. K4 with every sign 1 still compares fundamental-basis search cost with the simple-cycle search. A path, a single edge, and a 65-vertex one-edge graph return `BadGraph("no cycle to cut")`. The simple-cycle walk keeps a word-vector visited mask.
 
-| Historical mechanism | Mathematical structure discovered | Existing owner | New result | Verification |
-|---|---|---|---|---|
-| `coend_sign` / `magic_gap` frustration / several `betti_1` copies | GF(2) sign syndrome, separate from cycle rank | `_ow/omega_epistemic` `sign.rs` already gauges signs; not linked | `identify` | `obstruction_changes_and_distinction_holds`, `erased_distinction_and_vanished_class_fail_closed` |
-| Textbook §6.6 gauge healing | A gauge preserves cycle sums | same epistemic gauge | `gauge_vertex` is horizontal, not the lift | `gauge_preserves_the_class_and_is_not_the_lift`; Lean `gauge_preserves_triangle` |
-| Ascent lift between levels | One unprotected odd cycle can be cleared without touching a protected cycle | no linked owner | `heal_once`, `square_grid` | `square_grid_is_monotone_and_separated_by_lifts` |
-| `orbit_reduction` large-group branch | Generator-fixed-point average is not Burnside | historical file, unread beyond the branch at lines 529–596 | `large_group_generator_average` | `symmetry_cut_and_burnside_refusal` |
-| Cycle-basis versus listing cycles | The syndrome cuts the simple-cycle search on K4 | no linked owner | `symmetry_cut` | same test |
-| `habit_crystallizer` hit counter | Repetition proposes nothing; a checked generator can | no linked owner | `discover`, `apply_generator`, `repetition_as_law` | `crystallization_beats_brute_and_repetition_is_not_a_law` |
-| Gödel-loop antibody file | A value carried in the caller changes the next cost | no linked owner | `investigate` | `workflow_output_changes_the_next_run_only_when_carried` |
-| Euler `betti_1` merged with the sign class by name | Rank and syndrome differ on an even triangle | many historical copies | `merge_euler_with_syndrome` refuses | `retrospective_merge_requires_values_and_refuses_euler_alias` |
+## Aleph statements that were located
 
-## Tower
+Searched `fm/lean/Aleph` only. No file there is a GF(2) solver for this stacked system, so the elimination above is local to this crate and was not copied from a library.
 
-No Meta tower is justified. The 2×2 grid is the square the user described: levels separated by a lift, lambdas on a level separated by Φ = 0 + ε, and no lambda increases Φ. One does not imply Lift, Forget, Refuse, or this grid. An extensible representation does not defeat Lawvere. The diagonal obstruction for a richer language is open; this crate does not build that language.
+- `0.4.1.0.0.IntegerCochains.lean`: `Cochain1`, `d0`, `d1`, `coboundary_nilpotent`, `isHarmonic`, `exact_harmonic_orthogonal`. Integer coboundary. `d1` evaluates one cycle. It is not elimination over F2.
+- `0.4.1.13.4.FiniteObstruction.lean`: `triGauge`, `tri_gauge_even_parity`, `tri_all_ones_no_gauge`, `pathGauge`, `path_gauge_solves`, `self_loop_no_gauge`. Bool gauge equations. An odd triangle has no solution. That is the dual problem (solve for vertex values), not `(B; P)`.
+- `0.4.1.13.10.CochainBoundary.lean`: `residuals`, `flipAt`, `boundary`, `diffs`, `xorAll`, `archivePass`, `archive_residuals`. A parent walk selects edges and the check recomputes `boundary`. That pattern is an independent image check for a vertex boundary, not the cycle matrix used here.
+- `0.4.1.13.7.CapBoundedElimination.lean`: `orders`, `capSearch`, `capSearch_some`, `capSearch_none_iff`. Permutation search, not row reduction.
+- `0.4.2.3.2.SignedCutCyclePartition.lean`: `EvenDegrees`, `GraphicCircuit`, `evenDegrees_partition`. Even-degree supports, not a linear solver.
+- `0.8.5.1.0.SourceGluingCycleRepairNotes.lean`: `BinaryCycleFeasibility` is named, and `ported_owed_partition` lists it in `owedFiles`, not in the carried files. It is not a solver in this tree.
 
-## Failed compressions
+## Lambdas 151–154
 
-- Euler rank and the sign syndrome. Even triangle: rank 1, syndrome weight 0. `merge_euler_with_syndrome` returns `ConstructionsDisagree`. Odd triangle: rank 1 and weight 1, and the same function returns `RankIsNotTheSyndrome`. Equal integers are not the identification.
-- Calling a gauge the lift. The syndrome is unchanged, so the obstruction identity is unchanged.
-- A vanished sign class reported as H¹ = 0. The even triangle keeps a positive rank. `vanished_class_as_h1_zero` returns `VanishedClassIsNotH1Zero` only when the class is zero and the rank is positive. An odd triangle, where that premise is false, returns the ordinary identity.
-- `symmetry_order = 5001` scored by generator fixed points. `large_group_generator_average` returns `NotBurnside` and has no orbit field in that variant.
-- Two functions merged because both are named `h1` and the values were not compared. `retrospective_merge` returns `NameOnlyMerge`.
-- Five repeated successes declared a law. `repetition_as_law` returns `RepetitionIsNotALaw` for every count.
-- Flipping a protected edge and calling the distinction preserved. `admit_lambda` returns `ErasedDistinction`.
-- A lambda that restores an odd cycle after the floor hit 0. `admit_lambda` returns `IncreasesPhi`.
-- The SBE bigram matrix as this obstruction. Two strings can share a purity and induce different triangle signs. The matrix is not read.
-- Motif frequency as crystallization. The generator has to clear a held-out graph at a measured lower cost. The count of repeats does not.
+The four operations are stated in `_ow/uros_ascent_tower/ascent_tower/uros_structural_compress_expand_metatrans_repswitch.md`, section 1.2. Compression (151) reduces complexity while preserving essential structure. Expansion (152) enriches a compressed form with detail. Meta-Translation (153) moves a structure between domains. Representation Switching (154) changes the mode of presentation. The thesis says reasoning reduces to these four. The same file pairs compression with expansion and still lists all four. `structural_metareasoning_analyst.md` does not contain these four sentences. Later files reuse the integers 151–154 for other kernels. The archive does not reduce the four.
 
-## Open questions
+The move from edge signs to `B` is a representation change: the computation that becomes available is elimination of `(B; P) x = (b_target + B s; 0)`. The least-index flip is not an instance of that system. On the overlapping triangles it leaves the floor positive. The fundamental-cycle rows and the simple-cycle rows span the same cycle space on the bowtie, and that agreement is the retrospective merge. This crate does not add four traits.
 
-- Epistemic renormalization. The defect δ_ab = R_ab(ρ_b) − ρ_a, from the charter, is not identified with Φ or with ε. Whether a channel that contracts δ preserves a declared distinction is open. `_ow/omega_epistemic` is the place that investigation already lives. This crate does not copy it.
-- What an extension of the representation permits, in the sense of the Lawvere note. Unread in this pass beyond the charter's question. No termination or minimality claim.
-- Whether anything in the unread AutoP compiler or the `.atp` set is still missing from Lean, Aleph IR, or the current operads. Not determined.
-- Whether `Phi.residual`, which stays 1 for every successful `identify`, should be replaced by a finer witness than "the protected cycle is still in the report." The horizontal 0+ε separation is the Hamming distance and is independent of that flag.
+## Measurement
 
-## Unread
+Verified Lean theorems are counted only when the log names `_V0Sign`, contains `EXIT:0`, contains no `error:` line, and contains the SHA-256 of the current `lean/_V0Sign.lean` bytes. Otherwise the count is 0, including when the log is absent. Historical verification stays 0. The cost row is a comparison inside this successor. It is not evidence that a historical archive was compressed.
 
-Not read, and not used as evidence: the AutoP grammar and the `.atp` corpus; the 1,333-file algebraic ascent; textbook parts VII–IX and the later JSONL catalog; `unified_trace_system.md`; the motif, geodesic, ring-3, and Everett-branching textbooks; the SBE demo script (not run); the body of `004_the_tower.md` past its headings; `ANA000000009` past the charter's instruction to read it; the body of `_ow/omega_epistemic/src/sign.rs` past its header. The 1,204-file rating was not redone. Archive trees were not edited.
+## Open
 
-`equations.tex` was read through the purity definition. The White Barn textbooks' solve pipeline (§2.1), the ascent directory sketch (§3.2), and gauge healing (§6.6) were read. Charter §§9–18 were read. The historical generator-average branch was read.
-
-## Languages
-
-Rust performs the checks. Python (`observe/observe_signed_graph.py`) XORs the bowtie triangles from its own edge list and compares that to the JSON of `_v0`. Lean (`lean/_V0Sign.lean`) proves, by cases on `Bool`, that a vertex gauge preserves the triangle sum, and that a zero signing is not the same statement as cycle rank 0. Relationships not passed through the Lean log are not counted as verified.
+Whether a protected cycle of even weight in its own coordinate can be given a smaller target than "the class in the protected span" is not settled here. The K4 fixture is the infeasible case of the target above. Epistemic renormalization is not identified with Phi or with epsilon. This crate does not import that code.

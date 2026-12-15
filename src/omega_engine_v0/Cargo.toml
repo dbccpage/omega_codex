@@ -6,7 +6,7 @@ version = "0.1.0"
 edition = "2021"
 publish = false
 license = "MIT OR Apache-2.0"
-description = "Omega Engine V0: finite signed-graph obstruction, monotone lift grid, crystallized repair"
+description = "Finite signed-graph obstruction experiment, 2x2 repair grid, GF(2) stacked repair"
 
 [dependencies]
 

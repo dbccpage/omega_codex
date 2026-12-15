@@ -144,9 +144,20 @@ fn symmetry_cut_and_burnside_refusal() {
         OrbitReport::Counted { .. } => panic!("large-group branch returned a count"),
     }
     let edge = SignedGraph::try_new(2, &[(0, 1, 0)]).unwrap();
-    assert!(symmetry_cut(&edge).is_err());
+    assert_eq!(
+        symmetry_cut(&edge),
+        Err(Refuse::BadGraph("no cycle to cut"))
+    );
+    let path = SignedGraph::try_new(3, &[(0, 1, 0), (1, 2, 1)]).unwrap();
+    assert_eq!(
+        symmetry_cut(&path),
+        Err(Refuse::BadGraph("no cycle to cut"))
+    );
     let wide_graph = SignedGraph::try_new(65, &[(0, 1, 0)]).unwrap();
-    assert!(symmetry_cut(&wide_graph).is_err());
+    assert_eq!(
+        symmetry_cut(&wide_graph),
+        Err(Refuse::BadGraph("no cycle to cut"))
+    );
 }
 
 #[test]
@@ -154,16 +165,31 @@ fn retrospective_merge_requires_values_and_refuses_euler_alias() {
     let (graph, _) = bowtie_case();
     let basis = construction_basis("spanning-tree", &graph);
     let simple = construction_simple("simple-cycles", &graph);
-    assert!(retrospective_merge(&basis, &simple).is_ok());
+    let merged = retrospective_merge(&basis, &simple).unwrap();
+    assert!(merged.statement.contains("cycle spaces agree"));
     let named = Construction {
         name: "h1",
-        compared_values: false,
+        correspondence: "",
+        signs: None,
+        cycle_rows: None,
+        obstruction_odd: basis.obstruction_odd,
+        h1_dimension: basis.h1_dimension,
+    };
+    let alias = Construction {
+        name: "h1-alias",
+        correspondence: "",
+        signs: None,
+        cycle_rows: None,
         obstruction_odd: basis.obstruction_odd,
         h1_dimension: basis.h1_dimension,
     };
     assert_eq!(
         retrospective_merge(&named, &named),
         Err(ExperimentRefuse::NameOnlyMerge)
+    );
+    assert_eq!(
+        retrospective_merge(&named, &alias),
+        Err(ExperimentRefuse::ReadoutIsNotEquivalence)
     );
     let even = SignedGraph::try_new(3, &[(0, 1, 0), (1, 2, 0), (2, 0, 0)]).unwrap();
     assert_eq!(
@@ -176,9 +202,12 @@ fn retrospective_merge_requires_values_and_refuses_euler_alias() {
         Err(ExperimentRefuse::RankIsNotTheSyndrome)
     );
     let receipt = experiment_receipts().unwrap();
-    assert!(receipt.contains("constructions=Ok(())"));
+    assert!(receipt.contains("cycle spaces agree on the same ordered edges"));
+    assert!(receipt.contains("negative_control_name_only=Err(NameOnlyMerge)"));
+    assert!(receipt.contains("negative_control_readout=Err(ReadoutIsNotEquivalence)"));
     assert!(receipt.contains("negative_control_euler_even=Err(ConstructionsDisagree)"));
     assert!(receipt.contains("negative_control_euler_odd=Err(RankIsNotTheSyndrome)"));
+    assert!(!receipt.contains("merge=Ok"));
     assert!(!receipt.contains("euler_even=Ok"));
     assert!(!receipt.contains("euler_odd=Ok"));
 }
@@ -292,6 +321,8 @@ fn representative_entry_is_stable() {
     assert!(report.held_out_reuse_ops < report.uncrystallized_ops);
     assert!(report.h1_dimension > 0);
     assert_eq!(report.authority_effect, None);
+    assert_ne!(report.phi_before, report.separation);
+    assert_ne!(report.held_out_reuse_ops, 0);
     assert!(report.phi_after.starts_with("0+"));
     assert!(report.separation.starts_with("0+"));
     assert_ne!(report.phi_after, report.separation);
@@ -335,6 +366,176 @@ fn measurement_counts_a_duplicate_file_and_lists_every_row() {
         file_row.ends_with(&format!("reconstructed={src_files}")),
         "{file_row} does not count every src file ({src_files})"
     );
+}
+
+#[test]
+fn overlapping_triangles_clear_without_swapping_the_odd_class() {
+    let graph = SignedGraph::try_new(
+        7,
+        &[
+            (0, 1, 0),
+            (1, 2, 0),
+            (2, 0, 1),
+            (1, 3, 0),
+            (3, 0, 0),
+            (4, 5, 0),
+            (5, 6, 0),
+            (6, 4, 0),
+        ],
+    )
+    .unwrap();
+    let protected = vec![4, 5, 6];
+    assert_eq!(cycle_sign(&graph, &[0, 1, 2]).unwrap(), 1);
+    assert_eq!(cycle_sign(&graph, &[0, 1, 3]).unwrap(), 0);
+    assert_eq!(cycle_sign(&graph, &protected).unwrap(), 0);
+    let before = identify(&graph, &protected).unwrap();
+    assert!(before.phi.floor > 0);
+    assert!(clear_unprotected_odd_cycles(&graph, &protected).is_err());
+    let repaired = stacked_cycle_repair(&graph, &protected).unwrap();
+    assert_eq!(repaired.after.phi.floor, 0);
+    assert_eq!(repaired.after.protected_sign, before.protected_sign);
+    assert_eq!(cycle_sign(&repaired.graph, &protected).unwrap(), 0);
+    assert_eq!(cycle_sign(&repaired.graph, &[0, 1, 2]).unwrap(), 0);
+    assert_eq!(cycle_sign(&repaired.graph, &[0, 1, 3]).unwrap(), 0);
+    assert!(repaired.certificate.target_met);
+    assert!(repaired.certificate.protected_clear);
+    assert_eq!(repaired.certificate.evaluated, repaired.certificate.target);
+    assert!(repaired
+        .certificate
+        .protected_image
+        .iter()
+        .all(|&bit| bit == 0));
+    assert!(audit_stacked_certificate(&graph, &protected, &repaired.certificate).unwrap());
+}
+
+#[test]
+fn k4_protected_sum_is_not_forced_even() {
+    let graph = SignedGraph::try_new(
+        4,
+        &[
+            (0, 1, 0),
+            (0, 2, 1),
+            (0, 3, 0),
+            (1, 2, 0),
+            (1, 3, 0),
+            (2, 3, 0),
+        ],
+    )
+    .unwrap();
+    let protected = [0usize, 2, 3];
+    let id = identify(&graph, &protected).unwrap();
+    assert_eq!(id.protected_sign, 1);
+    assert!(id.phi.floor > 0);
+    match stacked_cycle_repair(&graph, &protected) {
+        Ok(repaired) => {
+            assert_eq!(repaired.after.protected_sign, 1);
+            assert_eq!(cycle_sign(&repaired.graph, &protected).unwrap(), 1);
+            assert_ne!(repaired.after.protected_sign, 0);
+        }
+        Err(Refuse::Infeasible) => {
+            assert_eq!(cycle_sign(&graph, &protected).unwrap(), 1);
+        }
+        Err(other) => panic!("unexpected refusal {other:?}"),
+    }
+}
+
+#[test]
+fn bowtie_stacked_repair_preserves_the_protected_even_triangle() {
+    let (graph, protected) = bowtie_case();
+    let before = identify(&graph, &protected).unwrap();
+    assert_eq!(before.protected_sign, 0);
+    assert!(before.phi.floor > 0);
+    let repaired = stacked_cycle_repair(&graph, &protected).unwrap();
+    assert_eq!(repaired.after.phi.floor, 0);
+    assert_eq!(repaired.after.protected_sign, 0);
+    assert_eq!(cycle_sign(&repaired.graph, &[0, 1, 2]).unwrap(), 0);
+    assert_eq!(cycle_sign(&repaired.graph, &protected).unwrap(), 0);
+    assert!(repaired.certificate.target_met && repaired.certificate.protected_clear);
+    let protected_edge = graph.edge_index(0, 3).unwrap();
+    assert_eq!(
+        admit_lambda(&graph, &protected, protected_edge),
+        Err(Refuse::ErasedDistinction)
+    );
+    let odd = SignedGraph::try_new(3, &[(0, 1, 1), (1, 2, 1), (2, 0, 1)]).unwrap();
+    assert_eq!(heal_once(&odd, &[0, 1, 2]), Err(Refuse::ErasedDistinction));
+    let flipped = repaired
+        .certificate
+        .solution
+        .iter()
+        .position(|&bit| bit == 1)
+        .expect("bowtie repair flips an edge");
+    assert_eq!(
+        admit_lambda(&repaired.graph, &protected, flipped),
+        Err(Refuse::IncreasesPhi)
+    );
+}
+
+#[test]
+fn separate_requires_the_same_incidence_or_a_transport() {
+    let left = SignedGraph::try_new(4, &[(0, 1, 1), (1, 2, 1), (2, 0, 1)]).unwrap();
+    let right = SignedGraph::try_new(4, &[(0, 1, 1), (1, 3, 1), (3, 0, 1)]).unwrap();
+    assert_eq!(left.vertex_count(), right.vertex_count());
+    assert_eq!(left.edge_count(), right.edge_count());
+    assert_eq!(
+        separate(&left, &right, &[0, 1, 2]),
+        Err(Refuse::BadGraph("incidence differs"))
+    );
+    let transported = separate_transported(&left, &right, &[0, 1, 2], &[0, 1, 3, 2]).unwrap();
+    assert_eq!(transported.class_delta, 0);
+    assert_eq!(transported.epsilon, 0);
+}
+
+#[test]
+fn sha256_matches_the_empty_and_abc_vectors() {
+    assert_eq!(
+        sha256_hex(b""),
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    );
+    assert_eq!(
+        sha256_hex(b"abc"),
+        "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    );
+}
+
+#[test]
+fn lean_log_counts_theorems_only_when_the_digest_matches() {
+    let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+    let bytes = std::fs::read(root.join("lean").join("_V0Sign.lean")).unwrap();
+    let digest = sha256_hex(&bytes);
+    let marker = root.join("target").join("pr1365-lean-marker.log");
+    std::fs::create_dir_all(root.join("target")).unwrap();
+    std::fs::write(&marker, "_V0Sign\nEXIT:0\n").unwrap();
+    let marked = measure_report(
+        &root.join("tests").join("hist_fixture"),
+        &root,
+        marker.to_str(),
+    );
+    assert!(marked.contains(
+        "Verified mathematical relationships\thistorical=0\treconstructed=0"
+    ));
+    let good = root.join("target").join("pr1365-lean-digest.log");
+    std::fs::write(&good, format!("_V0Sign\n{digest}\nEXIT:0\n")).unwrap();
+    let counted = measure_report(
+        &root.join("tests").join("hist_fixture"),
+        &root,
+        good.to_str(),
+    );
+    assert!(counted.contains(
+        "Verified mathematical relationships\thistorical=0\treconstructed=5"
+    ));
+    let errored = root.join("target").join("pr1365-lean-error.log");
+    std::fs::write(&errored, format!("_V0Sign\n{digest}\nerror: boom\nEXIT:0\n")).unwrap();
+    let rejected = measure_report(
+        &root.join("tests").join("hist_fixture"),
+        &root,
+        errored.to_str(),
+    );
+    assert!(rejected.contains(
+        "Verified mathematical relationships\thistorical=0\treconstructed=0"
+    ));
+    assert!(counted.contains("successor_internal_comparison"));
+    assert!(counted.contains("historical_archive_not_measured"));
+    assert!(!counted.contains("historical=naive_simple_cycle_ops"));
 }
 
 fn rust_source_files(dir: &std::path::Path) -> usize {
