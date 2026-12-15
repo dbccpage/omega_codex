@@ -1,0 +1,17 @@
+{
+  "families": 128,
+  "ordered_family_pairs_per_mode": 16384,
+  "B_union_closure_checks": 16384,
+  "N_row_space_checks_on_bounded_weights": 16384,
+  "weight_vectors_per_family": 27,
+  "distinct_B_partitions": 61,
+  "distinct_N_partitions": 18,
+  "zero_gadget_clause_subsets": 16,
+  "bounded_semiring_box": 125,
+  "semiring_sizes": {
+    "W": 55,
+    "U": 125,
+    "V": 35
+  },
+  "scope": "Finite regression only; general proofs separate."
+}
