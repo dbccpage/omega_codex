@@ -1,0 +1,65 @@
+# Finite signed-graph experiment
+
+Package `_v0` in `src/omega_engine_v0`. AuthorityEffect is None. This is not the Omega Engine, not a Meta tower, and not a 420-slot lambda table. The 2×2 grid is a repair-grid regression fixture. It is not the tower.
+
+## Three quantities
+
+These stay different types.
+
+- Phi is the declared obstruction magnitude. `floor` is the weight of the fundamental-cycle syndrome after the protected-cycle coordinates are eliminated. `residual` is 1 while that protected cycle is still in the report. The label `floor+residual` is not Separation's `0+ε`. `residual` is not a Hamming weight.
+- Epsilon is a remaining distinction between constructions or inputs. The number of edges whose signs differ under a vertex gauge is one example. It is not the definition of every epsilon, and it is not a norm.
+- C is operation cost: the `ops` counts returned by the basis walk, the elimination, the mask search, and the simple-cycle search. Cost is not Phi and not epsilon.
+
+Changing a signing is not discovering cohomology. Two gauge-equivalent signings are two inputs on one level, not two lambdas. A gauge preserves cycle sums. A repair may change an unprotected class. It must preserve the declared protected distinction. Healing does not claim to preserve the cohomology class.
+
+## Representation
+
+The initial presentation is the edge-sign vector `s` in F2^E. The old regression still searches edge flips: the least index of each odd fundamental cycle whose edge set literally equals the protected set is skipped, and the uncrystallized path is an exponential mask on unprotected edges. Literal edge-set equality is the wrong test for membership in the protected subspace. A protected cycle may be a sum of basis cycles.
+
+The richer presentation is the fundamental-cycle evaluation matrix `B: F2^E -> F2^r`. The obstruction is `b = B s`. `P` has one row per declared protected cycle, the edge support of that cycle. Extra frozen edges are further rows. A permitted repair `x` satisfies
+
+```
+B(s + x) = b_target
+P x = 0
+```
+
+which is the stacked system `(B; P) x = (b_target + B s; 0)`. `b_target` is a vector in the span of the protected-cycle coordinates that reproduces the current protected parities. Feasibility is Gaussian elimination over F2. One solution is returned. Hamming weight is not minimized. If a protected support is not in the cycle space, the result is `BadGraph`. If the system is infeasible, the result is `Infeasible`. That is not reported as a clear.
+
+Descent sets `s' = s + x` and recomputes the fundamental syndrome and the protected image from the new signing. `discover` runs that independent check on the two training graphs and refuses when it disagrees. `apply_generator` calls the solver stored on the generator. It does not call `heal_once`.
+
+## What the fixtures do
+
+Overlapping triangles `(0,1,2)` and `(0,1,3)`, with sign 1 only on `(0,2)`, plus an even protected triangle on `4,5,6`. The least-index flip selects the shared edge `(0,1)`, moves the odd parity onto the other triangle, and leaves the floor positive, so that regression does not report a clear. The stacked repair flips an edge that lies on only the odd triangle. Both unprotected triangles become even, the protected triangle stays even, and the floor is 0.
+
+K4 with sign 1 only on `(0,2)` and protected cycle `(0,2,3)`. That triangle is the sum of two fundamental cycles, and the parity constraint is not in the image of the Gram matrix of its coordinate. The repair returns `Infeasible`. It does not succeed by making the protected cycle even.
+
+The bowtie is unchanged as a fixture: odd triangle `(0,1,2)`, even protected triangle `(0,3,4)`. A lawful repair clears the odd triangle and leaves the protected triangle even. `admit_lambda` checks the protected sign before Phi, so a protected edge is `ErasedDistinction`. After the floor is 0, flipping a repaired edge back is `IncreasesPhi`. `heal_once` on a triangle whose every edge is protected is `ErasedDistinction`, because every flip that would lower the floor changes the protected sign.
+
+`separate` requires the same ordered edge endpoints, or an explicit vertex transport that pulls signs back onto those endpoints. Equal vertex count, edge count, and syndrome length are not enough.
+
+`retrospective_merge` returns Ok only when the cycle-space rows span the same space on the same ordered edges, or when produced signings agree under a stated correspondence. Equal odd-cycle flags and equal cycle rank are `ReadoutIsNotEquivalence`. The receipt names that correspondence and the euler controls. It does not print `merge=Ok`. `merge_euler_with_syndrome` still never returns Ok. `repetition_as_law` always returns `RepetitionIsNotALaw`. `vanished_class_as_h1_zero` is unchanged. `large_group_generator_average` and a generator list still return `NotBurnside` with no orbit count. K4 with every sign 1 still compares fundamental-basis search cost with the simple-cycle search. A path, a single edge, and a 65-vertex one-edge graph return `BadGraph("no cycle to cut")`. The simple-cycle walk keeps a word-vector visited mask.
+
+## Aleph statements that were located
+
+Searched `fm/lean/Aleph` only. No file there is a GF(2) solver for this stacked system, so the elimination above is local to this crate and was not copied from a library.
+
+- `0.4.1.0.0.IntegerCochains.lean`: `Cochain1`, `d0`, `d1`, `coboundary_nilpotent`, `isHarmonic`, `exact_harmonic_orthogonal`. Integer coboundary. `d1` evaluates one cycle. It is not elimination over F2.
+- `0.4.1.13.4.FiniteObstruction.lean`: `triGauge`, `tri_gauge_even_parity`, `tri_all_ones_no_gauge`, `pathGauge`, `path_gauge_solves`, `self_loop_no_gauge`. Bool gauge equations. An odd triangle has no solution. That is the dual problem (solve for vertex values), not `(B; P)`.
+- `0.4.1.13.10.CochainBoundary.lean`: `residuals`, `flipAt`, `boundary`, `diffs`, `xorAll`, `archivePass`, `archive_residuals`. A parent walk selects edges and the check recomputes `boundary`. That pattern is an independent image check for a vertex boundary, not the cycle matrix used here.
+- `0.4.1.13.7.CapBoundedElimination.lean`: `orders`, `capSearch`, `capSearch_some`, `capSearch_none_iff`. Permutation search, not row reduction.
+- `0.4.2.3.2.SignedCutCyclePartition.lean`: `EvenDegrees`, `GraphicCircuit`, `evenDegrees_partition`. Even-degree supports, not a linear solver.
+- `0.8.5.1.0.SourceGluingCycleRepairNotes.lean`: `BinaryCycleFeasibility` is named, and `ported_owed_partition` lists it in `owedFiles`, not in the carried files. It is not a solver in this tree.
+
+## Lambdas 151–154
+
+The four operations are stated in `_ow/uros_ascent_tower/ascent_tower/uros_structural_compress_expand_metatrans_repswitch.md`, section 1.2. Compression (151) reduces complexity while preserving essential structure. Expansion (152) enriches a compressed form with detail. Meta-Translation (153) moves a structure between domains. Representation Switching (154) changes the mode of presentation. The thesis says reasoning reduces to these four. The same file pairs compression with expansion and still lists all four. `structural_metareasoning_analyst.md` does not contain these four sentences. Later files reuse the integers 151–154 for other kernels. The archive does not reduce the four.
+
+The move from edge signs to `B` is a representation change: the computation that becomes available is elimination of `(B; P) x = (b_target + B s; 0)`. The least-index flip is not an instance of that system. On the overlapping triangles it leaves the floor positive. The fundamental-cycle rows and the simple-cycle rows span the same cycle space on the bowtie, and that agreement is the retrospective merge. This crate does not add four traits.
+
+## Measurement
+
+Verified Lean theorems are counted only when the log names `_V0Sign`, contains `EXIT:0`, contains no `error:` line, and contains the SHA-256 of the current `lean/_V0Sign.lean` bytes. Otherwise the count is 0, including when the log is absent. Historical verification stays 0. The cost row is a comparison inside this successor. It is not evidence that a historical archive was compressed.
+
+## Open
+
+Whether a protected cycle of even weight in its own coordinate can be given a smaller target than "the class in the protected span" is not settled here. The K4 fixture is the infeasible case of the target above. Epistemic renormalization is not identified with Phi or with epsilon. This crate does not import that code.
