@@ -16,7 +16,7 @@
 //! the visitor as its text; the visitor has no float method at all, so a
 //! float that ever reached it would be refused by serde. AuthorityEffect: None.
 
-use type::labeled::{Capacity, Labeled, ModelTextParser, SourceId};
+use r#type::labeled::{Capacity, Labeled, ModelTextParser, SourceId};
 use serde::de::{self, DeserializeSeed, MapAccess, SeqAccess, Visitor};
 use serde::{Deserialize, Deserializer};
 use serde_json::Value;
@@ -413,7 +413,7 @@ mod tests {
 
     #[test]
     fn decoded_model_text_is_labeled_untrusted() {
-        use type::labeled::{Integrity, SeatId};
+        use r#type::labeled::{Integrity, SeatId};
         let seat = SourceId::FreeModel(SeatId::new("begemot").unwrap());
         let labeled =
             decode_labeled(br#"{"a":1}"#, MODEL_TEXT, seat.clone(), Capacity::FreeText).unwrap();

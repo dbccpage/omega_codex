@@ -12,8 +12,9 @@ from pathlib import Path
 import pytest
 
 MOSCOW = Path(__file__).resolve().parents[1]
-OPERADS = MOSCOW / "operads" / "anomalon_main"
-OPERATIONS = MOSCOW / "operations"
+ROOT = Path(__file__).resolve().parents[4]
+OPERADS = ROOT / "omega_engine_operads"
+OPERATIONS = ROOT / "omega_engine_operations"
 
 
 def _package(name: str, directory: Path) -> types.ModuleType:

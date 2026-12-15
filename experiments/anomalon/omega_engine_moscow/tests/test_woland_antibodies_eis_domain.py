@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pytest
 
-_CODE = Path(__file__).resolve().parents[1] / "eis" / "moscow" / "eis" / "code"
+_CODE = Path(__file__).resolve().parents[4] / "omega_engine_eis"
 if str(_CODE) not in sys.path:
     sys.path.insert(0, str(_CODE))
 

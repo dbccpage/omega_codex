@@ -8,11 +8,11 @@
 //! only. The two stubs fail closed so an unused novella path cannot pass.
 
 pub mod stage {
-    #[path = "../../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/exact.rs"]
+    #[path = "../../../../../../../../src/omega_engine/woland/stage/exact.rs"]
     pub mod exact;
-    #[path = "../../../../../omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/refusal.rs"]
+    #[path = "../../../../../../../../src/omega_engine/symbol_game_runtime/refusal.rs"]
     pub mod ports;
-    #[path = "../../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/diagnostics.rs"]
+    #[path = "../../../../../../../../src/omega_engine/woland/stage/diagnostics.rs"]
     pub mod diagnostics;
     pub mod packets {
         pub const CHALLENGE_KINDS: [&str; 7] = [
@@ -56,17 +56,17 @@ pub mod supplied_time {
     }
 }
 
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/evidence.rs"]
+#[path = "../../../../../../../src/omega_engine/woland/evidence.rs"]
 pub mod evidence;
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/evidence_parse.rs"]
+#[path = "../../../../../../../src/omega_engine/woland/evidence_parse.rs"]
 pub mod evidence_parse;
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/model_json.rs"]
+#[path = "../../../../../../../src/omega_engine/woland/model_json.rs"]
 pub mod model_json;
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/intergates.rs"]
+#[path = "../../../../../../../src/omega_engine/woland/intergates.rs"]
 pub mod intergates;
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs"]
+#[path = "../../../../../../../src/omega_engine/woland/render_record.rs"]
 pub mod render_record;
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/novella.rs"]
+#[path = "../../../../../../../src/omega_engine/woland/novella.rs"]
 pub mod novella;
-#[path = "../../../../omega_engine/anomalon_main/crates_rs/omega_woland/src/run_reporting.rs"]
+#[path = "../../../../../../../src/omega_engine/woland/run_reporting.rs"]
 pub mod run_reporting;

@@ -1,7 +1,7 @@
 //! RFC 8785 subset: sorted objects, no insignificant whitespace, no IEEE numbers.
 //! AuthorityEffect: None.
 
-include!("../../jcs_subset.rs");
+include!("../jcs_subset.rs");
 
 pub(crate) const DIALECTIC_LIMITS: Limits = Limits {
     max_bytes: 65_536,

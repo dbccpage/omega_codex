@@ -46,7 +46,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-01-HELLA",
         to: "PFP-02-KOROVIEV",
         vector: "Flow State & Adaptive Difficulty Hysteresis",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/01_flow_state_hysteresis.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/01_flow_state_hysteresis.yaml"),
         index: 1,
     },
     Spec {
@@ -54,7 +54,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-02-KOROVIEV",
         to: "PFP-03-BEGEMOT",
         vector: "Epistemic Surprise & Gauge Transformation",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/02_epistemic_surprise_break.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/02_epistemic_surprise_break.yaml"),
         index: 2,
     },
     Spec {
@@ -62,7 +62,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-04-AZAZELLO",
         to: "PFP-12-PILATE",
         vector: "Tradecraft Integrity & Anti-Evasion Countermeasures",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/03_cowardice_evasion_filter.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/03_cowardice_evasion_filter.yaml"),
         index: 3,
     },
     Spec {
@@ -70,7 +70,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-03-BEGEMOT",
         to: "PFP-06-MARGARITA",
         vector: "Reversible Exploration & Gauge Isolation",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/04_playful_reversibility_sandbox.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/04_playful_reversibility_sandbox.yaml"),
         index: 4,
     },
     Spec {
@@ -78,7 +78,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-09-BENGALSKY",
         to: "PFP-10-ANNUSHKA",
         vector: "Anti-Cognitive Warfare & Temporal De-escalation",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/05_false_urgency_desensitization.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/05_false_urgency_desensitization.yaml"),
         index: 5,
     },
     Spec {
@@ -86,7 +86,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-02-KOROVIEV",
         to: "PFP-08-BEZDOMNY",
         vector: "Affective De-escalation & Self-Forgiveness",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/06_affective_deescalation_rejoin.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/06_affective_deescalation_rejoin.yaml"),
         index: 6,
     },
     Spec {
@@ -94,7 +94,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-06-MARGARITA",
         to: "PFP-07-MASTER",
         vector: "Independent Witnessing & Anti-Echo Chamber",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/07_manufactured_consensus_audit.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/07_manufactured_consensus_audit.yaml"),
         index: 7,
     },
     Spec {
@@ -102,7 +102,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-11-STRAVINSKY",
         to: "PFP-07-MASTER",
         vector: "Quarantine Containment & Safe Re-entry",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/08_quarantine_recovery_containment.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/08_quarantine_recovery_containment.yaml"),
         index: 8,
     },
     Spec {
@@ -110,7 +110,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-04-AZAZELLO",
         to: "PFP-09-BENGALSKY",
         vector: "Counter-Deception & Pattern-Defense Binding",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/09_deception_countermeasure_tie.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/09_deception_countermeasure_tie.yaml"),
         index: 9,
     },
     Spec {
@@ -118,7 +118,7 @@ const SPECS: [Spec; 10] = [
         from: "PFP-08-BEZDOMNY",
         to: "PFP-13-WOLAND",
         vector: "Empirical Grounding & Claim Hygiene Tether",
-        bytes: include_bytes!("../../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/10_terminal_reality_tether.yaml"),
+        bytes: include_bytes!("../../../omega_engine_pfp/infrastructure/yaml/gates/intergates/10_terminal_reality_tether.yaml"),
         index: 10,
     },
 ];
