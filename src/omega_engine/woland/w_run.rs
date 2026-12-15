@@ -1,8 +1,8 @@
 //! Woland W-RUN gates.
 //!
 //! This crate is the executable schedule for wave W-RUN. It is not a version
-//! after v013. `src/rust/omega_engine/woland_v013` remains the maintained
-//! v001–v012 implementation. AuthorityEffect is None. This crate does not open
+//! after v013. The repo-root tree `src/rust/omega_engine/woland_v013` was
+//! removed. AuthorityEffect is None. This crate does not open
 //! a socket, call a model, or move an archive path.
 
 #![forbid(unsafe_code)]
