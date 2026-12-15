@@ -19,8 +19,8 @@
 ## Lean 4 Verification Modules
 
 - [`ObservationalAdequacy.lean`](../../../fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean): Verified finite deterministic observational adequacy, `piN` monotonicity, coarsest adequate refinement, constructive `Fin m` stabilization bound `k <= m - c_0`, future equivalence, explicit induced transition on image, and sharpness witness.
-- [`PartitionAppendObstruction.lean`](../../../fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean): Verified obstruction `K [7] = K [8]` vs `K [7, 7] != K [7, 8]` / `K [8, 7]` and checked `Option` composition `combineLLROption_normalizeLLR` rejecting out-of-bounds indices.
-- [`TransformationDescent.lean`](../../../fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean): Common transformation-descent interface unifying `IterFamily` and `WordEditFamily`.
+- [`PartitionAppendObstruction.lean`](../../../fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean): `partition_append_obstruction` states `O partitionWord (fun w => partitionWord (w ++ [7])) [7] [8]`. The report agrees on `[7]` and `[8]`, and `partitionWord [7, 7] ≠ partitionWord [8, 7]`.
+- [`TransformationDescent.lean`](../../../fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean): Common transformation-descent interface. The file declares `IterFamily` and `WordContextFamily`.
 
 ## Commands
 

@@ -1,10 +1,13 @@
+import Aleph.«1.1.0.0.111.LggrISignedBalance»
+
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/LggrIDefectMoments.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
 Declarations keep their statements. Imports of retired modules name the current owner.
 -/
 
 namespace WitnessedDifference.LggrIDefectMoments
-open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source LggrIDecomposition.Source LggrISignedBalance.Source PaperAE004
+open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source LggrIDecomposition.Source LggrISignedBalance.Source
+open PaperAE004 hiding EvalTriple isGlobalGreenTriple
 namespace Source
 theorem egd_plus_delta_eq_twice_pgd_count (samples : List EvalTriple) :
     (egdCount samples : Int) + deltaSum samples =

@@ -1,14 +1,14 @@
 ---
 title: "One"
 author: "Jeremy H. Carroll"
-version: "v0.0.0.6"
+version: "v0.0.0.7"
 authority_effect: "None"
 ---
 
 # One
 
 **Author:** Jeremy H. Carroll  
-**Version:** v0.0.0.6  
+**Version:** v0.0.0.7  
 **AuthorityEffect:** None.
 
 Nothing further follows.
@@ -271,7 +271,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 The two Lift. Forget. notes are not premises of the saying. Their theorem-shaped names, the steps the notes call lemma-shaped, the prose headings, and the two citations are indexed in [paper_claim_ledger.md](paper_claim_ledger.md). That index stays `UNCOMPILED_EXTERNAL`. None of those names is elaborated in [`lean4/One.lean`](lean4/One.lean) or in [`code/one`](code/one). None follows from the saying. `AuthorityEffect` stays None.
 
-The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D is an obstruction at a transition demand. It is not the effective-epimorphism biconditional, and it is not `induced_iff_factors`. Sentence G is not `Recoverable` if and only if `FiberConstant`. Sentence Q is not `adequate_iff_quotient`. Sentence N states several separations. They are not one Aleph theorem. Where a note and an Aleph file use similar words, the correspondence is unresolved until both sides are elaborated. This paper does not supply that elaboration.
+The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carries the collision obstruction, a section-sufficiency direction, and an effective-epimorphism biconditional on the kernel pair. Ledger row `ONE-C03` keeps those formulations apart: they disagree on the codomain, and the Lean collision obstruction and section sufficiency are not that biconditional. None of those formulations is identified with `induced_iff_factors`. Sentence G is not `Recoverable` if and only if `FiberConstant`. Sentence Q is not `adequate_iff_quotient`. Sentence N states several separations. They are not one Aleph theorem. Where a note and an Aleph file use similar words, the correspondence is unresolved until both sides are elaborated. This paper does not supply that elaboration.
 
 # ONE-EXT-00: The copied statements are not consequences of the saying
 

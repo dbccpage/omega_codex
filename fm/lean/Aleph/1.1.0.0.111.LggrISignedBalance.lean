@@ -6,7 +6,8 @@ Declarations keep their statements. Imports of retired modules name the current 
 -/
 
 namespace WitnessedDifference.LggrISignedBalance
-open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source PaperAE004
+open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source
+open PaperAE004 hiding EvalTriple isGlobalGreenTriple
 
 theorem source_signed_balance_from_omega (samples : List EvalTriple) :
     deltaSum samples = (classCount isPGDTriple samples : Int) - (classCount isNGDTriple samples : Int) := by

@@ -23,7 +23,7 @@
     "address_files": 796,
     "address_nodes": 781,
     "shared_addresses": 15,
-    "named_root_modules": 3
+    "named_root_modules": 2
   },
   "tree": {
     "0": {
@@ -8890,7 +8890,6 @@
     }
   },
   "named_root_modules": [
-    "fm/lean/Aleph/DescentRelation.lean",
     "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean",
     "fm/lean/Aleph/LGGRPrimitiveDifference.lean"
   ]
