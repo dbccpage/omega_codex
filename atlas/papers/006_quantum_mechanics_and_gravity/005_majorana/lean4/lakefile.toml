@@ -12,6 +12,7 @@ roots = [
   "ExactWitnesses",
   "TorusDistance",
   "QcLimitsSchedules",
+  "FermionicCovarianceCore",
   "CarJordanWigner",
   "ClassicalCorner",
   "F2WitnessTrichotomy",
