@@ -1,0 +1,26 @@
+[package]
+autotests = false
+name = "task_harness"
+version.workspace = true
+edition = "2021"
+description = "OEOS task harness: task state machine, harness receipts, route binding and arena records (moved out of kernel)"
+authors = ["Anomalon Contributors"]
+license.workspace = true
+
+[dependencies]
+kernel = { path = "../kernel" }
+num-rational = { version = "0.4", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+thiserror = "2"
+
+# Shared integration-test targets. Sources live in `../tests/task_harness`.
+
+[[test]]
+name = "falsification_tests"
+path = "../tests/omega_task_harness/falsification_tests.rs"
+
+[lib]
+path = "lib.rs"

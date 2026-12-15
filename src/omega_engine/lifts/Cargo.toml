@@ -1,0 +1,31 @@
+[package]
+autotests = false
+name = "lifts"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+description = "Lift licenses and lift-forget fixed point types from §7, §14 of the finite obstruction calculus"
+
+[dependencies]
+policy = { path = "../policy" }
+serde = { version = "1.0", features = ["derive"] }
+functional = { path = "../functional" }
+category_theory = { path = "../category_theory" }
+type = { path = "../type" }
+solver = { path = "../solver" }
+wdp = { path = "../wdp" }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "2"
+regex = "1.10"
+
+[[test]]
+name = "lift_integration"
+path = "../tests/omega_lifts/lift_integration.rs"
+
+
+[lib]
+path = "lib.rs"

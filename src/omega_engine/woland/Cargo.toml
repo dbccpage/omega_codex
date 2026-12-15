@@ -1,24 +1,388 @@
-[workspace]
-resolver = "2"
-members = ["."]
-
 [package]
+autotests = false
 name = "woland"
-version = "0.1.0"
+version.workspace = true
+license.workspace = true
 edition = "2021"
-rust-version = "1.90"
-publish = false
-license = "MIT OR Apache-2.0"
-description = "Woland W-RUN gates. AuthorityEffect None. Not a version after v013."
+description = "Woland routing, exact admission and seat gateway behind Arena ports"
 
 [dependencies]
-serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
-sha2 = "=0.10.9"
+type = { path = "../type" }
+wdp = { path = "../wdp" }
+symbol_game_runtime = { path = "../symbol_game_runtime" }
+epistemic_immune_system = { path = "../epistemic_immune_system" }
+operads = { path = "../operads" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+indexmap = { version = "2", features = ["serde"] }
+serde_yaml = "0.9"
+num-bigint = "0.4"
+num-rational = { version = "0.4", features = ["serde"] }
+num-integer = "0.1"
+num-traits = "0.2"
+sha2 = "0.10"
+hex = "0.4"
+base64 = "0.22"
+unicode-normalization = "0.1"
+regex = "1.10"
+ryu = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+tempfile = "3"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "native-tls"] }
+local_green_global_red_lggr = { path = "../local_green_global_red_lggr" }
+linear_algebra = { package = "linear_algebra", path = "../linear_algebra" }
+solver = { path = "../solver" }
+sheaf_theory = { path = "../sheaf_theory" }
+homology = { path = "../homology" }
+number_theory = { path = "../number_theory" }
 
-[lib]
-name = "woland"
-path = "src/lib.rs"
+[dev-dependencies]
+ed25519-dalek = "=3.0.0"
+local_green_global_red_lggr = { path = "../local_green_global_red_lggr" }
+linear_algebra = { package = "linear_algebra", path = "../linear_algebra" }
+solver = { path = "../solver" }
+
+[target.'cfg(unix)'.dependencies]
+# woland_check_gate: waitid(WNOWAIT) and killpg, so the verifier's process
+# group is killed before its leader is reaped and its id cannot be reused.
+libc = "0.2"
+
+[target.'cfg(unix)'.dev-dependencies]
+libc = "0.2"
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/woland`.
+
+[[test]]
+name = "observation_identity"
+path = "../tests/omega_woland/observation_identity.rs"
+
+[[test]]
+name = "claim_terms"
+path = "../tests/omega_woland/claim_terms.rs"
+
+[[test]]
+name = "test4_descent_gate"
+path = "../tests/omega_woland/test4_descent_gate.rs"
+
+[[test]]
+name = "bout_claim_terms_gate"
+path = "../tests/omega_woland/bout_claim_terms_gate.rs"
+
+[[test]]
+name = "direct_transport"
+path = "../tests/omega_woland/direct_transport.rs"
+
+[[test]]
+name = "authenticated_kernel_gate"
+path = "../tests/omega_woland/authenticated_kernel_gate.rs"
+
+[[test]]
+name = "authenticated_process_gates"
+path = "../tests/omega_woland/authenticated_process_gates.rs"
+
+[[test]]
+name = "authorization_parity"
+path = "../tests/omega_woland/authorization_parity.rs"
+
+[[test]]
+name = "bout_auxiliary_parity"
+path = "../tests/omega_woland/bout_auxiliary_parity.rs"
+
+[[test]]
+name = "check_output_gate"
+path = "../tests/omega_woland/check_output_gate.rs"
+
+[[test]]
+name = "candidate_check_custody"
+path = "../tests/omega_woland/candidate_check_custody.rs"
+
+[[test]]
+name = "candidate_check_parity"
+path = "../tests/omega_woland/candidate_check_parity.rs"
+
+[[test]]
+name = "carrier_parity"
+path = "../tests/omega_woland/carrier_parity.rs"
+
+[[test]]
+name = "complete_bout_parity"
+path = "../tests/omega_woland/complete_bout_parity.rs"
+
+[[test]]
+name = "council_parity"
+path = "../tests/omega_woland/council_parity.rs"
+
+[[test]]
+name = "evidence_parity"
+path = "../tests/omega_woland/evidence_parity.rs"
+
+[[test]]
+name = "registered_checker"
+path = "../tests/omega_woland/registered_checker.rs"
+
+[[test]]
+name = "evidence_parser_parity"
+path = "../tests/omega_woland/evidence_parser_parity.rs"
+
+[[test]]
+name = "gateway_parity"
+path = "../tests/omega_woland/gateway_parity.rs"
+
+[[test]]
+name = "gateway_reply_recovery"
+path = "../tests/omega_woland/gateway_reply_recovery.rs"
+
+[[test]]
+name = "journal_acceptance"
+path = "../tests/omega_woland/journal_acceptance.rs"
+
+[[test]]
+name = "journal_parity"
+path = "../tests/omega_woland/journal_parity.rs"
+
+[[test]]
+name = "novella_parity"
+path = "../tests/omega_woland/novella_parity.rs"
+
+[[test]]
+name = "obstruction_parity"
+path = "../tests/omega_woland/obstruction_parity.rs"
+
+[[test]]
+name = "perception_lift_parity"
+path = "../tests/omega_woland/perception_lift_parity.rs"
+
+[[test]]
+name = "persistence_parity"
+path = "../tests/omega_woland/persistence_parity.rs"
+
+[[test]]
+name = "pfp_gateway"
+path = "../tests/omega_woland/pfp_gateway.rs"
+
+[[test]]
+name = "proposal_parity"
+path = "../tests/omega_woland/proposal_parity.rs"
+
+[[test]]
+name = "scene_plan"
+path = "../tests/omega_woland/scene_plan.rs"
+
+[[test]]
+name = "research_loop_replay"
+path = "../tests/omega_woland/research_loop_replay.rs"
+
+[[test]]
+name = "research_pack"
+path = "../tests/omega_woland/research_pack.rs"
+
+[[test]]
+name = "residual_parity"
+path = "../tests/omega_woland/residual_parity.rs"
+
+[[test]]
+name = "routing_parity"
+path = "../tests/omega_woland/routing_parity.rs"
+
+[[test]]
+name = "skill_run"
+path = "../tests/omega_woland/skill_run.rs"
+
+[[test]]
+name = "source_contract_intergates"
+path = "../tests/omega_woland/source_contract_intergates.rs"
+
+[[test]]
+name = "specialization"
+path = "../tests/omega_woland/specialization.rs"
+
+[[test]]
+name = "storage_parity"
+path = "../tests/omega_woland/storage_parity.rs"
+
+[[test]]
+name = "witness_parity"
+path = "../tests/omega_woland/witness_parity.rs"
+
+[[test]]
+name = "oewas_oeeis_bridge"
+path = "../tests/omega_woland/oewas_oeeis_bridge.rs"
+
+[[test]]
+name = "reporting_projection"
+path = "../tests/omega_woland/reporting_projection.rs"
+
+[[test]]
+name = "domain_laws_parity"
+path = "../tests/omega_woland/domain_laws_parity.rs"
+
+[[test]]
+name = "dialectic_kernel"
+path = "../tests/omega_woland/dialectic_kernel.rs"
+
+[[test]]
+name = "joint_kernel_soundness"
+path = "../tests/omega_woland/joint_kernel_soundness.rs"
+
+[[test]]
+name = "retinue_modes"
+path = "../tests/omega_woland/retinue_modes.rs"
+
+# Stage targets, formerly the `woland` crate. Sources and fixtures live in `../tests/woland/stage`.
+
+[[test]]
+name = "stage_challenge_parity"
+path = "../tests/omega_woland/stage/challenge_parity.rs"
+
+[[test]]
+name = "stage_diagnostic_projection_parity"
+path = "../tests/omega_woland/stage/diagnostic_projection_parity.rs"
+
+[[test]]
+name = "stage_emission_parity"
+path = "../tests/omega_woland/stage/emission_parity.rs"
+
+[[test]]
+name = "stage_exact_parity"
+path = "../tests/omega_woland/stage/exact_parity.rs"
+
+[[test]]
+name = "stage_file_adapters"
+path = "../tests/omega_woland/stage/file_adapters.rs"
+
+[[test]]
+name = "stage_genealogy_parity"
+path = "../tests/omega_woland/stage/genealogy_parity.rs"
+
+[[test]]
+name = "stage_oscillation_parity"
+path = "../tests/omega_woland/stage/oscillation_parity.rs"
+
+[[test]]
+name = "stage_python_parity"
+path = "../tests/omega_woland/stage/python_parity.rs"
+
+[[test]]
+name = "stage_receipt_parity"
+path = "../tests/omega_woland/stage/receipt_parity.rs"
+
+[[test]]
+name = "stage_record_validation_parity"
+path = "../tests/omega_woland/stage/record_validation_parity.rs"
+
+[[test]]
+name = "stage_run_parity"
+path = "../tests/omega_woland/stage/run_parity.rs"
+
+[[test]]
+name = "stage_scheduler_parity"
+path = "../tests/omega_woland/stage/scheduler_parity.rs"
+
+[[test]]
+name = "stage_synthetic_diagnostic_parity"
+path = "../tests/omega_woland/stage/synthetic_diagnostic_parity.rs"
+
+[[test]]
+name = "stage_terminal_replay_parity"
+path = "../tests/omega_woland/stage/terminal_replay_parity.rs"
+
+[[test]]
+name = "stage_valuation_parity"
+path = "../tests/omega_woland/stage/valuation_parity.rs"
+
+[[test]]
+name = "stage_ddc_tape_evaluator_falsification"
+path = "../tests/omega_woland/stage/ddc_tape_evaluator_falsification.rs"
+
+[[test]]
+name = "stage_oscillation_rational_falsification"
+path = "../tests/omega_woland/stage/oscillation_rational_falsification.rs"
+
+# Provider targets, formerly the `omega_providers` crate. Sources and fixtures live in `../tests/woland/providers`.
+
+[[test]]
+name = "provider_anthropic_fixture"
+path = "../tests/omega_woland/providers/anthropic_fixture.rs"
+
+[[test]]
+name = "provider_budget_policy"
+path = "../tests/omega_woland/providers/budget_policy.rs"
+
+[[test]]
+name = "provider_local_http"
+path = "../tests/omega_woland/providers/local_http.rs"
+
+[[test]]
+name = "provider_verified_client_pfp"
+path = "../tests/omega_woland/providers/verified_client_pfp.rs"
+
+[[test]]
+name = "provider_post_caller_census"
+path = "../tests/omega_woland/providers/post_caller_census.rs"
+
+[[test]]
+name = "provider_message_parity"
+path = "../tests/omega_woland/providers/message_parity.rs"
+
+[[test]]
+name = "provider_python_parity"
+path = "../tests/omega_woland/providers/python_parity.rs"
+
+[[test]]
+name = "provider_settlement_contract"
+path = "../tests/omega_woland/providers/settlement_contract.rs"
+
+[[test]]
+name = "gluing_check_bin"
+path = "../tests/omega_woland/gluing_check_bin.rs"
+
+[[test]]
+name = "exact_wire"
+path = "../tests/omega_woland/exact_wire.rs"
+
+[[test]]
+name = "seat_cover"
+path = "../tests/omega_woland/seat_cover.rs"
+
+[[test]]
+name = "out_of_model_guard"
+path = "../tests/omega_woland/out_of_model_guard.rs"
+
+[[test]]
+name = "sign_gauge_endpoints"
+path = "../tests/omega_woland/sign_gauge_endpoints.rs"
+
+[[test]]
+name = "cogwar_acceptance"
+path = "../tests/omega_woland/cogwar_acceptance.rs"
+
+[[test]]
+name = "cogwar_programme_citations"
+path = "../tests/omega_woland/cogwar_programme_citations.rs"
+
+[[test]]
+name = "cogwar_reserve_acceptance"
+path = "../tests/omega_woland/cogwar_reserve_acceptance.rs"
 
 [[bin]]
-name = "woland"
-path = "src/main.rs"
+name = "woland-w-run"
+path = "w_run_main.rs"
+
+[lib]
+path = "lib.rs"
+
+[[bin]]
+name = "woland_check_gate"
+path = "bin/woland_check_gate.rs"
+
+[[bin]]
+name = "woland_dialectic"
+path = "bin/woland_dialectic.rs"
+
+[[bin]]
+name = "woland_gluing_check"
+path = "bin/woland_gluing_check.rs"
+
+[[test]]
+name = "w_run_closure"
+path = "tests/w_run_closure.rs"

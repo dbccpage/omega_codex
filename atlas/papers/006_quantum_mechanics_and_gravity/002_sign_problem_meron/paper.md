@@ -230,9 +230,9 @@ sets no seed. The report does not record the parameters actually sent or which
 provider served each call. When a response had no answer text, the harness
 scored the provider's reasoning text instead.
 
-The report `code/results/master_evaluation_report.json` (timestamp 2026-09-28
+The report `docs/results/master_evaluation_report.json` (timestamp 2026-09-28
 13:57:53 UTC) lists 22 calls across five models, one run per model and arm, with
-the scores of Table 2 (Claim MSP-09). `code/results/receipt.json` records the SHA-256
+the scores of Table 2 (Claim MSP-09). `docs/results/receipt.json` records the SHA-256
 digest of the report, which matches the retained bytes; its `status` field is a
 constant written by the harness, not the result of a check. The harness
 estimated the spend at 0.01496 USD from its configured per-token prices; this
@@ -252,7 +252,7 @@ the current code reproduces every recorded score (Claim MSP-10).
 
 ### 5.2 Results
 
-Table 2. Retained pilot results (`code/results/`). One run per model and arm.
+Table 2. Retained pilot results (`docs/results/`). One run per model and arm.
 For Arm 4 the scores are listed by round.
 
 | Arm | Model | Rounds | Score (of 4) | Passed | Answer-bearing input? (yes/no) |
@@ -353,7 +353,7 @@ The sixth model is an unidentified model offered anonymously on OpenRouter
 under the identifier stealth/space-bunny-alpha in September 2026; its provider,
 size, and training are unknown and it may no longer be available, so these
 results cannot be reproduced. One output is retained, in
-`code/results/space_bunny_arm5_result.json`. The file holds the answer text and
+`docs/results/space_bunny_arm5_result.json`. The file holds the answer text and
 the provider's usage record only; it names no model and records no prompt,
 request parameters, latency or score (Claim MSP-15). The probe script committed with it
 (commit 0ad428e36) could not have produced it: as committed, building its Arm 5
@@ -415,7 +415,7 @@ keywords and truthy flags receive no credit.
 
 This is a finite witness-recovery task with fully supplied inputs. Its host
 positive control is an offline check with zero provider calls, not a model trial (Claim MSP-20).
-The only committed `results.json` is `docs/witness_host_control_2026_10_02/results.json`,
+The only committed `results.json` is `docs/results.json`,
 with zero provider calls and null usage; unverified live-trial claims are formally withdrawn (Claim MSP-22). Any live use records
 the full prompt, request parameters, raw response, serving metadata when
 provided, output truncation, and price reservations separately from reported
@@ -473,7 +473,7 @@ A multi-scale model ladder was evaluated against the four-point rubric of
 - `z-ai/glm-5.3-flash` (frontier reasoning): 91.99 s, 5,161 reasoning tokens, cost $0.00175, score 4/4.
 
 Every tested model on the ladder achieved 4 of 4 under the identical rubric (Claim MSP-25). That score does not discharge MSP-11, MSP-13, or MSP-17: MSP-11 and MSP-13 record prompts that contained quantities fixing \(Z = 912\), and MSP-17 is withdrawn.
-Certified receipts are deposited in `code/results/` and `demos/results/`.
+Certified receipts are deposited in `docs/results/` and `demos/results/`.
 
 Furthermore, for the six-site lattice ($N = 4{,}096$ breakup graphs), the pipeline
 demonstrates blind multi-meron loop identification from pure DDC cycle spectra
@@ -827,7 +827,7 @@ dbccpage/the_symbol_game.
 - `code/witness_benchmark.py` and `code/run_witness_benchmark.py`: the separate
   finite witness tasks and bounded offline/live runner described in Section 6.1.
 - `docs/witness_benchmark.md`: protocol, scope, and cochain transport notes.
-- `code/results/`: the retained run record, the anonymous model's output, and certified PFP ladder and scaling receipts.
+- `docs/results/`: the retained run record, the anonymous model's output, and certified PFP ladder and scaling receipts.
 - `code/tests/`: the tests cited in the claim ledger.
 - `code/symbol_game_pfp.py`: the canonical Symbol Game PFP implementation.
 - `demos/`: runnable replay scripts (`demo_4site_symbol_game.py`, `demo_6site_scaling_gin.py`, `demo_multistage_symbol_game.py`, `demo_multiturn_interactive_pfp.py`, `demo_pure_symbolic_meron.py`, `demo_pure_symbolic_6site.py`, `demo_2d_gross_neveu_meron.py`, `demo_3d_meron_string_linking.py`, `bench_openrouter_meron_2d.py`), demo test suite (`demos/tests/`), and certified receipts (`demos/results/`).
@@ -893,7 +893,7 @@ The following table indexes all claims MSP-01 through MSP-37 declared in `paper_
 | MSP-19 | Four selected orbits at $q=5/2$ form a reproducible witness task with complete input data, opaque IDs, no supplied answers, and exact checks. | Finite tested task | `code/witness_benchmark.py`; `docs/witness_benchmark.md` |
 | MSP-20 | Host positive control succeeds with zero provider calls. Not a model trial. | Offline execution | `code/run_witness_benchmark.py`; host receipt |
 | MSP-21 | Cocycle evaluates equally on cycles differing by a boundary. Does not construct Meron-to-cochain map. | Conditional algebra | Section 8.1; Hatcher Section 3.1 |
-| MSP-22 | Retained live-trial results claims withdrawn; only committed receipt is host positive control with 0 provider calls. | Withdrawn | `docs/witness_host_control_2026_10_02/results.json` |
+| MSP-22 | Retained live-trial results claims withdrawn; only committed receipt is host positive control with 0 provider calls. | Withdrawn | `docs/results.json` |
 | MSP-23 | Involution mechanization claims withdrawn as stated; `MeronClusterInvolution.lean` covers abstract pair only, not coordinate synthesis or URN packets. | Withdrawn | `fm/lean/Math/FermionSign/MeronClusterInvolution.lean` |
 | MSP-24 | `meron_database(6, 2, "3")` returns 4,096 graphs, 33,396 configurations, 192 negative, 4,024 zero-meron graphs (72 with positive merons), partition 33,012, transfer trace 33,012. | Exact computation | `test_meron_cluster_solution.py::test_six_site_q3_census_matches_transfer_trace` |
 | MSP-25 | Under Symbol Game PFP with DDC cycle spectra and host antibody guards, 4 models score 4/4 against BlindClusterOracle on 4-site fixture. That score does not discharge MSP-11, MSP-13, or withdrawn MSP-17. | Certified empirical trial | `demos/code/demo_4site_symbol_game.py`; `test_symbol_game_pfp_ladder.py` |

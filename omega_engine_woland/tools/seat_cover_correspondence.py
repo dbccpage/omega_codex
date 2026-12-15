@@ -26,9 +26,9 @@ REVIEWED_BLOBS = {
 }
 WSC_IDS = {f"WSC-{number:02d}" for number in range(1, 19)}
 GAP_IDS = {f"G{number}" for number in range(1, 11)}
-CRATES = "omega_engine/crates_rs/"
-FUNCTIONS = CRATES + "omega_sheaf_theory/src/finite_report_gluing.rs"
-GRAPH = CRATES + "omega_homology/src/graph_f2.rs"
+CRATES = "src/omega_engine/"
+FUNCTIONS = CRATES + "sheaf_theory/finite_report_gluing.rs"
+GRAPH = CRATES + "homology/graph_f2.rs"
 
 # An existing declaration with compatible spelling in another owner cannot
 # stand in for the selected interface. Reachability is checked in the RC scope.
@@ -39,16 +39,16 @@ BINDINGS = {
     "glue_replay": (FUNCTIONS, "verify_function_glue", "kernel"),
     "presheaf_classification": (FUNCTIONS, "classify_presheaf_gluing", "adjacent model"),
     "presheaf_receipt": (FUNCTIONS, "PresheafGlueReceipt", "adjacent model"),
-    "constant_claims": (CRATES + "omega_woland/src/gluing_wal.rs", "check_presheaf_gluing", "local claim check"),
+    "constant_claims": (CRATES + "woland/gluing_wal.rs", "check_presheaf_gluing", "local claim check"),
     "nerve_solve": (GRAPH, "solve_coboundary", "kernel"),
     "separator": (GRAPH, "parity_certificate", "kernel"),
     "minimum_repair": (GRAPH, "minimum_hamming_residual", "kernel"),
-    "gauge_replay": (CRATES + "omega_symbol_game_runtime/src/f2.rs", "GaugeBoard", "independent classifier"),
+    "gauge_replay": (CRATES + "symbol_game_runtime/f2.rs", "GaugeBoard", "independent classifier"),
     "woland_checker": ("omega_engine_woland/infrastructure/symbol_game_checker.py", "SymbolGameCandidateChecker", "host checker"),
-    "rational_cech": (CRATES + "omega_sheaf_theory/src/cech.rs", "compute_cech_h1_obstruction", "adjacent model"),
+    "rational_cech": (CRATES + "sheaf_theory/cech.rs", "compute_cech_h1_obstruction", "adjacent model"),
     "quorum": ("omega_engine_woland/use_cases/teamwork_schedule.py", "seat_decision", "host policy"),
     "seat_reply_parser": (
-        "omega_engine/crates_rs/omega_woland/src/seat_cover.rs",
+        "src/omega_engine/woland/seat_cover.rs",
         "SeatReply",
         "seat parser",
     ),

@@ -1,0 +1,63 @@
+{
+  "s0": "276b6705a345e82c8777e9afe91464195a54b075",
+  "compared_with": "origin/main",
+  "archive_copy": "C:\\.ana\\_archive",
+  "note": "P2-E00 delta for P2-E01 through P2-E04. The pinned census files were not rewritten. p2_e00_check.py regenerates those files, so this pass did not run it.",
+  "epics": {
+    "P2-E01": {
+      "paths": 42,
+      "locations": {
+        "origin/main": 18,
+        "archive": 24
+      },
+      "dispositions": {
+        "OUT": 32,
+        "ADMIT": 2,
+        "CUSTODY": 8
+      }
+    },
+    "P2-E02": {
+      "paths": 1345,
+      "locations": {
+        "archive": 1344,
+        "origin/main": 1
+      },
+      "dispositions": {
+        "ADMIT": 760,
+        "CUSTODY": 146,
+        "OUT": 438,
+        "DUPLICATE": 1
+      }
+    },
+    "P2-E03": {
+      "paths": 52,
+      "locations": {
+        "origin/main": 51,
+        "archive": 1
+      },
+      "dispositions": {
+        "OUT": 47,
+        "CUSTODY": 5
+      }
+    },
+    "P2-E04": {
+      "paths": 2709,
+      "locations": {
+        "archive": 2709
+      },
+      "dispositions": {
+        "CUSTODY": 2706,
+        "ADMIT": 3
+      }
+    }
+  },
+  "p2_e05": "not started",
+  "cargo_metadata_offline": {
+    "manifest": "src/omega_engine/Cargo.toml",
+    "exit": 0,
+    "lock": "src/omega_engine/Cargo.lock",
+    "note": "cargo metadata --offline exited 0 using the local crates.io cache and wrote the workspace lock. omega_economics and omega_mub have no directory and are not members."
+  },
+  "p2_e00_unit_tests": "py -3.12 -m pytest test_p2_e00_check.py: 21 passed. p2_e00_check.py main() was not run because it rewrites the census.",
+  "republication_gate": "not a PASS"
+}

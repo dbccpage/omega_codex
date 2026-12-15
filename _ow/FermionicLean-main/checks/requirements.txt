@@ -1,2 +1,0 @@
-# Python 3.11 or later (tested with 3.14.3)
-numpy==2.4.4

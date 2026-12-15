@@ -1,0 +1,4709 @@
+{
+  "schema": "institution-ic-report/v1",
+  "fixture_schema": "institution-ic-fixture/v1",
+  "model_status": "STIPULATED_SYNTHETIC",
+  "authority_effect": "None",
+  "claim_status": "VERIFIED_FINITE for the supplied synthetic fixture only; not a statement about any real agency",
+  "carrier": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pair_redundancy_fused": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "r": 9
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "r": 6
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "r": 4
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "r": 10
+    },
+    {
+      "pair": [
+        0,
+        5
+      ],
+      "r": 10
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "r": 4
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "r": 13
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "r": 7
+    },
+    {
+      "pair": [
+        1,
+        5
+      ],
+      "r": 8
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "r": 10
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "r": 5
+    },
+    {
+      "pair": [
+        2,
+        5
+      ],
+      "r": 4
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "r": 6
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "r": 6
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "r": 1
+    }
+  ],
+  "configurations": [
+    {
+      "configuration": "fused",
+      "description": "One institution of every seat of every agency; the joint presentation.",
+      "institutions": [
+        {
+          "institution": "ic_fused",
+          "agencies": [
+            "odni",
+            "cia",
+            "nsa",
+            "dia",
+            "nro",
+            "nga",
+            "fbi",
+            "inr",
+            "nctc",
+            "ncsc",
+            "ncpc",
+            "dea",
+            "dhs",
+            "cg",
+            "treasury",
+            "doe",
+            "army",
+            "oni",
+            "af",
+            "marines",
+            "cdc",
+            "darpa",
+            "nara"
+          ],
+          "seats": [
+            {
+              "seat": "odni/briefing_digest",
+              "agency": "odni",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cia/region_report",
+              "agency": "cia",
+              "kind": "region",
+              "cost": 3
+            },
+            {
+              "seat": "nsa/intercept_region",
+              "agency": "nsa",
+              "kind": "region",
+              "cost": 5
+            },
+            {
+              "seat": "nsa/intercept_level_zero",
+              "agency": "nsa",
+              "kind": "level_zero_flag",
+              "cost": 5
+            },
+            {
+              "seat": "dia/level_zero_check",
+              "agency": "dia",
+              "kind": "level_zero_flag",
+              "cost": 4
+            },
+            {
+              "seat": "nro/west_level_one_imagery",
+              "agency": "nro",
+              "kind": "west_level_one_flag",
+              "cost": 4
+            },
+            {
+              "seat": "nga/level_survey",
+              "agency": "nga",
+              "kind": "level_survey",
+              "cost": 6
+            },
+            {
+              "seat": "fbi/region_interview",
+              "agency": "fbi",
+              "kind": "region",
+              "cost": 3
+            },
+            {
+              "seat": "inr/level_zero_cable",
+              "agency": "inr",
+              "kind": "level_zero_flag",
+              "cost": 2
+            },
+            {
+              "seat": "inr/west_level_one_cable",
+              "agency": "inr",
+              "kind": "west_level_one_flag",
+              "cost": 2
+            },
+            {
+              "seat": "nctc/watch_digest",
+              "agency": "nctc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "ncsc/screen_digest",
+              "agency": "ncsc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "ncpc/containment_digest",
+              "agency": "ncpc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "dea/level_zero_trace",
+              "agency": "dea",
+              "kind": "level_zero_flag",
+              "cost": 3
+            },
+            {
+              "seat": "dhs/ingress_digest",
+              "agency": "dhs",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cg/patrol_digest",
+              "agency": "cg",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "treasury/ledger_digest",
+              "agency": "treasury",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "doe/level_zero_telemetry",
+              "agency": "doe",
+              "kind": "level_zero_flag",
+              "cost": 3
+            },
+            {
+              "seat": "army/west_level_one_patrol",
+              "agency": "army",
+              "kind": "west_level_one_flag",
+              "cost": 3
+            },
+            {
+              "seat": "oni/sounding_digest",
+              "agency": "oni",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "af/region_overflight",
+              "agency": "af",
+              "kind": "region",
+              "cost": 4
+            },
+            {
+              "seat": "marines/expedition_digest",
+              "agency": "marines",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cdc/quarantine_digest",
+              "agency": "cdc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "darpa/prototype_digest",
+              "agency": "darpa",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "nara/record_digest",
+              "agency": "nara",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 59,
+          "class_count": 6,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 3,
+                "min_redundancy": 4,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "cia/region_report",
+                "nsa/intercept_region",
+                "fbi/region_interview",
+                "af/region_overflight"
+              ],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 5,
+                "min_redundancy": 6,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "nsa/intercept_level_zero",
+                "dia/level_zero_check",
+                "nga/level_survey",
+                "inr/level_zero_cable",
+                "dea/level_zero_trace",
+                "doe/level_zero_telemetry"
+              ],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 3,
+                "min_redundancy": 4,
+                "pair": [
+                  2,
+                  5
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 3,
+                "min_redundancy": 4,
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "nga/level_survey"
+              ],
+              "pivotal_agencies": [
+                "nga"
+              ]
+            },
+            {
+              "question": "q_identity",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "nga/level_survey"
+              ],
+              "pivotal_agencies": [
+                "nga"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "configuration": "stovepipe_by_agency",
+      "description": "Each agency alone, with only its own seats.",
+      "institutions": [
+        {
+          "institution": "agency_odni",
+          "agencies": [
+            "odni"
+          ],
+          "seats": [
+            {
+              "seat": "odni/briefing_digest",
+              "agency": "odni",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_cia",
+          "agencies": [
+            "cia"
+          ],
+          "seats": [
+            {
+              "seat": "cia/region_report",
+              "agency": "cia",
+              "kind": "region",
+              "cost": 3
+            }
+          ],
+          "total_cost": 3,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "cia/region_report"
+              ],
+              "pivotal_seats": [
+                "cia/region_report"
+              ],
+              "pivotal_agencies": [
+                "cia"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_nsa",
+          "agencies": [
+            "nsa"
+          ],
+          "seats": [
+            {
+              "seat": "nsa/intercept_region",
+              "agency": "nsa",
+              "kind": "region",
+              "cost": 5
+            },
+            {
+              "seat": "nsa/intercept_level_zero",
+              "agency": "nsa",
+              "kind": "level_zero_flag",
+              "cost": 5
+            }
+          ],
+          "total_cost": 10,
+          "class_count": 4,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "nsa/intercept_region"
+              ],
+              "pivotal_seats": [
+                "nsa/intercept_region"
+              ],
+              "pivotal_agencies": [
+                "nsa"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "nsa/intercept_level_zero"
+              ],
+              "pivotal_seats": [
+                "nsa/intercept_level_zero"
+              ],
+              "pivotal_agencies": [
+                "nsa"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "nsa/intercept_region",
+                "nsa/intercept_level_zero"
+              ],
+              "pivotal_agencies": [
+                "nsa"
+              ]
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_dia",
+          "agencies": [
+            "dia"
+          ],
+          "seats": [
+            {
+              "seat": "dia/level_zero_check",
+              "agency": "dia",
+              "kind": "level_zero_flag",
+              "cost": 4
+            }
+          ],
+          "total_cost": 4,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "dia/level_zero_check"
+              ],
+              "pivotal_seats": [
+                "dia/level_zero_check"
+              ],
+              "pivotal_agencies": [
+                "dia"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  4
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_nro",
+          "agencies": [
+            "nro"
+          ],
+          "seats": [
+            {
+              "seat": "nro/west_level_one_imagery",
+              "agency": "nro",
+              "kind": "west_level_one_flag",
+              "cost": 4
+            }
+          ],
+          "total_cost": 4,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_nga",
+          "agencies": [
+            "nga"
+          ],
+          "seats": [
+            {
+              "seat": "nga/level_survey",
+              "agency": "nga",
+              "kind": "level_survey",
+              "cost": 6
+            }
+          ],
+          "total_cost": 6,
+          "class_count": 3,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "nga/level_survey"
+              ],
+              "pivotal_seats": [
+                "nga/level_survey"
+              ],
+              "pivotal_agencies": [
+                "nga"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  4
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  2,
+                  5
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_fbi",
+          "agencies": [
+            "fbi"
+          ],
+          "seats": [
+            {
+              "seat": "fbi/region_interview",
+              "agency": "fbi",
+              "kind": "region",
+              "cost": 3
+            }
+          ],
+          "total_cost": 3,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "fbi/region_interview"
+              ],
+              "pivotal_seats": [
+                "fbi/region_interview"
+              ],
+              "pivotal_agencies": [
+                "fbi"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_inr",
+          "agencies": [
+            "inr"
+          ],
+          "seats": [
+            {
+              "seat": "inr/level_zero_cable",
+              "agency": "inr",
+              "kind": "level_zero_flag",
+              "cost": 2
+            },
+            {
+              "seat": "inr/west_level_one_cable",
+              "agency": "inr",
+              "kind": "west_level_one_flag",
+              "cost": 2
+            }
+          ],
+          "total_cost": 4,
+          "class_count": 3,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "inr/level_zero_cable"
+              ],
+              "pivotal_seats": [
+                "inr/level_zero_cable"
+              ],
+              "pivotal_agencies": [
+                "inr"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  2,
+                  4
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  2,
+                  4
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                4,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_nctc",
+          "agencies": [
+            "nctc"
+          ],
+          "seats": [
+            {
+              "seat": "nctc/watch_digest",
+              "agency": "nctc",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_ncsc",
+          "agencies": [
+            "ncsc"
+          ],
+          "seats": [
+            {
+              "seat": "ncsc/screen_digest",
+              "agency": "ncsc",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_ncpc",
+          "agencies": [
+            "ncpc"
+          ],
+          "seats": [
+            {
+              "seat": "ncpc/containment_digest",
+              "agency": "ncpc",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_dea",
+          "agencies": [
+            "dea"
+          ],
+          "seats": [
+            {
+              "seat": "dea/level_zero_trace",
+              "agency": "dea",
+              "kind": "level_zero_flag",
+              "cost": 3
+            }
+          ],
+          "total_cost": 3,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "dea/level_zero_trace"
+              ],
+              "pivotal_seats": [
+                "dea/level_zero_trace"
+              ],
+              "pivotal_agencies": [
+                "dea"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  4
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_dhs",
+          "agencies": [
+            "dhs"
+          ],
+          "seats": [
+            {
+              "seat": "dhs/ingress_digest",
+              "agency": "dhs",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_cg",
+          "agencies": [
+            "cg"
+          ],
+          "seats": [
+            {
+              "seat": "cg/patrol_digest",
+              "agency": "cg",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_treasury",
+          "agencies": [
+            "treasury"
+          ],
+          "seats": [
+            {
+              "seat": "treasury/ledger_digest",
+              "agency": "treasury",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_doe",
+          "agencies": [
+            "doe"
+          ],
+          "seats": [
+            {
+              "seat": "doe/level_zero_telemetry",
+              "agency": "doe",
+              "kind": "level_zero_flag",
+              "cost": 3
+            }
+          ],
+          "total_cost": 3,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "doe/level_zero_telemetry"
+              ],
+              "pivotal_seats": [
+                "doe/level_zero_telemetry"
+              ],
+              "pivotal_agencies": [
+                "doe"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                4
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  4
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_army",
+          "agencies": [
+            "army"
+          ],
+          "seats": [
+            {
+              "seat": "army/west_level_one_patrol",
+              "agency": "army",
+              "kind": "west_level_one_flag",
+              "cost": 3
+            }
+          ],
+          "total_cost": 3,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_oni",
+          "agencies": [
+            "oni"
+          ],
+          "seats": [
+            {
+              "seat": "oni/sounding_digest",
+              "agency": "oni",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_af",
+          "agencies": [
+            "af"
+          ],
+          "seats": [
+            {
+              "seat": "af/region_overflight",
+              "agency": "af",
+              "kind": "region",
+              "cost": 4
+            }
+          ],
+          "total_cost": 4,
+          "class_count": 2,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "af/region_overflight"
+              ],
+              "pivotal_seats": [
+                "af/region_overflight"
+              ],
+              "pivotal_agencies": [
+                "af"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_marines",
+          "agencies": [
+            "marines"
+          ],
+          "seats": [
+            {
+              "seat": "marines/expedition_digest",
+              "agency": "marines",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_cdc",
+          "agencies": [
+            "cdc"
+          ],
+          "seats": [
+            {
+              "seat": "cdc/quarantine_digest",
+              "agency": "cdc",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_darpa",
+          "agencies": [
+            "darpa"
+          ],
+          "seats": [
+            {
+              "seat": "darpa/prototype_digest",
+              "agency": "darpa",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "agency_nara",
+          "agencies": [
+            "nara"
+          ],
+          "seats": [
+            {
+              "seat": "nara/record_digest",
+              "agency": "nara",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 1,
+          "class_count": 1,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": false,
+              "unresolved_pair": [
+                2,
+                3
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                0,
+                1
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "configuration": "stovepipe_by_cluster",
+      "description": "Each declared cluster alone, with only its own seats.",
+      "institutions": [
+        {
+          "institution": "cluster_signals_and_geospatial",
+          "agencies": [
+            "nsa",
+            "nga",
+            "nro"
+          ],
+          "seats": [
+            {
+              "seat": "nsa/intercept_region",
+              "agency": "nsa",
+              "kind": "region",
+              "cost": 5
+            },
+            {
+              "seat": "nsa/intercept_level_zero",
+              "agency": "nsa",
+              "kind": "level_zero_flag",
+              "cost": 5
+            },
+            {
+              "seat": "nro/west_level_one_imagery",
+              "agency": "nro",
+              "kind": "west_level_one_flag",
+              "cost": 4
+            },
+            {
+              "seat": "nga/level_survey",
+              "agency": "nga",
+              "kind": "level_survey",
+              "cost": 6
+            }
+          ],
+          "total_cost": 20,
+          "class_count": 6,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "nsa/intercept_region"
+              ],
+              "pivotal_seats": [
+                "nsa/intercept_region"
+              ],
+              "pivotal_agencies": [
+                "nsa"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 1,
+                "min_redundancy": 2,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "nsa/intercept_level_zero",
+                "nga/level_survey"
+              ],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  2,
+                  5
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "nsa/intercept_region"
+              ],
+              "pivotal_agencies": [
+                "nsa"
+              ]
+            },
+            {
+              "question": "q_case_two",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  2,
+                  5
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "nsa/intercept_region"
+              ],
+              "pivotal_agencies": [
+                "nsa"
+              ]
+            },
+            {
+              "question": "q_parity",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "nsa/intercept_region",
+                "nga/level_survey"
+              ],
+              "pivotal_agencies": [
+                "nsa",
+                "nga"
+              ]
+            },
+            {
+              "question": "q_identity",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "nsa/intercept_region",
+                "nga/level_survey"
+              ],
+              "pivotal_agencies": [
+                "nsa",
+                "nga"
+              ]
+            }
+          ]
+        },
+        {
+          "institution": "cluster_analysis_and_assessment",
+          "agencies": [
+            "odni",
+            "cia",
+            "dia",
+            "inr",
+            "nctc",
+            "ncsc",
+            "ncpc"
+          ],
+          "seats": [
+            {
+              "seat": "odni/briefing_digest",
+              "agency": "odni",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cia/region_report",
+              "agency": "cia",
+              "kind": "region",
+              "cost": 3
+            },
+            {
+              "seat": "dia/level_zero_check",
+              "agency": "dia",
+              "kind": "level_zero_flag",
+              "cost": 4
+            },
+            {
+              "seat": "inr/level_zero_cable",
+              "agency": "inr",
+              "kind": "level_zero_flag",
+              "cost": 2
+            },
+            {
+              "seat": "inr/west_level_one_cable",
+              "agency": "inr",
+              "kind": "west_level_one_flag",
+              "cost": 2
+            },
+            {
+              "seat": "nctc/watch_digest",
+              "agency": "nctc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "ncsc/screen_digest",
+              "agency": "ncsc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "ncpc/containment_digest",
+              "agency": "ncpc",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 15,
+          "class_count": 5,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "cia/region_report"
+              ],
+              "pivotal_seats": [
+                "cia/region_report"
+              ],
+              "pivotal_agencies": [
+                "cia"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 1,
+                "min_redundancy": 2,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "dia/level_zero_check",
+                "inr/level_zero_cable"
+              ],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  2,
+                  4
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "cia/region_report"
+              ],
+              "pivotal_agencies": [
+                "cia"
+              ]
+            },
+            {
+              "question": "q_case_two",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "cia/region_report",
+                "inr/west_level_one_cable"
+              ],
+              "pivotal_agencies": [
+                "cia",
+                "inr"
+              ]
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                4,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                4,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "cluster_law_enforcement_and_border",
+          "agencies": [
+            "fbi",
+            "dea",
+            "dhs",
+            "cg",
+            "treasury"
+          ],
+          "seats": [
+            {
+              "seat": "fbi/region_interview",
+              "agency": "fbi",
+              "kind": "region",
+              "cost": 3
+            },
+            {
+              "seat": "dea/level_zero_trace",
+              "agency": "dea",
+              "kind": "level_zero_flag",
+              "cost": 3
+            },
+            {
+              "seat": "dhs/ingress_digest",
+              "agency": "dhs",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cg/patrol_digest",
+              "agency": "cg",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "treasury/ledger_digest",
+              "agency": "treasury",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 9,
+          "class_count": 4,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "fbi/region_interview"
+              ],
+              "pivotal_seats": [
+                "fbi/region_interview"
+              ],
+              "pivotal_agencies": [
+                "fbi"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "dea/level_zero_trace"
+              ],
+              "pivotal_seats": [
+                "dea/level_zero_trace"
+              ],
+              "pivotal_agencies": [
+                "dea"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "fbi/region_interview",
+                "dea/level_zero_trace"
+              ],
+              "pivotal_agencies": [
+                "fbi",
+                "dea"
+              ]
+            },
+            {
+              "question": "q_case_two",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                1,
+                2
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        },
+        {
+          "institution": "cluster_services_and_science",
+          "agencies": [
+            "doe",
+            "army",
+            "oni",
+            "af",
+            "marines",
+            "cdc",
+            "darpa",
+            "nara"
+          ],
+          "seats": [
+            {
+              "seat": "doe/level_zero_telemetry",
+              "agency": "doe",
+              "kind": "level_zero_flag",
+              "cost": 3
+            },
+            {
+              "seat": "army/west_level_one_patrol",
+              "agency": "army",
+              "kind": "west_level_one_flag",
+              "cost": 3
+            },
+            {
+              "seat": "oni/sounding_digest",
+              "agency": "oni",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "af/region_overflight",
+              "agency": "af",
+              "kind": "region",
+              "cost": 4
+            },
+            {
+              "seat": "marines/expedition_digest",
+              "agency": "marines",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cdc/quarantine_digest",
+              "agency": "cdc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "darpa/prototype_digest",
+              "agency": "darpa",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "nara/record_digest",
+              "agency": "nara",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 15,
+          "class_count": 5,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "af/region_overflight"
+              ],
+              "pivotal_seats": [
+                "af/region_overflight"
+              ],
+              "pivotal_agencies": [
+                "af"
+              ]
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "doe/level_zero_telemetry"
+              ],
+              "pivotal_seats": [
+                "doe/level_zero_telemetry"
+              ],
+              "pivotal_agencies": [
+                "doe"
+              ]
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "doe/level_zero_telemetry",
+                "af/region_overflight"
+              ],
+              "pivotal_agencies": [
+                "doe",
+                "af"
+              ]
+            },
+            {
+              "question": "q_case_two",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 0,
+                "min_redundancy": 1,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [
+                "doe/level_zero_telemetry",
+                "army/west_level_one_patrol",
+                "af/region_overflight"
+              ],
+              "pivotal_agencies": [
+                "doe",
+                "army",
+                "af"
+              ]
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                4,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                4,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "configuration": "ballot",
+      "description": "Every seat casts f o m with f its declared stance; the rule sees ballots only (plan L3).",
+      "institutions": [
+        {
+          "institution": "ic_ballot",
+          "agencies": [
+            "odni",
+            "cia",
+            "nsa",
+            "dia",
+            "nro",
+            "nga",
+            "fbi",
+            "inr",
+            "nctc",
+            "ncsc",
+            "ncpc",
+            "dea",
+            "dhs",
+            "cg",
+            "treasury",
+            "doe",
+            "army",
+            "oni",
+            "af",
+            "marines",
+            "cdc",
+            "darpa",
+            "nara"
+          ],
+          "seats": [
+            {
+              "seat": "odni/briefing_digest",
+              "agency": "odni",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cia/region_report",
+              "agency": "cia",
+              "kind": "region",
+              "cost": 3
+            },
+            {
+              "seat": "nsa/intercept_region",
+              "agency": "nsa",
+              "kind": "region",
+              "cost": 5
+            },
+            {
+              "seat": "nsa/intercept_level_zero",
+              "agency": "nsa",
+              "kind": "level_zero_flag",
+              "cost": 5
+            },
+            {
+              "seat": "dia/level_zero_check",
+              "agency": "dia",
+              "kind": "level_zero_flag",
+              "cost": 4
+            },
+            {
+              "seat": "nro/west_level_one_imagery",
+              "agency": "nro",
+              "kind": "west_level_one_flag",
+              "cost": 4
+            },
+            {
+              "seat": "nga/level_survey",
+              "agency": "nga",
+              "kind": "level_survey",
+              "cost": 6
+            },
+            {
+              "seat": "fbi/region_interview",
+              "agency": "fbi",
+              "kind": "region",
+              "cost": 3
+            },
+            {
+              "seat": "inr/level_zero_cable",
+              "agency": "inr",
+              "kind": "level_zero_flag",
+              "cost": 2
+            },
+            {
+              "seat": "inr/west_level_one_cable",
+              "agency": "inr",
+              "kind": "west_level_one_flag",
+              "cost": 2
+            },
+            {
+              "seat": "nctc/watch_digest",
+              "agency": "nctc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "ncsc/screen_digest",
+              "agency": "ncsc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "ncpc/containment_digest",
+              "agency": "ncpc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "dea/level_zero_trace",
+              "agency": "dea",
+              "kind": "level_zero_flag",
+              "cost": 3
+            },
+            {
+              "seat": "dhs/ingress_digest",
+              "agency": "dhs",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cg/patrol_digest",
+              "agency": "cg",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "treasury/ledger_digest",
+              "agency": "treasury",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "doe/level_zero_telemetry",
+              "agency": "doe",
+              "kind": "level_zero_flag",
+              "cost": 3
+            },
+            {
+              "seat": "army/west_level_one_patrol",
+              "agency": "army",
+              "kind": "west_level_one_flag",
+              "cost": 3
+            },
+            {
+              "seat": "oni/sounding_digest",
+              "agency": "oni",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "af/region_overflight",
+              "agency": "af",
+              "kind": "region",
+              "cost": 4
+            },
+            {
+              "seat": "marines/expedition_digest",
+              "agency": "marines",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "cdc/quarantine_digest",
+              "agency": "cdc",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "darpa/prototype_digest",
+              "agency": "darpa",
+              "kind": "no_signal",
+              "cost": 1
+            },
+            {
+              "seat": "nara/record_digest",
+              "agency": "nara",
+              "kind": "no_signal",
+              "cost": 1
+            }
+          ],
+          "total_cost": 59,
+          "class_count": 5,
+          "questions": [
+            {
+              "question": "q_region_east",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 3,
+                "min_redundancy": 4,
+                "pair": [
+                  0,
+                  3
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "cia/region_report",
+                "nsa/intercept_region",
+                "fbi/region_interview",
+                "af/region_overflight"
+              ],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 5,
+                "min_redundancy": 6,
+                "pair": [
+                  0,
+                  2
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [
+                "nsa/intercept_level_zero",
+                "dia/level_zero_check",
+                "nga/level_survey",
+                "inr/level_zero_cable",
+                "dea/level_zero_trace",
+                "doe/level_zero_telemetry"
+              ],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_west_not_level_zero",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 3,
+                "min_redundancy": 4,
+                "pair": [
+                  2,
+                  4
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_case_two",
+              "knows": true,
+              "unresolved_pair": null,
+              "robustness": {
+                "status": "bounded",
+                "k": 2,
+                "min_redundancy": 3,
+                "pair": [
+                  1,
+                  2
+                ]
+              },
+              "exceeds": true,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_parity",
+              "knows": false,
+              "unresolved_pair": [
+                4,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            },
+            {
+              "question": "q_identity",
+              "knows": false,
+              "unresolved_pair": [
+                4,
+                5
+              ],
+              "robustness": {
+                "status": "not_known",
+                "pair": [
+                  4,
+                  5
+                ]
+              },
+              "exceeds": false,
+              "seats_knowing_alone": [],
+              "pivotal_seats": [],
+              "pivotal_agencies": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "question": "q_region_east",
+      "fused_knows": true,
+      "agencies_knowing_alone": [
+        "cia",
+        "nsa",
+        "fbi",
+        "af"
+      ],
+      "clusters_knowing_alone": [
+        "cluster_signals_and_geospatial",
+        "cluster_analysis_and_assessment",
+        "cluster_law_enforcement_and_border",
+        "cluster_services_and_science"
+      ],
+      "fused_only_vs_agencies": false,
+      "ballot_knows": true,
+      "ballot_loses": false
+    },
+    {
+      "question": "q_level_zero",
+      "fused_knows": true,
+      "agencies_knowing_alone": [
+        "nsa",
+        "dia",
+        "nga",
+        "inr",
+        "dea",
+        "doe"
+      ],
+      "clusters_knowing_alone": [
+        "cluster_signals_and_geospatial",
+        "cluster_analysis_and_assessment",
+        "cluster_law_enforcement_and_border",
+        "cluster_services_and_science"
+      ],
+      "fused_only_vs_agencies": false,
+      "ballot_knows": true,
+      "ballot_loses": false
+    },
+    {
+      "question": "q_west_not_level_zero",
+      "fused_knows": true,
+      "agencies_knowing_alone": [
+        "nsa"
+      ],
+      "clusters_knowing_alone": [
+        "cluster_signals_and_geospatial",
+        "cluster_analysis_and_assessment",
+        "cluster_law_enforcement_and_border",
+        "cluster_services_and_science"
+      ],
+      "fused_only_vs_agencies": false,
+      "ballot_knows": true,
+      "ballot_loses": false
+    },
+    {
+      "question": "q_case_two",
+      "fused_knows": true,
+      "agencies_knowing_alone": [],
+      "clusters_knowing_alone": [
+        "cluster_signals_and_geospatial",
+        "cluster_analysis_and_assessment",
+        "cluster_services_and_science"
+      ],
+      "fused_only_vs_agencies": true,
+      "ballot_knows": true,
+      "ballot_loses": false
+    },
+    {
+      "question": "q_parity",
+      "fused_knows": true,
+      "agencies_knowing_alone": [],
+      "clusters_knowing_alone": [
+        "cluster_signals_and_geospatial"
+      ],
+      "fused_only_vs_agencies": true,
+      "ballot_knows": false,
+      "ballot_loses": true
+    },
+    {
+      "question": "q_identity",
+      "fused_knows": true,
+      "agencies_knowing_alone": [],
+      "clusters_knowing_alone": [
+        "cluster_signals_and_geospatial"
+      ],
+      "fused_only_vs_agencies": true,
+      "ballot_knows": false,
+      "ballot_loses": true
+    }
+  ]
+}

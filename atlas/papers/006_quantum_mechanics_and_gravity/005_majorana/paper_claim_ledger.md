@@ -92,7 +92,7 @@ The proposed discrimination tiers ask whether an exhibited dual closes a cost ga
 
 ## Fermionic covariance checks (14 December 2026)
 
-These rows are independent calculations of definitions stated by Erickson Tjoa, *FermionicLean* (Apache-2.0, <https://github.com/etjoa002/FermionicLean>). He is not a coauthor and did not approve the manuscript. The shared citation for the origin column is: Bravyi, *Lagrangian representation for fermionic linear optics*, Quantum Information and Computation 5, 216 (2005), arXiv:quant-ph/0404180; Bravyi and Kitaev, *Fermionic quantum computation*, Annals of Physics 298, 210 (2002), doi:10.1006/aphy.2002.6254, arXiv:quant-ph/0003137; Kraus, Schuch, Verstraete and Cirac, *Fermionic projected entangled pair states*, Physical Review A 81, 052338 (2010), doi:10.1103/PhysRevA.81.052338, arXiv:0904.4667. Lecture-note sections: `docs/lecture-notes/majorana-covariance.tex` (`sec:majorana`) and `docs/lecture-notes/contraction.tex` (`sec:contraction`, `def:bond`, `def:contract`; Bravyi Sec. 4 and Kraus et al. Sec. II). Vendored digest `d6df4f6d9eefac8b3d7369663a42ba4ca43e55de828ae423b1cb5c2307460028`, worktree commit `ba02f5a7a48d99c904b3660ec7cfce6c3c743122`, Lean toolchain pin `leanprover/lean4:v4.35.0-rc3`, Mathlib revision `c55e6e786f49471c72fbddbec5415808896aec1e`. Lean declaration: none imported.
+These rows are independent calculations of definitions stated by Erickson Tjoa, *FermionicLean* (Apache-2.0, <https://github.com/etjoa002/FermionicLean>). He is not a coauthor and did not approve the manuscript. The shared citation for the origin column is: Bravyi, *Lagrangian representation for fermionic linear optics*, Quantum Information and Computation 5, 216 (2005), arXiv:quant-ph/0404180; Bravyi and Kitaev, *Fermionic quantum computation*, Annals of Physics 298, 210 (2002), doi:10.1006/aphy.2002.6254, arXiv:quant-ph/0003137; Kraus, Schuch, Verstraete and Cirac, *Fermionic projected entangled pair states*, Physical Review A 81, 052338 (2010), doi:10.1103/PhysRevA.81.052338, arXiv:0904.4667. Lecture-note sections: `docs/lecture-notes/majorana-covariance.tex` (`sec:majorana`) and `docs/lecture-notes/contraction.tex` (`sec:contraction`, `def:bond`, `def:contract`; Bravyi Sec. 4 and Kraus et al. Sec. II). Vendored digest `d6df4f6d9eefac8b3d7369663a42ba4ca43e55de828ae423b1cb5c2307460028`, worktree commit `ba02f5a7a48d99c904b3660ec7cfce6c3c743122`, Lean toolchain pin `leanprover/lean4:v4.35.0-rc3`, Mathlib revision `c55e6e786f49471c72fbddbec5415808896aec1e`. `MajoranaPaper` imports none. The upstream library is copied at `lean4/FermionicLean`.
 
 | Claim ID | Mathematical statement | Origin and attribution | Assumptions | Lean declaration | Python check | Status | Limitations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ These rows are independent calculations of definitions stated by Erickson Tjoa, 
 | FL-CHK-THREE | Tjoa's `checks/three_site_exact.py` passes its assertions in exact rational arithmetic. It prints \(\det(1-D\beta_3)=92416/15625=(304/125)^2\). | Erickson Tjoa, `_ow/FermionicLean-main/checks/three_site_exact.py`, run from `_ow/FermionicLean-main`. | His script and `checks/three-site-data.json`. | None imported. Distinct from `Sealed.three_site`. | That script, exit 0 | `EXACT_FINITE_CHECK` | The printed determinant is this script's output. It is not the sealed Lean declaration. |
 | FL-CHK-KITAEV | Tjoa's `checks/kitaev_block_modes.py` passes its assertions in exact rational arithmetic for the block-mode counts in `rem:kitaev-block`. | Erickson Tjoa, `_ow/FermionicLean-main/checks/kitaev_block_modes.py`. The remark is `docs/lecture-notes/entrank.tex` after `cor:ent-rank`. | His script. | None. The remark says the computation is not formalized. | That script, exit 0 | `EXACT_FINITE_CHECK` | Not `Sealed.kitaev_gap` and not a device claim. |
 | FL-CHK-NORM | Tjoa's `checks/normalization_overlap.py` passes all 138 pairs and the degenerate cases inside the stated tolerances. | Erickson Tjoa, `_ow/FermionicLean-main/checks/normalization_overlap.py`. The remark is `docs/lecture-notes/gaussianmap.tex` `rem:overlap`. | His script, \(n+m\le 4\). | None. The remark says the closed form is not proved. | That script, exit 0 | `NUMERICAL_CHECK` | Absolute tolerance `1e-12`. Not a Lean proof of \(2^{-m}\sqrt{\det(1-D\beta)}\). |
-| FL-SEALED-01 | `verify/comparator.json` lists 79 names, `Sealed.admissible_def` through `Sealed.kitaev_gap`, including `Sealed.three_site`, `Sealed.gaussian_iff` (Wick's rule in `verify/CORE.md`), `Sealed.kitaev_ground_state`, `Sealed.pure_gap`, and `Sealed.kitaev_gap`. | Erickson Tjoa, `_ow/FermionicLean-main/verify/comparator.json` and `verify/CORE.md`. | The sealed list as read. | None imported into this tree. | List counted. `lake comparator --config verify/comparator.json --paranoid` exited 2. | `UPSTREAM_FORMALIZED` | The comparator did not start: `bwrap` needs Linux namespaces. Not `REPLAYED_UPSTREAM`. Not compared with §5. |
+| FL-SEALED-01 | `verify/comparator.json` lists 79 names, `Sealed.admissible_def` through `Sealed.kitaev_gap`, including `Sealed.three_site`, `Sealed.gaussian_iff` (Wick's rule in `verify/CORE.md`), `Sealed.kitaev_ground_state`, `Sealed.pure_gap`, and `Sealed.kitaev_gap`. | Erickson Tjoa, `_ow/FermionicLean-main/verify/comparator.json` and `verify/CORE.md`. | The sealed list as read. | None imported into `MajoranaPaper`. The library sources are at `lean4/FermionicLean`. The sealed files were read from `_ow/FermionicLean-main/verify` and removed with that snapshot. | List counted. `lake comparator --config verify/comparator.json --paranoid` exited 2. | `UPSTREAM_FORMALIZED` | The comparator did not start: `bwrap` needs Linux namespaces. Not `REPLAYED_UPSTREAM`. Not compared with §5. The copied library was not rebuilt. |
 | FL-NOTE-01 | `rem:overlap` states the closed form \(2^{-m}\sqrt{\det(1-D\beta)}\) as expected and not proved. `rem:kitaev-block` says its block-mode computation is not formalized, and that sufficiency of the stated condition is observed numerically and not proved. | Erickson Tjoa, `docs/lecture-notes/gaussianmap.tex` and `docs/lecture-notes/entrank.tex`. | The remarks as written. | None. They are not in the 79-name list. | The script rows are separate. | `CONJECTURE` | Not a paper proof. The numerical overlap check is FL-CHK-NORM. The exact block-mode check is FL-CHK-KITAEV. Not a device target. |
 
 ## Research register
@@ -187,3 +187,50 @@ The file `claim_ledger.yaml` was removed on 2026-12-11. These three notes are th
 - **MAJ-ISING-BRAID-CHECK** (TFQ-1171, 2026-10-21). Monograph section 7.2 and ledger row MAJ-C7 present the Q(zeta_16) Ising braid identities as exact. The paper's Python check is floating point: `verify_yang_baxter_braid` builds complex numpy arrays with 1/sqrt 2 and tests `np.allclose(..., atol=1e-12)`, and `verify_quantum_dimensions` compares a float sqrt(2). F^2 = I and the hexagon are not checked in the paper code. Audited status OPEN for the exactness claim; the exact Majorana braid Yang-Baxter check is the crate twin MAJ-MAJORANA-BRAID-YB (TFQ-1172).
 - **README-CLAIM-RANGE** (2026-10-21). The README described the claim ledger as MAJ-C1 through MAJ-C17. The ledger runs MAJ-C1 through MAJ-C20. Corrected in the README.
 - **MAJ-LEAN-COVERAGE** (TFQ-1146/1154/1158/1161/1177-1179, 2026-10-21). Ledger rows MAJ-C11, C13, C15, C17, C18, C19 and C20 carry [VERIFIED] but their Lean declarations are definitional restatements, `rfl`, or Nat positivity facts (for C20 `multiterminal_crosstalk_channels_pos` gives M(M-1)/2 > 0 for M >= 4, not >= 6). The original labels are kept; the audited statuses are in the table.
+
+## Absorbed source ledgers
+
+On 15 December 2026 the other claim ledgers in this paper were removed. This file is the only claim ledger. The manuscripts [the_majorana_problem.md](the_majorana_problem.md) and [microsoft_majorana_problem.md](microsoft_majorana_problem.md) stay.
+
+The removed files were `the_majorana_problem_claim_ledger.md` (19 September 2026), `qm_212_microsoft_majorana_problem_claim_ledger.md` (1 August 2026), `code/python/omega_engine_majorana/docs/tetron_homology_claim_ledger_20260805.md` (5 August 2026), and `code/python/omega_engine_majorana/docs/polynomial_algebraic_terminalization_of_finite_majorana_parity_verification_obstructions_claim_ledger.md` (29 July 2026). Their identifiers are the rows above: MAJ-C1 through MAJ-C20 together with QM_212-C1 through QM_212-C17, CLM-MJ-001 through CLM-MJ-006, and tetron rows A1 through F5. A `[VERIFIED]` label in a removed file is the label that file carried. Where the 21 October audit is lower, the audited column is the disposition. The TFQ notes for that audit remain under `dag/derivations/28_majorana/`.
+
+### Monograph assessment, as filed on 19 September 2026
+
+What the monograph supports, on its own terms: the $\mathbb{F}_2$ trichotomy and Gaussian elimination; equality of $\ell^1$ and $\ell^2$ on binary carriers; tetron fixtures with $\dim H^1 \in \{0,1,2\}$; generic $\Phi_1$ minimization as NP-hard syndrome decoding, with budget capping; analytical transfer envelopes for Lindblad poisoning, non-Markovian baths, and multi-terminal disorder, each keeping a positive model minimum that is not an unconditional physical lower bound; and the vocabulary that separates transport reports from algebraic obligations.
+
+What it does not support: physical Majorana zero modes or topological memory in semiconductor-superconductor hardware; vendor claims of topological gap protection or fault-tolerant scaling; a solution of the generic fermion sign problem; or a universal gate set from Ising braiding alone.
+
+The narrowest claim filed that day: for a declared finite complex over $\mathbb{F}_2$ with $d_1 \circ d_0 = 0$, the three residual classes are decidable in $O(n^3)$ bit operations and $\Phi_1$ bounds are computable by Gray-code traversal. A connection to a laboratory device needs a separate realization packet.
+
+The next test still open from that list is a self-consistent 3D Poisson-Schrödinger solver for gate geometry, dielectric screening, and subband pinning. That obligation is `MAJ-OPEN-POISSON-SCHRODINGER` (TFQ-1183). The 8 December 2026 discharge of the exact Ising braid check, the odd-parity-cut dual, and the kernel/twist audits is recorded in MAJ-C7, MAJ-C15, and the change log. It does not close the device term.
+
+### QM-212 controls, as filed on 1 August 2026
+
+The QM-212 ledger counted 17 source-qualified claims and refused any upgrade to FOC ExactRepair, AuthorityEffect, PROVED, or a vendor endorsement. Its provenance was a rewrite of archive `023 - Majorana Topological QC/v003/majorana_topological_qc_v003.md`. `QM_212-C1` hardware realization stayed an open external term. Later evidence for the same identifiers is in the crosswalk above.
+
+### Named checks from the 5 August tetron ledger
+
+The tetron table above states the results. The removed ledger also named the checks.
+
+| ID | Named check |
+|---|---|
+| A1 | `test_cochain_relation_holds`; mutation M7 |
+| A2 | `test_dim_h1_matches_topology`, `test_dim_h1_agrees_with_euler_characteristic`; mutation M6 |
+| A3 | `test_the_old_carrier_is_homologically_trivial` |
+| A4 | `test_matches_brute_force_over_all_alpha` |
+| A5 | `test_phi1_is_constant_on_a_cohomology_class`; mutation M2 |
+| A6 | `test_representative_lies_in_the_coset`; mutation C4 |
+| A7 | `test_class_coordinates_are_a_homomorphism`, `test_class_coordinates_are_constant_on_a_class`; mutation C5 |
+| A8 | `test_torus_code_distance_is_min_of_the_two_extents`; mutation M4 |
+| A10 | `test_analytic_census_matches_brute_force` |
+| A11 | `test_capped_search_falls_back_and_never_claims_exactness`; mutations C1 and C2 |
+| A12 | `test_ledger_rows_cover_every_terminal_and_replay` and the tamper tests |
+| B1 | Tripwire `test_rref_already_attains_phi1_on_closed_residuals`. Held on 16 closed cosets of four small carriers. Not a theorem. A genus-2 carrier was the proposed next test and was not built. |
+| B3 | Private-Majorana coupler plaquettes were not built. |
+| F1 | `harmonic::tests::structure_matches_the_python_face` |
+| F2 | `harmonic::tests::per_class_weights_match_the_python_face` |
+| F3 | `harmonic::tests::matches_brute_force_over_all_alpha` |
+| F4 | `classify::tests::capped_search_falls_back_and_never_claims_exactness` |
+| F5 | The originating Rust note recorded 79 tests and eight killed mutations. |
+
+Genus 2, a private-mode coupler model, a stronger exact search, a Rust timing harness, and a live cross-language run were left open in that ledger. The July terminalization ledger's six rows are CLM-MJ-001 through CLM-MJ-006 above, including the open formalization obligation CLM-MJ-005.

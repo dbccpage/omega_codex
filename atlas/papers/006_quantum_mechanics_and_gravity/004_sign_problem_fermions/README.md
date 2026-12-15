@@ -1,11 +1,13 @@
 # Fermion Sign on Finite Graphs
 
-**AuthorityEffect:** None. Active summary and frontier pointers for this directory; frozen source files ([`fermion_sign_on_finite_graphs.md`](fermion_sign_on_finite_graphs.md) draft prose, [`the_problem_of_the_fermion_sign_claim_ledger.md`](the_problem_of_the_fermion_sign_claim_ledger.md)) preserve their declared boundaries.
+**AuthorityEffect:** None.
+
+Read the combined [manuscript](paper.md), the [claim ledger](paper_claim_ledger.md), and the [edition history](paper_change_log.md). The five source manuscripts are Parts I–V of `paper.md`. The 21 October 2026 audit in the claim ledger is the current disposition where it is lower than a source label.
 
 ## Directory Index and Live Replay Pointers
 
-- [The fermion sign on finite graphs](fermion_sign_on_finite_graphs.md) — source-bound manuscript (`Draft 0.2.0`).
-- [Claim ledger](the_problem_of_the_fermion_sign_claim_ledger.md) — frozen `INV-*` and `HUBBARD-*` obligations (`INV-INVOL-CANC`, `INV-DISJOINT-SPEC`, `INV-PHYS-FENCE`).
+- [paper.md](paper.md) — Parts I–V: the monograph, the SQL reading, the finite-graph manuscript, the long problem manuscript, and the derivation inventory.
+- [Claim ledger](paper_claim_ledger.md) — the 2 October rows, including `INV-INVOL-CANC`, `INV-DISJOINT-SPEC`, and `INV-PHYS-FENCE`, plus `FSP-SWITCHING-NORMAL-FORM` and `FSP-EFFICIENT-SAMPLING-OBLIGATIONS`.
 - [`lean4/FermionSignAll.lean`](lean4/FermionSignAll.lean) — existing finite-graph sign module.
 - [`lean4/ContainerlessSignPushforward.lean`](lean4/ContainerlessSignPushforward.lean) — Core Lean 4.33.0 containerless pushforward, odd-cycle contact, and Schur-complement lower-bound theorems (zero Mathlib, zero `sorry`, zero `native_decide`).
 - Scoped Rust CAR Jordan–Wigner replay: `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_fsp --test jordan_wigner_hop_sign` ([`jordan_wigner_hop_sign.rs`](../../../../code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs)).
@@ -17,7 +19,7 @@
 
 **Holds On (Terms)** Finite weight lists over `Nat` (additive monoid without cancellation) and `Int` (`nat_pushforward_zero_iff_all_zero`, `int_pushforward_cancels_nonzero`).
 
-**Discharges / Extends** Formalizes the `DER-44992` pushforward split separating positive classical support from signed fermionic interference inside [fermion_sign_on_finite_graphs.md](fermion_sign_on_finite_graphs.md) and links directly to [TFQM §9.4](../010_theory_of_finite_quantum_mechanics/paper.md#94-containerless-frontier-factoring-majorana-readouts-fermion-signs-and-absolute-limits) and [rsabreak](../../../../experiments/rsabreak/paper.md#containerless-pushforward-hierarchy-and-witness-limits).
+**Discharges / Extends** Formalizes the `DER-44992` pushforward split separating positive classical support from signed fermionic interference inside [paper.md](paper.md#part-iii-the-fermion-sign-on-finite-graphs) and links directly to [TFQM §9.4](../010_theory_of_finite_quantum_mechanics/paper.md#94-containerless-frontier-factoring-majorana-readouts-fermion-signs-and-absolute-limits) and [rsabreak](../../../../experiments/rsabreak/paper.md#containerless-pushforward-hierarchy-and-witness-limits).
 
 **Counterexamples / Excluded Scope** countermodel: the signed fiber `[1, -1]` sums to `0` while every entry is nonzero and its unsigned mass is `2`. obstructs: inferring triviality of a fiber from a zero signed pushforward, or lifting an involution cancellation (`INV-INVOL-CANC`) without checking observable numerators.
 

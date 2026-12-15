@@ -1,0 +1,34 @@
+[package]
+name = "id_run"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+description = "ID-Calculus end-to-end run: seed -> invariant-defect discovery -> generator tape -> exact obstruction-wall certificate -> citation-ready deposit."
+
+[dependencies]
+policy = { path = "../policy" }
+homology = { path = "../homology" }
+linear_algebra = { path = "../linear_algebra" }
+# Rung A — exact Φ₁ solver + dual witness, the sealed exact classifier, and the
+# contract government (SchemaGate admission, NoAuthorityGuard firewall, Blackrod/Woland).
+solver = { path = "../solver" }
+functional = { path = "../functional" }
+engine = { path = "../engine" }
+contracts = { path = "../contracts" }
+type = { path = "../type" }
+lifts = { path = "../lifts" }
+certifiers = { path = "../certifiers" }
+num-bigint = "0.4"
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+blake3 = "1.8"
+sha2 = "0.10"
+
+[[bin]]
+name = "omega_id_run"
+path = "bin/omega_id_run.rs"
+
+[lib]
+path = "lib.rs"

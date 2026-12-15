@@ -1,0 +1,21 @@
+[package]
+name = "pfp_immune"
+version.workspace = true
+edition = "2021"
+description = "Host immune CLI binary for PFP: screen, decide, taint, select, exclusion"
+license.workspace = true
+
+[dependencies]
+epistemic_immune_system = { path = "../epistemic_immune_system" }
+prompt_civ = { path = "../prompt_civ" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+
+[[bin]]
+name = "pfp_immune"
+path = "main.rs"
+
+[lib]
+path = "lib.rs"
