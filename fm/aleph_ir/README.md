@@ -113,7 +113,7 @@ python3 -m aleph_ir.index ingest --db ir.db decl.jsonl
 python3 -m aleph_ir.index query --db ir.db --limit 10
 lean --run lean/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. Module identity is the --module string, or null when --module is absent. A file basename is not a module identity. An omitted theorem body is not an extracted proof. Same-version artifacts only. The receipt's artifact_digest is FNV-1a-64 of the file bytes, or null with artifact_digest_alg "unavailable" when those bytes cannot be read. It is not SHA-256. This Lean file was not compiled by the dependency-fingerprint change.
 python -m aleph_ir.ball run --out <dir>          # bounded Ball reconstruction; Lean replay stays not-run
-python -m aleph_ir.ball verify --out <dir>       # recompute the digest and the substitutions
+python -m aleph_ir.ball verify --out <dir>       # check demo workload and derived stages
 python ballc.py run --out <dir>                  # same runner
 ```
 
@@ -167,3 +167,8 @@ From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_
   A unique path suffix is not a match. Ambiguous, external, missing,
   and unsupported imports leave `closure_certificate` empty.
   A cycle does too: its fingerprint is not the acyclic `dep-fp/v1` formula.
+
+Compression accounting refuses promotion from a self-supplied payload digest
+(`replay-evidence-unbound`); authenticated replay binding is not implemented.
+Ball checks the fixed demo and derived stages; experiment metadata is only
+digest-covered, not independently replayed.

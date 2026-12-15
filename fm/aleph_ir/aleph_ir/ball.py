@@ -256,7 +256,7 @@ def run_ball(out_dir, *, resume=False, repo_root=None):
 
 
 def verify_ball(out_dir):
-    """Recompute the digest and rebuild both inputs from the substitutions."""
+    """Check fixed demo and derived stages; experiment metadata is digest-only."""
     out = Path(out_dir)
     started = time.perf_counter()
     tracemalloc.start()
@@ -267,7 +267,27 @@ def verify_ball(out_dir):
         actual = digest_of(out)
         if result.get("digest") != actual:
             reasons.append("digest-mismatch")
+        workload = _read(out / "00-workload.json")
+        if workload != demo_workload():
+            reasons.append("workload-mismatch")
+        generator = _read(out / "02-generator.json")
+        expected = _generator(workload)
+        if any(generator.get(k) != v for k, v in expected.items()):
+            reasons.append("generator-mismatch")
+        if _read(out / "01-candidates.json") != _candidates(workload):
+            reasons.append("candidate-mismatch")
+        if _read(out / "04-cost.json") != _cost(workload, expected):
+            reasons.append("cost-mismatch")
         stored = _read(out / "03-substitutions.json")
+        if stored != _substitutions(expected):
+            reasons.append("tampered-substitution")
+        if any(result.get(k) != v for k, v in {
+            "schema": SCHEMA, "normal_form": NORMAL_FORM,
+            "reconstructs": True, "certified": False,
+            "lean_replay": "not-run", "proof_compression": "unmeasured",
+            "authority_effect": "None",
+        }.items()):
+            reasons.append("result-claim-mismatch")
         template = stored.get("template")
         substitutions = stored.get("substitutions") or []
         originals = stored.get("originals") or []
@@ -282,8 +302,10 @@ def verify_ball(out_dir):
                 if rebuilt != original:
                     reasons.append("tampered-substitution")
                     break
-        peak = tracemalloc.get_traced_memory()[1]
+    except (OSError, ValueError, TypeError, KeyError, IndexError, AttributeError):
+        reasons.append("invalid-receipt")
     finally:
+        peak = tracemalloc.get_traced_memory()[1]
         tracemalloc.stop()
     elapsed = time.perf_counter() - started
     return {

@@ -66,7 +66,8 @@ def _certificate_refusal(item, relation):
     actual = hashlib.sha256(payload.encode("utf-8")).hexdigest()
     if actual != digest:
         return "bogus-certificate"
-    return None
+    # A self-supplied digest proves byte integrity, not replay provenance.
+    return "replay-evidence-unbound"
 
 
 def compression_account(*, source_bytes, expressions, statements, proofs,
@@ -81,7 +82,8 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
     numeric consolidation ratio is ``collection / (generator +
     substitutions + adapters + certificate + residual)`` and is reported
     only when each of those costs is a positive integer on a checked
-    certificate. ``replay_cost`` is recorded separately and is not folded
+    certificate. This entry point has no authenticated replay binding and
+    therefore cannot promote a self-hashed payload. ``replay_cost`` is recorded separately and is not folded
     into that ratio.
     """
     costs = dict(DECLARED_ENCODING_COSTS)

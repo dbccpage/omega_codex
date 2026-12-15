@@ -921,7 +921,8 @@ def bucket_pairs(records, mode: str = "cross",
             score_cap = max_pairs_per_bucket
         pair_cap = max_pairs_per_bucket
         use_index = (
-            (pair_cap is not None and eligible_n > pair_cap)
+            bool(skipped) or max_postings == 0
+            or (pair_cap is not None and eligible_n > pair_cap)
             or (score_cap is not None and eligible_n > score_cap))
         if not use_index:
             bucket_pairs_list = []
@@ -994,7 +995,9 @@ def bucket_pairs(records, mode: str = "cross",
                       else "exhaustive-reference"),
         "rejected_candidates": rejected_candidates,
         "continuation": (
-            [[p.left.name, p.left.file, p.right.name, p.right.file] for p in pairs]
+            [list(item) for item in sorted(skipped | {
+                (p.left.name, p.left.file, p.right.name, p.right.file)
+                for p in pairs})]
             if any(s.incomplete for s in buckets) else None),
     }
 
@@ -1128,10 +1131,9 @@ def _indexed_bucket_pairs(group, grouped, mode, tkey, index_of, expanded_body,
         if mode == "within":
             sections = [(name, name) for name in names]
         elif mode == "cross":
-            sections = list(itertools.combinations(names, 2))
+            sections = itertools.combinations(names, 2)
         else:
-            sections = [(left, right) for left in names for right in names
-                        if left <= right]
+            sections = itertools.combinations_with_replacement(names, 2)
         for left_name, right_name in sections:
             if not room():
                 break

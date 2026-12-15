@@ -1010,9 +1010,20 @@ class TestRepairs(unittest.TestCase):
                               resume_from=first["continuation"])
         self.assertLessEqual(second["scores_evaluated"], 1)
         self.assertEqual(second["emitted_pairs"], 1)
+        self.assertEqual(len(second["continuation"]), 2)
         self.assertNotEqual(
             [(pair.left.name, pair.right.name) for pair in first["pairs"]],
             [(pair.left.name, pair.right.name) for pair in second["pairs"]])
+
+    def test_zero_posting_budget(self):
+        rows = [dfn_record(f"out/{group}/F.lean", name, "def", 0,
+                           ["pi", 0, _const("X"), _const("X")],
+                           ["lam", 0, _const("X"), _app(_const(name), ["v", 0])])
+                for group, name in [("Aleph", "Aleph.a"), ("Math", "Math.b")]]
+        zero = bucket_pairs(rows, mode="cross", max_postings=0)
+        self.assertEqual(zero["emitted_pairs"], 0)
+        self.assertEqual(zero["postings_visited"], 0)
+        self.assertTrue(zero["incomplete_recall"])
 
     def test_one_posting_can_emit(self):
         names = [("Aleph", f"Aleph.f{i}") for i in range(3)]
@@ -1046,9 +1057,10 @@ class TestRepairs(unittest.TestCase):
             relation="definitional equality",
             collection_cost=10, generator_cost=5, substitution_cost=2,
             adapter_cost=1, residual_cost=1)
-        self.assertEqual(good["consolidation_status"], "verified-relation")
+        self.assertEqual(good["consolidation_status"], "replay-evidence-unbound")
+        self.assertIsNone(good["verified_mathematical_consolidation"])
         self.assertEqual(good["proof_compression"], "unmeasured")
-        self.assertEqual(good["consolidation_ratio"], 10 / (5 + 2 + 1 + len(payload) + 1))
+        self.assertEqual(good["consolidation_ratio"], "unmeasured")
         sorry = dict(certificate)
         sorry["axioms"] = ["sorryAx"]
         refused = compression_account(
@@ -1098,6 +1110,25 @@ class TestRepairs(unittest.TestCase):
 
 
 class TestBall(unittest.TestCase):
+    def test_rehashed_forgery_and_missing_receipt(self):
+        from aleph_ir.ball import run_ball, verify_ball, digest_of
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            run_ball(out)
+            path = out / "03-substitutions.json"
+            row = json.loads(path.read_text(encoding="utf-8"))
+            hole = next(iter(row["substitutions"][0]))
+            row["substitutions"][0][hole] = ["c", [None, "forged"], []]
+            row["originals"][0] = substitute(row["template"], row["substitutions"][0])
+            path.write_text(json.dumps(row), encoding="utf-8")
+            result_path = out / "result.json"
+            result = json.loads(result_path.read_text(encoding="utf-8"))
+            result["digest"] = digest_of(out)
+            result_path.write_text(json.dumps(result), encoding="utf-8")
+            self.assertIn("tampered-substitution", verify_ball(out)["reasons"])
+            path.unlink()
+            self.assertIn("invalid-receipt", verify_ball(out)["reasons"])
+
     def test_run_verify_restart_and_tamper(self):
         from aleph_ir.ball import run_ball, verify_ball
         root = Path(__file__).resolve().parents[3]
