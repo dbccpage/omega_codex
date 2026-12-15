@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Audio Transcripts [`01`](../education/audio_transcripts/01_19l57g1_structure_from_obstruction.md), [`02`](../education/audio_transcripts/02_greenfield_derivation_emergence_vs_metatheory_cost.md), [`03`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md), and [`04`](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md); [`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf); [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json); [`../grammar/README.md`](../grammar/README.md); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
+**Sources Integrated:** Condensed audio discussions [`01`](../docs/pre_genesis_sources_and_listed_history.md#52-track-01--structure-from-an-external-obstruction), [`02`](../docs/pre_genesis_sources_and_listed_history.md#53-track-02--self-assembly-against-a-metatheoretic-cost-account), [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost), and [`04`](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address); [`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf); [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_genesis_conformance_cases.json); [`../grammar/README.md`](../grammar/README.md); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
 
 ---
 

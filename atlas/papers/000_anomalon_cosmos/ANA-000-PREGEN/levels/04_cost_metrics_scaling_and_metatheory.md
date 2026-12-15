@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Audio Transcripts [`01`](../education/audio_transcripts/01_19l57g1_structure_from_obstruction.md), [`02`](../education/audio_transcripts/02_greenfield_derivation_emergence_vs_metatheory_cost.md), and [`03`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md); [`../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PresentationRelativity.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PresentationRelativity.lean).
+**Sources Integrated:** Condensed audio discussions [`01`](../docs/pre_genesis_sources_and_listed_history.md#52-track-01--structure-from-an-external-obstruction), [`02`](../docs/pre_genesis_sources_and_listed_history.md#53-track-02--self-assembly-against-a-metatheoretic-cost-account), and [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost); [`../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PresentationRelativity.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PresentationRelativity.lean).
 
 ---
 
@@ -92,7 +92,7 @@ In Transcript 03, the relationship between the external metatheory and the inter
 > **"Whatever changes an operational result already differs inside the represented support."**
 
 - **Basketball referee analogy (Transcript 03):** While play runs uninterrupted, a referee appears external to the players and ball. The moment the referee blows the whistle and alters ball position or play state, "its outsideness has entered the books": the effect of the rule now resides inside the represented operational record. Conversely, anything that alters no operational result carries no operational authority in the kernel.
-- **Scope check on `absolute_no_outside_unformulable`:** Transcript 03 ([line 254](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md)) reports the label `absolute_no_outside_unformulable` for the claim that an absolute external vantage is unformulable inside the calculus. In the verified Lean source [`PresentationRelativity.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PresentationRelativity.lean) (lines 57–58), the module explicitly states: *"The module does not turn `ABSOLUTE_NO_OUTSIDE_UNFORMULABLE` into a theorem that an absolute outside is either present or absent."* Accordingly, `absolute_no_outside_unformulable` is recorded here as a **transcript-reported label** whose strong metaphysical reading is expressly excluded by `PresentationRelativity.lean`'s scope header.
+- **Scope check on `absolute_no_outside_unformulable`:** The condensed record of track 03 ([§5.4](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost)) reports the label `absolute_no_outside_unformulable` for the claim that an absolute external vantage is unformulable inside the calculus. In the verified Lean source [`PresentationRelativity.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PresentationRelativity.lean) (lines 57–58), the module explicitly states: *"The module does not turn `ABSOLUTE_NO_OUTSIDE_UNFORMULABLE` into a theorem that an absolute outside is either present or absent."* Accordingly, `absolute_no_outside_unformulable` is recorded here as a **transcript-reported label** whose strong metaphysical reading is expressly excluded by `PresentationRelativity.lean`'s scope header.
 
 ---
 
