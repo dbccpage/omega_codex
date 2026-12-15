@@ -1,0 +1,432 @@
+{
+  "batch_id": "B0335",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0335-01",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "The integration runner rejects a placeholder witness as a causal edge and continues only with a sealed witness.",
+      "scope": "PromptCivIntegrationRunnerV1 lineage step",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/integration.py",
+          "sha256": "fa18f35e5bed4f149bc7aa149589a943f0ff33eb77b0699ea07fc4de6419a880",
+          "lines": [166, 182]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The metabolism use-case package lazily exposes digest, episode, and motif policies and declares authority effect None.",
+      "scope": "intelligence metabolism use cases",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/intelligence_metabolism/__init__.py",
+          "sha256": "9f5d93236ca6a665d56fca8c1214ff5d742eed01441f9442d6eb7b077449a4b4",
+          "lines": [1, 18]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["DailyDigestGenerator is imported from digest.py, which is not in this batch."]
+    },
+    {
+      "id": "pciv-B0335-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Episode segmentation sends steps to an injected kernel and restores phi_1 and gamma_2 fields as Fractions.",
+      "scope": "EpisodeSegmenter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/intelligence_metabolism/episode.py",
+          "sha256": "4c0783fc10165fc2574def564a2e28e1bf127bfc306a26c343863d8b8ae1e7f8",
+          "lines": [17, 55]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Motif mining asks the injected kernel and does not mine Unicode motifs in this module.",
+      "scope": "MotifMiner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/intelligence_metabolism/motifs.py",
+          "sha256": "861b851b072ac2e82955115ed77007cfbcf9b83bea5cc7ad9ec2dc6751946525",
+          "lines": [24, 42]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The loop checks only that a witness identifier matches lowercase sha256 hex; authentication belongs to the caller.",
+      "scope": "LamarckianLoopService witness gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+          "sha256": "9af9d3401780122f1eaa5c84f0edb24e09db77ba890f4834d921343def659847",
+          "lines": [14, 178]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Hop distance is child generation minus origin generation and must lie in 1 through 10 or the antibody evaporates.",
+      "scope": "Lamarckian loop hop bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+          "sha256": "9af9d3401780122f1eaa5c84f0edb24e09db77ba890f4834d921343def659847",
+          "lines": [184, 193]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Unmeasured curvature refuses to publish a CochainResidualV1 and leaves gamma2 and xi as None.",
+      "scope": "UnmeasuredCurvatureRefusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+          "sha256": "9af9d3401780122f1eaa5c84f0edb24e09db77ba890f4834d921343def659847",
+          "lines": [109, 133]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-08",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Boundary conversion keeps a whole float as an integer instead of refusing every float.",
+      "scope": "lamarckian integer boundary adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+          "sha256": "9af9d3401780122f1eaa5c84f0edb24e09db77ba890f4834d921343def659847",
+          "lines": [61, 83]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An ancestor antibody is active only when its cumulative hop is 1 through 10 and pharmacy status is admitted, not revoked or suspended.",
+      "scope": "load_active_lineage_antibodies",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+          "sha256": "9af9d3401780122f1eaa5c84f0edb24e09db77ba890f4834d921343def659847",
+          "lines": [461, 470]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A cure check refuses a receipt that does not name both genomes or a child whose protected spans differ from the parent.",
+      "scope": "verify_lineage_cure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+          "sha256": "9af9d3401780122f1eaa5c84f0edb24e09db77ba890f4834d921343def659847",
+          "lines": [500, 511]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An operator cannot be admitted by its producer or by its own id, and the verifier must return exactly True.",
+      "scope": "MutationOperatorRegistryV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/operator_custody.py",
+          "sha256": "eb3067abbf91737989d7219d74cc1b762890f832d814ac67940e1e907795538c",
+          "lines": [85, 88]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Offspring realization requires an admitted operator, a scope on the receipt, and parent bytes matching a source digest.",
+      "scope": "realize_offspring",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/operator_custody.py",
+          "sha256": "eb3067abbf91737989d7219d74cc1b762890f832d814ac67940e1e907795538c",
+          "lines": [109, 120]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ingestion requires a positive integer budget and at least three independent supports, and recurrence only proposes a candidate.",
+      "scope": "ingest_batch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/prompt_ecology/ingest.py",
+          "sha256": "f9c47699815bcf7436ea0465d70a12a755f026b56680fc1df93277c54c66265b",
+          "lines": [25, 33]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Malformed telemetry, a non-object record, or a missing host witness is stored as a residual and does not invent a defect.",
+      "scope": "prompt ecology ingest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/prompt_ecology/ingest.py",
+          "sha256": "f9c47699815bcf7436ea0465d70a12a755f026b56680fc1df93277c54c66265b",
+          "lines": [43, 57]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Rust owns ancestral reconstruction, exact elimination, solver budgets, and certificate verification.",
+      "scope": "ancestral rank adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/rank.py",
+          "sha256": "2b94e03eb715a4a28ccdc5751e7178b2c11ca158af5d6a848359ad23fab6369d",
+          "lines": [1, 4]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Rank certificate verification defaults alpha to 17/20 and a budget refusal is raised as BUDGET_EXHAUSTED.",
+      "scope": "RankCertificateVerifierV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/rank.py",
+          "sha256": "2b94e03eb715a4a28ccdc5751e7178b2c11ca158af5d6a848359ad23fab6369d",
+          "lines": [47, 110]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A bound mutation refuses a rewrite that drops the protected host prefix or changes the candidate parent.",
+      "scope": "bind_mutation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/research_mutation.py",
+          "sha256": "b263e0fac5598eb1d03d3c256c4219e4bdcd169b0c9fc945c5a5c761ebc92e13",
+          "lines": [16, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Improvement requires paired tasks, no incomplete rows, a Pareto lead, and no family whose correctness falls.",
+      "scope": "research selection improved",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/research_selection.py",
+          "sha256": "cd637f03e26793e90c222b8e917669e2aee265e09f0cfd375b5310e8c80dd198",
+          "lines": [18, 41]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Selection refuses a foreign binding, a foreign candidate, a stale parent or model, or a repeated occurrence.",
+      "scope": "research incumbent decision",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/research_selection.py",
+          "sha256": "cd637f03e26793e90c222b8e917669e2aee265e09f0cfd375b5310e8c80dd198",
+          "lines": [62, 72]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0335-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A decision is CONFIRMED_IMPROVEMENT only when controls pass and both selection and confirmation improve; otherwise the incumbent stays.",
+      "scope": "IncumbentDecisionV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/research_selection.py",
+          "sha256": "cd637f03e26793e90c222b8e917669e2aee265e09f0cfd375b5310e8c80dd198",
+          "lines": [77, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["This module states it has no deployment authority."]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0335-X01",
+      "statement": "Domain Rule 2 requires a verified falsification witness, while this loop accepts a syntactically valid identifier and says it does not authenticate the digest.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/domain/lamarckian.py",
+          "sha256": "b574d0e641a225c27f0039fd8bd84380b36ecc0909b6ae69f05953bfac24d4f8",
+          "lines": [8, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+          "sha256": "9af9d3401780122f1eaa5c84f0edb24e09db77ba890f4834d921343def659847",
+          "lines": [8, 17]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/lamarckian_loop.py",
+      "lines": [4, 4],
+      "kind": "hype",
+      "note": "Pipeline slogan naming Woland, PFP, and Thymus; the numbered rules follow."
+    }
+  ]
+}

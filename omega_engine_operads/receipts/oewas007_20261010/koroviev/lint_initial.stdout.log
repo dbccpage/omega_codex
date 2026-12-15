@@ -1,0 +1,22 @@
+I001 [*] Import block is un-sorted or un-formatted
+ --> omega_engine_governance\tests\unit\test_ic_canon_loader_boundary.py:3:1
+  |
+1 |   """Public dictionary/model canon boundary parity; no routing authority."""
+2 |
+3 | / from __future__ import annotations
+4 | |
+5 | | import pytest
+6 | | import yaml
+7 | |
+8 | | from omega_engine_governance._types.types import load_intelligence_community
+9 | | from omega_engine_governance.domain.intelligence_community import IntelligenceCommunity
+  | |_______________________________________________________________________________________^
+help: Organize imports
+   |
+10 |
+   -
+11 | AGENCIES = ("odni", "cia", "nsa", "dia", "nro", "nga", "fbi", "cdc", "inr", "darpa", "nara")
+   |
+
+Found 1 error.
+[*] 1 fixable with `--fix`.

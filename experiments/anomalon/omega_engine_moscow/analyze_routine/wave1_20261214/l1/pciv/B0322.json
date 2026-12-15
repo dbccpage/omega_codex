@@ -1,0 +1,497 @@
+{
+  "batch_id": "B0322",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0322-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "rank_port exposes exact rank operations for the Python compatibility API. AuthorityEffect is None.",
+      "scope": "rank_port module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank_port.rs",
+          "sha256": "818188268f8330e04836c0ded864d10dfc48e07520fe1c214f5855bcf49370a0",
+          "lines": [1, 1]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Missing or nonpositive evidence counts use quality one half. Default alpha is 17/20. A parentless row is uniform; each parent receives quality over parent count.",
+      "scope": "rank_port matrix construction",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank_port.rs",
+          "sha256": "818188268f8330e04836c0ded864d10dfc48e07520fe1c214f5855bcf49370a0",
+          "lines": [38, 109]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "verify returns false for a non-stochastic rank or a non-square declared matrix. A cell that differs from the reconstructed matrix is TRANSITION_MATRIX_RECONSTRUCTION_MISMATCH.",
+      "scope": "rank_port.verify",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank_port.rs",
+          "sha256": "818188268f8330e04836c0ded864d10dfc48e07520fe1c214f5855bcf49370a0",
+          "lines": [132, 206]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "solve defaults to 1000 nodes, 5000 edges, and 4096 coefficient bits. Exceeding a node or edge cap returns BUDGET_EXHAUSTED. Zero nodes returns an empty rank.",
+      "scope": "rank_port.solve",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank_port.rs",
+          "sha256": "818188268f8330e04836c0ded864d10dfc48e07520fe1c214f5855bcf49370a0",
+          "lines": [267, 317]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "execute accepts inverse, community, matrix, verify, and solve. Inverse is 17/20 times the child pass fraction plus 3/20. Any other operation is RANK_INPUT_INVALID.",
+      "scope": "rank_port.execute",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank_port.rs",
+          "sha256": "818188268f8330e04836c0ded864d10dfc48e07520fe1c214f5855bcf49370a0",
+          "lines": [320, 362]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-GENOME-01 through F-GENOME-03: the genome is immutable, re-execution is an occurrence, and a derived-field mismatch is DERIVED_FIELD_MISMATCH or PROTECTED_BOUNDARY_UNRESOLVED. AuthorityEffect is None.",
+      "scope": "record module header",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+          "sha256": "272d420060f8640edb70b665c5ca8c39f54a996c180e6f0d6d1f1b05bf8ac462",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A new genome is born Wild with authority_effect None. Its id is genome_ plus the sha256 of the key-sorted packet, domain, parent, custody, and span tuple.",
+      "scope": "PromptGenomeV1.new",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+          "sha256": "272d420060f8640edb70b665c5ca8c39f54a996c180e6f0d6d1f1b05bf8ac462",
+          "lines": [82, 130]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "create_verified requires declared generation to equal zero, or one plus the maximum parent generation. A span name outside the allowed boundary list is PROTECTED_BOUNDARY_UNRESOLVED.",
+      "scope": "PromptGenomeV1.create_verified",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+          "sha256": "272d420060f8640edb70b665c5ca8c39f54a996c180e6f0d6d1f1b05bf8ac462",
+          "lines": [132, 169]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-09",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Journal sequence must be 0, 1, 2, and so on. The first prev digest is 64 zero hex digits. Each event digest is recomputed from the key-sorted payload. ExecutionPass increments pass_count.",
+      "scope": "verify_event_records",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+          "sha256": "272d420060f8640edb70b665c5ca8c39f54a996c180e6f0d6d1f1b05bf8ac462",
+          "lines": [274, 516]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A head anchor allows later appends. A journal shorter than the anchor is TailTruncated. A different digest at the anchored sequence is HeadAnchorMismatch.",
+      "scope": "verify_head_anchor",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+          "sha256": "272d420060f8640edb70b665c5ca8c39f54a996c180e6f0d6d1f1b05bf8ac462",
+          "lines": [295, 341]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "JSONL verification refuses a blank line, a duplicate object key, and a parse failure. An unknown field is reported as EventDigestTampered.",
+      "scope": "verify_event_jsonl_lines",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+          "sha256": "272d420060f8640edb70b665c5ca8c39f54a996c180e6f0d6d1f1b05bf8ac462",
+          "lines": [518, 570]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-12",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Genome identity is unchanged when nested object keys are reordered, and the sorted fixture digests to genome_0a7c69d37eb984e67f2359188154aa50f9ee2470f8a003d5d4abfa3b50ca78d2.",
+      "scope": "genome_identity_is_stable_under_nested_key_reordering",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+          "sha256": "272d420060f8640edb70b665c5ca8c39f54a996c180e6f0d6d1f1b05bf8ac462",
+          "lines": [578, 616]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Society fitness uses exact rationals. Accuracy and robustness must lie in zero to one, and cost cannot be negative. AuthorityEffect is None.",
+      "scope": "AggregateFitnessVectorV1.validate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+          "sha256": "ca3fbf71b49338c432570f4e223da3b1bc390cf48eb12e1dd6f14d78fe544656",
+          "lines": [1, 75]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A candidate replaces the active vector only when accuracy and robustness are at least as high, cost is no higher, and at least one coordinate is strict.",
+      "scope": "AggregateFitnessVectorV1.pareto_replaces",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+          "sha256": "ca3fbf71b49338c432570f4e223da3b1bc390cf48eb12e1dd6f14d78fe544656",
+          "lines": [77, 105]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Migration requires a covering admissibility label and a positive count within max_incoming. The population cap is one when population is zero, otherwise ceil of population over 20.",
+      "scope": "MigrationPolicyV1.is_migration_allowed",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+          "sha256": "ca3fbf71b49338c432570f4e223da3b1bc390cf48eb12e1dd6f14d78fe544656",
+          "lines": [122, 145]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A society id is sha256: plus 64 ASCII hex digits and needs a nonempty domain. A civilization id has that prefix and length 71, and authority_effect must be None.",
+      "scope": "PromptSocietyV1 and PromptCivilizationV1 validation",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+          "sha256": "ca3fbf71b49338c432570f4e223da3b1bc390cf48eb12e1dd6f14d78fe544656",
+          "lines": [158, 223]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Reserved totals above the civilization pool are BUDGET_OVERDRAFT_REFUSED. An equal total is allowed. advance_epoch increments governance_epoch by one.",
+      "scope": "PromptCivilizationV1 budget and epoch",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+          "sha256": "ca3fbf71b49338c432570f4e223da3b1bc390cf48eb12e1dd6f14d78fe544656",
+          "lines": [225, 237]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "apply_healthy edits a copy only. It inserts a bracketed catalogue note after a witnessed clause, or at the seed end for a whole-seed slot, and deletes nothing.",
+      "scope": "omega_prompt_workbench.apply",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/apply.rs",
+          "sha256": "610beae34808148dc255f7b46f073f4df13cccdba7aeebe57c4661531ada4191",
+          "lines": [1, 43]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/apply.rs",
+          "sha256": "610beae34808148dc255f7b46f073f4df13cccdba7aeebe57c4661531ada4191",
+          "lines": [78, 184]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An unknown operation is OP_UNKNOWN. A slot must be a TYPED graft whose clause bytes match the seed. Duplicate ids are skipped. No applicable slot is OP_NOT_APPLICABLE.",
+      "scope": "apply_healthy refusals",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/apply.rs",
+          "sha256": "610beae34808148dc255f7b46f073f4df13cccdba7aeebe57c4661531ada4191",
+          "lines": [49, 153]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A missing or non-integer L1 residual is not reported, never zero. A lower residual or a cleared witness does not mean the edited prompt is better.",
+      "scope": "reported_l1 and residual_delta",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/apply.rs",
+          "sha256": "610beae34808148dc255f7b46f073f4df13cccdba7aeebe57c4661531ada4191",
+          "lines": [201, 232]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "ab_workbench is a JSONL bridge with no network or model calls. Prepare runs offline. Run and nonce ids are the first 32 hex digits of sha256 of ab-run and ab-nonce.",
+      "scope": "ab_workbench",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/bin/ab_workbench.rs",
+          "sha256": "dcffe64dbb2102875e6ce650e951bafa570f787f8bf09faa60b78c01876f075a",
+          "lines": [1, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0322-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "For a non-tiered family the baseline contract always adds deadline_met_by_quote and subtotal_within_budget booleans, including on out-of-domain seeds.",
+      "scope": "ab_workbench.execute",
+      "assumptions": [],
+      "dependencies": ["pciv-B0322-21"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/bin/ab_workbench.rs",
+          "sha256": "dcffe64dbb2102875e6ce650e951bafa570f787f8bf09faa60b78c01876f075a",
+          "lines": [73, 99]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0322-X01",
+      "statement": "The migration comment caps count by ceil of population over 20, but a zero population uses a cap of one instead of zero.",
+      "records": ["pciv-B0322-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+          "sha256": "ca3fbf71b49338c432570f4e223da3b1bc390cf48eb12e1dd6f14d78fe544656",
+          "lines": [122, 144]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank_port.rs",
+      "lines": [365, 487],
+      "kind": "stale_path",
+      "note": "Origin comment points at engine/crates_rs, followed by the generated BoundaryRecord6e8eaa6e capacity template and unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+      "lines": [183, 272],
+      "kind": "stale_path",
+      "note": "Origin comment points at engine/crates_rs and introduces the generated BoundaryRecordf12df652 template before the journal code resumes."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/record.rs",
+      "lines": [832, 863],
+      "kind": "boilerplate",
+      "note": "Generated l4_boundary_tests_f12df652 capacity admission test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+      "lines": [258, 347],
+      "kind": "stale_path",
+      "note": "Origin comment points at engine/crates_rs and the generated BoundaryRecordf7a65f1f capacity template."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/society.rs",
+      "lines": [435, 465],
+      "kind": "boilerplate",
+      "note": "Generated l4_boundary_tests_f7a65f1f capacity admission test."
+    }
+  ]
+}

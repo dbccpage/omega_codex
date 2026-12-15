@@ -1,0 +1,18 @@
+
+running 1 test
+test native_anti_skill_stale_snapshot_pin_mismatch_is_refused ... FAILED
+
+failures:
+
+---- native_anti_skill_stale_snapshot_pin_mismatch_is_refused stdout ----
+
+thread 'native_anti_skill_stale_snapshot_pin_mismatch_is_refused' (30344) panicked at omega_symbol_game\tests\anti_skill_host.rs:81:5:
+unexpected success: Some(Object {"activation_profile_digest": String("sha256:10388df5bf45817dcd71b3eac31bcde22b9c09a7752f21c724283ed688291678"), "authority_effect": String("None"), "can_authorize": Bool(false), "disposition": String("CLEAR"), "hit_ids": Array [], "hit_spec_ids": Array [], "implementation_digest": String("sha256:9e1c3cf4d8754196c27363b057a03176e4d7b20094a0fa879f0a7c350833029b"), "receipt_id": String("sha256:a73a91b153de6b0fe733df1605df21e02b08dabe146da1588cb258077eab344e"), "registry_id": String("sha256:0000000000000000000000000000000000000000000000000000000000000000"), "schema_version": String("omega.native.anti-skill-decision.v1"), "stage": String("PRE_DISPATCH"), "subject_id": String("sha256:f43c177340671074549f1ef6ffc2a00ad6ea6ff7cb15bb418a9c4f88d0c11966"), "subject_raw_sha256": String("sha256:5a75b029776cc518380bb3b8b20dbba30933038dad6d1977aa1739cb8991d1ca"), "task_key": String("task-a")})
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    native_anti_skill_stale_snapshot_pin_mismatch_is_refused
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.01s
+

@@ -1,0 +1,578 @@
+{
+  "batch_id": "B0398",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0398-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Evaluator epoch weights are exact positive integers at most one million, matching a nonempty probe list. Authority is None, and a supplied epoch id must match canonical content.",
+      "scope": "evaluator epoch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/evaluation.py",
+          "sha256": "4d30aab3e44a8bef3a99771066f33863965ff3ecd9ea9330856c73e5f5dfd1f0",
+          "lines": [
+            37,
+            71
+          ]
+        }
+      ],
+      "evidence": [
+        "schema omega.oeas.evaluator-epoch.v1"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Phi is the frozen weighted residual. Delta phi is post minus pre. Disposition is NON_INCREASING only when delta is not positive, and the receipt must be independently recomputed.",
+      "scope": "valuation receipt",
+      "assumptions": [
+        "Authority effect is None. A supplied receipt id must match canonical content."
+      ],
+      "dependencies": [
+        "woland-B0398-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/evaluation.py",
+          "sha256": "4d30aab3e44a8bef3a99771066f33863965ff3ecd9ea9330856c73e5f5dfd1f0",
+          "lines": [
+            132,
+            164
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A progress measure has five bounded counts and authority None. Progressed is true when any count is positive, and a supplied measure id must match canonical content.",
+      "scope": "progress measure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/evaluation.py",
+          "sha256": "4d30aab3e44a8bef3a99771066f33863965ff3ecd9ea9330856c73e5f5dfd1f0",
+          "lines": [
+            198,
+            227
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stop bounds are integers of at least one. Terminal statuses are required identifiers and default to REFUSE.",
+      "scope": "stop condition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/evaluation.py",
+          "sha256": "4d30aab3e44a8bef3a99771066f33863965ff3ecd9ea9330856c73e5f5dfd1f0",
+          "lines": [
+            249,
+            265
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Cemetery headstones, antibody entries, and genealogy links are pure value objects with authority None. A headstone records a killed candidate, and genealogy records parent-to-child reentry.",
+      "scope": "cemetery antibody genealogy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/genealogy.py",
+          "sha256": "df738f731e29b6f75ba0eac469b66229ba77eb86acdd525e5732efeacf7eab70",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/genealogy.py",
+          "sha256": "df738f731e29b6f75ba0eac469b66229ba77eb86acdd525e5732efeacf7eab70",
+          "lines": [
+            24,
+            25
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/genealogy.py",
+          "sha256": "df738f731e29b6f75ba0eac469b66229ba77eb86acdd525e5732efeacf7eab70",
+          "lines": [
+            112,
+            113
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/genealogy.py",
+          "sha256": "df738f731e29b6f75ba0eac469b66229ba77eb86acdd525e5732efeacf7eab70",
+          "lines": [
+            162,
+            163
+          ]
+        }
+      ],
+      "evidence": [
+        "headstone identity must match its payload"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Graph execution collaborators are injected ports with authority None. Propose must return a complete turn carrying actual request, output, and validation bytes.",
+      "scope": "graph ports",
+      "assumptions": [
+        "Check, evaluate, challenge, persist, and execute return typed results or refusals."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/graph_ports.py",
+          "sha256": "f60b5d0d1317ad032e195d1e4ada0bb60e50aedfc00043d10af2a3faf4dce07f",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/graph_ports.py",
+          "sha256": "f60b5d0d1317ad032e195d1e4ada0bb60e50aedfc00043d10af2a3faf4dce07f",
+          "lines": [
+            17,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An admitted graph task binds a frozen edge basis, a repair catalog, and exact Fraction weights. The file claims no mathematical certificate, because Rust owns the mathematics.",
+      "scope": "graph task admission",
+      "assumptions": [
+        "Source spans record a human interpretation and do not prove semantics. Authority effect is None."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/graph_task.py",
+          "sha256": "ffa5bef66193d8ec6f136b1f8326dcdde69bc7457b8b6f9919729a65f516cbb0",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Before scoring, a mismatched schema or task ref is TASK_BINDING_MISMATCH, an uncatalogued patch is PATCH_NOT_IN_CATALOG, noncanonical bytes are CANDIDATE_LANGUAGE_VIOLATION, and a changed protected edge is PROTECTED_EDGE_CHANGED.",
+      "scope": "graph candidate scoring",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0398-07"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/graph_task.py",
+          "sha256": "ffa5bef66193d8ec6f136b1f8326dcdde69bc7457b8b6f9919729a65f516cbb0",
+          "lines": [
+            380,
+            398
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "TASK_BINDING_MISMATCH",
+        "PATCH_NOT_IN_CATALOG",
+        "CANDIDATE_LANGUAGE_VIOLATION",
+        "PROTECTED_EDGE_CHANGED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Candidate evidence requires exact nonempty bytes. A check whose hash or id differs from the candidate ref substituted those bytes. Measurement without native evidence bytes is refused.",
+      "scope": "graph candidate binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/graph_task.py",
+          "sha256": "ffa5bef66193d8ec6f136b1f8326dcdde69bc7457b8b6f9919729a65f516cbb0",
+          "lines": [
+            401,
+            450
+          ]
+        }
+      ],
+      "evidence": [
+        "typed result contradicts retained native evidence bytes"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An instruction ingress receipt is a transport contract. The verifier and admission ledger stay unbound in v0.1, and constructing the object leaves it non-authoritative.",
+      "scope": "instruction ingress",
+      "assumptions": [
+        "AuthorityEffect must be the string None."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/instruction_ingress.py",
+          "sha256": "df0d1a1b2d9d739e12bf98386506cf270d484014b62ccf2c717eb079b86656e8",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/instruction_ingress.py",
+          "sha256": "df0d1a1b2d9d739e12bf98386506cf270d484014b62ccf2c717eb079b86656e8",
+          "lines": [
+            42,
+            46
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/instruction_ingress.py",
+          "sha256": "df0d1a1b2d9d739e12bf98386506cf270d484014b62ccf2c717eb079b86656e8",
+          "lines": [
+            71,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The request digest binds every exact WolandBoutRequestV1 field, including profile budget and carrier input, as ASCII-escaped compact JSON with sorted keys.",
+      "scope": "instruction request digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/instruction_ingress.py",
+          "sha256": "df0d1a1b2d9d739e12bf98386506cf270d484014b62ccf2c717eb079b86656e8",
+          "lines": [
+            25,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A present plan payload is canonical ASCII JSON of at most 131072 bytes, with a closed field set, schema oewas.woland.instruction_plan_transport.v0.1, authority None, and digests matching the receipt.",
+      "scope": "instruction plan payload",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0398-10"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/instruction_ingress.py",
+          "sha256": "df0d1a1b2d9d739e12bf98386506cf270d484014b62ccf2c717eb079b86656e8",
+          "lines": [
+            75,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The intelligence digestion package lazily exports OMC, paper-review, and lifecycle names. An unknown name raises AttributeError.",
+      "scope": "intelligence digestion package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_digestion/__init__.py",
+          "sha256": "e67de54d6b0fe41048aac3f5bc9de836e73b2d49b7f9ba6618bef16d4f32e897",
+          "lines": [
+            13,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "OMC DAG records are for audit, falsification, and obstruction detection, with authority None. A monograph target hash must be a non-placeholder 64-hex digest.",
+      "scope": "OMC monograph audit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_digestion/omc_dag_models.py",
+          "sha256": "c808da0bffea8bdfb387c8a70965c97ea9e024cb91f056f71c9fe4ba9145de82",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_digestion/omc_dag_models.py",
+          "sha256": "c808da0bffea8bdfb387c8a70965c97ea9e024cb91f056f71c9fe4ba9145de82",
+          "lines": [
+            116,
+            128
+          ]
+        }
+      ],
+      "evidence": [
+        "parse_omc_dict dispatches a raw dict into the matching validated record"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "COLLECTED proves only that the source location and work obligation were committed together. The lifecycle port evaluates custody without giving Python a second terminal predicate.",
+      "scope": "intelligence collection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_digestion/ports.py",
+          "sha256": "3fd79e63b6da3f924fad9be4cd188336e188693aa9486554b56afc18a611eb72",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_digestion/ports.py",
+          "sha256": "3fd79e63b6da3f924fad9be4cd188336e188693aa9486554b56afc18a611eb72",
+          "lines": [
+            15,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Mining packets neither execute a workflow nor admit a skill, antibody, or rule. Authority is None, and a caller flag does not authenticate a source event.",
+      "scope": "intelligence mining",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_mining.py",
+          "sha256": "e252e45e23944e6d1a8b48219025759d139e253dceb5f55e22d3cdd30720bab7",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_mining.py",
+          "sha256": "e252e45e23944e6d1a8b48219025759d139e253dceb5f55e22d3cdd30720bab7",
+          "lines": [
+            44,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-17",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "EXACT_REPAIR carries no alleged failure pattern. A receipt alone cannot reproduce a mathematical result, and reading a stored PASS or REJECTED flag is not a replay.",
+      "scope": "mining replay",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0398-16"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_mining.py",
+          "sha256": "e252e45e23944e6d1a8b48219025759d139e253dceb5f55e22d3cdd30720bab7",
+          "lines": [
+            68,
+            69
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_mining.py",
+          "sha256": "e252e45e23944e6d1a8b48219025759d139e253dceb5f55e22d3cdd30720bab7",
+          "lines": [
+            104,
+            109
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_mining.py",
+          "sha256": "e252e45e23944e6d1a8b48219025759d139e253dceb5f55e22d3cdd30720bab7",
+          "lines": [
+            142,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0398-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A mined candidate stays status CANDIDATE with authority None. A skill candidate carries no failure class, and an invariant candidate requires at least two distinct source events.",
+      "scope": "mined candidate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intelligence_mining.py",
+          "sha256": "e252e45e23944e6d1a8b48219025759d139e253dceb5f55e22d3cdd30720bab7",
+          "lines": [
+            157,
+            184
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "unknown mined candidate kind",
+        "mining cannot admit a candidate or mint authority"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

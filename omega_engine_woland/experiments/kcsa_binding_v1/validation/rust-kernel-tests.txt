@@ -1,0 +1,10 @@
+
+running 5 tests
+test tests::grid_has_units_order_and_boundary ... ok
+test tests::neighbors_are_symmetric_and_bounded ... ok
+test tests::no_basins_without_converged_values ... ok
+test tests::all_methods_count_failures_and_consume_each_admissible_once ... ok
+test tests::unseen_values_do_not_choose_the_first_query ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
+

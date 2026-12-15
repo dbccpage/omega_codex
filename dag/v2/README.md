@@ -5,7 +5,7 @@ This directory holds the sharded, doubly-linked, fail-closed derivation graph st
 ## Naming and Physical Path Custody
 
 - **Conceptual & database name:** Sharded Derivation Graph Store (`codex_derivations` schema in PostgreSQL).
-- **Retained filesystem path (`dag/v2/`):** The directory name `dag/v2/` is kept intact on disk because historical `omega_codex.gated_execution_receipt/2` files cryptographically bind `dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json` paths inside `bound_sha256` (checked by [`gated_execution.rs`](../../code/rust/checks/checks_g07/gated_execution.rs), [`git_dag_projection.py`](../../apps/codex_search/atlas/infrastructure/git_dag_projection.py), and [`test_f2_fundamental_calculus.rs`](../../code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs)), alongside 168 repository references.
+- **Retained filesystem path (`dag/v2/`):** The directory name `dag/v2/` is kept intact on disk because historical `omega_codex.gated_execution_receipt/2` files cryptographically bind `dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json` paths inside `bound_sha256` (checked by [`gated_execution.rs`](../../code/rust/checks/checks_g07/gated_execution.rs), [`git_dag_projection.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py), and [`test_f2_fundamental_calculus.rs`](../../code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs)), alongside 168 repository references.
 
 ## Layout
 

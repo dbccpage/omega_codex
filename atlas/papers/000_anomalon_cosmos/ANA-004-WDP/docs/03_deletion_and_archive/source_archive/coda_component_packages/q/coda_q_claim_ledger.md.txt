@@ -50,6 +50,6 @@ evidence for Q-T1 through Q-T5. An empty axiom report did not establish those
 claims, because the conclusions had already been assumed.
 
 The full prior ledger is retained in
-[the historical ledger](docs/coda_q_legacy_ledger.md). Its old proof-source
+[the historical ledger](../../../../../../ANA-102-CODA-Q/docs/coda_q_legacy_ledger.md). Its old proof-source
 and status labels remain historical records, not current certification.
 

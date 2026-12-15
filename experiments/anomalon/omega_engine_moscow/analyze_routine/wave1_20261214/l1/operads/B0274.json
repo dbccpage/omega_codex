@@ -1,0 +1,1277 @@
+{
+  "batch_id": "B0274",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0274-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "AntiSkillSubjectV1 requires nonempty claim scope, closed claim mode and requested effect, None authority effect, and a content-matched subject id.",
+      "scope": "subject.AntiSkillSubjectV1",
+      "dependencies": [
+        "CLAIM_MODES",
+        "REQUESTED_EFFECTS",
+        "SUBJECT_SCHEMA_V1"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/anti_skills/subject.py",
+          "sha256": "55d397822c8e2a7ec2d424128169578fb859a98327e1505d23d3f911af81f1f2",
+          "lines": [
+            51,
+            73
+          ]
+        }
+      ],
+      "residual": [
+        "Parallel of anti_skill_subject_v1.py, wired through wire_schemas.py."
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A verified registry requires sorted specs, one-to-one COMPUTED_PASS receipts and APPROVE decisions, matching receipt ids, and None authority effect.",
+      "scope": "VerifiedAntiSkillRegistryV1",
+      "dependencies": [
+        "AntiSkillSpecV2",
+        "AntiSkillEvaluationReceiptV2",
+        "HumanAntiSkillAdmissionDecisionV1"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/anti_skills/verified_registry.py",
+          "sha256": "8d2a3e31d51bb255a10607e04b55924a102975a698785d7cba0a41a55e46388d",
+          "lines": [
+            55,
+            94
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/anti_skills/verified_anti_skill_registry_v1.py",
+          "sha256": "462ea1bf0bc151dce72cf16b701d5df09804b383258cd95544b84f33b45eaf9d",
+          "lines": [
+            56,
+            103
+          ]
+        }
+      ],
+      "residual": [
+        "The two classes type-check different AntiSkillSpecV2 modules."
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-03",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Wire schemas pin item, text, and atom caps, schema ids, and the closed anti-skill mode, effect, disposition, and operator sets.",
+      "scope": "anti-skill wire vocabulary",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/anti_skills/wire_schemas.py",
+          "sha256": "092b8f8c8afbb42f066252d2b1bb5ce4110059044447237d2fb263668a7f4474",
+          "lines": [
+            14,
+            62
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Wire objects must be exact string-keyed dicts, and tuples and arrays reject the wrong container, overflow, and duplicates.",
+      "scope": "wire_schemas parsers",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/anti_skills/wire_schemas.py",
+          "sha256": "092b8f8c8afbb42f066252d2b1bb5ce4110059044447237d2fb263668a7f4474",
+          "lines": [
+            65,
+            151
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ArtifactLocation is a path protocol with __fspath__ and no filesystem implementation dependency.",
+      "scope": "autopoiesis artifact location",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/artifact_location.py",
+          "sha256": "486dd64e188227e58ed66c05e53d282eebc837fa1106d5b1386b334a83703a3f",
+          "lines": [
+            8,
+            11
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "AutopoiesisError keeps a code, message, partial evidence dict, and blocked flag, and with_partial merges more evidence.",
+      "scope": "autopoiesis operational failure",
+      "dependencies": [
+        "DomainError"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/autopoiesis_error.py",
+          "sha256": "d4068005bccb5bd46b1b983e9c490f10f49c0331ed741c0cbb222309ca931e9a",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "CallerContext.require_available blocks when provider, model, or budget reference is missing, or remaining microusd is not positive.",
+      "scope": "learning caller context",
+      "dependencies": [
+        "ParentBudget",
+        "LearningBlocked"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/caller_context.py",
+          "sha256": "9095f7f4a46266ed3777e10490638822e0c766737dd3a097c726862efbe91f8d",
+          "lines": [
+            27,
+            33
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-08",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Campaign files are the four named surfaces, and default phase caps are a frozen map whose values sum to the campaign ceiling.",
+      "scope": "CampaignProfileV1",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/campaign_profile.py",
+          "sha256": "f63a069210305866dd215982a660ad7083a3d4eaf6a314a431963ea536c3c53f",
+          "lines": [
+            12,
+            45
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "require_digest accepts only a 64-character lowercase hex string and rejects any other object.",
+      "scope": "campaign digest gate",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/campaign_profile.py",
+          "sha256": "f63a069210305866dd215982a660ad7083a3d4eaf6a314a431963ea536c3c53f",
+          "lines": [
+            48,
+            54
+          ]
+        }
+      ],
+      "residual": [
+        "This digest has no sha256: prefix, unlike anti-skill DIGEST_PATTERN."
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "EvaluationCase is a frozen case id, role, prompt, and expected text.",
+      "scope": "learning evaluation case",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/evaluation_case.py",
+          "sha256": "5fa46d0b9c87f9c449d9884ebfd80815c90a5e558b08f3079ec01c40ac84aa56",
+          "lines": [
+            19,
+            24
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "EvaluationObservation is frozen output text plus the tuple of invoked names.",
+      "scope": "learning evaluation observation",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/evaluation_observation.py",
+          "sha256": "71075ee21aa780a90c4c9ba34050d57b08fc6d7904cac07b5abf0d00181c71f4",
+          "lines": [
+            19,
+            21
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "EvaluationPort is a trusted evaluator supplied independently of the candidate's edits.",
+      "scope": "learning evaluation port",
+      "dependencies": [
+        "EvaluationCase",
+        "CallerContext",
+        "LearningCandidate"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/evaluation_port.py",
+          "sha256": "4a1a8ef516d95c1e4f26329574709ae45d8591640c7320b40720f623a084f0d2",
+          "lines": [
+            22,
+            37
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "ExperimentSpecV1 pins schema v1, equates budget id with campaign id, fixes the model pair, and sets ceiling to the phase-cap sum.",
+      "scope": "harness experiment spec",
+      "dependencies": [
+        "PHASE_CAPS",
+        "require_digest"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/experiment_spec.py",
+          "sha256": "77145c5e1eb521a26f563a19c312a8f5724f29a76ede4b5164fbe2ea423e2be4",
+          "lines": [
+            28,
+            42
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/experiment_spec_v1.py",
+          "sha256": "262823af59a589211bcd1d4c533708a99d1733564d4bdb452c0e0e2751a95d50",
+          "lines": [
+            23,
+            37
+          ]
+        }
+      ],
+      "residual": [
+        "experiment_spec.py reads PHASE_CAPS from campaign_profile; experiment_spec_v1.py reads them from research_support."
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "FileChange requires string path and content and passes the path through validate_candidate_path.",
+      "scope": "learning file change",
+      "dependencies": [
+        "validate_candidate_path"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/file_change.py",
+          "sha256": "0000bb4a767cd8e8c5acd008bbb9e3b9cedb4b029ca037b007effe1cace20115",
+          "lines": [
+            22,
+            30
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A harness candidate's files must be exactly the allowed set, with bounded strategy, mutation, file bytes, and reentry JSON.",
+      "scope": "HarnessCandidateV1",
+      "dependencies": [
+        "ALLOWED_FILES",
+        "require_digest"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/harness_candidate.py",
+          "sha256": "a78eed31c28410b6bdcdead25ea143e5ea2f7b1af280e59635afc29dc9f10d36",
+          "lines": [
+            25,
+            42
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/harness_candidate_v1.py",
+          "sha256": "38a6a4ab93dca04838c6d761cade85d7c0b6b48a58c67ab8d6ea50981ee6bdea",
+          "lines": [
+            19,
+            38
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "freeze_metadata seals mappings, sequences, and sets; HarvestRecord stores that frozen metadata and unfreeze restores JSON values.",
+      "scope": "harvest record metadata",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/harvest_record.py",
+          "sha256": "236213ac334a95313a9b18e69c8efd1f1efed42b5e9675f2854b0752ce555f18",
+          "lines": [
+            16,
+            60
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Merkle v1 hashes path, digest, and size in order; v2 hashes length-delimited leaves, pairing nodes and promoting an odd leaf.",
+      "scope": "harvest merkle roots",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/harvest_record.py",
+          "sha256": "236213ac334a95313a9b18e69c8efd1f1efed42b5e9675f2854b0752ce555f18",
+          "lines": [
+            63,
+            115
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "HarvestSourceFile is a frozen relative path, file type, and raw content bytes.",
+      "scope": "harvest source inventory",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/harvest_source_file.py",
+          "sha256": "846a7baa7f427f4ed0e4c26bd8b3cd7ee176206f8c1c4aaa105dd9427feef84e",
+          "lines": [
+            8,
+            12
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "HarvestSourcePort may clear a root only against an exact verified path-to-digest inventory.",
+      "scope": "harvest source port",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/harvest_source_port.py",
+          "sha256": "618c7d34a3c8f05e93f4a53967d530942b4216e560527c150848102c04ede1d4",
+          "lines": [
+            10,
+            18
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "HarvestVaultPort is content-addressed put and get by sha256 plus snapshot save, list, and fetch.",
+      "scope": "harvest vault port",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/harvest_vault_port.py",
+          "sha256": "607193903b6ef783bfff45e1940ad784defc1369058f9436cfaa59125ac1f754",
+          "lines": [
+            10,
+            20
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Confirmation independence rejects empty, overlapping, mismatched, unpassed, or same-occurrence selection and confirmation receipts.",
+      "scope": "ConfirmationIndependencePolicy",
+      "dependencies": [
+        "EvaluationReceiptV1"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/incumbent_decision.py",
+          "sha256": "87429a20146e1f0e9e0fe3db157824c85312a2c53dc377198f7799b3107bc9fb",
+          "lines": [
+            19,
+            46
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Incumbent selection is previous on retain, or a distinct proposed candidate on confirmed improvement, with disjoint nonempty confirmation digests.",
+      "scope": "IncumbentDecisionV1",
+      "dependencies": [
+        "require_digest"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/incumbent_decision_v1.py",
+          "sha256": "8ab852c495b8ef954a44019ae6b7c39ad7a34cb7356d9a349386b7ff0e7379a0",
+          "lines": [
+            21,
+            47
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The learning module states that its contracts are evidence-bound and have authority effect None.",
+      "scope": "autopoiesis learning barrel",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning.py",
+          "sha256": "0c008e5c90a8249a880f5018d1ca9f27a778397790f90e067aa8dc91a287a19c",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-24",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "LearningBlocked means a prerequisite or sufficient independent evidence is unavailable.",
+      "scope": "learning refusal",
+      "dependencies": [
+        "DomainError"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_blocked.py",
+          "sha256": "d3d4379d1e760a16a5e03cbd96cd7bc513042c786678e1c2ee52b9c91f197ec9",
+          "lines": [
+            19,
+            20
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LearningCommandError is an autopoiesis error for a child command that completed unsuccessfully.",
+      "scope": "learning command failure",
+      "dependencies": [
+        "AutopoiesisError"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_command_error.py",
+          "sha256": "ed5a2f458998fe06a06a9cd148c2252834519693fbf24e7713eb2fa37fd691c7",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-26",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "LearningPathError is an autopoiesis error when an external candidate names a forbidden workspace path.",
+      "scope": "learning path refusal",
+      "dependencies": [
+        "AutopoiesisError"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_path_error.py",
+          "sha256": "1ca249ba0b6d1140fa980c685fdc1cd0d8b04f1e7b7c84e572ad901cf7b3c630",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-27",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Learner version is autop-learning-v1; kinds are RULE, SKILL, AGENT, WORKFLOW, and CODE_GATE; outcomes are NO_CHANGE, BLOCKED, FAILED, and VALIDATED.",
+      "scope": "learning vocabulary",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_common.py",
+          "sha256": "59bff407877f81fe6a7b8ab0c62d464bd65e26697e89c29ca0bc15adfe96b74c",
+          "lines": [
+            29,
+            31
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_support.py",
+          "sha256": "b91f9f628570115f658ecc8540511415f1d342c2f08a8cfd1230f8074693dbc5",
+          "lines": [
+            27,
+            29
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Learning digest is sha256 of sorted compact JSON, and artifact text digest normalizes CRLF to LF after a UTF-8 check.",
+      "scope": "learning canonical digest",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_common.py",
+          "sha256": "59bff407877f81fe6a7b8ab0c62d464bd65e26697e89c29ca0bc15adfe96b74c",
+          "lines": [
+            13,
+            26
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_support.py",
+          "sha256": "b91f9f628570115f658ecc8540511415f1d342c2f08a8cfd1230f8074693dbc5",
+          "lines": [
+            11,
+            24
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-29",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Candidate paths forbid backslashes, absolute form, drive colons, dot segments, and parent traversal.",
+      "scope": "validate_candidate_path",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_common.py",
+          "sha256": "59bff407877f81fe6a7b8ab0c62d464bd65e26697e89c29ca0bc15adfe96b74c",
+          "lines": [
+            40,
+            58
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A learning candidate needs a closed kind, unique string changes, an artifact among those paths, a kind prefix, and trigger terms of length at least three.",
+      "scope": "LearningCandidate",
+      "dependencies": [
+        "KINDS",
+        "FileChange"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_candidate.py",
+          "sha256": "b4a8cf95c79f1b3a6d72068601f805bd4994074e1733b45d95970c05c8edb339",
+          "lines": [
+            32,
+            64
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-31",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Lesson id digests kind plus casefolded lesson text; candidate id digests the candidate without source hashes or rationale.",
+      "scope": "LearningCandidate identity",
+      "dependencies": [
+        "digest"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_candidate.py",
+          "sha256": "b4a8cf95c79f1b3a6d72068601f805bd4994074e1733b45d95970c05c8edb339",
+          "lines": [
+            66,
+            75
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-32",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "In learning_episode.py, source bundle id digests source sha256 values only, while episode id aliases the ingestion key.",
+      "scope": "LearningEpisodeV1 in learning_episode.py",
+      "dependencies": [
+        "digest",
+        "EvidenceSource"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_episode.py",
+          "sha256": "48f273556218c63c59b09bd7370136282c2da854a5286d53f69f5f99b4053c90",
+          "lines": [
+            34,
+            72
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-33",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "In learning_episode_v1.py, both source bundle id and episode id alias the ingestion key of sources, revision, and origin.",
+      "scope": "LearningEpisodeV1 in learning_episode_v1.py",
+      "dependencies": [
+        "digest"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_episode_v1.py",
+          "sha256": "694a169f60736c7e9799dfa5064a8ba194ab0c4cdd8dc35d41f94b6a7b6af532",
+          "lines": [
+            34,
+            70
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "MinedAntibody records failure class, pattern, fixtures, and evidence sha256, and to_dict forces pharmacy status candidate.",
+      "scope": "mined antibody",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/mined_antibody.py",
+          "sha256": "5f53e5d1318b462d817ccda8f3fa572ae5fb4d88a0b91e47e193a83ae73c7a02",
+          "lines": [
+            9,
+            43
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-35",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "MinedSkillProposal freezes source artifacts and suggested checks into tuples and defaults authority effect to None.",
+      "scope": "mined skill proposal",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/mined_skill_proposal.py",
+          "sha256": "17f1bdb9c17876b1ae13cb5b06f6638e3cae870dce1b5bbffcc4b4cd32a81d9f",
+          "lines": [
+            7,
+            23
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-36",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ParentBudget exposes remaining_microusd as an integer property.",
+      "scope": "learning parent budget",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/parent_budget.py",
+          "sha256": "af6aea36ece12cd64cd3f7da8097dba4621444f423608bffad079bd821508427",
+          "lines": [
+            19,
+            20
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-37",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PharmacyCatalogPort loads a catalog, saves one antibody, and merges a sequence of antibodies.",
+      "scope": "pharmacy catalog port",
+      "dependencies": [
+        "MinedAntibody",
+        "ArtifactLocation"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/pharmacy_catalog_port.py",
+          "sha256": "83254cea64f8b79e59cb07465bf50b3c219f9a0f5f4ef479db4dffd889eb7816",
+          "lines": [
+            10,
+            17
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-38",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Autopoiesis ports separate harvest vault storage, pharmacy catalog persistence, and the proposed skills register.",
+      "scope": "autopoiesis ports module",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/ports.py",
+          "sha256": "12846e192a015e21394b6a109219a0bce37862420678c8897c7b2ab146cd7313",
+          "lines": [
+            3,
+            10
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-39",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LearningSessionPort looks up and records lessons and finishes a receipt inside the current atomic store transaction.",
+      "scope": "learning session port",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_session_port.py",
+          "sha256": "5daa6778a6db015204ced17c03fc0e0e39c337fa75b0bd77cd4909c7016d59b2",
+          "lines": [
+            21,
+            30
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-40",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LearningStorePort exposes a harvest vault and enqueues, runs serially, and finishes a learning receipt.",
+      "scope": "learning store port",
+      "dependencies": [
+        "HarvestVaultPort",
+        "LearningEpisodeV1"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_store_port.py",
+          "sha256": "c7bd862a5cd5ce8e3b2d2eda9990b2efee3cfdec36455e371564c8c3af444c79",
+          "lines": [
+            22,
+            35
+          ]
+        }
+      ],
+      "assumptions": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0274-41",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LearningWorkspacePort catalogs an episode, prepares and applies a candidate, and verifies a revision.",
+      "scope": "learning workspace port",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_workspace_port.py",
+          "sha256": "fbd586140b610c45517611c9bedef7bd5ecf56dac99e0f30d96a51f747bd5940",
+          "lines": [
+            21,
+            33
+          ]
+        }
+      ],
+      "assumptions": [],
+      "dependencies": [],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0274-X01",
+      "statement": "learning_episode.py defines source_bundle_id as a sources-only digest, while learning_episode_v1.py aliases it to ingestion_key, which also binds revision and origin.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_episode.py",
+          "sha256": "48f273556218c63c59b09bd7370136282c2da854a5286d53f69f5f99b4053c90",
+          "lines": [
+            34,
+            47
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_episode_v1.py",
+          "sha256": "694a169f60736c7e9799dfa5064a8ba194ab0c4cdd8dc35d41f94b6a7b6af532",
+          "lines": [
+            34,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operads-B0274-X02",
+      "statement": "The two LearningEpisodeV1 episode_digest payloads disagree on revision key name, source tuple shape, and whether caller references are included.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_episode.py",
+          "sha256": "48f273556218c63c59b09bd7370136282c2da854a5286d53f69f5f99b4053c90",
+          "lines": [
+            50,
+            64
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_episode_v1.py",
+          "sha256": "694a169f60736c7e9799dfa5064a8ba194ab0c4cdd8dc35d41f94b6a7b6af532",
+          "lines": [
+            45,
+            62
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/__init__.py",
+      "lines": [
+        1,
+        28
+      ],
+      "kind": "boilerplate",
+      "note": "Bounded-context re-export list without local rules."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/antibody_candidate.py",
+      "lines": [
+        1,
+        10
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports MinedAntibody; no local fields or gates."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/entities.py",
+      "lines": [
+        1,
+        33
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports harvest and mined entities and merkle helpers."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/entities_support.py",
+      "lines": [
+        1,
+        6
+      ],
+      "kind": "boilerplate",
+      "note": "Import preamble only; no definitions."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_evaluation.py",
+      "lines": [
+        1,
+        12
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports evaluation case, observation, and reviewed lesson."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning_ports.py",
+      "lines": [
+        1,
+        28
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports learning ports and blocked/budget types."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/ports_support.py",
+      "lines": [
+        1,
+        5
+      ],
+      "kind": "boilerplate",
+      "note": "Import preamble only; no definitions."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/learning.py",
+      "lines": [
+        4,
+        33
+      ],
+      "kind": "boilerplate",
+      "note": "Import list after the evidence-bound fence string."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/autopoiesis/ports.py",
+      "lines": [
+        12,
+        20
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports the port types named in the module docstring."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/anti_skills/subject.py",
+      "lines": [
+        1,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Module banner only."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/anti_skills/verified_registry.py",
+      "lines": [
+        1,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Module banner only."
+    }
+  ]
+}

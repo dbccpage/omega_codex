@@ -1,0 +1,708 @@
+{
+  "batch_id": "B0100",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0100-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Bound to a run id, so a receipt from one run cannot license another.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::AcceptedIntakeReceipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            136,
+            153
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Deserialize WAS derived, which made admit()'s checks bypassable: private fields do not stop serde, so serde_json::from_str::<AcceptedIntakeReceipt>(..) minted a receipt with an EMPTY witness_certificate and next_carrier -- precisely the two conditions admit() exists to reject.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::AcceptedIntakeReceipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            136,
+            153
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An earlier revision compared against a caller-supplied target_ngd, so echoing the source value minted preserved = true.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::from_measurement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            227,
+            236
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A non-empty loss ledger also blocks preservation: an adapter that reports loss has not preserved the residual, whatever the numbers say.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::from_measurement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            227,
+            236
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-05",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Under the Outer Boundary Closure Invariant the input surface does not need sealing \u2014 verify recomputes every discriminating field from it.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::RawEvidencePacket",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            276,
+            288
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A lie here is detected, never carried forward.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::RawEvidencePacket",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            276,
+            288
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The packet cannot omit them, which is what makes monotonicity real rather than voluntary.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::RefusalStore",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            346,
+            348
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Where no trusted verifier is wired, verification refuses rather than fabricating a fact from the packet.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2::RefusingVerifierSuite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "sha256": "9481286f8405c864421e77b183638bed0f17db6732d90a20453d23e348d2865e",
+          "lines": [
+            361,
+            367
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The in-memory index is rebuilt from disk, never carried across, so a process restart cannot lose a refusal.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            1,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "What this does NOT establish \u2014 the truncation gap.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            1,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Present in every record so a foreign log cannot be mistaken for a refusal log.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store::REFUSAL_RECORD_SCHEMA",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            54,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A witness to how much of the log had been written at a point in time.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store::RefusalStorePin",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            94,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Carrying one forward is what turns \"the chain is internally consistent\" into \"the chain still contains everything it contained before\".",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store::RefusalStorePin",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            94,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Open (creating if absent) and rebuild the index from disk.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store::open",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            124,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Does not detect tail truncation \u2014 see the module docs and Self::open_pinned.",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store::open",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            124,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses on truncation (fewer records than pinned) and on divergence (the record at the pinned position no longer has the pinned digest).",
+      "scope": "omega_local_green_global_red_lggr::verified_continuation_context_v2_refusal_store::open_pinned",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+          "sha256": "bf4beda4a122d48ea04b04a96308a6ab5f75a25b741b981ee9e5b0c80b6bea7d",
+          "lines": [
+            133,
+            137
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Endpoint audit for supplied traces under the default finite budget.",
+      "scope": "omega_local_green_global_red_lggr::witnesses",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/witnesses.rs",
+          "sha256": "bfdc6946bd0d7f9cbca653864e7d8c83d8a35e20ebc61df70507960c2c872ee5",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The full Python audit wire format also binds policy and input digests.",
+      "scope": "omega_local_green_global_red_lggr::witnesses",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/witnesses.rs",
+          "sha256": "bfdc6946bd0d7f9cbca653864e7d8c83d8a35e20ebc61df70507960c2c872ee5",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-19",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Replay a connected, observed trace on states 0 through 2, checking each step and the absolute net change against the default endpoint budget.",
+      "scope": "omega_local_green_global_red_lggr::witnesses::audit_history",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/witnesses.rs",
+          "sha256": "bfdc6946bd0d7f9cbca653864e7d8c83d8a35e20ebc61df70507960c2c872ee5",
+          "lines": [
+            102,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses state_id must be a nonempty string; witness_id must be a nonempty string; state is outside the default budget domain; state has conflicting values; duplicate witness ID; witness does not start at the previous endpoint.",
+      "scope": "omega_local_green_global_red_lggr::witnesses::BudgetAuditError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/witnesses.rs",
+          "sha256": "bfdc6946bd0d7f9cbca653864e7d8c83d8a35e20ebc61df70507960c2c872ee5",
+          "lines": [
+            30,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Check MCP tool listings against a signed capability registry.",
+      "scope": "omega_mcp_client::mcp_listing_check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/bin/mcp_listing_check.rs",
+          "sha256": "f3a7a4124eeed18c933c41757696921701a5d89403212932da5815576b389286",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Exit 0 when every listed tool is admitted, 2 when any is refused, 1 on a setup error.",
+      "scope": "omega_mcp_client::mcp_listing_check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/bin/mcp_listing_check.rs",
+          "sha256": "f3a7a4124eeed18c933c41757696921701a5d89403212932da5815576b389286",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A tool the registry has never approved is refused as UNREGISTERED.",
+      "scope": "omega_mcp_client",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/lib.rs",
+          "sha256": "6ae2c3f92322d76bbe0c257c71248cb945affb85a24dc4404df44010ed64a271",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0100-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An approved tool whose listing changed by one byte is refused as RUG_PULL (capability_digest_mismatch) until it is approved again.",
+      "scope": "omega_mcp_client",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/lib.rs",
+          "sha256": "6ae2c3f92322d76bbe0c257c71248cb945affb85a24dc4404df44010ed64a271",
+          "lines": [
+            1,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+      "lines": [
+        47,
+        53
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+      "lines": [
+        976,
+        976
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+      "lines": [
+        977,
+        977
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+      "lines": [
+        978,
+        978
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+      "lines": [
+        979,
+        979
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+      "lines": [
+        981,
+        981
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+      "lines": [
+        983,
+        992
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+      "lines": [
+        46,
+        52
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+      "lines": [
+        248,
+        248
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_local_green_global_red_lggr/src/witnesses.rs",
+      "lines": [
+        6,
+        9
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_mcp_client/src/bin/mcp_listing_check.rs",
+      "lines": [
+        13,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    }
+  ]
+}

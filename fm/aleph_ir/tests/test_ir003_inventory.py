@@ -173,6 +173,23 @@ class TestDeletedSourceReconciliation(InventoryCase):
             self.assertFalse(rec.stale, rel)
             self.assertEqual(rec.compile_status, "ok", rel)
 
+    def test_walk_yields_then_raises_deletes_nothing(self):
+        self.inv.scan(self.root, **self.kw)
+        self.mark_all_ok()
+
+        def walk(_self, root):
+            yield PATHS[0]
+            raise OSError("interrupted after one file")
+
+        with mock.patch.object(Inventory, "_walk", walk):
+            with self.assertRaises(OSError):
+                self.inv.scan(self.root, **self.kw)
+        for rel in PATHS:
+            rec = self.inv.get(rel)
+            self.assertEqual(rec.classification, "ok", rel)
+            self.assertFalse(rec.stale, rel)
+            self.assertEqual(rec.compile_status, "ok", rel)
+
     def test_different_root_absent_records_out_of_scope(self):
         # DB is scoped to one root_id: scanning another root must not
         # reconcile (delete) the first root's absent records.  The

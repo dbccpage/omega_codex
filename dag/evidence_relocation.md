@@ -6,7 +6,7 @@ The [Lean directory](../lean4/) contains the 663 Lean sources formerly under `da
 
 Four later Lean sources from main revision `1ec5acfacd0a67b880f4ed90804824a13fc00eae` bring the total to 667. The rational-gate audit and its [333-row input worksheet](../lean4/DerivationSources/Integration/Agent3GradeOneFixtures/WORKSHEET.tsv) retain their relative paths.
 
-Run `python apps/codex_search/atlas/verify_derivation_sources.py` at the repository root to compare the working sources with their original Git blobs and replay the 337 recovered-source SHA-256 entries. The external source map and paper inventory are read at their capture revision, `3445e56f`. The native DAG lists the active Lean receipts. Where the relocation table already binds an older registered receipt, its successor lives under `evidence/source_layout/`.
+Run `python omega_engine_applications/omega_codex_apps/codex_search/atlas/verify_derivation_sources.py` at the repository root to compare the working sources with their original Git blobs and replay the 337 recovered-source SHA-256 entries. The external source map and paper inventory are read at their capture revision, `3445e56f`. The native DAG lists the active Lean receipts. Where the relocation table already binds an older registered receipt, its successor lives under `evidence/source_layout/`.
 
 The LGGR custody checks recover the historical Rust implementations by restoring the original spelling of quoted Lean paths. The [paired test digests](../anomalon/omega_engine/operations/operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv) identify the historical and current test programs wherever a custody manifest binds the test source itself. Their manifests retain the original hashes. The [native replay receipts](derivations/integration/verification/evidence/gated_execution_receipts/current/) record the enabled suites against their current inputs.
 
@@ -20,7 +20,7 @@ The active L1-to-L2, finite-QM structure, Majorana, and computation derivations 
 `08_l1_to_l2`, `16_finite_qm_structure`, `28_majorana`, and `29_computation`.
 The [path table](derivation_layout.tsv) maps names from Omega revision
 `714354738eb95173dda0672fcc150c34e061dfdf` to the current files and records their original Git blob IDs.
-The [path table](derivation_layout.tsv) gives the destination for each retired path on this branch. The [file index](../atlas/derivation_files.html) is tied to its published revision. To generate the index and offline ZIP for the checked-out revision, run `python -B apps/codex_search/atlas/refresh_wall_atlas.py --revision HEAD --zip omega-codex-wall-atlas.zip`.
+The [path table](derivation_layout.tsv) gives the destination for each retired path on this branch. The [file index](../atlas/derivation_files.html) is tied to its published revision. To generate the index and offline ZIP for the checked-out revision, run `python -B omega_engine_applications/omega_codex_apps/codex_search/atlas/refresh_wall_atlas.py --revision HEAD --zip omega-codex-wall-atlas.zip`.
 
 The 43 Majorana entries with identical content share a current path. In four other Majorana entries the
 two versions differ. One finite-QM pair differs in its line endings. For each of those five pairs, the table

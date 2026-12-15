@@ -23,16 +23,16 @@ For a lesson using the curriculum, give two readers the same claim string from P
 
 ## Replay the reading editions
 
-Use Python 3.12 from the Omega repository root. The verifier runs each archived Python suite, compares its JSON stdout with the stored bytes after converting stdout line endings to LF, and checks the hashes in the reading-edition receipt. Paper 010 also enumerates all 256 eight-step schedules. Both editions also replay the institutional encounter suite for the AND and teaching examples. They check their archived Lean source, printed declaration names and axiom transcripts. The historical kernel runs used Lean 4.35.0. Omega's selected formal reconstruction has its own Lean 4.33.0 receipt. [Reading-edition verifier](../../../apps/codex_papers/check_reading_edition.py) · [Omega formal receipt](../../../dag/derivations/cw_migration/evidence/papers009to014_verification.json)
+Use Python 3.12 from the Omega repository root. The verifier runs each archived Python suite, compares its JSON stdout with the stored bytes after converting stdout line endings to LF, and checks the hashes in the reading-edition receipt. Paper 010 also enumerates all 256 eight-step schedules. Both editions also replay the institutional encounter suite for the AND and teaching examples. They check their archived Lean source, printed declaration names and axiom transcripts. The historical kernel runs used Lean 4.35.0. Omega's selected formal reconstruction has its own Lean 4.33.0 receipt. [Reading-edition verifier](../../../omega_engine_applications/omega_codex_apps/codex_papers/check_reading_edition.py) · [Omega formal receipt](../../../dag/derivations/cw_migration/evidence/papers009to014_verification.json)
 
 ```sh
-python -B apps/codex_papers/check_reading_edition.py 010
+python -B omega_engine_applications/omega_codex_apps/codex_papers/check_reading_edition.py 010
 ```
 
 Paper 009 also imports the original `witnessed_decisions` reference package. With a read-only checkout of the source revision above at `../cognitive_warfare`, run the command below. Only the eight Python files in that package are needed. The verifier checks their hashes against the migration inventory before executing the paper's suites. The corresponding Omega Rust replay lives in the cognitive warfare crate. [Pinned reference package](https://github.com/dbccpage/cognitive_warfare/tree/75e7487a7929ebeb6981f15624eef2b860ad0978/dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions) · [Rust replay](../../../code/rust/cognitive_warfare/bin/replay_papers_009_011.rs)
 
 ```sh
-python -B apps/codex_papers/check_reading_edition.py 009 --legacy-parent ../cognitive_warfare/dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101
+python -B omega_engine_applications/omega_codex_apps/codex_papers/check_reading_edition.py 009 --legacy-parent ../cognitive_warfare/dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101
 ```
 
 For the AND and teaching examples cited in the papers, the institutional study supplies a separate replay at its published head. Its six export checks and its eight-volume source comparison have different inputs and results. [Study replay](institutional_knowledge_transfer/README.md#replay)

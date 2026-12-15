@@ -1,0 +1,954 @@
+{
+  "batch_id": "B0380",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0380-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Proposal-token Jaccard distance is exact Rational64 under I_float_metric: one minus intersection over union, or zero on an empty union.",
+      "scope": "stage oscillation distance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+          "sha256": "c82d66264be7d1143958a0f20c41b86141e0bd87d81167c3a4b6e06aba50ab42",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+          "sha256": "c82d66264be7d1143958a0f20c41b86141e0bd87d81167c3a4b6e06aba50ab42",
+          "lines": [
+            27,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A scene's first proposal does not trip. Later sub-threshold distance without progress trips at max stagnant turns. Threshold outside [0, 1], nonpositive turns, or count overflow is refused.",
+      "scope": "stage oscillation detector",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+          "sha256": "c82d66264be7d1143958a0f20c41b86141e0bd87d81167c3a4b6e06aba50ab42",
+          "lines": [
+            63,
+            86
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+          "sha256": "c82d66264be7d1143958a0f20c41b86141e0bd87d81167c3a4b6e06aba50ab42",
+          "lines": [
+            96,
+            136
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Reset clears per-scene proposal history, stagnant counts, and the trip flag, and restores last distance to one.",
+      "scope": "stage oscillation detector",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+          "sha256": "c82d66264be7d1143958a0f20c41b86141e0bd87d81167c3a4b6e06aba50ab42",
+          "lines": [
+            139,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The oscillation fence denies authority promotion outside declared finite bounds.",
+      "scope": "oscillation fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+          "sha256": "c82d66264be7d1143958a0f20c41b86141e0bd87d81167c3a4b6e06aba50ab42",
+          "lines": [
+            150,
+            151
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Closed challenge kinds are COUNTERMODEL, LOGIC, OWNERSHIP, PROVENANCE, REPLAY, SECURITY, and TEST. Blocking is an exact boolean and evidence digests are required.",
+      "scope": "stage challenge packet",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+          "sha256": "97ab5fd08fb464d92dd55d3175b249a1b18db17692154db3de852fa2fc67ac2e",
+          "lines": [
+            8,
+            23
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+          "sha256": "97ab5fd08fb464d92dd55d3175b249a1b18db17692154db3de852fa2fc67ac2e",
+          "lines": [
+            32,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A candidate proposal requires nonempty artifact digests and nonempty nonclaims under schema omega.oeas.candidate-proposal.v1.",
+      "scope": "stage candidate proposal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+          "sha256": "97ab5fd08fb464d92dd55d3175b249a1b18db17692154db3de852fa2fc67ac2e",
+          "lines": [
+            74,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A licensed workflow plan must remain PROPOSED, with unique scene-seat assignments and nonempty normalized operation ids, under omega.oeas.licensed-workflow-plan.v1.",
+      "scope": "stage licensed workflow plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+          "sha256": "97ab5fd08fb464d92dd55d3175b249a1b18db17692154db3de852fa2fc67ac2e",
+          "lines": [
+            115,
+            162
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A work packet requires nonempty acceptance criteria and budget units from 1 through 1000000 under omega.oeas.work-packet.v1.",
+      "scope": "stage work packet",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+          "sha256": "97ab5fd08fb464d92dd55d3175b249a1b18db17692154db3de852fa2fc67ac2e",
+          "lines": [
+            172,
+            216
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Agent result status must belong to RESULT_STATUSES. Digest lists may be empty. The envelope schema is omega.oeas.agent-result.v1.",
+      "scope": "stage agent result",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+          "sha256": "97ab5fd08fb464d92dd55d3175b249a1b18db17692154db3de852fa2fc67ac2e",
+          "lines": [
+            244,
+            266
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The packet fence denies authority promotion outside declared finite bounds.",
+      "scope": "packet fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+          "sha256": "97ab5fd08fb464d92dd55d3175b249a1b18db17692154db3de852fa2fc67ac2e",
+          "lines": [
+            272,
+            273
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A seat-turn request digest is sha256 of canonical JSON covering prompt fields and the SHA-256 of the context bytes.",
+      "scope": "stage seat turn request",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/ports.rs",
+          "sha256": "a831eb95c963d3b52a6ce192bd3c5ad521dfe85eab97a880a15be0d9db136fa5",
+          "lines": [
+            28,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Reply model, provider, and request digest must be absent or nonempty. Usage values must be nonnegative exact integers. Otherwise the reply is REPLY_INVALID.",
+      "scope": "stage seat turn reply",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/ports.rs",
+          "sha256": "a831eb95c963d3b52a6ce192bd3c5ad521dfe85eab97a880a15be0d9db136fa5",
+          "lines": [
+            69,
+            92
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Seat, model, valuator, continuation, and scheduler behavior is injected through ports. The scheduler plan defaults to None.",
+      "scope": "stage ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/ports.rs",
+          "sha256": "a831eb95c963d3b52a6ce192bd3c5ad521dfe85eab97a880a15be0d9db136fa5",
+          "lines": [
+            96,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An adapter ExecutionInterruption must propagate past seat error conversion.",
+      "scope": "stage execution interruption",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/ports.rs",
+          "sha256": "a831eb95c963d3b52a6ce192bd3c5ad521dfe85eab97a880a15be0d9db136fa5",
+          "lines": [
+            150,
+            154
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The port fence denies authority promotion outside declared finite bounds.",
+      "scope": "port fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/ports.rs",
+          "sha256": "a831eb95c963d3b52a6ce192bd3c5ad521dfe85eab97a880a15be0d9db136fa5",
+          "lines": [
+            158,
+            159
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Progress counters are integers from 0 through 1000000 under omega.oeas.progress-measure.v1. A caller flag differing from any positive counter is refused, then the derived flag is bound.",
+      "scope": "stage progress measure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            17,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stop bounds max_scene_steps, max_dry_rounds, and max_total_budget are integers from 1 through 1000000, and stop_on_statuses must be a nonempty identifier list.",
+      "scope": "stage stop condition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            64,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Visit counts must be a nonempty tuple sorted by unique scene id, and each count is an integer from 1 through 64.",
+      "scope": "stage scene visits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            86,
+            88
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            105,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Run terminal status is closed to RUNNING, COMPLETED, HOLD, REFUSE, or EXHAUSTED. Result ids and progress measure ids must have equal length.",
+      "scope": "stage swarm run state",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            126,
+            161
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SELECT must name one frontier candidate. HOLD and REFUSE cannot name a selected candidate. Evidence digests and nonclaims are both required.",
+      "scope": "stage candidate selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            186,
+            216
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Receipt results and progress measures must match in length. Causal result ids must equal stored order and the final state's result ids. Terminal cause is empty, halt, or stall.",
+      "scope": "stage swarm run receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            256,
+            302
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-22",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "with_terminal_status copies state, clears state_id, and rebinds it. The source stays RUNNING while COMPLETED rebinds, and NOT_A_STATUS is refused.",
+      "scope": "stage terminal status rebind",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            167,
+            176
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            454,
+            464
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The run-state fence denies authority promotion outside declared finite bounds.",
+      "scope": "run state fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+          "sha256": "24ab3580c739999ad75274b04659103e31fe064bf1f52eda7ea6d68f6331e55b",
+          "lines": [
+            308,
+            309
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-24",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A missing continuation port is OEAS_CONTINUATION_MISSING. Halt zeroes remaining budget and sets EXHAUSTED when results are empty, otherwise COMPLETED.",
+      "scope": "stage swarm continuation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            33,
+            58
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A proposal must name the received work packet and supply a DDA step. Valuation must match candidate, epoch, probes, and weights, or the named binding mismatch is refused.",
+      "scope": "stage swarm bindings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            61,
+            90
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            114,
+            135
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Changed state is recorded only when delta phi is negative. Refined residual is recorded when pre and post residuals differ. Progress authority effect stays None.",
+      "scope": "stage swarm progress",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            138,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Letter M yields REFUSE, NON_INCREASING yields PASS, and every other valuation yields HOLD. A stall after a non-refusal forces HOLD and terminal cause stall.",
+      "scope": "stage swarm status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            183,
+            207
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            352,
+            358
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "REFUSE with rollback enabled rolls the DDC sink back by one recorded step.",
+      "scope": "stage swarm rollback",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            210,
+            225
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A present runtime epoch must match the packet, else EVALUATOR_EPOCH_BINDING_MISMATCH. The receipt authority effect is None, and validate failure is OEAS_RECEIPT_BUILD_REFUSED.",
+      "scope": "stage swarm receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            422,
+            429
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            460,
+            481
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-30",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Missing model, valuator, or scheduler ports refuse OEAS_MODEL_MISSING, OEAS_VALUATOR_MISSING, or OEAS_SCHEDULER_MISSING. Scheduler start failure is OEAS_SCHEDULER_START_REFUSED.",
+      "scope": "stage swarm missing ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            108,
+            132
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            325,
+            329
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            437,
+            439
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0380-31",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The run-swarm fence denies authority promotion outside declared finite bounds.",
+      "scope": "run swarm fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+          "sha256": "329e8804f58a6e1deb5ae9dfd3598cf7ac1d219b4fd1c1e67ede21eedf81026c",
+          "lines": [
+            486,
+            487
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+      "lines": [
+        148,
+        148
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/oscillation.rs",
+      "lines": [
+        153,
+        270
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord217f894f capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+      "lines": [
+        270,
+        270
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/packets.rs",
+      "lines": [
+        275,
+        392
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord95cb5f91 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/ports.rs",
+      "lines": [
+        156,
+        156
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/ports.rs",
+      "lines": [
+        161,
+        278
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord41747cfb capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+      "lines": [
+        306,
+        306
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run.rs",
+      "lines": [
+        311,
+        428
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordca5b7061 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+      "lines": [
+        484,
+        484
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/stage/run_swarm.rs",
+      "lines": [
+        489,
+        606
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordcb0516e7 capacity scaffold."
+    }
+  ]
+}

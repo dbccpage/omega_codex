@@ -1,0 +1,9 @@
+id: gr
+estate_paths:
+  - omega_engine/research/published/010_general_relativity
+extra_obligation_kinds:
+  - prose_proof
+  - code_test
+default_lanes: [prose, py]
+authority_effect: "None"
+notes: GR programme host profile (skill rip-program-gr).

@@ -1,0 +1,395 @@
+{
+  "batch_id": "B0453",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0453-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Preparing and replaying a Woland model contribution through PFP performs no provider dispatch or host effects.",
+      "scope": "teamwork PFP",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [1, 3]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A PFP attempt id must be the action id plus 0, 1, 2, or 3, and the prepared turn must match.",
+      "scope": "PFP attempt binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [25, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Observation replay uses actual bytes. Stored verdicts and role labels cannot admit prose.",
+      "scope": "teamwork observation replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [63, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A deterministic action must replay the Hella preflight. A host action must report execution_kind host.",
+      "scope": "deterministic and host checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [70, 88]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-05",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A retained PFP observation must keep host_tools_executed false, installed_changes false, and the checked proposal.",
+      "scope": "PFP observation match",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [106, 125]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "PFP preparation applies only to pfp communication, attempts 0 through 3, and the expected repair feedback.",
+      "scope": "prepare teamwork turn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [145, 153]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A v3 or v4 learn turn requires the host-read DDC procedure before Bezdomny is prepared.",
+      "scope": "Bezdomny PFP schema",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [171, 173]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Bounded preparation refuses a serialized context above 65536 UTF-8 bytes. The evidence view grants no authority.",
+      "scope": "bounded PFP context",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_pfp.py",
+          "sha256": "bc70afe49a799b11b670a8827965007beb37d70507e85812227b0fa6316de0d0",
+          "lines": [250, 269]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A retinue schedule keeps the closed 22-role roster, one policy per seat, and AuthorityEffect None. No schedule means the full retinue.",
+      "scope": "retinue schedule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_schedule.py",
+          "sha256": "2e762d8d6586290374bd82dd35e24ea1432886273716617b8991da8b17952500",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Hella, Azazello, Jeremy, Koroviev, Woland, and Bezdomny stay always-on with chain view.",
+      "scope": "required schedule seats",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_schedule.py",
+          "sha256": "2e762d8d6586290374bd82dd35e24ea1432886273716617b8991da8b17952500",
+          "lines": [18, 21]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_schedule.py",
+          "sha256": "2e762d8d6586290374bd82dd35e24ea1432886273716617b8991da8b17952500",
+          "lines": [44, 52]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A seat decision returns None when the seat runs, or a skip reason. Replay uses the run's own history.",
+      "scope": "schedule seat decision",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_schedule.py",
+          "sha256": "2e762d8d6586290374bd82dd35e24ea1432886273716617b8991da8b17952500",
+          "lines": [4, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_schedule.py",
+          "sha256": "2e762d8d6586290374bd82dd35e24ea1432886273716617b8991da8b17952500",
+          "lines": [62, 65]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Compiling a schedule refuses unknown keys and unknown roles. Thompson sampling requires exact costs and refuses a float.",
+      "scope": "schedule compilation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_schedule.py",
+          "sha256": "2e762d8d6586290374bd82dd35e24ea1432886273716617b8991da8b17952500",
+          "lines": [88, 97]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/teamwork_schedule.py",
+          "sha256": "2e762d8d6586290374bd82dd35e24ea1432886273716617b8991da8b17952500",
+          "lines": [123, 125]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Under swarm_type thanatos, Woland delegates to the Thanatos Council and seals a security receipt with AuthorityEffect None.",
+      "scope": "thanatos bout",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/thanatos_bout_use_case.py",
+          "sha256": "c729a4a184d615d2a80e2280dc6b673b5a74d0aff43d96b5ab632c361d130639",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-14",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "The thanatos receipt is always SECURITY_CONTAINMENT_SEALED, HOLD, and BOUNDED_RESIDUAL, with authority_effect None.",
+      "scope": "thanatos receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/thanatos_bout_use_case.py",
+          "sha256": "c729a4a184d615d2a80e2280dc6b673b5a74d0aff43d96b5ab632c361d130639",
+          "lines": [364, 368]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/thanatos_bout_use_case.py",
+          "sha256": "c729a4a184d615d2a80e2280dc6b673b5a74d0aff43d96b5ab632c361d130639",
+          "lines": [409, 419]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-15",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The thanatos summary hardcodes auth code ZD-30, delegation L3_logos_thanatos, and ephemeral_traces_zeroed true.",
+      "scope": "thanatos summary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/thanatos_bout_use_case.py",
+          "sha256": "c729a4a184d615d2a80e2280dc6b673b5a74d0aff43d96b5ab632c361d130639",
+          "lines": [392, 396]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The registered binary-whole-complement map flips each endpoint bit and preserves equality or inequality.",
+      "scope": "triangle witness rewrite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/triangle_transport.py",
+          "sha256": "07176219e01d0ef409f39ab40076aee59dd8764091315df0ce19b4b0cadfe881",
+          "lines": [33, 39]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The triangle checker must be the registered swarm_triangle module. A candidate that changes during the check is refused.",
+      "scope": "triangle fresh check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/triangle_transport.py",
+          "sha256": "07176219e01d0ef409f39ab40076aee59dd8764091315df0ce19b4b0cadfe881",
+          "lines": [46, 58]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0453-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Publication requires a fresh target check with the same edge truth. An existing output is refused. A failed check publishes no file.",
+      "scope": "triangle transport publication",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/triangle_transport.py",
+          "sha256": "07176219e01d0ef409f39ab40076aee59dd8764091315df0ce19b4b0cadfe881",
+          "lines": [84, 119]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/thanatos_bout_use_case.py",
+      "lines": [576, 576],
+      "kind": "hype",
+      "note": "Closing novella line says the output is consecrated."
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "batch_id": "B0460",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0460-01",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Maxent qubit expectations of 3/2 and -5/4 raise ValueError.",
+      "scope": "finite readout refusal tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/code/tests/test_qr_finite.py",
+          "sha256": "7101cb1cca2ac020cc283ccec5810c1f72c7c38b66a15084ec63e2cd8f53800c",
+          "lines": [103, 107]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "One authority envelope does not bind a differently named envelope. The effect name escalated raises ValueError.",
+      "scope": "finite authority envelope tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/code/tests/test_qr_finite.py",
+          "sha256": "7101cb1cca2ac020cc283ccec5810c1f72c7c38b66a15084ec63e2cd8f53800c",
+          "lines": [113, 123]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-03",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Claim, evidence, run, and authority stay apart and are never inferred from each other. A narrowed statement never closes the original.",
+      "scope": "swarm3 shared contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contract.md",
+          "sha256": "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+          "lines": [6, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-04",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A bounded check never supports all n. Running out of ideas, rounds, or budget is not a refutation. Authority here is none.",
+      "scope": "swarm3 shared contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contract.md",
+          "sha256": "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+          "lines": [9, 13]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-05",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Default runs do not execute the recorded Rust. Passing printed axioms does not show that the printed statement matches the frozen claim.",
+      "scope": "swarm3 answer rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contract.md",
+          "sha256": "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+          "lines": [22, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-06",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "ESTABLISHED and REFUTED in the JSON block are proposed verdicts. The controller still requires an independent claim-to-statement review.",
+      "scope": "swarm3 answer rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contract.md",
+          "sha256": "80ece565ca8ccc6af195b4a87396eacfb50eedec0a36693a89885f8ebe0f4df9",
+          "lines": [31, 34]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "These contracts grant no certification, execution, or promotion authority. AuthorityEffect and GenesisEffect are None.",
+      "scope": "woland typed boundary contracts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contracts.py",
+          "sha256": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A bool is refused where an exact int is required. Carrier values and canonical JSON refuse floats.",
+      "scope": "woland carrier validation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contracts.py",
+          "sha256": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
+          "lines": [80, 82]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contracts.py",
+          "sha256": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
+          "lines": [109, 109]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contracts.py",
+          "sha256": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
+          "lines": [132, 132]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-09",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Charged plus refunded microdollars must equal the reserved amount. A pre-dispatch refusal charges zero, refunds the reservation, and records no model call.",
+      "scope": "budget ledger settlement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contracts.py",
+          "sha256": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
+          "lines": [246, 255]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An unknown post-dispatch phase keeps the full charge, suppresses automatic refund, and counts one model call.",
+      "scope": "budget ledger settlement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/contracts.py",
+          "sha256": "2d37eb664e8282d918c684bef2a7f75464672ce5507f61fe2a00cdbb382b3dfa",
+          "lines": [257, 263]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-11",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The decomposition manifest has authority effect None and genesis effect None, and it supplies terms with zero premature source-file moves.",
+      "scope": "wave 1 decomposition manifest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/decomposition_manifest.yaml",
+          "sha256": "3a7e0c004b003dcea5b7f68a3cee026a124ef6021d0bc8dd3faec4ffa3564b44",
+          "lines": [4, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-12",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The sandbox stays fail-closed on POSIX and Windows until full operating-system isolation exists.",
+      "scope": "decomposition open decision W-05",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/decomposition_manifest.yaml",
+          "sha256": "3a7e0c004b003dcea5b7f68a3cee026a124ef6021d0bc8dd3faec4ffa3564b44",
+          "lines": [187, 189]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-13",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Retained controls record a negative in-prompt delta against host enforcement, zero of twenty-four error-free answers, and zero offline delivery delta.",
+      "scope": "decomposition negative controls",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/decomposition_manifest.yaml",
+          "sha256": "3a7e0c004b003dcea5b7f68a3cee026a124ef6021d0bc8dd3faec4ffa3564b44",
+          "lines": [197, 206]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-14",
+      "kind": "law",
+      "modality": "design",
+      "statement": "This pilot folder has AuthorityEffect None and does not alter dag, atlas, Lean, Rust, the other pilot, or anomalon.",
+      "scope": "DER-10568 unit catalogue pilot",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/README.md",
+          "sha256": "5549c92b84608c2654154dc146244a919a60301dd8b754a90d5f9d520438d87a",
+          "lines": [5, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-15",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Pilot checks use exact integers, zero floats, and zero unsafe blocks. Lean axioms stay inside propext and Quot.sound, with no classical choice.",
+      "scope": "DER-10568 pilot terms",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/README.md",
+          "sha256": "5549c92b84608c2654154dc146244a919a60301dd8b754a90d5f9d520438d87a",
+          "lines": [13, 15]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-16",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The pilot does not prove generalization on uncollected nodes and does not discharge M17 or DER-10568 inside Lean or Rust.",
+      "scope": "DER-10568 claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/README.md",
+          "sha256": "5549c92b84608c2654154dc146244a919a60301dd8b754a90d5f9d520438d87a",
+          "lines": [66, 66]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-17",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The pilot checker requires 26 retrieved files from both named vector stores, and every row needs a file id, filename, and 64-hex digest.",
+      "scope": "DER-10568 operad contract checker",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/harness/verify_operad_contracts.py",
+          "sha256": "c9181021272444b0b2d8e1f0e4604f86fee930a4dfbd595c947cf1a3375badcd",
+          "lines": [158, 166]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Pilot 2 must reproduce 3 failures, end with zero defects, raise zero false alarms, and succeed in two rounds. The two pilots together reproduce 5 failures.",
+      "scope": "DER-10568 trial receipt check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/harness/verify_operad_contracts.py",
+          "sha256": "c9181021272444b0b2d8e1f0e4604f86fee930a4dfbd595c947cf1a3375badcd",
+          "lines": [171, 194]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0460-19",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Pilot 2 run 1 must fail the host check and run 2 must pass it.",
+      "scope": "DER-10568 corpus check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/harness/verify_operad_contracts.py",
+          "sha256": "c9181021272444b0b2d8e1f0e4604f86fee930a4dfbd595c947cf1a3375badcd",
+          "lines": [199, 200]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/decomposition_manifest.yaml",
+      "lines": [199, 199],
+      "kind": "stale_path",
+      "note": "Negative-control source is an absolute path outside this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/README.md",
+      "lines": [1, 1],
+      "kind": "stale_path",
+      "note": "Title locates the pilot under experiments/swarm3, not this v0000 file."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/README.md",
+      "lines": [3, 3],
+      "kind": "stale_path",
+      "note": "Owed-node link is a file URL outside this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/README.md",
+      "lines": [44, 44],
+      "kind": "hype",
+      "note": "Heading calls the formal artifacts verified."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/README.md",
+      "lines": [67, 67],
+      "kind": "hype",
+      "note": "Narrowest-claim sentence says the pilot verified Lean theorems and host replay."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/der10568_unit_catalogue_pilot/harness/verify_operad_contracts.py",
+      "lines": [14, 14],
+      "kind": "stale_path",
+      "note": "Hard-codes an absolute anomalon checkout outside this worktree."
+    }
+  ]
+}

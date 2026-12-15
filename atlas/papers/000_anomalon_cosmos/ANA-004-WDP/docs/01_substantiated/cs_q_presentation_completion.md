@@ -6,8 +6,8 @@ arguments remain written conditional proofs with exact finite examples.
 A general physical field theory and GEN-WDP-O01–O05 remain open.
 
 A selected continuum is possible here. The useful bridge combines the
-image-factor theorem of [CODA-CS/Q](source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md)
-with the uniform-extension theorem of [CODA-Q](source_archive/coda_component_packages/q/coda_q.md).
+image-factor theorem of [CODA-CS/Q](../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge.md)
+with the uniform-extension theorem of [CODA-Q](../03_deletion_and_archive/source_archive/coda_component_packages/q/coda_q.md).
 The missing condition is stability **in the presentation metric**. Equality
 of presentation values controls exact descent; closeness of presentation
 values must additionally control closeness of the protected answers.

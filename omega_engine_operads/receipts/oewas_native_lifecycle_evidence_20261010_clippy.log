@@ -1,0 +1,1555 @@
+    Checking num-integer v0.1.47
+    Checking num-bigint v0.4.8
+    Checking num-rational v0.4.2
+    Checking bytemuck v1.25.2
+    Checking safe_arch v0.7.4
+    Checking serde_json v1.0.151
+    Checking anyhow v1.0.104
+    Checking wide v0.7.33
+    Checking num-complex v0.4.6
+    Checking approx v0.5.1
+    Checking rawpointer v0.2.1
+    Checking matrixmultiply v0.3.11
+    Checking simba v0.9.1
+    Checking nalgebra v0.33.3
+    Checking omega_kernel v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_kernel)
+warning: method `add` can be confused for the standard trait method `std::ops::Add::add`
+  --> omega_kernel\src\bounded_rational.rs:36:5
+   |
+36 | /     pub fn add(self, other: Self) -> Result<Self, BoundedRationalError> {
+37 | |         let g = gcd(self.denominator, other.denominator);
+38 | |         let a = self
+39 | |             .numerator
+...  |
+54 | |         Self::new(n / cancel, d)
+55 | |     }
+   | |_____^
+   |
+   = help: consider implementing the trait `std::ops::Add` or choosing a less ambiguous method name
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#should_implement_trait
+   = note: `#[warn(clippy::should_implement_trait)]` on by default
+
+warning: method `sub` can be confused for the standard trait method `std::ops::Sub::sub`
+  --> omega_kernel\src\bounded_rational.rs:57:5
+   |
+57 | /     pub fn sub(self, other: Self) -> Result<Self, BoundedRationalError> {
+58 | |         self.add(Self {
+59 | |             numerator: -other.numerator,
+60 | |             ..other
+61 | |         })
+62 | |     }
+   | |_____^
+   |
+   = help: consider implementing the trait `std::ops::Sub` or choosing a less ambiguous method name
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#should_implement_trait
+
+warning: method `mul` can be confused for the standard trait method `std::ops::Mul::mul`
+  --> omega_kernel\src\bounded_rational.rs:64:5
+   |
+64 | /     pub fn mul(self, other: Self) -> Result<Self, BoundedRationalError> {
+65 | |         let g1 = gcd(self.numerator.abs(), other.denominator);
+66 | |         let g2 = gcd(other.numerator.abs(), self.denominator);
+67 | |         let n = (self.numerator / g1)
+...  |
+73 | |         Self::new(n, d)
+74 | |     }
+   | |_____^
+   |
+   = help: consider implementing the trait `std::ops::Mul` or choosing a less ambiguous method name
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#should_implement_trait
+
+warning: method `div` can be confused for the standard trait method `std::ops::Div::div`
+  --> omega_kernel\src\bounded_rational.rs:76:5
+   |
+76 | /     pub fn div(self, other: Self) -> Result<Self, BoundedRationalError> {
+77 | |         self.mul(Self::new(other.denominator, other.numerator)?)
+78 | |     }
+   | |_____^
+   |
+   = help: consider implementing the trait `std::ops::Div` or choosing a less ambiguous method name
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#should_implement_trait
+
+warning: `omega_kernel` (lib) generated 4 warnings
+    Checking omega_category_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_category_theory)
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:107:10
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+107 |     ) -> Result<Self, SeparationRefusal<I, P>> {
+    |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+    = note: `#[warn(clippy::result_large_err)]` on by default
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:171:10
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+171 |     ) -> Result<Self, SeparationRefusal<I, P>> {
+    |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:272:56
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+272 |     pub fn restrict<P>(&self, subset: &BTreeSet<I>) -> Result<Self, SeparationRefusal<I, P>> {
+    |                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:298:6
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+298 | ) -> Result<FinitePseudometric<I>, SeparationRefusal<I, P>>
+    |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:371:10
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+371 |     ) -> Result<Self, SeparationRefusal<I, P>> {
+    |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:401:10
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+401 |     ) -> Result<Self, SeparationRefusal<I, P>> {
+    |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:493:56
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+493 |     pub fn restrict<P>(&self, subset: &BTreeSet<I>) -> Result<Self, SeparationRefusal<I, P>> {
+    |                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:527:6
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+527 | ) -> Result<SeparationOutcome<I>, SeparationRefusal<I, P>>
+    |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, P>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, P>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_category_theory\src\finite_section_separation.rs:699:6
+    |
+ 76 |     ThresholdNotStrict { twice_epsilon: BigRational, gap: BigRational },
+    |     ------------------------------------------------------------------- the largest variant contains at least 128 bytes
+...
+699 | ) -> Result<ClassFactorization<X, A, I>, SeparationRefusal<I, X>>
+    |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `finite_section_separation::SeparationRefusal<I, X>`, for example by boxing large elements or replacing it with `Box<finite_section_separation::SeparationRefusal<I, X>>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: `omega_category_theory` (lib) generated 9 warnings
+    Checking linear_algebra v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_linear_algebra)
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_linear_algebra\src\exact_field\complex_tensor.rs:157:8
+    |
+157 |     if shape.0 % 2 != 0 || shape.1 % 2 != 0 {
+    |        ^^^^^^^^^^^^^^^^ help: replace with: `!shape.0.is_multiple_of(2)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+    = note: `#[warn(clippy::manual_is_multiple_of)]` on by default
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_linear_algebra\src\exact_field\complex_tensor.rs:157:28
+    |
+157 |     if shape.0 % 2 != 0 || shape.1 % 2 != 0 {
+    |                            ^^^^^^^^^^^^^^^^ help: replace with: `!shape.1.is_multiple_of(2)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: very complex type used. Consider factoring parts into `type` definitions
+  --> omega_linear_algebra\src\exact_ldlt.rs:32:6
+   |
+32 | ) -> Result<(Vec<Vec<BigRational>>, Vec<BigRational>, bool), String> {
+   |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#type_complexity
+   = note: `#[warn(clippy::type_complexity)]` on by default
+
+warning: the loop variable `i` is used to index `m`
+  --> omega_linear_algebra\src\exact_ldlt.rs:38:14
+   |
+38 |     for i in 0..n {
+   |              ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+   = note: `#[warn(clippy::needless_range_loop)]` on by default
+help: consider using an iterator and enumerate()
+   |
+38 -     for i in 0..n {
+38 +     for (i, <item>) in m.iter().enumerate().take(n) {
+   |
+
+warning: the loop variable `j` is used to index `m`
+  --> omega_linear_algebra\src\exact_ldlt.rs:39:18
+   |
+39 |         for j in (i + 1)..n {
+   |                  ^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+39 -         for j in (i + 1)..n {
+39 +         for (j, <item>) in m.iter().enumerate().take(n).skip((i + 1)) {
+   |
+
+warning: the loop variable `i` is only used to index `a`
+   --> omega_linear_algebra\src\exact_ldlt.rs:132:22
+    |
+132 |             for i in (k + 1)..n {
+    |                      ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+132 -             for i in (k + 1)..n {
+132 +             for <item> in a.iter().take(n).skip((k + 1)) {
+    |
+
+warning: the loop variable `j` is only used to index `a`
+   --> omega_linear_algebra\src\exact_ldlt.rs:144:22
+    |
+144 |             for j in k..n {
+    |                      ^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+144 -             for j in k..n {
+144 +             for <item> in a.iter_mut().take(n).skip(k) {
+    |
+
+warning: manual implementation of `.is_multiple_of()`
+  --> omega_linear_algebra\src\exact_pfaffian.rs:26:30
+   |
+26 |     if n != matrix.cols() || n % 2 != 0 || n > 128 {
+   |                              ^^^^^^^^^^ help: replace with: `!n.is_multiple_of(2)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+  --> omega_linear_algebra\src\packed_hermitian.rs:61:25
+   |
+61 |         let (a, b) = if dim % 2 == 0 {
+   |                         ^^^^^^^^^^^^ help: replace with: `dim.is_multiple_of(2)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: very complex type used. Consider factoring parts into `type` definitions
+  --> omega_linear_algebra\src\pair_table_canonical.rs:68:19
+   |
+68 |     let mut best: Option<(Vec<S>, D, Vec<BasicMatrix<S>>, Vec<usize>)> = None;
+   |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#type_complexity
+
+warning: module has the same name as its containing module
+ --> omega_linear_algebra\src\tensor\mod.rs:3:1
+  |
+3 | pub mod tensor;
+  | ^^^^^^^^^^^^^^^
+  |
+  = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#module_inception
+  = note: `#[warn(clippy::module_inception)]` on by default
+
+warning: enclosing `Ok` and `?` operator are unneeded
+   --> omega_linear_algebra\src\tensor\tensor.rs:211:9
+    |
+211 | /         Ok(i.checked_mul(self.right_dim)
+212 | |             .and_then(|base| base.checked_add(j))
+213 | |             .ok_or(TensorError::DimensionOverflow {
+214 | |                 left: self.left_dim,
+215 | |                 right: self.right_dim,
+216 | |             })?)
+    | |________________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_question_mark
+    = note: `#[warn(clippy::needless_question_mark)]` on by default
+help: remove the enclosing `Ok` and `?` operator
+    |
+211 ~         i.checked_mul(self.right_dim)
+212 |             .and_then(|base| base.checked_add(j))
+...
+215 |                 right: self.right_dim,
+216 ~             })
+    |
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_linear_algebra\src\tensor\tensor.rs:473:8
+    |
+473 |     if rows % traced_dim != 0 {
+    |        ^^^^^^^^^^^^^^^^^^^^^^ help: replace with: `!rows.is_multiple_of(traced_dim)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_linear_algebra\src\tensor\tensor.rs:480:8
+    |
+480 |     if cols % traced_dim != 0 {
+    |        ^^^^^^^^^^^^^^^^^^^^^^ help: replace with: `!cols.is_multiple_of(traced_dim)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: module has the same name as its containing module
+ --> omega_linear_algebra\src\vector\mod.rs:4:1
+  |
+4 | pub mod vector;
+  | ^^^^^^^^^^^^^^^
+  |
+  = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#module_inception
+
+warning: the loop variable `i` is used to index `squared_lengths`
+  --> omega_linear_algebra\src\regge_exact\cayley_menger.rs:38:14
+   |
+38 |     for i in 0..=last {
+   |              ^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+38 -     for i in 0..=last {
+38 +     for (i, <item>) in squared_lengths.iter().enumerate().take(last + 1) {
+   |
+
+warning: the loop variable `j` is only used to index `squared_lengths`
+  --> omega_linear_algebra\src\regge_exact\cayley_menger.rs:42:18
+   |
+42 |         for j in 0..=last {
+   |                  ^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+   |
+42 -         for j in 0..=last {
+42 +         for <item> in squared_lengths.iter().take(last + 1) {
+   |
+
+warning: the loop variable `index` is only used to index `bordered`
+  --> omega_linear_algebra\src\regge_exact\cayley_menger.rs:82:18
+   |
+82 |     for index in 1..N {
+   |                  ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+   |
+82 -     for index in 1..N {
+82 +     for <item> in bordered.iter_mut().take(N).skip(1) {
+   |
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_linear_algebra\src\regge_exact\cayley_menger.rs:112:21
+    |
+112 |     let signed = if dimension % 2 == 0 {
+    |                     ^^^^^^^^^^^^^^^^^^ help: replace with: `dimension.is_multiple_of(2)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: the loop variable `index` is used to index `rows`
+  --> omega_linear_algebra\src\regge_exact\gaussian.rs:35:18
+   |
+35 |     for index in 0..N {
+   |                  ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+35 -     for index in 0..N {
+35 +     for (index, <item>) in rows.iter().enumerate().take(N) {
+   |
+
+warning: the loop variable `row` is used to index `rows`
+  --> omega_linear_algebra\src\regge_exact\gaussian.rs:67:16
+   |
+67 |     for row in (column + 1)..N {
+   |                ^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+67 -     for row in (column + 1)..N {
+67 +     for (row, <item>) in rows.iter().enumerate().take(N).skip((column + 1)) {
+   |
+
+warning: the loop variable `later` is only used to index `rows`
+  --> omega_linear_algebra\src\regge_exact\gaussian.rs:86:22
+   |
+86 |         for later in (column + 1)..N {
+   |                      ^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+   |
+86 -         for later in (column + 1)..N {
+86 +         for <item> in rows.iter_mut().take(N).skip((column + 1)) {
+   |
+
+warning: the loop variable `index` is used to index `m`
+  --> omega_linear_algebra\src\regge_exact\so4.rs:26:22
+   |
+26 |         for index in 0..4 {
+   |                      ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+26 -         for index in 0..4 {
+26 +         for (index, <item>) in m.iter_mut().enumerate() {
+   |
+
+warning: the loop variable `k` is only used to index `m`
+  --> omega_linear_algebra\src\regge_exact\so4.rs:36:26
+   |
+36 |                 for k in 0..4 {
+   |                          ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+   |
+36 -                 for k in 0..4 {
+36 +                 for <item> in &m {
+   |
+
+warning: the loop variable `row` is used to index `m`
+  --> omega_linear_algebra\src\regge_exact\so4.rs:58:20
+   |
+58 |         for row in 0..4 {
+   |                    ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+58 -         for row in 0..4 {
+58 +         for (row, <item>) in m.iter_mut().enumerate() {
+   |
+
+warning: the loop variable `column` is used to index `m`
+  --> omega_linear_algebra\src\regge_exact\so4.rs:59:27
+   |
+59 |             for column in 0..4 {
+   |                           ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+59 -             for column in 0..4 {
+59 +             for (column, <item>) in m.iter_mut().enumerate() {
+   |
+
+warning: the loop variable `row` is used to index `m`
+  --> omega_linear_algebra\src\regge_exact\so4.rs:72:20
+   |
+72 |         for row in 0..4 {
+   |                    ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+72 -         for row in 0..4 {
+72 +         for (row, <item>) in m.iter_mut().enumerate() {
+   |
+
+warning: the loop variable `column` is used to index `m`
+  --> omega_linear_algebra\src\regge_exact\so4.rs:73:27
+   |
+73 |             for column in 0..4 {
+   |                           ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+73 -             for column in 0..4 {
+73 +             for (column, <item>) in m.iter_mut().enumerate() {
+   |
+
+warning: the loop variable `column` is used to index `v`
+  --> omega_linear_algebra\src\regge_exact\so4.rs:83:27
+   |
+83 |             for column in 0..4 {
+   |                           ^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+   |
+83 -             for column in 0..4 {
+83 +             for (column, <item>) in v.iter().enumerate().take(4) {
+   |
+
+warning: `linear_algebra` (lib) generated 29 warnings (run `cargo clippy --fix --lib -p linear_algebra -- -D unused-imports -D unused-variables` to apply 8 suggestions)
+    Checking cpufeatures v0.3.1
+    Checking constant_time_eq v0.4.2
+    Checking arrayvec v0.7.8
+    Checking blake3 v1.8.7
+    Checking omega_number_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_number_theory)
+warning: the loop variable `k` is only used to index `m`
+   --> omega_number_theory\src\cyclotomic.rs:895:18
+    |
+895 |         for k in col..5 {
+    |                  ^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+    = note: `#[warn(clippy::needless_range_loop)]` on by default
+help: consider using an iterator
+    |
+895 -         for k in col..5 {
+895 +         for <item> in m.iter_mut().take(5).skip(col) {
+    |
+
+warning: the loop variable `k` is only used to index `m`
+   --> omega_number_theory\src\cyclotomic.rs:901:26
+    |
+901 |                 for k in col..5 {
+    |                          ^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+901 -                 for k in col..5 {
+901 +                 for <item> in m.iter_mut().take(5).skip(col) {
+    |
+
+warning: the loop variable `k` is only used to index `m`
+   --> omega_number_theory\src\cyclotomic.rs:926:18
+    |
+926 |         for k in col..9 {
+    |                  ^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+926 -         for k in col..9 {
+926 +         for <item> in m.iter_mut().skip(col) {
+    |
+
+warning: the loop variable `k` is only used to index `m`
+   --> omega_number_theory\src\cyclotomic.rs:932:26
+    |
+932 |                 for k in col..9 {
+    |                          ^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+932 -                 for k in col..9 {
+932 +                 for <item> in m.iter_mut().skip(col) {
+    |
+
+warning: the loop variable `c` is only used to index `a`
+   --> omega_number_theory\src\cyclotomic120.rs:123:30
+    |
+123 |                     for c in 0..=DEGREE {
+    |                              ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+123 -                     for c in 0..=DEGREE {
+123 +                     for <item> in a.iter_mut().take(DEGREE + 1) {
+    |
+
+warning: the loop variable `c` is only used to index `a`
+   --> omega_number_theory\src\cyclotomic28.rs:120:30
+    |
+120 |                     for c in 0..=DEGREE {
+    |                              ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+120 -                     for c in 0..=DEGREE {
+120 +                     for <item> in a.iter_mut().take(DEGREE + 1) {
+    |
+
+warning: the loop variable `c` is only used to index `a`
+   --> omega_number_theory\src\cyclotomic44.rs:122:30
+    |
+122 |                     for c in 0..=DEGREE {
+    |                              ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+122 -                     for c in 0..=DEGREE {
+122 +                     for <item> in a.iter_mut().take(DEGREE + 1) {
+    |
+
+warning: the loop variable `c` is only used to index `a`
+   --> omega_number_theory\src\cyclotomic52.rs:116:30
+    |
+116 |                     for c in 0..=DEGREE {
+    |                              ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator
+    |
+116 -                     for c in 0..=DEGREE {
+116 +                     for <item> in a.iter_mut().take(DEGREE + 1) {
+    |
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\cyclotomic_field.rs:751:12
+    |
+751 |         if m % n != 0 {
+    |            ^^^^^^^^^^ help: replace with: `!m.is_multiple_of(n)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+    = note: `#[warn(clippy::manual_is_multiple_of)]` on by default
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\cyclotomic_field.rs:810:22
+    |
+810 |     if !odd_prime || conductor % p != 0 {
+    |                      ^^^^^^^^^^^^^^^^^^ help: replace with: `!conductor.is_multiple_of(p)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\cyclotomic_field.rs:893:16
+    |
+893 |             if conductor % 4 != 0 {
+    |                ^^^^^^^^^^^^^^^^^^ help: replace with: `!conductor.is_multiple_of(4)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: the following explicit lifetimes could be elided: 'a
+    --> omega_number_theory\src\cyclotomic_field.rs:1086:6
+     |
+1086 | impl<'a, 'b, const N: usize> std::ops::Add<&'b Cyclotomic<N>> for &'a Cyclotomic<N> {
+     |      ^^                                                            ^^
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+     = note: `#[warn(clippy::needless_lifetimes)]` on by default
+help: elide the lifetimes
+     |
+1086 - impl<'a, 'b, const N: usize> std::ops::Add<&'b Cyclotomic<N>> for &'a Cyclotomic<N> {
+1086 + impl<'b, const N: usize> std::ops::Add<&'b Cyclotomic<N>> for &Cyclotomic<N> {
+     |
+
+warning: the following explicit lifetimes could be elided: 'a
+    --> omega_number_theory\src\cyclotomic_field.rs:1098:6
+     |
+1098 | impl<'a, 'b, const N: usize> std::ops::Sub<&'b Cyclotomic<N>> for &'a Cyclotomic<N> {
+     |      ^^                                                            ^^
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+help: elide the lifetimes
+     |
+1098 - impl<'a, 'b, const N: usize> std::ops::Sub<&'b Cyclotomic<N>> for &'a Cyclotomic<N> {
+1098 + impl<'b, const N: usize> std::ops::Sub<&'b Cyclotomic<N>> for &Cyclotomic<N> {
+     |
+
+warning: the following explicit lifetimes could be elided: 'a
+    --> omega_number_theory\src\cyclotomic_field.rs:1110:6
+     |
+1110 | impl<'a, 'b, const N: usize> std::ops::Mul<&'b Cyclotomic<N>> for &'a Cyclotomic<N> {
+     |      ^^                                                            ^^
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+help: elide the lifetimes
+     |
+1110 - impl<'a, 'b, const N: usize> std::ops::Mul<&'b Cyclotomic<N>> for &'a Cyclotomic<N> {
+1110 + impl<'b, const N: usize> std::ops::Mul<&'b Cyclotomic<N>> for &Cyclotomic<N> {
+     |
+
+warning: the following explicit lifetimes could be elided: 'a
+    --> omega_number_theory\src\cyclotomic_field.rs:1122:6
+     |
+1122 | impl<'a, const N: usize> std::ops::Neg for &'a Cyclotomic<N> {
+     |      ^^                                     ^^
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+help: elide the lifetimes
+     |
+1122 - impl<'a, const N: usize> std::ops::Neg for &'a Cyclotomic<N> {
+1122 + impl<const N: usize> std::ops::Neg for &Cyclotomic<N> {
+     |
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\finite_field.rs:293:8
+    |
+293 |     if n % 2 == 0 {
+    |        ^^^^^^^^^^ help: replace with: `n.is_multiple_of(2)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\finite_field.rs:298:12
+    |
+298 |         if n % d == 0 {
+    |            ^^^^^^^^^^ help: replace with: `n.is_multiple_of(d)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: very complex type used. Consider factoring parts into `type` definitions
+  --> omega_number_theory\src\gaussian_norm.rs:56:6
+   |
+56 | ) -> Result<(BTreeMap<BigUint, u32>, BTreeMap<BigUint, u32>), GaussianNormError> {
+   |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#type_complexity
+   = note: `#[warn(clippy::type_complexity)]` on by default
+
+warning: manual implementation of `.is_multiple_of()`
+  --> omega_number_theory\src\integer_factorization.rs:86:16
+   |
+86 |             if n % p == 0 {
+   |                ^^^^^^^^^^ help: replace with: `n.is_multiple_of(p)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\integer_factorization.rs:118:16
+    |
+118 |             if n % p == 0 {
+    |                ^^^^^^^^^^ help: replace with: `n.is_multiple_of(p)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\integer_factorization.rs:140:16
+    |
+140 |             if n % d == 0 {
+    |                ^^^^^^^^^^ help: replace with: `n.is_multiple_of(d)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\polynomial.rs:569:12
+    |
+569 |         if remaining % p == 0 {
+    |            ^^^^^^^^^^^^^^^^^^ help: replace with: `remaining.is_multiple_of(p)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\polynomial.rs:570:19
+    |
+570 |             while remaining % p == 0 {
+    |                   ^^^^^^^^^^^^^^^^^^ help: replace with: `remaining.is_multiple_of(p)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\polynomial.rs:589:12
+    |
+589 |         if remaining % p == 0 {
+    |            ^^^^^^^^^^^^^^^^^^ help: replace with: `remaining.is_multiple_of(p)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\polynomial.rs:591:19
+    |
+591 |             while remaining % p == 0 {
+    |                   ^^^^^^^^^^^^^^^^^^ help: replace with: `remaining.is_multiple_of(p)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\polynomial.rs:612:12
+    |
+612 |         if remaining % p == 0 {
+    |            ^^^^^^^^^^^^^^^^^^ help: replace with: `remaining.is_multiple_of(p)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+   --> omega_number_theory\src\polynomial.rs:629:12
+    |
+629 |         if n % d == 0 {
+    |            ^^^^^^^^^^ help: replace with: `n.is_multiple_of(d)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: this loop could be written as a `while let` loop
+    --> omega_number_theory\src\polynomial.rs:1158:9
+     |
+1158 | /         loop {
+1159 | |             let RootLocation::Isolated(interval) = &roots[i].location else {
+1160 | |                 break;
+1161 | |             };
+...    |
+1167 | |             roots[i].location = tightened;
+1168 | |         }
+     | |_________^ help: try: `while let RootLocation::Isolated(interval) = &roots[i].location { .. }`
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#while_let_loop
+     = note: `#[warn(clippy::while_let_loop)]` on by default
+
+warning: manual implementation of `.is_multiple_of()`
+  --> omega_number_theory\src\quadratic.rs:77:12
+   |
+77 |         if magnitude % (p * p) == 0 {
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^ help: replace with: `magnitude.is_multiple_of(p * p)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: the following explicit lifetimes could be elided: 'a
+   --> omega_number_theory\src\quadratic.rs:402:6
+    |
+402 | impl<'a, 'b, const D: i64> std::ops::Add<&'b Quadratic<D>> for &'a Quadratic<D> {
+    |      ^^                                                         ^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+help: elide the lifetimes
+    |
+402 - impl<'a, 'b, const D: i64> std::ops::Add<&'b Quadratic<D>> for &'a Quadratic<D> {
+402 + impl<'b, const D: i64> std::ops::Add<&'b Quadratic<D>> for &Quadratic<D> {
+    |
+
+warning: the following explicit lifetimes could be elided: 'a
+   --> omega_number_theory\src\quadratic.rs:414:6
+    |
+414 | impl<'a, 'b, const D: i64> std::ops::Sub<&'b Quadratic<D>> for &'a Quadratic<D> {
+    |      ^^                                                         ^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+help: elide the lifetimes
+    |
+414 - impl<'a, 'b, const D: i64> std::ops::Sub<&'b Quadratic<D>> for &'a Quadratic<D> {
+414 + impl<'b, const D: i64> std::ops::Sub<&'b Quadratic<D>> for &Quadratic<D> {
+    |
+
+warning: the following explicit lifetimes could be elided: 'a
+   --> omega_number_theory\src\quadratic.rs:426:6
+    |
+426 | impl<'a, 'b, const D: i64> std::ops::Mul<&'b Quadratic<D>> for &'a Quadratic<D> {
+    |      ^^                                                         ^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+help: elide the lifetimes
+    |
+426 - impl<'a, 'b, const D: i64> std::ops::Mul<&'b Quadratic<D>> for &'a Quadratic<D> {
+426 + impl<'b, const D: i64> std::ops::Mul<&'b Quadratic<D>> for &Quadratic<D> {
+    |
+
+warning: the following explicit lifetimes could be elided: 'a
+   --> omega_number_theory\src\quadratic.rs:438:6
+    |
+438 | impl<'a, const D: i64> std::ops::Neg for &'a Quadratic<D> {
+    |      ^^                                   ^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_lifetimes
+help: elide the lifetimes
+    |
+438 - impl<'a, const D: i64> std::ops::Neg for &'a Quadratic<D> {
+438 + impl<const D: i64> std::ops::Neg for &Quadratic<D> {
+    |
+
+warning: manual implementation of `.is_multiple_of()`
+  --> omega_number_theory\src\rational_turns.rs:70:12
+   |
+70 |         if conductor % denominator != 0 {
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: replace with: `!conductor.is_multiple_of(denominator)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: manual implementation of `.is_multiple_of()`
+  --> omega_number_theory\src\residue.rs:22:11
+   |
+22 |     Ok(if n % 2 == 0 { vec![0, n / 2] } else { vec![0] })
+   |           ^^^^^^^^^^ help: replace with: `n.is_multiple_of(2)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+
+warning: `omega_number_theory` (lib) generated 35 warnings (run `cargo clippy --fix --lib -p omega_number_theory -- -D unused-imports -D unused-variables` to apply 25 suggestions)
+    Checking omega_functional v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_functional)
+warning: empty line after doc comment
+   --> omega_functional\src\trace_diagnostics.rs:577:1
+    |
+577 | / /// Legacy lossy entropy observable. Prefer `shannon_checked` for evidence paths.
+578 | |
+    | |_^
+579 |   pub fn shannon_checked(probabilities: &[f64]) -> Result<f64, EntropyError> {
+    |   ---------------------- the comment documents this function
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#empty_line_after_doc_comments
+    = note: `#[warn(clippy::empty_line_after_doc_comments)]` on by default
+    = help: if the empty line is unintentional, remove it
+
+warning: empty line after doc comment
+   --> omega_functional\src\trace_diagnostics.rs:630:1
+    |
+630 | / /// invalid inputs must fail closed.
+631 | |
+    | |_^
+632 |   pub fn entropy_change_rate(history: &[f64]) -> f64 {
+    |   -------------------------- the comment documents this function
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#empty_line_after_doc_comments
+    = help: if the empty line is unintentional, remove it
+
+warning: this expression creates a reference which is immediately dereferenced by the compiler
+   --> omega_functional\src\decoherence.rs:142:21
+    |
+142 |                     &(c),
+    |                     ^^^^ help: change this to: `(c)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_borrow
+    = note: `#[warn(clippy::needless_borrow)]` on by default
+
+warning: useless conversion to the same type: `linear_algebra::exact_field::ExactFieldError`
+   --> omega_functional\src\decoherence.rs:165:88
+    |
+165 |                    let entry = linear_algebra::exact_field::involution::hs_inner(c, c_rho)
+    |   ________________________________________________________________________________________^
+    |  |________________________________________________________________________________________|
+166 | ||                     .map_err(linear_algebra::exact_field::ExactFieldError::from)
+    | ||________________________________________________________________________________^
+167 | |                      .expect("class operators share one shape");
+    | |_____________________- help: consider removing
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#useless_conversion
+    = note: `#[warn(clippy::useless_conversion)]` on by default
+
+warning: this expression creates a reference which is immediately dereferenced by the compiler
+   --> omega_functional\src\decoherence.rs:202:76
+    |
+202 |                         &(linear_algebra::exact_field::involution::adjoint(&(c))
+    |                                                                            ^^^^ help: change this to: `(c)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_borrow
+
+warning: useless conversion to the same type: `linear_algebra::exact_field::ExactFieldError`
+   --> omega_functional\src\decoherence.rs:284:10
+    |
+284 |           )
+    |  __________^
+285 | |         .map_err(linear_algebra::exact_field::ExactFieldError::from)?;
+    | |____________________________________________________________________^ help: consider removing
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#useless_conversion
+
+warning: this expression borrows a value the compiler would automatically borrow
+   --> omega_functional\src\decoherence.rs:378:16
+    |
+378 |             Ok((&product).clone())
+    |                ^^^^^^^^^^ help: change this to: `product`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_borrow
+
+warning: the loop variable `column` is used to index `d0`
+   --> omega_functional\src\phi1.rs:261:23
+    |
+261 |         for column in 0..columns {
+    |                       ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+    = note: `#[warn(clippy::needless_range_loop)]` on by default
+help: consider using an iterator and enumerate()
+    |
+261 -         for column in 0..columns {
+261 +         for (column, <item>) in d0.iter().enumerate().take(columns) {
+    |
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_functional\src\phi2.rs:56:39
+    |
+ 56 |           fn parse_vec(v: &[String]) -> Result<Vec<BigRational>, ExactPhi2CertificateError> {
+    |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+178 | /     PrimalResidualMismatch {
+179 | |         index: usize,
+180 | |         expected: BigRational,
+181 | |         actual: BigRational,
+182 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+186 | /     DualNormBoundViolation {
+187 | |         face: usize,
+188 | |         val: BigRational,
+189 | |         bound: BigRational,
+190 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi2::ExactPhi2CertificateError`, for example by boxing large elements or replacing it with `Box<phi2::ExactPhi2CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+    = note: `#[warn(clippy::result_large_err)]` on by default
+
+warning: the `Err`-variant returned from this closure is very large
+   --> omega_functional\src\phi2.rs:58:22
+    |
+ 58 |                   .map(|s| {
+    |  ______________________^
+ 59 | |                     BigRational::from_str(s)
+ 60 | |                         .map_err(|_| ExactPhi2CertificateError::InvalidRationalString(s.clone()))
+ 61 | |                 })
+    | |_________________^
+...
+178 | /     PrimalResidualMismatch {
+179 | |         index: usize,
+180 | |         expected: BigRational,
+181 | |         actual: BigRational,
+182 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+186 | /     DualNormBoundViolation {
+187 | |         face: usize,
+188 | |         val: BigRational,
+189 | |         bound: BigRational,
+190 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi2::ExactPhi2CertificateError`, for example by boxing large elements or replacing it with `Box<phi2::ExactPhi2CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_functional\src\phi2.rs:66:14
+    |
+ 66 |           ) -> Result<Vec<Vec<BigRational>>, ExactPhi2CertificateError> {
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+178 | /     PrimalResidualMismatch {
+179 | |         index: usize,
+180 | |         expected: BigRational,
+181 | |         actual: BigRational,
+182 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+186 | /     DualNormBoundViolation {
+187 | |         face: usize,
+188 | |         val: BigRational,
+189 | |         bound: BigRational,
+190 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi2::ExactPhi2CertificateError`, for example by boxing large elements or replacing it with `Box<phi2::ExactPhi2CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this closure is very large
+   --> omega_functional\src\phi2.rs:67:26
+    |
+ 67 |               m.iter().map(|row| parse_vec(row)).collect()
+    |                            ^^^^^^^^^^^^^^^^^^^^
+...
+178 | /     PrimalResidualMismatch {
+179 | |         index: usize,
+180 | |         expected: BigRational,
+181 | |         actual: BigRational,
+182 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+186 | /     DualNormBoundViolation {
+187 | |         face: usize,
+188 | |         val: BigRational,
+189 | |         bound: BigRational,
+190 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi2::ExactPhi2CertificateError`, for example by boxing large elements or replacing it with `Box<phi2::ExactPhi2CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_functional\src\phi2.rs:205:10
+    |
+178 | /     PrimalResidualMismatch {
+179 | |         index: usize,
+180 | |         expected: BigRational,
+181 | |         actual: BigRational,
+182 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+186 | /     DualNormBoundViolation {
+187 | |         face: usize,
+188 | |         val: BigRational,
+189 | |         bound: BigRational,
+190 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+...
+205 |       ) -> Result<VerifiedExactPhi2, ExactPhi2CertificateError> {
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `phi2::ExactPhi2CertificateError`, for example by boxing large elements or replacing it with `Box<phi2::ExactPhi2CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the loop variable `v` is used to index `d0`
+   --> omega_functional\src\phi2.rs:285:26
+    |
+285 |                 for v in 0..v_count {
+    |                          ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+285 -                 for v in 0..v_count {
+285 +                 for (v, <item>) in d0.iter().enumerate().take(v_count) {
+    |
+
+warning: the loop variable `e` is used to index `d0`
+   --> omega_functional\src\phi2.rs:287:30
+    |
+287 |                     for e in 0..e_count {
+    |                              ^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+287 -                     for e in 0..e_count {
+287 +                     for (e, <item>) in d0.iter().enumerate().take(e_count) {
+    |
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_functional\src\phi3.rs:63:39
+    |
+ 63 |           fn parse_vec(v: &[String]) -> Result<Vec<BigRational>, ExactPhi3CertificateError> {
+    |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+206 | /     PrimalResidualMismatch {
+207 | |         index: usize,
+208 | |         expected: BigRational,
+209 | |         actual: BigRational,
+210 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+216 | /     DualNormBoundViolation {
+217 | |         cell3: usize,
+218 | |         val: BigRational,
+219 | |         bound: BigRational,
+220 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi3::ExactPhi3CertificateError`, for example by boxing large elements or replacing it with `Box<phi3::ExactPhi3CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this closure is very large
+   --> omega_functional\src\phi3.rs:65:22
+    |
+ 65 |                   .map(|s| {
+    |  ______________________^
+ 66 | |                     BigRational::from_str(s)
+ 67 | |                         .map_err(|_| ExactPhi3CertificateError::InvalidRationalString(s.clone()))
+ 68 | |                 })
+    | |_________________^
+...
+206 | /     PrimalResidualMismatch {
+207 | |         index: usize,
+208 | |         expected: BigRational,
+209 | |         actual: BigRational,
+210 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+216 | /     DualNormBoundViolation {
+217 | |         cell3: usize,
+218 | |         val: BigRational,
+219 | |         bound: BigRational,
+220 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi3::ExactPhi3CertificateError`, for example by boxing large elements or replacing it with `Box<phi3::ExactPhi3CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_functional\src\phi3.rs:73:14
+    |
+ 73 |           ) -> Result<Vec<Vec<BigRational>>, ExactPhi3CertificateError> {
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+206 | /     PrimalResidualMismatch {
+207 | |         index: usize,
+208 | |         expected: BigRational,
+209 | |         actual: BigRational,
+210 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+216 | /     DualNormBoundViolation {
+217 | |         cell3: usize,
+218 | |         val: BigRational,
+219 | |         bound: BigRational,
+220 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi3::ExactPhi3CertificateError`, for example by boxing large elements or replacing it with `Box<phi3::ExactPhi3CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this closure is very large
+   --> omega_functional\src\phi3.rs:74:26
+    |
+ 74 |               m.iter().map(|row| parse_vec(row)).collect()
+    |                            ^^^^^^^^^^^^^^^^^^^^
+...
+206 | /     PrimalResidualMismatch {
+207 | |         index: usize,
+208 | |         expected: BigRational,
+209 | |         actual: BigRational,
+210 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+216 | /     DualNormBoundViolation {
+217 | |         cell3: usize,
+218 | |         val: BigRational,
+219 | |         bound: BigRational,
+220 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+    |
+    = help: try reducing the size of `phi3::ExactPhi3CertificateError`, for example by boxing large elements or replacing it with `Box<phi3::ExactPhi3CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_functional\src\phi3.rs:235:10
+    |
+206 | /     PrimalResidualMismatch {
+207 | |         index: usize,
+208 | |         expected: BigRational,
+209 | |         actual: BigRational,
+210 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+216 | /     DualNormBoundViolation {
+217 | |         cell3: usize,
+218 | |         val: BigRational,
+219 | |         bound: BigRational,
+220 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+...
+235 |       ) -> Result<VerifiedExactPhi3, ExactPhi3CertificateError> {
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `phi3::ExactPhi3CertificateError`, for example by boxing large elements or replacing it with `Box<phi3::ExactPhi3CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the loop variable `c1` is used to index `d1`
+   --> omega_functional\src\phi3.rs:325:27
+    |
+325 |                 for c1 in 0..c1_count {
+    |                           ^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+325 -                 for c1 in 0..c1_count {
+325 +                 for (c1, <item>) in d1.iter().enumerate().take(c1_count) {
+    |
+
+warning: the loop variable `c2` is used to index `d1`
+   --> omega_functional\src\phi3.rs:327:31
+    |
+327 |                     for c2 in 0..c2_count {
+    |                               ^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+327 -                     for c2 in 0..c2_count {
+327 +                     for (c2, <item>) in d1.iter().enumerate().take(c2_count) {
+    |
+
+warning: the loop variable `c2` is used to index `d1`
+   --> omega_functional\src\phi3.rs:360:27
+    |
+360 |                 for c2 in 0..c2_count {
+    |                           ^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+360 -                 for c2 in 0..c2_count {
+360 +                 for (c2, <item>) in d1.iter().enumerate().take(c2_count) {
+    |
+
+warning: the loop variable `c0` is used to index `d0`
+   --> omega_functional\src\phi3.rs:361:31
+    |
+361 |                     for c0 in 0..c0_count {
+    |                               ^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+361 -                     for c0 in 0..c0_count {
+361 +                     for (c0, <item>) in d0.iter().enumerate().take(c0_count) {
+    |
+
+warning: the `Err`-variant returned from this function is very large
+   --> omega_functional\src\phi3.rs:457:10
+    |
+206 | /     PrimalResidualMismatch {
+207 | |         index: usize,
+208 | |         expected: BigRational,
+209 | |         actual: BigRational,
+210 | |     },
+    | |_____- the largest variant contains at least 136 bytes
+...
+216 | /     DualNormBoundViolation {
+217 | |         cell3: usize,
+218 | |         val: BigRational,
+219 | |         bound: BigRational,
+220 | |     },
+    | |_____- the variant `DualNormBoundViolation` contains at least 136 bytes
+...
+457 |       ) -> Result<BigRational, ExactPhi3CertificateError> {
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: try reducing the size of `phi3::ExactPhi3CertificateError`, for example by boxing large elements or replacing it with `Box<phi3::ExactPhi3CertificateError>`
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#result_large_err
+
+warning: the loop variable `edge_idx` is used to index `d1`
+   --> omega_functional\src\phi4.rs:368:33
+    |
+368 |                 for edge_idx in 0..edge_count {
+    |                                 ^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+368 -                 for edge_idx in 0..edge_count {
+368 +                 for (edge_idx, <item>) in d1.iter().enumerate().take(edge_count) {
+    |
+
+warning: the loop variable `face_idx` is used to index `d1`
+   --> omega_functional\src\phi4.rs:370:37
+    |
+370 |                     for face_idx in 0..cell2_count {
+    |                                     ^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+370 -                     for face_idx in 0..cell2_count {
+370 +                     for (face_idx, <item>) in d1.iter().enumerate().take(cell2_count) {
+    |
+
+warning: the loop variable `face_idx` is used to index `d1`
+   --> omega_functional\src\phi4.rs:386:33
+    |
+386 |                 for face_idx in 0..cell2_count {
+    |                                 ^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+386 -                 for face_idx in 0..cell2_count {
+386 +                 for (face_idx, <item>) in d1.iter().enumerate().take(cell2_count) {
+    |
+
+warning: the loop variable `vertex_idx` is used to index `d0`
+   --> omega_functional\src\phi4.rs:387:39
+    |
+387 |                     for vertex_idx in 0..vertex_count {
+    |                                       ^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+387 -                     for vertex_idx in 0..vertex_count {
+387 +                     for (vertex_idx, <item>) in d0.iter().enumerate().take(vertex_count) {
+    |
+
+warning: manual implementation of `.is_multiple_of()`
+  --> omega_functional\src\simplicial_defect.rs:75:29
+   |
+75 |             row[index] = if (omitted + inversions) % 2 == 0 {
+   |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: replace with: `(omitted + inversions).is_multiple_of(2)`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#manual_is_multiple_of
+   = note: `#[warn(clippy::manual_is_multiple_of)]` on by default
+
+warning: large size difference between variants
+  --> omega_functional\src\xi.rs:72:1
+   |
+72 | / enum XiComputationKind {
+73 | |     ExactZero,
+74 | |     ValidTieBreaker(XiResult),
+   | |     ------------------------- the largest variant contains at least 288 bytes
+75 | |     Invalid(XiValidity),
+   | |     ------------------- the second-largest variant contains at least 1 bytes
+76 | | }
+   | |_^ the entire enum is at least 288 bytes
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#large_enum_variant
+   = note: `#[warn(clippy::large_enum_variant)]` on by default
+help: consider boxing the large fields or introducing indirection in some other way to reduce the total size of the enum
+   |
+74 -     ValidTieBreaker(XiResult),
+74 +     ValidTieBreaker(Box<XiResult>),
+   |
+
+warning: `omega_functional` (lib) generated 31 warnings (run `cargo clippy --fix --lib -p omega_functional -- -D unused-imports -D unused-variables` to apply 6 suggestions)
+    Checking getrandom v0.4.3
+    Checking uuid v1.26.0
+    Checking omega_policy v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_policy)
+    Checking omega_types v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_types)
+warning: large size difference between variants
+   --> omega_types\src\authority.rs:292:1
+    |
+292 | / pub enum AuthorityEffect {
+293 | |     None,
+    | |     ---- the second-largest variant carries no data at all
+294 | |     Certified(CertifiedAuthority),
+    | |     ----------------------------- the largest variant contains at least 312 bytes
+295 | |     Refused,
+296 | |     Uncertified,
+297 | | }
+    | |_^ the entire enum is at least 312 bytes
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#large_enum_variant
+    = note: `#[warn(clippy::large_enum_variant)]` on by default
+help: consider boxing the large fields or introducing indirection in some other way to reduce the total size of the enum
+    |
+294 -     Certified(CertifiedAuthority),
+294 +     Certified(Box<CertifiedAuthority>),
+    |
+
+warning: large size difference between variants
+   --> omega_types\src\authority.rs:330:1
+    |
+330 | / pub enum AuthorityLevel {
+331 | |     Certified(CertifiedAuthority),
+    | |     ----------------------------- the largest variant contains at least 312 bytes
+332 | |     Certifiable,
+    | |     ----------- the second-largest variant carries no data at all
+333 | |     Refused,
+334 | |     Uncertified,
+335 | | }
+    | |_^ the entire enum is at least 312 bytes
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#large_enum_variant
+help: consider boxing the large fields or introducing indirection in some other way to reduce the total size of the enum
+    |
+331 -     Certified(CertifiedAuthority),
+331 +     Certified(Box<CertifiedAuthority>),
+    |
+
+warning: `omega_types` (lib) generated 2 warnings
+    Checking omega_operad_theory v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_operad_theory)
+warning: large size difference between variants
+   --> omega_operad_theory\src\kernel\cells.rs:635:1
+    |
+635 | / pub enum Path2 {
+636 | |     Atomic(AtomicPath2),
+    | |     ------------------- the largest variant contains at least 1072 bytes
+637 | |     Identity(IdentityPath2),
+    | |     ----------------------- the second-largest variant contains at least 272 bytes
+638 | |     Vertical(Box<VerticalPath2>),
+...   |
+641 | |     Whisker(Box<WhiskerPath2>),
+642 | | }
+    | |_^ the entire enum is at least 1072 bytes
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#large_enum_variant
+    = note: `#[warn(clippy::large_enum_variant)]` on by default
+help: consider boxing the large fields or introducing indirection in some other way to reduce the total size of the enum
+    |
+636 -     Atomic(AtomicPath2),
+636 +     Atomic(Box<AtomicPath2>),
+    |
+
+warning: this `impl` can be derived
+  --> omega_operad_theory\src\kernel\model.rs:50:1
+   |
+50 | / impl Default for InvocationGrade {
+51 | |     fn default() -> Self {
+52 | |         Self::Discipline
+53 | |     }
+54 | | }
+   | |_^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#derivable_impls
+   = note: `#[warn(clippy::derivable_impls)]` on by default
+help: replace the manual implementation with a derive attribute and mark the default variant
+   |
+34 + #[derive(Default)]
+35 | pub enum InvocationGrade {
+36 |     #[serde(rename = "entry")]
+37 |     Entry,
+38 |     #[serde(rename = "discipline")]
+39 ~     #[default]
+40 ~     Discipline,
+   |
+
+warning: this `impl` can be derived
+  --> omega_operad_theory\src\kernel\model.rs:91:1
+   |
+91 | / impl Default for AuthorityEffect {
+92 | |     fn default() -> Self {
+93 | |         Self::None
+94 | |     }
+95 | | }
+   | |_^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#derivable_impls
+help: replace the manual implementation with a derive attribute and mark the default variant
+   |
+59 + #[derive(Default)]
+60 | pub enum AuthorityEffect {
+61 |     #[serde(rename = "None")]
+62 ~     #[default]
+63 ~     None,
+   |
+
+warning: this function has too many arguments (9/7)
+  --> omega_operad_theory\src\foundation\span_operand.rs:36:5
+   |
+36 | /     pub fn new(
+37 | |         file_path: impl Into<String>,
+38 | |         start_line: usize,
+39 | |         end_line: usize,
+...  |
+45 | |         role: Option<String>,
+46 | |     ) -> Result<Self, String> {
+   | |_____________________________^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#too_many_arguments
+   = note: `#[warn(clippy::too_many_arguments)]` on by default
+
+warning: needless call to `as_bytes`
+  --> omega_operad_theory\src\foundation\span_operand.rs:94:24
+   |
+94 |         let byte_len = text.as_bytes().len();
+   |                        ^^^^^^^^^^^^^^^^^^^^^ help: `len()` can be called directly on strings: `text.len()`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_as_bytes
+   = note: `#[warn(clippy::needless_as_bytes)]` on by default
+
+warning: needless call to `as_bytes`
+   --> omega_operad_theory\src\foundation\span_operand.rs:114:64
+    |
+114 |         computed == self.content_sha256 && self.byte_length == self.raw_text.as_bytes().len()
+    |                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: `len()` can be called directly on strings: `self.raw_text.len()`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_as_bytes
+
+warning: `omega_operad_theory` (lib) generated 6 warnings (run `cargo clippy --fix --lib -p omega_operad_theory -- -D unused-imports -D unused-variables` to apply 4 suggestions)
+    Checking omega_workflows_agents_skills v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-001-ingress\the_symbol_game\omega_engine\crates_rs\omega_workflows_agents_skills)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 38.02s

@@ -1,0 +1,60 @@
+{
+  "batch_id": "B0239",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0239-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Retired: workflow v2 DAG compiler for the finite OEWAS estate. It was built on the Python higher-operad kernel, retired in f4c6fcf3; the Rust successor omega_engine/crates_rs/omega_operad_theory has no Python seam yet.",
+      "scope": "module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/oeop/workflow.py",
+          "sha256": "7c47e2c445823bd13eca696cd52e69411bfc438c0f28d9781224400b10f12db4",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0239-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "compile_workflow returns kernel_retired and does not compile a workflow.",
+      "scope": "compile_workflow",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/os/anomalon_main/adapters/oeop/workflow.py",
+          "sha256": "7c47e2c445823bd13eca696cd52e69411bfc438c0f28d9781224400b10f12db4",
+          "lines": [
+            24,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The retirement helper lives outside this file."
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

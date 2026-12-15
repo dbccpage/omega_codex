@@ -1,0 +1,1104 @@
+{
+  "batch_id": "B0103",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0103-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Grounded in CODA-CODA_GTLA (Definitions D01/D02, Theorems T02, T03): - Five-stage Master Normal Form pipeline representation.",
+      "scope": "omega_pipelines::coda_gtla",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "CODA_GTLA-T9: Non-Promotion Firewall Theorem (an unlicensed phi1 = 0 routes to F_term: Refused).",
+      "scope": "omega_pipelines::coda_gtla",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Input configuration for the Master Normal Form pipeline.",
+      "scope": "omega_pipelines::coda_gtla::PipelineInput",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            17,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Structured output from Master Normal Form pipeline evaluation.",
+      "scope": "omega_pipelines::coda_gtla::PipelineOutput",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            30,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Carries the three distinct axes: diagnostic, routing, and authority.",
+      "scope": "omega_pipelines::coda_gtla::PipelineOutput",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            30,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A caller license_granted flag is not a matrix witness and does not mint ExactRuleDerived (CODA_GTLA-T9).",
+      "scope": "omega_pipelines::coda_gtla::evaluate_pipeline",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            58,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_pipelines::coda_gtla::BoundaryRecord817a569e",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            136,
+            139
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_pipelines::coda_gtla::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+          "sha256": "db7733860e6a8c33a6fb84a19b90adc95e9e2bc93fb5a6f6304c1aeb65e1e4d1",
+          "lines": [
+            163,
+            164
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Generic contract boundary: - Normalize implementers supply determinism and idempotence as caller obligations; Rust's trait bounds do not establish either law.",
+      "scope": "omega_pipelines::coda_gtlanf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            1,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Re-normalization never turns a refusal or scoped-negative into authority, and creates no omega_types::CertifiedAuthority.",
+      "scope": "omega_pipelines::coda_gtlanf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            1,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Implementers are responsible for determinism and idempotence; the trait and compiler do not enforce those laws.",
+      "scope": "omega_pipelines::coda_gtlanf::Normalize",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            20,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "FinClaim_\u2202: a terminalized finite claim \u2014 the terminal-class Outcome (carried unchanged by the completion) plus a normalizable payload.",
+      "scope": "omega_pipelines::coda_gtlanf::FinClaim",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            32,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Its semantic normal-form interpretation depends on the caller-supplied Normalize laws.",
+      "scope": "omega_pipelines::coda_gtlanf::CodaGtlaNf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            46,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Private fields prevent direct construction through safe Rust.",
+      "scope": "omega_pipelines::coda_gtlanf::CodaGtlaNf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            46,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_pipelines::coda_gtlanf::BoundaryRecordcdbc26ca",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            96,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_pipelines::coda_gtlanf::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+          "sha256": "8ce80380a7e1a6cf667908b24317bd11a91604345d08ec3310c466de07bff442",
+          "lines": [
+            123,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact CODA/CODA_GTLA adapter for a checked finite-Lambda ledger.",
+      "scope": "omega_pipelines::finite_lambda_adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+          "sha256": "28f4b44a0c117e42901f581d1a2617af5298cbabb914a7d0bac45ed5d4fd44ad",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses finite-Lambda ledger is not chained; finite-Lambda ledger manifest failed; a valid finite-Lambda ledger did not replay to ExactRepair.",
+      "scope": "omega_pipelines::finite_lambda_adapter::FiniteLambdaAdapterError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+          "sha256": "28f4b44a0c117e42901f581d1a2617af5298cbabb914a7d0bac45ed5d4fd44ad",
+          "lines": [
+            74,
+            89
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "evaluate_finite_lambda_ledger refuses an unchained ledger and any replay whose status is not ExactRepair.",
+      "scope": "omega_pipelines::finite_lambda_adapter::evaluate_finite_lambda_ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+          "sha256": "28f4b44a0c117e42901f581d1a2617af5298cbabb914a7d0bac45ed5d4fd44ad",
+          "lines": [
+            214,
+            225
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A passing finite-Lambda evaluation records terminal ExactRepair and authority effect None.",
+      "scope": "omega_pipelines::finite_lambda_adapter::FiniteLambdaEvaluation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+          "sha256": "28f4b44a0c117e42901f581d1a2617af5298cbabb914a7d0bac45ed5d4fd44ad",
+          "lines": [
+            226,
+            231
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "\u2218_K Kleisli composition over the refusal monad M(Y) = Y + F (STORY-110-002, discharges the relocated AUTH-002 obligation).",
+      "scope": "omega_pipelines::kleisli",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Composition threads through omega_types::Refusable::bind, so a refusal inr(\u03c6) in any stage short-circuits the remainder (the downstream arrow is never run).",
+      "scope": "omega_pipelines::kleisli",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The Kleisli identity arrow \u03b7 : X \u2192 X + F (monad unit).",
+      "scope": "omega_pipelines::kleisli::id_k",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            15,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "(g \u2218_K id) = g and (id \u2218_K f) = f.",
+      "scope": "omega_pipelines::kleisli::id_k",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            15,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-25",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Kleisli composition g \u2218_K f (spine order: f runs first).",
+      "scope": "omega_pipelines::kleisli::compose_k",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            21,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-26",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Equivalent to |x| f(x).bind(g) \u2014 if f(x) is Refused(\u03c6), g is not run and \u03c6 propagates.",
+      "scope": "omega_pipelines::kleisli::compose_k",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            21,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_pipelines::kleisli::BoundaryRecord1cfabd70",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            47,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-28",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_pipelines::kleisli::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+          "sha256": "2cbe8c16a544bdd1d9abf96ec4474eab74629daa7ced90fb0e822124f133dde4",
+          "lines": [
+            74,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Math Contract: bounded orchestration preserves explicit authority and residual boundaries.",
+      "scope": "omega_pipelines",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+          "sha256": "7a69d5edae023caf5f39364b637b258a8b387f1922f67f83e2382a1ebe54f78a",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-30",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Each stage delegates to the leaf crate that owns its substrate; nothing depends on omega_pipelines except the top-level binary / PyO3 surface (leaf-direction preserved, ADR-107-001 \u00a71).",
+      "scope": "omega_pipelines",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+          "sha256": "7a69d5edae023caf5f39364b637b258a8b387f1922f67f83e2382a1ebe54f78a",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-31",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact integer carried by an admitted Kleisli composition.",
+      "scope": "omega_pipelines::KleisliPayload",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+          "sha256": "7a69d5edae023caf5f39364b637b258a8b387f1922f67f83e2382a1ebe54f78a",
+          "lines": [
+            33,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-32",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A refusing first arrow stays refused, and the downstream arrow does not run.",
+      "scope": "omega_pipelines::refused",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+          "sha256": "7a69d5edae023caf5f39364b637b258a8b387f1922f67f83e2382a1ebe54f78a",
+          "lines": [
+            63,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0103-33",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Increment then double, and keep the composition only when it equals that exact value.",
+      "scope": "omega_pipelines::admitted",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+          "sha256": "7a69d5edae023caf5f39364b637b258a8b387f1922f67f83e2382a1ebe54f78a",
+          "lines": [
+            83,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+      "lines": [
+        10,
+        12
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+      "lines": [
+        131,
+        131
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+      "lines": [
+        132,
+        132
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+      "lines": [
+        133,
+        133
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+      "lines": [
+        134,
+        134
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtla.rs",
+      "lines": [
+        448,
+        448
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+      "lines": [
+        184,
+        185
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+      "lines": [
+        91,
+        91
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+      "lines": [
+        92,
+        92
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+      "lines": [
+        93,
+        93
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+      "lines": [
+        94,
+        94
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/coda_gtlanf.rs",
+      "lines": [
+        305,
+        305
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+      "lines": [
+        3,
+        13
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+      "lines": [
+        234,
+        234
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+      "lines": [
+        235,
+        235
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+      "lines": [
+        236,
+        236
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+      "lines": [
+        237,
+        237
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+      "lines": [
+        238,
+        238
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/finite_lambda_adapter.rs",
+      "lines": [
+        240,
+        249
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+      "lines": [
+        135,
+        137
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+      "lines": [
+        42,
+        42
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+      "lines": [
+        43,
+        43
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+      "lines": [
+        44,
+        44
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+      "lines": [
+        45,
+        45
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/kleisli.rs",
+      "lines": [
+        231,
+        231
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+      "lines": [
+        49,
+        49
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+      "lines": [
+        50,
+        50
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+      "lines": [
+        51,
+        51
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+      "lines": [
+        52,
+        52
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/lib.rs",
+      "lines": [
+        112,
+        112
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

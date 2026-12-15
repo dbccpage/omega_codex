@@ -378,7 +378,7 @@
       "kind": "empirical",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "Content-addressed SHA-256 claim hashing and topological grounding in apps.codex_papers.domain.models.paper_typing"
+        "Content-addressed SHA-256 claim hashing and topological grounding in omega_engine_applications.omega_codex_apps.codex_papers.domain.models.paper_typing"
       ],
       "depends_on": [
         "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
@@ -812,7 +812,7 @@
           "locator": "atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#pydantic_typing_and_staleness",
           "sha256": "e34db2b5dbe6ce879dc92fee911321b8627e632ec6351622c98ca39c674283aa",
           "method": "finite_test",
-          "scope": "scripts/build_records.py, records/check_execution_receipt.json, records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py"
+          "scope": "scripts/build_records.py, records/check_execution_receipt.json, records/typed_claim_reviews.json, omega_engine_applications/omega_codex_apps/codex_papers/domain/models/paper_typing.py"
         }
       ],
       "reasons": [],

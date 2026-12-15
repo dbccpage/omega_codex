@@ -1,0 +1,68 @@
+# =============================================================================
+# OMEGA ENGINE CANONICAL SYSTEM CONTRACT
+# Schema Version: omega.contract.v2
+# AuthorityEffect: None
+# =============================================================================
+# COMPILE-TIME ENFORCED by omega_symbol_game/build.rs via the shared engine at
+# omega_engine/crates_rs/contract_shapes_build.rs. Adding, removing or renaming
+# a field without amending this contract is a COMPILE ERROR.
+# =============================================================================
+
+schema_version: omega.contract.v2
+contract_id: "urn:omega:packet:symbol_game:review_checks:v1.0.0"
+title: "Review Checks"
+kind: "packet_contract"
+layer: "40_packets"
+role: "PacketSpecification"
+status: active
+council_owner: "L3_logos_techne"
+
+descriptor:
+  authority_effect: None
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: true
+  clean_architecture_layer: domain
+  refusals:
+    may_emit: ["FW-UNKNOWN-FIELD"]
+
+doctrine:
+  summary: >-
+    The review check table the host loads: hygiene words, misspellings, operations and model repairs.
+  invariants:
+    - "The shape declared here is the shape of Checks in omega_symbol_game/src/review.rs, enforced at compile time by an exhaustive destructure."
+    - "The type declares deny_unknown_fields; the generated serde test checks that an undeclared field is refused."
+  non_roles:
+    - "authority_source"
+    - "promotion_granter"
+  required_negative_capabilities:
+    - no_self_certification
+    - no_implicit_authority_upgrade
+
+structure:
+  language: rust
+  rust_crate: omega_symbol_game
+  rust_module: review
+  rust_type: "Checks"
+  form: struct
+  serde:
+    deny_unknown_fields: true
+    field_attributes_checked: true
+  fields:
+    - name: schema_version
+      rust_type: "String"
+    - name: authority_effect
+      rust_type: "String"
+    - name: scope
+      rust_type: "String"
+    - name: hygiene_antibody
+      rust_type: "String"
+    - name: hygiene_extra
+      rust_type: "HygieneExtra"
+    - name: repeated_word_allowed
+      rust_type: "Vec<String>"
+    - name: misspellings
+      rust_type: "BTreeMap<String, String>"
+    - name: operations
+      rust_type: "BTreeMap<String, OpDef>"
+    - name: model_repairs
+      rust_type: "BTreeMap<String, String>"

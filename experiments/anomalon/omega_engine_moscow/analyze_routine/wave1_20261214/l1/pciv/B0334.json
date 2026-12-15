@@ -1,0 +1,514 @@
+{
+  "batch_id": "B0334",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0334-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Historical import is exploratory: imported genomes default to dormant, and a string claiming admission cannot authorize retrieval.",
+      "scope": "PromptCivBackfillEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/backfill.py",
+          "sha256": "359eb1aef3f73f27f6d082b67407edb12511c284f02ba3e9e865898916b581a3",
+          "lines": [31, 35]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Backfill output must not sit inside the source root, and file and byte budgets must be positive.",
+      "scope": "backfill budget fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/backfill.py",
+          "sha256": "359eb1aef3f73f27f6d082b67407edb12511c284f02ba3e9e865898916b581a3",
+          "lines": [45, 48]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Retired parser ids, doubled defect prefixes, and placeholder antibodies are refused rather than indexed as admitted.",
+      "scope": "backfill antibody intake",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/backfill.py",
+          "sha256": "359eb1aef3f73f27f6d082b67407edb12511c284f02ba3e9e865898916b581a3",
+          "lines": [163, 175]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Generated status, rank, fitness, or a receipt-shaped string cannot change custody without an injected authenticating verifier.",
+      "scope": "prompt custody ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/custody.py",
+          "sha256": "f1ea297a41a367b10382ef0179cc30bbe8e62c8f1d8f2ca4b78d95721b8d485c",
+          "lines": [1, 4]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-05",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Allowed custody steps are Candidate to Reviewed or Revoked, Reviewed to Admitted or Revoked, Admitted to Suspended or Revoked, and Suspended to Reviewed or Revoked.",
+      "scope": "PromptCustodyLedgerV1 transitions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/custody.py",
+          "sha256": "f1ea297a41a367b10382ef0179cc30bbe8e62c8f1d8f2ca4b78d95721b8d485c",
+          "lines": [190, 197]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The producer of a prompt cannot admit it, a prohibited actor is refused, and admission requires a nonempty scope.",
+      "scope": "custody self-admission fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/custody.py",
+          "sha256": "f1ea297a41a367b10382ef0179cc30bbe8e62c8f1d8f2ca4b78d95721b8d485c",
+          "lines": [173, 199]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An approved view requires the latest outcome to be Admitted and refuses a requested scope that is not on the receipt.",
+      "scope": "custody scope escalation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/custody.py",
+          "sha256": "f1ea297a41a367b10382ef0179cc30bbe8e62c8f1d8f2ca4b78d95721b8d485c",
+          "lines": [211, 217]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Rank digest uses inheritance edges only, and a mutation without a sealed witness creates no edge.",
+      "scope": "PromptCivE2EFixtureV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/e2e.py",
+          "sha256": "91684b4c50c5744e0cd57bac4cd084da3bfc450804aa95e5ee2f1dc2aa88f6e2",
+          "lines": [42, 69]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A witnessed one-hop mutation records parent propagation weight one-half.",
+      "scope": "e2e mutation result",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/e2e.py",
+          "sha256": "91684b4c50c5744e0cd57bac4cd084da3bfc450804aa95e5ee2f1dc2aa88f6e2",
+          "lines": [71, 77]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "CHECK_PASSED, REFUSED, NOT_RUN, a caller dict, and a self-sealed VERIFIED_EXACT body earn no success credit.",
+      "scope": "PromptFitnessCalculatorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/fitness.py",
+          "sha256": "e7ed364764bcfe102b0d9e4432eb2dae85620f7b0528a75e4f6c8abe8889d5fb",
+          "lines": [144, 181]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Selected-attempt reduction ranks TaskFail, InvalidRefusal, InfrastructureError, NotMeasured, and Inconclusive before a pass.",
+      "scope": "F3 outcome table",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/fitness.py",
+          "sha256": "e7ed364764bcfe102b0d9e4432eb2dae85620f7b0528a75e4f6c8abe8889d5fb",
+          "lines": [50, 61]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The reduction is executed by the prompt_civilization host."]
+    },
+    {
+      "id": "pciv-B0334-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Pareto fronts use higher correctness and lower cost, and ties break lexicographically rather than by a composite scalar.",
+      "scope": "ParetoFrontSelectorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/fitness.py",
+          "sha256": "e7ed364764bcfe102b0d9e4432eb2dae85620f7b0528a75e4f6c8abe8889d5fb",
+          "lines": [217, 220]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A comparative benefit claim requires a held-out split and a multiplicity correction.",
+      "scope": "ComparativeClaimAuditorV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/fitness.py",
+          "sha256": "e7ed364764bcfe102b0d9e4432eb2dae85620f7b0528a75e4f6c8abe8889d5fb",
+          "lines": [271, 285]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A mutation operator cannot self-admit, and an edit inside a protected span, including zero width, is refused.",
+      "scope": "prompt mutation fences",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/forge.py",
+          "sha256": "52e8e1e7a342d0373470810c10eb411c8643aaa2675cada8da9b4dd2d49d0ca6",
+          "lines": [4, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["apply_mutation itself is performed by the host."]
+    },
+    {
+      "id": "pciv-B0334-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Reserve shares are Front 3/5, Unmeasured 3/10, and Baseline 1/10, and they must sum to the cap.",
+      "scope": "PopulationPolicyV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/forge.py",
+          "sha256": "52e8e1e7a342d0373470810c10eb411c8643aaa2675cada8da9b4dd2d49d0ca6",
+          "lines": [6, 92]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A meta proposal cannot target an enacted or non-future epoch, and enact_epoch does not authenticate the owner.",
+      "scope": "MetaProposalRegistryV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/forge.py",
+          "sha256": "52e8e1e7a342d0373470810c10eb411c8643aaa2675cada8da9b4dd2d49d0ca6",
+          "lines": [136, 159]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An inheritance edge requires a sealed witness naming that parent, child, and relationship, and a cycle is refused.",
+      "scope": "LineageGraphV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/genealogy.py",
+          "sha256": "4ca0e8b22e9109ac16654ee895c5a955c8c4a828619916789f84c3db5cacc389",
+          "lines": [3, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Inheritance relationships are DirectMutation, Repair, and Retry; RetrievedPrecedent is permitted but is not inheritance.",
+      "scope": "RelationshipType",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/genealogy.py",
+          "sha256": "4ca0e8b22e9109ac16654ee895c5a955c8c4a828619916789f84c3db5cacc389",
+          "lines": [25, 40]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-19",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "ImmunityPropagationEngineV1 documents a ten-hop ceiling but returns only the current prompt id.",
+      "scope": "ImmunityPropagationEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/immunity.py",
+          "sha256": "53202adcfc6404da44aecc559adc23e5ef85a5699d065b03ee08353c29b6cd25",
+          "lines": [84, 101]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Transitive backward attribution uses weight one over two to the hop and never walks more than five hops.",
+      "scope": "TransitiveImmunityEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/immunity.py",
+          "sha256": "53202adcfc6404da44aecc559adc23e5ef85a5699d065b03ee08353c29b6cd25",
+          "lines": [303, 363]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Pretending the child is a new origin raises HORIZON_RESET_PROHIBITED, and zero-width bytes in a seed are refused.",
+      "scope": "immunity horizon and seed fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/immunity.py",
+          "sha256": "53202adcfc6404da44aecc559adc23e5ef85a5699d065b03ee08353c29b6cd25",
+          "lines": [318, 444]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The only supported immune registry URI is oeeis:registry:v1; any other registry is unbound.",
+      "scope": "resolve_civilization_immune_store",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/immunity.py",
+          "sha256": "53202adcfc6404da44aecc559adc23e5ef85a5699d065b03ee08353c29b6cd25",
+          "lines": [568, 593]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0334-23",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Pareto partitioning turns a float metric into a Fraction through its decimal string instead of refusing the float.",
+      "scope": "ParetoFrontSelectorV1 metric parsing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/fitness.py",
+          "sha256": "e7ed364764bcfe102b0d9e4432eb2dae85620f7b0528a75e4f6c8abe8889d5fb",
+          "lines": [234, 236]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0334-X01",
+      "statement": "Transitive immunity caps backward hops at five, while the Lamarckian receipt keeps attenuation weights through hop ten.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/immunity.py",
+          "sha256": "53202adcfc6404da44aecc559adc23e5ef85a5699d065b03ee08353c29b6cd25",
+          "lines": [306, 327]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/domain/lamarckian.py",
+          "sha256": "b574d0e641a225c27f0039fd8bd84380b36ecc0909b6ae69f05953bfac24d4f8",
+          "lines": [9, 9]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0334-X02",
+      "statement": "The coverage test expects a default root of _intelligence, while this engine uses OMEGA_INTELLIGENCE_ROOT or a _ic directory under the current path.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/unit/test_backfill_and_coverage_gates.py",
+          "sha256": "54d57c1c26f054c1129de446394dbd827bdeaaf470dd6d36b678e74caa6870a2",
+          "lines": [93, 95]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/backfill.py",
+          "sha256": "359eb1aef3f73f27f6d082b67407edb12511c284f02ba3e9e865898916b581a3",
+          "lines": [43, 43]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/backfill.py",
+      "lines": [43, 43],
+      "kind": "stale_path",
+      "note": "Unset root falls back to the current directory joined with _ic."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/use_cases/immunity.py",
+      "lines": [606, 606],
+      "kind": "stale_path",
+      "note": "Pharmacy telemetry directory is root/_ic/nara/_archive/telemetry/antibodies."
+    }
+  ]
+}

@@ -1371,7 +1371,7 @@ def _normalize_card_claim_token(prefix: str, num: str) -> str:
 def _split_markdown_sections_exact(
     lines: list[str],
 ) -> list[tuple[tuple[str, ...], str, int, int, str]]:
-    """Mirror apps/codex_search/atlas/domain/services/markdown_parser.py section splitting."""
+    """Mirror omega_engine_applications/omega_codex_apps/codex_search/atlas/domain/services/markdown_parser.py section splitting."""
     if not lines:
         return [(("Document",), "Document", 1, 1, "")]
     sections: list[tuple[tuple[str, ...], str, int, int, str]] = []

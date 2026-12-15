@@ -1,0 +1,491 @@
+{
+  "batch_id": "B0355",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0355-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "check_output_gate decides, from a contract bound before the run, whether the verifier's stdout receipt holds the declared fields.",
+      "scope": "check output gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [1, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-02",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "An exit code of 0 used to pass even when the receipt said FAIL or named another file; this gate no longer treats exit alone as acceptance.",
+      "scope": "check output gate history",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [3, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-03",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "The contract schema is omega.woland.check-output-contract.v1; timeout_ms is 1 through 3600000 and max_stdout_bytes is 1 through 16777216.",
+      "scope": "check-output contract bounds",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [11, 16]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [35, 39]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stdout is a json-object under GATE_PAYLOAD: duplicate keys are refused and numerals stay text, never converted.",
+      "scope": "check-output stdout format",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [17, 18]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Each require rule is one JSON Pointer and exactly one of equals, kind, or equals_sha256_of_file; an integer equals its literal text, so 3 does not equal 3.0.",
+      "scope": "check-output require rules",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [19, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "equals_sha256_of_file is a relative path hashed after the verifier exits, so a receipt cannot speak for a different file.",
+      "scope": "check-output file digest rule",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [23, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-07",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Confirmation says the declared receipt fields held. It is not mathematical acceptance and not authorization. AuthorityEffect is None.",
+      "scope": "check-output gate scope",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [27, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [537, 538]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A malformed embedded descent_gate_request is a contract error and is never a silently skipped gate.",
+      "scope": "check-output contract descent request",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [323, 324]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Decision order is containment escape, then timeout, then non-zero exit, then oversized stdout, then field evaluation; only a clean evaluation is CHECK_OUTPUT_CONFIRMED.",
+      "scope": "check-output decide_base",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/check_output_gate.rs",
+          "sha256": "57d76cac332ee9a9d3498af0f87f7a97083545acfe6828fed36640a551617454",
+          "lines": [546, 599]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Woland owns the checker contracts; concrete host checkers are injected through CandidateCheckerPort.",
+      "scope": "checker_ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+          "sha256": "d3a8c99caf8e35e15f384ee1109d7089cd24faa38d1dd7bc2bfdaeda1edf62e1",
+          "lines": [1, 19]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "NullCandidateChecker reports NOT_MEASURED, digests the received bytes, and says no challenge checker is bound.",
+      "scope": "null candidate checker",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+          "sha256": "d3a8c99caf8e35e15f384ee1109d7089cd24faa38d1dd7bc2bfdaeda1edf62e1",
+          "lines": [21, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A registered checker is admitted before it runs, so an unknown, revoked, or expired checker never runs, and the result must name the same id.",
+      "scope": "RegisteredChecker",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+          "sha256": "d3a8c99caf8e35e15f384ee1109d7089cd24faa38d1dd7bc2bfdaeda1edf62e1",
+          "lines": [40, 43]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+          "sha256": "d3a8c99caf8e35e15f384ee1109d7089cd24faa38d1dd7bc2bfdaeda1edf62e1",
+          "lines": [72, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-13",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Registry admission is configuration and never makes the checker verdict authoritative.",
+      "scope": "RegisteredChecker",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+          "sha256": "d3a8c99caf8e35e15f384ee1109d7089cd24faa38d1dd7bc2bfdaeda1edf62e1",
+          "lines": [43, 43]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "checker_ports declares AuthorityEffect None and does not claim authority promotion outside declared finite bounds.",
+      "scope": "checker_ports scope fence",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+          "sha256": "d3a8c99caf8e35e15f384ee1109d7089cd24faa38d1dd7bc2bfdaeda1edf62e1",
+          "lines": [89, 90]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A claim has a bucket, holds_on terms, and, when derived, a receipt of a check identifier plus the SHA-256 of supplied check bytes.",
+      "scope": "claim_terms",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [1, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "check_claim requires nonempty terms, a receipt on a derived claim, resolved terms, and provider nodes; unless imagined, providers must be owed.",
+      "scope": "check_claim",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [11, 14]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [250, 272]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-17",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Incoming supplies_terms links must be exactly the owed providers other than the claim itself; an imagined provider owes no link.",
+      "scope": "check_claim links",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [12, 15]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [273, 287]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-18",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "admit refuses a claim id already present, a link ending at a book node, a stale receipt, or any claim failing check_claim.",
+      "scope": "claim_terms admit",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [15, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [308, 312]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "from_dag_json loads a projection and does not validate the base DAG; changed receipt bytes are refused, while identical bytes under another check id still match.",
+      "scope": "terms book and receipt re-read",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [17, 21]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-20",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "check_receipt re-reads the named check and refuses CLAIM_RECEIPT_UNREADABLE or CLAIM_RECEIPT_STALE when the bytes do not hash to the digest.",
+      "scope": "claim receipt re-read",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-19"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [291, 305]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-21",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Recording a receipt does not execute its check, attest a result, or bind the check to the statement or an issuer. AuthorityEffect is None.",
+      "scope": "claim_terms nonclaims",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [23, 27]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0355-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "admit checks only the submitted claims; whole-book terms equivalence requires the caller to show that the base book already passes.",
+      "scope": "claim_terms admit",
+      "assumptions": [],
+      "dependencies": ["woland-B0355-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/claim_terms.rs",
+          "sha256": "94b5cfb3fc80545af1fe2dbaf158e9e788d1dbe5f9097d73dda00d1870e44cfa",
+          "lines": [311, 312]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+      "lines": [87, 87],
+      "kind": "stale_path",
+      "note": "Origin comment drops the experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/checker_ports.rs",
+      "lines": [92, 203],
+      "kind": "boilerplate",
+      "note": "Dead generated boundary-record capacity scaffold and its overflow test, not checker ports."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ambiguous": [
+    "authority_minting.contract.yaml",
+    "certificate_boundary.contract.yaml",
+    "checked_packet.contract.yaml",
+    "closure_certificate.contract.yaml",
+    "counterfeit_detection.contract.yaml"
+  ],
+  "canon_files": 21,
+  "canon_only": 7,
+  "crate_files": 341,
+  "crate_only": 296,
+  "drifted": [
+    "certifiers_lib.contract.yaml"
+  ],
+  "identical": [
+    "authority_redirect.contract.yaml",
+    "certificate_api_interface.contract.yaml",
+    "certificate_kernel.contract.yaml",
+    "contract_constitution.contract.yaml",
+    "council_decision.contract.yaml",
+    "council_meeting_agenda.contract.yaml",
+    "council_meeting_minutes.contract.yaml",
+    "law_hierarchy.contract.yaml"
+  ],
+  "note": "Ratchet baseline for the contract_governance root selected on 2026-11-20. This is narrower than the prior estate-wide baseline. Drift may shrink but not grow; identities, not only counts, are recorded.",
+  "schema": "omega.contract.corpus_divergence_baseline.v1"
+}

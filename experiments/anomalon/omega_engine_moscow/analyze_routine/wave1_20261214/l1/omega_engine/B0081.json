@@ -1,0 +1,2215 @@
+{
+  "batch_id": "B0081",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0081-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The exact Phi1 path is certificate-gated:.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A raw representative norm is available only as a display diagnostic.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-03",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "It is not Phi1 and cannot be promoted to a verified quotient-distance result.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-04",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Warning: - A replayed certificate seals one fact: the reported value is exactly the weighted l1 quotient distance, proved by matching primal and dual bounds.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-05",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The seal is verifier-scoped evidence about that value and nothing more.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "[VerifiedExactPhi1] must not be used for authority minting, lift acceptance, or terminal classification.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-07",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Authority claims require the CODA-FDA terminalizer and are not created by CODA-FOC obstruction data alone, zero or nonzero: a passing certificate is evidence, never a grant.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-08",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Submitted exact finite rational witness for the weighted l1 quotient distance.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            49,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-09",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Sealed result of replaying an [ExactPhi1Certificate].",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            63,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The fields are private so downstream exact trichotomy and packet code can require a value that only the verifier can construct.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            63,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-11",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The exact submitted witness, available read-only for bound persistence.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            73,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-12",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Evaluate a proposed repair and dual witness on the declared presentation.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            133,
+            135
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Evaluate an exact repair proposal without claiming quotient optimality.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            184,
+            184
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Raw representative mass only; it does not establish a quotient minimum.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            228,
+            228
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Hamming mass of a packed binary representative, not a minimum claim.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            236,
+            236
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Verify an exact dual feasible witness and return its pairing with omega.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            278,
+            279
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-17",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A nonzero pairing refutes exact repair; it need not attain the optimum.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            278,
+            279
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Express a verified integer-carrier quotient value in declared units.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            306,
+            308
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The scale must be strictly positive; the source remains the sealed primal-dual result, not a caller-supplied solver objective.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            306,
+            308
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Replay the exact finite rational primal-dual certificate.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            376,
+            379
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-21",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Exact unweighted rational mass sum |x_i|; callers check denominators.",
+      "scope": "omega_functional/src/phi1.rs l1_mass",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            412,
+            413
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Exact rational dot product over the zipped prefix; the crate-wide copy.",
+      "scope": "omega_functional/src/phi1.rs dot",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            417,
+            418
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-23",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Replay the finite weighted-l1 achiever and dual against the supplied spanning coboundaries.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            466,
+            468
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-24",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The caller is responsible for declaring a full generating family; no authority is minted by this value.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            466,
+            468
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Exact weighted residual mass over signed machine integers.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            502,
+            503
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-26",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Exact weighted residual mass over rationals.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            517,
+            519
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-27",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Exact replay measurements of a rational primal/dual proposal.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            595,
+            596
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-28",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "These are measurements, not a verified quotient value or an admission.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            595,
+            596
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-29",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Measure a rational primal/dual proposal exactly.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            626,
+            628
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-30",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Bounded finite pairing only, decided exactly on ℚ; this does not establish primal optimality.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            696,
+            697
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-31",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Fixed-width weighted mass for a bounded proposal.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            747,
+            748
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-32",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A capped search is only an upper bound.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            770,
+            770
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-33",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Evaluate a binary coset by an independent image basis and Gray enumeration.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            831,
+            832
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-34",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A test checks that zero denominators are refused in every certificate field.",
+      "scope": "omega_functional/src/phi1.rs zero_denominators_are_refused_in_every_certificate_field",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            944,
+            944
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-35",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that certificate requires dual norm bound.",
+      "scope": "omega_functional/src/phi1.rs certificate_requires_dual_norm_bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            988,
+            988
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-36",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that certificate rejects missing d0 c0 c1 data.",
+      "scope": "omega_functional/src/phi1.rs certificate_rejects_missing_d0_c0_c1_data",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1011,
+            1011
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-37",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that certificate rejects negative reported value.",
+      "scope": "omega_functional/src/phi1.rs certificate_rejects_negative_reported_value",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1042,
+            1042
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-38",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that integer mass rejects overflow and mismatched carriers.",
+      "scope": "omega_functional/src/phi1.rs integer_mass_rejects_overflow_and_mismatched_carriers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1057,
+            1057
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-39",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that exact replay refuses shapes and undefined inputs.",
+      "scope": "omega_functional/src/phi1.rs exact_replay_refuses_shapes_and_undefined_inputs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1132,
+            1132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-40",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that exact dual pairing refuses norm and mismatch.",
+      "scope": "omega_functional/src/phi1.rs exact_dual_pairing_refuses_norm_and_mismatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            1157,
+            1157
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-41",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Omega, residual, dual witness, and weights must have the same length.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            104,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-42",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "D0 has actual rows but omega has expected coordinates.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            106,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-43",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "D0 row has actual columns but alpha has expected coordinates.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            108,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-44",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Weight at index is not strictly positive.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            114,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-45",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Primal residual does not equal omega - d0 alpha at index.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            116,
+            116
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-46",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Dual witness does not annihilate im(d0) at column.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            118,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-47",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Reported Phi1 value does not match the weighted primal residual norm.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            124,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-48",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Reported Phi1 value does not match the dual pairing.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            126,
+            126
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-49",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Dual and primal must have the same length.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            682,
+            682
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-50",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Dual norm exceeds the unit bound.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            686,
+            686
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-51",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Claimed evaluation claimed does not equal pairing computed.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            688,
+            688
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-52",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_functional/src/phi1.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+          "sha256": "852a3937850103deacad22607c983b31ba625fa9448f5fc67ca6633351dcbad9",
+          "lines": [
+            883,
+            884
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-53",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Higher-degree finite obstruction calculus in the chain/cochain complex:.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            1,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-54",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "With the cochain nilpotence law d₁ ∘ d₀ = 0 (or ∂₁ ∘ ∂₂ = 0).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            1,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-55",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "For a 2-cochain target flux B ∈ C²(K; ℚ) (field strength / curvature) on a cell complex with non-trivial 2-cavities (b₂ ≥ 1):.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            1,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-56",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "By exact linear programming weak duality over ℚ:.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            1,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-57",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "When primal and dual values match exactly, weak duality establishes optimality with zero duality gap in ℚ.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            1,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-58",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Wire shape for string-encoded rational certificate payloads.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            38,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-59",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Submitted exact finite rational witness for degree-2 quotient obstruction Φ₂([B]).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            92,
+            92
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-60",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Target 2-cochain flux B ∈ C² (length |F|).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            96,
+            96
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-61",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Coboundary matrix d₁: C¹ → C² (|F| rows, |E| cols).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            98,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-62",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Optional coboundary matrix d₀: C⁰ → C¹ (|E| rows, |V| cols).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            100,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-63",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Strictly positive face weights w_f (length |F|).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            102,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-64",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Gauge 1-cochain potential A ∈ C¹ (length |E|).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            104,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-65",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Primal residual r = B - d₁ A (length |F|).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            106,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-66",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Dual 2-cycle witness y ∈ Z₂(K; ℚ) satisfying d₁ᵀ y = 0 (length |F|).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            108,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-67",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Certified optimal obstruction value in ℚ.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            110,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-68",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Sealed result of replaying an [ExactPhi2Certificate].",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            114,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-69",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Replay and verify an exact rational degree-2 quotient obstruction certificate.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            392,
+            392
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-70",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Build the standard hollow tetrahedron cell complex (b2 = 1).",
+      "scope": "omega_functional/src/phi2.rs tetrahedron_complex",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            430,
+            432
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-71",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Leaking 2-chain: dual is not a closed cycle.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            491,
+            491
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-72",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Scaled down 2-cycle: valid cycle, norm <= 1, but gap is 1 - 1/2 = 1/2 != 0.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            556,
+            556
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-73",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that test tetrahedron rejects non closed 2 chain.",
+      "scope": "omega_functional/src/phi2.rs test_tetrahedron_rejects_non_closed_2_chain",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            484,
+            484
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-74",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that test tetrahedron rejects dual norm violation.",
+      "scope": "omega_functional/src/phi2.rs test_tetrahedron_rejects_dual_norm_violation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            516,
+            516
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-75",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that test tetrahedron rejects duality gap.",
+      "scope": "omega_functional/src/phi2.rs test_tetrahedron_rejects_duality_gap",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            549,
+            549
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-76",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Flux_b, primal_residual, dual_witness, and weights must have length equal to face count expected, but found lengths actual:?",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            148,
+            148
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-77",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "D1 matrix has actual rows but expected (|F|).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            150,
+            150
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-78",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "D1 row has actual columns but expected (|E|).",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            152,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-79",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "D0 has dimension mismatch: rows=rows (expected e), cols=cols.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            158,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-80",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Weight at face index is non-positive.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            170,
+            170
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-81",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Primal residual mismatch at face index: expected, got actual.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            172,
+            172
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-82",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Dual witness is not a closed 2-cycle: (d1^T * y) on edge = residual != 0.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            178,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-83",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Reported Phi2 value does not match weighted primal residual norm.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            188,
+            188
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-84",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Reported Phi2 value does not match dual pairing <B, y>.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            190,
+            190
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0081-85",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_functional/src/phi2.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+          "sha256": "db330e2ee8331097424a5d9dfe1cfcfd778ed0bb4d0ccc39a2f42d443b698bf2",
+          "lines": [
+            417,
+            418
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+      "lines": [
+        21,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Generated checked-invariant helper, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+      "lines": [
+        881,
+        881
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+      "lines": [
+        882,
+        882
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+      "lines": [
+        884,
+        884
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi1.rs",
+      "lines": [
+        886,
+        886
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+      "lines": [
+        415,
+        415
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+      "lines": [
+        416,
+        416
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+      "lines": [
+        418,
+        418
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/phi2.rs",
+      "lines": [
+        419,
+        419
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

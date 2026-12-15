@@ -1,0 +1,860 @@
+{
+  "batch_id": "B0191",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0191-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A ReductionStep is one named rule application at a Unicode scalar position in the current term.",
+      "scope": "omega_symbol_game_runtime rewriting reduction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [30, 35]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A ReductionPath records ordered rule applications and the endpoint term of that reduction.",
+      "scope": "omega_symbol_game_runtime rewriting reduction",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [37, 45]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A CriticalPair is a host-derived overlap: source, two reduction steps, and both endpoints.",
+      "scope": "omega_symbol_game_runtime critical pairs",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [47, 56]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "is_length_reducing holds only when the rule list is nonempty and every left side is nonempty and strictly longer than its right side.",
+      "scope": "rewrite presentation termination witness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [69, 75]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Length reduction does not gate any verdict in this module, and must not be made to.",
+      "scope": "rewriting reduction verdicts",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [58, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "None from the length test means only that this syntactic check did not establish termination. The system may still terminate.",
+      "scope": "is_length_reducing",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [66, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Joinability of a single pair needs closure. ClosedReachableSets certifies that. This module does not claim Newman's lemma.",
+      "scope": "one critical pair, not system confluence",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [61, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Reached maps each reachable term to its minimal rewrite distance, plus the host expansion count. None means closure did not finish.",
+      "scope": "bounded reachability closure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [77, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Host peak search caps the producer budget at 10000 expansions and stops if a successor exceeds 8192 characters.",
+      "scope": "reachable peak search",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [96, 102]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Reachability is breadth-first, so the first time a term is seen its recorded distance is minimal.",
+      "scope": "reachable",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [104, 109]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The expansion guard is tested before the counter increments, so a budget of u64::MAX cannot disarm it.",
+      "scope": "reachable budget accounting",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [130, 140]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "apply rewrites one rule at a Unicode scalar position. An empty left side, an out-of-range position, or a nonmatching redex returns None.",
+      "scope": "single rewrite step",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [182, 201]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Replay records an obligation when a step names an undeclared rule, does not apply, or the declared endpoint differs from the replayed term.",
+      "scope": "replay_path",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [204, 243]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "critical_pairs enumerates minimal overlapping applications, including containment, and omits disjoint redexes and the identical application.",
+      "scope": "critical pair enumeration",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [338, 342]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-15",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A rule may overlap itself at two different positions.",
+      "scope": "critical pair enumeration",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [340, 341]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Overlap sources require both left sides to agree on every shared symbol. A clash produces no critical pair.",
+      "scope": "merged_overlap_source",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+          "sha256": "c75ae5b992e31e544b90387f61f750d4f52a78b8485cc4cf113a1ef0b1fea746",
+          "lines": [257, 265]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-17",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Evaluating a peak against an empty presentation returns NEEDS_EVIDENCE and demands an explicit rewrite presentation.",
+      "scope": "evaluate_peak admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [44, 60]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["evaluate_peak is defined outside this batch."]
+    },
+    {
+      "id": "omega_engine-B0191-18",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A complete forged joined claim is refused. Host replay must name the side whose declared endpoint the presentation does not produce.",
+      "scope": "critical peak endpoint replay",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [63, 181]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["evaluate_peak is defined outside this batch."]
+    },
+    {
+      "id": "omega_engine-B0191-19",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Forgery is tested on each branch separately, so an applicator that replays only one side cannot pass.",
+      "scope": "left and right peak branches",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [133, 140]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-20",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A genuine overlapping shrink of aaa by aa to a is accepted only as Joined, not as a stronger confluence claim.",
+      "scope": "evaluate_peak positive case",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [69, 104]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["evaluate_peak is defined outside this batch."]
+    },
+    {
+      "id": "omega_engine-B0191-21",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Growing rules with infinite reachable sets and no length-reduction witness stay BOUNDED_WITH_UNJOINED_PEAK.",
+      "scope": "unjoined peak without a termination witness",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [258, 291]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-22",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A bounded verdict reports host_expansions from the search. It must not echo the producer's steps_inspected.",
+      "scope": "BoundedWithUnjoinedPeak",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [294, 340]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-23",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "One step_budget is a single cap over both branches, not a fresh allowance for each side.",
+      "scope": "peak search budget",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-22"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [343, 362]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-24",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "If steps_inspected exceeds the claim's own step_budget, the claim is inconsistent and returns NEEDS_EVIDENCE.",
+      "scope": "producer budget consistency",
+      "assumptions": ["Neither declared number is believed; only their mutual inconsistency is decided."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [365, 384]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-25",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The reported join is the nearest common reduct by rewrite distance, not the lexicographically first term.",
+      "scope": "join selection among several common reducts",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [447, 526]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-26",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The host reports the same nearest join whether or not the producer declares a farther genuine common reduct.",
+      "scope": "producer join testimony",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [529, 551]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-27",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A declared join is accepted when reachable from both endpoints, even if it equals neither endpoint.",
+      "scope": "declared join reachability",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [553, 565]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-28",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "When the budget cannot check a declared join, that declaration must not be reported as established.",
+      "scope": "unchecked producer join declaration",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [568, 601]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A cycling non-terminating presentation is still decided when its reachable sets close. Closure, not termination, licenses the verdict.",
+      "scope": "joinability of one pair",
+      "assumptions": ["The cycle ab to ba to ab has no termination order, while the reachable multiset stays finite."],
+      "dependencies": ["omega_engine-B0191-05", "omega_engine-B0191-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [603, 683]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-30",
+      "kind": "law",
+      "modality": "test",
+      "statement": "reachable with budget u64::MAX still finishes on a finite presentation instead of spinning past the guard.",
+      "scope": "producer-supplied unbounded budget",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [686, 697]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-31",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Budget is charged only for positions where the left side fits. A rule longer than the term costs zero expansions.",
+      "scope": "reachable expansion accounting",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [699, 745]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-32",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Closed reachable sets decide joinability by intersection even when no rule is length-reducing.",
+      "scope": "length-preserving swapping presentation",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [770, 810]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-33",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Disjoint closed reachable sets are NotJoinable under ClosedReachableSets, which is a decision rather than a failed search.",
+      "scope": "length-reducing non-joinable peak",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [813, 833]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-34",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "If the budget cannot close both reachable sets, the host must not report NotJoinable from that partial exploration.",
+      "scope": "exhausted step budget",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [836, 856]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-35",
+      "kind": "operation",
+      "modality": "test",
+      "statement": "The host may return Joined for a common reduct the producer did not declare, as when ea and ae both reduce to z.",
+      "scope": "reconverging length-reducing peak",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [859, 890]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-36",
+      "kind": "law",
+      "modality": "test",
+      "statement": "One non-shrinking rule withdraws length reduction from the whole presentation. An empty rule list is not length-reducing.",
+      "scope": "is_length_reducing",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [893, 912]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-37",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A path step citing a rule the presentation does not declare yields NEEDS_EVIDENCE.",
+      "scope": "peak path replay",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [914, 927]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-38",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Two identical branches are not a divergence and yield NEEDS_EVIDENCE.",
+      "scope": "critical peak divergence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [929, 939]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-39",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A declared join that is not reachable from both endpoints is refused.",
+      "scope": "declared join",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-27"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [941, 963]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0191-40",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A step_budget of zero yields NEEDS_EVIDENCE demanding a finite search budget.",
+      "scope": "peak claim budget",
+      "assumptions": [],
+      "dependencies": ["omega_engine-B0191-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [965, 977]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0191-x01",
+      "statement": "The swapping_presentation comment says the missing length witness is the only fence against an exhaustive verdict, but the later test says closure decides that peak and the old gate was wrong.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [202, 209]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [771, 779]
+        }
+      ]
+    },
+    {
+      "id": "omega_engine-B0191-x02",
+      "statement": "The test name and a comment say identical endpoints are decided without a witness, but the assertion expects NEEDS_EVIDENCE because the declared endpoint is not produced.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [387, 392]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+          "sha256": "f71c234fb4d0746b33cd5a5b1f1a840b114f3bd5853268db6e4cf94706bde443",
+          "lines": [432, 444]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+      "lines": [1, 24],
+      "kind": "boilerplate",
+      "note": "Generated CheckedInvariantExt_f29863c1 unwrap helper, not a rewriting law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/reduction.rs",
+      "lines": [375, 497],
+      "kind": "boilerplate",
+      "note": "Injected hashed BoundaryRecordf29863c1 capacity template and its canned test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/rewriting/tests.rs",
+      "lines": [982, 1098],
+      "kind": "boilerplate",
+      "note": "Injected hashed BoundaryRecorddb7f5e70 capacity template and its canned test."
+    }
+  ]
+}

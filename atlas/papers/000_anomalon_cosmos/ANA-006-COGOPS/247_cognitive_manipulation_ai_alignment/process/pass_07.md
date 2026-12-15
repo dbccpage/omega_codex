@@ -16,7 +16,7 @@ A zero under a coverage hypothesis therefore rules a target predicate out and le
 
 Partly. It does not restate the zero-report sentence.
 
-`apps/codex_omega_one/README.md` says a received `<>` "supplies less than U0." Two different byte values in one frame become all the occupants of an intended carrier only if the parties add an interpretation and coverage (line 3). A local reading of one moved input "isolates exactly how little of a global partner's behavior that observation can see" (line 9). The local conclusion "is strictly weaker than classifying the entire carrier" (line 17). A third occupant omitted by both parties leaves the finite-roster input intact, and the checker can still accept that roster claim; an instruction that always asserts coverage would only move coverage into the trusted rules (line 37). Those sentences restate comparison, coverage as an extra term, and what a shared report cannot see.
+`omega_engine_applications/omega_codex_apps/codex_omega_one/README.md` says a received `<>` "supplies less than U0." Two different byte values in one frame become all the occupants of an intended carrier only if the parties add an interpretation and coverage (line 3). A local reading of one moved input "isolates exactly how little of a global partner's behavior that observation can see" (line 9). The local conclusion "is strictly weaker than classifying the entire carrier" (line 17). A third occupant omitted by both parties leaves the finite-roster input intact, and the checker can still accept that roster claim; an instruction that always asserts coverage would only move coverage into the trusted rules (line 37). Those sentences restate comparison, coverage as an extra term, and what a shared report cannot see.
 
 They do not restate the rest. A search of that README finds no occurrence of "zero report", "coverage hypothesis", "non-transitive", "contextuality", "intelligence", "consciousness", or "AuthorityEffect". Orbit language there keeps the orbit center truncated and says no global minimality claim follows (lines 9 and 17). That is not orbit-coverage credit. The page does not mention `AuthorityEffect`, so it does not change the education README's `None`. The judgment uses the opening sections and that term search, not a tour of the checker.
 
@@ -37,7 +37,7 @@ sources:
   - path: documentation/grok_passes/grok_passes_0-4_results.md
     lines: "147"
     used: "U0 supplies comparison, coverage, non-transitive tolerance, and the contextuality controls; U1 credit is separate from orbit coverage."
-  - path: apps/codex_omega_one/README.md
+  - path: omega_engine_applications/omega_codex_apps/codex_omega_one/README.md
     lines: "3,9,17,37"
     used: "Restates comparison, coverage as an extra term, and what a finite roster cannot see. Does not restate the zero-report sentence, non-transitive tolerance, or the contextuality controls. No AuthorityEffect."
 kept_candidates:

@@ -1,0 +1,140 @@
+{
+  "batch_id": "B0264",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0264-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "ngd is the share of locally accepted runs whose glued trace fails, and it is undefined when no run is accepted. A passing packet does not decide a failing glued trace.",
+      "scope": "WF46 boundary tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf46.rs",
+          "sha256": "fd6cf3062b6b4ea9420fe5f91b7fee549edf47b8bec48c4387e6709982166995",
+          "lines": [
+            214,
+            258
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf46.rs",
+          "sha256": "fd6cf3062b6b4ea9420fe5f91b7fee549edf47b8bec48c4387e6709982166995",
+          "lines": [
+            410,
+            439
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0264-02",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A vertex listed twice keeps its last value. The shift is taken at the first packet vertex. A task asks for 1 to 64 runs.",
+      "scope": "WF46 reading tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf46.rs",
+          "sha256": "fd6cf3062b6b4ea9420fe5f91b7fee549edf47b8bec48c4387e6709982166995",
+          "lines": [
+            318,
+            364
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf46.rs",
+          "sha256": "fd6cf3062b6b4ea9420fe5f91b7fee549edf47b8bec48c4387e6709982166995",
+          "lines": [
+            548,
+            571
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0264-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A found gauge certifies the search, including one resumed from its checkpoint. Exhaustion on a frustrated graph is the typed obstruction naming odd fundamental cycles.",
+      "scope": "WF47 search ends",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf47.rs",
+          "sha256": "e0c8625f91be62583d74181ee6ed892825e05c5d7fcb2f57431740d1d036acc3",
+          "lines": [
+            308,
+            339
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf47.rs",
+          "sha256": "e0c8625f91be62583d74181ee6ed892825e05c5d7fcb2f57431740d1d036acc3",
+          "lines": [
+            400,
+            456
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0264-04",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A task has at most 16 vertices and at most 64 sessions. The first broken custody rule names the refusal.",
+      "scope": "WF47 custody bounds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf47.rs",
+          "sha256": "e0c8625f91be62583d74181ee6ed892825e05c5d7fcb2f57431740d1d036acc3",
+          "lines": [
+            820,
+            878
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf47.rs",
+          "sha256": "e0c8625f91be62583d74181ee6ed892825e05c5d7fcb2f57431740d1d036acc3",
+          "lines": [
+            912,
+            942
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

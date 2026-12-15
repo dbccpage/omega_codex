@@ -37,7 +37,7 @@ REPO_ROOT = HERE.parents[4]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from apps.codex_papers.domain.models.paper_typing import (
+from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.paper_typing import (
     ClaimReview,
     PaperArtifact,
     ReviewEvidence,

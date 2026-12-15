@@ -1,0 +1,32 @@
+== tests
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-72_91uxg\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_context.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_core.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_exact.py
+........................................................................ [ 75%]
+........................                                                 [100%]
+96 passed in 1.00s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-72_91uxg\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_kinds_search.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_ladder.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_lean_layer.py
+........................................................................ [ 87%]
+..........                                                               [100%]
+82 passed in 72.39s (0:01:12)
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-72_91uxg\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_levels.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_reach_records.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_stage.py
+........................................................................ [ 13%]
+........................................................................ [ 27%]
+........................................................................ [ 41%]
+........................................................................ [ 55%]
+........................................................................ [ 69%]
+........................................................................ [ 82%]
+........................................................................ [ 96%]
+.................                                                        [100%]
+521 passed in 247.15s (0:04:07)
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-72_91uxg\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_tree_replays.py
+.................                                                        [100%]
+17 passed in 1.23s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -m coverage json --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-72_91uxg\.coverage -q -o C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-72_91uxg\coverage.json
+  exit 0
+  collected 716 tests (minimum 90); line 99.14% (minimum 95.0); branch 97.91% (minimum 95.0)
+
+== summary
+  PASS  tests

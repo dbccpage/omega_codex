@@ -16,7 +16,7 @@ APPLIED = (
 
 REQUIRED_SNIPPETS = (
     "education/000_u0_eschaton",
-    "apps/codex_omega_one",
+    "omega_engine_applications/omega_codex_apps/codex_omega_one",
     "education/004_u1_genesis",
     "atlas/archive/000_genesis",
     "education/002_sn",

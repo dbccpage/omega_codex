@@ -1,0 +1,325 @@
+{
+  "batch_id": "B0409",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0409-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Printed retinue scene receipts are proposals and do not claim gate authority. Authority is None.",
+      "scope": "retinue CLI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/woland_retinue_cli.py",
+          "sha256": "3c43372cc7e7426a1b6bbfc88b5683bbe1bd8f09a209e6c1ea2f2a050e5be0d4",
+          "lines": [
+            6,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0409-02",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "KcsA pilot-004 is unadmitted, with authority None: 27 of 960 receipts and zero converged energies. An exhausted run cannot be resumed.",
+      "scope": "KcsA pilot status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/experiments/kcsa_binding_v1/README.md",
+          "sha256": "f0662a802c79f481390012551dfbf45331ed4266606aa026867d11dbe5d6e558",
+          "lines": [
+            3,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/experiments/kcsa_binding_v1/README.md",
+          "sha256": "f0662a802c79f481390012551dfbf45331ed4266606aa026867d11dbe5d6e558",
+          "lines": [
+            17,
+            17
+          ]
+        }
+      ],
+      "evidence": [
+        "Ba dimer screen failed. Elapsed ledger 29681.09 seconds overruns the eight-hour ceiling and is not claimed to meet it."
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0409-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Replay performs zero backend evaluations. Conditional potential energies are not free energies, and a successful search cannot validate a failed physical model.",
+      "scope": "KcsA evidence ceiling",
+      "assumptions": [
+        "Predictions are sealed before scoring structures are fetched. Nonconvergence has no scored energy."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/experiments/kcsa_binding_v1/README.md",
+          "sha256": "f0662a802c79f481390012551dfbf45331ed4266606aa026867d11dbe5d6e558",
+          "lines": [
+            30,
+            30
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/experiments/kcsa_binding_v1/README.md",
+          "sha256": "f0662a802c79f481390012551dfbf45331ed4266606aa026867d11dbe5d6e558",
+          "lines": [
+            46,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0409-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The infrastructure package lazily exports adapters, with authority None. An unknown name raises AttributeError.",
+      "scope": "infrastructure package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/__init__.py",
+          "sha256": "c0bb9aaf28762d0c82fa29b56f700d3b5450738e675ae7afe4988866c839bfa9",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/__init__.py",
+          "sha256": "c0bb9aaf28762d0c82fa29b56f700d3b5450738e675ae7afe4988866c839bfa9",
+          "lines": [
+            33,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0409-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A journal append accepts only a typed entry whose authority is None, and the native append returns after flush and fsync.",
+      "scope": "bout journal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/bout_journal_store.py",
+          "sha256": "f95cc2379662f0a24af327b0750bd781c300fbc4103530de53e5de3c3bec0dc8",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/bout_journal_store.py",
+          "sha256": "f95cc2379662f0a24af327b0750bd781c300fbc4103530de53e5de3c3bec0dc8",
+          "lines": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/bout_journal_store.py",
+          "sha256": "f95cc2379662f0a24af327b0750bd781c300fbc4103530de53e5de3c3bec0dc8",
+          "lines": [
+            58,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "journal append requires a non-authoritative typed entry"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0409-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The pinned Lean terms define simplicial coboundaries d0, d1, and d2 on Fin 5 for live toolchain verification, with authority None.",
+      "scope": "canonical Lean terms",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/canonical_lean.py",
+          "sha256": "9cb4c60bd6a574df5fb1c164c7c1ee345998a03c6daaffcbb96eaf0c63e1c0d4",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/canonical_lean.py",
+          "sha256": "9cb4c60bd6a574df5fb1c164c7c1ee345998a03c6daaffcbb96eaf0c63e1c0d4",
+          "lines": [
+            13,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0409-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A hygiene run refuses when an implementation-source digest changes or the loaded family no longer matches the pinned executor digest.",
+      "scope": "claim hygiene runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/claim_hygiene_runtime.py",
+          "sha256": "105d1139f813bd7da54e7c7cca8eeb8f56b3c6e67451ffed90967a6b9623ddcc",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/claim_hygiene_runtime.py",
+          "sha256": "105d1139f813bd7da54e7c7cca8eeb8f56b3c6e67451ffed90967a6b9623ddcc",
+          "lines": [
+            103,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "HYGIENE_EXECUTOR_CHANGED",
+        "HYGIENE_SOURCE_CHANGED",
+        "HYGIENE_PROFILE_BINDING_INVALID",
+        "UNRESOLVED_VIOLATIONS"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0409-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Phi1 is accepted only from a native certificate_verified result. The residual must equal omega minus d0 alpha, and phi1 must be that residual's exact L1 norm.",
+      "scope": "cochain adapter",
+      "assumptions": [
+        "A missing host, refusal, or inconsistent payload becomes NOT_MEASURED. There is no floating-point fallback."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/cochain_adapter.py",
+          "sha256": "469fe6959aad53674e548a1e22069462f91fc400fa1f0ef780d2f88cf413dba6",
+          "lines": [
+            1,
+            11
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/cochain_adapter.py",
+          "sha256": "469fe6959aad53674e548a1e22069462f91fc400fa1f0ef780d2f88cf413dba6",
+          "lines": [
+            417,
+            426
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/cochain_adapter.py",
+          "sha256": "469fe6959aad53674e548a1e22069462f91fc400fa1f0ef780d2f88cf413dba6",
+          "lines": [
+            519,
+            536
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "CERTIFICATE_UNVERIFIED",
+        "HOST_PAYLOAD_INCONSISTENT",
+        "ABLATION_NO_OBSTRUCTION_TYPING"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/woland_retinue_cli.py",
+      "lines": [
+        10,
+        10
+      ],
+      "kind": "hype",
+      "note": "Antigravity branding line is not a gate law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/bout_journal_store.py",
+      "lines": [
+        43,
+        43
+      ],
+      "kind": "stale_path",
+      "note": "Legacy _ic/nara darpa journal path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/bout_journal_store.py",
+      "lines": [
+        49,
+        49
+      ],
+      "kind": "stale_path",
+      "note": "Legacy _ic/darpa/woland journal path."
+    }
+  ]
+}

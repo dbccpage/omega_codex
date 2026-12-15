@@ -1,0 +1,648 @@
+{
+  "batch_id": "B0382",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0382-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Checker verdicts are counted, never scored for closeness. Quantities are exact rationals, a wire float is refused, and reported figures round half-to-even at the end.",
+      "scope": "teamwork yardstick",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Rated cost is a host estimate from a pinned price table, not a bill.",
+      "scope": "teamwork yardstick cost",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            8,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None for the yardstick.",
+      "scope": "yardstick fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            9,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "execute returns None when the operation name is not one of the yardstick operations.",
+      "scope": "yardstick dispatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            38,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A JSON number with a point or exponent is refused as name_NOT_EXACT. Reported figures round half-to-even from the exact rational. USD keeps six places.",
+      "scope": "yardstick exact reading",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            107,
+            120
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            159,
+            169
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            195,
+            202
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "render_exact writes a terminating rational as its exact decimal and any other rational as p/q.",
+      "scope": "yardstick exact rendering",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            205,
+            226
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Wilson refuses non-whole counts or successes above trials. Zero trials enclose [0, 1]. Ends are 12-place exact bounds using pinned z unless a nonnegative z is given.",
+      "scope": "yardstick Wilson interval",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            24,
+            27
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            311,
+            358
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "McNemar's two-sided exact p-value is twice the smaller discordant tail over 2^n, capped at one, and one when there are no discordant pairs.",
+      "scope": "yardstick McNemar",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            365,
+            383
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Thompson sampling scores Beta draws over positive mean cost and keeps the earlier schedule on a tie. Empty schedules, a huge history, or nonpositive cost are refused.",
+      "scope": "yardstick Thompson sampling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            883,
+            939
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An operand is ADMITTED_OPERAND only when the exact yield gain meets the threshold. Otherwise the disposition is RETAINED_CANDIDATE.",
+      "scope": "yardstick operand promotion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            942,
+            960
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An operad retires when its evaluation runs meet the floor and its yield per dollar is not positive. Otherwise it stays active.",
+      "scope": "yardstick operad retirement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            973,
+            990
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-12",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A trial success must be a JSON boolean, else TRIAL_SUCCESS_INVALID. Negative cost or wall time is refused by name.",
+      "scope": "yardstick trial admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            434,
+            451
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            1087,
+            1129
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "This accounting uses recorded statuses. It does not rerun a seat and it does not decide a status. Authority effect is None.",
+      "scope": "seat marginal accounting",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "min_settled_runs is required on every call, with no default, and must be a JSON integer of at least 1, else SEAT_MARGINAL_FLOOR_REQUIRED.",
+      "scope": "seat marginal floor",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            22,
+            37
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            69,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Only communication pfp enters the key space. A key is canonical scope JSON, candidate digest, and 64 lowercase hex claim digest.",
+      "scope": "seat marginal keys",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            40,
+            48
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            73,
+            77
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            110,
+            113
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Status must be REPRODUCED, REFUTED, or OPEN. A missing status is never REFUTED or OPEN. Two statuses for one key are SEAT_ADJUDICATION_CONFLICT.",
+      "scope": "seat marginal status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            51,
+            55
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            78,
+            81
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            117,
+            119
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A run is settled when no key is OPEN. Marginal is the reproduced keys only that seat raised. Below the floor the status is INSUFFICIENT_EVIDENCE, not zero value.",
+      "scope": "seat marginal measurement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            83,
+            91
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            127,
+            175
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The counterfactual is ACCOUNTING_ONLY. The per-run marginal is exact rational text, or null when settled runs are zero. Rows sort by role id.",
+      "scope": "seat marginal report",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            88,
+            91
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            164,
+            193
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-19",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Seat marginal refuses a missing or fractional floor, an unknown status, a status conflict, and a claim digest that is not 64 lowercase hex.",
+      "scope": "seat marginal refusals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/seat_marginal.rs",
+          "sha256": "1641700d80170d3655e13034596b729432fd9573d501af2b698cfb7c94811a3d",
+          "lines": [
+            22,
+            55
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/teamwork/yardstick.rs",
+          "sha256": "fc8e62a29a8c81631aa74ca59c30d335a1d7092c9f64a6d80090e0e2c38437d2",
+          "lines": [
+            1214,
+            1228
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Wire objects are sorted by key and joined with comma-space. Characters at or above U+007F become UTF-16 \\u escapes. Encode failure is WOLAND_WIRE_JSON_UNAVAILABLE.",
+      "scope": "wire JSON",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/wire_json.rs",
+          "sha256": "20acf9a660005f4d0194230c51311706a6217aa2e6bd30214f169a2dd0920462",
+          "lines": [
+            1,
+            49
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0382-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The wire-JSON fence denies authority promotion outside declared finite bounds.",
+      "scope": "wire JSON fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/wire_json.rs",
+          "sha256": "20acf9a660005f4d0194230c51311706a6217aa2e6bd30214f169a2dd0920462",
+          "lines": [
+            54,
+            55
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/wire_json.rs",
+      "lines": [
+        52,
+        52
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/wire_json.rs",
+      "lines": [
+        57,
+        174
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord583f4370 capacity scaffold."
+    }
+  ]
+}

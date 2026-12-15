@@ -1007,9 +1007,39 @@ def validate(dag: dict[str, Any]) -> list[str]:
         errors.append(f"section graph has a cycle: {section_topo['cycle_nodes'][:12]}")
     if any(edge["from"] == edge["to"] for edge in formal):
         errors.append("self-import")
-    # Mathlib hosts and header imports with no Lake srcDir stay in the audit.
-    # The address tree is the filename inventory and is still written.
     return errors
+
+
+def inventory_blockers(summary: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    if summary["mathlib_files_count"]:
+        errors.append(f"Mathlib imports present ({summary['mathlib_files_count']})")
+    if summary["unresolved_imports"]:
+        errors.append(f"unresolved imports present ({summary['unresolved_imports']})")
+    if summary["total_sorry"]:
+        errors.append(f"sorry present ({summary['total_sorry']})")
+    if summary["total_custom_axioms"]:
+        errors.append(f"custom axioms present ({summary['total_custom_axioms']})")
+    return errors
+
+
+def self_test_inventory() -> None:
+    clean = {
+        "mathlib_files_count": 0,
+        "unresolved_imports": 0,
+        "total_sorry": 0,
+        "total_custom_axioms": 0,
+    }
+    unresolved = dict(clean, unresolved_imports=1)
+    sorry = dict(clean, total_sorry=1)
+    mathlib = dict(clean, mathlib_files_count=1)
+    axioms = dict(clean, total_custom_axioms=1)
+    if inventory_blockers(clean):
+        raise SystemExit("clean summary was rejected")
+    if not inventory_blockers(unresolved) or not inventory_blockers(sorry):
+        raise SystemExit("unresolved import or sorry was accepted")
+    if not inventory_blockers(mathlib) or not inventory_blockers(axioms):
+        raise SystemExit("mathlib import or custom axiom was accepted")
 
 
 def reading_address_key(stem: str) -> tuple[int, ...] | None:
@@ -1136,6 +1166,10 @@ def owner_import_place_errors(aggregate_text: str, owner_stems: list[str]) -> li
 
 
 def main() -> None:
+    if "--self-test" in sys.argv:
+        self_test_inventory()
+        print("DAG_SELF_TEST_PASS")
+        return
     dag = build_dag()
     errors = validate(dag)
     if errors:
@@ -1181,6 +1215,11 @@ def main() -> None:
         print(f"unresolved {edge['to']} {edge['import_name']}")
     for path in dag["audits"]["mathlib_files"]:
         print(f"mathlib {path}")
+    blocked = inventory_blockers(summary)
+    if blocked:
+        for item in blocked:
+            print(item, file=sys.stderr)
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

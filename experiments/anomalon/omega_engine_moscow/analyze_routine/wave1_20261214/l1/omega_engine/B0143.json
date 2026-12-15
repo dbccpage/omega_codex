@@ -1,0 +1,232 @@
+{
+  "batch_id": "B0143",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0143-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CODA-7 is a closed S03-002 migration carrier: three heterogeneous members, two frozen predecessor receipts, and one exact path-pair policy.",
+      "scope": "omega_state coda7_migration_bundle",
+      "assumptions": ["Snapshots are replayed in memory rather than discovered on disk."],
+      "dependencies": ["aggregate_coda6_terminals_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [1, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0143-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The carrier preserves Markdown, Rust, and JSON bytes in memory. It forbids wildcard discovery, external import, repository migration, workspace mutation, authority, gates, and successors.",
+      "scope": "S03_002_EVIDENCE_CEILING",
+      "assumptions": ["Predecessor human promotion remains absent."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [68, 69]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["residual:s03-002:predecessors-not-human-promoted"]
+    },
+    {
+      "id": "omega_engine-B0143-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Path policy must use the in-memory snapshot roots. Wildcard members, member discovery, and external imports are forbidden.",
+      "scope": "validate_path_policy_header",
+      "assumptions": ["Policy id and roots match the S03-002 constants."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [1244, 1268]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0143-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Producer, evaluator, authority witness, and observer must be distinct. Any promotion, discovery, or authority flag is authority expansion.",
+      "scope": "packet identity and authority-flag validation",
+      "assumptions": [],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [768, 790]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0143-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Member count must equal the budget and the exact pair list. An unsupported transformation is rejected, and dependency edges must fit the budget.",
+      "scope": "validate_path_policy_and_members_v1",
+      "assumptions": ["Each member path, hash, and pair attribution matches."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [1209, 1284]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0143-06",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The residual ledger must equal the canonical ledger within budget, and the claimed terminal must equal the CODA-6 aggregate of member and residual terminals.",
+      "scope": "verify_residuals_and_terminal_v1",
+      "assumptions": ["Exactly two predecessors are bound."],
+      "dependencies": ["aggregate_coda6_terminals_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [978, 1001]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [1170, 1176]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0143-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "verify_coda7_migration_bundle_v1 checks the canonical packet, receipt flags, predecessor bytes, member snapshots, residuals, and aggregate terminal.",
+      "scope": "verify_coda7_migration_bundle_v1",
+      "assumptions": ["Replay artifacts supply predecessor bytes and before/after member bytes."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [845, 859]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0143-08",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Canonical nonclaims refuse arbitrary moves, wildcards, external imports, unrestricted GTOC-7, workspace mutation, gates, successors, human promotion, and authority.",
+      "scope": "canonical_nonclaims_v1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [1134, 1143]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["residual:s03-002:unrestricted-migration-bundle-family-unproved"]
+    },
+    {
+      "id": "omega_engine-B0143-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Changing one after-member byte, requesting promotion, or setting workspace_mutated makes canonical CODA-7 verification fail.",
+      "scope": "coda7_migration_bundle tests",
+      "assumptions": ["The canonical packet and receipt otherwise verify."],
+      "dependencies": ["verify_coda7_migration_bundle_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [1792, 1811]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0143-10",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "The unrestricted migration-bundle family is an unproved residual, not a theorem of this finite three-member carrier.",
+      "scope": "S03_002_UNRESTRICTED_FAMILY_RESIDUAL_ID",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [60, 61]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["residual:s03-002:unrestricted-migration-bundle-family-unproved"]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0143-C1",
+      "statement": "Batch B0143 lists coda7_migration_bundle.rs twice with the same sha256 and line count.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+          "sha256": "2c818b4e64dd6f9ef06562e44aea459274f8e4c2dcb65a8215f8433ad82e7016",
+          "lines": [1, 5]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda7_migration_bundle.rs",
+      "lines": [71, 87],
+      "kind": "stale_path",
+      "note": "Exact write surface names omega_engine/crates/omega_state/src/gtoc7_migration_bundle.rs, not this crates_rs coda7 module."
+    }
+  ]
+}

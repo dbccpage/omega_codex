@@ -1,0 +1,42 @@
+{
+ "authority_effect": "None",
+ "families": {
+  "woland-teamwork-v4": [
+   {
+    "instruction_path": "omega_engine_operads/catalog/contracts/v1/instructions/woland-fixture-transport-block-then-later-seat-blocked.md",
+    "instruction_sha256": "47b3a8a52922ffdfdd28c4fd338ee6cca76ecf62915ad8d74f09939de8c35550",
+    "seats": [
+     "hella",
+     "bezdomny",
+     "woland"
+    ],
+    "skill_id": "woland-fixture-transport-block-then-later-seat-blocked",
+    "witness_path": "_ic/darpa/woland/self_digestion/witnesses/woland-fixture-transport-block-then-later-seat-blocked.json"
+   },
+   {
+    "instruction_path": "omega_engine_operads/catalog/contracts/v1/instructions/woland-native-gate-unavailable-then-native-gates-fail.md",
+    "instruction_sha256": "985282fffe3a22702321c84e547bebb5d34c31e98f912d7019237fc3247c2345",
+    "seats": [
+     "woland",
+     "hella",
+     "bezdomny"
+    ],
+    "skill_id": "woland-native-gate-unavailable-then-native-gates-fail",
+    "witness_path": "_ic/darpa/woland/self_digestion/witnesses/woland-native-gate-unavailable-then-native-gates-fail.json"
+   },
+   {
+    "instruction_path": "omega_engine_operads/catalog/contracts/v1/instructions/woland-provider-http-400-then-native-gates-fail.md",
+    "instruction_sha256": "6d9553a5054bec5e0f5310a5dae8c8415fc18bbefd6b92c8acd2ea3a31857cb7",
+    "seats": [
+     "azazello",
+     "bezdomny",
+     "woland"
+    ],
+    "skill_id": "woland-provider-http-400-then-native-gates-fail",
+    "witness_path": "_ic/darpa/woland/self_digestion/witnesses/woland-provider-http-400-then-native-gates-fail.json"
+   }
+  ]
+ },
+ "note": "Admitted by host replay of recorded runs. A teamwork run attaches these only when it passes --operads; the registry is reviewed in the pull request that changes it.",
+ "schema_version": "omega.woland.prompt-family-operads.v1"
+}

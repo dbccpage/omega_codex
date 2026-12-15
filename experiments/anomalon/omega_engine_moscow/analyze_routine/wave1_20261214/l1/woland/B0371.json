@@ -1,0 +1,958 @@
+{
+  "batch_id": "B0371",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0371-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Render records are source-ordered presentation data and are never canonical certificate or money data.",
+      "scope": "render record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs",
+          "sha256": "28ffe33857c5e88d49d52cebb91bd72c3916dd127be0cd7bb631d524fe7fe5b3",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "JSON objects keep source order. A number containing a dot or exponent is a float; other numbers are exact integers.",
+      "scope": "render decode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs",
+          "sha256": "28ffe33857c5e88d49d52cebb91bd72c3916dd127be0cd7bb631d524fe7fe5b3",
+          "lines": [
+            29,
+            29
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs",
+          "sha256": "28ffe33857c5e88d49d52cebb91bd72c3916dd127be0cd7bb631d524fe7fe5b3",
+          "lines": [
+            62,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Presentation floats use Ryu shortest decimals, including NaN, Infinity, and signed zero, matching Python's even-tie spelling.",
+      "scope": "python float spelling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs",
+          "sha256": "28ffe33857c5e88d49d52cebb91bd72c3916dd127be0cd7bb631d524fe7fe5b3",
+          "lines": [
+            194,
+            214
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The render fence denies authority promotion outside declared finite bounds.",
+      "scope": "render fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs",
+          "sha256": "28ffe33857c5e88d49d52cebb91bd72c3916dd127be0cd7bb631d524fe7fe5b3",
+          "lines": [
+            255,
+            256
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The research host owns one budget ledger. Every dispatch reserves its worst case before anything is sent.",
+      "scope": "research budget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Settle replaces the reservation and charges an overrun in full. Reconcile keeps it. Release returns tokens and cost but still counts the call.",
+      "scope": "reservation outcomes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            7,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Spend is derived from reservations and is never reset. A pending reservation for the same round and stage blocks a new one.",
+      "scope": "spend derivation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            14,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Reserving the same occurrence and terms again is a no-op. Different terms refuse OCCURRENCE_CONFLICT.",
+      "scope": "reservation identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            129,
+            130
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            162,
+            186
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-09",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An unresolved stage reservation, paid dispatch while max_cost_microusd is 0, or a reservation past the limits is refused.",
+      "scope": "new reservation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            200,
+            256
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Settle records metered usage and flags overrun. Reconcile keeps the charge. Release zeros tokens and cost and closes the reservation.",
+      "scope": "settle reconcile release",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            277,
+            309
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A resumed ledger refuses repeated keys or charges inconsistent with state as CHECKPOINT_LEDGER_INVALID.",
+      "scope": "ledger checkpoint",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            312,
+            341
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The research-budget fence denies authority promotion outside declared finite bounds.",
+      "scope": "research budget fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+          "sha256": "929b9aada337af14c34a1ba2a20d2c0d6bc75552a9e456dba08a2231b01e75dd",
+          "lines": [
+            387,
+            388
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Loop digests use Python's sorted compact JSON. A non-integer number is refused rather than spelled as a float.",
+      "scope": "canonical JSON",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/canonical.rs",
+          "sha256": "dcf285b5990d7c2bc45ba3af4c76b03be8189e45aa685a41435ea679ea513bb9",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Canonical numbers are integers without leading zeros, and -0 is refused. Object keys sort in UTF-8 byte order.",
+      "scope": "canonical numbers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/canonical.rs",
+          "sha256": "dcf285b5990d7c2bc45ba3af4c76b03be8189e45aa685a41435ea679ea513bb9",
+          "lines": [
+            47,
+            59
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/canonical.rs",
+          "sha256": "dcf285b5990d7c2bc45ba3af4c76b03be8189e45aa685a41435ea679ea513bb9",
+          "lines": [
+            73,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The canonical-JSON fence denies authority promotion outside declared finite bounds.",
+      "scope": "canonical fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/canonical.rs",
+          "sha256": "dcf285b5990d7c2bc45ba3af4c76b03be8189e45aa685a41435ea679ea513bb9",
+          "lines": [
+            100,
+            101
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A change invalidates transitive dependents. Unknown coverage invalidates every node, a cycle is refused, and this is not a BQNF theorem.",
+      "scope": "invalidation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+          "sha256": "8776d683cd1539b10d17be2d564125c557fcee04beb1de320ce5ce7608a430bf",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-17",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A cyclic evidence graph refuses DEPENDENCY_CYCLE.",
+      "scope": "dependency cycle",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+          "sha256": "8776d683cd1539b10d17be2d564125c557fcee04beb1de320ce5ce7608a430bf",
+          "lines": [
+            80,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An unclosed graph, or a changed node the graph does not contain, invalidates every node.",
+      "scope": "coverage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+          "sha256": "8776d683cd1539b10d17be2d564125c557fcee04beb1de320ce5ce7608a430bf",
+          "lines": [
+            89,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A question or policy change requires explicit revision. An empty change preserves. Uncovered changes fully recompute; a local patch rechecks.",
+      "scope": "repair route",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+          "sha256": "8776d683cd1539b10d17be2d564125c557fcee04beb1de320ce5ce7608a430bf",
+          "lines": [
+            119,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The invalidation fence denies authority promotion outside declared finite bounds.",
+      "scope": "invalidation fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+          "sha256": "8776d683cd1539b10d17be2d564125c557fcee04beb1de320ce5ce7608a430bf",
+          "lines": [
+            152,
+            153
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Fourteen mission fields are mandatory. Question, claims, predicates, and budget stay fixed; a scope change is a new mission.",
+      "scope": "mission admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+          "sha256": "d309cdd80cceb1ecd16676676dac25e211d4cfc911184244f8802bd5ee9c198d",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+          "sha256": "d309cdd80cceb1ecd16676676dac25e211d4cfc911184244f8802bd5ee9c198d",
+          "lines": [
+            93,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The default max_cost_microusd is 0. Paid dispatch is enabled only when that limit is greater than zero.",
+      "scope": "mission budget default",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+          "sha256": "d309cdd80cceb1ecd16676676dac25e211d4cfc911184244f8802bd5ee9c198d",
+          "lines": [
+            6,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+          "sha256": "d309cdd80cceb1ecd16676676dac25e211d4cfc911184244f8802bd5ee9c198d",
+          "lines": [
+            48,
+            55
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+          "sha256": "d309cdd80cceb1ecd16676676dac25e211d4cfc911184244f8802bd5ee9c198d",
+          "lines": [
+            88,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "run_id is at most 64 bytes of [A-Za-z0-9_-]. A claim cannot be both required and optional, and an owned path cannot overlap a forbidden surface.",
+      "scope": "mission validation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+          "sha256": "d309cdd80cceb1ecd16676676dac25e211d4cfc911184244f8802bd5ee9c198d",
+          "lines": [
+            250,
+            288
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The mission fence denies authority promotion outside declared finite bounds.",
+      "scope": "mission fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+          "sha256": "d309cdd80cceb1ecd16676676dac25e211d4cfc911184244f8802bd5ee9c198d",
+          "lines": [
+            316,
+            317
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The host owns admission, budget, idempotency, freezing, review, stall, invalidation, and disposition. Model payloads cannot set those.",
+      "scope": "research loop host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mod.rs",
+          "sha256": "2601492037ec0cda7b240a304bada0b802ed5effa0aea64c3bb2346fd6a7e282",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Settling replaces the reservation with metered usage. Drift from that usage refuses BUDGET_SETTLE_DRIFT.",
+      "scope": "settle drift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mod.rs",
+          "sha256": "2601492037ec0cda7b240a304bada0b802ed5effa0aea64c3bb2346fd6a7e282",
+          "lines": [
+            35,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-27",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The research-loop fence denies authority promotion outside declared finite bounds.",
+      "scope": "research loop fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mod.rs",
+          "sha256": "2601492037ec0cda7b240a304bada0b802ed5effa0aea64c3bb2346fd6a7e282",
+          "lines": [
+            79,
+            80
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The prompt tree is fixed. The host allocates an occurrence id before dispatch so a redelivery is not charged twice.",
+      "scope": "occurrence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/occurrence.rs",
+          "sha256": "05a980bfb9d4924c53b50119b1c447c05554cc14ec9629dbd9dd4950b7743340",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An occurrence id must be 1..200 characters of [A-Za-z0-9._-], or it refuses OCCURRENCE_ID_INVALID.",
+      "scope": "occurrence id",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/occurrence.rs",
+          "sha256": "05a980bfb9d4924c53b50119b1c447c05554cc14ec9629dbd9dd4950b7743340",
+          "lines": [
+            32,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The idempotency key is the sha256 digest of run, round, stage, occurrence id, and dispatched packet digest.",
+      "scope": "idempotency key",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/occurrence.rs",
+          "sha256": "05a980bfb9d4924c53b50119b1c447c05554cc14ec9629dbd9dd4950b7743340",
+          "lines": [
+            45,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0371-31",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The occurrence fence denies authority promotion outside declared finite bounds.",
+      "scope": "occurrence fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/occurrence.rs",
+          "sha256": "05a980bfb9d4924c53b50119b1c447c05554cc14ec9629dbd9dd4950b7743340",
+          "lines": [
+            64,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs",
+      "lines": [
+        253,
+        253
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/render_record.rs",
+      "lines": [
+        258,
+        371
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord1aa5ef2b capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+      "lines": [
+        385,
+        385
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/budget.rs",
+      "lines": [
+        390,
+        507
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord00ce2f60 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/canonical.rs",
+      "lines": [
+        98,
+        98
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/canonical.rs",
+      "lines": [
+        103,
+        247
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord09f4d56c capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+      "lines": [
+        150,
+        150
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/invalidation.rs",
+      "lines": [
+        155,
+        266
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord9cd5cd34 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+      "lines": [
+        314,
+        314
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mission.rs",
+      "lines": [
+        319,
+        430
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecorde68a6ef3 capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mod.rs",
+      "lines": [
+        77,
+        77
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/mod.rs",
+      "lines": [
+        82,
+        209
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordf97b15ed capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/occurrence.rs",
+      "lines": [
+        62,
+        62
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/research_loop/occurrence.rs",
+      "lines": [
+        67,
+        178
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord3b8e848e capacity scaffold."
+    }
+  ]
+}

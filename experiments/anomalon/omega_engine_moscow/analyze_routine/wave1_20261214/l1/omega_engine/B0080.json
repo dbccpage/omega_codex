@@ -1,0 +1,1081 @@
+{
+  "batch_id": "B0080",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0080-01",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Exact half-trace gauges and closure bounds on declared operator repair quotients.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-02",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Supplied Jordan parts and primal/dual witnesses are replayed over Q(i).",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-03",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "There is no spectral search here: an irrational trace norm has no rational witness in this interface.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-04",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Signed scalar incidences act between equal stalk dimensions; general operator-valued face restrictions are outside its scope.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "These values never authorize an action.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-06",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Canonical exact operator carrier consumed by the functional verifier.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            16,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-07",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "These budgets apply to each matrix operation, not to total verifier work.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            20,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-08",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Collective matrix entries in a single submitted problem and witness bundle.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            23,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-09",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "A malformed carrier, witness, or claimed cochain map.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            29,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-10",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Reject raw unreduced ratios, negative denominators and zero denominators before any matrix arithmetic can consume them.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            53,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-11",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Borrowed declared repair problem; the real span of the supplied columns is the entire repair space being certified.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            157,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-12",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Untrusted primal/dual witness for the weighted half-trace quotient minimum.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            210,
+            210
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "An exact quotient minimum obtainable only by replaying its witness.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            220,
+            220
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Replay feasibility, repair annihilation and equality of primal/dual values.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            357,
+            358
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-15",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Shape-free checks available even when no repair generators are declared.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            380,
+            380
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-16",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Validate every edge operator and every signed face against its actual carrier.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            445,
+            445
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Evaluate one signed scalar boundary after admitting all consumed operators.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            454,
+            454
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Verify d1 kills every declared repair generator.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            486,
+            487
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-19",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Validation precedes the possibly empty generator loop; an empty repair span cannot hide bad faces.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            486,
+            487
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-20",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Induced norm from sum_e w_e ||h_e||_1/2 to sum_f ||y_f||_1/2.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            504,
+            506
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-21",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Untrusted exact face norms and claimed induced boundary norm.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            528,
+            528
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-22",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "No constructor or deserializer bypasses witness replay.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            537,
+            537
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "None exactly when Phi_Q = 0; 0/0 is never fabricated.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            559,
+            559
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-24",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Certify the quotient value, chain law, actual face defects, Jordan norms and Gamma2_Q <= ||d1|| Phi_Q on the declared weighted trace-distance carrier.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            629,
+            630
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Completeness is replayed independently of the physics crate's constructor before the map is used in any transport proof.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            662,
+            663
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-26",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Check the actual defect binding and a linear map of declared repair images.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            797,
+            798
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-27",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Complete transported complex: edges and faces are paired by their indices.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            829,
+            829
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-28",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Sealed replay of repair and closure intertwining on the full declared spaces.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            841,
+            841
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-29",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Replay Lambda1(im d0) <= im d0' and Lambda2 d1 = d1' Lambda1.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1061,
+            1063
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-30",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The latter is checked on a basis of every consumed traceless-Hermitian stalk, so equality extends to the whole real space by linearity, not sample coverage.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1061,
+            1063
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-31",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that rejects invalid boundary mutant.",
+      "scope": "omega_functional/src/operator_trace_closure.rs rejects_invalid_boundary_mutant",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1097,
+            1097
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-32",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Operator trace functional refusal: 0.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            31,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-33",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_functional/src/operator_trace_closure.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+          "sha256": "1b95960875348a126aa1b5ef700a28680eb6d26ee3a9e4098415db208117c483",
+          "lines": [
+            1090,
+            1091
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-34",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Source-bound telescoping error for two finite, endpoint-compatible paths.",
+      "scope": "omega_functional/src/path_error.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+          "sha256": "90940a7da20cd4ec2e9bb23f6cadf727e5a27d825aaa018207ca4e7162bcf98c",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-35",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Prefix/suffix gains are measured; an unweighted local-error budget alone cannot bound the endpoint error when later maps amplify a discrepancy.",
+      "scope": "omega_functional/src/path_error.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+          "sha256": "90940a7da20cd4ec2e9bb23f6cadf727e5a27d825aaa018207ca4e7162bcf98c",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-36",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Products act in chronological order on columns: A_last ...",
+      "scope": "omega_functional/src/path_error.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+          "sha256": "90940a7da20cd4ec2e9bb23f6cadf727e5a27d825aaa018207ca4e7162bcf98c",
+          "lines": [
+            143,
+            143
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-37",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A test checks that rejects invalid boundary mutant.",
+      "scope": "omega_functional/src/path_error.rs rejects_invalid_boundary_mutant",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+          "sha256": "90940a7da20cd4ec2e9bb23f6cadf727e5a27d825aaa018207ca4e7162bcf98c",
+          "lines": [
+            185,
+            185
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-38",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Path profile requires equal lengths in 1..=16 and matching nonempty endpoint shapes in 1..=16.",
+      "scope": "omega_functional/src/path_error.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+          "sha256": "90940a7da20cd4ec2e9bb23f6cadf727e5a27d825aaa018207ca4e7162bcf98c",
+          "lines": [
+            14,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-39",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Path inputs require at most 1024 numerator/denominator bits.",
+      "scope": "omega_functional/src/path_error.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+          "sha256": "90940a7da20cd4ec2e9bb23f6cadf727e5a27d825aaa018207ca4e7162bcf98c",
+          "lines": [
+            16,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0080-40",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None, and this module does not claim authority promotion outside declared finite bounds.",
+      "scope": "omega_functional/src/path_error.rs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+          "sha256": "90940a7da20cd4ec2e9bb23f6cadf727e5a27d825aaa018207ca4e7162bcf98c",
+          "lines": [
+            171,
+            172
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+      "lines": [
+        1088,
+        1088
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+      "lines": [
+        1089,
+        1089
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+      "lines": [
+        1091,
+        1091
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/operator_trace_closure.rs",
+      "lines": [
+        1092,
+        1092
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+      "lines": [
+        169,
+        169
+      ],
+      "kind": "boilerplate",
+      "note": "Provenance origin stamp, not a separate definition."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+      "lines": [
+        170,
+        170
+      ],
+      "kind": "boilerplate",
+      "note": "Stock L4 boundary claim stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+      "lines": [
+        172,
+        172
+      ],
+      "kind": "boilerplate",
+      "note": "Stock finite-bounds scope fence; the module authority fence is recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_functional/src/path_error.rs",
+      "lines": [
+        173,
+        173
+      ],
+      "kind": "boilerplate",
+      "note": "Mutation-testing tally comment, not a domain law."
+    }
+  ]
+}

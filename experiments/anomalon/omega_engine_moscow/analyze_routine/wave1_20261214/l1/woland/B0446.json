@@ -1,0 +1,348 @@
+{
+  "batch_id": "B0446",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0446-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Live residual is deny-only: ACCEPT is always refused, no package body is applied, and stage_5 is not invoked.",
+      "scope": "live residual pathspec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/live_residual.py",
+          "sha256": "5966f82b39a7e6b8adac3c503f1e912bf2c428d5881ec13536808a4cb1932175",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A supplied fingerprint is normalized and never synthesized, and it is not a full-tree custody proof.",
+      "scope": "live residual fingerprint",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/live_residual.py",
+          "sha256": "5966f82b39a7e6b8adac3c503f1e912bf2c428d5881ec13536808a4cb1932175",
+          "lines": [
+            162,
+            166
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The legacy live-residual apply signal always refuses before canonical apply exists.",
+      "scope": "live residual apply refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/live_residual.py",
+          "sha256": "5966f82b39a7e6b8adac3c503f1e912bf2c428d5881ec13536808a4cb1932175",
+          "lines": [
+            397,
+            406
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The legacy merge rail performs no filesystem mutation and refuses before resolving a target path.",
+      "scope": "merge apply quarantine",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/merge_apply.py",
+          "sha256": "fb0f9b9076c13941f0189277e8738e4ee1923bb95ff57ffc0de97db9db696d6d",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/merge_apply.py",
+          "sha256": "fb0f9b9076c13941f0189277e8738e4ee1923bb95ff57ffc0de97db9db696d6d",
+          "lines": [
+            69,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A batch refuses duplicate writable paths, sticks a kill on cost breach, and does not auto-resume.",
+      "scope": "multi-job isolation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/multi_job_isolation.py",
+          "sha256": "89ba3449bbfcee2797b339abd72279cee74609ad4051dacddf55fbc5cb27a049",
+          "lines": [
+            1,
+            9
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/multi_job_isolation.py",
+          "sha256": "89ba3449bbfcee2797b339abd72279cee74609ad4051dacddf55fbc5cb27a049",
+          "lines": [
+            92,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Package export is not estate-index maintenance, and a package over the byte ceiling is refused.",
+      "scope": "package export",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/package_export.py",
+          "sha256": "3eb987d3774122e840b2a2410c6c8e7098cb11e01b2256210956b7faacf48021",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/package_export.py",
+          "sha256": "3eb987d3774122e840b2a2410c6c8e7098cb11e01b2256210956b7faacf48021",
+          "lines": [
+            155,
+            173
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Paper planning freezes a content-addressed carrier and does not mutate the package.",
+      "scope": "paper plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/paper_plan.py",
+          "sha256": "5f75246fa051e12374c4120837a0d759057846c3bcbdb8bfc875562b8f79559d",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/paper_plan.py",
+          "sha256": "5f75246fa051e12374c4120837a0d759057846c3bcbdb8bfc875562b8f79559d",
+          "lines": [
+            36,
+            36
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/paper_plan.py",
+          "sha256": "5f75246fa051e12374c4120837a0d759057846c3bcbdb8bfc875562b8f79559d",
+          "lines": [
+            72,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The skill panel does not rewrite paper bodies, auto-apply proposals, invoke stage_5, or claim GlobalGreen.",
+      "scope": "skill panel driver",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/skill_panel_driver.py",
+          "sha256": "662bcbaecc05920bcdb657d8767fe554cb8720d2b3b3cc95f8362ecc8ccc9d46",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stage 5 defaults to skipped_on_demand, and automation never auto-invokes the paper build.",
+      "scope": "stage 5 on demand",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/stage5_on_demand.py",
+          "sha256": "f279a14769e77aeb958a9f2ff1b9bee0f2be167b3eb9d20578a6a318505f8420",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A receipt that claims stage_5 was auto-invoked is refused.",
+      "scope": "stage 5 auto-invoke",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/stage5_on_demand.py",
+          "sha256": "f279a14769e77aeb958a9f2ff1b9bee0f2be167b3eb9d20578a6a318505f8420",
+          "lines": [
+            159,
+            168
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The stage driver records metadata only and does not execute stages, measure residuals, or emit DDA traces.",
+      "scope": "stage receipt tape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/stage_driver.py",
+          "sha256": "a2e1c6deaf3e7b6c3c8eb819ad7e277173c299ffc8491254fe462f2c3774b040",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0446-12",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A recorded stage completion is not independently verified execution evidence, and the tape is not tamper-evident.",
+      "scope": "stage tape evidence limit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/use_cases/research/stage_driver.py",
+          "sha256": "a2e1c6deaf3e7b6c3c8eb819ad7e277173c299ffc8491254fe462f2c3774b040",
+          "lines": [
+            3,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

@@ -1,0 +1,48 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_woland:providers_transport:v1.0.0
+title: HTTP lives only here. TLS verification and inherited proxy configuration stay
+  enabled.
+kind: rust_file_contract
+status: active
+crate: omega_woland
+file: crates_rs/omega_woland/src/providers/transport.rs
+module: providers::transport
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_woland
+  module: providers::transport
+  file: crates_rs/omega_woland/src/providers/transport.rs
+symbols:
+- OversizeReceipt
+- check_reply_bytes
+- HttpReply
+- is_success
+- HttpClient
+- VerifiedHttpClient
+- new
+- OpenRouterTransport
+- send_with_status
+- send
+- Exchange
+- exchange
+- SECRET_HEADERS_ENV
+- MAX_RELAY_REPLY_BYTES
+- relay
+owns:
+- oversize_receipt
+- check_reply_bytes
+- http_reply
+- is_success
+- http_client
+- verified_http_client
+- new
+- open_router_transport
+- exchange
+- relay
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

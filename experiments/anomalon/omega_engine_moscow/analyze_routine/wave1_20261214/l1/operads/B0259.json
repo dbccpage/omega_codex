@@ -1,0 +1,123 @@
+{
+  "batch_id": "B0259",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0259-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A crosswalk is certified when both substrates are exact and when both are not. Verdicts that differ are refused. A loop is a zero row, and the empty graph meets the empty matrix.",
+      "scope": "WF16 crosswalk tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf16.rs",
+          "sha256": "719b2671dabe0e41a75c92d8ec6394abd096970c123cb621367cd5d19784b0d5",
+          "lines": [
+            182,
+            244
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf16.rs",
+          "sha256": "719b2671dabe0e41a75c92d8ec6394abd096970c123cb621367cd5d19784b0d5",
+          "lines": [
+            309,
+            342
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0259-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "tt holds everywhere and ff nowhere. A failed claim is not checked further, but later claims still are. Formulas nest at most twelve deep, and a task lists at most 256 transitions.",
+      "scope": "WF17 formula tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf17.rs",
+          "sha256": "7b7e40bae8eb4683b10430f3c360db9313f522198500d348f64e40fce2c8c6a6",
+          "lines": [
+            250,
+            260
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf17.rs",
+          "sha256": "7b7e40bae8eb4683b10430f3c360db9313f522198500d348f64e40fce2c8c6a6",
+          "lines": [
+            482,
+            524
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf17.rs",
+          "sha256": "7b7e40bae8eb4683b10430f3c360db9313f522198500d348f64e40fce2c8c6a6",
+          "lines": [
+            660,
+            739
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0259-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A grant appears only when the measure does not strictly improve. A request for anything else ends the run even with a right answer, and a missing reply halts on the budget.",
+      "scope": "WF20 grant tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf20.rs",
+          "sha256": "ed45eb25e178d747d0ef61c850240b89ee5c8bd13f24b7688d4a1991ee04c35b",
+          "lines": [
+            182,
+            227
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf20.rs",
+          "sha256": "ed45eb25e178d747d0ef61c850240b89ee5c8bd13f24b7688d4a1991ee04c35b",
+          "lines": [
+            297,
+            321
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf20.rs",
+          "sha256": "ed45eb25e178d747d0ef61c850240b89ee5c8bd13f24b7688d4a1991ee04c35b",
+          "lines": [
+            375,
+            388
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

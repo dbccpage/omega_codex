@@ -1,0 +1,820 @@
+{
+  "batch_id": "B0006",
+  "structure": "cogops",
+  "records": [
+    {
+      "id": "cogops-B0006-01",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Tier 2 cog_ops boundary contracts declare AuthorityEffect None and GenesisEffect None.",
+      "scope": "moscow/contracts.py module header",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [1, 4]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "WolandBoutPayloadV1 accepts only the six carrier_context keys subject_path, subject_kind, bout_id, findings, antibodies, and evidence_receipt, and rejects extras or omissions.",
+      "scope": "carrier_context allowlist",
+      "assumptions": ["Text keys must be non-empty unpadded strings.", "Findings and antibodies must be lists of the typed models."],
+      "dependencies": ["ALLOWED_CARRIER_CONTEXT_KEYS", "CogOpsFindingV1", "CogOpsAntibodyV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [25, 34]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [137, 179]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Payload schema is omega.woland.bout-request.v1, fixture_mode is only True, max_rounds is 1 through 10 defaulting to 4, and authority_effect is None.",
+      "scope": "WolandBoutPayloadV1",
+      "assumptions": [],
+      "dependencies": ["WolandBoutPayloadV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [106, 120]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "task_key must be a non-empty identifier of ASCII letters, digits, and the characters ._:/@-.",
+      "scope": "WolandBoutPayloadV1.task_key",
+      "assumptions": [],
+      "dependencies": ["_IDENTIFIER_RE"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [36, 36]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [127, 135]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CogOpsRefusalV1 codes are only EXECUTION_UNAVAILABLE, TIER2_QUARANTINED, UNBOUND_EXPLOIT, and INVALID_BINDING, each with authority_effect None and is_err True.",
+      "scope": "CogOpsRefusalV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [182, 201]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["UNBOUND_EXPLOIT and INVALID_BINDING are not returned by the functions in this file."]
+    },
+    {
+      "id": "cogops-B0006-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "to_woland_bout_payload copies only the six allowlisted fields, forces fixture_mode True and authority_effect None, and derives task_key as cog_ops: plus a sanitized bout id.",
+      "scope": "to_woland_bout_payload",
+      "assumptions": ["The envelope must already be a CogOpsProbeEnvelopeV1 instance."],
+      "dependencies": ["_derive_task_key", "WolandBoutPayloadV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [224, 267]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "dispatch_to_woland returns EXECUTION_UNAVAILABLE when the service is None, execute_bout is missing, the call raises, the outcome is an error, or receipt_id is invalid.",
+      "scope": "dispatch_to_woland",
+      "assumptions": ["AuthorityEffect on the refusal is None."],
+      "dependencies": ["to_woland_bout_payload", "CogOpsRefusalV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [301, 362]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A successful dispatch receipt has status DISPATCHED, fixture_mode True, authority_effect None, and is_err False.",
+      "scope": "CogOpsDispatchReceiptV1",
+      "assumptions": [],
+      "dependencies": ["dispatch_to_woland"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [204, 221]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-09",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "CogOpsAntibodyV1 and CogOpsProbeEnvelopeV1 forbid extra fields and fix authority_effect to the literal None.",
+      "scope": "probe envelope models",
+      "assumptions": ["Required strings must be non-empty and unpadded."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [62, 103]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "CountermeasureUidBindingV1 requires a 1-to-1 binding: no dangling known or detected UIDs, and no duplicate exploit, countermeasure, or detected ids.",
+      "scope": "PFP-IG-09 UID binding",
+      "assumptions": ["AuthorityEffect on the binding model is None."],
+      "dependencies": ["ExploitCountermeasurePairV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [365, 452]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The validator raises ValueError. This file never returns UNBOUND_EXPLOIT or INVALID_BINDING."]
+    },
+    {
+      "id": "cogops-B0006-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "evaluate_tier2_graduation requires an exact Fraction, baseline_id direct_with_public_checks, and delta greater than zero; otherwise it returns TIER2_QUARANTINED.",
+      "scope": "Tier 2 quarantine gate",
+      "assumptions": ["terms_ref must be a non-empty unpadded string."],
+      "dependencies": ["CogOpsRefusalV1", "_ALLOWED_BASELINE_ID"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [469, 501]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A positive delta yields Tier2GraduationCandidateV1 status ELIGIBLE_FOR_HUMAN_REVIEW with authority_effect None, which the module calls non-authoritative.",
+      "scope": "Tier2GraduationCandidateV1",
+      "assumptions": [],
+      "dependencies": ["evaluate_tier2_graduation"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [456, 466]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+          "sha256": "a5764572575f0203386fbc4bf91cc75b2c24a935bfe4167de397e755322675f2",
+          "lines": [497, 501]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-13",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The design defines cog_ops as static structural probes, fictional catalogs, WDP adapters, and deterministic Woland bout dispatch, with AuthorityEffect None and GenesisEffect None.",
+      "scope": "cog_ops component identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [3, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [9, 11]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The inspection terms name trees that were not opened for this record."]
+    },
+    {
+      "id": "cogops-B0006-14",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The design names four probes for authority frontmatter, inward-only imports, dossier binding, and vacuous tests, routed by DispatchRunner, which refuses UNKNOWN_PROBE.",
+      "scope": "static probe set",
+      "assumptions": [],
+      "dependencies": ["ProbeId"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [22, 29]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["List item 5 is DispatchRunner. The named probe tree is absent from this machine."]
+    },
+    {
+      "id": "cogops-B0006-15",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The design states ccric_apparatus.yaml is fictional with authority_effect None, 10 directorates, 12 bureaus, 16 bureau YAML files, and 27 basis domains.",
+      "scope": "apparatus and basis catalogs",
+      "assumptions": ["The design marks these catalogs fictional: true."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [37, 40]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Counts are this document's claims about an external documentation tree that is absent here."]
+    },
+    {
+      "id": "cogops-B0006-16",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The design says NativeSuiteKernel dispatches wdp_mutation_suite_analyse and raises BridgeRefusal on transport or native refusal, with no Python fallback.",
+      "scope": "wdp_mutation_suite_adapter",
+      "assumptions": [],
+      "dependencies": ["omega_wdp::mutation_suite"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [50, 50]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["code/rust/wdp/mutation_suite.rs exists in this worktree and was not opened."]
+    },
+    {
+      "id": "cogops-B0006-17",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The design says legacy observation-budget and provenance adapters return EXECUTION_UNAVAILABLE while their native host actions stay unexposed.",
+      "scope": "WDP observation and provenance adapters",
+      "assumptions": [],
+      "dependencies": ["omega_wdp::observation_cost", "omega_wdp::measurement_packet"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [51, 52]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["observation_cost.rs and measurement_packet.rs exist in this worktree and were not opened."]
+    },
+    {
+      "id": "cogops-B0006-18",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The design's CLI dispatches a six-key carrier_context with fixture_mode True, and returns EXECUTION_UNAVAILABLE when Woland is unavailable.",
+      "scope": "WolandBoutRequestV1 dispatch",
+      "assumptions": ["AuthorityEffect on that path stays None."],
+      "dependencies": ["WolandBoutRequestV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [58, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The named frontend/cli/main.py path is under an external tree that is absent here."]
+    },
+    {
+      "id": "cogops-B0006-19",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "OPP-10 keeps cog_ops at Tier 2 as a thin probe and WDP-adapter wrapper until a positive empirical delta justifies a fuller port.",
+      "scope": "OPP-10",
+      "assumptions": [],
+      "dependencies": ["COG-DEC-01", "WF53"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [73, 73]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-20",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "OPP-11 requires the six diagnostic carrier_context keys and an explicit terms_ref on WolandBoutRequestV1.",
+      "scope": "OPP-11",
+      "assumptions": [],
+      "dependencies": ["ALLOWED_CARRIER_CONTEXT_KEYS"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [74, 74]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The relative woland/DESIGN.md link target is absent from this worktree."]
+    },
+    {
+      "id": "cogops-B0006-21",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The design retains WF53's zero offline delivery delta and R2–R4's in-prompt -0.001 versus host-enforcement +0.268, and withholds promotion authority from probes.",
+      "scope": "design negative controls",
+      "assumptions": [],
+      "dependencies": ["WF53", "R2-R4"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [65, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The cited WF53 and R2–R4 source paths are not in this worktree."]
+    },
+    {
+      "id": "cogops-B0006-22",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The design says markdown has zero operational authority and withholds pytest proof, standalone package existence, live legacy WDP exposure, and promotion authority.",
+      "scope": "claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [6, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [81, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-23",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The design names the next tests as test_cli_bout_refusal.py and test_execute_bout.py, plus whether wdp_mutation_suite_analyse has a Rust counterpart.",
+      "scope": "claim hygiene next test",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [83, 83]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Those tests were not run. mutation_suite.rs exists here and was not inspected."]
+    },
+    {
+      "id": "cogops-B0006-24",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The decomposition manifest is moscow.wave1_decomposition_manifest.v1 for topic cog_ops, tier tier2, quarantine QUARANTINED_PENDING_COG_DEC_01_AND_MATCHED_SPEND_DELTA, with authority and genesis effects None.",
+      "scope": "decomposition manifest header",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [1, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-25",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The manifest says it supplies the Tier 2 decomposition, the fail-closed WolandBoutRequestV1 projection, the 1-to-1 countermeasure UID binding, and the executable quarantine gate.",
+      "scope": "supplies_terms",
+      "assumptions": [],
+      "dependencies": ["WolandBoutPayloadV1", "CountermeasureUidBindingV1", "evaluate_tier2_graduation"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [19, 22]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-26",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "owned_pfp_paths and owned_woland_paths are empty; those topics are consumed only as read-only dependencies.",
+      "scope": "topic ownership",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [24, 32]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-27",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The manifest names code/rust/cognitive_warfare and code/rust/wdp modules as World B owners for structural checks, mutation, observation cost, and measurement packets.",
+      "scope": "world_b_rust_owners",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [40, 50]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Those Rust paths exist in this worktree and were not opened."]
+    },
+    {
+      "id": "cogops-B0006-28",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The manifest lists code/rust/checks and the Woland enforcement contract as read-only diagnostic references.",
+      "scope": "read_only_dependencies rust entries",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [84, 89]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Those paths exist in this worktree and were not opened."]
+    },
+    {
+      "id": "cogops-B0006-29",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "RQ-COG-01 asks to verify five probes run with AuthorityEffect None and fail closed with EXECUTION_UNAVAILABLE when Woland is absent or refuses.",
+      "scope": "RQ-COG-01",
+      "assumptions": [],
+      "dependencies": ["dispatch_to_woland"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [107, 110]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-30",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "RQ-COG-02 asks that PFP-IG-05 through PFP-IG-10 and the apparatus and basis catalogs share one 1-to-1 non-dangling UID binding.",
+      "scope": "RQ-COG-02",
+      "assumptions": [],
+      "dependencies": ["CountermeasureUidBindingV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [111, 114]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The named PFP and catalog paths were not opened."]
+    },
+    {
+      "id": "cogops-B0006-31",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "COG-DEC-01 status is DEFER_TIER2: porting the external Python probes and ccric_apparatus.yaml stays deferred until a positive delta over direct_with_public_checks.",
+      "scope": "COG-DEC-01",
+      "assumptions": [],
+      "dependencies": ["evaluate_tier2_graduation"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [117, 123]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0006-32",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "COG-DEC-02 stays OPEN on aligning the PFP-IG-09 1-to-1 countermeasure UID checks with code/rust/checks and code/rust/cognitive_warfare.",
+      "scope": "COG-DEC-02",
+      "assumptions": [],
+      "dependencies": ["CountermeasureUidBindingV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [124, 128]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The named Rust directories exist here and were not opened."]
+    },
+    {
+      "id": "cogops-B0006-33",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The manifest retains WF53 with baseline_delta 0: offline delivery equal to direct_with_public_checks on t1 through t4, and decide holds only on host danger.",
+      "scope": "WF53",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [130, 136]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The WF53 source path is not in this worktree."]
+    },
+    {
+      "id": "cogops-B0006-34",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The manifest retains R2–R4 with in_prompt_delta -1/1000 and host_enforcement_delta +268/1000.",
+      "scope": "R2-R4",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [137, 143]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The R2–R4 source path is not in this worktree."]
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "cogops-B0006-C01",
+      "statement": "RQ-COG-01 says to verify five probes, while the design states four static probes and a separate DispatchRunner.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+          "sha256": "34b1c9a0c0bc6c00967c69b04ed5cec06557aa31548921a8c740b0b6de514895",
+          "lines": [107, 110]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [22, 29]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+          "sha256": "c80a675a3e219cb746cb08e00841e6a9226d1927527be6bdaca3a8c73e418d8c",
+          "lines": [80, 80]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/contracts.py",
+      "lines": [5, 6],
+      "kind": "stale_path",
+      "note": "Terms cite experiments/anomalon/cog_ops/DESIGN.md and experiments/anomalon/woland/DESIGN.md, which are absent from this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [6, 6],
+      "kind": "stale_path",
+      "note": "Inspection terms name experiments/pfp, experiments/woland, education/anomalon/006_oecogops, and the external omega_engine_cognitive_operations tree, which are absent. code/rust/wdp exists and was not opened. The zero-authority sentence is recorded."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [13, 18],
+      "kind": "stale_path",
+      "note": "The on-disk artifact table points at experiments/pfp, experiments/woland, education/anomalon, and the external cognitive-operations tree, none present. The three code/rust/wdp files named on line 17 exist and were not opened."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [31, 31],
+      "kind": "hype",
+      "note": "Names Pokrov and council-manipulation modules. Bout dispatch is recorded from the contract; manipulation procedures are not extracted."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [37, 40],
+      "kind": "stale_path",
+      "note": "Catalog files are rooted in the absent external documentation tree. The stated counts are recorded as this document's claims."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [46, 46],
+      "kind": "stale_path",
+      "note": "Adapter modules are placed under the absent external omega_engine_cognitive_operations tree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [58, 58],
+      "kind": "stale_path",
+      "note": "The CLI path is under the absent external tree. The dispatch rules on this line are recorded."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [72, 72],
+      "kind": "stale_path",
+      "note": "Relative link ../EXTERNAL_OPPOSITION_REVIEW.md is absent from this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/design.md",
+      "lines": [80, 80],
+      "kind": "stale_path",
+      "note": "Calls the specification source-verified against the external cognitive-operations tree, which is not present."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+      "lines": [9, 18],
+      "kind": "stale_path",
+      "note": "holds_on lists experiments/anomalon/cog_ops, experiments/woland, experiments/pfp, education/anomalon/006_oecogops, and the external cognitive-operations tree, which are absent. code/rust/cognitive_warfare and code/rust/wdp exist and were not opened."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+      "lines": [34, 38],
+      "kind": "stale_path",
+      "note": "owned_cog_ops_paths name experiments/anomalon/moscow/cogops/*, which are not in this worktree. These batch files live under experiments/anomalon/omega_engine_moscow/cogops/moscow/."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+      "lines": [52, 57],
+      "kind": "stale_path",
+      "note": "world_c_python_references points at the absent external omega_engine_cognitive_operations tree. The DEFER_TIER2 decision is recorded from COG-DEC-01."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+      "lines": [59, 83],
+      "kind": "stale_path",
+      "note": "These read-only dependency paths under experiments/anomalon/moscow/woland_v0001 and experiments/pfp are absent from this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/cogops/moscow/decomposition_manifest.yaml",
+      "lines": [90, 104],
+      "kind": "stale_path",
+      "note": "education/anomalon/006_oecogops and the listed experiments/anomalon design and spine paths are absent from this worktree."
+    }
+  ]
+}

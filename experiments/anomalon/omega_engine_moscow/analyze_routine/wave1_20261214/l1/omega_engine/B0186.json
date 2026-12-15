@@ -1,0 +1,170 @@
+{
+  "batch_id": "B0186",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0186-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A paper-rule PASS shows only that the named pattern was not found. It is not evidence that the mathematics is correct. Missing Python syntax facts refuse instead of passing.",
+      "scope": "paper rule outcomes",
+      "assumptions": ["AuthorityEffect on the catalog is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/mod.rs",
+          "sha256": "ab8d7ffe549e107c05ee580ff8af3cb3b86cbfc237fd674f4aa08f8f30b1577b",
+          "lines": [1, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/mod.rs",
+          "sha256": "ab8d7ffe549e107c05ee580ff8af3cb3b86cbfc237fd674f4aa08f8f30b1577b",
+          "lines": [104, 127]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0186-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Absent rule ids run the whole catalog. An unknown id is PAPER_RULE_UNKNOWN. Unknown fields are PAPER_RULES_REQUEST_INVALID. The result carries authority_effect None.",
+      "scope": "paper rule evaluation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/mod.rs",
+          "sha256": "ab8d7ffe549e107c05ee580ff8af3cb3b86cbfc237fd674f4aa08f8f30b1577b",
+          "lines": [229, 299]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0186-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A directory symlink is not entered. The walk also does not record that symlink in the package listing.",
+      "scope": "paper package directory walk",
+      "assumptions": ["AuthorityEffect on the package view is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/package.rs",
+          "sha256": "5ee8329f7d341aed5c77fb40d546d1d3386936138bd5c5f71516bb1ebbaa233c",
+          "lines": [1, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/package.rs",
+          "sha256": "5ee8329f7d341aed5c77fb40d546d1d3386936138bd5c5f71516bb1ebbaa233c",
+          "lines": [193, 219]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0186-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Code cells containing an absolute user path are findings. A nonempty code cell with a null execution count is unexecuted. A JSON parse failure is a finding.",
+      "scope": "companion notebook rules",
+      "assumptions": ["AuthorityEffect on notebook rules is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/notebooks.rs",
+          "sha256": "8ba11f85285998e68de094dc5a650f6722402f96a9cd90fde2cc276958d5ce87",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/notebooks.rs",
+          "sha256": "8ba11f85285998e68de094dc5a650f6722402f96a9cd90fde2cc276958d5ce87",
+          "lines": [114, 170]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0186-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A relative path longer than 250 characters is a max-path overflow. Forbidden root directories include dist, scratch, build, and the named cache directories.",
+      "scope": "paper packaging paths",
+      "assumptions": ["AuthorityEffect on packaging rules is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/packaging.rs",
+          "sha256": "7fb5b597fc3018b82639aac0babddfcd1cd9252c4eb8a78054a33c4b1834726a",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/packaging.rs",
+          "sha256": "7fb5b597fc3018b82639aac0babddfcd1cd9252c4eb8a78054a33c4b1834726a",
+          "lines": [199, 256]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0186-06",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "XeLaTeX can log Missing character and still exit zero. parse_missing_glyphs counts each such glyph. Single-backslash math and a glued control word are also build defects.",
+      "scope": "pandoc and XeLaTeX hygiene",
+      "assumptions": ["AuthorityEffect on these probes is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/pandoc.rs",
+          "sha256": "5cc193da291278fc6210c3bfcc7fbed77e1c059f7a55a33ba183a61b152f1fcc",
+          "lines": [1, 18]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/pandoc.rs",
+          "sha256": "5cc193da291278fc6210c3bfcc7fbed77e1c059f7a55a33ba183a61b152f1fcc",
+          "lines": [340, 346]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0186-C1",
+      "statement": "The package module comment says a symlinked directory is listed and not entered. The walk skips a directory symlink without recording it.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/package.rs",
+          "sha256": "5ee8329f7d341aed5c77fb40d546d1d3386936138bd5c5f71516bb1ebbaa233c",
+          "lines": [4, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/paper_rules/package.rs",
+          "sha256": "5ee8329f7d341aed5c77fb40d546d1d3386936138bd5c5f71516bb1ebbaa233c",
+          "lines": [199, 204]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

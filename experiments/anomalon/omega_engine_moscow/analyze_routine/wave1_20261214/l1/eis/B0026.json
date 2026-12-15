@@ -1,0 +1,633 @@
+{
+  "batch_id": "B0026",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0026-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Exact Hill consensus grants no authority. Inputs must be exact integers or fractions. A not_exact marker, a zero denominator, or more than 256 bits is refused.",
+      "scope": "allostery exact consensus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [14, 47]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Hill coefficient must be 1 through 16 and the half-maximal constant must be positive. The response is signal to the n over K to the n plus that power.",
+      "scope": "HillParameters",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [61, 89]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Activation threshold must lie strictly between 0 and 1. A negative signal, more than 4096 sensors, a duplicate casefolded id, or a value above the per-sensor cap is refused.",
+      "scope": "AllostericConsensusGate",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [104, 120]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [163, 216]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The gate activates only when some sensor is positive and the aggregate reaches the threshold. Without a cap, the rationale says there is no quorum claim.",
+      "scope": "AllostericConsensusGate.evaluate_entries",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [218, 231]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "With a per-sensor cap, quorum is the smallest count of cap-sized sensors whose sum reaches the threshold.",
+      "scope": "AllostericConsensusGate quorum",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [121, 149]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A sensor id is forbidden when its uppercase form contains MODEL, LLM, AGENT, DETECTOR, or MATCHER. Evidence must be lowercase sha256 digests bound to the target artifact.",
+      "scope": "SensorReceiptV1 and EvidenceBoundAllostery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [235, 300]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [312, 363]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Only a receipt with recomputed_ok contributes a signal of one. A false recompute adds nothing and is not by itself a refusal.",
+      "scope": "EvidenceBoundAllostery.evaluate_receipts",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [364, 372]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-08",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Tests refuse casefolded duplicate sensors, negative values, cap breaches, non-strings, floats, and fractions wider than 256 bits.",
+      "scope": "allostery wording_tests",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [438, 459]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "One recomputed receipt stays inactive at aggregate 1. Two activate at aggregate 2. MODEL-like ids and artifact mismatches are refused.",
+      "scope": "evidence-bound allostery tests",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-06", "eis-B0026-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+          "sha256": "2f07013ca92866dc1486325da9006384685304767fe8ba8ee83bf56ca25b50d6",
+          "lines": [462, 585]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Seeder harvest produces Proposed status only. A detector cannot self-admit or bypass negative selection. Authority effect is None.",
+      "scope": "anti_skill module law",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+          "sha256": "0736916841392759708c48e46e73d3175c5aa971a22644c0d39707b81abc921c",
+          "lines": [1, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "FailureClass lists twelve motifs, from SemanticHallucination and ToyPromotion through CounterfeitExactness, SycophanticAgreement, and StaleCensusReference.",
+      "scope": "FailureClass",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+          "sha256": "0736916841392759708c48e46e73d3175c5aa971a22644c0d39707b81abc921c",
+          "lines": [13, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Anti-skill status runs Proposed, Candidate, Admitted, Suspended, then Retired. Only Admitted counts as active.",
+      "scope": "AntiSkillStatus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+          "sha256": "0736916841392759708c48e46e73d3175c5aa971a22644c0d39707b81abc921c",
+          "lines": [30, 56]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "propose always stores Proposed and authority None. Its id is ab_ plus sixteen hex characters and does not take an Admitted constructor argument.",
+      "scope": "AntiSkillSpecV2::propose",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+          "sha256": "0736916841392759708c48e46e73d3175c5aa971a22644c0d39707b81abc921c",
+          "lines": [73, 107]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Only Proposed may become Candidate. Only Candidate may be admitted, and only with a nonempty receipt digest. Suspend acts only from Admitted. Retire always retires.",
+      "scope": "AntiSkillSpecV2 transitions",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-12", "eis-B0026-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+          "sha256": "0736916841392759708c48e46e73d3175c5aa971a22644c0d39707b81abc921c",
+          "lines": [110, 144]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Authentication is relative to the supplied operator policy. It is not proof a key belongs to a human, and it does not discover trust or self-admit.",
+      "scope": "authenticated module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [1, 3]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A trust policy needs one to 64 keys, unique issuer and key id pairs, a nonempty purpose and scope set, and a positive lifetime.",
+      "scope": "TrustPolicy::validate",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [148, 178]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Verification checks schema, domain, purpose, and binding, then signer, revocation, scope, and time, then evidence bytes and a strict signature. Authority effect stays None.",
+      "scope": "authenticated verify",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [222, 232]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [234, 375]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Admission outcomes are ADMIT, SUSPEND, REINSTATE, or REVOKE. Health is HEALTHY or UNHEALTHY. Observation allows DEFECT_OBSERVED, or the two named host outcomes only in their scopes.",
+      "scope": "attestation outcomes",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [14, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [299, 322]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Admission history starts at CANDIDATE. ADMIT admits, SUSPEND suspends, a later REINSTATE readmits, and REVOKE revokes. Other pairs are invalid.",
+      "scope": "next_admission_state",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [378, 390]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-20",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "History refuses a broken previous-event chain, a repeated issuer event, a backward timestamp, more than 4096 events, or rule bytes whose digest is not the bound rule and subject.",
+      "scope": "authenticated history",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-19"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [18, 18]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [403, 472]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Expired observation attestations stay auditable but do not count toward current eligibility. Assess still requires the distinct-observation threshold.",
+      "scope": "authenticated assess",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "sha256": "df0c9714dc3c3e759fb84f90a2a52e56902447b174bd173c5fc5375c4ef5e0f6",
+          "lines": [492, 549]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A valid signature shows that a trust-policy key signed the bytes. It never shows that a person acted. Authority effect is None.",
+      "scope": "authorization envelope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [1, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [22, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-23",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Decision D7 admits only test-only/ key ids and stamps every verified authorization TEST_ONLY. Who would hold a production key is open decision DX1.",
+      "scope": "authorization envelope D7 and DX1",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-22"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [5, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [20, 37]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [183, 187]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The test signer refuses a key id outside test-only/. Verification also refuses an unknown, ambiguous, revoked, expired, or wrong-scope policy key.",
+      "scope": "TestKeySigner and PolicyVerifier",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [48, 67]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [97, 132]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-25",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Verification checks the kernel envelope first, then requires predicate type omega-authorization/v1. Signing refuses any other predicate.",
+      "scope": "sign_authorization and verify_authorization",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-24"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [152, 187]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0026-26",
+      "kind": "open_question",
+      "modality": "implementation",
+      "statement": "DX1 remains open: the module states no production key holder, and D7 keeps Jeremy's GitHub merge as trust root without a signing key.",
+      "scope": "authorization envelope trust root",
+      "assumptions": [],
+      "dependencies": ["eis-B0026-23"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+          "sha256": "3f600a82665e6f4aaaeded1e89b6a5c4bf26d75c27d14a501984a897ea7ee572",
+          "lines": [5, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "eis-B0026-C01",
+      "statement": "admit_externally is documented as an external human admission, but the code accepts any nonempty digest string and does not check a signature.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+          "sha256": "0736916841392759708c48e46e73d3175c5aa971a22644c0d39707b81abc921c",
+          "lines": [119, 131]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+      "lines": [588, 591],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/... rather than the manifest path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/allostery.rs",
+      "lines": [593, 710],
+      "kind": "boilerplate",
+      "note": "Generated dead_code L4 capacity stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+      "lines": [147, 150],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/... rather than the manifest path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/anti_skill.rs",
+      "lines": [152, 269],
+      "kind": "boilerplate",
+      "note": "Generated dead_code L4 capacity stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+      "lines": [605, 608],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/... rather than the manifest path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+      "lines": [610, 727],
+      "kind": "boilerplate",
+      "note": "Generated dead_code L4 capacity stamp."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_epistemic_immune_system/src/authorization_envelope.rs",
+      "lines": [2, 2],
+      "kind": "stale_path",
+      "note": "The plan URL points at omega_engine_ppo/plans/human_authority_attestation.md on a GitHub blob, not a path in this manifest slice."
+    }
+  ]
+}

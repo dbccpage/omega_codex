@@ -1,0 +1,784 @@
+{
+  "batch_id": "B0133",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0133-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Finite Yang-Mills model diagnostics Evaluates formulas from declared gauge-group, manifold and coupling data.",
+      "scope": "omega_solvers::solver_gauge_yang_mills",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The assumptions needed by the cited theorems are not established by this module.",
+      "scope": "omega_solvers::solver_gauge_yang_mills",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Custom manifold with given Betti numbers and signature.",
+      "scope": "omega_solvers::solver_gauge_yang_mills::custom",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            187,
+            188
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Contains all numerically computed quantities relevant for the mass\u2011gap and for integration with the solver_seiberg_witten_resurgence.",
+      "scope": "omega_solvers::solver_gauge_yang_mills::YangMillsResult",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            336,
+            341
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "BV content summary (same as before, but with connection to complex).",
+      "scope": "omega_solvers::solver_gauge_yang_mills::BVContentSummary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            364,
+            366
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Build a BV content summary from the gauge group.",
+      "scope": "omega_solvers::solver_gauge_yang_mills::build_bv_content",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            469,
+            470
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_gauge_yang_mills::BoundaryRecord4ec436a3",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            673,
+            676
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_gauge_yang_mills::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+          "sha256": "efb679d2918a4918c1d10e0fae11f5f8918ce855bb7c3830b7faa10037800f02",
+          "lines": [
+            700,
+            701
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact finite graph quotient distance for the Python governor adapter.",
+      "scope": "omega_solvers::solver_graph_phi1_distance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+          "sha256": "e26600ee1e83eb2a66ce311ccf88b7a3d3239a855a112a0b83ac20a2414705d1",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A bounded search refuses instead of returning an unproved partial minimum.",
+      "scope": "omega_solvers::solver_graph_phi1_distance",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+          "sha256": "e26600ee1e83eb2a66ce311ccf88b7a3d3239a855a112a0b83ac20a2414705d1",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Enumerate all spanning forest proposals, refusing an exhausted declared budget.",
+      "scope": "omega_solvers::solver_graph_phi1_distance::solve_graph_phi1_with_limit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+          "sha256": "e26600ee1e83eb2a66ce311ccf88b7a3d3239a855a112a0b83ac20a2414705d1",
+          "lines": [
+            151,
+            152
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A pivot budget proportional to the size of the weighted-l1 program.",
+      "scope": "omega_solvers::solver_graph_reconciliation::l1_budget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+          "sha256": "7d6efe03ecfc4acab8ccd9fb7c22762e208c3f4548bfa8038b7874996ee3ea96",
+          "lines": [
+            76,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The vertex system in z: z <= w, -z <= w, A^T z = 0, D^T z = D^T (w \u2299 sign), rows in that order, equalities as row pairs.",
+      "scope": "omega_solvers::solver_graph_reconciliation::vertex_system",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+          "sha256": "7d6efe03ecfc4acab8ccd9fb7c22762e208c3f4548bfa8038b7874996ee3ea96",
+          "lines": [
+            128,
+            130
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Decides Gamma_quot = Gamma_raw at every x through the vertex condition.",
+      "scope": "omega_solvers::solver_graph_reconciliation::decide_value_agreement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+          "sha256": "7d6efe03ecfc4acab8ccd9fb7c22762e208c3f4548bfa8038b7874996ee3ea96",
+          "lines": [
+            193,
+            194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Decides whether Gamma_raw(x) = 0 and Gamma_quot(x) = 0 agree at every x.",
+      "scope": "omega_solvers::solver_graph_reconciliation::decide_zero_test_agreement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+          "sha256": "7d6efe03ecfc4acab8ccd9fb7c22762e208c3f4548bfa8038b7874996ee3ea96",
+          "lines": [
+            235,
+            236
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Gamma_raw(x) and a replayed certificate of Gamma_quot(x), refusing a quotient value above the raw value (u = 0 bounds it by the raw value).",
+      "scope": "omega_solvers::solver_graph_reconciliation::compare_at",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+          "sha256": "7d6efe03ecfc4acab8ccd9fb7c22762e208c3f4548bfa8038b7874996ee3ea96",
+          "lines": [
+            264,
+            266
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses weighted l1 solver refused; feasibility search refused; the quotient value at the separator is not below the raw value.",
+      "scope": "omega_solvers::solver_graph_reconciliation::GammaSearchError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+          "sha256": "7d6efe03ecfc4acab8ccd9fb7c22762e208c3f4548bfa8038b7874996ee3ea96",
+          "lines": [
+            34,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact Euclidean Hodge decomposition on finite rational cochain complexes.",
+      "scope": "omega_solvers::solver_hodge_rational_decomp",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+          "sha256": "622312496c6e1981ded1e8fe6f1f4d9853d4c5507f75a9e029cc01f25b28cb12",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Solves d0^T d0 alpha = d0^T f and d1 d1^T beta = d1 f using the sovereign fraction-free Bareiss solver, then independently replays the certificate.",
+      "scope": "omega_solvers::solver_hodge_rational_decomp",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+          "sha256": "622312496c6e1981ded1e8fe6f1f4d9853d4c5507f75a9e029cc01f25b28cb12",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_solvers::solver_hodge_rational_decomp::BoundaryRecord7bf48338",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+          "sha256": "622312496c6e1981ded1e8fe6f1f4d9853d4c5507f75a9e029cc01f25b28cb12",
+          "lines": [
+            110,
+            113
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-21",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_solvers::solver_hodge_rational_decomp::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+          "sha256": "622312496c6e1981ded1e8fe6f1f4d9853d4c5507f75a9e029cc01f25b28cb12",
+          "lines": [
+            137,
+            138
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0133-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_solvers::solver_hodge_rational_decomp::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+          "sha256": "622312496c6e1981ded1e8fe6f1f4d9853d4c5507f75a9e029cc01f25b28cb12",
+          "lines": [
+            157,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+      "lines": [
+        15,
+        17
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+      "lines": [
+        668,
+        668
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+      "lines": [
+        669,
+        669
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+      "lines": [
+        670,
+        670
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+      "lines": [
+        671,
+        671
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_gauge_yang_mills.rs",
+      "lines": [
+        902,
+        902
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+      "lines": [
+        33,
+        37
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+      "lines": [
+        327,
+        327
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+      "lines": [
+        328,
+        328
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+      "lines": [
+        329,
+        329
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+      "lines": [
+        330,
+        330
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_phi1_distance.rs",
+      "lines": [
+        331,
+        331
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+      "lines": [
+        20,
+        26
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+      "lines": [
+        1,
+        1
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+      "lines": [
+        278,
+        278
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+      "lines": [
+        279,
+        279
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+      "lines": [
+        280,
+        280
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+      "lines": [
+        281,
+        281
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_graph_reconciliation.rs",
+      "lines": [
+        282,
+        282
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+      "lines": [
+        14,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+      "lines": [
+        105,
+        105
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+      "lines": [
+        106,
+        106
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+      "lines": [
+        107,
+        107
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+      "lines": [
+        108,
+        108
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/solver_hodge_rational_decomp.rs",
+      "lines": [
+        198,
+        198
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

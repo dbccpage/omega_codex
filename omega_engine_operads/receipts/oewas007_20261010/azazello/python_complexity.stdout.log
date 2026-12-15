@@ -1,0 +1,296 @@
+C901 `_load_entries` is too complex (20 > 10)
+   --> omega_engine_moscow\infrastructure\default_adapters.py:740:9
+    |
+738 |             yield
+739 |
+740 |     def _load_entries(self, force_reload: bool = False) -> None:
+    |         ^^^^^^^^^^^^^
+741 |         current_size = self.genealogy_file.stat().st_size if self.genealogy_file.exists() else 0
+742 |         if self._loaded and not force_reload and current_size == self._last_file_size:
+    |
+
+C901 `execute_fireproof_audit` is too complex (16 > 10)
+   --> omega_engine_symbol_game\entrypoints\cli\swarm_developer.py:220:5
+    |
+220 | def execute_fireproof_audit(
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+221 |     target_path: Path,
+222 |     profile: str,
+    |
+
+C901 `cmd_fireproof_audit` is too complex (11 > 10)
+   --> omega_engine_symbol_game\entrypoints\cli\swarm_developer.py:637:5
+    |
+637 | def cmd_fireproof_audit(args: argparse.Namespace) -> int:
+    |     ^^^^^^^^^^^^^^^^^^^
+638 |     """Execute standalone Old Man fireproof audit."""
+639 |     try:
+    |
+
+C901 `cmd_run_swarm` is too complex (23 > 10)
+   --> omega_engine_symbol_game\entrypoints\cli\swarm_developer.py:689:5
+    |
+689 | def cmd_run_swarm(args: argparse.Namespace) -> int:
+    |     ^^^^^^^^^^^^^
+690 |     """Execute the full composite developer swarm turn (SPOE entrypoint)."""
+691 |     try:
+    |
+
+C901 `main` is too complex (13 > 10)
+  --> omega_engine_woland\entrypoints\intake_omc_dags.py:43:5
+   |
+43 | def main(argv: list[str] | None = None) -> int:
+   |     ^^^^
+44 |     parser = argparse.ArgumentParser(
+45 |         description="Intake OMC DAGs and farm obstructions for the Woland Swarm."
+   |
+
+C901 `build_woland_service` is too complex (16 > 10)
+   --> omega_engine_woland\runtime.py:248:5
+    |
+248 | def build_woland_service(
+    |     ^^^^^^^^^^^^^^^^^^^^
+249 |     repo_root: Path | str | None = None,
+250 |     *,
+    |
+
+C901 `build_woland_swarm` is too complex (11 > 10)
+   --> omega_engine_woland\runtime.py:464:5
+    |
+464 | def build_woland_swarm(
+    |     ^^^^^^^^^^^^^^^^^^
+465 |     swarm_class: type[SwarmT],
+466 |     *,
+    |
+
+C901 `replay_graph_run` is too complex (14 > 10)
+   --> omega_engine_woland\runtime.py:616:5
+    |
+616 | def replay_graph_run(
+    |     ^^^^^^^^^^^^^^^^
+617 |     directory: Path | str, receipt_ref: str, *, host: RustSymbolGameHost | None = None
+618 | ):
+    |
+
+C901 `execute_7act_woland_bout` is too complex (14 > 10)
+   --> omega_engine_woland\use_cases\bout_service.py:241:5
+    |
+241 | def execute_7act_woland_bout(
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+242 |     profile: SwarmProfileV1,
+243 |     rt: SwarmRuntimeV1,
+    |
+
+C901 `_run_acts` is too complex (26 > 10)
+   --> omega_engine_woland\use_cases\bout_service.py:504:5
+    |
+504 | def _run_acts(
+    |     ^^^^^^^^^
+505 |     rt: SwarmRuntimeV1,
+506 |     packet: WorkPacketV1,
+    |
+
+C901 `execute_bout` is too complex (42 > 10)
+    --> omega_engine_woland\use_cases\bout_service.py:1173:9
+     |
+1171 |         )
+1172 |
+1173 |     def execute_bout(
+     |         ^^^^^^^^^^^^
+1174 |         self,
+1175 |         request: WolandBoutRequestV1,
+     |
+
+C901 `screen_known_regressions` is too complex (23 > 10)
+  --> omega_engine_woland\use_cases\cemetery_regression.py:67:5
+   |
+67 | def screen_known_regressions(
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^
+68 |     rt: Any,
+69 |     candidates: Sequence[CandidateProposalV1],
+   |
+
+C901 `scrape_teamwork_session` is too complex (13 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\corpora_scraper.py:168:9
+    |
+166 |         return patterns
+167 |
+168 |     def scrape_teamwork_session(self, session_dir: Path) -> ScrapedTeamworkSession:
+    |         ^^^^^^^^^^^^^^^^^^^^^^^
+169 |         session_id = session_dir.name
+170 |         role_prefix = session_id.split("_")[0]
+    |
+
+C901 `execute_mining_and_archival` is too complex (11 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\corpora_scraper.py:294:9
+    |
+292 |         }
+293 |
+294 |     def execute_mining_and_archival(self, dry_run: bool = False) -> Dict[str, Any]:
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+295 |         start_time = _now()
+296 |         teamwork_src = self.repo_root / ".agents" / "teamwork"
+    |
+
+C901 `_extract_research_run_findings` is too complex (13 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\digestion_service.py:520:9
+    |
+518 |         return _Extraction(sorted(dict.fromkeys(findings)), coverage_gaps, parse_residuals)
+519 |
+520 |     def _extract_research_run_findings(self, run_dir: Path) -> _Extraction:
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+521 |         coverage_gaps: list[str] = []
+522 |         parse_residuals: list[str] = []
+    |
+
+C901 `_extract_run_findings` is too complex (20 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\digestion_service.py:647:9
+    |
+645 |         return _Extraction(sorted(dict.fromkeys(findings)), coverage_gaps, parse_residuals)
+646 |
+647 |     def _extract_run_findings(self, run_dir: Path) -> _Extraction:
+    |         ^^^^^^^^^^^^^^^^^^^^^
+648 |         if run_dir.is_file():
+649 |             if run_dir.name.startswith("snap_") and run_dir.suffix.lower() == ".json":
+    |
+
+C901 `mine_harvest_snapshots` is too complex (29 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\digestion_service.py:968:9
+    |
+966 |         self._atomic_write_json(self.corpora_manifest_file, manifest_payload)
+967 |
+968 |     def mine_harvest_snapshots(
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+969 |         self,
+970 |         *,
+    |
+
+C901 `digest_and_archive` is too complex (17 > 10)
+    --> omega_engine_woland\use_cases\intelligence_digestion\digestion_service.py:1142:9
+     |
+1140 |         }
+1141 |
+1142 |     def digest_and_archive(self) -> DigestionReceipt:
+     |         ^^^^^^^^^^^^^^^^^^
+1143 |         timestamp_str = _now()
+1144 |         receipt = DigestionReceipt(
+     |
+
+C901 `devour_and_archive` is too complex (14 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\omc_dag_miner.py:119:9
+    |
+117 |         }
+118 |
+119 |     def devour_and_archive(self, dry_run: bool = False) -> Dict[str, Any]:
+    |         ^^^^^^^^^^^^^^^^^^
+120 |         """Devours OMC files: farms active obstructions, moves cleared files to archive."""
+121 |         files = self.discover_omc_files()
+    |
+
+C901 `scrape_swarm_receipt_file` is too complex (13 > 10)
+  --> omega_engine_woland\use_cases\intelligence_digestion\paper_review_miner.py:63:9
+   |
+61 |         self.seeder = PharmacySeeder(self.repo_root)
+62 |
+63 |     def scrape_swarm_receipt_file(self, file_path: Path) -> Optional[PaperReviewDigestRecord]:
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^
+64 |         """Parses standalone swarm review receipt JSON files (e.g. omega.swarm_self_review.v1)."""
+65 |         try:
+   |
+
+C901 `scrape_markdown_review_file` is too complex (12 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\paper_review_miner.py:175:9
+    |
+173 |         )
+174 |
+175 |     def scrape_markdown_review_file(self, file_path: Path) -> Optional[PaperReviewDigestRecord]:
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+176 |         """Parses standalone executive markdown republication review reports."""
+177 |         text = file_path.read_text(encoding="utf-8", errors="ignore")
+    |
+
+C901 `scrape_paper_subdirectory` is too complex (25 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\paper_review_miner.py:269:9
+    |
+267 |         )
+268 |
+269 |     def scrape_paper_subdirectory(self, paper_dir: Path, parent_run_name: str) -> Optional[PaperReviewDigestRecord]:
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^
+270 |         """Parses a scoped paper directory within a multi-paper review run."""
+271 |         paper_id = paper_dir.name
+    |
+
+C901 `scrape_run_directory` is too complex (15 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\paper_review_miner.py:448:9
+    |
+446 |         )
+447 |
+448 |     def scrape_run_directory(self, run_dir: Path) -> List[PaperReviewDigestRecord]:
+    |         ^^^^^^^^^^^^^^^^^^^^
+449 |         """Scrapes an entire review run directory, which may contain single or multiple papers."""
+450 |         records: List[PaperReviewDigestRecord] = []
+    |
+
+C901 `ingest_single_receipt` is too complex (21 > 10)
+   --> omega_engine_woland\use_cases\intelligence_digestion\paper_review_miner.py:656:9
+    |
+654 |         }
+655 |
+656 |     def ingest_single_receipt(
+    |         ^^^^^^^^^^^^^^^^^^^^^
+657 |         self,
+658 |         receipt_path: Path,
+    |
+
+C901 `scan_contracts` is too complex (11 > 10)
+   --> omega_engine_woland\use_cases\nomos_compliance_use_case.py:137:9
+    |
+135 |         self.repo_root = Path(repo_root) if repo_root is not None else Path.cwd()
+136 |
+137 |     def scan_contracts(
+    |         ^^^^^^^^^^^^^^
+138 |         self,
+139 |         target_dir: Path | str,
+    |
+
+C901 `intake_file` is too complex (14 > 10)
+   --> omega_engine_woland\use_cases\omc_dag_intake.py:128:9
+    |
+126 |         return Ok(rec)
+127 |
+128 |     def intake_file(self, file_path: Path | str) -> Result[tuple[OmcDagRecordV1, ...], Refusal]:
+    |         ^^^^^^^^^^^
+129 |         path = Path(file_path)
+130 |         if not path.is_file():
+    |
+
+C901 `pair_defect_rows` is too complex (12 > 10)
+  --> omega_engine_workflows_agents_skills\application\governance_digest\digest_corpus.py:64:5
+   |
+64 | def pair_defect_rows(patterns: Sequence[PatternDoc]) -> list[dict[str, str]]:
+   |     ^^^^^^^^^^^^^^^^
+65 |     by_id: dict[str, list[PatternDoc]] = defaultdict(list)
+66 |     by_stem: dict[str, PatternDoc] = {}
+   |
+
+C901 `digest_corpus` is too complex (45 > 10)
+   --> omega_engine_workflows_agents_skills\application\governance_digest\digest_corpus.py:255:5
+    |
+255 | def digest_corpus(corpus: GovernanceCorpus, repairs: Sequence[RepairSpec]) -> dict[str, object]:
+    |     ^^^^^^^^^^^^^
+256 |     findings: list[Finding] = []
+257 |     noise: list[dict[str, object]] = []
+    |
+
+C901 `dispatch` is too complex (14 > 10)
+  --> omega_engine_workflows_agents_skills\frontend\presenters\harvest_presenter.py:21:9
+   |
+19 | class HarvestPresenter:
+20 |     @staticmethod
+21 |     def dispatch(args: Any) -> int:
+   |         ^^^^^^^^
+22 |         if args.command == "ingest-all":
+23 |             vault = FileHarvestVault(args.vault_dir, archive_snapshots_dir=getattr(args, "archive_snapshots_dir", None))
+   |
+
+Found 29 errors.

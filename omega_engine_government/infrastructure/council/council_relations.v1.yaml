@@ -1,0 +1,50 @@
+# Relational projection of the council canon (WP3).
+# AuthorityEffect: None. This file declares keys and functional dependencies;
+# build.rs checks them against the canon and refuses on the first violated claim.
+schema_version: omega.council_relations.v1
+authority_effect: None
+canon: omega_engine_governance/anomalon_councils/documentation/councils.yaml
+canon_schema_version: omega.governance.councils.v2
+# Work budget handed to the shared FD kernel (omega_category_theory::finite_functional_dependencies).
+fd_budget: 100000
+relations:
+  - name: levels
+    from: [lookup_tables, levels]
+    columns: {level_id: level_id, rank: rank, name: name}
+    keys: [[level_id], [rank]]
+    fds:
+      - {determinant: [level_id], dependent: [rank, name]}
+      - {determinant: [rank], dependent: [level_id, name]}
+  - name: roles
+    from: [lookup_tables, roles]
+    columns: {role_id: role_id, name: name, voting_weight: voting_weight, is_mandatory: is_mandatory}
+    keys: [[role_id], [name]]
+    fds:
+      - {determinant: [role_id], dependent: [name, voting_weight, is_mandatory]}
+      - {determinant: [name], dependent: [role_id]}
+    note: voting_weight is carried as the scalar text of the canon and never parsed as a number.
+  - name: councils
+    from: [councils]
+    columns: {council_id: council_id, slug: id, name: name, handle: handle, level_code: level_code, parent: parent}
+    keys: [[council_id], [slug]]
+    fds:
+      - {determinant: [council_id], dependent: [slug, name, handle, level_code, parent]}
+      - {determinant: [slug], dependent: [council_id]}
+    excluded_attributes:
+      level: one-to-one with level_code (level_code -> level); held once in levels.rank.
+  - name: members
+    from: [council_members]
+    columns: {member_id: member_id, council_id: council_id, role: role, handle: handle, curator_archetype: curator_archetype}
+    keys: [[member_id], [council_id, role]]
+    fds:
+      - {determinant: [member_id], dependent: [council_id, role, handle, curator_archetype]}
+      - {determinant: [council_id, role], dependent: [member_id]}
+    excluded_attributes:
+      voting_weight: determined by role (role -> voting_weight); held once in roles.
+      clearance_level: constant L3 in all 313 rows, so not a function of any key; a constant is not modelled as a column.
+      name: empty string in every row.
+foreign_keys:
+  - {from: councils, columns: [level_code], to: levels, to_columns: [level_id]}
+  - {from: councils, columns: [parent], to: councils, to_columns: [slug], nullable: true}
+  - {from: members, columns: [council_id], to: councils, to_columns: [council_id]}
+  - {from: members, columns: [role], to: roles, to_columns: [role_id]}

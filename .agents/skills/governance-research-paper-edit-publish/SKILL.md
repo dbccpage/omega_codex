@@ -19,6 +19,6 @@ py -3.12 -m operations.omega_codex_research_papers edition align --paper-path "p
 py -3.12 -m operations.omega_codex_research_papers preflight --paper-path "paper directory"
 ```
 
-The recovered template is in [paper_template](../../../apps/codex_papers/kits/paper_template/README.md). Use [the layout reference](references/paper_template_layout.md) to review generated files. Align adds missing assets and preserves authored files.
+The recovered template is in [paper_template](../../../omega_engine_applications/omega_codex_apps/codex_papers/kits/paper_template/README.md). Use [the layout reference](references/paper_template_layout.md) to review generated files. Align adds missing assets and preserves authored files.
 
-After editing the manuscript, follow the [rebuild and review procedure](../../../apps/codex_papers/README.md#rebuild-and-review). Use the `edition rebuild`, `edition verify`, and `edition republication-gate` commands for local checks. Use `edition publish` to prepare a local author-signoff receipt. The [Woland command](../../../apps/codex_papers/README.md#woland-paper-review) uses a configured Anomalon runtime.
+After editing the manuscript, follow the [rebuild and review procedure](../../../omega_engine_applications/omega_codex_apps/codex_papers/README.md#rebuild-and-review). Use the `edition rebuild`, `edition verify`, and `edition republication-gate` commands for local checks. Use `edition publish` to prepare a local author-signoff receipt. The [Woland command](../../../omega_engine_applications/omega_codex_apps/codex_papers/README.md#woland-paper-review) uses a configured Anomalon runtime.

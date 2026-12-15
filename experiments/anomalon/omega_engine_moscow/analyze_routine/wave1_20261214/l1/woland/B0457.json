@@ -1,0 +1,927 @@
+{
+  "batch_id": "B0457",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0457-01",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Woland is the repository-wide single point of entry. No separate, shadow, or parallel swarm exists, and every multi-agent workload uses the 22-role Retinue.",
+      "scope": "provider absorption specification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [16, 16]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-02",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Woland is the only package that may open a network connection to a model provider, and only through the Proposal Fidelity Protocol.",
+      "scope": "LLM daemon boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [17, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [61, 61]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-03",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The package omega_engine_providers is retired and deleted. Provider adapters, wire formats, rate limiters, and budget ledgers live under Woland infrastructure.",
+      "scope": "provider absorption",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [47, 48]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-04",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Model hallucinations cannot corrupt state machines. Unbound or unprompted prose is never accepted as checked output. Liabilities are settled before a state transition.",
+      "scope": "Proposal Fidelity Protocol transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [86, 88]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-05",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Mathematical solvers must not heap-allocate in inner loops. Contraction endomorphisms must be pure.",
+      "scope": "direct-to-Rust pipeline",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [101, 101]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-06",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Markdown rules have no operational authority. A Python prototype that duplicates a Rust algorithm must become a thin FFI wrapper or be retired.",
+      "scope": "direct-to-Rust pipeline",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [102, 103]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-07",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Numbered files 01 through 14 are specifications. This note says no omega_engine_woland/stage directory exists, and curriculum video placeholders are not recordings.",
+      "scope": "005_oewoland design index current-source note",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [18, 18]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-08",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Woland is the swarm entry for the listed workloads, except the paper-review swarm, which keeps an independent bounded entrypoint.",
+      "scope": "005_oewoland design index",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [24, 24]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-09",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Dramatic personae are removable strategy profiles, not principals, and hold no verdict, receipt, admission, execution, publication, merge, or registry authority.",
+      "scope": "005_oewoland design index",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [26, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-10",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "A durable run package contains receipt.json, novella.md, dda_actions.jsonl, ddc.jsonl, and summary.json.",
+      "scope": "canonical public projections",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [143, 149]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-11",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Structural validity is not semantic validity. Shared-lineage model agreement is not independent confirmation. A persona or model judge cannot mint a receipt or terminal authority.",
+      "scope": "evidence ceiling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [155, 157]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-12",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A replay receipt proves only the named replay over the named bytes and tools. Timestamps are never identity. Personal, family, and minor data must be refused.",
+      "scope": "privacy and replay ceiling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [158, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-13",
+      "kind": "law",
+      "modality": "design",
+      "statement": "OEOS owns operating-system interactions behind typed ports. The stage kernel owns typed swarm state, scheduling, and traces without host side effects.",
+      "scope": "architectural topology",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [9, 10]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-14",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Ordinary domains use one OmegaEngineWolandSwarm. Only governing councils and paper review or repair keep named subclasses. Personas are not authority principals.",
+      "scope": "retinue class boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [12, 12]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-15",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "No swarm may start unmediated raw LLM chat. Candidate proposals enter only through the Symbol Game deterministic control spine.",
+      "scope": "exclusive LLM gateway",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [14, 16]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-16",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Woland keeps direct typed channels to nine estate packages and uses no bridge shims: prompt civilization, research papers, planning, projects, immune system, cognitive operations, education, atlas, and omega_engine.",
+      "scope": "canonical estates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [17, 18]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [26, 36]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-17",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The legacy symbol_game_bridge is eradicated. Callers import estate domains directly. Python math without a Rust functional is refused by RustFunctionalRequired.",
+      "scope": "topology invariants INV-TOP-05 and INV-TOP-06",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [42, 48]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [61, 61]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-18",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Track 1200 teaches the 7-act bout, retinue casting, adversarial prosecution, and Blackrod enforcement, and it carries AuthorityEffect None.",
+      "scope": "curriculum track 1200",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1200_woland_retinue_swarm_foundations/README.md",
+          "sha256": "e677b0179fc6ad3590a5b848e028543a96a355dda1a494ce65e13b0bc54f11fb",
+          "lines": [3, 7]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-19",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Lessons 1200 and 1210 keep AuthorityEffect None and bounded inward dependencies. Their results claim only a toy or calibrated setting, not an unproved continuum.",
+      "scope": "curriculum lessons 1200 and 1210",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1200_woland_retinue_swarm_foundations/concepts/lesson_1200_01_woland_dialectic_architecture.md",
+          "sha256": "7fc7e163fa43273d8aa25e9b26d85751ed3901adc8f0d436709190ac7488cbb3",
+          "lines": [22, 24]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1210_gauge_break_and_prosecution/concepts/lesson_1210_01_gauge_break_and_prosecution.md",
+          "sha256": "8e2fdcb83c1dee9f22a5a002422d93747e833a68a422accbaacba4f82f38831c",
+          "lines": [22, 24]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-20",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The bout stays in OEWOLAND and does not mutate the candidate. Host effects stay on OEOS. A clean immune report is not a pass, and production modules do not import the operating system.",
+      "scope": "lesson 1200 storyboard joint route",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1200_woland_retinue_swarm_foundations/scripts/lesson_1200_01_woland_dialectic_architecture.md",
+          "sha256": "a7b5b1bc4434b0c9a20679da6296c0537ac6d7bd78bee15b09f398b4dcd47c3f",
+          "lines": [15, 15]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1200_woland_retinue_swarm_foundations/scripts/lesson_1200_01_woland_dialectic_architecture.md",
+          "sha256": "a7b5b1bc4434b0c9a20679da6296c0537ac6d7bd78bee15b09f398b4dcd47c3f",
+          "lines": [26, 32]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-21",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Track 1210 covers adaptive stability detection, Act IV 9-dot gauge breaks, Nocebo-to-Placebo polarization, and carceral epistemology, with AuthorityEffect None.",
+      "scope": "curriculum track 1210",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1210_gauge_break_and_prosecution/README.md",
+          "sha256": "0340723855220aa99bc6dbfad4eeacde92f96c48ecd4cf4b9fdf109fd96bc038",
+          "lines": [3, 7]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-22",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Curriculum exploration is not an unproved universal claim. Modules use eight epistemic tags and four directories: concepts, notebooks, scripts, and videos.",
+      "scope": "Woland curriculum index",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/README.md",
+          "sha256": "9992ddef4f4e3b78e90692dc7f3d8e439cf6f7086d8a43acf9db902e8f5bb848",
+          "lines": [3, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/README.md",
+          "sha256": "9992ddef4f4e3b78e90692dc7f3d8e439cf6f7086d8a43acf9db902e8f5bb848",
+          "lines": [23, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-23",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Track 1250 teaches a pure multi-agent kernel, scene graphs, polygraph consensus, and a carrier firewall. Its artifacts declare AuthorityEffect None.",
+      "scope": "curriculum track 1250",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/README.md",
+          "sha256": "9c00fab47f90d424d3a1619e313d04e6841c653b08a07cdb31b239f72bc99f8d",
+          "lines": [3, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/README.md",
+          "sha256": "9c00fab47f90d424d3a1619e313d04e6841c653b08a07cdb31b239f72bc99f8d",
+          "lines": [12, 12]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/README.md",
+          "sha256": "9c00fab47f90d424d3a1619e313d04e6841c653b08a07cdb31b239f72bc99f8d",
+          "lines": [42, 42]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-24",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A swarm execution is a typed SceneGraphV1, not free chat. Persona prose never enters verification. Pass or fail uses deterministic exits and machine-checkable contracts.",
+      "scope": "lesson 01 atmospheric swarm",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_01_atmospheric_swarm_architecture.md",
+          "sha256": "f343db2824c520d84b0ea2af341a8c63c71c973deb67229545a608a66ddf45c7",
+          "lines": [28, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_01_atmospheric_swarm_architecture.md",
+          "sha256": "f343db2824c520d84b0ea2af341a8c63c71c973deb67229545a608a66ddf45c7",
+          "lines": [55, 66]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-25",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Lesson 02 is an untested historical design. The application directory it used to name does not exist, and no module implements polygraph consensus.",
+      "scope": "lesson 02 polygraph consensus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_02_polygraph_consensus_and_anti_sycophancy.md",
+          "sha256": "c0a88131bf226a852ceeecaadd22e0a0006df9bbbc7b283a7a0032dcb1d14891",
+          "lines": [6, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_02_polygraph_consensus_and_anti_sycophancy.md",
+          "sha256": "c0a88131bf226a852ceeecaadd22e0a0006df9bbbc7b283a7a0032dcb1d14891",
+          "lines": [14, 22]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-26",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The intended polygraph design gives verbal agreement zero admission credit and requires an adversarial refutation plus a local execution receipt.",
+      "scope": "lesson 02 intended scoring rules",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_02_polygraph_consensus_and_anti_sycophancy.md",
+          "sha256": "c0a88131bf226a852ceeecaadd22e0a0006df9bbbc7b283a7a0032dcb1d14891",
+          "lines": [60, 62]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-27",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The carrier firewall rejects free-form text. Inter-agent packets carry a named schema and a SHA-256 digest of the payload bytes.",
+      "scope": "lesson 03 symbol game carrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_03_symbol_game_carrier_firewall.md",
+          "sha256": "409d2277a7f0b583d36b2eb0af3b5e9517c1f4a5cc6df237a1b1251195abbc3a",
+          "lines": [30, 30]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_03_symbol_game_carrier_firewall.md",
+          "sha256": "409d2277a7f0b583d36b2eb0af3b5e9517c1f4a5cc6df237a1b1251195abbc3a",
+          "lines": [50, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-28",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The generic runtime is decoupled from domain payloads. CemeterySink keeps refuted hypotheses so a falsified search path is not repeated.",
+      "scope": "lesson 04 hosted estates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_04_hosted_estates_and_generic_runtime.md",
+          "sha256": "00847b6b6905084c4f3873bd240cb43a0973cd6715ebdcea3cece423d54be819",
+          "lines": [28, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_04_hosted_estates_and_generic_runtime.md",
+          "sha256": "00847b6b6905084c4f3873bd240cb43a0973cd6715ebdcea3cece423d54be819",
+          "lines": [57, 57]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-29",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "These design documents claim zero character lore. Identical task sequences and seeds produce identical dispatch orders, and the files do not execute runtime code.",
+      "scope": "documentation index",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/README.md",
+          "sha256": "703375a9359e8c3ff0a88ae146bd19bbe91da4f2f9051ebad8397d8ceea9c942",
+          "lines": [8, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/README.md",
+          "sha256": "703375a9359e8c3ff0a88ae146bd19bbe91da4f2f9051ebad8397d8ceea9c942",
+          "lines": [27, 29]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/README.md",
+          "sha256": "703375a9359e8c3ff0a88ae146bd19bbe91da4f2f9051ebad8397d8ceea9c942",
+          "lines": [42, 46]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-30",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The narrative world is not the solver. Return to world state must not be an untyped retry. A capricious refusal does not change evidential status.",
+      "scope": "OEAS world and solver separation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [9, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [41, 48]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [70, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-31",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A functional only measures. A claim is never automatically evidence. A role confers no authority. The scheduler does not determine truth, and the orchestrator owns no mathematical judgment.",
+      "scope": "OEAS kernel objects",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [120, 122]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [175, 177]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [198, 200]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [249, 255]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-32",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Calibration is not truth or evidence. Every mined object stays proposed with AuthorityEffect None, and no live registry, Git ref, pull request, or publication is mutated.",
+      "scope": "OEAS seal and mine",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [450, 463]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-33",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Operators never import or invoke the valuator. Factory Phi is an operational measure, not cohomology. Cross-epoch comparison is refused, and advance requires delta_phi at most zero.",
+      "scope": "OEAS operational valuation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [467, 478]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-34",
+      "kind": "law",
+      "modality": "design",
+      "statement": "If no candidate is admissible, Woland returns HOLD and never selects a least-bad increase. The engineering packet publication status stays DRAFT_ONLY.",
+      "scope": "OEAS candidate selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [478, 479]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [499, 501]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0457-35",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The cohomology valuation receipt does not turn operational Phi into a cohomological object and does not itself check the owner receipt.",
+      "scope": "OEAS cohomology wrapper",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/oeas_design_spec.md",
+          "sha256": "a8b754d53815913b1fd1a70ab48f263fe000190ba14e0691d2d0e98a15eef16d",
+          "lines": [490, 494]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "woland-B0457-X01",
+      "note": "The provider spec forbids every parallel swarm, the design index keeps an independent paper-review entrypoint, and the topology allows named subclasses for councils and paper review.",
+      "records": ["woland-B0457-01", "woland-B0457-08", "woland-B0457-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+          "sha256": "8f8e7e3074d8c67976968bbdbe0c8b138c4f24edce0cdf3a16bc20ec4f00e62c",
+          "lines": [16, 16]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [24, 24]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [12, 12]
+        }
+      ]
+    },
+    {
+      "id": "woland-B0457-X02",
+      "note": "The design index says omega_engine_woland/stage does not exist, while the topology treats that path as the swarm kernel without host side effects.",
+      "records": ["woland-B0457-07", "woland-B0457-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+          "sha256": "f6fecfe2be63bf9f430f82c709c48b5324f3b443a52e45da8159c6a3fccf8586",
+          "lines": [18, 18]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+          "sha256": "74af341677baba0409726a78bd36a0b4c368775b84f1dcc308a5b4df90ef3704",
+          "lines": [10, 10]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+      "lines": [4, 4],
+      "kind": "stale_path",
+      "note": "Header location points at omega_engine_education, not this v0000 file."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/14_provider_absorption_single_swarm_spoe_and_rust_pipeline.md",
+      "lines": [19, 19],
+      "kind": "hype",
+      "note": "Calls the migration target a sovereign executable binary."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+      "lines": [16, 16],
+      "kind": "stale_path",
+      "note": "Directory line points at omega_engine_education, not this v0000 file."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/README.md",
+      "lines": [120, 137],
+      "kind": "hype",
+      "note": "Implementation table marks surfaces implemented and verified and pins an old GitHub blob."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/architecture_topology.md",
+      "lines": [1, 1],
+      "kind": "hype",
+      "note": "Title brands the topology as sovereign estate dispatch."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1200_woland_retinue_swarm_foundations/concepts/lesson_1200_01_woland_dialectic_architecture.md",
+      "lines": [8, 8],
+      "kind": "hype",
+      "note": "Frontmatter claim_status says verified for a lesson template."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1210_gauge_break_and_prosecution/concepts/lesson_1210_01_gauge_break_and_prosecution.md",
+      "lines": [8, 8],
+      "kind": "hype",
+      "note": "Frontmatter claim_status says verified for a lesson template."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_01_atmospheric_swarm_architecture.md",
+      "lines": [8, 8],
+      "kind": "hype",
+      "note": "Frontmatter claim_status says verified."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_03_symbol_game_carrier_firewall.md",
+      "lines": [8, 8],
+      "kind": "hype",
+      "note": "Frontmatter claim_status says verified."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_03_symbol_game_carrier_firewall.md",
+      "lines": [16, 16],
+      "kind": "stale_path",
+      "note": "Kernel link names omega_engine_woland/application, which lesson 02 says does not exist."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_04_hosted_estates_and_generic_runtime.md",
+      "lines": [8, 8],
+      "kind": "hype",
+      "note": "Frontmatter claim_status says verified."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/curriculum/1250_woland_swarm_runtime/concepts/lesson_04_hosted_estates_and_generic_runtime.md",
+      "lines": [16, 16],
+      "kind": "stale_path",
+      "note": "Kernel link names omega_engine_woland/application, which lesson 02 says does not exist."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/005_oewoland/documentation/README.md",
+      "lines": [4, 4],
+      "kind": "stale_path",
+      "note": "Header location points at omega_engine_education, not this v0000 file."
+    }
+  ]
+}

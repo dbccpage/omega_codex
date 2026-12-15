@@ -9,7 +9,8 @@ Declarations keep their statements. Imports of retired modules name the current 
 /-! E6: preserve the exact source statement and reuse the current Omega constructive list proof.
 The archived source induction uses Classical.choice; its original bytes remain in source custody. -/
 namespace WitnessedDifference.LggrIZeroGate
-open LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source PaperAE004
+open LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source
+open PaperAE004 hiding EvalTriple isGlobalGreenTriple
 
 namespace Source
 def isEGDTriple (t : EvalTriple) : Bool :=

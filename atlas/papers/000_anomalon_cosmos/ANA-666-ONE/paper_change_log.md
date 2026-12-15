@@ -18,4 +18,5 @@
 | `2026-12-13` | Copied from `_ow/one_ring_to_rule_them_all.md` the prompt's obstruction list, the review's three formulations, the open problems, the Muse failure table, the four-way physical split, and the five evidence conditions. Recorded as `ONE-EXT-RING`. Sharpened Sentence I with `Rvac`: `Bool`, equality, `Good` true of both. The 52 Lean names were already indexed. The review's empty-Gemini sentence was not copied. The source file was then removed. | working manuscript |
 
 | `2026-12-14` | `v0.0.0.6`. The carried-section prose in `paper.md` now points at the ledger index. The host checks ONE-SAY-01 through ONE-GRM-09 are unchanged. The index is not deleted. No host theorem was added. | working manuscript |
+| `2026-12-14` | `v0.0.0.7`. Sentence D keeps the collision obstruction, the section-sufficiency direction, and the effective-epimorphism biconditional as separate carried formulations. None is identified with `induced_iff_factors`. No host theorem was added. | working manuscript |
 

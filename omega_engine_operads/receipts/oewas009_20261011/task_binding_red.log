@@ -1,0 +1,27 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+__________________ test_other_task_outcome_cannot_be_sealed ___________________
+
+    def test_other_task_outcome_cannot_be_sealed():
+        request=WolandBoutRequestV1('Finite task binding control','task_b',fixture_mode=False)
+>       with pytest.raises(ValueError,match='task'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_woland\tests\spine\test_cross_engine_task_binding.py:15: Failed
+_________________ test_dispatch_and_seal_carry_exact_task_tag _________________
+
+    def test_dispatch_and_seal_carry_exact_task_tag():
+        request=WolandBoutRequestV1('Finite task binding control','task_b',fixture_mode=False)
+        for subject in (bout_dispatch_subject('woland.research',request),bout_claim_subject('woland.research',_outcome('task_b'),request)):
+>           assert tuple(value for value in subject.evidence_scope if value.startswith('task:'))==('task:task_b',)
+E           AssertionError: assert () == ('task:task_b',)
+E             
+E             Right contains one more item: 'task:task_b'
+E             Use -v to get more diff
+
+omega_engine_woland\tests\spine\test_cross_engine_task_binding.py:22: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_cross_engine_task_binding.py::test_other_task_outcome_cannot_be_sealed
+FAILED omega_engine_woland/tests/spine/test_cross_engine_task_binding.py::test_dispatch_and_seal_carry_exact_task_tag
+2 failed, 1 passed in 4.68s

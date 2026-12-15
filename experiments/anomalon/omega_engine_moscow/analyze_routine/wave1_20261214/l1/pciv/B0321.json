@@ -1,0 +1,465 @@
+{
+  "batch_id": "B0321",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0321-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Reader-relative prompt families keep unknown fields unknown. AuthorityEffect is None.",
+      "scope": "prompt_family module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [1, 2]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "canonical_digest recursively sorts JSON object keys, then returns sha256 of the encoded bytes.",
+      "scope": "prompt_family.canonical_digest",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [33, 56]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A node id is the canonical digest of prompt digest, relation, parent id, and reader digest.",
+      "scope": "PromptNode.node_id",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [117, 125]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "decode_family refuses payloads larger than one mebibyte and JSON that is not a typed PromptFamily record.",
+      "scope": "decode_family",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [222, 229]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A domain label status is proposed or checked. Checked needs a nonempty receipt. Proposed must not carry one. The proposer must be a declared reader.",
+      "scope": "validate_domain_label",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [232, 259]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Relations are root, contains, or repaired_from. Exactly one root exists, and only the root lacks a parent. Duplicate ids, missing parents, and cycles are refused.",
+      "scope": "validate_and_collect_nodes",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [262, 342]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Call cost_microusd must parse as a non-negative integer. Duplicate call ids and undeclared readers are refused.",
+      "scope": "validate_and_collect_calls",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [345, 372]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Checker verdicts are ACCEPT, REJECT, or NOT_MEASURED. A measured verdict needs a checker outside the step readers. NOT_MEASURED carries no checker or removal claim.",
+      "scope": "validate_step_fitness",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [375, 403]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An operad catalog reference is sha256 plus 64 lowercase hex digits. op_id is nonempty, at most 128 bytes, and has no whitespace. A step names at most 64 unique sha256 receipts.",
+      "scope": "validate_step_links",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [406, 458]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A repair step's input and output nodes must exist. A present DDC letter must be canonical. Residual colours are Open, Closed, or Exact. Named calls must exist.",
+      "scope": "validate_repair_step",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-08", "pciv-B0321-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [461, 504]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A terminal is Repaired, BudgetExhausted, or TypedResidual with nonempty detail. Repaired needs a final ACCEPT, Exact residual, and one receipt. BudgetExhausted detail starts with BUDGET_.",
+      "scope": "validate_terminal",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [507, 571]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "family_links marks a step LINKED only when DDC letter, operad, evidence, a measured verdict, and calls are present. It does not judge repair quality.",
+      "scope": "family_links",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+          "sha256": "75780fbc716ae0119507beff73543f88e782a8c814fae8deef40d51a6b4bbc1a",
+          "lines": [588, 630]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Prompt node v2 uses schema omega.prompt-node.v2. No birth id keeps the v1 node id. A birth id digests v2, that id, birth, and generation.",
+      "scope": "PromptNodeV2.node_id",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family_v2.rs",
+          "sha256": "54454a10bae506461833e9d3b6f64edfa03f1d8afbdbac475d74200aaae37bf5",
+          "lines": [1, 44]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-14",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "birth_children requires a nonempty birth id and unique sha256 child digests. Children use contains, the parent id and reader, empty labels, and the parent's generation.",
+      "scope": "birth_children",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family_v2.rs",
+          "sha256": "54454a10bae506461833e9d3b6f64edfa03f1d8afbdbac475d74200aaae37bf5",
+          "lines": [47, 85]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Rational64 PageRank refuses damping outside the open unit interval and refuses an empty graph. One node returns rank one. Default alpha is 17/20.",
+      "scope": "ExactPageRankSolverV1.solve",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [1, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [308, 360]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Pass fraction is passes over total trials, defaulting to one half when none exist. Each parent receives q_c over parent count; the remainder and parentless rows are uniform.",
+      "scope": "reconstruct_transition_matrix",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [158, 230]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "solve_evidence returns BUDGET_EXHAUSTED past the node or edge caps. It solves the damped fixed point and replaces the last row with the sum of ranks equal to one.",
+      "scope": "solve_evidence",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [362, 414]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "verify_certificate requires a nonnegative rank of length n summing to one, a declared matrix equal to reconstructed P, and the 17/20 fixed-point equation.",
+      "scope": "verify_certificate",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [428, 479]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Sparse PageRank iterates with alpha 17/20. Certified l1 error is 17/3 times the step delta. A rank sum other than one is refused.",
+      "scope": "solve_sparse_bigrational",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [608, 758]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-20",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "compact_ranks maps ranks onto denominator 2 to the power p, at most 62, by Hamilton-Hare largest remainder. An empty certificate is refused.",
+      "scope": "compact_ranks",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-19"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [773, 863]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0321-21",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "The F-RANK-01 fixture with default q_C yields parent rank 57/97 and child 40/97. Setting the child pass fraction to one raises the parent rank.",
+      "scope": "test_f_rank_01_two_node_worked_example",
+      "assumptions": [],
+      "dependencies": ["pciv-B0321-17"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [979, 1007]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0321-X01",
+      "statement": "reconstruct_transition_matrix's comment says nodes are sorted alphabetically, but the function uses the caller-supplied order and does not sort.",
+      "records": ["pciv-B0321-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+          "sha256": "9b50ca5f9005219faf25c4ced186541cb6d35c77d5d12a1dc425fe75b0618256",
+          "lines": [194, 209]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+      "lines": [19, 25],
+      "kind": "stale_path",
+      "note": "Refusal locus is the string omega_engine_woland.domain.prompt_family."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/prompt_family.rs",
+      "lines": [633, 763],
+      "kind": "boilerplate",
+      "note": "Mutation-accounting stamp and generated BoundaryRecordb290f818 capacity template and unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/rank.rs",
+      "lines": [968, 972],
+      "kind": "stale_path",
+      "note": "Origin comment points at engine/crates_rs and the mutation-accounting stamp is generated boilerplate."
+    }
+  ]
+}

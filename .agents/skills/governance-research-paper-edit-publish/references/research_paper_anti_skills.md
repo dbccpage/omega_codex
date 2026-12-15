@@ -1,8 +1,8 @@
 # Research Paper Anti-Pattern Catalog & Enforcing Python Rules
 
 **AuthorityEffect:** None.  
-**Implementation:** `apps.codex_papers.domain.rules`  
-**Automated Execution:** `py -3.12 -m apps.codex_papers.use_cases.paper_review.cli gates --paper-path <path>`
+**Implementation:** `omega_engine_applications.omega_codex_apps.codex_papers.domain.rules`  
+**Automated Execution:** `py -3.12 -m omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_review.cli gates --paper-path <path>`
 
 This catalog indexes legacy paper review anti-patterns and maps them directly to their active, fully-typed enforcing Python classes.
 

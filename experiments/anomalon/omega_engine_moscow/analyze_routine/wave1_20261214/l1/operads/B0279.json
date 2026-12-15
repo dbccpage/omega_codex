@@ -1,0 +1,1286 @@
+{
+  "batch_id": "B0279",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0279-01",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Polarity is CONSTRUCTIVE, INTERROGATIVE, CORRECTIVE, or GATE, with authority effect None.",
+      "scope": "Polarity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/polarity.py",
+          "lines": [
+            1,
+            22
+          ],
+          "sha256": "4a6e97b53ff9638c0e952853f52a1f6c2b1a6f1c0b88d8cd68e3c9f98c62a65e"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The disjoint-union sentence names three roles; GATE is described as the host-side reality gate."
+      ]
+    },
+    {
+      "id": "operads-B0279-02",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "ProhibitedEvaluationError means a corrective repair morphism attempted to evaluate correctness.",
+      "scope": "ProhibitedEvaluationError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/prohibited_evaluation_error.py",
+          "lines": [
+            1,
+            6
+          ],
+          "sha256": "cdc4093b41f177fbf8ffc3dd1c56b501b3976415d8124107bd6103bb1a0bb2f6"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-03",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "ProhibitedRepairError means an interrogative morphism attempted to emit a patch.",
+      "scope": "ProhibitedRepairError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/prohibited_repair_error.py",
+          "lines": [
+            1,
+            6
+          ],
+          "sha256": "46bb1feddebd89b4b9042d1027a8de615e4a564685e211bcfa3cc31908ec5563"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "RepairMorphism must be CORRECTIVE and may emit a candidate patch, but evaluate and admit raise ProhibitedEvaluationError.",
+      "scope": "RepairMorphism",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/repair_morphism.py",
+          "lines": [
+            10,
+            68
+          ],
+          "sha256": "2e56428117330ac4e55b4b2328349e182cf4759ec6535f3ecc3a2c2968cc07ac"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Identifiers are bounded names, digests are 64 lowercase hex, and natural and positive counts are exact integers through 1048576.",
+      "scope": "OEPFP metadata scalars",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/_types.py",
+          "lines": [
+            19,
+            24
+          ],
+          "sha256": "a07e92c6bd4b86e4ea3dc21c9a65d38534fc2be17a6b9477ed2a986b40792601"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A rational token must equal the canonical Fraction rendering of itself; aliases and unparsable strings are refused.",
+      "scope": "RationalToken",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/_types.py",
+          "lines": [
+            27,
+            38
+          ],
+          "sha256": "a07e92c6bd4b86e4ea3dc21c9a65d38534fc2be17a6b9477ed2a986b40792601"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-07",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "DPO obligations are monic interfaces, injective match, dangling, identification, attribute compatibility, both pushouts, critical-pair coverage and joinability, and well-founded termination.",
+      "scope": "DPO_OBLIGATIONS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/_types.py",
+          "lines": [
+            41,
+            56
+          ],
+          "sha256": "a07e92c6bd4b86e4ea3dc21c9a65d38534fc2be17a6b9477ed2a986b40792601"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Duplicate keyed metadata and duplicate JSON keys are refused, and an owner-source artifact path must name the declared owner.",
+      "scope": "OEPFP metadata helpers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/_types.py",
+          "lines": [
+            59,
+            84
+          ],
+          "sha256": "a07e92c6bd4b86e4ea3dc21c9a65d38534fc2be17a6b9477ed2a986b40792601"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A graft tree refuses duplicate nodes, leaf binding mismatch, a non-standalone null tree, bad arity or permutation, reused or late children, and a disconnected or mistyped root.",
+      "scope": "ArchitectureSpec graft tree",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/architecture_spec.py",
+          "lines": [
+            52,
+            91
+          ],
+          "sha256": "e80f555be29031ce04efc2cbb9f75b449e724055cb4b096e588662d591cfa8e9"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "ArchitectureSpec is operad-architecture metadata v1 with authority effect None, and validation stops at source bindings and metadata.",
+      "scope": "ArchitectureSpec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/architecture_spec.py",
+          "lines": [
+            93,
+            107
+          ],
+          "sha256": "e80f555be29031ce04efc2cbb9f75b449e724055cb4b096e588662d591cfa8e9"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "The validation effect literal excludes theorem, signature, PSD, confluence, and runtime acceptance."
+      ]
+    },
+    {
+      "id": "operads-B0279-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Architecture bindings require unique ids, known artifacts, source bytes matching artifact length and sha256, and span bytes inside that source.",
+      "scope": "ArchitectureSpec.check_finite_declaration_bindings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/architecture_spec.py",
+          "lines": [
+            115,
+            156
+          ],
+          "sha256": "e80f555be29031ce04efc2cbb9f75b449e724055cb4b096e588662d591cfa8e9"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Operators and trees must use declared colours and ideals, and owner-source artifacts for DPO, signed receipts, densities, and RG steps must use the declared paths.",
+      "scope": "ArchitectureSpec owner bindings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/architecture_spec.py",
+          "lines": [
+            151,
+            194
+          ],
+          "sha256": "e80f555be29031ce04efc2cbb9f75b449e724055cb4b096e588662d591cfa8e9"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A bundle may name only known fibers of its rank, and a partial trace must drop one named factor so the coarse fiber keeps the other.",
+      "scope": "ArchitectureSpec fibers and RG",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/architecture_spec.py",
+          "lines": [
+            160,
+            217
+          ],
+          "sha256": "e80f555be29031ce04efc2cbb9f75b449e724055cb4b096e588662d591cfa8e9"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ArtifactRef is specification metadata with a nonempty path and media type.",
+      "scope": "ArtifactRef",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/artifact_ref.py",
+          "lines": [
+            26,
+            32
+          ],
+          "sha256": "e56937d329a0b96e86b1c2839c4bde75bf01dd130c5d01ce1b4329fbdd4f34d4"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "BoundObligation names one or more subject artifacts and stays at verification status declared_unverified.",
+      "scope": "BoundObligation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/bound_obligation.py",
+          "lines": [
+            30,
+            35
+          ],
+          "sha256": "d08f4f3f5880a117317ca3fa946242be42e056139d2cfab61235093e1f3f5752"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A congruence ideal's obligation must bind the declared relation, and its enforcement status stays not_executed.",
+      "scope": "CongruenceIdeal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/congruence_ideal.py",
+          "lines": [
+            31,
+            42
+          ],
+          "sha256": "74e2d67146269a45ddb0f7ddd4637f2026f6d553d28a26f73188658b0f68e97e"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A density declaration needs distinct hermiticity, trace-one, and PSD obligations bound to its matrix, and does not verify those properties.",
+      "scope": "DensityDeclaration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/density_declaration.py",
+          "lines": [
+            41,
+            70
+          ],
+          "sha256": "9e9bc20da4ce201901cb9c599ac915fe6057b584bc99a08b0743826de33a697f"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Each DPO obligation must cover the declared duties once and bind the whole rewrite context, without verifying rewrite or confluence.",
+      "scope": "DPODeclaration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/dpo_declaration.py",
+          "lines": [
+            37,
+            75
+          ],
+          "sha256": "7b7d09b0e2bb73ed6239f0887a2c84744e9a0c1f4e4abde50de3aa8b4111dc22"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An epistemic bundle declares unique fibers and distinct identity, inverse, and triple-overlap duties, and runs no gluing solver.",
+      "scope": "EpistemicBundleDeclaration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/epistemic_bundle_declaration.py",
+          "lines": [
+            40,
+            77
+          ],
+          "sha256": "d59a5437e7c1ef3a466ab5d5bec35ae62c788fe99eb02436a83b958443ac586d"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A finite fiber's dimension must equal the product of its factor dimensions and stay within the metadata bound.",
+      "scope": "FiniteFiber",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/finite_fiber.py",
+          "lines": [
+            39,
+            56
+          ],
+          "sha256": "9cd521f8d795bc385eb2a3c82a159b4937152349133b22bfeff4727c421707f3"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "GraftNode records children and an input permutation that indexes those children for each operator input slot.",
+      "scope": "GraftNode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/graft_node.py",
+          "lines": [
+            34,
+            41
+          ],
+          "sha256": "c69c3d672d3cc486c0cce9af742f5ca7ca22c6861a038892e63227ce4f740c58"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A graft tree is a nonempty discriminated sequence of leaf, graft, and null-tree nodes.",
+      "scope": "GraftTree",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/graft_tree.py",
+          "lines": [
+            37,
+            41
+          ],
+          "sha256": "25d535ad4d01d0ec44ed5d5911ec614e151e1e36bc314b9642551dc666629609"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LeafNode is a graft-tree node whose kind is leaf.",
+      "scope": "LeafNode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/leaf_node.py",
+          "lines": [
+            33,
+            38
+          ],
+          "sha256": "21d56e3f4326aaca3224b740136d16e624188f0f51490a21b0175ec36f99b721"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "NominalColour is specification metadata for one declared colour identity.",
+      "scope": "NominalColour",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/nominal_colour.py",
+          "lines": [
+            29,
+            33
+          ],
+          "sha256": "90e191eadee06a60bdd3323cffaab9e2e10417e51a20e06502992f706a43f82c"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-25",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A null-tree node is a typed failed term and is never a zero matrix or a density operator.",
+      "scope": "NullTreeNode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/null_tree_node.py",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "c6d5bca65d0983f1f2b570cef79030a5802b24395cbc786440485b63a999be2c"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An operator signature uses one declared polarity and effect class, and its equivariance obligation must bind the semantics artifact.",
+      "scope": "OperatorSignature",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/operator_signature.py",
+          "lines": [
+            32,
+            46
+          ],
+          "sha256": "d349b257a6d23717bc50386613396581db2afbc6a5f09c960e22774196078d3d"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Metadata polarities are constructive, annihilator, interrogative, and verifier, which differ from the Polarity enum names."
+      ]
+    },
+    {
+      "id": "operads-B0279-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A partial-trace step is partial_trace_first or partial_trace_second and stays declared without an RG or channel theorem.",
+      "scope": "PartialTraceRGStep",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/partial_trace_rg_step.py",
+          "lines": [
+            42,
+            56
+          ],
+          "sha256": "610afd61dd2ef6f5509503c697cb89be24ed77fea78e39bf31f72d89910dfebd"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-28",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A source span must be a nonempty half-open byte interval.",
+      "scope": "SourceByteSpan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/source_byte_span.py",
+          "lines": [
+            28,
+            40
+          ],
+          "sha256": "7960a9390ed568e49f9878f5c3581cee6ef37ec592dd8b66623a7da05e47497c"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A source document carries UTF-8 text of at most 65536 characters under the half-open byte coordinate profile.",
+      "scope": "SourceDocument",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/source_document.py",
+          "lines": [
+            27,
+            31
+          ],
+          "sha256": "2c4edf28902aacac4479cded9ab1e42b0ef64368cfbfa80f3de0ede3f2434236"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Specification metadata is a frozen carrier with no implicit coercion or unknown fields.",
+      "scope": "SpecificationMetadata",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/specification_metadata.py",
+          "lines": [
+            25,
+            26
+          ],
+          "sha256": "d2a2bac998e56942c7f3c2c2d4567e97a4b60aba3e8401c3b1f45d4c28e34805"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-31",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "TensorFactor is specification metadata for one declared tensor factor.",
+      "scope": "TensorFactor",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/tensor_factor.py",
+          "lines": [
+            38,
+            41
+          ],
+          "sha256": "d630145c438162830644aea2ded0bba0387d121d1023c057a1d7b35fa2cd1f68"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-32",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Architecture JSON parsing rejects duplicate keys and validates metadata only, never a theorem, signature, positivity, channel law, confluence, or runtime acceptance.",
+      "scope": "parse_architecture_json",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/specification.py",
+          "lines": [
+            1,
+            7
+          ],
+          "sha256": "af7e99c43362837d11365938a21354ff350b5e59efd6fbd467cce426b6624c60"
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/specification.py",
+          "lines": [
+            52,
+            58
+          ],
+          "sha256": "af7e99c43362837d11365938a21354ff350b5e59efd6fbd467cce426b6624c60"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PlanRefusal is a DomainError and ValueError carrying a code and detail for a non-authorizing finite composition or selection.",
+      "scope": "PlanRefusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/plan_refusal.py",
+          "lines": [
+            1,
+            9
+          ],
+          "sha256": "2dad59830570f4ef77abf6a31cc91b575c29621ed8c2c65d030455aa9d594da8"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-34",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Closed base colours are Audit, Code, Contract, Diagram, Ledger, Paper, Post, Proof, Receipt, and State.",
+      "scope": "OPERAD_COLOURS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution_support.py",
+          "lines": [
+            12,
+            14
+          ],
+          "sha256": "5332d515f33383077bcfc3c973fc409ea0af85398ccb80c0e9d65137d329d0c5"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-35",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Settled subcolours are Audit.hype_hits, Audit.lint_diff, Audit.sfh_findings, Audit.shadow_violations, Audit.layout_findings, Audit.verdict, Code.purged, and Ledger.source_hashes.",
+      "scope": "SETTLED_SUBCOLOURS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution_support.py",
+          "lines": [
+            16,
+            29
+          ],
+          "sha256": "5332d515f33383077bcfc3c973fc409ea0af85398ccb80c0e9d65137d329d0c5"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-36",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "parse_port accepts a closed base colour or one settled Base.sub wire and refuses every other string.",
+      "scope": "parse_port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution_support.py",
+          "lines": [
+            32,
+            50
+          ],
+          "sha256": "5332d515f33383077bcfc3c973fc409ea0af85398ccb80c0e9d65137d329d0c5"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-37",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "parse_subcolour rejects a bare base colour, erase sends Base.sub to Base, and refines requires that erased base.",
+      "scope": "port erasure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution_support.py",
+          "lines": [
+            53,
+            83
+          ],
+          "sha256": "5332d515f33383077bcfc3c973fc409ea0af85398ccb80c0e9d65137d329d0c5"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-38",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Substitution is admitted only when the inner target equals the outer slot colour, then splices sources in order and merges holds and supplies.",
+      "scope": "planar substitute",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution_support.py",
+          "lines": [
+            97,
+            133
+          ],
+          "sha256": "5332d515f33383077bcfc3c973fc409ea0af85398ccb80c0e9d65137d329d0c5"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-39",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The associativity witness returns the composite only when both nesting orders agree on source colours and target colour.",
+      "scope": "associativity_witness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution_support.py",
+          "lines": [
+            152,
+            182
+          ],
+          "sha256": "5332d515f33383077bcfc3c973fc409ea0af85398ccb80c0e9d65137d329d0c5"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-40",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "PortColour requires a closed base colour, authority_effect None, and a settled subcolour owned by that base.",
+      "scope": "PortColour",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/port_colour.py",
+          "lines": [
+            9,
+            26
+          ],
+          "sha256": "c918646e6dba92144dfbad5c860b6de2e8663164a617f24ea7ce8b4b2a834410"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-41",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Planar substitution computes the composite as its own witness, does not grade skills, and does not import immune-guarded substitution.",
+      "scope": "planar_substitution module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution.py",
+          "lines": [
+            1,
+            32
+          ],
+          "sha256": "3a604d1e5f83adfdf5bd4adc62663d5c42d9033a7e805c3036635cfc3e39b886"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "Admitted ports also include the eight settled subcolours beyond the ten base colours named in this banner."
+      ]
+    },
+    {
+      "id": "operads-B0279-42",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The prompt hierarchy package addresses prompts and attaches anti-ops and admitted antibodies, with authority effect None.",
+      "scope": "prompt_hierarchy package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/__init__.py",
+          "lines": [
+            1,
+            7
+          ],
+          "sha256": "34189786c3380317bbca25e5f617129f6bf1e56163e8fa30e8b4ff7b8f28cd92"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-43",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "AntiOpBinding requires a nonempty op id, inspected slot, and refusal code.",
+      "scope": "AntiOpBinding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/anti_op_binding.py",
+          "lines": [
+            12,
+            24
+          ],
+          "sha256": "7f545dd1200e5edfac7a6e6e30bb128812b09bcbb3a81fa453f55f46ac8ec47c"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-44",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "AntibodyBinding requires a nonempty antibody id and minimum status, and both signal fields must be strings.",
+      "scope": "AntibodyBinding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/antibody_binding.py",
+          "lines": [
+            12,
+            28
+          ],
+          "sha256": "df432f00d76dced833b56b19474bb9ba9afdfb3bc8c033ae4575e961be770cfa"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-45",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "Default keyword patterns name detectors for unlicensed multiplication, causality, continuum import, scalar proxies, fitting offsets, and witness desynchronization.",
+      "scope": "DEFAULT_KEYWORD_PATTERNS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/default_keyword_patterns.py",
+          "lines": [
+            10,
+            40
+          ],
+          "sha256": "4794a86f11910a3041bb636edea81ed0bb08dd8ac1ecde08543208a79ceb13a7"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "glossa.refuse_missing_claim_envelope is present with an empty pattern tuple."
+      ]
+    },
+    {
+      "id": "operads-B0279-46",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Collection refuses an empty map, a missing binding, a conflicting signature, a missing payload, or a failed gate, after installing colour units.",
+      "scope": "DerivationMapCollector.collect",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/derivation_map_collector.py",
+          "lines": [
+            23,
+            156
+          ],
+          "sha256": "4bbd659eed1b58fc0c1fcfe2fc93a23afc03c41cc7ca704302ba6d32ae8cd87e"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-47",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Stage composition plugs the previous target into a matching source slot of the next operation and returns PASS only after every gate passes.",
+      "scope": "DerivationMapCollector composition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/derivation_map_collector.py",
+          "lines": [
+            158,
+            207
+          ],
+          "sha256": "4bbd659eed1b58fc0c1fcfe2fc93a23afc03c41cc7ca704302ba6d32ae8cd87e"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0279-48",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "collect_derivation_map_operads delegates to DerivationMapCollector.collect with the same arguments.",
+      "scope": "collect_derivation_map_operads",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/derivation_map_collector.py",
+          "lines": [
+            210,
+            228
+          ],
+          "sha256": "4bbd659eed1b58fc0c1fcfe2fc93a23afc03c41cc7ca704302ba6d32ae8cd87e"
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0279-X01",
+      "statement": "The collector docstring says it ensures zero residual degrees of freedom, but a passing report returns the summed residual without requiring zero.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/derivation_map_collector.py",
+          "lines": [
+            42,
+            44
+          ],
+          "sha256": "4bbd659eed1b58fc0c1fcfe2fc93a23afc03c41cc7ca704302ba6d32ae8cd87e"
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/derivation_map_collector.py",
+          "lines": [
+            198,
+            207
+          ],
+          "sha256": "4bbd659eed1b58fc0c1fcfe2fc93a23afc03c41cc7ca704302ba6d32ae8cd87e"
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/spec_models/architecture_spec.py",
+      "lines": [
+        1,
+        50
+      ],
+      "kind": "boilerplate",
+      "note": "Imports before the graft-tree checker."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/pfp_operad/specification.py",
+      "lines": [
+        9,
+        50
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports architecture metadata types after the fence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/planar_substitution.py",
+      "lines": [
+        34,
+        77
+      ],
+      "kind": "boilerplate",
+      "note": "Re-exports planar substitution helpers after the module fence."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/domain/prompt_hierarchy/__init__.py",
+      "lines": [
+        9,
+        96
+      ],
+      "kind": "boilerplate",
+      "note": "Lazy re-export barrel after the package banner."
+    }
+  ]
+}

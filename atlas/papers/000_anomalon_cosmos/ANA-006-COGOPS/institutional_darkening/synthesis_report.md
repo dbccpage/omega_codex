@@ -17,7 +17,7 @@ The historical base cited by the manuscript is `25f6b6b2db89bb77b968e6746528e0d9
 | [Promotion register](docs/integration_candidates.md) | CAND-01, CAND-02, CAND-04, and CAND-05 dispositions, with the maintained commands. |
 | [Companion studies](../README.md) | Cognitive-warfare manuscripts that share vocabulary and keep their own tasks. |
 
-`apps/codex_search/omega_memory.sqlite3` is absent on this tree, so this publication read no atlas packet. That absence is recorded. It is not a proof.
+`omega_engine_applications/omega_codex_apps/codex_search/omega_memory.sqlite3` is absent on this tree, so this publication read no atlas packet. That absence is recorded. It is not a proof.
 
 ## 2. Mathematical propositions
 

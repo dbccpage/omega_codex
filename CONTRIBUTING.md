@@ -44,7 +44,7 @@ under `.lake/` before invoking the checker. See
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
 - The main build and executable checks use Rust and Lean. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/src/checks/` for the repository checks). The historical scripts under `audit/` are kept as records.
-- [Paper operations](apps/codex_papers/README.md) use Python 3.12 for authoring, rebuild, review, and local publication preparation. This tooling has its own entry point and dependencies.
+- [Paper operations](omega_engine_applications/omega_codex_apps/codex_papers/README.md) use Python 3.12 for authoring, rebuild, review, and local publication preparation. This tooling has its own entry point and dependencies.
 - [Cubical Agda](fm/agda/README.md) has a standalone checker for the XOR presentation under OWE-350, with its own pinned tool and library.
 - Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/src/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
 - Local environment: no project dependency on PFP's environment.
@@ -58,11 +58,11 @@ After committing a DAG slice, run the bounded direct refresh. Paper intake
 and embedding backfills remain separate operations.
 
 ```powershell
-python apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
-python apps/codex_search/atlas/omega_memory.py build-packet DER-52 --token-budget 3000
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
+python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memory.py build-packet DER-52 --token-budget 3000
 ```
 
-The [Atlas guide](apps/codex_search/atlas/README.md) covers pinned editions,
+The [Atlas guide](omega_engine_applications/omega_codex_apps/codex_search/atlas/README.md) covers pinned editions,
 shared local connection settings and explicit offline SQLite caches.
 
 ## Local commands

@@ -1,0 +1,918 @@
+[
+  {
+    "cell": null,
+    "code": "E402",
+    "end_location": {
+      "column": 2,
+      "row": 26
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 22
+    },
+    "message": "Module level import not at top of file",
+    "name": "module-import-not-at-top-of-file",
+    "noqa_row": 22,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/module-import-not-at-top-of-file"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 36,
+      "row": 340
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 36,
+            "row": 340
+          },
+          "location": {
+            "column": 34,
+            "row": 340
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 34,
+      "row": 340
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 387,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 46,
+      "row": 341
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 46,
+            "row": 341
+          },
+          "location": {
+            "column": 44,
+            "row": 341
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 44,
+      "row": 341
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 387,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 29,
+      "row": 342
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 29,
+            "row": 342
+          },
+          "location": {
+            "column": 27,
+            "row": 342
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 27,
+      "row": 342
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 387,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 41,
+      "row": 343
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 41,
+            "row": 343
+          },
+          "location": {
+            "column": 39,
+            "row": 343
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 39,
+      "row": 343
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 387,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 47,
+      "row": 344
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 47,
+            "row": 344
+          },
+          "location": {
+            "column": 45,
+            "row": 344
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 45,
+      "row": 344
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 387,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 29,
+      "row": 393
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 29,
+            "row": 393
+          },
+          "location": {
+            "column": 27,
+            "row": 393
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 27,
+      "row": 393
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 407,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 41,
+      "row": 394
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 41,
+            "row": 394
+          },
+          "location": {
+            "column": 39,
+            "row": 394
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 39,
+      "row": 394
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 407,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 40,
+      "row": 395
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_dendroidal_set_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 40,
+            "row": 395
+          },
+          "location": {
+            "column": 38,
+            "row": 395
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 38,
+      "row": 395
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 407,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "E402",
+    "end_location": {
+      "column": 2,
+      "row": 26
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 22
+    },
+    "message": "Module level import not at top of file",
+    "name": "module-import-not-at-top-of-file",
+    "noqa_row": 22,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/module-import-not-at-top-of-file"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 36,
+      "row": 337
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 36,
+            "row": 337
+          },
+          "location": {
+            "column": 34,
+            "row": 337
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 34,
+      "row": 337
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 384,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 46,
+      "row": 338
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 46,
+            "row": 338
+          },
+          "location": {
+            "column": 44,
+            "row": 338
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 44,
+      "row": 338
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 384,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 29,
+      "row": 339
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 29,
+            "row": 339
+          },
+          "location": {
+            "column": 27,
+            "row": 339
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 27,
+      "row": 339
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 384,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 41,
+      "row": 340
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 41,
+            "row": 340
+          },
+          "location": {
+            "column": 39,
+            "row": 340
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 39,
+      "row": 340
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 384,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 47,
+      "row": 341
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 47,
+            "row": 341
+          },
+          "location": {
+            "column": 45,
+            "row": 341
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 45,
+      "row": 341
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 384,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 29,
+      "row": 390
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 29,
+            "row": 390
+          },
+          "location": {
+            "column": 27,
+            "row": 390
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 27,
+      "row": 390
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 404,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 41,
+      "row": 391
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 41,
+            "row": 391
+          },
+          "location": {
+            "column": 39,
+            "row": 391
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 39,
+      "row": 391
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 404,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 40,
+      "row": 392
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_operadic_nerve_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 40,
+            "row": 392
+          },
+          "location": {
+            "column": 38,
+            "row": 392
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 38,
+      "row": 392
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 404,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "E402",
+    "end_location": {
+      "column": 2,
+      "row": 26
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase2_run.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 22
+    },
+    "message": "Module level import not at top of file",
+    "name": "module-import-not-at-top-of-file",
+    "noqa_row": 22,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/module-import-not-at-top-of-file"
+  },
+  {
+    "cell": null,
+    "code": "E402",
+    "end_location": {
+      "column": 2,
+      "row": 26
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 22
+    },
+    "message": "Module level import not at top of file",
+    "name": "module-import-not-at-top-of-file",
+    "noqa_row": 22,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/module-import-not-at-top-of-file"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 34,
+      "row": 374
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 34,
+            "row": 374
+          },
+          "location": {
+            "column": 32,
+            "row": 374
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 32,
+      "row": 374
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 422,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 46,
+      "row": 375
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 46,
+            "row": 375
+          },
+          "location": {
+            "column": 44,
+            "row": 375
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 44,
+      "row": 375
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 422,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 29,
+      "row": 376
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 29,
+            "row": 376
+          },
+          "location": {
+            "column": 27,
+            "row": 376
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 27,
+      "row": 376
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 422,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 41,
+      "row": 377
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 41,
+            "row": 377
+          },
+          "location": {
+            "column": 39,
+            "row": 377
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 39,
+      "row": 377
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 422,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 47,
+      "row": 378
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 47,
+            "row": 378
+          },
+          "location": {
+            "column": 45,
+            "row": 378
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 45,
+      "row": 378
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 422,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 29,
+      "row": 428
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 29,
+            "row": 428
+          },
+          "location": {
+            "column": 27,
+            "row": 428
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 27,
+      "row": 428
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 442,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 41,
+      "row": 429
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 41,
+            "row": 429
+          },
+          "location": {
+            "column": 39,
+            "row": 429
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 39,
+      "row": 429
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 442,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  },
+  {
+    "cell": null,
+    "code": "W291",
+    "end_location": {
+      "column": 40,
+      "row": 430
+    },
+    "filename": "C:\\Users\\a343o\\.codex\\worktrees\\oewas-007-intelligence-migration\\the_symbol_game\\omega_engine_woland\\use_cases\\hct_swarm_phase3_run.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 40,
+            "row": 430
+          },
+          "location": {
+            "column": 38,
+            "row": 430
+          }
+        }
+      ],
+      "message": "Remove trailing whitespace"
+    },
+    "location": {
+      "column": 38,
+      "row": 430
+    },
+    "message": "Trailing whitespace",
+    "name": "trailing-whitespace",
+    "noqa_row": 442,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/trailing-whitespace"
+  }
+]

@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 **Rule:** `RULE_PANDOC_TEX_BUILD_HYGIENE_001` in `rules/papers/rl_research_paper_template_and_harmonization_discipline.md`.
-**Checks:** `apps/codex_papers/domain/rules/pandoc_build_rules.py`.
+**Checks:** `omega_engine_applications/omega_codex_apps/codex_papers/domain/rules/pandoc_build_rules.py`.
 
 Open this leaf when a Markdown → pandoc → TeX/PDF build fails, when a package
 build script declares its own pandoc reader, or when a rebuilt PDF is missing
@@ -28,14 +28,14 @@ characters.
 
 `∖ \setminus`, `∩ \cap`, `∪ \cup`, `ε \varepsilon`, `⁻ ^-`, `↦ \mapsto`,
 `∅ \emptyset`, `⋯ \cdots`, `⊆ \subseteq`, `⊂ \subset`, `₅ _5`. The kit preamble
-(`apps/codex_papers/kits/obstruction_paper_kit/obstruction_preamble.tex`) defines
+(`omega_engine_applications/omega_codex_apps/codex_papers/kits/obstruction_paper_kit/obstruction_preamble.tex`) defines
 `\um{#1}` as `\ensuremath{#1}`. `describe_missing_glyphs()` prints the
 suggested line for each known glyph.
 
 ## Commands
 
 ```bash
-py -3.12 -m apps.codex_papers.use_cases.paper_review.cli gates --paper-path <pkg> --format markdown
+py -3.12 -m omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_review.cli gates --paper-path <pkg> --format markdown
 py -3.12 -m operations.omega_codex_research_papers edition rebuild --paper-path <pkg> --verbose
 ```
 

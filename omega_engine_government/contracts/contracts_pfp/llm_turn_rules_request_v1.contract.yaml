@@ -1,0 +1,88 @@
+# =============================================================================
+# OMEGA ENGINE CANONICAL SYSTEM CONTRACT
+# Schema Version: omega.contract.v2
+# AuthorityEffect: None
+# =============================================================================
+# COMPILE-TIME ENFORCED by omega_symbol_game_runtime/build.rs via the shared engine at
+# omega_engine/crates_rs/contract_shapes_build.rs. Adding, removing or renaming
+# a field without amending this contract is a COMPILE ERROR.
+# =============================================================================
+
+schema_version: omega.contract.v2
+contract_id: "urn:omega:packet:symbol_game:llm_turn_rules_request_v1:v1.0.0"
+title: "LLM Turn Rules Request v1"
+kind: "packet_contract"
+layer: "40_packets"
+role: "PacketSpecification"
+status: active
+council_owner: "L3_logos_techne"
+
+descriptor:
+  authority_effect: None
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: true
+  clean_architecture_layer: domain
+  refusals:
+    may_emit: ["FW-UNKNOWN-FIELD"]
+
+doctrine:
+  summary: >-
+    The facts of one LLM turn evaluation, with the candidate metadata pre-shaped.
+  invariants:
+    - "The shape declared here is the shape of LlmTurnRulesRequestV1 in omega_symbol_game_runtime/src/aggregate_rules/llm_turn.rs, enforced at compile time by an exhaustive destructure."
+    - "The type declares deny_unknown_fields; the generated serde test checks that an undeclared field is refused."
+  non_roles:
+    - "authority_source"
+    - "promotion_granter"
+  required_negative_capabilities:
+    - no_self_certification
+    - no_implicit_authority_upgrade
+
+structure:
+  language: rust
+  rust_crate: omega_symbol_game_runtime
+  rust_module: aggregate_rules::llm_turn
+  rust_type: "LlmTurnRulesRequestV1"
+  form: struct
+  serde:
+    deny_unknown_fields: true
+    field_attributes_checked: true
+  fields:
+    - name: turn_kind
+      rust_type: "String"
+    - name: metadata_is_mapping
+      rust_type: "bool"
+    - name: reply_sha256_truthy
+      rust_type: "bool"
+    - name: attached_reply_sha256
+      rust_type: "Option<String>"
+    - name: machine_fields
+      rust_type: "Option<BTreeMap<String, String>>"
+    - name: content_bytes_hex
+      rust_type: "Option<String>"
+    - name: reply_text
+      rust_type: "Option<String>"
+    - name: content_sha256
+      rust_type: "String"
+    - name: payload_content_sha256
+      rust_type: "String"
+    - name: candidate_budget
+      rust_type: "i64"
+    - name: operation_budget
+      rust_type: "i64"
+    - name: prior_candidate_count
+      rust_type: "i64"
+    - name: operation_count
+      rust_type: "i64"
+    - name: required_reply_fields
+      rust_type: "Vec<String>"
+    - name: packet_id
+      rust_type: "Option<String>"
+    - name: parent_packet_id
+      rust_type: "Option<String>"
+    - name: candidate_id
+      rust_type: "Option<String>"
+    - name: machine_phase
+      rust_type: "String"
+    - name: claimed_valid
+      rust_type: "Option<bool>"

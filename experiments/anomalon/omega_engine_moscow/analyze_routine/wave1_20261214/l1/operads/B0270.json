@@ -1,0 +1,1169 @@
+{
+  "batch_id": "B0270",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0270-01",
+      "kind": "law",
+      "modality": "design",
+      "statement": "True and 1 are distinct contract values. Snapshot nested results so later mutation cannot change the answer. This guidance adds no universal JSON or authentication contract.",
+      "scope": "typed answer rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/catalog/contracts/v1/instructions/woland-typed-answer-rule.md",
+          "sha256": "6ba0bb6c8425f5bb8f50aba4d534db942a7550ccb22706f66ce49ffba9e12f63",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-02",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "At PRE_SEAL, a claimed scope element absent from evidence emits CLAIM_SCOPE_EXCEEDS_EVIDENCE. Do not repair, infer evidence, grant authority, or activate a guard.",
+      "scope": "scope falsifier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/catalog/contracts/v1/instructions/woland_scope_falsifier.md",
+          "sha256": "0abb0c9034a740b826a97867688f285d4097977aa56385a7e0e76bdbccaca163",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-03",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Operand sources have AuthorityEffect None and are not admission. The compiler returns Unadmitted candidates only. Zero digests mean missing, not wildcard compatibility.",
+      "scope": "instruction operands",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/catalog/operands/v1/README.md",
+          "sha256": "8b9ead2d3d9154f1a84e68ad10d7329a40cb81061d22c4a09de10127c1dce98f",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-04",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The migration inventory is partial and its paraphrase equivalence is unverified. These candidate files fail plan compilation as OPERATION_UNBOUND.",
+      "scope": "unbound operand specimens",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/catalog/operands/v1/README.md",
+          "sha256": "8b9ead2d3d9154f1a84e68ad10d7329a40cb81061d22c4a09de10127c1dce98f",
+          "lines": [
+            12,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Repair wires are frozen, reject extra fields, and are strict.",
+      "scope": "repair wire base",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/_wire.py",
+          "sha256": "fe9f697c46ad56807e8f097ebc7248626ff10432f59b70c2618adce2f101e7e1",
+          "lines": [
+            18,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A capability wire stays authority None and Unadmitted. Effects must be read_subject then emit_finding. Input names are unique, and dependencies are sorted and unique.",
+      "scope": "capability wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/capability_wire_v1.py",
+          "sha256": "0230c5995a660e99c1f00a33cb0fddcfc1dd887e680da848ecef545ce46b12cd",
+          "lines": [
+            28,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An anti-skill wire binds anti_skill.scope_subset.v1, triggers at PRE_SEAL, enforces FINDING, and carries a predicate and fixtures.",
+      "scope": "anti-skill wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/anti_skill_wire_v1.py",
+          "sha256": "79d586185de163d9784b29821ae9cfbf0232817dbd6bb281c4be350302a3ead4",
+          "lines": [
+            28,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An anti-pattern wire carries failure, witness, and repair text. A helpful pattern carries conditions, construction, and an example. A rule carries trigger, predicate, and response.",
+      "scope": "guidance wires",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/anti_pattern_wire_v1.py",
+          "sha256": "8244d3924ec08cee20cb1bb7e926f19a08a77f3da3adff94dee35bff721ddbdb",
+          "lines": [
+            26,
+            30
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/helpful_pattern_wire_v1.py",
+          "sha256": "ed8ab62fab628e9373463ada162196e25531c10cd270626909d2213f86880b15",
+          "lines": [
+            26,
+            30
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/rule_wire_v1.py",
+          "sha256": "14bf96126c210c260f5812f3249ec698ae2524e0940918e881d7857c266d7cbf",
+          "lines": [
+            26,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An antibody wire is a candidate whose prompt URI must parse. A skill wire binds woland.claim_audit.v1 and names a guard.",
+      "scope": "antibody and skill wires",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/antibody_wire_v1.py",
+          "sha256": "051abca58c0f18f7eb0119bbcc0c388c882ded87cac270959878d2ba0b424f63",
+          "lines": [
+            27,
+            43
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/skill_wire_v1.py",
+          "sha256": "c32fd4667e2a79109236c72797b9dfcb5ec044ec040be7a3048057cc1ed726d7",
+          "lines": [
+            26,
+            29
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Port colour must match wire type: subject is Contract, hits are Audit, a typed receipt is Receipt, and code text is Code.",
+      "scope": "port wire colour",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/port_wire_v1.py",
+          "sha256": "364723999e5a4ed9dcaab1909f32ddb3f51dd260d7dab0d5115cbb3ac9a831cf",
+          "lines": [
+            26,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The only predicate atom is NOT_SUBSET_FIELDS on claim_scope then evidence_scope, with no values. Predicate mode is ALL.",
+      "scope": "predicate wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/predicate_atom_wire_v1.py",
+          "sha256": "44781bad302bed3b1a8e23c80f9e34a22adb16c2dcb37824922c5315f2341101",
+          "lines": [
+            26,
+            37
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/predicate_wire_v1.py",
+          "sha256": "1de6ac2361b3bac2314395ef6750cdec8f9de702ba79fb47e5375c3256b49976",
+          "lines": [
+            27,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A repository resource has a sha256 and a byte length from 1 to 131072. A resource path must stay inside canonical contracts/v1.",
+      "scope": "resource wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/repository_resource_wire_v1.py",
+          "sha256": "b71fb9181f58bbfedb34319400ee3cecf9e0e4cdb279b36cd51679acc71a458c",
+          "lines": [
+            26,
+            37
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/resource_wire_v1.py",
+          "sha256": "1946f6cb20bf777bea54547168c111b3b205f02f40c3a3a2e549b6055a25871c",
+          "lines": [
+            26,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "StrictWire is strict, frozen, and forbids extra fields. A typed capability is a kind-discriminated union of six wire kinds.",
+      "scope": "typed capability union",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/strict_wire.py",
+          "sha256": "e5e5850d0cb68e4749b4504d726b1e925f205081ba112eff24ad20a064739605",
+          "lines": [
+            25,
+            26
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/typed_capabilities_v1_typed_capability_v1_binding.py",
+          "sha256": "2141c84c29cb37b0bd8dd369901084518ef2b13a009fead9e71d2632de0c980a",
+          "lines": [
+            30,
+            40
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/typed_capabilities_v1_adapter_binding.py",
+          "sha256": "adbaa9711f442febcd2213bed3baf73cf435f70b9bc926dde4e9095241ece7ab",
+          "lines": [
+            25,
+            25
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/typed_capabilities_v1.py",
+          "sha256": "a4922394c32b4b553c9cf95cfba24e3fd0c4485c26e4489d06cc559cf10187f0",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Canonical capability bytes are sorted ASCII JSON plus a newline, and are not an RFC 8785 claim. A BOM, empty, oversized, or noncanonical body is refused.",
+      "scope": "capability canonical bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/typed_capabilities_v1_support.py",
+          "sha256": "7ccb3a77b5714e86da5e8d6ec2f9de88a83cc3d101fee0a1d9d02bd8a73a9984",
+          "lines": [
+            11,
+            52
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A lexical hygiene finding is not a truth judgment. Values over two mebibytes refuse HYGIENE_VALUE_TOO_LARGE. The five glossa operations have fixed port colours.",
+      "scope": "claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/claim_hygiene_v1.py",
+          "sha256": "f3eec0a42e53e5c1e116117afb43e8a0ace3f66b78ebda3b94c53b89e5dd240e",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/claim_hygiene_v1_support.py",
+          "sha256": "1d343331d72114d29249241c7cbf752595188e7ebe8a68cee96245bfe4eb5d80",
+          "lines": [
+            8,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A hygiene operation must match its declared inputs and output. Only glossa.scan_hype_prose carries the missing-envelope guard.",
+      "scope": "hygiene operation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/hygiene_operation_v1.py",
+          "sha256": "877a5b3883f34d70ced0053cbae8a2ef82def0ebc86c2c7e4f527efa5a91c08c",
+          "lines": [
+            19,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A hygiene finding is gate G3-hype at WARN. A suggestion stays unapplied. Expected terms are the six listed hype phrases.",
+      "scope": "hygiene finding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/hygiene_finding_v1.py",
+          "sha256": "8711cb8a3c725d073421c8613fbe16997c35ad2a525860fa216bf493c6aa6e70",
+          "lines": [
+            19,
+            24
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/hygiene_suggestion_v1.py",
+          "sha256": "27671ce9b2546204baaa4023fdc84b85af60147e6a10d38aec6211de98ecd997",
+          "lines": [
+            20,
+            23
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/expected_finding_v1.py",
+          "sha256": "6e2f3bc5cf2da2e6f4d9bc0f79860f2afc7add9feaaa91bdaefa4c17b7f67019",
+          "lines": [
+            9,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Scoring v2 casefolds exactly one unhedged term. An unknown term remains an unknown prediction. An ambiguous identity is refused.",
+      "scope": "claim hygiene scoring",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/claim_hygiene_scoring_v2.py",
+          "sha256": "2722a37d110c2c0294bf65967171c36222c70b30d6435936f4fe3bccf52cd5cb",
+          "lines": [
+            1,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Hygiene ports bound paper and code maps, hit and suggestion lists, and one audit, with the stated length caps.",
+      "scope": "hygiene ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/claim_hygiene_v1_ports_binding.py",
+          "sha256": "ed27dffd394b5459c11be4625820936b681b7847f8fc0116a95799512e736cee",
+          "lines": [
+            21,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A DDC code repair is one local supplied candidate. It grants no admission and no mathematical score. Stages C through T name capture through terminal.",
+      "scope": "DDC repair stages",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/ddc_code_repair_v1.py",
+          "sha256": "04c3998dd79ae088585f32f2ffd140031de4f15aa6f51f8aef184d23453dbd3a",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/ddc_code_repair_v1_support.py",
+          "sha256": "4f1bb736bd4977c0272fdb645f001b55299fce6e003fe218b74e25dc56e35fd6",
+          "lines": [
+            9,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A new failing check is REGRESSION. No baseline failure is NO_REPAIR_NEEDED. Cleared failures with changes are REPAIRED. A strict subset is PARTIAL; otherwise INEFFECTIVE. A refusal is REFUSED.",
+      "scope": "repair assessment",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/ddc_code_repair_v1_support.py",
+          "sha256": "4f1bb736bd4977c0272fdb645f001b55299fce6e003fe218b74e25dc56e35fd6",
+          "lines": [
+            57,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A repair source path refuses absolutes, empty parts, dot segments, .git, trailing dots or spaces, and Windows device names.",
+      "scope": "repair source path",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/ddc_code_repair_v1_support.py",
+          "sha256": "4f1bb736bd4977c0272fdb645f001b55299fce6e003fe218b74e25dc56e35fd6",
+          "lines": [
+            25,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A repair request requires 64-hex source digests, unique casefolded names, write paths inside the sources, and unique check ids.",
+      "scope": "code repair request",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/code_repair_request_v1.py",
+          "sha256": "9982f524e49476317388f74636df9b1f15207c7a50f901e446c7d7d29ed78aba",
+          "lines": [
+            20,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-24",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A local check refuses an empty argument or a NUL. Its timeout is from 1 to 60 seconds.",
+      "scope": "local check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/local_check_v1.py",
+          "sha256": "699a9ddae4d9c10c994f78faa98befb5b0baf04245b03151c3dea766a42a4fce",
+          "lines": [
+            19,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-25",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A repair terminal stays authority None, Unadmitted, activation HOLD, evidence scope FIXED_LOCAL_COMMANDS, and mathematical measurement NOT_MEASURED.",
+      "scope": "repair terminal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/repair_terminal_v1.py",
+          "sha256": "fdd228979c3dd7bd785e8a281cdd675a3361cacc334bcad84349ffd92d08de23",
+          "lines": [
+            20,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Check observations use profile woland.ddc-local-checks.v1. A refusal code is an uppercase token. State phase runs from captured through disposed.",
+      "scope": "repair evidence records",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/check_observation_v1.py",
+          "sha256": "1e0c7721c405b3fed3336093ad4999c26cb8cb0c28e809b12a1fe6a22af07b6b",
+          "lines": [
+            19,
+            29
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/repair_refusal_v1.py",
+          "sha256": "6d5bd3dd11e5375a35913b321bdf27250a3ef3407bdffa5f1e23bcb9ec12906c",
+          "lines": [
+            19,
+            21
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/repair_state_v1.py",
+          "sha256": "8ad0839025e06f158aa84c2898fc775a37159b0e8502547e7cbc6d194ce10255",
+          "lines": [
+            21,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A repair operation names one stage from C through T, consumes request or state, and emits state or terminal.",
+      "scope": "repair operation wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/repair_operation_wire_v1.py",
+          "sha256": "d62a5fd2bb1215d3655a785bf9072ff8d01e1e6f7ca85a6ac19c8e563512f394",
+          "lines": [
+            19,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-28",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A native model binding must be canonical JSON for omega.oewas.native-model.v1. An input digest is 64 lowercase hex characters.",
+      "scope": "native model binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/native_model_binding.py",
+          "sha256": "5f93f5a0e7fec316592d507157e83a5c1f7cea4acdf771ad74d372c18779e3ea",
+          "lines": [
+            21,
+            52
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/operad_realization_v1_support.py",
+          "sha256": "b9da2334f539388535ee360772ac66c3845cae418018ddd7a5d2c21b5884d4fe",
+          "lines": [
+            7,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An executed prefix longer than the structural model is refused. A completed receipt that omits an occurrence is refused.",
+      "scope": "native receipt prefix",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/native_model_binding.py",
+          "sha256": "5f93f5a0e7fec316592d507157e83a5c1f7cea4acdf771ad74d372c18779e3ea",
+          "lines": [
+            92,
+            133
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-30",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Native realization checks the existing normal form and is not a proof of the Rust compiler or a remote signature. The request model never executes a Python interpreter.",
+      "scope": "operad realization",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/operad_realization_v1.py",
+          "sha256": "312137a10dd24fd8eb6861a52f604e46e4d022f622b3d74f1bbb5a4c6c12a981",
+          "lines": [
+            3,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/operad_realization_v1_support.py",
+          "sha256": "b9da2334f539388535ee360772ac66c3845cae418018ddd7a5d2c21b5884d4fe",
+          "lines": [
+            58,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Input order must be an exact bijection. Reindexing fields on a result without an input order are unsolicited reindexing. Expected authority effect is None.",
+      "scope": "native reindexing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/operad_realization_v1_support.py",
+          "sha256": "b9da2334f539388535ee360772ac66c3845cae418018ddd7a5d2c21b5884d4fe",
+          "lines": [
+            149,
+            154
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/operad_realization_v1_support.py",
+          "sha256": "b9da2334f539388535ee360772ac66c3845cae418018ddd7a5d2c21b5884d4fe",
+          "lines": [
+            189,
+            232
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-32",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ModelBindingError means the actual native structure does not realize this exact request.",
+      "scope": "model binding error",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/model_binding_error.py",
+          "sha256": "c712d5f2cba87728c84f12e869b5615edb84d56def06523572b804d396a83260",
+          "lines": [
+            21,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-33",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "PlanningPortV1 builds a PortSpecV3 from colour, schema, and validator fields, stripping the sha256 prefix from both digests.",
+      "scope": "planning port wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/planning_port_v1.py",
+          "sha256": "3c1a3ed4fe5e84dcf102f76708572f12bfd561db7762c4e8a33b580e0bdc0453",
+          "lines": [
+            15,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A typed workflow wire has authority None and at most 128 nodes and 127 bindings. Parse accepts 1 to 131072 bytes and refuses excess nesting.",
+      "scope": "typed workflow wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/typed_workflow_v1.py",
+          "sha256": "a39a7ff5b2a15db1ff531d137ecc01f570fa67b0968606f6ab632dbb7ea64eee",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/typed_workflow_wire_v1.py",
+          "sha256": "025237ca3dabf53f6d2a77971cf326d8df678bb065718878c7c40fe868feef10",
+          "lines": [
+            20,
+            49
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/typed_workflow_v1_support.py",
+          "sha256": "fd2f3a586f20554cbdd1a20aa369a6674fa0bc6372ef063ba665c533ecd2e153",
+          "lines": [
+            15,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-35",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A workflow node carries operation and source digests. A binding names source, target, and slot. An input names a node and a slot.",
+      "scope": "workflow wire parts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_node_wire_v1.py",
+          "sha256": "08b86f06679ef6ac2d8f7d1aadaca999a9e8ae6d3fea398e0acb86a84feac9e8",
+          "lines": [
+            17,
+            29
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_binding_wire_v1.py",
+          "sha256": "587b9b5e8cdd9467ad99ed248d1bc15214ac3d56e2410be47989856c945c2117",
+          "lines": [
+            17,
+            23
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_input_wire_v1.py",
+          "sha256": "7a8f7654ed370e14d62fd94f402a8e1ef282c24d2275401dd4d4510d6f72c3d6",
+          "lines": [
+            17,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-36",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Comparison bounds are operator-selected, with no automatic model selection. A live profile requires a stripped model name.",
+      "scope": "workflow comparison v1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_v1.py",
+          "sha256": "8ed7ac71a1c3b9dd75e12cf2bd17d950ac4b4f2f38de1b09b5a843384fea334a",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_request_v1.py",
+          "sha256": "11b471de7e62e6b9ff2f913233aada4f21d623517d4b87cb3a64db993243718f",
+          "lines": [
+            9,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-37",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Comparison v2 raises the case, call, cost, and token caps and fixes batch size 2. Historical v1 contracts remain unchanged.",
+      "scope": "workflow comparison v2",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_v2.py",
+          "sha256": "5b061fe7afa82c6fa7da008e48c8c11cae40087338330169d62d7b248d4cff86",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_request_v2.py",
+          "sha256": "dc4eb81d9da0182b9d5c997bc63cfa41a98d151873c95357380442c06af501c1",
+          "lines": [
+            9,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0270-38",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Comparison v3 is a live Anthropic continuation with a prior receipt digest. V4 pins one failed receipt, and expected findings never enter its response schema.",
+      "scope": "workflow comparison v3 and v4",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_v3.py",
+          "sha256": "84c19737aa904bae96e8d965ef1fcf9a105edb8fcb5421fbd766d0890c8674f7",
+          "lines": [
+            1,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_v4.py",
+          "sha256": "7047a0938dd1f2ddb48751594ee46135783dad353238c6ee35eee679eb7ae340",
+          "lines": [
+            1,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_v1_support.py",
+      "lines": [
+        1,
+        6
+      ],
+      "kind": "boilerplate",
+      "note": "Import-only module with no comparison law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/contracts/workflow_comparison_v2_support.py",
+      "lines": [
+        1,
+        6
+      ],
+      "kind": "boilerplate",
+      "note": "Import-only module with no comparison law."
+    }
+  ]
+}

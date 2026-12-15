@@ -4,7 +4,7 @@ source revision: 3c9ad3f89ad7ff2a06bd60dd8d305ea0fe9275a9
 
 The historical base commit recorded for the earlier working tree remains `25f6b6b2db89bb77b968e6746528e0d95a805cb0`. The overlay inventory base is `1e0b5a037f4ed38a1f7d59fb698a487315956c6f`. Submitted ZIP bytes are unchanged. `rust_inputs.zip` sha256 is `a18057f2f4f0a54b8a6fcb227805211d434434ad5b9a8230f1258f42486751f4`, the same value as `archive_sha256` in `rust_inputs.json`.
 
-`apps/codex_search/omega_memory.sqlite3` is absent on this worktree, so no atlas packet was read. That absence is not a proof. Cross-language agreement on the executed fixtures is finite conformance. This note is not a Lean–Rust refinement proof.
+`omega_engine_applications/omega_codex_apps/codex_search/omega_memory.sqlite3` is absent on this worktree, so no atlas packet was read. That absence is not a proof. Cross-language agreement on the executed fixtures is finite conformance. This note is not a Lean–Rust refinement proof.
 
 The four members below have a recorded `base_sha256`. Each maintained file differs from both that base and the overlay member. `blind_source.rs` and `tests/papers_009_011.rs` are CRLF in the ZIP and LF in the maintained tree. `institutional_dark_age.rs` and `tests/institutional_dark_age.rs` are LF in both copies. The newline normalization is an intentional difference for the two CRLF members only. The substantive differences are listed with each member.
 

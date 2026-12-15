@@ -1,0 +1,190 @@
+{
+  "batch_id": "B0258",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0258-01",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A zero duality gap alone certifies nothing. Slackness is checked on both sides, and a Farkas vector is read before a primal-dual pair.",
+      "scope": "WF11 certificate tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf11.rs",
+          "sha256": "93779230e1b21ba1a756cb0b66df839da47e43581b837d8e94f2fddc54f76323",
+          "lines": [
+            228,
+            246
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf11.rs",
+          "sha256": "93779230e1b21ba1a756cb0b66df839da47e43581b837d8e94f2fddc54f76323",
+          "lines": [
+            301,
+            410
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0258-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Ranks may move together without changing the verdict. A null control that is not zero, and a random control equal to the mechanism, are refused before anything is asked.",
+      "scope": "WF12 control tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf12.rs",
+          "sha256": "7fdbdd75a101eaf854171d8873b204c41054d3483ebf6d7e8cb945dc27ff9ad3",
+          "lines": [
+            238,
+            255
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf12.rs",
+          "sha256": "7fdbdd75a101eaf854171d8873b204c41054d3483ebf6d7e8cb945dc27ff9ad3",
+          "lines": [
+            287,
+            356
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0258-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A missing or unreadable capsule reply counts as failed and the rest are still judged. An unknown domain refuses the battery before any capsule is asked.",
+      "scope": "WF13 denominator tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf13.rs",
+          "sha256": "875c9d397b1f9cccec4cc0d1597d83d4a0d9d8afe16116292a5918b19d7df7f1",
+          "lines": [
+            215,
+            310
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0258-04",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A capsule's own statement never replaces the task's statement.",
+      "scope": "WF13 prompt tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf13.rs",
+          "sha256": "875c9d397b1f9cccec4cc0d1597d83d4a0d9d8afe16116292a5918b19d7df7f1",
+          "lines": [
+            193,
+            214
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0258-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Rules held by two independent signals are admitted. A match on a clean panel text is killed, a clean failure is only diagnostic, and a wrong epitope is a mismatch.",
+      "scope": "WF14 admission tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf14.rs",
+          "sha256": "9e7ec10b2fc4178be151cb7f282f98fe6d1f872e4d5a73bd0d35774aac942b24",
+          "lines": [
+            157,
+            187
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf14.rs",
+          "sha256": "9e7ec10b2fc4178be151cb7f282f98fe6d1f872e4d5a73bd0d35774aac942b24",
+          "lines": [
+            251,
+            325
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0258-06",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A danger whose evidence is exactly what the rule matched is one signal, not two. The prompt leaves the sealed panel out, and a prompt carrying panel text is never handed out.",
+      "scope": "WF14 signal independence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf14.rs",
+          "sha256": "9e7ec10b2fc4178be151cb7f282f98fe6d1f872e4d5a73bd0d35774aac942b24",
+          "lines": [
+            209,
+            250
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/wf14.rs",
+          "sha256": "9e7ec10b2fc4178be151cb7f282f98fe6d1f872e4d5a73bd0d35774aac942b24",
+          "lines": [
+            295,
+            309
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

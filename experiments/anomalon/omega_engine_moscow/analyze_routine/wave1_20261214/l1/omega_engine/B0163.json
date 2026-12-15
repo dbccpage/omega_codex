@@ -1,0 +1,229 @@
+{
+  "batch_id": "B0163",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0163-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Host and packet authority must both be None. The only profile is evaluate_candidate, omega-sorted-json-no-float-v1, and experimental-z-v1. Registry hash, revision, and request id must match.",
+      "scope": "validate_request_profile",
+      "assumptions": ["Every required digest must be lowercase hex."],
+      "dependencies": ["describe_host", "compute_request_id"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/intake.rs",
+          "sha256": "74c9d426af862722dc027e7439856478f1e99359e069fd29eebae4ce3630dbdf",
+          "lines": [5, 105]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Host v1 accepts one candidate, two to sixty-four Prime writes, and the declared same-carrier Prime revisions. Protected boundaries must include cochain:phi1 and cochain:gamma2 without duplicates.",
+      "scope": "host_resource_profile",
+      "assumptions": ["Timeout and carrier dimensions must lie inside the host fences. Manifest version must be 2."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/intake.rs",
+          "sha256": "74c9d426af862722dc027e7439856478f1e99359e069fd29eebae4ce3630dbdf",
+          "lines": [108, 200]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Source bindings stay BOUND_ONLY when the artifact bytes or schema are absent. A revision equal to the host stamp is MATCH_HOST_BUILD_STAMP.",
+      "scope": "source_binding_checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/intake.rs",
+          "sha256": "74c9d426af862722dc027e7439856478f1e99359e069fd29eebae4ce3630dbdf",
+          "lines": [203, 228]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Prime 000 masses must be exact u64 values. A Prime 000 receipt whose authority effect is not None is refused as an attempt to mint authority.",
+      "scope": "prime000_summary",
+      "assumptions": [],
+      "dependencies": ["run_prime_algorithm_0"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/prime_execution.rs",
+          "sha256": "ba9dcaa780c3889d2efaf09794cc40cba40e0d16821307555d464b55e9ae6dfd",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/prime_execution.rs",
+          "sha256": "ba9dcaa780c3889d2efaf09794cc40cba40e0d16821307555d464b55e9ae6dfd",
+          "lines": [300, 325]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Prime 002 runs only for an exact replayed normal form with nonzero Gamma2 and no open obligation degrees. Identical candidate and input commitments are a detector collision.",
+      "scope": "prime002",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/prime_execution.rs",
+          "sha256": "ba9dcaa780c3889d2efaf09794cc40cba40e0d16821307555d464b55e9ae6dfd",
+          "lines": [446, 506]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The default runtime envelope is 65536 bytes. A bout is 1 MiB, a DAG envelope is 256 KiB plus 4 KiB, prompt-artifact actions are 12 MiB, and local CI is 8 MiB plus 4 KiB.",
+      "scope": "runtime_request_byte_limit",
+      "assumptions": ["AuthorityEffect on the dispatcher is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke.rs",
+          "sha256": "8ff3ae1928363902fee3b65e8f8d7b1c30418814ea6c058c554941067feb4bd0",
+          "lines": [1, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke.rs",
+          "sha256": "8ff3ae1928363902fee3b65e8f8d7b1c30418814ea6c058c554941067feb4bd0",
+          "lines": [64, 96]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "v1 refuses a wrong schema or an unknown action. v2 types that failure from a leading code, or an adapter-scoped refusal, and does not invent a finer code.",
+      "scope": "dispatch_runtime_request",
+      "assumptions": ["v2 runs the v1 handler unchanged. Outcome authority_effect is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke.rs",
+          "sha256": "8ff3ae1928363902fee3b65e8f8d7b1c30418814ea6c058c554941067feb4bd0",
+          "lines": [536, 673]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A council rule refusal stays inside result. Only a non-object payload or an unsupported action is a transport error. AuthorityEffect is None.",
+      "scope": "council_dispatch",
+      "assumptions": ["Decoding and deciding live in omega_contracts::council_decision_wire."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/council.rs",
+          "sha256": "099e0a19b1fab648dff8bc289b71da0ae1443815dc0f3f5101e5d6ce4411d6d7",
+          "lines": [1, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0163-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "C005 consistency, cycle repair, and schema checks are decided by omega_certifiers. A non-object payload or an unknown action is an invoke error.",
+      "scope": "decode_controls",
+      "assumptions": ["AuthorityEffect is None."],
+      "dependencies": ["omega_certifiers::c005_decode_checks"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/decode_controls.rs",
+          "sha256": "1f29c96f627d21d2fb978eab30ed384302f1623f82ae79065b2e3f33f1aae0f6",
+          "lines": [1, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/intake.rs",
+      "lines": [231, 347],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/prime_execution.rs",
+      "lines": [5, 27],
+      "kind": "boilerplate",
+      "note": "Injected CheckedInvariantExt panics through unreachable and is not a Prime law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/host/prime_execution.rs",
+      "lines": [751, 867],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke.rs",
+      "lines": [5, 9],
+      "kind": "boilerplate",
+      "note": "Injected unused BoundaryError type is not a dispatch law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke.rs",
+      "lines": [680, 802],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test."
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "batch_id": "B0151",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0151-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "With records configured, every context request seals one execution record and stores received, command, and output bytes by digest. A redacted view is never replayed.",
+      "scope": "context records",
+      "assumptions": ["The bearer is a header, the operator is host-stamped, and unknown body fields are refused. AuthorityEffect is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/record.rs",
+          "sha256": "ae7f88c0e4c60a972dfb4a25d0b7a8d31f88f762f56220d176fcdd5034302909",
+          "lines": [1, 11]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Replay material is re-hashed on read. Bytes that do not match the digest name are RECORD_MATERIAL_TAMPERED.",
+      "scope": "ContextRecords::material",
+      "assumptions": ["The digest must be sha256: plus 64 hex digits."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/record.rs",
+          "sha256": "ae7f88c0e4c60a972dfb4a25d0b7a8d31f88f762f56220d176fcdd5034302909",
+          "lines": [168, 195]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Keyed readback refuses a sealed record whose input digest, output digest, or operation does not match the request and response.",
+      "scope": "resolve_keyed",
+      "assumptions": ["resolve_keyed is a host API and does not run the operation."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/record.rs",
+          "sha256": "ae7f88c0e4c60a972dfb4a25d0b7a8d31f88f762f56220d176fcdd5034302909",
+          "lines": [355, 370]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Replay checks the binary pin and retention, re-admits stored input, and reports whether the instance digest and outcome agree.",
+      "scope": "record::replay",
+      "assumptions": ["A record with no operation is REPLAY_REFUSED."],
+      "dependencies": ["Registry::run"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/record.rs",
+          "sha256": "ae7f88c0e4c60a972dfb4a25d0b7a8d31f88f762f56220d176fcdd5034302909",
+          "lines": [509, 531]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A redacted view is labelled and refused as replay input before admission.",
+      "scope": "replay_input",
+      "assumptions": ["The scrubber runs on a copy and the view has its own digest."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/record.rs",
+          "sha256": "ae7f88c0e4c60a972dfb4a25d0b7a8d31f88f762f56220d176fcdd5034302909",
+          "lines": [534, 577]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Context refusals are a closed vocabulary. Unknown wire text maps to UnknownOperation for status selection and does not create a new refusal.",
+      "scope": "RefusalCode",
+      "assumptions": ["Admission codes pass through from the byte screen unchanged. AuthorityEffect is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/refusal.rs",
+          "sha256": "b0b5157b22652d3e3a02b96a378fec0f155981433bd3d009e3594108f3ccc294",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/refusal.rs",
+          "sha256": "b0b5157b22652d3e3a02b96a378fec0f155981433bd3d009e3594108f3ccc294",
+          "lines": [103, 112]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The registry contains only observation-cost solve and verify. An unknown path is refused and never guessed. Operations own no state.",
+      "scope": "OperationId",
+      "assumptions": ["The host owns the clock, operator identity, and build attestation. AuthorityEffect is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/registry.rs",
+          "sha256": "a6446f93943d03ef8f3416d5744a5e5163f1f0dbc5542a228f51058b59f0b0d9",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/registry.rs",
+          "sha256": "a6446f93943d03ef8f3416d5744a5e5163f1f0dbc5542a228f51058b59f0b0d9",
+          "lines": [18, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An operation with external effects cannot be declared without a recovery rule. Pure effects have recovery NotNeeded.",
+      "scope": "Effects",
+      "assumptions": ["Recovery is ReplayObservedEffects or ReconcileReservation."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/registry.rs",
+          "sha256": "a6446f93943d03ef8f3416d5744a5e5163f1f0dbc5542a228f51058b59f0b0d9",
+          "lines": [40, 71]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Offline replay reads at most 16 MiB, opens no socket, and uses the live admission path. A redacted view is refused before admission. Authority is None.",
+      "scope": "replay_bytes",
+      "assumptions": ["This module never compares its answer with the record."],
+      "dependencies": ["admit_body", "Registry::run"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/replay.rs",
+          "sha256": "ccc570f5a9c0af2cbc28d267a0a14ebbd084893e5c922acc43168a98f41fe645",
+          "lines": [1, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/replay.rs",
+          "sha256": "ccc570f5a9c0af2cbc28d267a0a14ebbd084893e5c922acc43168a98f41fe645",
+          "lines": [21, 23]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/context/replay.rs",
+          "sha256": "ccc570f5a9c0af2cbc28d267a0a14ebbd084893e5c922acc43168a98f41fe645",
+          "lines": [33, 80]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A continuum receipt is finite evidence only: realizes is null, genesis is not performed, and authority_effect is None.",
+      "scope": "continuum::evaluate",
+      "assumptions": ["Arithmetic lives in native owners. Unknown request fields are denied."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/continuum.rs",
+          "sha256": "a3ee815973e38c54d1e7e8ac3a5fb4d81ac646cdb6affd457e6607e8aeea6b3b",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/continuum.rs",
+          "sha256": "a3ee815973e38c54d1e7e8ac3a5fb4d81ac646cdb6affd457e6607e8aeea6b3b",
+          "lines": [240, 251]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0151-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A Haar polynomial with more than 64 terms is CONTINUUM_TERM_BUDGET. A repeated frequency is CONTINUUM_DUPLICATE_FREQUENCY.",
+      "scope": "eval_haar_polynomial",
+      "assumptions": ["Cyclic embedding reports whether the turn equals the refined turn."],
+      "dependencies": ["polynomial_average"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/continuum.rs",
+          "sha256": "a3ee815973e38c54d1e7e8ac3a5fb4d81ac646cdb6affd457e6607e8aeea6b3b",
+          "lines": [84, 107]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/continuum.rs",
+      "lines": [254, 370],
+      "kind": "boilerplate",
+      "note": "L4 origin banner and injected BoundaryRecord capacity helper and tests are unrelated to finite continuum receipts."
+    }
+  ]
+}

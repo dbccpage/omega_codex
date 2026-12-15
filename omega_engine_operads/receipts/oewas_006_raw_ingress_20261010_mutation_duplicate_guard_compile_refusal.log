@@ -1,0 +1,14 @@
+   Compiling omega_prompt_civilization v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_prompt_civilization)
+error[E0282]: type annotations needed for `BTreeSet<_>`
+   --> omega_prompt_civilization\src\pharmacy.rs:732:13
+    |
+732 |         let mut keys = BTreeSet::new();
+    |             ^^^^^^^^   --------------- type must be known at this point
+    |
+help: consider giving `keys` an explicit type, where the type for type parameter `T` is specified
+    |
+732 |         let mut keys: BTreeSet<T> = BTreeSet::new();
+    |                     +++++++++++++
+
+For more information about this error, try `rustc --explain E0282`.
+error: could not compile `omega_prompt_civilization` (lib) due to 1 previous error

@@ -158,7 +158,7 @@ These 137 files are patterns or partial algorithms. Mine the named symbol. Do no
 
 ### infrastructure/adapters (2)
 
-- `infrastructure/adapters/embedding.py` (4, EmbeddingProtocol). Runtime protocol for a dimension, single embed, and batch embed, each returning a Result and rejecting empty text. Worth mining as a port; the live atlas embed path is a different client. Live use: apps/codex_search pg_library embeddings
+- `infrastructure/adapters/embedding.py` (4, EmbeddingProtocol). Runtime protocol for a dimension, single embed, and batch embed, each returning a Result and rejecting empty text. Worth mining as a port; the live atlas embed path is a different client. Live use: omega_engine_applications/omega_codex_apps/codex_search pg_library embeddings
 - `infrastructure/adapters/invoker.py` (4, InvokerProtocol). Protocols for a phase config (id, agent, tier, output path) and a single invoke_phase call that must return a summary dict. The port shape is usable; the character agent codes are not. Live use: anomalon/omega_engine/woland providers
 
 ### infrastructure/configuration (1)

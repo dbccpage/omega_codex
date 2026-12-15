@@ -1,0 +1,64 @@
+schema_version: omega.file_contract.v1
+kind: rust_file_contract
+contract_id: urn:omega:rust:omega_contracts:council_standard_decision:v1.0.0
+title: CouncilStandardDecision
+status: active
+crate: omega_contracts
+file: crates_rs/omega_contracts/src/council_standard_decision.rs
+role: policy
+authority_effect: none
+evidence_ceiling: LocalReplay
+customer_claim_allowed: false
+runtime_enforcement: false
+owns:
+- the OEGOV003 standard-proposal-v1 tally over exact rational seat weights (quorum, approval, outcome)
+- the pivotal-seat report of a decision, the seats whose single position change moves the outcome
+- the typed refusals of the rule, with the same codes as the Python DomainInvariantError
+does_not_own:
+- the decision context digest, the jurisdiction, the appeal binding and the receipt digest, which stay in Python
+- ballot signatures and seat grants, which the host authenticator owns
+- Blackrod enforcement or any action a decision licenses
+- authority itself; a SUPPORTED_PROPOSAL outcome is a tally, not a certificate
+may_call: []
+must_not:
+- compute a weight, a quorum or an approval with a floating-point value
+- round, truncate or saturate a weight (a weight is a BigRational)
+- count a recused, observer or Blackrod seat as a voter
+- mint a certificate from an outcome
+exactness:
+  mode: exact_rational
+  exact_constructor_required: true
+  approximate_modes_allowed: false
+laws:
+- 'Quorum law: the outcome is NO_QUORUM iff 2 * participating_weight <= electorate_weight. Abstentions
+  participate. A recused seat keeps its weight in the electorate and never participates.'
+- 'Approval law: given quorum, the outcome is REJECTED iff 2 * aye_weight <= participating_weight,
+  and SUPPORTED_PROPOSAL otherwise.'
+- 'Exactness law: every weight is a BigRational. Equal fractions in different spellings are one
+  weight, and no weight overflows.'
+- 'Pivotality law: a seat that may vote is pivotal iff some position other than its own (AYE, NAY,
+  ABSTAIN, NOT_CAST) gives a different outcome. A recused, observer or Blackrod seat is never
+  pivotal.'
+- 'Parity law: the outcome, the three weights, the pivotal seats and the refusal code equal the
+  frozen Python capture on every named vector, every generated roster and every roster of one to
+  four seats with weights in {1/2, 1, 2}. Python does not call this module in this slice.'
+forbidden_substrings:
+- 'f64'
+- 'f32'
+- 'EPSILON'
+- 'tolerance'
+required_substrings:
+- 'pub const STANDARD_POLICY'
+- 'pub fn outcome_from_weights'
+- 'pub struct StandardDecision'
+- 'pub fn pivotal_seats'
+required_tests:
+- quorum_needs_strictly_more_than_half_of_the_electorate
+- approval_needs_strictly_more_than_half_of_the_participants
+- a_recused_seat_keeps_its_weight_in_the_electorate
+- weights_beyond_sixty_four_bits_neither_overflow_nor_round
+- nonpositive_and_misplaced_weights_are_refused
+- ineligible_and_repeated_ballots_are_refused
+- the_dictator_is_the_only_pivotal_seat
+- pivotality_matches_a_brute_force_recount_over_small_rosters
+lean_obligations: []

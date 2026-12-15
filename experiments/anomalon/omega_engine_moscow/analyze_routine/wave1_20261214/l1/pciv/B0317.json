@@ -1,0 +1,658 @@
+{
+  "batch_id": "B0317",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0317-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Ecology keeps finite islands, Pareto migration, and additive search. AuthorityEffect is None.",
+      "scope": "omega_prompt_civilization ecology",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [1, 2]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "map_elites keeps one member per behavior cell: the candidate that is first on the two-member Pareto front.",
+      "scope": "ecology.map_elites",
+      "assumptions": ["Pareto order is the integer fitness front used by compute_pareto_fronts."],
+      "dependencies": ["pciv-B0317-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [51, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An archipelago needs at least two islands, a nonzero period and quota, unique ids, positive capacity, and disjoint prompt ids.",
+      "scope": "ArchipelagoV1::new",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [100, 137]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Recovery requires a frozen monitor, matching action, newer epoch, matching population digest, nonempty receipt, and a host verifier.",
+      "scope": "ArchipelagoV1::recover",
+      "assumptions": ["The host verifier authenticates the whole decision, including budget."],
+      "dependencies": ["pciv-B0317-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [95, 98]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [190, 221]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-05",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Diversity reinjection must preserve every existing member and add a new behavior cell. Reboot shelves the old population. Recovery does not schedule itself.",
+      "scope": "ecology reinjection and reboot",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [158, 220]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A frozen archipelago refuses population transitions. Insert changes membership only and confers no prompt or antibody admission.",
+      "scope": "ecology insert_candidate",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [223, 282]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Migration is a simultaneous one-hop ring from the pre-step snapshot. Migrants do not cross two islands, and objectives must match.",
+      "scope": "ArchipelagoV1::migrate",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [284, 359]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "On a migration epoch, each island sends Pareto-front members toward unoccupied behavior cells, limited by quota and free capacity.",
+      "scope": "ecology select_island_migrants",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [284, 318]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A migration epoch must strictly increase. Off-period epochs record a convergence round and transfer nobody. Receipt authority is None.",
+      "scope": "ecology migration epoch gate",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [321, 337]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-10",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Approximate retrieval is recall only. Eight MinHash bands add suggestions, and the exact candidate set always survives.",
+      "scope": "ApproximatePromptIndexV1",
+      "assumptions": ["Eligibility checks happen after retrieval."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+          "sha256": "a046cc1509bd211b26bd1beb5f41df4768e69853fde5ab0b7bd08f01e94e1a8a",
+          "lines": [362, 411]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-SELECT-01 orders Pareto fronts with a declared tiebreak and does not reduce objectives to one composite scalar.",
+      "scope": "fitness Pareto selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [1, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [167, 200]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Integer fitness domination requires success at least as high and failures no higher, with one objective strictly better.",
+      "scope": "PromptFitnessV1 Pareto fronts",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [152, 176]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Rational domination needs higher-or-equal correctness and robustness and lower-or-equal cost, plus one strict improvement.",
+      "scope": "CandidateRational and CandidateBigRational",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [227, 247]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [330, 338]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-14",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Inside a rational front, order is correctness descending, then cost ascending, then candidate id ascending.",
+      "scope": "compute_pareto_fronts_rational tiebreak",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [250, 289]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-15",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "record_verifier_result never grants task success credit. It discards obligation, verification, and digest arguments and increments not_triggered.",
+      "scope": "PromptFitnessV1 receipt intake",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [75, 91]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-RES-06 gives syntax-only valid output a valid-refusal count and zero task-success credit. Invalid syntax is a failure.",
+      "scope": "PromptFitnessV1::record_syntax_only_output",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [6, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [93, 100]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A sealed digest is sha256: plus 64 lowercase hex digits. Completion rate is passes over assigned units, not passes over observed outcomes.",
+      "scope": "fitness digest and completion rate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [25, 73]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Selected-attempt reduction prefers TaskFail, then InvalidRefusal, InfrastructureError, NotMeasured, and Inconclusive before AllowedTask or RefusalRequired rules.",
+      "scope": "reduce_selected_attempt_outcome",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [103, 150]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Matching and mismatched verifier receipts, fake digests, and missing digests leave task success, passes, and failures at zero.",
+      "scope": "fitness F-SELECT-03 test",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [478, 518]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-PROMPT-03 makes a mutation operator a proposal with no admission field. AuthorityEffect is None.",
+      "scope": "forge mutation operator candidate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [1, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [226, 232]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "F-BIO-03 refuses an edit overlapping a protected span and a zero-width insertion strictly inside one.",
+      "scope": "PromptMutationEngineV1::apply_mutation",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-20"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [21, 49]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "organize_prompt appends only declared fields as protected bytes, infers nothing, and a successful organization is not task acceptance.",
+      "scope": "forge.organize_prompt",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-21"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [157, 191]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-23",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Organization refuses unknown fields, mixed request_json, non-object contracts, and any request or result above one mebibyte.",
+      "scope": "forge organize input limits",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-22"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [60, 102]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [165, 171]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "verify_organization recomputes the organization and refuses any persisted field that differs, without recording another mutation.",
+      "scope": "forge.verify_organization",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-22"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [193, 224]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-BIO-05 allocates reserves by largest remainder at 60, 30, and 10 percent. N equals 10 yields 6, 3, and 1.",
+      "scope": "PopulationPolicyV1::allocate_reserves",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [6, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [236, 289]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-META-01 accepts a checker proposal only for a later unenacted epoch. Registration does not make that checker active.",
+      "scope": "MetaProposalRegistryV1::register_proposal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [7, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [292, 356]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-27",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "enact_epoch is an unauthenticated method call. This type adds no signature, and an unenacted epoch exposes no checker set.",
+      "scope": "MetaProposalRegistryV1 enactment nonclaim",
+      "assumptions": ["The stated trust root for enactment is the owner's merge, decision D7."],
+      "dependencies": ["pciv-B0317-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [312, 370]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0317-28",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Missing declared fields are not invented. Changed organization digests or text fail verification, and duplicate JSON keys are refused.",
+      "scope": "forge organization tests",
+      "assumptions": [],
+      "dependencies": ["pciv-B0317-22", "pciv-B0317-24"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+          "sha256": "af9764261ef40bae81625051e28c892aee18a740e1112026bd6569be3a3ca559",
+          "lines": [492, 553]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0317-X01",
+      "statement": "The F-SELECT-03 test comment says a fake or unsealed digest counts as failure, but the assertions require failures to stay zero.",
+      "records": ["pciv-B0317-15", "pciv-B0317-19"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+          "sha256": "6f5965dce1aadfed98ad5da7c516f4014a49ff7669564344436f537a11f832e6",
+          "lines": [500, 518]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+      "lines": [4, 27],
+      "kind": "boilerplate",
+      "note": "Generated CheckedInvariantExt_353d864b turns Option or Result failure into unreachable."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/ecology.rs",
+      "lines": [414, 536],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecord353d864b capacity template and its unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+      "lines": [382, 472],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecord5bd61059 capacity template."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/fitness.rs",
+      "lines": [687, 718],
+      "kind": "boilerplate",
+      "note": "Generated L4 boundary unit test, separate from the Pareto and credit tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+      "lines": [373, 463],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecord813c1a8d capacity template."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/forge.rs",
+      "lines": [638, 669],
+      "kind": "boilerplate",
+      "note": "Generated L4 boundary unit test, separate from forge behavior tests."
+    }
+  ]
+}

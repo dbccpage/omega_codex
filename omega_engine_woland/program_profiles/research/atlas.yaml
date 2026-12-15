@@ -1,0 +1,9 @@
+id: atlas
+estate_paths:
+  - omega_engine/research/published
+extra_obligation_kinds:
+  - prose_consistency
+  - citation
+default_lanes: [prose, py]
+authority_effect: "None"
+notes: Atlas reconciliation host profile (skill rip-program-atlas).

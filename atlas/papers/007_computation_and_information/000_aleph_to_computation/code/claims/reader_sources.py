@@ -23,7 +23,7 @@ LEDGER = INTAKE + "owe_05_bundle/dag_owe_05_occurrence_license/CLAIM_LEDGER.md"
 PREFIXES = {
     INTAKE + "dag_derivations/": "dag/derivations/",
     INTAKE + "owe_05_bundle/dag_owe_05_occurrence_license/": "dag/derivations/owe_05_occurrence_license/",
-    INTAKE + "owe_05_bundle/codex_omega_one/": "apps/codex_omega_one/",
+    INTAKE + "owe_05_bundle/codex_omega_one/": "omega_engine_applications/omega_codex_apps/codex_omega_one/",
     INTAKE + "owe_05_bundle/grade5_campaign/": "experiments/grade5_campaign/",
 }
 

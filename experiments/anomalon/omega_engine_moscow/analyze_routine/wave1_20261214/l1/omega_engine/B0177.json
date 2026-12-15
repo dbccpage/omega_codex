@@ -1,0 +1,217 @@
+{
+  "batch_id": "B0177",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0177-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Captured Woland request files are at most 64 MiB. Byte length and sha256 must match the declared bound before the JSON is executed. AuthorityEffect is None.",
+      "scope": "woland support file admission",
+      "assumptions": ["The size field is an unsigned byte count."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "sha256": "4a2cb7e87f9760181fa951ca4061696a410dde9fa9e4aecf1cc87325afd2b44e",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "sha256": "4a2cb7e87f9760181fa951ca4061696a410dde9fa9e4aecf1cc87325afd2b44e",
+          "lines": [30, 50]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0177-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Unknown support operations return WOLAND_NATIVE_INPUT_INVALID. Finite binding requires exactly five nonempty strings: source_id, candidate_id, question, operation_id, and checker_id.",
+      "scope": "woland support dispatch",
+      "assumptions": ["Handlers are tried in a fixed order before the unknown-operation refusal."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "sha256": "4a2cb7e87f9760181fa951ca4061696a410dde9fa9e4aecf1cc87325afd2b44e",
+          "lines": [597, 636]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0177-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Host-funded Anthropic work calls require work mode, an allowlisted user, a host key, a catalog price, and remaining daily spend. Prices are integer micro-USD. AuthorityEffect is None.",
+      "scope": "symbol-game work lane",
+      "assumptions": ["The daily cap is the process ledger named by the module."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/work.rs",
+          "sha256": "3c76dc31931e3b71f004c355aeeb6fc9b46d3e79623c258f35529255d3961838",
+          "lines": [1, 37]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/work.rs",
+          "sha256": "3c76dc31931e3b71f004c355aeeb6fc9b46d3e79623c258f35529255d3961838",
+          "lines": [218, 247]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0177-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The work sink persists an empty path plus a sha256 of the reply. RedactingClient replaces x-api-key and Authorization values of length at least eight with [redacted], including errors.",
+      "scope": "work-lane reply scrub",
+      "assumptions": ["Bearer prefixes are stripped before the length check."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/work.rs",
+          "sha256": "3c76dc31931e3b71f004c355aeeb6fc9b46d3e79623c258f35529255d3961838",
+          "lines": [123, 216]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/work.rs",
+          "sha256": "3c76dc31931e3b71f004c355aeeb6fc9b46d3e79623c258f35529255d3961838",
+          "lines": [255, 261]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0177-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Workbench steps are prepare, call, check, package, and cancel. Only call can reach a provider. Every body carries authority_effect None. Unknown steps are NOT_FOUND.",
+      "scope": "workbench HTTP routes",
+      "assumptions": ["Identity is resolved before the step match."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/workbench_routes.rs",
+          "sha256": "3ceb1bee2efa6340fdb5b6121c651fcff9e4c7be78e46b947ca76d2107d4164f",
+          "lines": [1, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/workbench_routes.rs",
+          "sha256": "3ceb1bee2efa6340fdb5b6121c651fcff9e4c7be78e46b947ca76d2107d4164f",
+          "lines": [179, 198]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0177-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The server grants live from user funding or an open work lane. An offline request stays offline. Granting live only allows a call; the paying lane is decided again from provider.",
+      "scope": "workbench grant mode",
+      "assumptions": ["Sponsor live still names a free OpenRouter call at grant time."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/workbench_routes.rs",
+          "sha256": "3ceb1bee2efa6340fdb5b6121c651fcff9e4c7be78e46b947ca76d2107d4164f",
+          "lines": [209, 239]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0177-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Candidate or operation budget exhaustion sets disposition BudgetExhausted and copies every refusal. Other nonempty refusals are Refused. An empty set uses the accepted disposition with no codes.",
+      "scope": "aggregate attempt disposition",
+      "assumptions": ["AuthorityEffect on these rules is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/aggregate_rules.rs",
+          "sha256": "6f27ff288b1e7a21bd1be7d892084755431927d18f5f86db918c3c1c539fb193",
+          "lines": [1, 12]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/aggregate_rules.rs",
+          "sha256": "6f27ff288b1e7a21bd1be7d892084755431927d18f5f86db918c3c1c539fb193",
+          "lines": [31, 84]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0177-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A decided rules answer emits the five decision fields. A refused lifecycle answer emits only an error string. Python strip treats U+001C through U+001F as space.",
+      "scope": "aggregate rules wire answer",
+      "assumptions": ["A malformed request remains a host error outside this answer enum."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/aggregate_rules.rs",
+          "sha256": "6f27ff288b1e7a21bd1be7d892084755431927d18f5f86db918c3c1c539fb193",
+          "lines": [45, 64]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game_runtime/src/aggregate_rules.rs",
+          "sha256": "6f27ff288b1e7a21bd1be7d892084755431927d18f5f86db918c3c1c539fb193",
+          "lines": [102, 115]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_support.rs",
+      "lines": [865, 955],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord3a4efecf try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_support.rs",
+      "lines": [956, 981],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/woland_support.rs",
+      "lines": [958, 958],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    }
+  ]
+}

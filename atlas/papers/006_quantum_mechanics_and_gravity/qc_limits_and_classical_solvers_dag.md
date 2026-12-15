@@ -3,7 +3,7 @@
 **AuthorityEffect:** None. This DAG tracks prerequisite structure across declared **Terms**, formal finite-carrier obstructions, open physical/complexity bridge obligations, and explicit falsifier gates under `atlas/papers/006_quantum_mechanics_and_gravity/`. Edges denote prerequisite dependencies (`depends_on`), not logical implication or completed closure.
 
 - **Machine-checked JSON graph:** [qc_limits_and_classical_solvers_dag.json](qc_limits_and_classical_solvers_dag.json)
-- **Grok research prompt:** [GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md](GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md)
+- **Hypothesis register:** [qc_limits_hypothesis_register.md](qc_limits_hypothesis_register.md)
 - **Dedicated Majorana DAG:** [majorana_research_dag.md](005_majorana/majorana_research_dag.md) ([majorana_research_dag.json](005_majorana/majorana_research_dag.json))
 
 ---
@@ -61,7 +61,7 @@ flowchart TD
 | `QC-H3A-GATE` | H3a `P = NP` | `OPEN` | Poly-time constructive solver + exact verifier + adversarial plant/mutation kill suite | [lp_dual.rs](../../../../code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs) |
 | `QC-H3B-01` | H3b Classical Solvers | `ESTABLISHED_ON_DECLARED_TERMS` | Sign-free meron/SU(2) adjoint subclasses vs Troyer–Wiese NP-hard & clamped-nuclei QMA-hard regimes | [002_sign_problem_meron](002_sign_problem_meron/README.md) · [004_sign_problem_fermions](004_sign_problem_fermions/README.md) |
 | `QC-H3B-02` | H3b Classical Solvers | `OPEN` | Dequantization, tensor networks, and factoring boundaries orthogonal to `P = NP` | [majorana_fock_algebra.rs](../../../../code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs) |
-| `QC-SYNTH-01` | Synthesis | `OPEN` | Combined decision matrix `(FTQC works, FTQC fails & P != NP, FTQC fails & P = NP)` | [Grok prompt](GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md) |
+| `QC-SYNTH-01` | Synthesis | `OPEN` | Combined decision matrix `(FTQC works, FTQC fails & P != NP, FTQC fails & P = NP)` | [Hypothesis register](qc_limits_hypothesis_register.md) |
 
 ---
 
@@ -70,5 +70,5 @@ flowchart TD
 1. **What this DAG supports:** Explicit separation between finite-carrier results already checked in Lean 4 / Rust and the open physical-device, FTQC-threshold, and complexity Terms needed to adjudicate `H1`, `H2`, `H3a`, and `H3b`.
 2. **What it does not support:** It does not establish hardware impossibility for MS Majorana or general FTQC, nor does it assert `P = NP` or solve generic sign-problem/QMA-hard instances.
 3. **Narrowest defensible claim:** Any negative verdict on Majorana hardware (`H1`), scalable FTQC (`H2`), or positive verdict on classical NP solving (`H3a`) requires discharging explicit named physical Terms or complexity barriers recorded on the downstream `OPEN` nodes above.
-4. **Next test needed:** Execute [GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md](GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md) and encode proposed quantitative thresholds and counterexamples into `engine_majorana` / Core Lean 4 controls.
+4. **Next test needed:** The finite checks that were run are in [qc_limits_hypothesis_register.md](qc_limits_hypothesis_register.md) §5–§6 and `007_quantum_computing/code/qc_computation.py`. They do not close `QC-H1-03`, `QC-H1-GATE`, `QC-H2-GATE`, `QC-H3A-02`, `QC-H3B-01`, or `QC-SYNTH-01`. No cease-point ratio was derived. Node statuses in the JSON were not edited.
 

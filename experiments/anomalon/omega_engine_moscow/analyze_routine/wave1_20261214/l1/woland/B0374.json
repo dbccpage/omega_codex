@@ -1,0 +1,436 @@
+{
+  "batch_id": "B0374",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0374-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Residual masses, risks, and valuations are exact rationals. The proposed token is only a proposal and authorizes nothing.",
+      "scope": "residual licensing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_licensing.rs",
+          "sha256": "034437145eb5ae5b2e247bbdf613ee5005be39dbfd2d6fb940264474e8dc71f3",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-finite or malformed number refuses WOLAND_DOMAIN_NUMBER_INVALID. A cochain is exact only at zero mass and zero defects.",
+      "scope": "exact residual",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_licensing.rs",
+          "sha256": "034437145eb5ae5b2e247bbdf613ee5005be39dbfd2d6fb940264474e8dc71f3",
+          "lines": [
+            39,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A valuation is measured only when all four components are present. It is an exact coboundary only when phi_1, gamma_2, and phi_ret are zero.",
+      "scope": "valuation class",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_licensing.rs",
+          "sha256": "034437145eb5ae5b2e247bbdf613ee5005be39dbfd2d6fb940264474e8dc71f3",
+          "lines": [
+            90,
+            101
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Absorb is a monoid. An empty zero-risk residual is the unit, and equal risks keep the left operand.",
+      "scope": "residual absorb",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_licensing.rs",
+          "sha256": "034437145eb5ae5b2e247bbdf613ee5005be39dbfd2d6fb940264474e8dc71f3",
+          "lines": [
+            128,
+            144
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A token is proposed only with ceiling None, a measured nonpositive phi_1, and an exact witness whose sha256 matches.",
+      "scope": "licensing proposal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/residual_licensing.rs",
+          "sha256": "034437145eb5ae5b2e247bbdf613ee5005be39dbfd2d6fb940264474e8dc71f3",
+          "lines": [
+            174,
+            213
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A route leg prices integer micro-USD by rounding the exact rational cost up.",
+      "scope": "route cost",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+          "sha256": "3423987ffa255a39f78f6cd21390c961cbd94d9c1076a09c3178ca63223bc586",
+          "lines": [
+            28,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A routing budget requires 0 < per_bout <= per_day. Tier caps must be cheap or strong and no larger than the bout cap.",
+      "scope": "routing budget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+          "sha256": "3423987ffa255a39f78f6cd21390c961cbd94d9c1076a09c3178ca63223bc586",
+          "lines": [
+            145,
+            167
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-08",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "admit_spend refuses a worst case that would pass the tier cap, the bout cap, or the day cap.",
+      "scope": "spend admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+          "sha256": "3423987ffa255a39f78f6cd21390c961cbd94d9c1076a09c3178ca63223bc586",
+          "lines": [
+            290,
+            321
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Prices are quoted decimals, not ratios. Budgets must be integer micro-USD. Non-JSON routing refuses ROUTING_CONFIG_INVALID.",
+      "scope": "routing parse",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+          "sha256": "3423987ffa255a39f78f6cd21390c961cbd94d9c1076a09c3178ca63223bc586",
+          "lines": [
+            324,
+            351
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+          "sha256": "3423987ffa255a39f78f6cd21390c961cbd94d9c1076a09c3178ca63223bc586",
+          "lines": [
+            364,
+            367
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The routing fence denies authority promotion outside declared finite bounds.",
+      "scope": "routing fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+          "sha256": "3423987ffa255a39f78f6cd21390c961cbd94d9c1076a09c3178ca63223bc586",
+          "lines": [
+            572,
+            573
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A run directory name must be one normal path component. A second transaction while one is active is refused.",
+      "scope": "run folder transaction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+          "sha256": "e0632c9b49c57f01b28e5943aaa24682f70ca70b5f3f705f5d597f0bde5fc128",
+          "lines": [
+            31,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Receipt ids are recomputed from summary core plus novella and tape, using uts.jsonl for v2 and uns.md with ddc.jsonl for v3.",
+      "scope": "receipt recompute",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+          "sha256": "e0632c9b49c57f01b28e5943aaa24682f70ca70b5f3f705f5d597f0bde5fc128",
+          "lines": [
+            139,
+            154
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+          "sha256": "e0632c9b49c57f01b28e5943aaa24682f70ca70b5f3f705f5d597f0bde5fc128",
+          "lines": [
+            172,
+            180
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-13",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A redirected run folder, or a bundle file that is not a regular unredirected file, refuses RUN_FOLDER_IO_UNAVAILABLE.",
+      "scope": "bundle files",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+          "sha256": "e0632c9b49c57f01b28e5943aaa24682f70ca70b5f3f705f5d597f0bde5fc128",
+          "lines": [
+            183,
+            207
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A reported bundle schema other than the v2 or v3 marker is unsupported.",
+      "scope": "bundle schema",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+          "sha256": "e0632c9b49c57f01b28e5943aaa24682f70ca70b5f3f705f5d597f0bde5fc128",
+          "lines": [
+            225,
+            234
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0374-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. The run-folder fence denies authority promotion outside declared finite bounds.",
+      "scope": "run folder fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+          "sha256": "e0632c9b49c57f01b28e5943aaa24682f70ca70b5f3f705f5d597f0bde5fc128",
+          "lines": [
+            444,
+            445
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+      "lines": [
+        570,
+        570
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/routing.rs",
+      "lines": [
+        575,
+        686
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordce2bfe7a capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+      "lines": [
+        442,
+        442
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/run_folder_store.rs",
+      "lines": [
+        447,
+        754
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord6f85bf08 capacity scaffold."
+    }
+  ]
+}

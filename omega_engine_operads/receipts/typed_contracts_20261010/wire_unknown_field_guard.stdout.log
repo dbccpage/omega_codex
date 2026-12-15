@@ -1,0 +1,60 @@
+.F....F..                                                                [100%]
+================================== FAILURES ===================================
+_ test_source_cannot_promote_coerce_or_add_unrecognized_semantics[<lambda>1] __
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-503/test_source_cannot_promote_coe1')
+change = <function <lambda> at 0x0000018BD322D120>
+
+    @pytest.mark.parametrize(
+        "change",
+        [
+            lambda v: v.update(admission="Admitted"),
+            lambda v: v.update(unknown_field="ignored?"),
+            lambda v: v.update(binding="arbitrary.module.function"),
+            lambda v: v.update(kind="rule"),
+            lambda v: v["instruction"].update(byte_length=True),
+            lambda v: v["instruction"].update(path="../escape"),
+            lambda v: v["inputs"][0].update(extra="ignored?"),
+            lambda v: v["inputs"][0].update(colour="Proof"),
+            lambda v: v.update(effects=["read_subject", "publish"]),
+        ],
+    )
+    def test_source_cannot_promote_coerce_or_add_unrecognized_semantics(tmp_path, change):
+        root = _estate(tmp_path)
+        _edit(root, "woland_claim_audit.json", change)
+>       with pytest.raises(TypedContractCompileRefusal, match="CONTRACT_SCHEMA_REFUSED"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypedContractCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_compiler.py:85: Failed
+_ test_source_cannot_promote_coerce_or_add_unrecognized_semantics[<lambda>6] __
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-503/test_source_cannot_promote_coe6')
+change = <function <lambda> at 0x0000018BD322D440>
+
+    @pytest.mark.parametrize(
+        "change",
+        [
+            lambda v: v.update(admission="Admitted"),
+            lambda v: v.update(unknown_field="ignored?"),
+            lambda v: v.update(binding="arbitrary.module.function"),
+            lambda v: v.update(kind="rule"),
+            lambda v: v["instruction"].update(byte_length=True),
+            lambda v: v["instruction"].update(path="../escape"),
+            lambda v: v["inputs"][0].update(extra="ignored?"),
+            lambda v: v["inputs"][0].update(colour="Proof"),
+            lambda v: v.update(effects=["read_subject", "publish"]),
+        ],
+    )
+    def test_source_cannot_promote_coerce_or_add_unrecognized_semantics(tmp_path, change):
+        root = _estate(tmp_path)
+        _edit(root, "woland_claim_audit.json", change)
+>       with pytest.raises(TypedContractCompileRefusal, match="CONTRACT_SCHEMA_REFUSED"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypedContractCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_compiler.py:85: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_compiler.py::test_source_cannot_promote_coerce_or_add_unrecognized_semantics[<lambda>1]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_compiler.py::test_source_cannot_promote_coerce_or_add_unrecognized_semantics[<lambda>6]
+2 failed, 7 passed, 15 deselected in 0.81s

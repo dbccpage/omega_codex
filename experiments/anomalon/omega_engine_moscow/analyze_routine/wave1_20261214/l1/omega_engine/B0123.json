@@ -1,0 +1,254 @@
+{
+  "batch_id": "B0123",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0123-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Finite reasoning gate checks and typed refusal receipts for Stage.",
+      "scope": "omega_solvers::cert_reasoning_gates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0123-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Implements finite checks corresponding to: - DER-13002 (descends_iff_fibre_constant): report-fibre descent gate.",
+      "scope": "omega_solvers::cert_reasoning_gates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            1,
+            15
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0123-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Maximum finite place count accepted by check_holonomy_gate before bounded refusal.",
+      "scope": "omega_solvers::cert_reasoning_gates::MAX_HOLONOMY_PLACES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            42,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0123-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Maximum directed link count accepted by check_holonomy_gate before bounded refusal.",
+      "scope": "omega_solvers::cert_reasoning_gates::MAX_HOLONOMY_LINKS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            44,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0123-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Maximum explicit closed walk count accepted by check_holonomy_gate before bounded refusal.",
+      "scope": "omega_solvers::cert_reasoning_gates::MAX_HOLONOMY_CLOSED_WALKS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            46,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0123-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Maximum step count of any single explicit closed walk accepted by check_holonomy_gate before a RefusalCode::DomainBoundExceeded refusal.",
+      "scope": "omega_solvers::cert_reasoning_gates::MAX_HOLONOMY_WALK_STEPS",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            48,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0123-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Deterministic SHA-256-bound refusal receipt emitted whenever any Stage 8 gate refuses.",
+      "scope": "omega_solvers::cert_reasoning_gates::GateRefusalReceipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            510,
+            512
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0123-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Check digest integrity and exactness invariants on the certificate fields.",
+      "scope": "omega_solvers::cert_reasoning_gates::verify_digest_and_shape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+          "sha256": "534f779feb0a3fd09073a37e5f7611a27155116ea0e762745b97ab2c12128f67",
+          "lines": [
+            1231,
+            1232
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+      "lines": [
+        17,
+        19
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+      "lines": [
+        21,
+        21
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+      "lines": [
+        22,
+        22
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+      "lines": [
+        23,
+        23
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_reasoning_gates.rs",
+      "lines": [
+        24,
+        24
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

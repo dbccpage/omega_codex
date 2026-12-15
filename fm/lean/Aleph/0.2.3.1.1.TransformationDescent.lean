@@ -29,6 +29,9 @@ abbrev Descends {X R : Type} (p : X → R) (t : X → X) :=
 abbrev Adequate {X R : Type} (p : X → R) (t : X → X) :=
   FiberConstant p (p ∘ t)
 
+theorem adequate_iff_fiberConstant {X R : Type} (p : X → R) (t : X → X) :
+    Adequate p t ↔ FiberConstant p (p ∘ t) := Iff.rfl
+
 def FamilyAdequate {X R : Type} (p : X → R) (Tfam : (X → X) → Prop) : Prop :=
   ∀ t, Tfam t → Adequate p t
 

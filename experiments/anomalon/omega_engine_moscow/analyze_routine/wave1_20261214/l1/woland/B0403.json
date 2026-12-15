@@ -1,0 +1,552 @@
+{
+  "batch_id": "B0403",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0403-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Stage specifications and pipeline definitions are pure domain data, with authority None.",
+      "scope": "stage spec",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/stage_spec.py",
+          "sha256": "5da3801298a46ea9072b51b75f645720df6e64dcbd813a899f1fdb9459fd2187",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A TransitionEvent specifies the inputs of one state transition, with authority None.",
+      "scope": "transition event",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/transition_event.py",
+          "sha256": "f63b1734fc85b234b3da8f2de4225c0ecc32b1007a57332f774c04e3ec48006a",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Research-swarm findings and census rows are wire records, with authority None.",
+      "scope": "research swarm models",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research_swarm/models.py",
+          "sha256": "0fdc17590072b9694c75bf8b132bdff095fd60790e4f2a38290d9024893104f6",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Audit squad ports are pure orchestration boundaries for Rust, Python, Lean, and atlas passes.",
+      "scope": "research swarm ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research_swarm/ports.py",
+          "sha256": "6c21e7dca5e5d55665c9e5fbbf68fe51b6183dd4ac1915fc5b2f2b132304bfe5",
+          "lines": [
+            1,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The researcher package holds records and ports for the WF_RESEARCH_PFP loop, with authority None.",
+      "scope": "researcher package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/researcher/__init__.py",
+          "sha256": "8a9e7bbfa98a76d4a50dbb61ecb25c4bc8fd7753de320fc7fc3c223ddaebcdc3",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The research-loop checkpoint is owned by omega_woland::research_loop. Python carries it opaquely. A REPLIED dispatch must already have a persisted raw path.",
+      "scope": "research loop records",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/researcher/models.py",
+          "sha256": "b68b85d08625dc304344908c57b2ddeb33afcd3dd518c9d74e14fda003aac1a4",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/researcher/models.py",
+          "sha256": "b68b85d08625dc304344908c57b2ddeb33afcd3dd518c9d74e14fda003aac1a4",
+          "lines": [
+            57,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Research-loop ports cover the native controller, run custody, and model dispatch, with authority None.",
+      "scope": "researcher ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/researcher/ports.py",
+          "sha256": "2e0133b51c22d1e1a131645ae0f8759645ace05a14c1dcce4b7b04dac11ee6a8",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The residual algebra package holds value objects and explicit module services.",
+      "scope": "residual algebra package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/__init__.py",
+          "sha256": "0b463c4fa6556b89d149cc80260fe9378e06356869d3c1ef469e53c41397cb2e",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Character operators construct Role-A packages only. They do not value Phi, license transitions, synthesize dialogue, or perform I/O.",
+      "scope": "character operators",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/character_operators.py",
+          "sha256": "b3fa0ea7ec7e02daa979570f7f49b35d8af3fbc5ee400f0f9e200ae707c01313",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-10",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Dialogue personas supply prompts and a deterministic offline fallback.",
+      "scope": "dialogue personas",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/dialogue_personas.py",
+          "sha256": "d9c776e5f2fc611bb0964befc536eb20315d39fa7ebb6f2c0b041485a43e18c4",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "DialogueProvider is a pure boundary. Configuration and transport belong to adapters.",
+      "scope": "dialogue ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/dialogue_ports.py",
+          "sha256": "314c29996865b5db11b5813cdef1ceeada7ff15bb0d73ac8dd86c4f085a85936",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "With no dialogue provider, rendering uses the offline fallback. An empty provider reply is DIALOGUE_REPLY_EMPTY.",
+      "scope": "dialogue synthesizer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/dialogue_synthesizer.py",
+          "sha256": "38060b5206d80f98dfe6699ff8b3730eb8c6cb0ad426c3ad8d2cad21be0a21a7",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/dialogue_synthesizer.py",
+          "sha256": "38060b5206d80f98dfe6699ff8b3730eb8c6cb0ad426c3ad8d2cad21be0a21a7",
+          "lines": [
+            13,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "DIALOGUE_REPLY_EMPTY"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Residual algebra invariant failures are ResidualAlgebraDomainError values, with authority None.",
+      "scope": "residual algebra errors",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/errors.py",
+          "sha256": "71d15c7884ba933045487746ded0068c917bde59a9d52084650c722532793785",
+          "lines": [
+            2,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Phi1 zero does not issue a token without an ExactnessWitnessPackage. Float residual mass cannot become an exact certificate, and authority stays None.",
+      "scope": "licensing boundary",
+      "assumptions": [
+        "Receipt classes are decided by omega_woland::residual_licensing. Flow metrics stay observables."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/licensing_boundary.py",
+          "sha256": "f6fd102f656a392813fe3943d33f7761ae80a9eecf0ad4bf161db12e95d94b04",
+          "lines": [
+            7,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/licensing_boundary.py",
+          "sha256": "f6fd102f656a392813fe3943d33f7761ae80a9eecf0ad4bf161db12e95d94b04",
+          "lines": [
+            61,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "WOLAND_VALUATION_NOT_EXACT"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Residual algebra protocols are domain ports, with authority None.",
+      "scope": "residual protocols",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/protocols.py",
+          "sha256": "1f735cd66bcaccc2f3cfb4e6e41b5bf0c8f26c3316aa1aa4fe8618a31dae0a2b",
+          "lines": [
+            2,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Role-A pure_transform is Phi-blind. Observation maps extract a Residual1Cochain for external Role-B valuation.",
+      "scope": "residual package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/residual_package.py",
+          "sha256": "9fd590d81f73b7c839a3c23b46b8bf14741d081db374be14e32fe39dea142a75",
+          "lines": [
+            4,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Residual sorts and cochains are data. Exactness and the absorb law are answered by omega_woland::residual_licensing, and mass is never compared here.",
+      "scope": "residual sorts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/residual_sorts.py",
+          "sha256": "1727ac3c335373b2162959acc9d6c38f402b93c8a322b238117f3162f8128c0a",
+          "lines": [
+            4,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Scene records carry no dispatch, dialogue generation, or network behavior. Authority is None.",
+      "scope": "scene models",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/scene_models.py",
+          "sha256": "96563f391326cc84d264732e1c74fee69f08db18124fd8437d82292e3d333f60",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Scene ports bound the catalog and the receipt effect.",
+      "scope": "scene ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/residual_algebra/scene_ports.py",
+          "sha256": "20c34fed98b3c3ee5dda779b0d4a2372b92dda71abcb67a560b8c23a2283a5ed",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0403-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "On a contested seam the upstream producer holds its interface and each consumer aligns. A seam must point downstream, and a contract clash escalates every worker.",
+      "scope": "role directives",
+      "assumptions": [
+        "The seed-6102 witness is a design rule, not a measured rate."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/role_directives.py",
+          "sha256": "e845953ad36313030de4239aecd55bec8f0c69811857059312dd88c888fc018e",
+          "lines": [
+            1,
+            18
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/role_directives.py",
+          "sha256": "e845953ad36313030de4239aecd55bec8f0c69811857059312dd88c888fc018e",
+          "lines": [
+            146,
+            180
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "MODULE_ORDER_INVALID",
+        "SEAM_ORDER_INVALID",
+        "SEAM_DUPLICATE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

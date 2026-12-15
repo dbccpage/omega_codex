@@ -422,7 +422,7 @@ def test_f2_t2_typed_claim_mutation_triggers_stale_negative_control(
     script = (
         "import json\n"
         "from pathlib import Path\n"
-        "from apps.codex_papers.domain.models.paper_typing import "
+        "from omega_engine_applications.omega_codex_apps.codex_papers.domain.models.paper_typing import "
         "ClaimReview, TypedClaim, review_summary\n"
         f"data = json.loads(Path({reviews_path!r}).read_text(encoding='utf-8'))\n"
         "claims = [TypedClaim.model_validate({k: v for k, v in c.items() "

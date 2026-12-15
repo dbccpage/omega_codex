@@ -1,0 +1,26 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___________ test_rebound_source_refuses_a_replayed_expected_digest ____________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-499/test_rebound_source_refuses_a_0')
+
+    def test_rebound_source_refuses_a_replayed_expected_digest(tmp_path: Path) -> None:
+        clone = _clone(tmp_path)
+        before = compile_typed_contracts(clone)
+        _change_instruction(clone, repin=True)
+        after = compile_typed_contracts(clone)
+        assert after.contracts_digest != before.contracts_digest
+        refused = audit_typed_contracts(
+            _subject(),
+            compile_current=lambda: compile_typed_contracts(clone),
+            expected_contracts_digest=before.contracts_digest,
+        )
+>       assert isinstance(refused, Err), refused
+E       AssertionError: Ok(value=TypedContractAuditReceiptV1(contracts_digest='sha256:aa18eb744ec1f50edb01fcae6ae24c7b374005b4fb5941d80b82b0e3...'HOLD', authority_effect='None', receipt_id='sha256:a1ee43b896dbd9d31ec090a8e67657860823d2f7d55f763553c6ebe0f8e27721'))
+E       assert False
+E        +  where False = isinstance(Ok(value=TypedContractAuditReceiptV1(contracts_digest='sha256:aa18eb744ec1f50edb01fcae6ae24c7b374005b4fb5941d80b82b0e3...'HOLD', authority_effect='None', receipt_id='sha256:a1ee43b896dbd9d31ec090a8e67657860823d2f7d55f763553c6ebe0f8e27721')), Err)
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py:136: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py::test_rebound_source_refuses_a_replayed_expected_digest
+1 failed in 0.51s

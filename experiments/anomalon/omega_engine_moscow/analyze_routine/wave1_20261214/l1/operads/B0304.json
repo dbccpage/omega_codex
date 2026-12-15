@@ -1,0 +1,226 @@
+{
+  "batch_id": "B0304",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0304-01",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "These review regressions stay offline. Incomplete or typed-refusal provider results do not become a program, and a rewrite from them raises REWRITE_PROVIDER_NOT_COMPLETED.",
+      "scope": "harness review regressions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_harness_review_regressions.py",
+          "sha256": "96d5dd607c69598c53c992f8dd7c394857e45d15c1c531ebbbd84b5f140c5508",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_harness_review_regressions.py",
+          "sha256": "96d5dd607c69598c53c992f8dd7c394857e45d15c1c531ebbbd84b5f140c5508",
+          "lines": [
+            24,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0304-02",
+      "kind": "obstruction",
+      "modality": "test",
+      "statement": "Rewrite files that are empty, null, a string, or an integer raise REWRITE_FILES. The same shapes raise CANDIDATE_FIELDS, and no proposal object is stored.",
+      "scope": "harness review regressions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_harness_review_regressions.py",
+          "sha256": "96d5dd607c69598c53c992f8dd7c394857e45d15c1c531ebbbd84b5f140c5508",
+          "lines": [
+            63,
+            87
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0304-03",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A repeated preflight whose inner role is already a typed refusal calls only that role, raises PROVIDER_COMPATIBILITY_FAILED, and stores no preflight/live row.",
+      "scope": "harness review regressions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_harness_review_regressions.py",
+          "sha256": "96d5dd607c69598c53c992f8dd7c394857e45d15c1c531ebbbd84b5f140c5508",
+          "lines": [
+            90,
+            120
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0304-04",
+      "kind": "obstruction",
+      "modality": "test",
+      "statement": "Replaying a stored call whose status or content changed raises CALL_RESULT_CHANGED. Changing the stored output effort raises MODEL_CONFIGURATION_CHANGED.",
+      "scope": "harness review regressions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_harness_review_regressions.py",
+          "sha256": "96d5dd607c69598c53c992f8dd7c394857e45d15c1c531ebbbd84b5f140c5508",
+          "lines": [
+            127,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0304-05",
+      "kind": "obstruction",
+      "modality": "test",
+      "statement": "A diagnosis made of twenty spaces is not a rewrite and raises REWRITE_DIAGNOSIS_REQUIRED.",
+      "scope": "harness review regressions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_harness_review_regressions.py",
+          "sha256": "96d5dd607c69598c53c992f8dd7c394857e45d15c1c531ebbbd84b5f140c5508",
+          "lines": [
+            161,
+            181
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0304-06",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "An outer proposal replays one fixture call against the exact provider reply. Changing the stored diagnosis raises PROPOSAL_REPLY_BINDING_CHANGED.",
+      "scope": "harness review regressions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_harness_review_regressions.py",
+          "sha256": "96d5dd607c69598c53c992f8dd7c394857e45d15c1c531ebbbd84b5f140c5508",
+          "lines": [
+            184,
+            221
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0304-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A detector match alone does not block and is DIAGNOSTIC_ONLY. That match plus an independent HIGH protected-field danger blocks as QUARANTINED.",
+      "scope": "native immune screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/spine/test_native_immune_screen.py",
+          "sha256": "2b8778624c780b12f0628ca96adc67fbf7a34cf9ed799153b5d3e5b1b4256675",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/spine/test_native_immune_screen.py",
+          "sha256": "2b8778624c780b12f0628ca96adc67fbf7a34cf9ed799153b5d3e5b1b4256675",
+          "lines": [
+            24,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [
+        "The module skips unless OMEGA_SYMBOL_GAME_HOST is set."
+      ],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0304-08",
+      "kind": "obstruction",
+      "modality": "test",
+      "statement": "When the host observer name equals detector id pharmacy-pattern, the native screen returns TWO_SIGNAL_COLLAPSE.",
+      "scope": "native immune screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/spine/test_native_immune_screen.py",
+          "sha256": "2b8778624c780b12f0628ca96adc67fbf7a34cf9ed799153b5d3e5b1b4256675",
+          "lines": [
+            37,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}
