@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Audio Transcripts [`03`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md) and [`04`](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md); teaching exercises `07_swap_the_names.md`, `08_three_castles.md`, and `09_cross_off_a_box.md`; [`../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean); [`../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean`](../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
+**Sources Integrated:** Condensed audio discussions [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost) and [`04`](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address); teaching exercises `07_swap_the_names.md`, `08_three_castles.md`, and `09_cross_off_a_box.md`; [`../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean); [`../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean`](../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
 
 ---
 
@@ -19,7 +19,7 @@ Candidate `W` / `A1` asserts a binary relation pair ("`a` is related to `b`") wi
 
 - **`selfdiff_consistent` (verified in [`PrimDiff.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean)):** On the one-point carrier `Unit`, the relation `fun _ _ => True` satisfies `r () ()`. A bare assertion of difference is consistent with metatheoretic identity: the single point can carry both labels `a` and `b` and stand in self-difference.
 - **`symm_selfdiff_consistent` (verified in `PrimDiff.lean`):** Adding symmetry (`∀ x y, r x y → r y x`) does not prevent self-difference on `Unit`. Among `{no rule, symmetry, irreflexivity}`, only irreflexivity entails metatheoretic inequality (`irrefl_witness_ne`).
-- **Transcript-reported label `unit_bare`:** Audio Transcript 04 ([lines 188–200](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md)) refers to this one-point bare-assertion countermodel by the name `unit_bare`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `selfdiff_consistent`).
+- **Transcript-reported label `unit_bare`:** The condensed record of track 04 ([§5.5](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address)) refers to this one-point bare-assertion countermodel by the name `unit_bare`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `selfdiff_consistent`).
 - **Logical-overwrite collapse collisions:** Transcript 04 illustrates how a pushforward map `c` tries to merge `a` and `b` onto a single output state. Rejecting the 3D "funnel" image as a spatial cheat, Transcript 04 frames a **collapse collision** as two conflicting assignments writing to the same target state: under bare `A1`, merging `a` and `b` succeeds without error, erasing the distinction.
 
 ### 1.2 Metatheoretic Inequality (`A3`) Without Internal Witness
@@ -27,7 +27,7 @@ Candidate `W` / `A1` asserts a binary relation pair ("`a` is related to `b`") wi
 Candidate `A3` places the distinction in the metatheory (`a ≠ b`, or non-factorization through `Unit`, checked by `factors_through_point_iff` in `PrimDiff.lean`):
 
 - **`meta_diff_without_assertion` (verified in `PrimDiff.lean`):** On `Bool`, the empty relation `fun _ _ => False` satisfies `false ≠ true` while `¬ r false true`. A difference known to the external reader (`a ≠ b`) is not automatically present inside the object language's relation.
-- **Transcript-reported label `bool_empty`:** Audio Transcript 04 ([line 208](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md)) calls this countermodel `bool_empty`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `meta_diff_without_assertion`).
+- **Transcript-reported label `bool_empty`:** The condensed record of track 04 ([§5.5](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address)) calls this countermodel `bool_empty`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `meta_diff_without_assertion`).
 
 ### 1.3 Pointed Witnessed Irreflexive Relation (`PDA` / `A1i`)
 

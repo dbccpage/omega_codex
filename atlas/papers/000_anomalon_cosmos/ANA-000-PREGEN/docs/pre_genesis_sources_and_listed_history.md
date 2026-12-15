@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Scope:** Composed archival reference integrating [`../education/sources/README.md`](../education/sources/README.md), [`../education/sources/design_derivation_v0.md`](../education/sources/design_derivation_v0.md), [`../education/sources/analysis_derivation_v1.md`](../education/sources/analysis_derivation_v1.md), and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`../education/03_results_and_arguments.md`](../education/03_results_and_arguments.md), [`../grammar/README.md`](../grammar/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md). Section 5 condenses the four external audio discussions indexed at [`../education/audio_transcripts/README.md`](../education/audio_transcripts/README.md); the verbatim transcripts stay the custody record.
+**Scope:** Composed archival reference integrating [`../education/sources/README.md`](../education/sources/README.md), [`../education/sources/design_derivation_v0.md`](../education/sources/design_derivation_v0.md), [`../education/sources/analysis_derivation_v1.md`](../education/sources/analysis_derivation_v1.md), and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`../education/03_results_and_arguments.md`](../education/03_results_and_arguments.md), [`../grammar/README.md`](../grammar/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md). Section 5 condenses the four external audio discussions. The verbatim transcript files have been removed; this section is the remaining record.
 
 ---
 
@@ -311,18 +311,18 @@ Lean's kernel dependency check reported an **empty dependency set** (zero extra 
 
 **AuthorityEffect:** None. What follows is reported speech. It is not a proof, it does not re-check a spoken attribution to Lean or to Python, and it does not promote a spoken label to a repository declaration.
 
-The custody record is the four transcripts under [`../education/audio_transcripts/`](../education/audio_transcripts/README.md).
+The verbatim transcript files have been removed. This section is the remaining record of those four discussions.
 
 ### 5.1 Custody, Recount, and Reading Rule
 
-A whitespace recount of each `## Verbatim Transcript` matches the transcript README: `739` turns and `14,505` spoken words. The four header durations sum to `5035.271` s, which that README prints as `5,035.27` s. Nothing recounted here disagrees with the README.
+Before those files were removed, a whitespace recount of each `## Verbatim Transcript` matched the transcript README: `739` turns and `14,505` spoken words. The four header durations sum to `5035.271` s, which that README printed as `5,035.27` s.
 
-| Track | Transcript | Source file | Duration | SHA-256 (12 chars) | Turns | Spoken words |
+| Track | Former transcript | Source file | Duration | SHA-256 (12 chars) | Turns | Spoken words |
 | --- | --- | --- | --- | --- | --- | --- |
-| **01** | [`01_19l57g1_structure_from_obstruction.md`](../education/audio_transcripts/01_19l57g1_structure_from_obstruction.md) | `uploaded_media_1796526838476.m4a` | `20:15` (`1215.286` s) | `b95aa690e1bf` | `181` | `3,663` |
-| **02** | [`02_greenfield_derivation_emergence_vs_metatheory_cost.md`](../education/audio_transcripts/02_greenfield_derivation_emergence_vs_metatheory_cost.md) | `uploaded_media_1796526884765.m4a` | `23:38` (`1417.532` s) | `f3cf88e618bd` | `155` | `3,770` |
-| **03** | [`03_primitive_difference_irreflexivity_and_choice_cost.md`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md) | `uploaded_media_1796526924624.m4a` | `19:37` (`1176.927` s) | `8de14d9464c6` | `186` | `3,418` |
-| **04** | [`04_containerless_greenfield_derivation_primitive_difference.md`](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md) | `uploaded_media_1796526951031.m4a` | `20:26` (`1225.526` s) | `570ffee523c1` | `217` | `3,654` |
+| **01** | `01_19l57g1_structure_from_obstruction.md` | `uploaded_media_1796526838476.m4a` | `20:15` (`1215.286` s) | `b95aa690e1bf` | `181` | `3,663` |
+| **02** | `02_greenfield_derivation_emergence_vs_metatheory_cost.md` | `uploaded_media_1796526884765.m4a` | `23:38` (`1417.532` s) | `f3cf88e618bd` | `155` | `3,770` |
+| **03** | `03_primitive_difference_irreflexivity_and_choice_cost.md` | `uploaded_media_1796526924624.m4a` | `19:37` (`1176.927` s) | `8de14d9464c6` | `186` | `3,418` |
+| **04** | `04_containerless_greenfield_derivation_primitive_difference.md` | `uploaded_media_1796526951031.m4a` | `20:26` (`1225.526` s) | `570ffee523c1` | `217` | `3,654` |
 
 Reading rule:
 

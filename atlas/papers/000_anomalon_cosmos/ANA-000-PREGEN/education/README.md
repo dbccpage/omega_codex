@@ -52,7 +52,6 @@ the repository; see the pull request that made this change for the list.
 | Path | Role |
 | --- | --- |
 | [`sources/`](sources/README.md) | The primary record: design, two trial transcripts, the replay prompt pack and transcript, and the analysis. Every citation points here. |
-| [`audio_transcripts/`](audio_transcripts/README.md) | Verbatim audio-discussion transcripts (`19L57G1` and Greenfield sessions) retained in place. |
 | [`01_experiment_design.md`](01_experiment_design.md) | The question, the principle "constrain epistemology, not mathematics", the hidden comparison targets, the pre-registered branches. |
 | [`02_trial_record.md`](02_trial_record.md) | What was sent and what came back, prompt by prompt, with exact quotes. |
 | [`03_results_and_arguments.md`](03_results_and_arguments.md) | The seven statements drawn from the trials, each labelled by kind; proofs of forced separation and replay necessity. |

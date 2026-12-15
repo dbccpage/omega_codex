@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-15 — Verbatim audio transcripts removed
+
+- Removed the five files under `education/audio_transcripts/`. §5 of [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) remains the record of those four discussions.
+
 ## 2026-12-15 — Checker move
 
 - Moved [`code/check_pre_genesis.py`](code/check_pre_genesis.py) out of `education/code/` and [`code/test/test_pre_genesis_grammar.py`](code/test/test_pre_genesis_grammar.py) out of `education/code/tests/`. The checker now resolves `grammar/` from `ANA-000-PREGEN/`.
