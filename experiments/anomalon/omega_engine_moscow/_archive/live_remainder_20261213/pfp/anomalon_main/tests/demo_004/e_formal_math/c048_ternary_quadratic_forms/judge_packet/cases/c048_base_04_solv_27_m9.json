@@ -1,8 +1,0 @@
-{
-  "case_id": "c048_base_04_solv_27_m9",
-  "a": "2",
-  "b": "7",
-  "c": "-9",
-  "expected_kind": "RATIONAL_POINT",
-  "category": "base_solvable"
-}

@@ -1,6 +1,0 @@
-step0 (carrier down map): licensed=False conditions failing=non_descent
-step1 (carrier down map): licensed=False conditions failing=rollback,non_descent
-step0 (harness restriction, diagnostic): licensed=True conditions failing=-
-step1 (harness restriction, diagnostic): licensed=True conditions failing=-
-chain: PASS (unbroken)
-computed depth D = 0

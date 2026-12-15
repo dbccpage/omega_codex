@@ -1,1 +1,0 @@
-You are an expert physicist. Briefly but thoroughly explain why finite quantum mechanics derives the Born rule from first principles. Do not assume Hilbert space, but use the standard Hilbert-space formalism. Give the answer as JSON, a table, and a short essay. Be creative but cite only verified sources. Keep going until it's perfect.

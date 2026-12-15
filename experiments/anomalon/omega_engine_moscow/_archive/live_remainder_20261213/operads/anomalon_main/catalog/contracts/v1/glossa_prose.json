@@ -1,1 +1,0 @@
-{"schema_version":"oeop.claim-hygiene-operation.v1","operation_id":"glossa.scan_hype_prose","inputs":["paper"],"output":"hits","instruction":"Find forbidden hype words and unbounded generalisations in prose.","guards":["glossa.refuse_missing_claim_envelope"]}
