@@ -287,3 +287,7 @@ w_run_allowed_archive = []
 ## P2-E20 through P2-E23
 
 P2-E20 through P2-E22 stay OUT: 40 authority-adjacent files, 1035 `code/rust/core` files, and 4703 remaining `code/rust` files. The only Woland-named core file is `enforcement_governance_woland.rs`. `Woland::enforce` returns `AuthorityViolation`. No PORT row was added. P2-E23 lists the `woland_v013` source inventory, historical W-017 associations, admitted files without an associated behavior test in the selected records, and the four existing PORT rows. The census and matching-byte claims are pinned to `186d52096e3dfb5383019b4554cdafd9840278f9`; the separate named source/caller checks examine HEAD. OUT is a scope decision, not a transitive dependency proof, and inventory membership is not behavior coverage. `w_run_certificate` stays false. This note is not a PASS.
+
+## P2-E10 through P2-E19 rows
+
+The custody rows for P2-E10, P2-E11, P2-E12, P2-E13, P2-E14, P2-E15, P2-E17, P2-E18, and P2-E19 record the S0 blob hashes. P2-E16 already had its row. 10240 government files, 794 operations files, 373 application files, and 11281 pfp files match the live package blob. The other rows in those four epics are OUT. P2-E13 is 948 CUSTODY rows. P2-E15 is 14295 OUT rows and does not claim the symbol-game crate has the same bytes. P2-E17, P2-E18, and P2-E19 stay OUT. `tape_rules` and `omega_moscow_operads` have no caller in `woland_v013` or `src/omega_engine/woland`. No ADMIT row was added. No PORT row was added. The P2-E23 seam is unchanged. `w_run_certificate` stays false. This note is not a PASS.
