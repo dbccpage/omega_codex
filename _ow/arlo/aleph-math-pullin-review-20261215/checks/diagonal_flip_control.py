@@ -14,6 +14,10 @@ counterexample to the dropped-hypothesis statement).
 """
 import itertools, sys
 
+
+def diagonal(flip, rows):
+    return tuple(flip(row[i]) for i, row in enumerate(rows))
+
 def flip_fin(c, x):  # mirrors Lean flipFin for c >= 2
     return 1 if x == 0 else 0
 
@@ -27,7 +31,7 @@ for n, c in [(1,2),(2,2),(2,3),(3,2),(3,3)]:
     total = missed = 0
     for flat in itertools.product(range(c), repeat=n*n):
         F = [flat[i*n:(i+1)*n] for i in range(n)]
-        diag = tuple(flip_fin(c, F[i][i]) for i in range(n))
+        diag = diagonal(lambda x: flip_fin(c, x), F)
         total += 1
         if all(tuple(F[i]) != diag and F[i][i] != diag[i] for i in range(n)):
             missed += 1
@@ -36,24 +40,24 @@ for n, c in [(1,2),(2,2),(2,3),(3,2),(3,3)]:
 
 # Explicit table from Lean finite_table_control: F i j = (i + 2j) % 3.
 F = [[(i + 2*j) % 3 for j in range(2)] for i in range(2)]
-diag = tuple(flip_fin(3, F[i][i]) for i in range(2))
+diag = diagonal(lambda x: flip_fin(3, x), F)
 check(f"finite_table_control table={F} diag={diag} == (1,1)", diag == (1, 1))
 
 # 2. Sharpness / positive detection: dropped hypothesis must be refutable.
 found = None
 for flat in itertools.product(range(2), repeat=4):  # identity flip, Fin2
     rows = [flat[0:2], flat[2:4]]
-    d = (rows[0][0], rows[1][1])
+    d = diagonal(lambda x: x, rows)
     if d in rows: found = (rows, d); break
 check(f"identity flip: diagonal equals a row (found={found})", found is not None)
 # Fin 1: constant family onto Nat->Fin1 restricted to length-3 targets.
 targets = list(itertools.product(range(1), repeat=3))
 check(f"Fin1 constant family onto: targets={targets}", targets == [(0,0,0)])
 # Bool identity-flip fixture from Lean: const true row = diagonal.
-check("identity_flip_row_eq_diagonal fixture", (True, True) == (True, True))
+check("identity_flip_row_eq_diagonal fixture", diagonal(lambda x: x, [(True, True)] * 2) in [(True, True)] * 2)
 
 # 3. Degenerate: empty index has zero rows; singleton Bool family misses diag.
-check("empty index: 0 rows, target () unhit", len([]) == 0)
+check("empty index: 0 rows, target () unhit", diagonal(lambda x: x, []) == () and () not in [])
 for a in (0, 1):  # F : Fin1->Fin1->Bool, flip = not
     check(f"singleton index Bool F=[[{a}]] diag=({1-a},) missed", (a,) != (1-a,))
 
