@@ -51,7 +51,7 @@ def analyze_observer_minimax(
 
     Each row must contain:
       - 'state_id': str
-      - 'report': hashable or canonicalizable value
+      - 'report': hashable value (caller declares the equality semantics)
       - 'target': int | str | Fraction
     """
     if not rows:
@@ -88,7 +88,7 @@ def analyze_observer_minimax(
             "midpoint_prediction": midpoint,
             "fiber_minimax_error": width / Fraction(2),
         }
-        if width > max_width or worst_report is None:
+        if width > max_width or worst_pair is None:
             max_width = width
             worst_report = rep
             worst_pair = (min_item[0], max_item[0])
@@ -116,11 +116,14 @@ def evaluate_evidence_preserving_predictor(
     floor = summary["minimax_error_floor"]
     max_err = Fraction(0)
     worst_state = None
+    predictions = {}
     for row in rows:
         sid = row["state_id"]
         rep = row["report"]
         target = to_fraction(row["target"])
-        pred = to_fraction(predictor(rep))
+        if rep not in predictions:
+            predictions[rep] = to_fraction(predictor(rep))
+        pred = predictions[rep]
         err = abs(target - pred)
         if err > max_err or worst_state is None:
             max_err = err
@@ -284,13 +287,152 @@ def verify_three_party_no_signalling(p: Sequence[Fraction]) -> bool:
     return True
 
 
+# Exact integer-scaled witnesses from the canonical Lean owner:
+# fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean
+# source commit bc514db18c3e89eb996f310830e5a048451e6eeb; scale 768; negative dual scales 2 and 1.
+PSTAR_CERTIFICATE = {
+    "L": (
+        35, 93, 93, 35, 93, 35, 35, 349,
+        120, 8, 8, 120, 8, 120, 120, 264,
+        120, 8, 8, 120, 8, 120, 120, 264,
+        125, 3, 3, 125, 3, 125, 125, 259,
+        120, 8, 8, 120, 8, 120, 120, 264,
+        125, 3, 3, 125, 3, 125, 125, 259,
+        125, 3, 3, 125, 3, 125, 125, 259,
+        120, 8, 8, 120, 8, 120, 120, 264,
+    ),
+    "B": (
+        35, 0, 3, 0, 0, 0, 3, 0,
+        3, 3, 0, 0, 0, 0, 0, 11,
+        0, 0, 3, 0, 0, 0, 0, 8,
+        3, 0, 2, 0, 0, 8, 0, 22,
+        3, 3, 0, 0, 3, 0, 2, 0,
+        0, 2, 0, 0, 0, 0, 0, 109,
+        0, 0, 0, 0, 0, 8, 0, 33,
+        0, 0, 0, 120, 0, 33, 120, 0,
+    ),
+    "Y": (
+        1, 0, 0, 1, 0, 1, 0, 0,
+        0, 1, 0, 0, 0, 0, 0, 1,
+        0, 0, 1, 0, 0, 0, 0, 0,
+        0, 1, 1, 0, 1, 0, 0, 0,
+        0, 0, 0, 0, 1, 0, 0, 0,
+        0, 1, 1, 0, 1, 0, 0, 0,
+        0, 1, 1, 0, 1, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 1, 0,
+    ),
+    "Ext": (
+        109, 0, 4, 0, 0, -72, 4, 0,
+        4, 4, 0, 0, 0, 0, 0, 35,
+        0, -1, 4, 0, -1, 0, 0, 81,
+        4, 0, 0, 0, 0, 81, 0, 0,
+        4, 4, 0, 0, 4, 71, 0, 0,
+        0, 0, -1, 0, 0, 0, 0, 86,
+        0, 0, 0, 0, 0, 10, 0, 35,
+        0, 0, 0, 121, 0, 35, 121, 22,
+    ),
+    "N": (
+        -2, -1, -2, -2, -2, -2, -4, -3,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 1, 0, 0, 2, 2,
+        0, 0, 0, 0, 0, 1, 0, 0,
+        0, 0, 0, 0, 0, 0, 2, 1,
+        0, 0, 0, 1, 0, 0, 0, 0,
+        1, 0, 0, 0, 0, 1, 0, 0,
+        1, 0, 0, 0, 0, 0, 0, 0,
+    ),
+}
+
+Q58_CERTIFICATE = {
+    "L": (
+        36, 156, 156, 36, 156, 36, 36, 156,
+        96, 96, 96, 96, 96, 96, 96, 96,
+        96, 96, 96, 96, 96, 96, 96, 96,
+        156, 36, 36, 156, 36, 156, 156, 36,
+        96, 96, 96, 96, 96, 96, 96, 96,
+        156, 36, 36, 156, 36, 156, 156, 36,
+        156, 36, 36, 156, 36, 156, 156, 36,
+        96, 96, 96, 96, 96, 96, 96, 96,
+    ),
+    "B": (
+        24, 0, 36, 0, 0, 0, 0, 36,
+        12, 24, 0, 0, 0, 36, 0, 0,
+        0, 0, 12, 12, 0, 12, 0, 36,
+        12, 0, 36, 0, 36, 12, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 24, 0,
+        0, 24, 0, 36, 24, 36, 0, 0,
+        0, 0, 36, 24, 36, 0, 0, 0,
+    ),
+    "Y": (
+        1, 0, 0, 1, 0, 1, 1, 0,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 1, 1, 0, 1, 0, 0, 1,
+        0, 0, 0, 0, 0, 0, 0, 0,
+        0, 1, 1, 0, 1, 0, 0, 1,
+        0, 1, 1, 0, 1, 0, 0, 1,
+        0, 0, 0, 0, 0, 0, 0, 0,
+    ),
+    "Ext": (
+        72, -96, 24, 0, 0, 0, 0, 48,
+        0, 84, 0, 0, 0, 0, 0, 12,
+        0, 0, 0, 48, 0, 60, 0, 36,
+        36, 0, 24, 0, 36, 0, 0, 0,
+        0, 84, 0, 0, 36, 0, 24, 0,
+        0, 12, 0, 12, 0, 0, 36, 36,
+        0, 0, 0, 12, 36, 0, 0, 0,
+        0, 0, 36, 36, 24, 0, 0, 0,
+    ),
+    "N": (
+        -3, -2, -2, -2, -2, -2, -3, -2,
+        0, 1, 0, 0, 0, 0, 1, 0,
+        0, 0, 1, 0, 0, 0, 1, 0,
+        1, 0, 0, 0, 0, 1, 0, 0,
+        0, 0, 0, 0, 1, 1, 1, 1,
+        1, 0, 0, 1, 0, 0, 0, 0,
+        1, 0, 0, 1, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0,
+    ),
+}
+
+
+def verify_scaled_optima(table, certificate, dual_scale):
+    """Verify feasible primal/dual pairs for the rational packing and negative mass LPs."""
+    if type(dual_scale) is not int or dual_scale <= 0:
+        raise ValueError("dual scale must be a positive integer")
+    T = build_three_party_incidence_matrix()
+    p, b, y, ext, z = (certificate[key] for key in ("L", "B", "Y", "Ext", "N"))
+    if any(len(v) != 64 or any(type(x) is not int for x in v) for v in (p, b, y, ext, z)):
+        raise ValueError("certificate must contain five 64-entry integer vectors")
+    if tuple(table) != tuple(Fraction(x, 768) for x in p) or not verify_three_party_no_signalling(table):
+        raise ValueError("certificate table does not match the declared behaviour")
+    def dot(a, b):
+        return sum(x * y for x, y in zip(a, b, strict=True))
+    columns = tuple(zip(*T, strict=True))
+    pack, neg = sum(b), sum(max(-x, 0) for x in ext)
+    if (any(x < 0 for x in b) or any(x < 0 for x in y)
+            or any(dot(row, b) > pi for row, pi in zip(T, p, strict=True))
+            or any(dot(col, y) < 1 for col in columns)
+            or dot(y, p) != pack
+            or sum(ext) != 768
+            or any(dot(row, ext) != pi for row, pi in zip(T, p, strict=True))
+            or any(not -dual_scale <= dot(col, z) <= 0 for col in columns)
+            or dot(z, p) != dual_scale * neg):
+        raise ValueError("invalid primal/dual certificate")
+    return Fraction(768 - pack, 768), Fraction(neg, 768)
+
+
 def verify_pstar_separation_Summary() -> Dict[str, Any]:
     """Verify the exact algebraic properties of p_* and its comparison with Q_{5/8}."""
     p_star = build_pstar_behavior()
     is_ns = verify_three_party_no_signalling(p_star)
-    cf_pstar = Fraction(19, 64)
-    n_pstar = Fraction(25, 256)
-    q58 = symmetric_family_measures(Fraction(5, 8), contexts=8)
+    cf_pstar, n_pstar = verify_scaled_optima(p_star, PSTAR_CERTIFICATE, 2)
+    settings, outcomes = three_party_contexts_and_outcomes()
+    q_table = [(1 + Fraction(5, 8) * mermin_chi(*setting) * (-1)**sum(outcome)) / 8
+               for setting in settings for outcome in outcomes]
+    cf_q, n_q = verify_scaled_optima(q_table, Q58_CERTIFICATE, 1)
+    q58 = {"CF": cf_q, "N_min": n_q}
     gap = cf_pstar - Fraction(2) * n_pstar
     return {
         "authority_effect": "None",
@@ -334,6 +476,8 @@ def constructive_cf_from_signed_extension(
         raise ValueError("Incidence matrix T must be nonempty.")
     num_cells = len(T)
     num_cols = len(T[0])
+    if any(len(row) != num_cols or any(type(v) is not int or v not in (0, 1) for v in row) for row in T):
+        raise ValueError("T must be a rectangular zero-one integer incidence matrix")
     if len(q) != num_cols:
         raise ValueError("Length of q must match number of columns of T.")
 
@@ -387,6 +531,7 @@ def constructive_cf_from_signed_extension(
         "packed_local_mass": packed_mass,
         "cf_upper_bound": cf_upper_bound,
         "m_minus_one_times_N": m_minus_one_bound,
+        "gamma": tuple(gamma),
         "gamma_nonnegative": nonneg_ok,
         "T_gamma_dominated_by_p": domination_ok,
         "satisfies_cf_le_m_minus_1_N": bound_ok,
