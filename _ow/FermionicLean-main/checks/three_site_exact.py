@@ -8,7 +8,7 @@ package), every intermediate quantity a reader needs to reproduce the propositio
   D beta_3 and 1 - D beta_3 (block diagonal with circulant blocks), its determinant,
   its inverse Y = (1 - D beta_3)^{-1}, the product B beta_3 Y C, and Theta.
 
-Every value is asserted equal to the value stated in the notes (docs/lecture-notes/chain.tex)
+Every value is asserted equal to the value stated in the notes (atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/lecture-notes/chain.tex)
 and to the integer matrices of the Lean file FermionicLean/Chain/ThreeSite.lean, which are
 copied below and also recorded in three-site-data.json next to this script. A final section
 checks degenerate and neighbouring inputs (N = 1, 2, 5, the unrotated seed). The script prints

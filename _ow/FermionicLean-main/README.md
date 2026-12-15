@@ -110,7 +110,7 @@ Explicit examples are decided in integer arithmetic and divided afterwards.
 
 ## The notes
 
-[`docs/lecture-notes/FermionicLean.pdf`](docs/lecture-notes/FermionicLean.pdf) gives the account
+The notes now live with the Majorana paper. [`FermionicLean.pdf`](../../atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/lecture-notes/FermionicLean.pdf) gives the account
 with full proofs, in the sections listed in the table above, after a reading guide that translates
 between the covariance conventions of the literature and those used here, and a roadmap of the
 logical dependence of the sections. Part I treats covariance matrices alone (§1–§4); Part II
