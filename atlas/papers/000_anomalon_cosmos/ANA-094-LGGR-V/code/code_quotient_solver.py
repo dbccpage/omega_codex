@@ -66,10 +66,6 @@ class QuotientResult:
     is_numerically_certified: bool
     is_approximate_zero: bool = False
 
-    @property
-    def is_exact_certified(self) -> bool:
-        """Deprecated: aliases is_numerically_certified. Numerical LP certificates are not exact rational certificates."""
-        return self.is_numerically_certified
 
 
 class QuotientDistanceSolver:
@@ -102,7 +98,9 @@ class QuotientDistanceSolver:
 
     @staticmethod
     def _exact_pivot_columns(D: np.ndarray) -> list[int]:
-        """Find column indices that form a basis for im(D) using exact Gaussian elimination over Q."""
+        """Find exact pivot columns of the already-rounded binary-float presentation over Q.
+
+        This does not certify the rank of a different pre-conversion input."""
         m, n = D.shape
         if m == 0 or n == 0:
             return []

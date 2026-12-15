@@ -10,6 +10,7 @@ from code_blind_spots import (
     has_full_coverage,
     has_trivial_blind_spots,
     numerical_rank_cutoff,
+    validate_rank_tolerance,
 )
 from code_core import Assignment, NormType, System, scaled_euclidean_norm
 from code_witnesses import CoupledSystem, ScalarQuotientWitness, ThreePatchSystem
@@ -87,6 +88,7 @@ def diagnose_theorem_2(
     rank_tol: Optional[float] = None,
 ) -> Theorem2Diagnostic:
     """Diagnose Theorem 2 characterization with separate evaluator and blind spot metrics."""
+    validate_rank_tolerance(rank_tol)
     scores = system.evaluator_scores(assignment)
     max_score = max(scores.values()) if scores else 0.0
     is_green = max_score <= tol
@@ -153,7 +155,10 @@ def diagnose_theorem_2(
 
 
 def check_theorem_1_passivity(system: System, assignment: Assignment) -> bool:
-    """Theorem 1 (Passivity): J^alpha(s) <= I(s) for all alpha, and I(s)=0 implies J^alpha(s)=0."""
+    """Numerical pointwise passivity replay, not a proof of operator contractivity.
+
+    Inspect System.numerical_contractivity_bounds() independently of this sample.
+    """
     I_val = system.global_inconsistency(assignment)
     scores = system.evaluator_scores(assignment)
     if not (np.isfinite(I_val) and all(np.isfinite(j) for j in scores.values())):
@@ -224,7 +229,7 @@ def replay_theorem_4_no_recovery_modulus(f: Callable[[float], float]) -> Tuple[b
     return success, I_val, bound
 
 
-def compute_recovery_constant(system: System, rank_tol: Optional[float] = None) -> float:
+def compute_edgewise_recovery_constant(system: System, rank_tol: Optional[float] = None) -> float:
     """Compute quantitative recovery constant C such that I(s) <= C * max_alpha J^alpha(s)
     under full coverage and trivial blind spots, respecting declared norms.
 
@@ -232,6 +237,7 @@ def compute_recovery_constant(system: System, rank_tol: Optional[float] = None) 
         C = sum_e (a_e / sigma_min(Q_e)) * (sum_{alpha: e in E_alpha} b_{e, alpha}^2)^{1/2}
     where a_e bounds ||v||_F <= a_e ||v||_2 and b_{e, alpha} bounds ||y||_2 <= b_{e, alpha} ||y||_V.
     """
+    validate_rank_tolerance(rank_tol)
     total_c = 0.0
     for iface_name, iface in system.interfaces.items():
         watcher_matrices = []
@@ -257,6 +263,75 @@ def compute_recovery_constant(system: System, rank_tol: Optional[float] = None) 
         b_term = float(np.sqrt(np.sum(np.square(b_factors))))
         total_c += (a_e / sigma_min) * b_term
     return max(1.0, total_c)
+
+
+def compute_recovery_constant(system: System, rank_tol: Optional[float] = None) -> float:
+    """Compatibility name for the edgewise sufficient bound; may be infinite on sound coupled systems."""
+    return compute_edgewise_recovery_constant(system, rank_tol)
+
+
+def compute_realizable_recovery_bound(system: System, rank_tol: Optional[float] = None) -> float:
+    """Numerical sufficient bound on the realizable defect space.
+
+    Assemble D and stacked Q, then restrict Q to an orthonormal basis U of im(D).
+    Return infinity for unresolved rank or missing observation. A finite result is
+    a floating-point diagnostic, not a rigorous upper bound after rounding.
+    """
+    from code_quotient_solver import QuotientDistanceSolver
+
+    validate_rank_tolerance(rank_tol)
+    if not system.has_nonempty_evaluator_family():
+        return float("inf")
+    sites = {}
+    n = 0
+    for name, site in system.sites.items():
+        sites[name] = slice(n, n + site.dimension)
+        n += site.dimension
+    edges = {}
+    m = 0
+    for name, iface in system.interfaces.items():
+        dim = iface.translation_matrix.shape[0]
+        edges[name] = slice(m, m + dim)
+        m += dim
+    D = np.zeros((m, n))
+    a2 = 0.0
+    for name, iface in system.interfaces.items():
+        rows = edges[name]
+        D[rows, sites[iface.site_b]] += iface.translation_matrix
+        D[rows, sites[iface.site_a]] -= np.eye(iface.translation_matrix.shape[0])
+        a2 += norm_conversion_factor_a(iface.translation_matrix.shape[0], iface.norm_type) ** 2
+    # Exact rank of the assembled binary64 presentation is a guard against
+    # silently discarding realizable directions through SVD truncation.
+    rank = len(QuotientDistanceSolver._exact_pivot_columns(D))
+    if rank == 0:
+        return 0.0
+    U, s, _ = np.linalg.svd(D, full_matrices=False)
+    if np.count_nonzero(s > numerical_rank_cutoff(s, D.shape, rank_tol)) != rank:
+        return float("inf")
+    rows = []
+    b2 = 0.0
+    for ev in system.evaluator_family.evaluators.values():
+        b = 0.0
+        for name in ev.watched_interfaces:
+            q = ev.measurement_matrices[name]
+            block = np.zeros((q.shape[0], m))
+            block[:, edges[name]] = q
+            rows.append(block)
+            if q.shape[0]:
+                b = max(b, norm_conversion_factor_b(
+                    q.shape[0], ev.value_norms.get(name, system.interfaces[name].norm_type)))
+        b2 += b ** 2
+    if not rows:
+        return float("inf")
+    Q = np.vstack(rows)
+    restricted = Q @ U[:, :rank]
+    if not np.all(np.isfinite(restricted)):
+        return float("inf")
+    singular = np.linalg.svd(restricted, compute_uv=False)
+    cutoff = numerical_rank_cutoff(singular, restricted.shape, rank_tol)
+    if np.count_nonzero(singular > cutoff) != rank:
+        return float("inf")
+    return float(np.sqrt(a2 * b2) / singular[-1])
 
 
 def check_theorem_5_sufficiency(

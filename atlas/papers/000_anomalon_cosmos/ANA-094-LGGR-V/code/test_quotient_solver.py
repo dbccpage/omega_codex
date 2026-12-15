@@ -50,7 +50,7 @@ def test_quotient_solver_1d_input():
     res = QuotientDistanceSolver.solve(omega, D_1d, norm=MinkowskiNorm.L1)
     assert abs(res.primal_distance - 2.0) < 1e-5
     assert res.is_numerically_certified is True
-    assert res.is_exact_certified is True
+    assert not hasattr(res, "is_exact_certified")
     # Test verify_certificate with 1D D_arr
     assert QuotientDistanceSolver.verify_certificate(omega, D_1d, res) is True
 
@@ -546,7 +546,7 @@ def test_scalar_tiny_column_zero_quotient_distance():
         r = QuotientDistanceSolver.solve(omega, D, norm=norm)
         assert r.primal_distance == 0.0
         assert r.is_numerically_certified is True
-        assert r.is_exact_certified is True  # deprecated alias
+        assert not hasattr(r, "is_exact_certified")
         assert QuotientDistanceSolver.verify_certificate(omega, D, r) is True
         # Check optimal alpha is 1e10
         assert np.allclose(r.optimal_alpha, [1e10], rtol=1e-5)

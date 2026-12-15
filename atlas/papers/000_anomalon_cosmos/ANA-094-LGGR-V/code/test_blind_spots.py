@@ -101,3 +101,29 @@ def test_scale_aware_rank_and_kernel_separation():
     with pytest.raises(ValueError, match="Defect vector contains non-finite values"):
         is_in_blind_spot(np.array([1.0, np.nan]), basis)
 
+
+
+@pytest.mark.parametrize("bad", [-1.0, float("nan"), float("inf"), -float("inf")])
+def test_invalid_rank_policy_rejected_before_early_returns(bad):
+    from code_blind_spots import numerical_rank_cutoff
+    from code_core import System, EvaluatorFamily
+
+    for matrix in (np.diag([1., 0.]), np.zeros((0, 2)), np.zeros((2, 2))):
+        with pytest.raises(ValueError):
+            compute_nullspace_basis(matrix, rank_tol=bad)
+        with pytest.raises(ValueError):
+            compute_nullspace_basis(matrix, tol=bad)
+    with pytest.raises(ValueError):
+        numerical_rank_cutoff(np.array([]), (0, 2), bad)
+    with pytest.raises(ValueError):
+        has_trivial_blind_spots(System(), rank_tol=bad)
+    with pytest.raises(ValueError):
+        compute_interface_blind_spot_basis("e", Interface("e", "a", "b", np.eye(2)),
+                                           EvaluatorFamily(), rank_tol=bad)
+
+
+def test_nullspace_rejects_malformed_inputs():
+    for matrix in (np.array([]), np.array([1.]), np.array([[float("nan")]])):
+        with pytest.raises(ValueError):
+            compute_nullspace_basis(matrix)
+    assert compute_nullspace_basis(np.diag([1., 0.])).shape == (2, 1)
