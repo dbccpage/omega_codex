@@ -1,9 +1,9 @@
 # Aleph.Sciences — recomposed Mathlib-free Sciences residue (Slice C)
 
-AuthorityEffect: None. Staged locally only; **not pushed**. Origin:
+AuthorityEffect: None. Staged migration snapshot; not a canonical owner transfer. Origin:
 `fm/lean/Sciences/` at `dbccpage/omega_codex` pin
 `5eb6fab6adefea30ec142e2a336baf157911a226`. Full evidence:
-`~/workspace/sciences_aleph/RECOMPOSE_RECEIPT.md`.
+[`RECOMPOSE_RECEIPT.md`](RECOMPOSE_RECEIPT.md).
 
 58 modules: the transitive Mathlib-free closure of the 166 Sciences Lean
 files (imports resolve only to core/`Std`, one existing Aleph module, or
@@ -18,81 +18,32 @@ No statement weakened; no `sorry`/`admit` tactic/`axiom`/`native_decide`/`Float`
 
 Annex aggregate: `../Sciences.lean` (`Aleph.Sciences`) imports all 58.
 
-## Proposed `Aleph.lean` change (parent decision — NOT staged)
+## Integration fence (PR #1428 review)
 
-The aggregate already has 467 imports and 336 top-level Aleph files sit
-outside it, so adding 58 lines is not obviously right. Recommended
-minimal form — one line:
+**Do not import `Aleph.Sciences` from `Aleph.lean` yet.** The original
+Sciences modules remain canonical and this annex contains copies with the
+same declaration namespaces, not forwarding modules.
 
-```lean
-import Aleph.Sciences
-```
+Concrete witness: `Quantum/FiniteQM.lean` in the annex is identical
+to the original `Sciences/Physics/Quantum/FiniteQM.lean` after removing
+the provenance banner and leading whitespace. Both define
+`FiniteQM.p2_sq_eq_p4_add_two_p22`. The existing aggregate imports
+`Aleph.«0.5.0.0.0.QubitReadout»`, which imports the original bare
+`FiniteQM` (Lake target `AlephQubitMatrixSource`). Importing both
+declaration owners into the same environment is a duplicate-owner risk.
 
-Alternative, if the aggregate convention must stay flat/explicit, the 58
-lines are exactly the imports in `../Sciences.lean`:
+Before aggregate inclusion, choose one declaration owner per module,
+preserve necessary compatibility imports, reconcile Lake roots and
+downstream consumers, then build both the annex and the aggregate from
+the real checkout. Do not delete original sources before that audit.
 
-```lean
-import Aleph.Sciences.Quantum.AmplitudeBridge
-import Aleph.Sciences.Quantum.BuildabilitySetS
-import Aleph.Sciences.Quantum.CabelloVertexData
-import Aleph.Sciences.Quantum.ChiralSuperconductorCore
-import Aleph.Sciences.Quantum.ComponentQuantum
-import Aleph.Sciences.Quantum.ContextualityThresholds
-import Aleph.Sciences.Quantum.ContinuousTimeLocalityLimit
-import Aleph.Sciences.Quantum.ContinuumLiftBoundary
-import Aleph.Sciences.Quantum.CptpChannelsStinespring
-import Aleph.Sciences.Quantum.DerivationDagQMClosure
-import Aleph.Sciences.Quantum.DiscreteDynamicsStone
-import Aleph.Sciences.Quantum.DynamicsDichotomy
-import Aleph.Sciences.Quantum.EmbeddingRelativity
-import Aleph.Sciences.Quantum.EntropyDefs
-import Aleph.Sciences.Quantum.FermionGinCore
-import Aleph.Sciences.Quantum.FermionSign.BfLinkedFluxBraiding
-import Aleph.Sciences.Quantum.FermionSign.FermionSignCore
-import Aleph.Sciences.Quantum.FermionSign.FermionSignOrbits
-import Aleph.Sciences.Quantum.FermionSign.FermionSignThetaTermComplexWeight
-import Aleph.Sciences.Quantum.FermionSign.KitaevSectorBlock
-import Aleph.Sciences.Quantum.FermionSign.LaughlinRootAmbiguity
-import Aleph.Sciences.Quantum.FermionSign.MeronCharacter
-import Aleph.Sciences.Quantum.FermionSign.MeronClusterInvolution
-import Aleph.Sciences.Quantum.FiniteOperationalClosureContract
-import Aleph.Sciences.Quantum.FiniteQM
-import Aleph.Sciences.Quantum.Gauge.GaugeAuthorForcingCore
-import Aleph.Sciences.Quantum.Gauge.RaveraDfmFiniteToContinuum
-import Aleph.Sciences.Quantum.GleasonRationalPlane
-import Aleph.Sciences.Quantum.GroupParameter
-import Aleph.Sciences.Quantum.HeisenbergRepresentationUniqueness
-import Aleph.Sciences.Quantum.HigherDimConductorBounds
-import Aleph.Sciences.Quantum.L1ResidualSectorWeights
-import Aleph.Sciences.Quantum.LatticeGaugeManybodyBenchmark
-import Aleph.Sciences.Quantum.Majorana.Core
-import Aleph.Sciences.Quantum.Majorana.ExactWitnesses
-import Aleph.Sciences.Quantum.Majorana.GinAndKitaev
-import Aleph.Sciences.Quantum.Majorana.QcLimitsSchedules
-import Aleph.Sciences.Quantum.Majorana.ReadoutControls
-import Aleph.Sciences.Quantum.Majorana.ReadoutObstructions
-import Aleph.Sciences.Quantum.Majorana.TorusDistance
-import Aleph.Sciences.Quantum.NoSignallingCore
-import Aleph.Sciences.Quantum.OperationalAxiomSelection
-import Aleph.Sciences.Quantum.PrimToQmSelection
-import Aleph.Sciences.Quantum.QuantumReadouts
-import Aleph.Sciences.Quantum.RefinementSubsystemTower
-import Aleph.Sciences.Quantum.TensorCommutingCorrelationFrontier
-import Aleph.Sciences.Quantum.TerminalPriceList
-import Aleph.Sciences.Quantum.TowerTopologicalCompletion
-import Aleph.Sciences.Quantum.WeylCcrResidual
-import Aleph.Sciences.Quantum.WorldCovariantWignerYanase
-import Aleph.Sciences.Quantum.WorldRebitHiddenDirection
-import Aleph.Sciences.Relativity.BoxReggeAction
-import Aleph.Sciences.Relativity.BoxSubdivision
-import Aleph.Sciences.Relativity.FiniteQFTAndGravity
-import Aleph.Sciences.Relativity.HappyMincut
-import Aleph.Sciences.Relativity.PatchInterval
-import Aleph.Sciences.Relativity.ReggeWdwCore
-import Aleph.Sciences.Relativity.VarietyGraphLean
-```
+The historical standalone compile/axiom receipts remain scoped to the
+staged environment. The previously unfetched
+`Aleph.«1.2.0.0.16.CoupledRelationalProjectors»` dependency has identical
+Git blob SHA `d5b5e2e7d43202fdf891e047eea08de9689ee0ea` at the source
+pin and reviewed PR head `1375a66acaaf14ecea1d44fe68463e206657831c`. This establishes
+repository stability between those refs, not identity with the stale
+local copy used for the historical compile.
 
-Either way this is a parent/Jeremy decision; no modified `Aleph.lean`
-is staged here. Note the boundary checker seeds every `.lean` under
-`Aleph/` except `AlephExternal/`, so these modules enter the checked
-closure on landing whether or not the aggregate imports them.
+No aggregate import, Lake configuration, or theorem statement was
+changed by this review correction.
