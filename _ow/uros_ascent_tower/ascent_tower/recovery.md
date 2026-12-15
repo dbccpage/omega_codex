@@ -138,7 +138,7 @@ These files are rating 4. The inventory says several of them compute something t
 
 There is no reason to commission a fresh Kan extension if `left_kan` survives a universal-property check on a finite example. That check is the gate. The historical file is the input.
 
-Byte copies of this table, of `orbit_reduction.rs`, and of the three local type files those algorithms import (`category.rs`, `heyting.rs`, `grassmann.rs`) are at `code/rust/historical/omega_engine_v0/`. SHA-256 is in that folder's `MANIFEST.tsv`. The copies are not a Cargo package. The live `kan_extension.rs` shell is unchanged. The archive originals are unchanged.
+The byte copies under `code/rust/historical/omega_engine_v0/` were removed. The finite category laws and the refusing Kan calculation live in `src/omega_engine_v0`. A missing tuple index is a refusal there, and the calculation is not a universal-property certificate. The Burnside estimate, the Python bindings, the serde files, the float Fock magnitudes, and the magic-state step that deletes a node were not borrowed. The archive originals are unchanged. The live `kan_extension.rs` shell is still not that calculation.
 
 ## One ascent, as a regression
 

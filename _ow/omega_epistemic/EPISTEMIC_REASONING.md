@@ -437,7 +437,8 @@ vertices or more than 12 edges is refused. A missing edge is an error.
 
 `src/sign.rs` reconstructs the gauge and cycle-flux behaviour in the
 historical `cohomological.rs`, together with the orbit count the reviews
-asked to verify. The historical `orbit_reduction.rs` copy stays in
-`code/rust/historical/omega_engine_v0/` and is unwired. Kan extensions,
-presheaves, and the unread compiler stay outside this crate (OE-OBL-07).
+asked to verify. The historical `orbit_reduction.rs` copy was removed with
+`code/rust/historical`. It stays unwired. The finite category laws and a
+refusing Kan calculation live in `src/omega_engine_v0`. Presheaves and the
+unread compiler stay outside this crate (OE-OBL-07).
 A checked triangle leaves the fermion sign problem open.
