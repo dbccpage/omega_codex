@@ -2,6 +2,8 @@
 
 **AuthorityEffect** · None.
 
+On 15 December 2026 `_ow/FermionicLean-main` was removed. The library copy remains at [lean4/FermionicLean](lean4/FermionicLean). The lecture notes remain at [docs/lecture-notes](docs/lecture-notes), with the Apache-2.0 `LICENSE` and `NOTICE` beside them. The `verify/` and `checks/` files left with the snapshot. The sentences below that name `_ow/FermionicLean-main` record the 14 and 15 December runs and the copy.
+
 On 15 December 2026 the FermionicLean library was copied, unmodified, from `_ow/FermionicLean-main` to [lean4/FermionicLean](lean4/FermionicLean). `MajoranaPaper` does not import it. The Apache-2.0 `LICENSE` and `NOTICE` travel with the copy. The 14 December build receipt remains the run from `_ow/FermionicLean-main`. The sealed comparator files stay in that snapshot.
 
 On 15 December 2026 the FermionicLean lecture notes moved from `_ow/FermionicLean-main/docs/lecture-notes` to [docs/lecture-notes](docs/lecture-notes). The Apache-2.0 `LICENSE` and `NOTICE` remain with the rest of that snapshot.
