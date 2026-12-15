@@ -250,6 +250,24 @@ P2-E23 lists three sets: the `woland_v013` source inventory and paths associated
 
 The E20–E23 census and byte-match evidence are bound to source commit `186d52096e3dfb5383019b4554cdafd9840278f9` (recorded in `p2_e23_seam.json`); later changes to HEAD are not changes to this historical manifest. Replaying the hash checks requires that Git commit and its blobs locally available. The named source/caller spot checks in E20–E22 still examine HEAD. OUT is a conservative scope disposition, not a proof of absence of transitive callers: the executable checks inspect selected source strings and named grep targets, not an exhaustive call graph. The seam does not establish per-file behavior coverage or semantic equivalence of ports. No current system or republication certification follows.
 
+## P2-E10 through P2-E19 rows
+
+P2-E16 already had its row. P2-E12 through P2-E19 already had family probes. The custody rows for P2-E10, P2-E11, P2-E12, P2-E13, P2-E14, P2-E15, P2-E17, P2-E18, and P2-E19 are the records those epics still owed. Hashes are the S0 blobs at `276b6705a345e82c8777e9afe91464195a54b075`. A `DUPLICATE` row names one live path whose Git object equals that blob. No `ADMIT` row was added. No `PORT` row was added. `p2_e23_seam.json` is unchanged. `w_run_certificate` stays false. This is not a PASS.
+
+| Epic | Rows | Result |
+|---|---:|---|
+| P2-E10 | 10269 | 10240 `DUPLICATE` of `omega_engine_government`; 29 `OUT` |
+| P2-E11 | 1233 | 794 `DUPLICATE` of `omega_engine_operations`; 439 `OUT` |
+| P2-E12 | 378 | 373 `DUPLICATE` of `omega_engine_applications`; 5 `OUT` |
+| P2-E13 | 948 | 948 `CUSTODY` |
+| P2-E14 | 11287 | 11281 `DUPLICATE` of `omega_engine_pfp`; 6 `OUT` |
+| P2-E15 | 14295 | 14295 `OUT`. The Moscow tree is absent. The row does not claim `src/omega_engine/symbol_game` has the same bytes. |
+| P2-E17 | 7 | 7 `OUT`. `omega_moscow_operads` has no caller in `woland_v013` or `src/omega_engine/woland`. |
+| P2-E18 | 429 | 429 `OUT`. `tape_rules` has no caller in those two trees. |
+| P2-E19 | 576 | 576 `OUT`. `code/rust/runtime/symbol_host_runtime/lib.rs` differs at HEAD from the S0 blob. The row records the S0 bytes. |
+
+There is no P2-E24.
+
 ## Rules every later epic keeps
 
 - Read only the paths on that epic's list.
