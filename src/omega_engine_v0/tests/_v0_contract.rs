@@ -323,6 +323,28 @@ fn measurement_counts_a_duplicate_file_and_lists_every_row() {
     assert!(text.contains("Duplicated mathematical constructions\thistorical=1"));
     assert!(text.contains("reconstructed=0\nExternal"));
     assert!(text.contains("Verified mathematical relationships\thistorical=0\treconstructed=0"));
+    let src_files = rust_source_files(&root.join("src"));
+    let file_row = text.lines().next().expect("file row");
+    assert!(
+        file_row.ends_with(&format!("reconstructed={src_files}")),
+        "{file_row} does not count every src file ({src_files})"
+    );
+}
+
+fn rust_source_files(dir: &std::path::Path) -> usize {
+    let mut count = 0usize;
+    let Ok(entries) = std::fs::read_dir(dir) else {
+        return 0;
+    };
+    for entry in entries.flatten() {
+        let path = entry.path();
+        if path.is_dir() {
+            count += rust_source_files(&path);
+        } else if path.extension().and_then(|s| s.to_str()) == Some("rs") {
+            count += 1;
+        }
+    }
+    count
 }
 
 use std::path::PathBuf;

@@ -27,12 +27,12 @@ const STEMS: &[&str] = &[
 
 const ENCODING: &str = "\
 Encoding: UTF-8 Rust source. A line is one record whether it ends in LF or CRLF. \
-A file is non-generated when its text does not contain @generated and it is not under target/. \
+A file is non-generated when no comment line and no hash line marks it with @generated, and it is not under target/. \
 Historical files are those whose file name equals one of the charter mechanism stems or ends with __stem. \
 A duplicated mathematical construction is an extra file whose newline-normalized text matches another scanned file. \
-The successor defines no macro_rules and no build script, so no macro-expanded copy is added. \
+A macro is a trimmed line that starts with macro_rules!. The successor defines none and has no build script, so no macro-expanded copy is added. \
 Identical public function names are not counted as duplicates. \
-An executable operation is a line containing `pub fn `. \
+An executable operation is a trimmed line that starts with `pub fn `. \
 External mathematical dependencies are non-std use-roots in historical files, and [dependencies] keys in the successor Cargo.toml. \
 Adapter cost counts lines in successor sources other than main.rs and measure.rs whose text contains an external-crate or archive token. The measurement command's default historical path is not an adapter. \
 Verified mathematical relationships are theorem declarations in the Lean file, counted only when the supplied log names _V0Sign, contains EXIT:0, and contains no error line. Historical Lean was not checked, so that side stays 0. \
@@ -77,6 +77,24 @@ fn normalize(text: &str) -> String {
     text.replace("\r\n", "\n").replace('\r', "\n")
 }
 
+fn generated_stamp(raw: &str) -> bool {
+    raw.lines().any(|line| {
+        let trimmed = line.trim_start();
+        let stamp = trimmed.starts_with("//")
+            || trimmed.starts_with("/*")
+            || trimmed.starts_with('#');
+        stamp && trimmed.contains("@generated")
+    })
+}
+
+fn operation_line(line: &str) -> bool {
+    line.trim_start().starts_with("pub fn ")
+}
+
+fn macro_line(line: &str) -> bool {
+    line.trim_start().starts_with("macro_rules!")
+}
+
 fn slice_of(files: &[std::path::PathBuf]) -> Slice {
     let mut hashes: BTreeMap<String, usize> = BTreeMap::new();
     let mut deps: BTreeMap<String, ()> = BTreeMap::new();
@@ -88,7 +106,7 @@ fn slice_of(files: &[std::path::PathBuf]) -> Slice {
         let Ok(raw) = fs::read_to_string(path) else {
             continue;
         };
-        if raw.contains("@generated") {
+        if generated_stamp(&raw) {
             continue;
         }
         kept += 1;
@@ -97,10 +115,10 @@ fn slice_of(files: &[std::path::PathBuf]) -> Slice {
         for line in text.lines() {
             lines += 1;
             let trimmed = line.trim_start();
-            if trimmed.contains("pub fn ") {
+            if operation_line(line) {
                 operations += 1;
             }
-            if trimmed.contains("macro_rules!") {
+            if macro_line(line) {
                 macro_rules += 1;
             }
             if let Some(rest) = trimmed.strip_prefix("use ") {

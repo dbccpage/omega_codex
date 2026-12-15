@@ -22,6 +22,13 @@ EDGES = (
 )
 
 
+def syndrome_class(obstruction_id):
+    marker = "class="
+    if marker not in obstruction_id:
+        raise SystemExit(f"rust obstruction has no class: {obstruction_id}")
+    return obstruction_id.split(marker, 1)[1]
+
+
 def cycle_parity(vertices):
     bit = 0
     signs = []
@@ -56,8 +63,12 @@ def main():
         raise SystemExit("Rust obstruction edges are not the Python edge list")
     if list(payload["distinction_signs"]) != distinction_signs:
         raise SystemExit("Rust distinction edges are not the Python edge list")
-    if observed_obstruction != 1:
-        raise SystemExit(f"independent obstruction xor was {observed_obstruction}")
+    syndrome = syndrome_class(payload["obstruction_before"])
+    independent = f"{observed_obstruction}{observed_distinction}"
+    if syndrome != independent:
+        raise SystemExit(
+            f"syndrome {syndrome} is not the independent parities {independent}"
+        )
     if observed_distinction != payload["distinction_before"]:
         raise SystemExit("independent distinction xor disagrees with the Rust report")
     if observed_distinction != payload["distinction_after"]:
