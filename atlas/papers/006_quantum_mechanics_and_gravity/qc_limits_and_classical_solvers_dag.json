@@ -259,8 +259,8 @@
         "QC-ROOT-02"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md",
-        "atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/paper.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/paper.md",
         "atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/README.md",
         "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md"
       ]

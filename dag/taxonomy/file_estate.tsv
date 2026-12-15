@@ -7825,7 +7825,6 @@ atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_cl
 atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/tools/pack_review.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/tools/replay_review.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/tools/verify_paper.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/docs/canonical_bound_full_census.txt	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/docs/descriptions.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/docs/final_manuscript_build.txt	atlas-archive		no-direct-reference		
@@ -7865,12 +7864,9 @@ atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/lean4/Cens
 atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/lean4/FullCensus.lean	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/paper.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/paper_claim_ledger.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/code/hubbard_exact_model.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/code/hubbard_schema.sql	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/code/tests/test_hubbard_paper_reproducibility.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/docs/descriptions.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/docs/references.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/paper.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/paper_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/README.md	atlas-archive		no-direct-reference		
