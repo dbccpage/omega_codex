@@ -87,8 +87,13 @@ def main():
         "python_observation "
         f"obstruction_xor={observed_obstruction} "
         f"distinction_xor={observed_distinction} "
+        f"class_bits={syndrome} "
+        f"independent_parities={independent} "
+        f"class_equals_parities={syndrome == independent} "
         f"obstruction_before={payload['obstruction_before']} "
         f"obstruction_after={payload['obstruction_after']} "
+        f"distinction_before={payload['distinction_before']} "
+        f"distinction_after={payload['distinction_after']} "
         f"h1={payload['h1_dimension']} "
         f"phi_after={payload['phi_after']}"
     )
