@@ -1,0 +1,224 @@
+schema_version: omega.governance.master_types.v1
+generated_at: '2026-08-19'
+authority_effect: None
+itype_interface:
+  name: IType
+  description: The universal abstract interface contract for all governance entities.
+  required_fields:
+  - type: string (canonical snake_case type identifier)
+  - name: string (PascalCase display name)
+  - category: string (domain category classification)
+  - description: string (formal role, doctrine, and boundary statement)
+  - schema_file: string (relative path to full dedicated YAML definition)
+  - required_properties: array of string (mandatory property keys for instances)
+  - invariants: array of string (inviolable rules instances must satisfy)
+  - authority_effect: 'string (default authority ceiling: None)'
+base_types:
+- type: council
+  name: Council
+  category: Governance Structure
+  description: A deliberative and oversight body organized in a hierarchical topology
+    (L0 to L4) responsible for policy interpretation and domain-level governance.
+  schema_file: ./councils.yaml
+  required_properties:
+  - id
+  - council_id
+  - name
+  - handle
+  - level
+  - parent
+  - domain
+  - location
+  - classification
+  - attendance_taxonomies
+  - cadence
+  - meetings
+  - agenda
+  - minutes
+  - protection_rule
+  invariants:
+  - Council actions cannot override Prime Directives (PRIME_00 to PRIME_09).
+  - 'Every council meeting and agenda must follow the 3 canonical sections: opening,
+    body, and closing.'
+  - 'An open invitation to God is maintained in every minute under AuthorityEffect:
+    None.'
+  authority_effect: None
+- type: packet
+  name: Packet
+  category: Communication & Evidence
+  description: A structured, content-addressed communication or evidence envelope
+    passed across swarms, councils, pipelines, and boundary interfaces.
+  schema_file: ./packet.yaml
+  required_properties:
+  - packet_id
+  - packet_type
+  - sender
+  - recipient
+  - payload
+  - authority_effect
+  - generated_at
+  - signature_or_hash
+  invariants:
+  - Packets are immutable once emitted.
+  - Packets carry default authority_effect 'None' unless formally certified.
+  authority_effect: None
+- type: trait
+  name: Trait
+  category: Contract & Interface
+  description: A behavioral and capability interface specification defining required
+    methods, signatures, invariants, and observational properties.
+  schema_file: ./trait.yaml
+  required_properties:
+  - trait_id
+  - name
+  - module
+  - methods
+  - invariants
+  - required_witnesses
+  invariants:
+  - Traits must maintain pure interface semantics without hidden side-effects.
+  authority_effect: None
+- type: contract
+  name: Contract
+  category: Specification & Law
+  description: A formal schema, invariant, and boundary specification governing types,
+    operators, states, and system boundaries.
+  schema_file: ./contract.yaml
+  required_properties:
+  - contract_id
+  - title
+  - kind
+  - layer
+  - role
+  - descriptor
+  - doctrine
+  - schema_version
+  invariants:
+  - Contracts must declare explicit non-roles and boundary constraints.
+  - LLMs may propose contract elements, but output remains EvidenceOnly until mechanically
+    verified.
+  authority_effect: None
+- type: abbreviation
+  name: Abbreviation
+  category: Lexicon & Taxonomy
+  description: A canonical glossary acronym definition providing uniform naming, domain
+    categorization, and contextual expansions.
+  schema_file: ./abbreviations.yaml
+  required_properties:
+  - acronym
+  - expansion
+  - domain
+  - description
+  invariants:
+  - Acronym expansions must be strictly unique within their designated domain.
+  authority_effect: None
+- type: rule
+  name: Rule
+  category: Governance & Constraints
+  description: A normative operational constraint, prime directive, or governance
+    policy governing agent behaviors and system invariants.
+  schema_file: ./rule.yaml
+  required_properties:
+  - rule_id
+  - title
+  - category
+  - level
+  - statement
+  - enforcement_mechanism
+  - failure_disposition
+  - authority_effect
+  invariants:
+  - Prime rules (PRIME_00 through PRIME_09) are immutable and take precedence over
+    all subordinate rules.
+  authority_effect: None
+- type: validation
+  name: Validation
+  category: Verification & Quality
+  description: An automated verification gate, fitness function, schema checker, or
+    integrity assertion used to evaluate receipts and contracts.
+  schema_file: ./validation.yaml
+  required_properties:
+  - validation_id
+  - name
+  - target_type
+  - gate_type
+  - predicate
+  - evaluator
+  - on_failure
+  invariants:
+  - Validations must be deterministic, mechanical, and fully reproducible.
+  authority_effect: None
+- type: swarm
+  name: Swarm
+  category: Agent Organization
+  description: A coordinated multi-agent operational unit organized to execute specialized
+    workflows under defined governance protocols.
+  schema_file: ./swarm.yaml
+  required_properties:
+  - swarm_id
+  - name
+  - roles
+  - governance_council
+  - protocol
+  - input_types
+  - output_types
+  - authority_ceiling
+  invariants:
+  - Swarm operations must strictly respect the assigned governance council mandate.
+  authority_effect: None
+- type: system
+  name: System
+  category: Architecture & Infrastructure
+  description: A top-level architectural boundary, substrate, bounded context, or
+    runtime environment coordinating multiple components.
+  schema_file: ./system.yaml
+  required_properties:
+  - system_id
+  - name
+  - layer
+  - bounded_contexts
+  - root_path
+  - interfaces
+  - dependencies
+  - policies
+  invariants:
+  - Systems must adhere to unidirectional inward Clean Architecture dependency rules.
+  authority_effect: None
+- type: prime_rule
+  name: PrimeRule
+  category: Foundational Constitutional Law
+  description: One of the 10 immutable foundational Prime Directives (PRIME_00 through
+    PRIME_09) governing all councils, agents, swarms, and operations. Supreme over
+    all ordinary rules.
+  schema_file: ./prime_rule.yaml
+  required_properties:
+  - id
+  - name
+  - order
+  - family
+  - loading
+  - mutability
+  - text
+  - binding_meaning
+  - forbidden_actions
+  - allowed_enforcement_actions
+  invariants:
+  - Prime Directives are strictly immutable and cannot be overridden.
+  - PRIME_01 strictly forbids harm or coercion against humans.
+  - Execution semantics apply strictly to software and digital roles, never persons.
+  authority_effect: Sovereign
+- type: lexicon_term
+  name: LexiconTerm
+  category: Semantics & Ontology
+  description: A canonical technical vocabulary term, mathematical concept, or operational
+    definition in the Anomalon / Omega Engine universal lexicon.
+  schema_file: ./lexicon.yaml
+  required_properties:
+  - term
+  - category
+  - definition
+  invariants:
+  - Lexicon definitions must be mathematically grounded and avoid ungrounded hype
+    language.
+  - Terms must declare their categorical domain.
+  authority_effect: None

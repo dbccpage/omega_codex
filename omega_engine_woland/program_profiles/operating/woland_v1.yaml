@@ -1,0 +1,108 @@
+# Woland V1 operating profile. Machine-checked by
+# omega_engine_woland/profile/operating_profile.py; see tests/test_operating_profile_v1.py.
+# A changed binding is a new profile version, never an edit in place.
+# AuthorityEffect: None.
+profile_id: woland.v1
+profile_version: 1
+authority_effect: "None"
+status_rule: >-
+  Source declarations and test names establish SOURCE_PRESENT only. This checker
+  does not verify executed acceptance results and therefore reports NOT_READY even
+  when every source binding matches and all open items are closed. Operational
+  readiness requires separate source-bound acceptance and deployment evidence.
+
+native:
+  binary: omega_symbol_game
+  workspace_manifest: omega_engine/crates_rs/Cargo.toml
+  workspace_version: "0.1.0"
+
+schemas:
+  - {name: omega.antiskill.danger-signal-receipt.v1, file: omega_engine_epistemic_immune_system/domain/guard_activation.py}
+  - {name: omega.antiskill.guard-activation-receipt.v1, file: omega_engine_epistemic_immune_system/domain/guard_activation.py}
+  - {name: omega.woland.thymus_check.v2, file: omega_engine_woland/infrastructure/estates/oeeis_immune.py}
+  - {name: omega.woland.critique-loop-layout.v2, file: omega_engine_woland/replay.py}
+  - {name: pfp.wf11.dual_certificate_checkers.v1, file: omega_engine_woland/infrastructure/research/checker_adapter.py}
+
+modes:
+  diagnostic_exploration:
+    effect_ceiling: record_only
+    gates: may HOLD or REFUSE natively and still run a separately bound finite checker
+  protected_execution:
+    effect_ceiling: run_selected_work
+    gates: every selected required gate must pass
+  experimental_selection:
+    effect_ceiling: change_experimental_incumbent
+    gates: PCIV selection on frozen experiment bindings
+  production_promotion:
+    effect_ceiling: scoped_promotion_with_rollback_parent
+    gates: separate decision by a person from the protected transfer evaluation
+
+required_checkers:
+  research_harness:
+    adapter_version: pfp.wf11.dual_certificate_checkers.v1
+    corpus: proposal_fidelity_protocol_pfp workflows/wf11_dual_certificate_synthesis/pilots
+    adapter_digest: "8ce2cd3ae136c36f48a430210c4f3bc03f25aa2b954d11bcab3a7084c0a7b778"
+    rule: a checker-version change starts a new experiment and baseline
+
+budget_and_recovery:
+  run_custody_lease_ns: 300000000000
+  rule: one never-reset budget; a recovered writer keeps every charge and raw reply
+
+blockers:
+  - id: reply_validation
+    review_section: 1
+    fix: anomalon#1700
+    tests:
+      - file: omega_engine_woland/tests/researcher/test_reply_validation.py
+        functions: [test_parsed_non_response_is_refused_by_the_validator, test_unparsable_reply_is_a_parse_violation, test_invalid_reply_is_recorded_as_a_charged_failed_attempt]
+  - id: replay_receipts
+    review_section: 2
+    fix: anomalon#1701
+    tests:
+      - file: omega_engine_woland/tests/test_replay_evidence_refusals.py
+        functions: [test_deleted_oracle_receipt_refuses, test_rewritten_oracle_receipt_refuses, test_receipt_bound_to_other_terms_refuses, test_fresh_run_disagreeing_with_consistent_evidence_refuses, test_altered_headstone_refuses]
+  - id: run_custody
+    review_section: 3
+    fix: anomalon#1702
+    tests:
+      - file: omega_engine_woland/tests/researcher/test_run_custody_recovery.py
+        functions: [test_second_writer_recovers_after_crash, test_writer_that_lost_its_lock_does_not_publish, test_differing_event_prefix_is_refused_not_rewritten]
+  - id: guard_independence
+    review_section: 4
+    fix: evidence-span PR
+    tests:
+      - file: omega_engine_epistemic_immune_system/tests/unit/test_activation_independence_witness.py
+        functions: [test_python_law, test_screening_and_native_activation_agree_on_the_review_example]
+      - file: omega_engine/crates_rs/tests/omega_epistemic_immune_system/activation_independence_witness.rs
+        functions: [one_protected_key_is_not_two_signals, disjoint_locations_activate]
+  - id: harness_checkers
+    review_section: 5
+    fix: checker-adapter PR
+    tests:
+      - file: omega_engine_woland/tests/research/test_harness_checker_adapter.py
+        functions: [test_positive_and_negative_controls_use_both_checkers, test_missing_adapter_refuses_before_dispatch, test_resume_refuses_after_the_corpus_changes]
+  - id: lineage_taint
+    review_section: 6
+    fix: anomalon#1703 (port of proposal_fidelity_protocol_pfp#155)
+    tests:
+      - file: omega_engine_pfp/tests/unit/test_civilization_witness_taint.py
+        functions: [test_reference_edges_carry_no_taint, test_unwitnessed_inheritance_edge_refuses]
+
+open_items:
+  - id: operator_trust_root
+    note: the signer trust root for protected execution is named per deployment; not bound here
+  - id: guard_revisions_and_clean_panels
+    note: the admitted guard set and its clean panels are bound when learned blocking is enabled
+  - id: lifecycle_run
+    note: one full candidate/check/learn/suspend/restart/replay run with failure injection (review step 5)
+
+vectors:
+  directory: omega_engine_woland/program_profiles/operating/vectors
+  files:
+    families/controller_integrity.md: 1080c6050f9175c41353519befa4eb693815a88f7ec51ebf7ac2e02eb9e235e2
+    problems/controller_integrity_crash_recovery.md: 8f8b0562e056ba343e34f49f3962ca18aec03f38d07e757a88288c5aa68b50e4
+    problems/controller_integrity_lineage_taint.md: f7524f8d118e8b5f6141590f0ddaaea9fdaaa3089f892ded0b835065eafd547b
+    problems/controller_integrity_receipt_custody.md: b35c49859d9404b754ddc83d59ecd81c0f88efd303d7debbbf3f817885c31cda
+    problems/controller_integrity_reply_shape.md: bb02a2b5049adc4d952c2afd9fbe962b163dc29b86889799b6a27577e24db042
+    problems/controller_integrity_two_signal.md: 11a6b585b636a6a7a6e8fed456120a09b968d8ea16d9a37daffe8776d10e5ef4
+    vectors.json: 2ff34472ae44db2528cc8011a09bd5b04fccd2a32729c86945153c45fe871c11

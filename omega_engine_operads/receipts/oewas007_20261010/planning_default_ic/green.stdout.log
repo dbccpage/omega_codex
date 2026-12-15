@@ -1,0 +1,30 @@
+...............F........................................................ [ 72%]
+...........................                                              [100%]
+================================== FAILURES ===================================
+_______________ test_current_map_resolves_all_declared_systems ________________
+
+    def test_current_map_resolves_all_declared_systems():
+>       result = audit(root())
+                 ^^^^^^^^^^^^^
+
+omega_engine_product_planning_office\tests\test_prior_art_epic_audit.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:92: in audit
+    _path(root, path)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('C:/Users/a343o/.codex/worktrees/oewas-007-intelligence-migration/the_symbol_game')
+value = '_intelligence/research/briefs/pfp_migration/quiz05_research/sources/crane_ddg.pdf'
+
+    def _path(root: Path, value: str) -> Path:
+        resolved = (root / value).resolve()
+        if root.resolve() not in resolved.parents:
+            raise ValueError(f"Path escapes repository: {value}")
+        if not resolved.exists():
+>           raise ValueError(f"Missing path: {value}")
+E           ValueError: Missing path: _intelligence/research/briefs/pfp_migration/quiz05_research/sources/crane_ddg.pdf
+
+omega_engine_product_planning_office\use_cases\prior_art_epic_audit.py:26: ValueError
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_prior_art_epic_audit.py::test_current_map_resolves_all_declared_systems
+1 failed, 98 passed in 16.55s

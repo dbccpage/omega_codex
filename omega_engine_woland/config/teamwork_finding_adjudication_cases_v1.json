@@ -1,0 +1,446 @@
+{
+  "binding": {
+    "artifact_digest": "A",
+    "invocation_digest": "I"
+  },
+  "adjudicate": [
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 1,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "REFUTED",
+        "probe_action_id": "p1"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "REPRODUCED",
+        "probe_action_id": "p1"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "SKIPPED",
+          "executed": 0,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NOT_EXECUTED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "EXPECTED_FAILURE",
+          "executed": 0,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NOT_EXECUTED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "COLLECTION_ERROR",
+          "executed": 0,
+          "exit_status": 4,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NOT_EXECUTED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "NOT_FOUND",
+          "executed": 0,
+          "exit_status": 4,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NOT_EXECUTED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "INTERRUPTED",
+          "executed": 0,
+          "exit_status": 2,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NOT_EXECUTED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "UNEXPECTED_PASS",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NOT_EXECUTED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 0,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NOT_EXECUTED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "INCONSISTENT_PROBE"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "B",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "STALE_ARTIFACT"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "B",
+          "invocation_digest": "I"
+        },
+        {
+          "action_id": "p2",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 1,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "REFUTED",
+        "probe_action_id": "p2"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        },
+        {
+          "action_id": "p2",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 1,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "REFUTED",
+        "probe_action_id": "p2"
+      }
+    },
+    {
+      "scope": {
+        "kind": "assertion",
+        "test": "t.py::a",
+        "index": 0
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 1,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "ASSERTION_UNOBSERVED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "assertion",
+        "test": "t.py::a",
+        "index": 0
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "ASSERTION_UNOBSERVED"
+      }
+    },
+    {
+      "scope": {
+        "kind": "file",
+        "path": "a.py"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "SCOPE_NOT_TESTABLE"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::b",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "NO_PROBE"
+      }
+    },
+    {
+      "scope": {
+        "kind": "task"
+      },
+      "probes": [],
+      "expected": {
+        "status": "OPEN",
+        "reason": "SCOPE_NOT_TESTABLE"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 1,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "J"
+        }
+      ],
+      "expected": {
+        "status": "OPEN",
+        "reason": "STALE_INVOCATION"
+      }
+    },
+    {
+      "scope": {
+        "kind": "test",
+        "test": "t.py::a"
+      },
+      "probes": [
+        {
+          "action_id": "p1",
+          "test": "t.py::a",
+          "outcome": "FAILED",
+          "executed": 1,
+          "exit_status": 1,
+          "artifact_digest": "A",
+          "invocation_digest": "J"
+        },
+        {
+          "action_id": "p2",
+          "test": "t.py::a",
+          "outcome": "PASSED",
+          "executed": 1,
+          "exit_status": 0,
+          "artifact_digest": "A",
+          "invocation_digest": "I"
+        }
+      ],
+      "expected": {
+        "status": "REFUTED",
+        "probe_action_id": "p2"
+      }
+    }
+  ]
+}

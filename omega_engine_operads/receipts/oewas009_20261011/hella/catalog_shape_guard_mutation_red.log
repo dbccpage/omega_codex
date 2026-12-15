@@ -1,0 +1,84 @@
+FF..................                                                     [100%]
+================================== FAILURES ===================================
+_ test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[[]] __
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_catalog_shape_guard_mutation_red/test_wrong_catalog_container_r0')
+raw = b'[]'
+
+    @pytest.mark.parametrize("raw", [b"[]", b'{"antibodies": []}'])
+    def test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes(tmp_path, raw):
+        catalog = PharmacyCatalogRepository.catalog_path(tmp_path)
+        catalog.parent.mkdir(parents=True)
+        catalog.write_bytes(raw)
+>       result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_woland\infrastructure\estates\oeeis_immune.py:89: in record_candidates
+    farmed = seeder.farm_antibodies_from_defects(
+omega_engine_epistemic_immune_system\domain\pharmacy_seeder.py:70: in farm_antibodies_from_defects
+    existing_catalog = self.repository.load_catalog()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <omega_engine_epistemic_immune_system.domain.pharmacy_catalog.PharmacyCatalogRepository object at 0x000001BE9D56AF90>
+
+    def load_catalog(self) -> Dict[str, Any]:
+        if not self.catalog_file.exists():
+            return self._empty_catalog(with_timestamp=True)
+        try:
+            catalog = json.loads(self.catalog_file.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError) as exc:
+            raise ValueError(
+                f"Corrupt or unreadable pharmacy catalog detected at {self.catalog_file}: {exc}"
+            ) from exc
+>       if any(type(entry) is not dict for entry in catalog.get("antibodies", {}).values()):
+                                                    ^^^^^^^^^^^
+E       AttributeError: 'list' object has no attribute 'get'
+
+omega_engine_epistemic_immune_system\domain\pharmacy_catalog.py:91: AttributeError
+_ test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[{"antibodies": []}] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_catalog_shape_guard_mutation_red/test_wrong_catalog_container_r1')
+raw = b'{"antibodies": []}'
+
+    @pytest.mark.parametrize("raw", [b"[]", b'{"antibodies": []}'])
+    def test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes(tmp_path, raw):
+        catalog = PharmacyCatalogRepository.catalog_path(tmp_path)
+        catalog.parent.mkdir(parents=True)
+        catalog.write_bytes(raw)
+>       result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_woland\infrastructure\estates\oeeis_immune.py:89: in record_candidates
+    farmed = seeder.farm_antibodies_from_defects(
+omega_engine_epistemic_immune_system\domain\pharmacy_seeder.py:70: in farm_antibodies_from_defects
+    existing_catalog = self.repository.load_catalog()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <omega_engine_epistemic_immune_system.domain.pharmacy_catalog.PharmacyCatalogRepository object at 0x000001BE9D689590>
+
+    def load_catalog(self) -> Dict[str, Any]:
+        if not self.catalog_file.exists():
+            return self._empty_catalog(with_timestamp=True)
+        try:
+            catalog = json.loads(self.catalog_file.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError) as exc:
+            raise ValueError(
+                f"Corrupt or unreadable pharmacy catalog detected at {self.catalog_file}: {exc}"
+            ) from exc
+>       if any(type(entry) is not dict for entry in catalog.get("antibodies", {}).values()):
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'list' object has no attribute 'values'
+
+omega_engine_epistemic_immune_system\domain\pharmacy_catalog.py:91: AttributeError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[[]]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[{"antibodies": []}]
+2 failed, 18 passed in 1.30s

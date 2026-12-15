@@ -1,0 +1,11 @@
+{
+  "schema_version": "woland.kcsa-package.v1",
+  "archive": "kcsa-binding-pilot-evidence.zip",
+  "sha256": "9ada3302a7a3810a440cc26d489741f6e74add8f950cf7511c7b475b4bd089ec",
+  "bytes": 13436093,
+  "members": 580,
+  "frozen_manifest_digest": "274efa3877adfab99155155c3b6302379f71488ee824d7bbea9a224d6ac26892",
+  "report_receipt_digest": "4e0939f07334f16538fb9d38110ef8c98a609cdbd340460c718349e722a00b3e",
+  "admission": "Unadmitted",
+  "authority_effect": "None"
+}

@@ -1,0 +1,34 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_operads:policy:v1.0.0
+title: Exact policy admission. A policy grants no authority and performs no checks.
+kind: rust_file_contract
+status: active
+crate: omega_operads
+file: crates_rs/omega_operads/src/policy.rs
+module: policy
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_operads
+  module: policy
+  file: crates_rs/omega_operads/src/policy.rs
+symbols:
+- DangerSignalPolicy
+- new
+- enforce_danger_gate
+- quarantine_on_critical
+- allosteric_quorum_threshold
+- from_json
+owns:
+- danger_signal_policy
+- new
+- enforce_danger_gate
+- quarantine_on_critical
+- allosteric_quorum_threshold
+- from_json
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

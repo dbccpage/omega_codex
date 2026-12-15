@@ -1,0 +1,331 @@
+FFF......F.............                                                  [100%]
+================================== FAILURES ===================================
+_ test_nested_nonzero_slots_preserve_literal_positions[theta_inputs0-1-phi_inputs0-1-psi_inputs0-expected0] _
+
+theta_inputs = ('Paper', 'Code', 'Audit'), i = 1, phi_inputs = ('Code', 'Code')
+j = 1, psi_inputs = ('Proof', 'Ledger')
+expected = ('Paper', 'Code', 'Proof', 'Ledger', 'Audit')
+
+    @pytest.mark.parametrize(
+        ("theta_inputs", "i", "phi_inputs", "j", "psi_inputs", "expected"),
+        [
+            (
+                ("Paper", "Code", "Audit"),
+                1,
+                ("Code", "Code"),
+                1,
+                ("Proof", "Ledger"),
+                ("Paper", "Code", "Proof", "Ledger", "Audit"),
+            ),
+            (
+                ("Code", "Paper", "Code", "Audit"),
+                2,
+                ("Code", "Code", "State"),
+                0,
+                ("Proof", "Ledger"),
+                ("Code", "Paper", "Proof", "Ledger", "Code", "State", "Audit"),
+            ),
+            (
+                ("Paper", "Code", "Code", "Post"),
+                2,
+                ("Code", "Code", "Audit"),
+                1,
+                ("State",),
+                ("Paper", "Code", "Code", "State", "Audit", "Post"),
+            ),
+        ],
+    )
+    def test_nested_nonzero_slots_preserve_literal_positions(
+        theta_inputs,
+        i,
+        phi_inputs,
+        j,
+        psi_inputs,
+        expected,
+    ) -> None:
+        theta = OperadOperation("theta", theta_inputs, "Receipt")
+        phi = OperadOperation("phi", phi_inputs, "Code")
+        psi = OperadOperation("psi", psi_inputs, "Code")
+    
+>       witness = associativity_witness(theta, i, phi, j, psi)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_planar_slot_laws.py:59: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+theta = OperadOperation(name='theta', source_colours=('Paper', 'Code', 'Audit'), target_colour='Receipt')
+i = 1
+phi = OperadOperation(name='phi', source_colours=('Code', 'Code'), target_colour='Code')
+j = 1
+psi = OperadOperation(name='psi', source_colours=('Proof', 'Ledger'), target_colour='Code')
+
+    def associativity_witness(
+        theta: OperadOperation,
+        i: int,
+        phi: OperadOperation,
+        j: int,
+        psi: OperadOperation,
+    ) -> OperadOperation:
+        """Witness that nesting order does not matter, or refuse.
+    
+        The operad axiom: substituting `psi` into `phi`'s slot `j` and the result
+        into `theta`'s slot `i` must equal substituting `phi` into `theta` first and
+        then `psi` into the slot `phi` now occupies -- which has shifted to
+        ``i + j``, because `phi`'s inputs were spliced in ahead of it.
+    
+        The witness is the composite itself. Returning it rather than a boolean means
+        a caller that wants the proof gets the object, and a caller that wants the
+        verdict can still ask.
+        """
+        inner = substitute(phi, j, psi)
+        left = substitute(theta, i, inner)
+    
+        outer = substitute(theta, i, phi)
+        right = substitute(outer, j, psi)
+    
+        if left.source_colours != right.source_colours:
+>           raise SubstitutionError(
+                "ASSOCIATIVITY_VIOLATED",
+                f"nesting order changed the composite's inputs: "
+                f"{left.source_colours} vs {right.source_colours}",
+            )
+E           omega_engine_workflows_agents_skills.domain.planar_substitution.SubstitutionError: ASSOCIATIVITY_VIOLATED: nesting order changed the composite's inputs: ('Paper', 'Code', 'Proof', 'Ledger', 'Audit') vs ('Paper', 'Proof', 'Ledger', 'Code', 'Audit')
+
+omega_engine_workflows_agents_skills\domain\planar_substitution.py:178: SubstitutionError
+_ test_nested_nonzero_slots_preserve_literal_positions[theta_inputs1-2-phi_inputs1-0-psi_inputs1-expected1] _
+
+theta_inputs = ('Code', 'Paper', 'Code', 'Audit'), i = 2
+phi_inputs = ('Code', 'Code', 'State'), j = 0, psi_inputs = ('Proof', 'Ledger')
+expected = ('Code', 'Paper', 'Proof', 'Ledger', 'Code', 'State', ...)
+
+    @pytest.mark.parametrize(
+        ("theta_inputs", "i", "phi_inputs", "j", "psi_inputs", "expected"),
+        [
+            (
+                ("Paper", "Code", "Audit"),
+                1,
+                ("Code", "Code"),
+                1,
+                ("Proof", "Ledger"),
+                ("Paper", "Code", "Proof", "Ledger", "Audit"),
+            ),
+            (
+                ("Code", "Paper", "Code", "Audit"),
+                2,
+                ("Code", "Code", "State"),
+                0,
+                ("Proof", "Ledger"),
+                ("Code", "Paper", "Proof", "Ledger", "Code", "State", "Audit"),
+            ),
+            (
+                ("Paper", "Code", "Code", "Post"),
+                2,
+                ("Code", "Code", "Audit"),
+                1,
+                ("State",),
+                ("Paper", "Code", "Code", "State", "Audit", "Post"),
+            ),
+        ],
+    )
+    def test_nested_nonzero_slots_preserve_literal_positions(
+        theta_inputs,
+        i,
+        phi_inputs,
+        j,
+        psi_inputs,
+        expected,
+    ) -> None:
+        theta = OperadOperation("theta", theta_inputs, "Receipt")
+        phi = OperadOperation("phi", phi_inputs, "Code")
+        psi = OperadOperation("psi", psi_inputs, "Code")
+    
+>       witness = associativity_witness(theta, i, phi, j, psi)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_planar_slot_laws.py:59: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+theta = OperadOperation(name='theta', source_colours=('Code', 'Paper', 'Code', 'Audit'), target_colour='Receipt')
+i = 2
+phi = OperadOperation(name='phi', source_colours=('Code', 'Code', 'State'), target_colour='Code')
+j = 0
+psi = OperadOperation(name='psi', source_colours=('Proof', 'Ledger'), target_colour='Code')
+
+    def associativity_witness(
+        theta: OperadOperation,
+        i: int,
+        phi: OperadOperation,
+        j: int,
+        psi: OperadOperation,
+    ) -> OperadOperation:
+        """Witness that nesting order does not matter, or refuse.
+    
+        The operad axiom: substituting `psi` into `phi`'s slot `j` and the result
+        into `theta`'s slot `i` must equal substituting `phi` into `theta` first and
+        then `psi` into the slot `phi` now occupies -- which has shifted to
+        ``i + j``, because `phi`'s inputs were spliced in ahead of it.
+    
+        The witness is the composite itself. Returning it rather than a boolean means
+        a caller that wants the proof gets the object, and a caller that wants the
+        verdict can still ask.
+        """
+        inner = substitute(phi, j, psi)
+        left = substitute(theta, i, inner)
+    
+        outer = substitute(theta, i, phi)
+        right = substitute(outer, j, psi)
+    
+        if left.source_colours != right.source_colours:
+>           raise SubstitutionError(
+                "ASSOCIATIVITY_VIOLATED",
+                f"nesting order changed the composite's inputs: "
+                f"{left.source_colours} vs {right.source_colours}",
+            )
+E           omega_engine_workflows_agents_skills.domain.planar_substitution.SubstitutionError: ASSOCIATIVITY_VIOLATED: nesting order changed the composite's inputs: ('Code', 'Paper', 'Proof', 'Ledger', 'Code', 'State', 'Audit') vs ('Proof', 'Ledger', 'Paper', 'Code', 'Code', 'State', 'Audit')
+
+omega_engine_workflows_agents_skills\domain\planar_substitution.py:178: SubstitutionError
+_ test_nested_nonzero_slots_preserve_literal_positions[theta_inputs2-2-phi_inputs2-1-psi_inputs2-expected2] _
+
+theta_inputs = ('Paper', 'Code', 'Code', 'Post'), i = 2
+phi_inputs = ('Code', 'Code', 'Audit'), j = 1, psi_inputs = ('State',)
+expected = ('Paper', 'Code', 'Code', 'State', 'Audit', 'Post')
+
+    @pytest.mark.parametrize(
+        ("theta_inputs", "i", "phi_inputs", "j", "psi_inputs", "expected"),
+        [
+            (
+                ("Paper", "Code", "Audit"),
+                1,
+                ("Code", "Code"),
+                1,
+                ("Proof", "Ledger"),
+                ("Paper", "Code", "Proof", "Ledger", "Audit"),
+            ),
+            (
+                ("Code", "Paper", "Code", "Audit"),
+                2,
+                ("Code", "Code", "State"),
+                0,
+                ("Proof", "Ledger"),
+                ("Code", "Paper", "Proof", "Ledger", "Code", "State", "Audit"),
+            ),
+            (
+                ("Paper", "Code", "Code", "Post"),
+                2,
+                ("Code", "Code", "Audit"),
+                1,
+                ("State",),
+                ("Paper", "Code", "Code", "State", "Audit", "Post"),
+            ),
+        ],
+    )
+    def test_nested_nonzero_slots_preserve_literal_positions(
+        theta_inputs,
+        i,
+        phi_inputs,
+        j,
+        psi_inputs,
+        expected,
+    ) -> None:
+        theta = OperadOperation("theta", theta_inputs, "Receipt")
+        phi = OperadOperation("phi", phi_inputs, "Code")
+        psi = OperadOperation("psi", psi_inputs, "Code")
+    
+>       witness = associativity_witness(theta, i, phi, j, psi)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_planar_slot_laws.py:59: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+theta = OperadOperation(name='theta', source_colours=('Paper', 'Code', 'Code', 'Post'), target_colour='Receipt')
+i = 2
+phi = OperadOperation(name='phi', source_colours=('Code', 'Code', 'Audit'), target_colour='Code')
+j = 1
+psi = OperadOperation(name='psi', source_colours=('State',), target_colour='Code')
+
+    def associativity_witness(
+        theta: OperadOperation,
+        i: int,
+        phi: OperadOperation,
+        j: int,
+        psi: OperadOperation,
+    ) -> OperadOperation:
+        """Witness that nesting order does not matter, or refuse.
+    
+        The operad axiom: substituting `psi` into `phi`'s slot `j` and the result
+        into `theta`'s slot `i` must equal substituting `phi` into `theta` first and
+        then `psi` into the slot `phi` now occupies -- which has shifted to
+        ``i + j``, because `phi`'s inputs were spliced in ahead of it.
+    
+        The witness is the composite itself. Returning it rather than a boolean means
+        a caller that wants the proof gets the object, and a caller that wants the
+        verdict can still ask.
+        """
+        inner = substitute(phi, j, psi)
+        left = substitute(theta, i, inner)
+    
+        outer = substitute(theta, i, phi)
+        right = substitute(outer, j, psi)
+    
+        if left.source_colours != right.source_colours:
+>           raise SubstitutionError(
+                "ASSOCIATIVITY_VIOLATED",
+                f"nesting order changed the composite's inputs: "
+                f"{left.source_colours} vs {right.source_colours}",
+            )
+E           omega_engine_workflows_agents_skills.domain.planar_substitution.SubstitutionError: ASSOCIATIVITY_VIOLATED: nesting order changed the composite's inputs: ('Paper', 'Code', 'Code', 'State', 'Audit', 'Post') vs ('Paper', 'State', 'Code', 'Code', 'Audit', 'Post')
+
+omega_engine_workflows_agents_skills\domain\planar_substitution.py:178: SubstitutionError
+_______ test_nested_nullary_substitution_preserves_the_surviving_order ________
+
+    def test_nested_nullary_substitution_preserves_the_surviving_order() -> None:
+        theta = OperadOperation("theta", ("Paper", "Code", "Audit"), "Receipt")
+        phi = OperadOperation("phi", ("State", "Code"), "Code")
+        psi = OperadOperation("constant", (), "Code")
+>       witness = associativity_witness(theta, 1, phi, 1, psi)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+omega_engine_workflows_agents_skills\tests\unit\test_planar_slot_laws.py:173: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_workflows_agents_skills\domain\planar_substitution.py:175: in associativity_witness
+    right = substitute(outer, j, psi)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+theta = OperadOperation(name='(theta o_1 phi)', source_colours=('Paper', 'State', 'Code', 'Audit'), target_colour='Receipt')
+index = 1
+phi = OperadOperation(name='constant', source_colours=(), target_colour='Code')
+
+    def substitute(theta: OperadOperation, index: int, phi: OperadOperation) -> OperadOperation:
+        """Compute $\\theta \\circ_i \\phi$, or refuse.
+    
+        Admissible exactly when $\\phi$'s target colour is the colour $\\theta$
+        expects at slot `index`. The composite consumes $\\theta$'s inputs with slot
+        `index` replaced by all of $\\phi$'s, in place -- which is what makes the
+        substitution *planar*: the order of the remaining inputs is preserved.
+        """
+        if type(theta) is not OperadOperation or type(phi) is not OperadOperation:
+            raise SubstitutionError("BAD_OPERATION", "both arguments must be operations")
+        if type(index) is not int or type(index) is bool:
+            raise SubstitutionError("BAD_INDEX", "index must be an exact integer")
+        if not 0 <= index < theta.arity:
+            raise SubstitutionError(
+                "INDEX_OUT_OF_RANGE",
+                f"{theta.name} has arity {theta.arity}; slot {index} does not exist",
+            )
+        expected = theta.source_colours[index]
+        if phi.target_colour != expected:
+>           raise SubstitutionError(
+                "COLOUR_MISMATCH",
+                f"{theta.name} expects {expected!r} at slot {index}, but "
+                f"{phi.name} produces {phi.target_colour!r}",
+            )
+E           omega_engine_workflows_agents_skills.domain.planar_substitution.SubstitutionError: COLOUR_MISMATCH: (theta o_1 phi) expects 'State' at slot 1, but constant produces 'Code'
+
+omega_engine_workflows_agents_skills\domain\planar_substitution.py:128: SubstitutionError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_planar_slot_laws.py::test_nested_nonzero_slots_preserve_literal_positions[theta_inputs0-1-phi_inputs0-1-psi_inputs0-expected0]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_planar_slot_laws.py::test_nested_nonzero_slots_preserve_literal_positions[theta_inputs1-2-phi_inputs1-0-psi_inputs1-expected1]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_planar_slot_laws.py::test_nested_nonzero_slots_preserve_literal_positions[theta_inputs2-2-phi_inputs2-1-psi_inputs2-expected2]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_planar_slot_laws.py::test_nested_nullary_substitution_preserves_the_surviving_order
+4 failed, 19 passed in 0.25s

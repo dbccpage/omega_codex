@@ -1,0 +1,1 @@
+{"schema_version":"oeop.claim-hygiene-operation.v1","operation_id":"glossa.scan_hype_code","inputs":["code"],"output":"hits","instruction":"Find the same words in docstrings and comments.","guards":[]}

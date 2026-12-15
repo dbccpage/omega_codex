@@ -1,0 +1,175 @@
+FFFFFFFFF                                                                [100%]
+================================== FAILURES ===================================
+__________ test_research_custody_writes_and_reads_canonical_default ___________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_research_custody_writes_a0')
+
+    def test_research_custody_writes_and_reads_canonical_default(tmp_path):
+        store = FileRunCustody(tmp_path)
+>       assert store.runs == tmp_path / "_ic/darpa/research/runs"
+E       AssertionError: assert WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_research_custody_writes_a0/_intelligence/research/runs') == (WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_research_custody_writes_a0') / '_ic/darpa/research/runs')
+E        +  where WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_research_custody_writes_a0/_intelligence/research/runs') = <omega_engine_woland.infrastructure.researcher.run_custody_store.FileRunCustody object at 0x000001867201E270>.runs
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:26: AssertionError
+_______ test_standalone_miner_default_pipeline_writes_canonical_digest ________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_standalone_miner_default_0')
+
+    def test_standalone_miner_default_pipeline_writes_canonical_digest(tmp_path):
+        miner = PaperReviewMiner(tmp_path)
+        report = miner.run_pipeline(farm=False)
+        path = tmp_path / report["output_jsonl"]
+>       assert path == tmp_path / "_ic/inr/omega_paper_reviews/paper_reviews_digest.jsonl"
+E       AssertionError: assert WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_standalone_miner_default_0/_intelligence/omega_paper_reviews/paper_reviews_digest.jsonl') == (WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_standalone_miner_default_0') / '_ic/inr/omega_paper_reviews/paper_reviews_digest.jsonl')
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:38: AssertionError
+__________________ test_blackrod_default_write_is_canonical ___________________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_blackrod_default_write_is0')
+
+    def test_blackrod_default_write_is_canonical(tmp_path):
+        report = BlackrodDefectLogger.log_investigation(
+            "bounded", "bounded", "finite", "fixture", [], "root", "repair", repo_root=tmp_path,
+        )
+>       assert report.parent == tmp_path / "_ic/fbi/blackrod/investigations"
+E       AssertionError: assert WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_blackrod_default_write_is0/_intelligence/blackrod/investigations') == (WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_blackrod_default_write_is0') / '_ic/fbi/blackrod/investigations')
+E        +  where WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_blackrod_default_write_is0/_intelligence/blackrod/investigations') = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_blackrod_default_write_is0/_intelligence/blackrod/investigations/investigation_20261011_bounded_bounded.md').parent
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:49: AssertionError
+_ test_moscow_adapter_defaults_remain_canonical_under_local_cwd[FileCemeteryAdapter-cemetery_dir-cemetery] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_moscow_adapter_defaults_r0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000018671F8B9B0>
+adapter = <class 'omega_engine_moscow.infrastructure.default_adapters.FileCemeteryAdapter'>
+attribute = 'cemetery_dir', suffix = 'cemetery'
+
+    @pytest.mark.parametrize("adapter,attribute,suffix", [
+        (FileCemeteryAdapter, "cemetery_dir", "cemetery"),
+        (FileAntibodyAdapter, "antibody_dir", "antibodies"),
+        (FileGenealogyAdapter, "genealogy_file", "prompt_genealogy.jsonl"),
+    ])
+    def test_moscow_adapter_defaults_remain_canonical_under_local_cwd(tmp_path, monkeypatch, adapter, attribute, suffix):
+        monkeypatch.chdir(tmp_path)
+        actual = getattr(adapter(), attribute)
+>       assert actual == Path("_ic/darpa/moscow") / suffix
+E       AssertionError: assert WindowsPath('_intelligence/_moscow/cemetery') == (WindowsPath('_ic/darpa/moscow') / 'cemetery')
+E        +  where WindowsPath('_ic/darpa/moscow') = Path('_ic/darpa/moscow')
+
+C:\Users\a343o\.codex\worktrees\oewas-007-intelligence-migration\the_symbol_game\omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:62: AssertionError
+_ test_moscow_adapter_defaults_remain_canonical_under_local_cwd[FileAntibodyAdapter-antibody_dir-antibodies] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_moscow_adapter_defaults_r1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000018671F8BDF0>
+adapter = <class 'omega_engine_moscow.infrastructure.default_adapters.FileAntibodyAdapter'>
+attribute = 'antibody_dir', suffix = 'antibodies'
+
+    @pytest.mark.parametrize("adapter,attribute,suffix", [
+        (FileCemeteryAdapter, "cemetery_dir", "cemetery"),
+        (FileAntibodyAdapter, "antibody_dir", "antibodies"),
+        (FileGenealogyAdapter, "genealogy_file", "prompt_genealogy.jsonl"),
+    ])
+    def test_moscow_adapter_defaults_remain_canonical_under_local_cwd(tmp_path, monkeypatch, adapter, attribute, suffix):
+        monkeypatch.chdir(tmp_path)
+        actual = getattr(adapter(), attribute)
+>       assert actual == Path("_ic/darpa/moscow") / suffix
+E       AssertionError: assert WindowsPath('_intelligence/_moscow/antibodies') == (WindowsPath('_ic/darpa/moscow') / 'antibodies')
+E        +  where WindowsPath('_ic/darpa/moscow') = Path('_ic/darpa/moscow')
+
+C:\Users\a343o\.codex\worktrees\oewas-007-intelligence-migration\the_symbol_game\omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:62: AssertionError
+_ test_moscow_adapter_defaults_remain_canonical_under_local_cwd[FileGenealogyAdapter-genealogy_file-prompt_genealogy.jsonl] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_moscow_adapter_defaults_r2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000186720D3050>
+adapter = <class 'omega_engine_moscow.infrastructure.default_adapters.FileGenealogyAdapter'>
+attribute = 'genealogy_file', suffix = 'prompt_genealogy.jsonl'
+
+    @pytest.mark.parametrize("adapter,attribute,suffix", [
+        (FileCemeteryAdapter, "cemetery_dir", "cemetery"),
+        (FileAntibodyAdapter, "antibody_dir", "antibodies"),
+        (FileGenealogyAdapter, "genealogy_file", "prompt_genealogy.jsonl"),
+    ])
+    def test_moscow_adapter_defaults_remain_canonical_under_local_cwd(tmp_path, monkeypatch, adapter, attribute, suffix):
+        monkeypatch.chdir(tmp_path)
+        actual = getattr(adapter(), attribute)
+>       assert actual == Path("_ic/darpa/moscow") / suffix
+E       AssertionError: assert WindowsPath('_intelligence/_moscow/prompt_genealogy.jsonl') == (WindowsPath('_ic/darpa/moscow') / 'prompt_genealogy.jsonl')
+E        +  where WindowsPath('_ic/darpa/moscow') = Path('_ic/darpa/moscow')
+
+C:\Users\a343o\.codex\worktrees\oewas-007-intelligence-migration\the_symbol_game\omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:62: AssertionError
+________ test_moscow_pharmacy_default_candidate_directory_is_canonical ________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_moscow_pharmacy_default_c0')
+
+    def test_moscow_pharmacy_default_candidate_directory_is_canonical(tmp_path):
+        catalog = PharmacyCatalogRepository(tmp_path)
+>       assert catalog.antibodies_dir == tmp_path / "_ic/cdc/antibodies"
+E       AssertionError: assert WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_moscow_pharmacy_default_c0/_intelligence/antibodies') == (WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_moscow_pharmacy_default_c0') / '_ic/cdc/antibodies')
+E        +  where WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_moscow_pharmacy_default_c0/_intelligence/antibodies') = <omega_engine_moscow.domain.immune.catalog_repository.PharmacyCatalogRepository object at 0x000001867201F380>.antibodies_dir
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:68: AssertionError
+____ test_symbol_game_trace_actual_append_and_reader_default_are_canonical ____
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_symbol_game_trace_actual_0')
+
+    def test_symbol_game_trace_actual_append_and_reader_default_are_canonical(tmp_path):
+        sink = FilesystemRunArtifactSink(tmp_path)
+        store = UnifiedOETraceStore(sink)
+        store.append_trace(task_id="finite", initial_input="bounded", terminal_status="BlockedByEvidence",
+                           rounds_completed=0, final_phi1=1.0, final_gamma2=1.0, final_active_count=1,
+                           evidence_sha256="a" * 64)
+        path = tmp_path / "_ic/odni/unified_oe_trace.jsonl"
+>       assert json.loads(path.read_bytes())["task_id"] == "finite"
+                          ^^^^^^^^^^^^^^^^^
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:80: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_abc.py:625: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_symbol_game_trace_actual_0/_ic/odni/unified_oe_trace.jsonl')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\a343o\\AppData\\Local\\Temp\\oewas007_canonical_defaults_red_1791688746845707600\\test_symbol_game_trace_actual_0\\_ic\\odni\\unified_oe_trace.jsonl'
+
+..\..\..\..\AppData\Roaming\uv\python\cpython-3.13.11-windows-x86_64-none\Lib\pathlib\_local.py:537: FileNotFoundError
+______ test_ddc_default_persist_readback_and_explicit_custom_destination ______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas007_canonical_defaults_red_1791688746845707600/test_ddc_default_persist_readb0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001867209A7B0>
+
+    def test_ddc_default_persist_readback_and_explicit_custom_destination(tmp_path, monkeypatch):
+        monkeypatch.chdir(tmp_path)
+        storage = FileDdcReceiptStorage()
+        target = storage.destination("finite", None, None)
+>       assert target == str(Path("_ic/nara/legacy/evidence/ddc_operad_receipts/finite_operad_receipt.json"))
+E       AssertionError: assert '_intelligenc..._receipt.json' == '_ic\\nara\\l..._receipt.json'
+E         
+E         - _ic\nara\legacy\evidence\ddc_operad_receipts\finite_operad_receipt.json
+E         ?    ------- ----
+E         + _intelligence\evidence\ddc_operad_receipts\finite_operad_receipt.json
+E         ?   +++++++++
+
+C:\Users\a343o\.codex\worktrees\oewas-007-intelligence-migration\the_symbol_game\omega_engine_operations\tests\intelligence_digestion\test_ic_active_defaults.py:89: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_research_custody_writes_and_reads_canonical_default
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_standalone_miner_default_pipeline_writes_canonical_digest
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_blackrod_default_write_is_canonical
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_moscow_adapter_defaults_remain_canonical_under_local_cwd[FileCemeteryAdapter-cemetery_dir-cemetery]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_moscow_adapter_defaults_remain_canonical_under_local_cwd[FileAntibodyAdapter-antibody_dir-antibodies]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_moscow_adapter_defaults_remain_canonical_under_local_cwd[FileGenealogyAdapter-genealogy_file-prompt_genealogy.jsonl]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_moscow_pharmacy_default_candidate_directory_is_canonical
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_symbol_game_trace_actual_append_and_reader_default_are_canonical
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_active_defaults.py::test_ddc_default_persist_readback_and_explicit_custom_destination
+9 failed in 2.39s

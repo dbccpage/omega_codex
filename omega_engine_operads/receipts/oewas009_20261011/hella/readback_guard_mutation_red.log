@@ -1,0 +1,330 @@
+....FFFFF...FFF.....                                                     [100%]
+================================== FAILURES ===================================
+_ test_actual_post_write_custody_fault_cannot_return_success[missing_payload] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_actual_post_write_custody0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67B92CD10>
+fault = 'missing_payload'
+
+    @pytest.mark.parametrize(
+        "fault",
+        [
+            "missing_payload",
+            "altered_payload",
+            "whitespace_payload",
+            "altered_catalog",
+            "missing_catalog",
+        ],
+    )
+    def test_actual_post_write_custody_fault_cannot_return_success(tmp_path, monkeypatch, fault):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_then_corrupt(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            payload = self.repository.candidates_dir / f"{farmed[0].antibody_id}.json"
+            match fault:
+                case "missing_payload":
+                    payload.unlink()
+                case "altered_payload":
+                    data = json.loads(payload.read_bytes())
+                    data["description"] = "tampered after write"
+                    payload.write_bytes(json.dumps(data, indent=2).encode())
+                case "whitespace_payload":
+                    payload.write_bytes(payload.read_bytes() + b" ")
+                case "altered_catalog":
+                    data = self.repository.load_catalog()
+                    data["antibodies"][farmed[0].antibody_id]["source_task_id"] = "other-task"
+                    self.catalog_file.write_bytes(json.dumps(data, indent=2).encode())
+                case "missing_catalog":
+                    self.catalog_file.unlink()
+            return farmed
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_then_corrupt)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_b4ffe580',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:111: AssertionError
+_ test_actual_post_write_custody_fault_cannot_return_success[altered_payload] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_actual_post_write_custody1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67B94C850>
+fault = 'altered_payload'
+
+    @pytest.mark.parametrize(
+        "fault",
+        [
+            "missing_payload",
+            "altered_payload",
+            "whitespace_payload",
+            "altered_catalog",
+            "missing_catalog",
+        ],
+    )
+    def test_actual_post_write_custody_fault_cannot_return_success(tmp_path, monkeypatch, fault):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_then_corrupt(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            payload = self.repository.candidates_dir / f"{farmed[0].antibody_id}.json"
+            match fault:
+                case "missing_payload":
+                    payload.unlink()
+                case "altered_payload":
+                    data = json.loads(payload.read_bytes())
+                    data["description"] = "tampered after write"
+                    payload.write_bytes(json.dumps(data, indent=2).encode())
+                case "whitespace_payload":
+                    payload.write_bytes(payload.read_bytes() + b" ")
+                case "altered_catalog":
+                    data = self.repository.load_catalog()
+                    data["antibodies"][farmed[0].antibody_id]["source_task_id"] = "other-task"
+                    self.catalog_file.write_bytes(json.dumps(data, indent=2).encode())
+                case "missing_catalog":
+                    self.catalog_file.unlink()
+            return farmed
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_then_corrupt)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_b4ffe580',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:111: AssertionError
+_ test_actual_post_write_custody_fault_cannot_return_success[whitespace_payload] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_actual_post_write_custody2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67B94C650>
+fault = 'whitespace_payload'
+
+    @pytest.mark.parametrize(
+        "fault",
+        [
+            "missing_payload",
+            "altered_payload",
+            "whitespace_payload",
+            "altered_catalog",
+            "missing_catalog",
+        ],
+    )
+    def test_actual_post_write_custody_fault_cannot_return_success(tmp_path, monkeypatch, fault):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_then_corrupt(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            payload = self.repository.candidates_dir / f"{farmed[0].antibody_id}.json"
+            match fault:
+                case "missing_payload":
+                    payload.unlink()
+                case "altered_payload":
+                    data = json.loads(payload.read_bytes())
+                    data["description"] = "tampered after write"
+                    payload.write_bytes(json.dumps(data, indent=2).encode())
+                case "whitespace_payload":
+                    payload.write_bytes(payload.read_bytes() + b" ")
+                case "altered_catalog":
+                    data = self.repository.load_catalog()
+                    data["antibodies"][farmed[0].antibody_id]["source_task_id"] = "other-task"
+                    self.catalog_file.write_bytes(json.dumps(data, indent=2).encode())
+                case "missing_catalog":
+                    self.catalog_file.unlink()
+            return farmed
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_then_corrupt)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_b4ffe580',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:111: AssertionError
+_ test_actual_post_write_custody_fault_cannot_return_success[altered_catalog] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_actual_post_write_custody3')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67B9D8230>
+fault = 'altered_catalog'
+
+    @pytest.mark.parametrize(
+        "fault",
+        [
+            "missing_payload",
+            "altered_payload",
+            "whitespace_payload",
+            "altered_catalog",
+            "missing_catalog",
+        ],
+    )
+    def test_actual_post_write_custody_fault_cannot_return_success(tmp_path, monkeypatch, fault):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_then_corrupt(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            payload = self.repository.candidates_dir / f"{farmed[0].antibody_id}.json"
+            match fault:
+                case "missing_payload":
+                    payload.unlink()
+                case "altered_payload":
+                    data = json.loads(payload.read_bytes())
+                    data["description"] = "tampered after write"
+                    payload.write_bytes(json.dumps(data, indent=2).encode())
+                case "whitespace_payload":
+                    payload.write_bytes(payload.read_bytes() + b" ")
+                case "altered_catalog":
+                    data = self.repository.load_catalog()
+                    data["antibodies"][farmed[0].antibody_id]["source_task_id"] = "other-task"
+                    self.catalog_file.write_bytes(json.dumps(data, indent=2).encode())
+                case "missing_catalog":
+                    self.catalog_file.unlink()
+            return farmed
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_then_corrupt)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_b4ffe580',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:111: AssertionError
+_ test_actual_post_write_custody_fault_cannot_return_success[missing_catalog] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_actual_post_write_custody4')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67B9D86E0>
+fault = 'missing_catalog'
+
+    @pytest.mark.parametrize(
+        "fault",
+        [
+            "missing_payload",
+            "altered_payload",
+            "whitespace_payload",
+            "altered_catalog",
+            "missing_catalog",
+        ],
+    )
+    def test_actual_post_write_custody_fault_cannot_return_success(tmp_path, monkeypatch, fault):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_then_corrupt(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            payload = self.repository.candidates_dir / f"{farmed[0].antibody_id}.json"
+            match fault:
+                case "missing_payload":
+                    payload.unlink()
+                case "altered_payload":
+                    data = json.loads(payload.read_bytes())
+                    data["description"] = "tampered after write"
+                    payload.write_bytes(json.dumps(data, indent=2).encode())
+                case "whitespace_payload":
+                    payload.write_bytes(payload.read_bytes() + b" ")
+                case "altered_catalog":
+                    data = self.repository.load_catalog()
+                    data["antibodies"][farmed[0].antibody_id]["source_task_id"] = "other-task"
+                    self.catalog_file.write_bytes(json.dumps(data, indent=2).encode())
+                case "missing_catalog":
+                    self.catalog_file.unlink()
+            return farmed
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_then_corrupt)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_b4ffe580',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:111: AssertionError
+_ test_consistent_files_cannot_hide_wrong_producer_correlation[source_run_id] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_consistent_files_cannot_h0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67B9BBC50>
+field = 'source_run_id'
+
+    @pytest.mark.parametrize("field", ["source_run_id", "source_task_id", "evidence_sha256"])
+    def test_consistent_files_cannot_hide_wrong_producer_correlation(tmp_path, monkeypatch, field):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_with_wrong_source(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            wrong = replace(farmed[0], **{field: "wrong-evidence"})
+            self.repository.save_antibody(wrong)
+            self.repository.update_catalog([wrong], run_id=run_id, task_id=task_id)
+            return [wrong]
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_with_wrong_source)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_df5422d3',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:201: AssertionError
+_ test_consistent_files_cannot_hide_wrong_producer_correlation[source_task_id] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_consistent_files_cannot_h1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67B8FD910>
+field = 'source_task_id'
+
+    @pytest.mark.parametrize("field", ["source_run_id", "source_task_id", "evidence_sha256"])
+    def test_consistent_files_cannot_hide_wrong_producer_correlation(tmp_path, monkeypatch, field):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_with_wrong_source(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            wrong = replace(farmed[0], **{field: "wrong-evidence"})
+            self.repository.save_antibody(wrong)
+            self.repository.update_catalog([wrong], run_id=run_id, task_id=task_id)
+            return [wrong]
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_with_wrong_source)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_df5422d3',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:201: AssertionError
+_ test_consistent_files_cannot_hide_wrong_producer_correlation[evidence_sha256] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_readback_guard_mutation_red/test_consistent_files_cannot_h2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B67BA01C80>
+field = 'evidence_sha256'
+
+    @pytest.mark.parametrize("field", ["source_run_id", "source_task_id", "evidence_sha256"])
+    def test_consistent_files_cannot_hide_wrong_producer_correlation(tmp_path, monkeypatch, field):
+        original = PharmacySeeder.farm_antibodies_from_defects
+    
+        def farm_with_wrong_source(self, defects, *, run_id, task_id):
+            farmed = original(self, defects, run_id=run_id, task_id=task_id)
+            wrong = replace(farmed[0], **{field: "wrong-evidence"})
+            self.repository.save_antibody(wrong)
+            self.repository.update_catalog([wrong], run_id=run_id, task_id=task_id)
+            return [wrong]
+    
+        monkeypatch.setattr(PharmacySeeder, "farm_antibodies_from_defects", farm_with_wrong_source)
+        result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND"], run_id="run-A", task_id="task-A"
+        )
+>       assert isinstance(result, Err)
+E       AssertionError: assert False
+E        +  where False = isinstance(Ok(value=('ab_general_obstruction_df5422d3',)), Err)
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:201: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_actual_post_write_custody_fault_cannot_return_success[missing_payload]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_actual_post_write_custody_fault_cannot_return_success[altered_payload]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_actual_post_write_custody_fault_cannot_return_success[whitespace_payload]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_actual_post_write_custody_fault_cannot_return_success[altered_catalog]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_actual_post_write_custody_fault_cannot_return_success[missing_catalog]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_consistent_files_cannot_hide_wrong_producer_correlation[source_run_id]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_consistent_files_cannot_hide_wrong_producer_correlation[source_task_id]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_consistent_files_cannot_hide_wrong_producer_correlation[evidence_sha256]
+8 failed, 12 passed in 1.28s

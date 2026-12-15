@@ -1,0 +1,35 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___ test_selection_excludes_receipt_snapshots_but_keeps_live_receipt_tests ____
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001A71E9C8C30>
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/oewas009-receipt_selection_red-fxwkzmt8/test_selection_excludes_receip0')
+
+    def test_selection_excludes_receipt_snapshots_but_keeps_live_receipt_tests(
+        monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+    ) -> None:
+        live = "omega_engine_woland/tests/spine/test_connection_matrix.py"
+        live_receipt = "omega_engine_woland/tests/receipts/test_reader.py"
+        live_module_test = "omega_engine_woland/tests/test_runtime.py"
+        snapshots = [
+            "receipts/review/test_snapshot.py",
+            "omega_engine_workflows_agents_skills/receipts/review/baseline_bytes/"
+            "omega_engine_woland/tests/spine/test_connection_matrix.py",
+            "omega_engine_woland/receipts/review/test_runtime.py",
+        ]
+        inventory = [live, live_receipt, live_module_test, *snapshots]
+        monkeypatch.setattr(pr_fast_gate, "_git", lambda *_args: "\n".join(inventory))
+        selected, changed = pr_fast_gate.select_tests(
+            tmp_path, [live, live_receipt, *snapshots, "omega_engine_woland/runtime.py"]
+        )
+>       assert selected == [live, live_receipt, live_module_test]
+E       AssertionError: assert ['omega_engin...t_runtime.py'] == ['omega_engin...t_runtime.py']
+E         
+E         At index 0 diff: 'omega_engine_woland/receipts/review/test_runtime.py' != 'omega_engine_woland/tests/spine/test_connection_matrix.py'
+E         Left contains 3 more items, first extra item: 'omega_engine_workflows_agents_skills/receipts/review/baseline_bytes/omega_engine_woland/tests/spine/test_connection_matrix.py'
+E         Use -v to get more diff
+
+omega_engine_operations\tests\cicd\test_pr_fast_gate.py:198: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/cicd/test_pr_fast_gate.py::test_selection_excludes_receipt_snapshots_but_keeps_live_receipt_tests
+1 failed in 0.46s

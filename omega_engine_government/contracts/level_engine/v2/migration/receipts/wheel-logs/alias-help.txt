@@ -1,0 +1,24 @@
+usage: level-engine [-h] [--workspace WORKSPACE] [--vendor VENDOR]
+                    [--output-dir OUTPUT_DIR] [--lean-root LEAN_ROOT]
+                    {gate,build,pins,lean,lifts,reach,preflight,injections} ...
+
+Installed Level Engine commands and one-release alias. AuthorityEffect: None.
+
+positional arguments:
+  {gate,build,pins,lean,lifts,reach,preflight,injections}
+    gate                Run selected local gates
+    build               Generate registry-v2 bindings and records in a new
+                        directory
+    pins                Read-only pin verification
+    lean                Generate, audit or build canonical Lean certificates
+    lifts               Replay the reading-ladder checks
+    reach               Verify preserved receiving-side receipts
+    preflight           Check generated target intake and grade rows
+    injections          Run mutation controls in a disposable package copy
+
+options:
+  -h, --help            show this help message and exit
+  --workspace WORKSPACE
+  --vendor VENDOR
+  --output-dir OUTPUT_DIR
+  --lean-root LEAN_ROOT

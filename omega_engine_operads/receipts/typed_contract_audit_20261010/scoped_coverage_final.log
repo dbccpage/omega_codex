@@ -1,0 +1,11 @@
+.................................................                        [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.13.11-final-0 _______________
+
+Name                                                                       Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------------------------------------
+omega_engine_workflows_agents_skills\application\typed_contract_audit.py     135      2    99%   319-320
+--------------------------------------------------------------------------------------------------------
+TOTAL                                                                        135      2    99%
+Coverage JSON written to file C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/typed_contract_audit_final_coverage.json
+49 passed in 3.66s

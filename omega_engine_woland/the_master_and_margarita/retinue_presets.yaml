@@ -1,0 +1,23 @@
+version: "1"
+presets:
+  all-anthropic:
+    description: "All Anthropic Claude model family across all tiers"
+    tiers:
+      tier_frontier: "anthropic/claude-3.7-sonnet"
+      tier_reasoning: "anthropic/claude-3.7-sonnet:thinking"
+      tier_standard: "anthropic/claude-3.5-sonnet"
+      tier_fast: "anthropic/claude-3.5-haiku"
+  cross-family:
+    description: "Frontier Anthropic builder/judge with OpenAI reasoning/standard and Google fast tiers"
+    tiers:
+      tier_frontier: "anthropic/claude-3.7-sonnet"
+      tier_reasoning: "openai/o3-mini"
+      tier_standard: "openai/gpt-4o"
+      tier_fast: "google/gemini-2.5-flash"
+  cheap-falsifiers:
+    description: "Cost-optimized falsifier retinue with DeepSeek reasoning and Gemini fast tiers"
+    tiers:
+      tier_frontier: "anthropic/claude-3.5-sonnet"
+      tier_reasoning: "deepseek/deepseek-r1"
+      tier_standard: "openai/gpt-4o-mini"
+      tier_fast: "google/gemini-2.5-flash-lite"

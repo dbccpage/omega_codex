@@ -1,0 +1,68 @@
+{
+  "schema_version": "oeop.typed-planning-baseline.v1",
+  "authority_effect": "None",
+  "admission": "Unadmitted",
+  "source_base_revision": "61bb44bfdb9be097540174bdc7dc2b9f1ec674e3",
+  "research_report": {
+    "path": "C:/Users/a343o/Downloads/deep-research-report.md",
+    "sha256": "8af282d290200ff4d493c6f2dad2aaaab7ac7b4c1bb78eb31d186ae84f284629"
+  },
+  "resource_binding": {
+    "path": "omega_engine_operads/rules/engineering/rl_python_contracts_and_runtime_invariants.md",
+    "lesson_source_revision": "827d3b47743393a96441751de40e1b4be2b33d9e",
+    "expected_sha256": "de8e9aeb7dc0e074b6dd393b52b418d049ea5676b8dfe8e603128922d6e56fcf",
+    "observed_clean_sha256": "de8e9aeb7dc0e074b6dd393b52b418d049ea5676b8dfe8e603128922d6e56fcf",
+    "disposition": "Committed source matches existing lesson pin; dirty-workspace bytes were preserved and no digest was replaced."
+  },
+  "source_sha256": {
+    "omega_engine_operads/contracts/claim_hygiene_v1.py": "192eeef214e37dfa59a12365bd211c1a73807fa4fc2610bc156cd96b52341e60",
+    "omega_engine_operads/catalog/contracts/v1/glossa_prose.json": "4ec4dcb47afb362b1ea79407daf382fd19804c4708099791054ef96f70d07ccf",
+    "omega_engine_operads/catalog/contracts/v1/glossa_code.json": "887d5b9d86fc419e45c923241b2916a47f9895f65a44b2529f56c995ecfe910a",
+    "omega_engine_operads/catalog/contracts/v1/glossa_merge.json": "da7d2d916f64e060bf14a77affd5e815c2ec04c7f06ca1188effdfbb51466915",
+    "omega_engine_operads/catalog/contracts/v1/glossa_replacements.json": "f64b56982c74b21815b0f9decdcf739a7e966488aefe6d5642c8666d1342da1d",
+    "omega_engine_operads/catalog/contracts/v1/glossa_report.json": "ce2934b89365fca902dbf3447904b984623fe1d5d18876375b82b9ca02fe80a1",
+    "omega_engine_operads/infrastructure/claim_hygiene_family.py": "fcb3f929e2861e108ea30f20050700773952a07b6eeca037574f8b95000e9d98",
+    "omega_engine_operads/application/workflow_syntax.py": "f583f8a557917bcc217a39a8916ae794b3c63e3ff0f15d1e44453a2382c52f77",
+    "omega_engine_woland/infrastructure/claim_hygiene_runtime.py": "2ac2b81a0a03589b7211937c638d0ccc0012baa609325e45d7430c74fd6363d5",
+    "omega_engine_operads/tests/unit/test_claim_hygiene_family.py": "46e9397cd726af060385f04ef17715924f9f428a251440978431ab18c4792101",
+    "omega_engine_operads/domain/value_objects/planning.py": "6ecbd2b8e6be779d950e62ca03605c79a2cf1d1232ee7a7da9d7fc76b5dad5d9",
+    "omega_engine_operads/contracts/workflow_planning_v1.py": "ae6f862deafdc71d330475c0ac3c44df1e615e6df77c07e3cd8dfacc831b9027",
+    "omega_engine_operads/application/workflow_planner.py": "3ab1677b58c336df43ee02cc35f8da06e6b91eb220cadf6948cf4d8f1061e7a2",
+    "omega_engine_operads/tests/unit/test_workflow_planning.py": "e7b9685633b805b9a5d4c67650c157f1d275e15324639f1a427773e686cf350c",
+    "omega_engine_operads/frontend/cli/main.py": "2e64f6ecb59142b3465c9756c56721644d0cba98d29309ca4333ded352ec5aa4",
+    "omega_engine_operads/frontend/cli/workflow_cli.py": "ab7a82ea717e9548c79e72300a300b071147cb02ae2d1b49b90daf46ab1594c0",
+    "omega_engine_operads/catalog/claim_hygiene_pilot_v1.json": "ad24bf0abc529ae987f356a65f6e7566e5f8bf29806b85ae3dd6a6938b069aa0",
+    "omega_engine_operads/contracts/workflow_comparison_v1.py": "7048900006bada068705a8826161f95f8ad329f38ef1d0da1bd31f782fbbe6a8",
+    "omega_engine_woland/infrastructure/workflow_comparison.py": "c210f3495c1f162971a1d98e0a1c64f0a8c5c05f85e5ae4d42795158ff6f0592",
+    "omega_engine_woland/infrastructure/workflow_comparison_replay.py": "15a1099d15e5f3c09c5ef0cd5733712b38ff8a2ae5055f18ae66cda40802ccd8",
+    "omega_engine_operads/tests/unit/test_claim_hygiene_execution.py": "65b2c03d19fdc6a69937b82ee4163bdc62ab0fa895fc8d1168f4cf928b478c39",
+    "omega_engine_operads/tests/unit/test_planning_cli.py": "629596dedfc61ef4d4294787818afb2d39bfff33c199f1dc6521acbf89471ab8",
+    "omega_engine_operads/tests/unit/test_workflow_comparison_budget.py": "4f7919b01d8eee31cdd93b866691f41e19c6006cb4d63273d1a264f8f9a1ee90"
+  },
+  "validation": {
+    "focused_python_tests": 123,
+    "failures": 0,
+    "post_capture_planner_refactor_tests": 18,
+    "native_kernel_tests": 32,
+    "native_kernel_command": "cargo test -p omega_operad_theory --test kernel_tests --test canonical_parity --test operad_term_unit -j 1 --offline",
+    "broader_native_command": "cargo test -p omega_operads --lib -j 1 --offline",
+    "broader_native_status": "BLOCKED_BY_UNCHANGED_DEPENDENCY_COMPILATION_ERRORS",
+    "broader_native_errors": [
+      "omega_functional/src/factory.rs:214,232: evaluate_evidence and populate_evidence_refs are not BaseFunctionalKernel trait members",
+      "omega_functional/src/operator_trace_closure.rs:308: missing Matrix type",
+      "omega_functional/src/factory.rs:267,286: missing methods",
+      "omega_functional/src/path_error.rs:120: BasicMatrix::from_vec unavailable"
+    ],
+    "governance": {
+      "domain_inward_dependencies": "PASS",
+      "test_isolation": "PASS_AFTER_SANDBOX_TEMP_RETRY",
+      "git_release_checker": "PASS",
+      "clean_architecture": "FOUR_PREEXISTING_IMPORT_VIOLATIONS_IN_OMEGA_ENGINE_OPERATIONS"
+    },
+    "native_summary_evidence": "Recorded tool-output summary; broader native and architecture failure paths had no Git diff.",
+    "full_repository_success": false
+  },
+  "native_host_source_revision": null,
+  "native_host_note": "Python/native integration used the existing binary identified in run receipts. Its build revision was not independently established; the fresh broader build was blocked.",
+  "scope": "First-release code and bounded evidence only. Live comparison is incomplete; graph wiring and trainable semantics are subsequent releases."
+}

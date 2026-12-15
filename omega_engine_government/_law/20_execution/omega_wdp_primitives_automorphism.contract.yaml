@@ -1,0 +1,27 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_automorphism:v1.0.0
+title: 'Primitive — **automorphism group** and **pair orbits**: the state''s own symmetry.  Crate
+  boundary: coda-iso.  Source:...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/automorphism.rs
+module: primitives::automorphism
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::automorphism
+  file: crates_rs/omega_wdp/src/primitives/automorphism.rs
+symbols:
+- automorphisms
+- pair_orbits
+owns:
+- automorphisms
+- pair_orbits
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

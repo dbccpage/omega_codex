@@ -1,0 +1,46 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_regime:v1.0.0
+title: 'Sort 3 — **Regime**: admitted state, and nothing else.  Crate boundary: coda-carrier.  Source:
+  `code/derivation/model...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/regime.rs
+module: primitives::regime
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::regime
+  file: crates_rs/omega_wdp/src/primitives/regime.rs
+symbols:
+- FormId
+- Args
+- Inst
+- new
+- Regime
+- data
+- forms
+- insts
+- rules
+- reqs
+- genesis
+- n_data
+- n_forms
+- marks
+- has_mark
+owns:
+- form_id
+- args
+- inst
+- new
+- regime
+- data
+- forms
+- insts
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

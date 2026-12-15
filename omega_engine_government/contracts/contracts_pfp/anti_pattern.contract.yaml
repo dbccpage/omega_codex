@@ -1,0 +1,84 @@
+# =============================================================================
+# OMEGA ENGINE CANONICAL SYSTEM CONTRACT
+# Schema Version: omega.contract.v2
+# AuthorityEffect: None
+# =============================================================================
+# COMPILE-TIME ENFORCED by omega_symbol_game_runtime/build.rs via the shared engine at
+# omega_engine/crates_rs/contract_shapes_build.rs. Adding, removing or renaming
+# a field without amending this contract is a COMPILE ERROR.
+# =============================================================================
+
+schema_version: omega.contract.v2
+contract_id: "urn:omega:packet:symbol_game:anti_pattern:v1.0.0"
+title: "Anti-Pattern"
+kind: "packet_contract"
+layer: "40_packets"
+role: "PacketSpecification"
+status: active
+council_owner: "L3_logos_techne"
+
+descriptor:
+  authority_effect: None
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: true
+  clean_architecture_layer: domain
+  refusals:
+    may_emit: ["FW-UNKNOWN-FIELD"]
+
+doctrine:
+  summary: >-
+    One catalog anti-pattern: its triggers, phrases, opposed pairs and the healthy operation that repairs it.
+  invariants:
+    - "The shape declared here is the shape of AntiPattern in omega_symbol_game_runtime/src/catalog.rs, enforced at compile time by an exhaustive destructure."
+    - "The type declares deny_unknown_fields; the generated serde test checks that an undeclared field is refused."
+    - "Field pairs carries #[serde(default)]."
+    - "Field triggers carries #[serde(default)]."
+    - "Field phrases carries #[serde(default)]."
+    - "Field unless carries #[serde(default)]."
+    - "Field min_distinct carries #[serde(default)]."
+  non_roles:
+    - "authority_source"
+    - "promotion_granter"
+  required_negative_capabilities:
+    - no_self_certification
+    - no_implicit_authority_upgrade
+
+structure:
+  language: rust
+  rust_crate: omega_symbol_game_runtime
+  rust_module: catalog
+  rust_type: "AntiPattern"
+  form: struct
+  serde:
+    deny_unknown_fields: true
+    field_attributes_checked: true
+  fields:
+    - name: id
+      rust_type: "String"
+    - name: name
+      rust_type: "String"
+    - name: kind
+      rust_type: "String"
+    - name: weight
+      rust_type: "u64"
+    - name: pfp_class
+      rust_type: "Option<String>"
+    - name: explanation
+      rust_type: "String"
+    - name: pairs
+      rust_type: "Vec<OpposedPair>"
+      serde: ['default']
+    - name: triggers
+      rust_type: "Vec<String>"
+      serde: ['default']
+    - name: phrases
+      rust_type: "Vec<String>"
+      serde: ['default']
+    - name: unless
+      rust_type: "Vec<String>"
+      serde: ['default']
+    - name: min_distinct
+      rust_type: "Option<usize>"
+      serde: ['default']
+    - name: healthy
+      rust_type: "String"

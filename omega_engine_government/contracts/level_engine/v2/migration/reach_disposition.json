@@ -1,0 +1,188 @@
+{
+  "authority_effect": "None",
+  "baseline": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+  "rows": [
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/__init__.py",
+      "destination_sha256": "161cbb924579775fe4c5d2aeaf3f8cfc4b1d9352452a2a5e4664af82f7e9f017",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/__init__.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/__init__.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/__init__.py",
+      "source_bytes": 827,
+      "source_sha256": "161cbb924579775fe4c5d2aeaf3f8cfc4b1d9352452a2a5e4664af82f7e9f017"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/canonical.py",
+      "destination_sha256": "7e1837414cea045ffa83984e40598fcd4c2133164198a93311e14ba562d759eb",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/canonical.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/canonical.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/canonical.py",
+      "source_bytes": 5079,
+      "source_sha256": "7e1837414cea045ffa83984e40598fcd4c2133164198a93311e14ba562d759eb"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/cli.py",
+      "destination_sha256": "4cd4571302482c4c69be3f4906065a36637f6bf78614f43cd637c1c7cabae2d5",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/cli.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/cli.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/cli.py",
+      "source_bytes": 4409,
+      "source_sha256": "908a09aadb010dbaab9002f009a5d71e8f7a761aa0b6ad9966e9b62dbe4ac3d2"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/codes.py",
+      "destination_sha256": "59cde666c5d57ee528ef71cfb2f7eaf4f12c97b60c6b21b0515e4e462760d5f2",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/codes.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/codes.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/codes.py",
+      "source_bytes": 5918,
+      "source_sha256": "59cde666c5d57ee528ef71cfb2f7eaf4f12c97b60c6b21b0515e4e462760d5f2"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/gates.py",
+      "destination_sha256": "6f70fab41c9c02e62c625a4cea7aa5981f1bd9f44329bba8d84b7330cb59ee4d",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/gates.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/gates.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/gates.py",
+      "source_bytes": 1247,
+      "source_sha256": "ded35913e4e2fa3509a6e877cf7cd2cfccdae8bd2de37c77a57d4d5e8c43a5cd"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/ledger.py",
+      "destination_sha256": "780acffd55d836eb06ac02badf60ad7f6219e2a09e5e2d708caea85dc868326e",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/ledger.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/ledger.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/ledger.py",
+      "source_bytes": 9373,
+      "source_sha256": "780acffd55d836eb06ac02badf60ad7f6219e2a09e5e2d708caea85dc868326e"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/pins.py",
+      "destination_sha256": "270dfe5ce3700e8fd1d071298c6214d1a4be4c83dcec67af0b3372667ae3044c",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/pins.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/pins.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/pins.py",
+      "source_bytes": 1842,
+      "source_sha256": "ecf9dd018188ad45466d72ade5c9976127e868d85ccb91833c73444971ec3195"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/receipt.py",
+      "destination_sha256": "eca65386f007912a71bec0c8710d6c031c0aa553a98088d992974c1344684016",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/receipt.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/receipt.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/receipt.py",
+      "source_bytes": 39081,
+      "source_sha256": "eca65386f007912a71bec0c8710d6c031c0aa553a98088d992974c1344684016"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/schema.py",
+      "destination_sha256": "e3d81cde6549e720ee570e074b27107817483876c63db5706259b5f5d949b760",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/schema.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/schema.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/schema.py",
+      "source_bytes": 4011,
+      "source_sha256": "e3d81cde6549e720ee570e074b27107817483876c63db5706259b5f5d949b760"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/stage_registry.py",
+      "destination_sha256": "d9ad19d110a76f9e5da5ed630d8698d4bc66ceba5c10b35537b1a57a3a22534f",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/stage_registry.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/stage_registry.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/stage_registry.py",
+      "source_bytes": 3805,
+      "source_sha256": "095c4118504ec3e54e07af11c104836eb65cbe7858e4753d67dc35e8429db6ba"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/targets.py",
+      "destination_sha256": "52e147ea2ae4b50a3db61f944782784131a002ef731b1ad038bdad445edff558",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/targets.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/targets.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/targets.py",
+      "source_bytes": 8307,
+      "source_sha256": "52e147ea2ae4b50a3db61f944782784131a002ef731b1ad038bdad445edff558"
+    },
+    {
+      "destination": "omega_engine_symbol_game/infrastructure/tower_research/reach/transport.py",
+      "destination_sha256": "97bd5e9cdaa28728127cff9bb7390464d88b33c0b448c00218bb881a9a9c0fda",
+      "handling": "REPLACED_BY_PACKAGE_API",
+      "historical_archive": "omega_engine_governance/contracts/level_engine/v2/migration/historical/reach/transport.py.source",
+      "historical_resolution": {
+        "path": "research/mssn_sn_tower/code/python/reach/transport.py",
+        "revision": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+        "version": "v1"
+      },
+      "owner": "omega_engine_symbol_game",
+      "source": "research/mssn_sn_tower/code/python/reach/transport.py",
+      "source_bytes": 14528,
+      "source_sha256": "97bd5e9cdaa28728127cff9bb7390464d88b33c0b448c00218bb881a9a9c0fda"
+    }
+  ],
+  "schema": "level-engine.reach-disposition.v2",
+  "scope": "research/mssn_sn_tower/code/python/reach/*.py only; historical receiving-side evidence is unchanged"
+}

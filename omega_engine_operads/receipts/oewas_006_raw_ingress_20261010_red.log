@@ -1,0 +1,78 @@
+   Compiling num-integer v0.1.47
+   Compiling serde_json v1.0.151
+   Compiling num-bigint v0.4.8
+   Compiling num-rational v0.4.2
+   Compiling omega_prompt_civilization v0.1.0 (C:\Users\a343o\.codex\worktrees\oewas-002-workflow\the_symbol_game\omega_engine\crates_rs\omega_prompt_civilization)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 16.93s
+     Running tests\pharmacy_raw_binding_contract.rs (C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/target\debug\deps\pharmacy_raw_binding_contract-24bba29bf72b0d6a.exe)
+
+running 17 tests
+test invalid_json_is_a_typed_refusal_with_fresh_recovery ... ok
+test bomless_utf16_retains_the_existing_error_variant ... ok
+test arbitrary_precision_numbers_keep_the_existing_value_contract ... ok
+test bom_retains_the_existing_error_variant ... ok
+test invalid_utf8_retains_the_existing_error_variant ... ok
+test scalar_and_container_values_remain_accepted ... ok
+test raw_normalized_and_semantic_digests_follow_their_distinct_byte_contracts ... ok
+test unique_escaped_nested_authority_uses_the_public_ingestion_port ... ok
+test unique_keys_are_local_to_each_object ... ok
+test unique_neutral_persona_remains_healthy ... ok
+test duplicate_recovery_requires_new_unambiguous_bytes ... FAILED
+test duplicate_reverse_order_is_also_refused ... FAILED
+test duplicate_nested_keys_are_refused_in_maps_and_arrays ... FAILED
+test duplicate_neutral_keys_are_refused_too ... FAILED
+test duplicate_persona_cannot_erase_authority ... FAILED
+test duplicate_identical_values_are_still_ambiguous ... FAILED
+test duplicate_escaped_key_cannot_erase_authority ... FAILED
+
+failures:
+
+---- duplicate_recovery_requires_new_unambiguous_bytes stdout ----
+
+thread 'duplicate_recovery_requires_new_unambiguous_bytes' (30340) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+
+---- duplicate_reverse_order_is_also_refused stdout ----
+
+thread 'duplicate_reverse_order_is_also_refused' (2688) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+
+---- duplicate_nested_keys_are_refused_in_maps_and_arrays stdout ----
+
+thread 'duplicate_nested_keys_are_refused_in_maps_and_arrays' (29660) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+
+---- duplicate_neutral_keys_are_refused_too stdout ----
+
+thread 'duplicate_neutral_keys_are_refused_too' (20752) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+
+---- duplicate_persona_cannot_erase_authority stdout ----
+
+thread 'duplicate_persona_cannot_erase_authority' (25580) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+
+---- duplicate_identical_values_are_still_ambiguous stdout ----
+
+thread 'duplicate_identical_values_are_still_ambiguous' (23004) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- duplicate_escaped_key_cannot_erase_authority stdout ----
+
+thread 'duplicate_escaped_key_cannot_erase_authority' (1800) panicked at omega_prompt_civilization\tests\pharmacy_raw_binding_contract.rs:18:22:
+Expected duplicate-key JsonSyntax, got Ok(())
+
+
+failures:
+    duplicate_escaped_key_cannot_erase_authority
+    duplicate_identical_values_are_still_ambiguous
+    duplicate_nested_keys_are_refused_in_maps_and_arrays
+    duplicate_neutral_keys_are_refused_too
+    duplicate_persona_cannot_erase_authority
+    duplicate_recovery_requires_new_unambiguous_bytes
+    duplicate_reverse_order_is_also_refused
+
+test result: FAILED. 10 passed; 7 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p omega_prompt_civilization --test pharmacy_raw_binding_contract`
