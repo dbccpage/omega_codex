@@ -28,7 +28,7 @@ The exposure predicate, the length-2 Pfaffian products, and the 8-edge enumerati
 
 ### Resource accounts
 
-Unordered terminal pairs are \(M(M-1)/2\). The value is 6 at \(M=4\), 3 at \(M=3\), and 0 at \(M=1\). Positivity at 4 is not positivity at every \(M\). The octahedron puncture mass was not recomputed.
+Unordered terminal pairs are \(M(M-1)/2\). The value is 6 at \(M=4\), 3 at \(M=3\), and 0 at \(M=1\). Positivity at 4 is not positivity at every \(M\). The octahedron puncture mass was not recomputed. The three returned values are Lean declarations in `lean4/UnorderedPairs.lean` (`unordered_pairs_values`), with the general positivity theorem `unordered_pairs_pos` for every \(M\ge 2\).
 
 For an account \((N,d,B_{\mathrm{dec}},\lambda_{\mathrm{burst}},\mathrm{depth},P_{\mathrm{cool}})\),
 
@@ -50,9 +50,13 @@ Each of relativization, natural proofs, and algebrization, called with no proof 
 
 For a unique marked index in a domain of size \(n\ge 1\), the counting argument says that \(n-1\) adaptive classical queries suffice and \(n-2\) do not: after \(n-1\) misses one index remains, and after at most \(n-2\) misses at least two remain. The code of `counting_bound_suffices` returns whether the budget is at least \(n-1\). It does not execute the off-mark move. `some_strategy_works` recurses only on misses and agrees with that criterion for every budget from 0 through \(n\), for each \(n\) from 1 through 6. The query status is those six returned booleans, together with the returned values of budgets 2 and 3 at \(n=4\). At \(n=7\) both the enumeration and `some_strategy_works` raise `enumeration_ceiling_n_6`. The scan is not a quantum query lower bound. `quantum_query_lower_bound` raises. Domain 0 raises `ValueError` before that refusal.
 
+The size-abstracted miss-only recursion is also a Lean declaration: `searchWins_matches_counting_criterion` in `lean4/UniqueMarkQuery.lean` proves that the recursion agrees with the counting criterion for every domain size \(n\ge 1\) and every budget, inside the package `QuantumComputingPaper` (Core Lean v4.33.0, zero Mathlib). The abstraction is on the candidate count: after a miss, every remaining set of the same size presents the same recursion, and no index choice is executed. The six recorded booleans and the budget split at \(n=4\) are the closed instances `six_domains_agree`, `n4_budget_two_misses`, and `n4_budget_three_wins`.
+
 `factoring_in_p(None)` returns false, and that returned value is the stored detail. A dict of claimed factors is refused. Passing `device_failed` as true or false does not change either outcome. The factoring half of `QC-H3B-02` stays open. The classical-query half is `EXACT_FINITE_CHECK`, the one-gate half is `EXACT_FINITE_CHECK`, and the quantum-query half is `NOT_DERIVED`.
 
 The one integer gate is \(K=\begin{pmatrix}1&1\\1&-1\end{pmatrix}\). Applying \(K\) to \((1,0)\) produces \((1,1)\). The Born weights of that image are \(1/2,1/2\). The same weight function on \((1,0)\) returns \(1,0\). The one \(2\times 2\) product gives \(K^\top K=2I\) and \(KXK=2Z\). That is one gate. It is not the Gottesman–Knill theorem.
+
+The one gate is also a Lean declaration: `lean4/HadamardGate.lean` reconstructs it from the vendored blueprint `fm/lean/External/LeanQuantum-main` (inQWIRE/LeanQuantum, MIT; `Quantumlib/Data/Gate/Basic.lean` `hadamard`) under the Track A intake policy — the normalized complex matrix there, the unnormalized integer matrix here. `K_applied_to_zero_basis`, `K_gram_is_two_identity`, and `K_times_X_times_K_is_two_Z` are closed `decide` proofs, `K_gram_is_not_the_identity` records that the integer carrier is unnormalized, and `born_weights_of_the_image` / `born_weights_of_the_zero_state` store the Born weights as the reduced pairs `(1, 2)` and `(1, 1)`.
 
 ### Regime cells
 
@@ -69,6 +73,12 @@ From the repository root:
 ```powershell
 $env:PYTHONPATH = "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python;atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/code"
 python -m pytest atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/code/tests/test_qc_computation.py -q --tb=short
+```
+
+The Lean declarations are the package `QuantumComputingPaper` (Core Lean v4.33.0, zero Mathlib):
+
+```powershell
+lake -d atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/lean4 build QuantumComputingPaper
 ```
 
 The Gaussian checks of §8 in the Majorana manuscript are a different file:
