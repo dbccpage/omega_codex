@@ -1,14 +1,14 @@
 ---
 title: "One"
 author: "Jeremy H. Carroll"
-version: "v0.0.0.8"
+version: "v0.0.0.9"
 authority_effect: "None"
 ---
 
 # One
 
 **Author:** Jeremy H. Carroll  
-**Version:** v0.0.0.8  
+**Version:** v0.0.0.9  
 **AuthorityEffect:** None.
 
 Nothing further follows.
@@ -311,6 +311,18 @@ The transcript investigates stable observational refinement, descent, universal 
 
 **Lean / Rust / Receipt Pointers.** [Original research transcript](docs/one_ring_to_rule_them_all.md), ledger rows `ONE-EXT-RING` and `ONE-C01` through `ONE-C05`. No new Lean or Rust receipt.
 
+# ONE-EXT-LATER: What a later demand can distinguish
+
+**Statement.** Let \(c:X\to C\) be a code for a supplied finite presentation, and require a decoder only on realized codes. Every binary demand \(d:X\to\{0,1\}\) factors through \(c\) if and only if \(c\) is injective. If \(c(x)=c(y)\) for distinct \(x\) and \(y\), the indicator of \(\{x\}\) separates them, so that demand does not factor. If \(c\) is injective, each realized code names its source, and the scan in [`lean4/LaterDemand.lean`](lean4/LaterDemand.lean) returns the demand at that source. Every genuine merge therefore has an explicit separating demand. Whether that demand is admitted is a further commitment. The saying supplies neither \(X\) nor a family of demands. This is a boundary inside a supplied host. It is not a denotation of the saying.
+
+**Holds On (Terms).** A supplied finite source `Fin n`, a supplied code into a type with decidable equality, and an arbitrary function from that source to `Bool`. Decoding is equality of the decoder with the demand on realized codes. Unrealized codes are not constrained.
+
+**Discharges / Extends.** Discharges nothing of the saying. It does not discharge ONE-SAY-01. It answers, inside the supplied host, which later demands still see a merge. The [last-compression note](../ANA-668-ALEPH/docs/debate_20261215/last_compression.md) records the coarsest code for one fixed list of demands. The quantifier here is over demands that are allowed to arrive later.
+
+**Counterexamples / Excluded Scope.** countermodel: equality of two visible bits has boundary counts \((1,0,0,1)\) in the order \(00,01,10,11\). One free hidden bit doubles the realized states and the counts become \((2,0,0,2)\). Every visible feasibility bit survives, because a count is positive in the same four positions. An exact counting demand sees \(1\) become \(2\) and detects the erasure. Scaling the count vector by two changes those numerical values and does not change its equivalence kernel on the four visible inputs, since multiplication by two is injective on the nonnegative integers. [`_ow/one/gemini_03.md`](../../../../_ow/one/gemini_03.md) marks this pair `Obs_N = NO` because the tuples differ. The kernel does not differ. obstructs: reading the indicator separation as a consequence of the saying, and reading a change of numerical values as a change of kernel.
+
+**Lean / Rust / Receipt Pointers.** [`lean4/LaterDemand.lean`](lean4/LaterDemand.lean), theorem `every_binary_demand_factors_iff_injective`. Elaborated with `lean -DwarningAsError=true` on `leanprover/lean4:v4.33.0`. `#print axioms` reports `propext` and `Quot.sound`. No `sorry`. No `Classical.choice`. The file is not imported by [`lean4/One.lean`](lean4/One.lean), and the twelve-reading census is unchanged. The count pair and the scaled kernel are checked in [ANA-668-ALEPH/code/test_observation_construction.py](../ANA-668-ALEPH/code/test_observation_construction.py), test `test_hidden_bit_changes_counts_and_preserves_the_kernel`. The saying crate `code/one` was not extended.
+
 ## Assumptions that enter
 
 1. A host is used to write the boundary. Lean `Init` at the toolchain in [`lean4/lean-toolchain`](lean4/lean-toolchain), and a Rust crate with no dependencies. The host is not what follows from the saying.
@@ -325,10 +337,11 @@ The transcript investigates stable observational refinement, descent, universal 
 10. The statements indexed in the claim ledger were copied from the two Lift. Forget. notes and are not premises of the reading. They use carriers, monoids, quotients, and categories. Those are outside the present terms. The index remains. It is not a premise.
 11. ONE-EXT-RES records a model reply. The reply is not a premise of the reading and not a check of the sketches.
 12. ONE-EXT-RING records the prompt's obstruction list, the review's three formulations, and the open problems. The file's label is not the saying. The review's claim that the Gemini section is empty is false of the file and is not used.
+13. ONE-EXT-LATER quantifies over later binary demands on a supplied finite code. The code, the source, and the demands are extra inputs. They do not follow from the saying. The separating indicator is a host demand. Admitting it is a further commitment.
 
 ## What this does not say
 
-The manuscript does not identify the saying with a thing, with `Unit`, or with the empty type. It does not produce a place, a time, a numeral, a set, a type, or a speaker from the saying. It does not continue into \(S(n)\) or an observer. The carried external statements are not a denotation of the saying. The label Lift. Forget. Refuse. is not the saying. The review's verdict that a rule selects relative to a doctrine is not a host theorem. `AuthorityEffect` stays None.
+The manuscript does not identify the saying with a thing, with `Unit`, or with the empty type. It does not produce a place, a time, a numeral, a set, a type, or a speaker from the saying. It does not continue into \(S(n)\) or an observer. The carried external statements are not a denotation of the saying. ONE-EXT-LATER is a theorem about a supplied finite code. It is not a theorem of the saying. The label Lift. Forget. Refuse. is not the saying. The review's verdict that a rule selects relative to a doctrine is not a host theorem. `AuthorityEffect` stays None.
 
 The saying stands. The host stops where a constructor would have to be entered in order to go on.
 
@@ -340,7 +353,15 @@ Toolchain file: `leanprover/lean4:v4.33.0`. Command, from `lean4/`:
 lake env lean -DwarningAsError=true One.lean
 ```
 
-Exit 0. For each theorem in the `#print axioms` census — `nothing_follows`, `exposure_at_least`, `exposure_attained`, `fieldless_unique`, `fieldless_no_two_cases`, `fieldless_not_empty`, `fieldless_roundtrip`, `unit_roundtrip`, `numerals_not_fixed`, `reports_not_fixed`, `fieldless_no_irrefl_witness`, `continuation_not_fixed`, `host_check_selects_neither`, `fieldless_ledger_still_selects_neither`, `HostMark.token_unique`, `HostMark.no_two_cases`, `HostMark.presentation_not_empty` — the elaborator reported that the theorem does not depend on any axioms. No `sorry`. The list equalities are `rfl` in the same file. The names in Carried external statements are not in that census.
+Exit 0. For each theorem in the `#print axioms` census — `nothing_follows`, `exposure_at_least`, `exposure_attained`, `fieldless_unique`, `fieldless_no_two_cases`, `fieldless_not_empty`, `fieldless_roundtrip`, `unit_roundtrip`, `numerals_not_fixed`, `reports_not_fixed`, `fieldless_no_irrefl_witness`, `continuation_not_fixed`, `host_check_selects_neither`, `fieldless_ledger_still_selects_neither`, `HostMark.token_unique`, `HostMark.no_two_cases`, `HostMark.presentation_not_empty` — the elaborator reported that the theorem does not depend on any axioms. No `sorry`. The list equalities are `rfl` in the same file. The names in Carried external statements are not in that census. `ONE-EXT-LATER` is not in it either.
+
+A separate file, from `lean4/`:
+
+```text
+lean -DwarningAsError=true LaterDemand.lean
+```
+
+Exit 0, with `-DwarningAsError=true`, on the same toolchain. `every_binary_demand_factors_iff_injective` and `scanFrom_found` depend on `propext` and `Quot.sound`. They do not depend on `Classical.choice`. No `sorry`. This file was not added to the saying census, and `One.lean` does not import it.
 
 No Lean or Cargo process was running before these checks. The package has no Lake dependencies (`lake-manifest.json` lists none). Aleph was not built.
 
