@@ -1,0 +1,31 @@
+import QcH103
+
+#print axioms QcH103.no_decoder_of_collision
+#print axioms QcH103.local_collision
+#print axioms QcH103.parity_separates
+#print axioms QcH103.twist_separates
+#print axioms QcH103.no_local_decoder
+#print axioms QcH103.no_threshold_decoder
+#print axioms QcH103.twist_decoder_recovers
+#print axioms QcH103.joint_decoder_recovers
+#print axioms QcH103.twist_injective
+#print axioms QcH103.total_eq
+#print axioms QcH103.marginalX_eq
+#print axioms QcH103.marginalY_eq
+#print axioms QcH103.marginals_constant
+#print axioms QcH103.xorFlip_eq
+#print axioms QcH103.bothFlip_excess
+#print axioms QcH103.covarianceNumerator_eq
+#print axioms QcH103.factorizes_iff
+#print axioms QcH103.admissible_iff
+#print axioms QcH103.independent_case
+#print axioms QcH103.correlated_case
+#print axioms QcH103.anticorrelated_case
+#print axioms QcH103.inadmissible_outside
+#print axioms QcH103.undercount_of_pos
+#print axioms QcH103.no_undercount_of_nonpos
+#print axioms QcH103.bothFlip_le_of_le
+#print axioms QcH103.marginal_collision
+#print axioms QcH103.bothFlip_separates
+#print axioms QcH103.no_marginal_decoder
+#print axioms QcH103.joint_weights_decoder_recovers
