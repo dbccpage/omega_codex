@@ -24,6 +24,6 @@
   "unverified_references": "no-response",
   "finish_reason": "unknown",
   "exit_code": 1,
-  "stdout_path": "receipts/stdout/R6_adversarial_review__fugu-ultra-v2.0.txt",
+  "stdout_path": "receipts/failures/R6_fugu_timeout.txt",
   "ok_line": ""
 }

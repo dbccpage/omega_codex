@@ -42,4 +42,4 @@ Reasoning tokens: unknown. No sum is reported.
 Cost values present: 0, unknown-cost.
 Calls: 26. Second-wave calls: 6.
 
-Preserved failures under receipts/failures/ are not in the table. They include R1 Muse and R1 Flint empty bodies at max-tokens 6000, R2 Super truncated at 12000, R5 Flint empty at 16000, and the Fugu timeout copy. The live Fugu receipt is in the table.
+Preserved failures under receipts/failures/ are not in the table. Each receipt names that invocation's own stdout, and the truncated R2 Super receipt names `receipts/failures/R2_super_truncated_12000.md` (digest 7855cc2aa54a062f28f34111a79041e6a23203074f5b493cd23f9c661e28c001), not the later retry. Counts copied from those logs: R1 Muse 3879/6169, R1 Flint 3793/6000, R2 Super 4158/12000, R5 Flint 3849/16000, provider cost 0. Fugu stays unknown-cost. Reasoning tokens stay unknown. The live Fugu receipt is in the table.
