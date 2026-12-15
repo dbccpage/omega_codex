@@ -39,8 +39,8 @@ import Aleph.«0.4.0.0.0.CyclePeriod»
 
 
 def imports_of(path: Path) -> list[str]:
-    text = dag.blank_noncode(path.read_text(encoding="utf-8"))
-    return re.findall(r"(?m)^import\s+(\S+)", text)
+    imports, _ = dag.header_imports(path.read_text(encoding="utf-8"))
+    return [entry["name"] for entry in imports]
 
 
 def module_name(root: Path, path: Path) -> str:
@@ -237,6 +237,17 @@ def refuse_holes(returncode: int, output: str) -> None:
 
 
 def self_test() -> None:
+    with tempfile.TemporaryDirectory(prefix="lean-import-test-") as tmp:
+        source = Path(tmp) / "Imports.lean"
+        source.write_text(
+            "/- import Ignored -/\nmodule\nprelude\n"
+            "public import all Aleph.«0.0.Example» Std\n"
+            "private meta import Lean\n-- import Ignored\n"
+            "def x := 1\n",
+            encoding="utf-8",
+        )
+        if imports_of(source) != ["Aleph.«0.0.Example»", "Std", "Lean"]:
+            raise SystemExit("Lean header import discovery lost an import")
     try:
         refuse_holes(0, "warning: declaration uses `sorry`\n")
     except SystemExit as exc:
