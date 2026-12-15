@@ -1,6 +1,0 @@
-{
-  "exitstatus": 0,
-  "role": "pytest-controller",
-  "schema": "omega.windows-python-campaign.pytest-session.v1",
-  "testscollected": 128
-}
