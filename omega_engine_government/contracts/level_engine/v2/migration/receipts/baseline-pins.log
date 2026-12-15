@@ -1,0 +1,22 @@
+== pins
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe tools/vendor.py --check
+PIN OK: vendor/19L57G1 at the pinned commit and tree, clean
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe tools/bind.py --check
+  exit 1
+
+== summary
+  FAIL  pins
+Traceback (most recent call last):
+  File "C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\tools\bind.py", line 291, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\tools\bind.py", line 277, in main
+    want = dumps(binding(level, commit, path, table, tag.startswith("T")))
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\tools\bind.py", line 245, in binding
+    "target": target(level),
+              ~~~~~~^^^^^^^
+  File "C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\tools\bind.py", line 262, in target
+    from omega_engine_symbol_game.infrastructure.adapters.mssn_research.loader import entry, checker
+ModuleNotFoundError: No module named 'omega_engine_symbol_game'

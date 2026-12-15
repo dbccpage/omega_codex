@@ -1,0 +1,82 @@
+# Woland seat routing v1. AuthorityEffect: None.
+#
+# Prices: USD per 1M tokens, which equals micro-USD per token. OpenRouter prices
+# come from GET https://openrouter.ai/api/v1/models on 2026-10-04, rounded to
+# 3 decimal places; DeepSeek v4 Flash input refreshed from the same endpoint on
+# 2026-10-11. After each call the OpenRouter receipt cost (usage.cost) is
+# what gets debited; these prices are used only for the worst-case admission
+# check before a call is sent.
+#
+# OpenRouter is the only router. Every leg of every seat goes through it; a
+# transport failure falls to the next OpenRouter model and is recorded in the
+# call ledger, never hidden.
+#
+# Model picks are a price/vendor-diversity starting point, not a quality
+# claim. The checker-graded pilot decides them.
+
+version: seat_routing_v1
+primary_router: openrouter
+cheap_share_min: "1/2"
+budget:
+  per_bout_microusd: 2000000    # $2.00 per bout in total (pilot)
+  per_day_microusd: 5000000     # $5.00 per day (pilot)
+  # Admission assumes this many output tokens; requests may allow up to the
+  # gateway max (65536). Receipt cost is debited after the call, so a cap can be
+  # passed by one call's overshoot; the ledger records it.
+  admission_reserve_output_tokens: 8192
+  # Within a bout: strong-tier seats may spend up to $2.00, cheap-tier up to $0.50.
+  tier_per_bout_microusd: {strong: 2000000, cheap: 500000}
+  # A single prompt above this many bytes is refused before sending, so a huge
+  # dump cannot be billed by accident. About 50k tokens.
+  max_input_bytes_per_call: 200000
+
+models:
+  openrouter:
+    anthropic/claude-sonnet-5.5:     {in: "2", out: "10"}
+    openai/gpt-6.1-sol:              {in: "2", out: "10"}
+    google/gemini-3.1-pro-preview:   {in: "2", out: "12"}
+    openai/gpt-5.1-codex:            {in: "1.25", out: "10"}
+    qwen/qwen3.7-max:                {in: "1.48", out: "4.43"}
+    z-ai/glm-5.3:                    {in: "1.4", out: "4.4"}
+    deepseek/deepseek-v4-pro-0813:   {in: "0.55", out: "4.2"}
+    moonshotai/kimi-k3:              {in: "0.72", out: "13"}
+    deepseek/deepseek-v4-flash:      {in: "0.03", out: "1.28"}
+    qwen/qwen3.8-flash:              {in: "0.15", out: "0.47"}
+    z-ai/glm-5.3-flash:              {in: "0.15", out: "0.5"}
+    openai/gpt-6-luna:               {in: "0.1", out: "0.5"}
+    mistralai/mistral-small-2603:    {in: "0.15", out: "0.6"}
+    meta-llama/llama-4-maverick:     {in: "0.19", out: "0.65"}
+    deepseek/deepseek-v4-pro:        {in: "0.21", out: "0.42"}
+    google/gemini-3.1-flash-lite:    {in: "0.25", out: "1.5"}
+    minimax/minimax-m3:              {in: "0.3", out: "1.2"}
+seats:
+  # strong tier (9)
+  Woland:            {tier: strong, models: [anthropic/claude-sonnet-5.5, openai/gpt-6.1-sol, google/gemini-3.1-pro-preview]}
+  The Master:        {tier: strong, models: [anthropic/claude-sonnet-5.5, openai/gpt-5.1-codex, qwen/qwen3.7-max]}
+  Koroviev:          {tier: strong, models: [openai/gpt-6.1-sol, anthropic/claude-sonnet-5.5, z-ai/glm-5.3]}
+  Jeremy:            {tier: strong, models: [anthropic/claude-sonnet-5.5, deepseek/deepseek-v4-pro-0813, openai/gpt-6.1-sol]}
+  Yeshua Ha-Nozri:   {tier: strong, models: [google/gemini-3.1-pro-preview, anthropic/claude-sonnet-5.5, qwen/qwen3.7-max]}
+  Pontius Pilate:    {tier: strong, models: [openai/gpt-6.1-sol, google/gemini-3.1-pro-preview, moonshotai/kimi-k3]}
+  Azazello:          {tier: strong, models: [qwen/qwen3.7-max, anthropic/claude-sonnet-5.5, openai/gpt-6.1-sol]}
+  Margarita:         {tier: strong, models: [google/gemini-3.1-pro-preview, z-ai/glm-5.3, anthropic/claude-sonnet-5.5]}
+  Yaroslava:         {tier: strong, models: [deepseek/deepseek-v4-pro-0813, qwen/qwen3.7-max, openai/gpt-6.1-sol]}
+  # cheap tier (9)
+  Begemot:           {tier: cheap, models: [deepseek/deepseek-v4-flash, qwen/qwen3.8-flash, z-ai/glm-5.3-flash]}
+  Annushka:          {tier: cheap, models: [openai/gpt-6-luna, mistralai/mistral-small-2603, meta-llama/llama-4-maverick]}
+  Ivan Bezdomny:     {tier: cheap, models: [qwen/qwen3.8-flash, deepseek/deepseek-v4-pro, google/gemini-3.1-flash-lite]}
+  Georges Bengalsky: {tier: cheap, models: [z-ai/glm-5.3-flash, openai/gpt-6-luna, deepseek/deepseek-v4-flash]}
+  Liudmila:          {tier: cheap, models: [deepseek/deepseek-v4-pro, minimax/minimax-m3, qwen/qwen3.8-flash]}
+  Polina:            {tier: cheap, models: [google/gemini-3.1-flash-lite, z-ai/glm-5.3-flash, mistralai/mistral-small-2603]}
+  Jeremy and Polina: {tier: cheap, models: [minimax/minimax-m3, deepseek/deepseek-v4-flash, openai/gpt-6-luna]}
+  Dr. Stravinsky:    {tier: cheap, models: [mistralai/mistral-small-2603, qwen/qwen3.8-flash, google/gemini-3.1-flash-lite]}
+  Centurion Mark Ratslayer: {tier: cheap, models: [deepseek/deepseek-v4-pro, openai/gpt-6-luna, z-ai/glm-5.3-flash]}
+  # local code, no model call
+  Hella:             {tier: deterministic}
+  Abadonna:          {tier: deterministic}
+  Natasha:           {tier: deterministic}
+  Levy Matvei:       {tier: deterministic}
+  Aphranius:         {tier: deterministic}
+  # no cognitive operator declared in wolands_retinue.yaml
+  Berlioz:           {tier: inactive}
+  Nikanor Bosoy:     {tier: inactive}
+  Aloisy Mogarych:   {tier: inactive}

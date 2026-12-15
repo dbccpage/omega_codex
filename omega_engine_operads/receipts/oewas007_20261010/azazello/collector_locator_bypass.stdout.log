@@ -1,0 +1,118 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_ test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[False] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/collector_locator_bypass1791688005519615700/test_bound_historical_recorder0')
+retain_original = False
+
+    @pytest.mark.parametrize("retain_original", [False, True])
+    def test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal(tmp_path, retain_original):
+        import shutil
+        from functools import partial
+    
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+            InventoryFile,
+            MigrationInventory,
+        )
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+            ic_relative_path,
+            intelligence_source_locator,
+            resolve_source_directory,
+        )
+        recorder = FileRunRecorder(tmp_path)
+        run_id = recorder.open_run(RunTrigger.CLI, "historical").unwrap()
+        assert recorder.append(run_id, RunStream.PACKETS, {"frozen": "receipt"}).is_ok
+        original = Path(recorder.close(run_id, summary={"status": "SEALED"}, report_md="old bytes").unwrap())
+        origin = original.relative_to(tmp_path).as_posix()
+        frozen = {path.name: path.read_bytes() for path in original.iterdir()}
+        collector = DurableIntelligenceCollector(tmp_path)
+        first = collector.collect(original, outcome="SEALED", origin="cli", producer_id="symbol_game")
+        with collector._connect() as connection:
+            connection.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        mapped = tmp_path / ic_relative_path(origin)
+        shutil.copytree(original, mapped)
+        destination_db = tmp_path / "_ic/odni/oeos/snapshots/intelligence_state.sqlite3"
+        destination_db.parent.mkdir(parents=True)
+        destination_db.write_bytes(collector.database.read_bytes())
+        rows = tuple(InventoryFile(
+            origin + "/" + name, ic_relative_path(origin + "/" + name),
+            hashlib.sha256(raw).hexdigest(), len(raw),
+        ) for name, raw in sorted(frozen.items()))
+        inventory = MigrationInventory(str(tmp_path.absolute()), "dbccpage/the_symbol_game", "a" * 40, rows, (origin,), ())
+        activate(tmp_path)
+        control = tmp_path / "_ic/odni/migration"
+        (control / "inventory.json").write_bytes(inventory.bytes)
+        activation = json.loads((control / "activation.json").read_bytes())
+        activation["inventory_sha256"] = inventory.digest
+        (control / "activation.json").write_bytes(json_bytes(activation))
+        if not retain_original:
+            shutil.rmtree(original)
+        reopened = DurableIntelligenceCollector(tmp_path)
+        replay = reopened.collect(mapped, outcome="SEALED", origin="cli", producer_id="symbol_game")
+>       assert replay.event_id == first.event_id
+E       AssertionError: assert 'sha256:ee43a...f41ffe1da2cc9' == 'sha256:6c9b8...7d9be98c02ef3'
+E         
+E         - sha256:6c9b8a084ceb64446661788b7388ac242bbe74463ec6fab02047d9be98c02ef3
+E         + sha256:ee43abd1035d829781aca01929959e16171548ec961569ac229f41ffe1da2cc9
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:270: AssertionError
+_ test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[True] _
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/collector_locator_bypass1791688005519615700/test_bound_historical_recorder1')
+retain_original = True
+
+    @pytest.mark.parametrize("retain_original", [False, True])
+    def test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal(tmp_path, retain_original):
+        import shutil
+        from functools import partial
+    
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_migration import (
+            InventoryFile,
+            MigrationInventory,
+        )
+        from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (
+            ic_relative_path,
+            intelligence_source_locator,
+            resolve_source_directory,
+        )
+        recorder = FileRunRecorder(tmp_path)
+        run_id = recorder.open_run(RunTrigger.CLI, "historical").unwrap()
+        assert recorder.append(run_id, RunStream.PACKETS, {"frozen": "receipt"}).is_ok
+        original = Path(recorder.close(run_id, summary={"status": "SEALED"}, report_md="old bytes").unwrap())
+        origin = original.relative_to(tmp_path).as_posix()
+        frozen = {path.name: path.read_bytes() for path in original.iterdir()}
+        collector = DurableIntelligenceCollector(tmp_path)
+        first = collector.collect(original, outcome="SEALED", origin="cli", producer_id="symbol_game")
+        with collector._connect() as connection:
+            connection.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        mapped = tmp_path / ic_relative_path(origin)
+        shutil.copytree(original, mapped)
+        destination_db = tmp_path / "_ic/odni/oeos/snapshots/intelligence_state.sqlite3"
+        destination_db.parent.mkdir(parents=True)
+        destination_db.write_bytes(collector.database.read_bytes())
+        rows = tuple(InventoryFile(
+            origin + "/" + name, ic_relative_path(origin + "/" + name),
+            hashlib.sha256(raw).hexdigest(), len(raw),
+        ) for name, raw in sorted(frozen.items()))
+        inventory = MigrationInventory(str(tmp_path.absolute()), "dbccpage/the_symbol_game", "a" * 40, rows, (origin,), ())
+        activate(tmp_path)
+        control = tmp_path / "_ic/odni/migration"
+        (control / "inventory.json").write_bytes(inventory.bytes)
+        activation = json.loads((control / "activation.json").read_bytes())
+        activation["inventory_sha256"] = inventory.digest
+        (control / "activation.json").write_bytes(json_bytes(activation))
+        if not retain_original:
+            shutil.rmtree(original)
+        reopened = DurableIntelligenceCollector(tmp_path)
+        replay = reopened.collect(mapped, outcome="SEALED", origin="cli", producer_id="symbol_game")
+>       assert replay.event_id == first.event_id
+E       AssertionError: assert 'sha256:5dd97...b0b93f6ede270' == 'sha256:cf1bc...f0d4a75b14036'
+E         
+E         - sha256:cf1bc8f85592a0e2ed55905b8cbe921598b624c863eda4cb0a1f0d4a75b14036
+E         + sha256:5dd97ee5ad5f56ff397a7b93f66d39ba39567f86a2519fbfebab0b93f6ede270
+
+omega_engine_operations\tests\intelligence_digestion\test_ic_routed_producers.py:270: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[False]
+FAILED omega_engine_operations/tests/intelligence_digestion/test_ic_routed_producers.py::test_bound_historical_recorder_bundle_keeps_one_identity_through_copy_and_seal[True]
+2 failed in 3.59s

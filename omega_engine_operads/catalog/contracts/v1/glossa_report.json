@@ -1,0 +1,1 @@
+{"schema_version":"oeop.claim-hygiene-operation.v1","operation_id":"glossa.report","inputs":["suggestions"],"output":"audit","instruction":"Emit a lexical audit with unapplied suggestions.","guards":[]}

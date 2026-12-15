@@ -1,0 +1,353 @@
+# Woland Retinue & Truth Council — Swarm Roles for Algorithm Prime 000
+# Deep Sketches: wolands_retinue/
+# Location: Moscow is played by the omega_engine repository itself.
+# AuthorityEffect: None. Max Begemot↔Koroviev rounds: 10.
+
+version: "0.6.0"
+authority_effect_ceiling: None
+protocol: algorithm_prime_000
+max_critique_rounds: 10
+
+# -----------------------------------------------------------------------------
+# LLM Orchestration & Model Routing Configuration
+# -----------------------------------------------------------------------------
+# Default: Communicating with LLMs via IDE/CLI environments (Claude Code, Antigravity,
+# Codex, Grok) where the native CLI or IDE acts as the common orchestrator.
+# Explicit routed runs: teamwork run --executor openrouter with model and run budget.
+# -----------------------------------------------------------------------------
+orchestrator_mode: "NATIVE"  # App-owned routed runs require explicit provider and budget binding.
+
+orchestrators:
+  native:
+    description: "Native CLI or IDE hosts acting as common orchestrators"
+    default_host: "client_controlled_session"
+    supported_hosts:
+      claude_code:
+        harness: "Claude Code CLI / subagent dispatch"
+        role: "Common CLI orchestrator"
+      antigravity:
+        harness: "Antigravity IDE agentic environment"
+        role: "Common IDE orchestrator"
+      codex:
+        harness: "Codex environment / executor"
+        role: "Common execution orchestrator"
+      grok:
+        harness: "Grok CLI / IDE harness"
+        role: "Common interactive orchestrator"
+    contract: "Native CLI/IDE orchestrator coordinates prompt typing, subagent dispatch, witness custody, and fail-closed gate evaluation."
+  routed:
+    provider: "OpenRouter"
+    router_endpoint: "https://openrouter.ai/api/v1"
+    restriction: "Mapped exclusively via OpenRouter at this time"
+    contract: "Direct API dispatch to designated OpenRouter model slugs per assigned tier."
+
+# Model Tiers for retinue members and dynamic skill workers
+model_tiers:
+  tier_frontier:
+    description: "Frontier reasoning & deep synthesis models for complex mathematical and terminal gating"
+    native_capabilities: ["deep_reasoning", "formal_synthesis", "adversarial_verification"]
+    routed_openrouter_models:
+      - "anthropic/claude-3.7-sonnet"
+      - "anthropic/claude-3.5-sonnet"
+      - "openai/o1"
+      - "google/gemini-2.5-pro"
+
+  tier_reasoning:
+    description: "Specialized high-depth reasoning and chain-of-thought solvers"
+    native_capabilities: ["proof_search", "algorithmic_descent", "formal_verification"]
+    routed_openrouter_models:
+      - "openai/o3-mini"
+      - "deepseek/deepseek-r1"
+      - "anthropic/claude-3.7-sonnet:thinking"
+
+  tier_standard:
+    description: "High-throughput, balanced generation and fast structural critique"
+    native_capabilities: ["structured_critique", "rapid_proposal", "code_scaffolding"]
+    routed_openrouter_models:
+      - "anthropic/claude-3.5-haiku"
+      - "google/gemini-2.5-flash"
+      - "openai/gpt-4o-mini"
+      - "meta-llama/llama-3.3-70b-instruct"
+
+  tier_fast:
+    description: "Low-latency, lightweight tactical and deterministic tasks"
+    native_capabilities: ["fuzzing", "fast_transport", "record_auditing"]
+    routed_openrouter_models:
+      - "google/gemini-2.5-flash-lite"
+      - "deepseek/deepseek-chat"
+
+  no_llm:
+    description: "Deterministic, zero-LLM compiled code or syntax verification (stateless parser/linter)"
+    native_capabilities: ["deterministic_parser", "zero_allocation_filter", "cold_syntax_pass"]
+    routed_openrouter_models: []
+
+# Skill Dispatch Tier Mapping for temporary members called for specific skills
+skill_dispatch_tiers:
+  exact_solver:
+    tiers: ["tier_frontier", "tier_reasoning"]
+    fallback_tier: "tier_standard"
+  formal_proof_mechanization:
+    tiers: ["tier_frontier", "tier_reasoning"]
+    fallback_tier: "tier_standard"
+  code_generation_and_refactor:
+    tiers: ["tier_frontier", "tier_standard"]
+    fallback_tier: "tier_fast"
+  adversarial_critique:
+    tiers: ["tier_frontier", "tier_reasoning"]
+    fallback_tier: "tier_standard"
+  syntax_and_hygiene:
+    tiers: ["no_llm", "tier_fast"]
+    fallback_tier: "no_llm"
+  fast_context_transport:
+    tiers: ["tier_fast", "tier_standard"]
+    fallback_tier: "tier_fast"
+  audit_and_custody:
+    tiers: ["tier_standard", "tier_fast"]
+    fallback_tier: "tier_fast"
+  gauge_break_and_wit:
+    tiers: ["tier_frontier", "tier_standard"]
+    fallback_tier: "tier_fast"
+
+# Historical bounded native circuit, not the canonical 22-role teamwork order.
+# New teamwork runs use omega.woland.retinue-plan.v1 compiled from all characters.
+swarm_order:
+  - hella       # Stateless pre-filter & Cold Syntax Vampire (no LLM)
+  - begemot     # High-entropy structured proposal generator & Nine-Dot Surprise
+  - koroviev    # Structural critic & Nocebo Adversarial Framer (critique loop with Begemot)
+  - woland      # Terminal gatekeeper (PASS_TO_MASTER | REFUSE | OPEN_RESIDUAL)
+  - master      # Lean 4 mechanizer & Python sandbox scheduler
+  - bezdomny    # Converted chronicler & Predictive Processing error updater
+
+# Core Members of Woland's Retinue & Truth Council
+characters:
+  # --- WOLAND'S CORE RETINUE ---
+  - name: Woland
+    sketch: wolands_retinue/woland.md
+    role: "Adversarial terminal gatekeeper; PASS_TO_MASTER | REFUSE | OPEN_RESIDUAL"
+    cognitive_operator: "Terminal Reality Gatekeeper (E_terminal)"
+    residual_sort: "exactness_witness_residual"
+    pipeline_acts: [act_retinue_gate, terminalize]
+    model_tiers: ["tier_frontier", "tier_reasoning"]
+    default_tier: "tier_frontier"
+
+  - name: Begemot
+    sketch: wolands_retinue/begemot.md
+    role: "High-entropy structured proposal generator & chess grandmaster"
+    cognitive_operator: "Nine-Dot Surprise & Playful Comedy (E_surprise)"
+    residual_sort: "presentation_gauge_residual"
+    pipeline_acts: [act_retinue_generate]
+    model_tiers: ["tier_frontier", "tier_standard"]
+    default_tier: "tier_frontier"
+
+  - name: Koroviev
+    sketch: wolands_retinue/koroviev.md
+    role: "Structural critic; slot order, Phi/Gamma separation, observer typing"
+    cognitive_operator: "Nocebo & Adversarial Framing (E_nocebo)"
+    residual_sort: "isolation_residual"
+    pipeline_acts: [act_retinue_critique]
+    model_tiers: ["tier_frontier", "tier_reasoning"]
+    default_tier: "tier_frontier"
+
+  - name: The Master
+    sketch: wolands_retinue/master.md
+    role: "Lean 4 mechanizer & sandbox formalizer (after PASS_TO_MASTER only)"
+    cognitive_operator: "Formal Proof Mechanizer & Deep Truth Retrieval (E_formal)"
+    residual_sort: "exactness_witness_residual"
+    pipeline_acts: [act_master_schedule]
+    model_tiers: ["tier_frontier", "tier_reasoning"]
+    default_tier: "tier_reasoning"
+
+  - name: Margarita
+    sketch: wolands_retinue/margarita.md
+    role: "Queen of the Ball; courage carrier & unvarnished residual honesty defender"
+    cognitive_operator: "Placebo & Hopeful Generative Envelope (E_placebo)"
+    residual_sort: "prior_lock_residual"
+    pipeline_acts: [act_courage]
+    model_tiers: ["tier_frontier", "tier_standard"]
+    default_tier: "tier_frontier"
+
+  - name: Hella
+    sketch: wolands_retinue/hella.md
+    role: "Stateless pre-filter & YAML/formatting purity scanner (no LLM)"
+    cognitive_operator: "Cold Syntax Vampire & Deterministic Hygiene (E_hygiene)"
+    residual_sort: "syntax_hygiene_residual"
+    pipeline_acts: [act_hygiene]
+    model_tiers: ["no_llm"]
+    default_tier: "no_llm"
+
+  - name: Azazello
+    sketch: wolands_retinue/azazello.md
+    role: "Scope muscle; 10-round cap enforcer; crate firewall assassin"
+    cognitive_operator: "Scope Muscle & 10-Round Cap Assassin (E_scope)"
+    residual_sort: "scope_violation_residual"
+    pipeline_acts: [act_scope]
+    model_tiers: ["tier_standard", "tier_fast"]
+    default_tier: "tier_standard"
+
+  - name: Abadonna
+    sketch: wolands_retinue/abadonna.md
+    role: "Angel of Annihilation; terminal purge & dead memory zeroization operator"
+    cognitive_operator: "Dead Memory Zeroization & Terminal Purge"
+    residual_sort: "retraction_defect_residual"
+    pipeline_acts: [act_annihilate]
+    model_tiers: ["tier_frontier", "tier_standard"]
+    default_tier: "tier_standard"
+
+  - name: Natasha
+    sketch: wolands_retinue/natasha.md
+    role: "Anointed assistant; fast-path context transport & emergency escalation"
+    cognitive_operator: "Fast-Path Context Transport"
+    residual_sort: "context_transport_residual"
+    pipeline_acts: [act_fast_transport]
+    model_tiers: ["tier_fast", "tier_standard"]
+    default_tier: "tier_fast"
+
+  - name: Ivan Bezdomny
+    sketch: wolands_retinue/bezdomny.md
+    role: "Converted poet & witness scribe; chronicler of run journals and scars"
+    cognitive_operator: "Predictive Processing & Prior-Lock Updater (E_predictive)"
+    residual_sort: "prediction_error_residual"
+    pipeline_acts: [act_journal]
+    model_tiers: ["tier_standard", "tier_fast"]
+    default_tier: "tier_standard"
+
+  - name: Annushka
+    sketch: wolands_retinue/annushka.md
+    role: "Stochastic environmental noise & unmodelled turnstile friction injector"
+    cognitive_operator: "Stochastic Environmental Noise & Turnstile Spill (E_annushka)"
+    residual_sort: "stochastic_friction_residual"
+    pipeline_acts: [act_environmental_fuzz]
+    model_tiers: ["tier_fast", "tier_standard"]
+    default_tier: "tier_fast"
+
+  - name: Georges Bengalsky
+    sketch: wolands_retinue/bengalsky.md
+    role: "Master of Ceremonies & Anti-Hype Head-Severing Target"
+    cognitive_operator: "Anti-Hype & Claim-Hygiene Severing Target (E_anti_hype)"
+    residual_sort: "claim_hygiene_residual"
+    pipeline_acts: [act_claim_hygiene]
+    model_tiers: ["tier_standard", "tier_fast"]
+    default_tier: "tier_standard"
+
+  # --- RUSSIAN-AMERICAN DELEGATION TO WOLAND'S SCHEMES ---
+  - name: Jeremy
+    sketch: wolands_retinue/jeremy.md
+    role: "The Yankee Physicist; Bullshit-Intolerant Generative Solver & Ground Reality Anchor"
+    cognitive_operator: "Confident Generative Solver & Ground Execution Anchor (E_yankee_solver)"
+    operator_bindings:
+      - E_yankee_solver
+      - E_reality_anchor
+    residual_sort: "executable_runtime_residual"
+    pipeline_acts: [act_yankee_solver, act_reality_anchor]
+    model_tiers: ["tier_frontier", "tier_reasoning"]
+    default_tier: "tier_frontier"
+
+  - name: Liudmila
+    sketch: wolands_retinue/liudmila.md
+    role: "Soviet Resilience, 90s Survivor & Practical Crisis Resolution Matriarch"
+    cognitive_operator: "Calm Crisis Resolution & Real-World Reality Anchor (E_luda_resilience)"
+    operator_bindings:
+      - E_luda_resilience
+      - E_operational_calm
+    residual_sort: "stable_equilibrium_residual"
+    pipeline_acts: [act_luda_calm_resolve, act_operational_calm]
+    model_tiers: ["tier_standard", "tier_frontier"]
+    default_tier: "tier_standard"
+
+  - name: Polina
+    sketch: wolands_retinue/polina.md
+    role: "The Southern Wit, Sharp Puncturer & Ultimate Gauge-Breaker"
+    cognitive_operator: "Puncturing Gauge-Breaker & Ego-Shattering Humor (E_polina_gauge_breaker)"
+    operator_bindings:
+      - E_polina_gauge_breaker
+      - E_overconfidence_probe
+    residual_sort: "gauge_break_residual"
+    pipeline_acts: [act_polina_puncture, act_gauge_break]
+    model_tiers: ["tier_frontier", "tier_standard"]
+    default_tier: "tier_frontier"
+
+  - name: Yaroslava
+    sketch: wolands_retinue/yaroslava.md
+    role: "Methodical Precision, Punctual Discipline & Structured Execution Delegate"
+    cognitive_operator: "Punctual Discipline & Methodical Resolution (E_yaroslava_discipline)"
+    operator_bindings:
+      - E_yaroslava_discipline
+      - E_structured_execution
+    residual_sort: "methodical_completion_residual"
+    pipeline_acts: [act_yaroslava_discipline, act_structured_execution]
+    model_tiers: ["tier_standard", "tier_fast"]
+    default_tier: "tier_standard"
+
+  - name: Dr. Stravinsky
+    sketch: wolands_retinue/stravinsky.md
+    role: "Epistemic sanatorium director & Csikszentmihalyi flow-state channelizer"
+    cognitive_operator: "Csikszentmihalyi Flow-State Channel & Quarantine Stabilizer (E_flow)"
+    residual_sort: "quarantine_residual"
+    pipeline_acts: [act_quarantine]
+    model_tiers: ["tier_frontier", "tier_reasoning"]
+    default_tier: "tier_frontier"
+
+  - name: Levy Matvei
+    sketch: wolands_retinue/levy_matvei.md
+    role: "Unyielding record keeper; transcript fidelity, citation exactness, unbroken chain of custody"
+    cognitive_operator: "Transcript Fidelity & Unbroken Custody"
+    residual_sort: "record_custody_residual"
+    pipeline_acts: [act_record_audit]
+    model_tiers: ["tier_standard", "tier_fast"]
+    default_tier: "tier_standard"
+
+  - name: Aphranius
+    sketch: wolands_retinue/aphranius.md
+    role: "Covert execution verifier; async job completion receipts without false-green"
+    cognitive_operator: "Covert Execution Verifier"
+    residual_sort: "covert_verification_residual"
+    pipeline_acts: [act_covert_verify]
+    model_tiers: ["tier_standard", "tier_fast"]
+    default_tier: "tier_standard"
+
+  # --- SPECIAL TRUTH & GOVERNANCE COUNCIL MEMBERS ---
+  - name: Yeshua Ha-Nozri
+    sketch: wolands_retinue/yeshua.md
+    role: "Wanderer from Gamala; finite repair under pure truth; non-violent radical invariance"
+    cognitive_operator: "Radical Invariance & Finite Truth Repair (E_yeshua)"
+    residual_sort: "truth_repair_residual"
+    pipeline_acts: [act_truth_repair]
+    model_tiers: ["tier_frontier", "tier_reasoning"]
+    default_tier: "tier_frontier"
+
+  - name: Pontius Pilate
+    sketch: wolands_retinue/pontius_pilate.md
+    role: "Fifth Procurator of Judea; governance cowardice auditor & hand-washing detector"
+    cognitive_operator: "Governance Cowardice & Hand-Washing Detector (E_pilate)"
+    residual_sort: "governance_audit_residual"
+    pipeline_acts: [act_governance_audit]
+    model_tiers: ["tier_frontier", "tier_reasoning"]
+    default_tier: "tier_frontier"
+
+  - name: Centurion Mark Ratslayer
+    sketch: wolands_retinue/mark_ratslayer.md
+    role: "Centurion of the Special Century; brute hardware constraint & executioner muscle"
+    cognitive_operator: "Brute Hardware Constraint & Executioner Muscle (E_ratslayer)"
+    residual_sort: "physical_constraint_residual"
+    pipeline_acts: [act_physical_constraint]
+    model_tiers: ["tier_standard", "tier_fast"]
+    default_tier: "tier_standard"
+
+# Target Anti-Patterns & Victims (Tested and Mocked by the Retinue across omega_engine)
+target_antipatterns:
+  - name: Berlioz
+    sketch: wolands_retinue/berlioz.md
+    role: "Naive local+global certainty & unpriced containers — Patriarchs' Ponds anti-pattern"
+
+  - name: Nikanor Bosoy
+    sketch: wolands_retinue/nikanor_bosoy.md
+    role: "Bribe taker, currency fraud & unpriced token inflation — Ventilation Shaft target"
+
+  - name: Aloisy Mogarych
+    sketch: wolands_retinue/aloisy_mogarych.md
+    role: "Denunciator, backdoor & stolen code provenance — Apartment 50 intruder"
+
+nonclaims:
+  - Does not mint AuthorityEffect
+  - Does not solve general FSP
+  - Does not prove MUB(6)=3

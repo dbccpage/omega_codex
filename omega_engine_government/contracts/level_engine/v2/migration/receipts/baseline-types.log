@@ -1,0 +1,3 @@
+tools\bind.py:262: error: Cannot find implementation or library stub for module named "omega_engine_symbol_game.infrastructure.adapters.mssn_research.loader"  [import-not-found]
+tools\bind.py:262: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports
+Found 1 error in 1 file (checked 243 source files)

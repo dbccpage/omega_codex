@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____ test_external_signature_admits_only_exact_fresh_instruction_evidence _____
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-486/test_external_signature_admits0')
+
+    def test_external_signature_admits_only_exact_fresh_instruction_evidence(tmp_path: Path) -> None:
+>       from omega_engine_workflows_agents_skills.application.typed_contract_audit import (
+            verify_typed_contract_admission,
+        )
+E       ImportError: cannot import name 'verify_typed_contract_admission' from 'omega_engine_workflows_agents_skills.application.typed_contract_audit' (C:\Users\a343o\.codex\worktrees\oewas-typed-contracts\the_symbol_game\omega_engine_workflows_agents_skills\application\typed_contract_audit.py)
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_audit.py:279: ImportError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_audit.py::test_external_signature_admits_only_exact_fresh_instruction_evidence
+1 failed in 0.71s

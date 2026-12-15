@@ -1,0 +1,73 @@
+{
+  "schema": "omega.level-engine.baseline.v2",
+  "authority_effect": "None",
+  "baseline": "0f39f69a19777766aff39d639a9a1d5c6fa24563",
+  "durable_ref": "refs/tags/level-engine-pre-split-20260925",
+  "python": "3.14.2",
+  "tests": [
+    {
+      "report": "omega_engine_governance/contracts/level_engine/v2/migration/receipts/baseline-core.xml",
+      "sha256": "53d7b41e96d9a85c6c41cb183ab9dbe6b7b9f087a7902267bf858b0fbf58d06e",
+      "counts": {
+        "tests": "387",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    },
+    {
+      "report": "omega_engine_governance/contracts/level_engine/v2/migration/receipts/baseline-second.xml",
+      "sha256": "bb6d967d259e9b68980dee661a9657c2c6ed854485031d9cbfca6637e6bdd700",
+      "counts": {
+        "tests": "89",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    },
+    {
+      "report": "omega_engine_governance/contracts/level_engine/v2/migration/receipts/baseline-third.xml",
+      "sha256": "df3a6b6b89b00dd9d2b59c9c60555743f0a385211848ea0374a678cb93721220",
+      "counts": {
+        "tests": "224",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "name": "pins",
+      "command": [
+        "gate.py",
+        "--step",
+        "pins"
+      ],
+      "exit_code": 1,
+      "log": "omega_engine_governance/contracts/level_engine/v2/migration/receipts/baseline-pins.log",
+      "sha256": "536606b2bce84976608336882b02b32cebff3e3b163995e6cefe6626e50ef07a"
+    },
+    {
+      "name": "types",
+      "command": [
+        "-m",
+        "mypy"
+      ],
+      "exit_code": 1,
+      "log": "omega_engine_governance/contracts/level_engine/v2/migration/receipts/baseline-types.log",
+      "sha256": "db5f18ed0c06119191c3a6acf31c8612e21ef242215ed39ce7ed7ed73b436b40"
+    },
+    {
+      "name": "freeze",
+      "command": [
+        "gate.py",
+        "--step",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "log": "omega_engine_governance/contracts/level_engine/v2/migration/receipts/baseline-freeze.log",
+      "sha256": "5e5ec7eccb45e19ba69caf9c1520d57bf550b12cc0d797bf9f444eb49f580b79"
+    }
+  ]
+}

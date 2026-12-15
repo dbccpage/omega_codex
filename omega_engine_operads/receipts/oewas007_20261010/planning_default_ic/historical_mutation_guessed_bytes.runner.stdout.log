@@ -1,0 +1,70 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______ test_missing_source_never_guesses_unbound_bytes[tampered_both] ________
+
+portable_source = (WindowsPath('C:/Users/a343o/AppData/Local/Temp/historical_mutation_guessed_bytes-1eadd4ef5de0404c8ec101abda7da04c/tes...ytes-1eadd4ef5de0404c8ec101abda7da04c/test_missing_source_never_gues0/new-checkout/_ic/odni/migrations/oewas007'), ...)
+mutation = 'tampered_both'
+
+    @pytest.mark.parametrize(
+        "mutation",
+        [
+            "tampered_both",
+            "missing_both",
+            "missing_receipt",
+            "missing_inventory",
+            "duplicate_receipt_key",
+            "foreign_source_revision",
+            "wrong_inventory_digest",
+            "matching_digest_malformed_inventory",
+            "uninventoried_origin",
+        ],
+    )
+    def test_missing_source_never_guesses_unbound_bytes(portable_source, mutation):
+        import json
+    
+        from omega_engine_product_planning_office.infrastructure.prior_art_sources import (
+            IcHistoricalSourceResolver,
+        )
+    
+        root, origin, raw, canonical, snapshot, history, inventory = portable_source
+        receipt_path = history / "receipt.json"
+        receipt = json.loads(receipt_path.read_bytes())
+        if mutation == "tampered_both":
+            canonical.write_bytes(raw + b"tampered")
+            snapshot.write_bytes(raw + b"tampered")
+        elif mutation == "missing_both":
+            canonical.unlink()
+            snapshot.unlink()
+        elif mutation == "missing_receipt":
+            receipt_path.unlink()
+        elif mutation == "missing_inventory":
+            (history / "inventory.json").unlink()
+        elif mutation == "duplicate_receipt_key":
+            receipt_path.write_bytes(
+                receipt_path.read_bytes().replace(b"{", b'{"schema":"ignored-duplicate",', 1)
+            )
+        elif mutation == "foreign_source_revision":
+            receipt["source_revision"] = "b" * 40
+            receipt_path.write_bytes(json_bytes(receipt))
+        elif mutation == "wrong_inventory_digest":
+            receipt["inventory_sha256"] = "0" * 64
+            receipt_path.write_bytes(json_bytes(receipt))
+        elif mutation == "matching_digest_malformed_inventory":
+            malformed = json.loads(inventory.bytes)
+            malformed["files"] = "not file rows"
+            changed = json_bytes(malformed)
+            (history / "inventory.json").write_bytes(changed)
+            receipt["inventory_sha256"] = hashlib.sha256(changed).hexdigest()
+            receipt_path.write_bytes(json_bytes(receipt))
+        else:
+            origin = "_intelligence/research/briefs/uninventoried.pdf"
+            guessed = root / ic_relative_path(origin)
+            guessed.write_bytes(raw)
+>       with pytest.raises(ValueError, match="Historical planning source refused") as error:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+omega_engine_product_planning_office\tests\test_prior_art_historical_sources.py:138: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_product_planning_office/tests/test_prior_art_historical_sources.py::test_missing_source_never_guesses_unbound_bytes[tampered_both]
+1 failed in 0.34s

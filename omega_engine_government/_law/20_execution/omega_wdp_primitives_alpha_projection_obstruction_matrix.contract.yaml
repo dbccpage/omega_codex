@@ -1,0 +1,60 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_alpha_projection_obstruction_matrix:v1.0.0
+title: 'Exact rational matrices: the linear algebra PO-000''s certificates need and
+  nothing more — product, rank, nullspace, a...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/matrix.rs
+module: primitives::alpha_projection_obstruction::matrix
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::alpha_projection_obstruction::matrix
+  file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/matrix.rs
+symbols:
+- Matrix
+- is_well_formed
+- from_i128
+- from_rows
+- column
+- column_i128
+- zeros
+- eye
+- shape
+- get
+- set
+- is_zero
+- transpose
+- mul
+- add
+- sub
+- scale
+- vstack
+- row_join
+- extract
+- columns
+- l1_norm
+- l1_operator_norm
+- rref
+- rank
+- nullspace
+- solve
+- inverse
+- combinations
+owns:
+- matrix
+- is_well_formed
+- from_i128
+- from_rows
+- column
+- column_i128
+- zeros
+- eye
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

@@ -1,0 +1,8 @@
+
+running 3 tests
+test anti_skill_host::tests::compiled_predicate_four_closed_operations_and_any_mode_have_expected_semantics ... ok
+test anti_skill_host::tests::compiled_catalog_malformed_operations_and_promotion_metadata_refuse ... ok
+test anti_skill_host::tests::six_historical_cases_replay_actual_compiled_predicates_without_live_scope_claim ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 406 filtered out; finished in 0.00s
+

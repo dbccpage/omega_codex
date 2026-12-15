@@ -1,0 +1,976 @@
+FFFFFFFFFFFF                                                             [100%]
+================================== FAILURES ===================================
+__________ test_non_object_step_has_indexed_bad_step_refusal[0-None] __________
+
+step = None, index = 0
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+_________ test_non_object_step_has_indexed_bad_step_refusal[0-False] __________
+
+step = False, index = 0
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'bool' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+___________ test_non_object_step_has_indexed_bad_step_refusal[0-7] ____________
+
+step = 7, index = 0
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'int' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+__________ test_non_object_step_has_indexed_bad_step_refusal[0-1.5] ___________
+
+step = 1.5, index = 0
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'float' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+________ test_non_object_step_has_indexed_bad_step_refusal[0-identity] ________
+
+step = 'identity', index = 0
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'str' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+_________ test_non_object_step_has_indexed_bad_step_refusal[0-step5] __________
+
+step = [], index = 0
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'list' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+__________ test_non_object_step_has_indexed_bad_step_refusal[1-None] __________
+
+step = None, index = 1
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+_________ test_non_object_step_has_indexed_bad_step_refusal[1-False] __________
+
+step = False, index = 1
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'bool' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+___________ test_non_object_step_has_indexed_bad_step_refusal[1-7] ____________
+
+step = 7, index = 1
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'int' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+__________ test_non_object_step_has_indexed_bad_step_refusal[1-1.5] ___________
+
+step = 1.5, index = 1
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'float' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+________ test_non_object_step_has_indexed_bad_step_refusal[1-identity] ________
+
+step = 'identity', index = 1
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'str' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+_________ test_non_object_step_has_indexed_bad_step_refusal[1-step5] __________
+
+step = [], index = 1
+
+    @pytest.mark.parametrize("step", [None, False, 7, 1.5, "identity", []])
+    @pytest.mark.parametrize("index", [0, 1])
+    def test_non_object_step_has_indexed_bad_step_refusal(step: object, index: int) -> None:
+        identity = OperadOperation("identity", ("State",), "State")
+        pipeline: list[object] = [{"operation": "identity", "slot": 0}] * index + [step]
+    
+        with pytest.raises(WorkflowError) as refused:
+>           validate_workflow(_workflow(pipeline), {"identity": identity})
+
+omega_engine_workflows_agents_skills\tests\unit\test_workflow_step_contract.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+workflow = {'workflow_id': 'wf', 'name': 'Step contract', 'source_colours': ['State'], 'target_colour': 'State', ...}
+garden = {'identity': OperadOperation(name='identity', source_colours=('State',), target_colour='State')}
+
+    def validate_workflow(
+        workflow: Mapping[str, Any],
+        garden: Mapping[str, OperadOperation],
+    ) -> WorkflowReport:
+        """Compose a parsed workflow against a skill garden.
+    
+        The loader reads the file. This function only sees the object and the
+        operations that are allowed to appear in it.
+        """
+        if not isinstance(workflow, dict):
+            raise WorkflowError("BAD_INPUT", "workflow must be a parsed object")
+        data = workflow
+        target_name = str(data.get("name", data.get("workflow_id", "workflow")))
+        _require_keys(data, target_name)
+        known = garden
+        workflow_id = str(data["workflow_id"])
+        findings: list[WorkflowFinding] = []
+    
+        try:
+            declared = OperadOperation(
+                name=workflow_id,
+                source_colours=tuple(data["source_colours"]),
+                target_colour=str(data["target_colour"]),
+            )
+        except SubstitutionError as exc:
+            raise WorkflowError(
+                "BAD_SIGNATURE", f"{workflow_id} declares an invalid signature: {exc}"
+            ) from exc
+    
+        if data["authority_effect"] not in ("None", "none"):
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="AUTHORITY",
+                    detail=f"authority_effect is {data['authority_effect']!r}, not None",
+                )
+            )
+    
+        pipeline = data["pipeline"]
+        if not isinstance(pipeline, list) or not pipeline:
+            findings.append(
+                WorkflowFinding(
+                    workflow_id=workflow_id,
+                    code="EMPTY_PIPELINE",
+                    detail="a workflow with no steps composes nothing",
+                )
+            )
+            return WorkflowReport(workflow_id, declared, None, tuple(findings))
+    
+        # Each step substitutes into the composite built so far. A repeated
+        # (slot, operation) pair, and the same operation at a different slot, are
+        # ordinary compositions. They are not a cycle and they are not `Gamma_2`.
+        # `UNKNOWN_OPERATION` means the name is absent from the garden passed in.
+        current: OperadOperation | None = declared
+        for index, step in enumerate(pipeline):
+            step = step
+>           name = step.get("operation")
+                   ^^^^^^^^
+E           AttributeError: 'list' object has no attribute 'get'
+
+omega_engine_workflows_agents_skills\domain\workflow_graph.py:207: AttributeError
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[0-None]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[0-False]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[0-7]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[0-1.5]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[0-identity]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[0-step5]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[1-None]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[1-False]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[1-7]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[1-1.5]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[1-identity]
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_workflow_step_contract.py::test_non_object_step_has_indexed_bad_step_refusal[1-step5]
+12 failed in 0.27s

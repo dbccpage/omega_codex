@@ -1,0 +1,18 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_____ test_resource_edit_refuses_until_new_digest_is_explicitly_authored ______
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-504/test_resource_edit_refuses_unt0')
+
+    def test_resource_edit_refuses_until_new_digest_is_explicitly_authored(tmp_path):
+        root = _estate(tmp_path)
+        body = root / CONTRACT_ROOT / "instructions/woland_claim_audit.md"
+        body.write_bytes(body.read_bytes() + b"Additional scoped instruction.\n")
+>       with pytest.raises(TypedContractCompileRefusal, match="RESOURCE_BINDING_REFUSED"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypedContractCompileRefusal
+
+omega_engine_workflows_agents_skills\tests\unit\test_typed_contract_compiler.py:110: Failed
+=========================== short test summary info ===========================
+FAILED omega_engine_workflows_agents_skills/tests/unit/test_typed_contract_compiler.py::test_resource_edit_refuses_until_new_digest_is_explicitly_authored
+1 failed, 23 deselected in 0.53s

@@ -1,0 +1,13 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_directorate
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+directorate:
+  directorate_number: 6
+  name_en: Sixth Main Directorate — Directorate for Epistemic Manipulation
+  name_ru: Управление эпистемического манипулирования
+  fictional_scope: Shaping evidential criteria, burden of proof norms, and epistemological
+    frameworks.

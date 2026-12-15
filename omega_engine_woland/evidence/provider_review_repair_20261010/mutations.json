@@ -1,0 +1,51 @@
+[
+  {
+    "mutation": "remove_allowlist",
+    "test": "omega_engine_providers/tests/test_completion_contracts.py::test_allowlist_refuses_even_priced_deployment_before_http",
+    "killed": true,
+    "source_sha256": "cf22ee25def8da157a62ed48e3008136f356ff94c1a1f7ee5dbf9e244bfc4522",
+    "exit_code": 1
+  },
+  {
+    "mutation": "estimate_as_liability",
+    "test": "omega_engine_providers/tests/test_completion_contracts.py::test_live_unbounded_liability_never_reaches_http",
+    "killed": true,
+    "source_sha256": "cf22ee25def8da157a62ed48e3008136f356ff94c1a1f7ee5dbf9e244bfc4522",
+    "exit_code": 1
+  },
+  {
+    "mutation": "unknown_cost_to_zero",
+    "test": "omega_engine_providers/tests/test_completion_contracts.py::test_invalid_cost_is_unresolved_and_never_debited",
+    "killed": true,
+    "source_sha256": "18f052da6d78a947e6eb01c62439e711515aaaf9f72d0cfc18886d4be501c685",
+    "exit_code": 1
+  },
+  {
+    "mutation": "remove_generation_check",
+    "test": "omega_engine_providers/tests/test_completion_contracts.py::test_zero_cost_is_known_and_wrong_generation_is_unresolved",
+    "killed": true,
+    "source_sha256": "18f052da6d78a947e6eb01c62439e711515aaaf9f72d0cfc18886d4be501c685",
+    "exit_code": 1
+  },
+  {
+    "mutation": "charge_generation_twice",
+    "test": "omega_engine_providers/tests/test_completion_contracts.py::test_duplicate_generation_settlement_never_debits_twice",
+    "killed": true,
+    "source_sha256": "27c6cbefd5041b55d6352e5ec4b94987b4eff6bef71ceb047bb3c5d7fcc8728a",
+    "exit_code": 1
+  },
+  {
+    "mutation": "coerce_policy_boolean",
+    "test": "omega_engine_providers/tests/test_completion_contracts.py::test_registry_loader_does_not_coerce_policy_boolean",
+    "killed": true,
+    "source_sha256": "48bada0ce0538e92982ea18bf4c69c809d380818edee9c960f60a2ca625a9810",
+    "exit_code": 1
+  },
+  {
+    "mutation": "retry_terminal_failure",
+    "test": "omega_engine_providers/tests/test_completion_contracts.py::test_central_facade_never_retries_terminal_programming_or_cancellation",
+    "killed": true,
+    "source_sha256": "937f2ded7b6134ad17a835a6b9497024ae386e267ee144f22958ad1344f46947",
+    "exit_code": 1
+  }
+]

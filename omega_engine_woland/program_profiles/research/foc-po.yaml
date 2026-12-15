@@ -1,0 +1,15 @@
+id: foc-po
+estate_paths:
+  - omega_engine/research/published/002_finite_obstruction_calculus
+  - omega_engine/research/published/004_projection_obstruction
+extra_obligation_kinds:
+  - prose_proof
+  - code_test
+  - countermodel
+default_lanes:
+  - prose
+  - py
+authority_effect: "None"
+notes: >
+  Finite obstruction / projection obstruction programme profile.
+  Host data replacement path for eventual /rip-program-foc-po cull.

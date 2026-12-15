@@ -1,0 +1,9 @@
+id: lean4
+estate_paths:
+  - omega_engine/lean4/research_programs
+extra_obligation_kinds:
+  - lean_kernel
+  - prose_lean_binding
+default_lanes: [prose, lean]
+authority_effect: "None"
+notes: Lean4 mechanization host profile (skill rip-program-lean4).

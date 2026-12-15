@@ -1,0 +1,2 @@
+<frozen runpy>:128: RuntimeWarning: 'omega_engine_product_planning_office.use_cases.epic_manifest_audit' found in sys.modules after import of package 'omega_engine_product_planning_office.use_cases', but prior to execution of 'omega_engine_product_planning_office.use_cases.epic_manifest_audit'; this may result in unpredictable behaviour
+EPIC_MANIFEST_ERROR[MARKDOWN_FIELD_CARDINALITY]: omega_engine_product_planning_office/plans/epics/oewas/epic_oe_oewas_007_american_ic_partition_and_typed_schema_plan.md: expected exactly one 'Status' field, observed=0

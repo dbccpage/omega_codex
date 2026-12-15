@@ -1,0 +1,199 @@
+== tests
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-r2ujdwol\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_context.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_core.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_exact.py
+........................................................................ [ 75%]
+........................                                                 [100%]
+96 passed in 0.97s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-r2ujdwol\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_kinds_search.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_ladder.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_lean_layer.py
+........................................................................ [ 87%]
+..........                                                               [100%]
+82 passed in 45.86s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-r2ujdwol\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_levels.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_reach_records.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_stage.py
+........................................................................ [ 13%]
+........................................................................ [ 27%]
+........................................................F............... [ 41%]
+........................................................................ [ 55%]
+........................................................................ [ 69%]
+........................................................................ [ 83%]
+........................................................................ [ 96%]
+................                                                         [100%]
+================================== FAILURES ===================================
+_______________ test_records_are_byte_identical_and_level_free ________________
+
+tmp_path = WindowsPath('C:/Users/a343o/AppData/Local/Temp/pytest-of-a343o/pytest-75/test_records_are_byte_identica0')
+
+    def test_records_are_byte_identical_and_level_free(tmp_path: Path) -> None:
+        a = build(tmp_path / "a")
+        b = build(tmp_path / "b")
+>       assert a == b
+E       AssertionError: assert ['bindings/ge...rt.json', ...] == ['bindings/ge...rt.json', ...]
+E         
+E         At index 469 diff: 'bundles/00ae823d5f97ebbeae8b6a08ef41efdd48e4e37e2854abd1b2f26d7789e84b6b.json' != 'bundles/01377c12fff0e0a5decf9b137731d2f6c24aebdfd6c343a86227ce39bdc3be64.json'
+E         Use -v to get more diff
+
+omega_engine_symbol_game\tests\level_engine\test_levels.py:359: AssertionError
+=========================== short test summary info ===========================
+FAILED omega_engine_symbol_game/tests/level_engine/test_levels.py::test_records_are_byte_identical_and_level_free
+1 failed, 519 passed in 161.29s (0:02:41)
+  exit 1
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m coverage run --append --branch --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-r2ujdwol\.coverage --source C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine,C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward -m pytest -o addopts= -q -p no:cacheprovider C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\tests\level_engine\test_tree_replays.py
+.................                                                        [100%]
+17 passed in 0.92s
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -m coverage json --data-file C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-r2ujdwol\.coverage -q -o C:\Users\a343o\AppData\Local\Temp\level-engine-coverage-r2ujdwol\coverage.json
+  exit 0
+  collected 715 tests (minimum 90); line 99.04% (minimum 95.0); branch 97.71% (minimum 95.0)
+== types
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m mypy --strict --python-version 3.14 --explicit-package-bases --follow-imports=silent C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\engine C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\outward C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\payload C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\context.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\vendor_loading.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\level_engine\runner.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\domain\tower\level_engine.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_evidence\level_engine\resolver.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\infrastructure\tower_research\reach\resources.py C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_operations\use_cases\level_engine C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\omega_engine_symbol_game\entrypoints\cli\level_engine_commands.py
+Success: no issues found in 244 source files
+  exit 0
+== pins
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m omega_engine_operations.use_cases.level_engine --workspace C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine --vendor C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\vendor\19L57G1 --lean-root C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\lean4\research_programs\level_engine vendor --check
+PIN OK: vendor/19L57G1 at the pinned commit and tree, clean
+  exit 0
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m omega_engine_operations.use_cases.level_engine --workspace C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine --vendor C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\vendor\19L57G1 --lean-root C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\lean4\research_programs\level_engine bind --check
+BINDINGS OK: row digests recompute at the pinned commit
+  exit 0
+== records
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m omega_engine_operations.use_cases.level_engine --workspace C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine --vendor C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\vendor\19L57G1 --lean-root C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\lean4\research_programs\level_engine bootstrap --out C:\Users\a343o\AppData\Local\Temp\level-engine-records-ut3_ooda\records
+wrote 749 files
+  exit 0
+  744 records regenerated
+== hygiene
+  591 files scanned, 0 hits (count only)
+== embargo
+  236 sources scanned for embargoed sealed entry points
+== freeze
+  E0: predictions ea9b40a4 < specs 3b0ef970 < first records 2ce70843 in level_engine: True
+  research/level_engine/predictions/FROZEN_E0_5.json: frozen at f0ecdca7, no record in that commit: True; records after it: True
+  research/level_engine/predictions/FROZEN_P2.json: frozen at 571c21a6, no record in that commit: True; records after it: True
+  research/level_engine/predictions/FROZEN_P3.json: frozen at d49befdd, no record in that commit: True; records after it: True
+  research/level_engine/predictions/FROZEN_P4.json: frozen at 0e7e074e, no record in that commit: True; records after it: True
+  research/level_engine/predictions/FROZEN_P5.json: frozen at 8622d039, no record in that commit: True; records after it: True
+  research/level_engine/predictions/FROZEN_P6.json: frozen at 60ad8b96, no record in that commit: True; records after it: True
+  research/level_engine/predictions/FROZEN_P7A.json: frozen at 9468890b, no record in that commit: True; records after it: True
+== preflight
+  L000.json: target CHECKER_OF_RECORD:stage_000
+  L001.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L001.json: target CHECKER_OF_RECORD:stage_001
+  L002.json: target CHECKER_OF_RECORD:stage_002
+  L003.json: target CHECKER_OF_RECORD:stage_003
+  L004.json: target CHECKER_OF_RECORD:stage_004
+  L005.json: target CHECKER_OF_RECORD:stage_005
+  L006.json: target CHECKER_OF_RECORD:stage_006
+  L007.json: target CHECKER_OF_RECORD:stage_007
+  L008.json: target CHECKER_OF_RECORD:stage_008
+  L009.json: target CHECKER_OF_RECORD:stage_009
+  L010.json: target CHECKER_OF_RECORD:stage_010
+  L011.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L011.json: target CHECKER_OF_RECORD:stage_011
+  L013.json: target CHECKER_OF_RECORD:stage_013
+  L014.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L014.json: target CHECKER_OF_RECORD:stage_014
+  L015.json: probe lists_emptied left to the target schema (needs_target_schema)
+  L015.json: target CHECKER_OF_RECORD:stage_015
+  L016.json: target CHECKER_OF_RECORD:stage_016
+  L017.json: target CHECKER_OF_RECORD:stage_017
+  L018.json: target CHECKER_OF_RECORD:stage_018
+  L019.json: target CHECKER_OF_RECORD:stage_019
+  L021.json: target CHECKER_OF_RECORD:stage_021
+  L022.json: target CHECKER_OF_RECORD:stage_022
+  L023.json: target CHECKER_OF_RECORD:stage_023
+  L027.json: target CHECKER_OF_RECORD:stage_027
+  L029.json: target CHECKER_OF_RECORD:stage_029
+  L030.json: target CHECKER_OF_RECORD:stage_030
+  L031.json: target CHECKER_OF_RECORD:stage_031
+  L032.json: target CHECKER_OF_RECORD:stage_032
+  L033.json: target CHECKER_OF_RECORD:stage_033
+  L035.json: target CHECKER_OF_RECORD:stage_035
+  L036.json: target CHECKER_OF_RECORD:stage_036
+  L037.json: target CHECKER_OF_RECORD:stage_037
+  L038.json: target CHECKER_OF_RECORD:stage_038
+  L039.json: target CHECKER_OF_RECORD:stage_039
+  L040.json: target CHECKER_OF_RECORD:stage_040
+  L041.json: target CHECKER_OF_RECORD:stage_041
+  L042.json: target CHECKER_OF_RECORD:stage_042
+  L043.json: target CHECKER_OF_RECORD:stage_043
+  L044.json: target CHECKER_OF_RECORD:stage_044
+  L045.json: target CHECKER_OF_RECORD:stage_045
+  L046.json: target CHECKER_OF_RECORD:stage_046
+  L047.json: target CHECKER_OF_RECORD:stage_047
+  L048.json: target CHECKER_OF_RECORD:stage_048
+  L049.json: target CHECKER_OF_RECORD:stage_049
+  L050.json: target CHECKER_OF_RECORD:stage_050
+  L051.json: target CHECKER_OF_RECORD:stage_051
+  L052.json: target CHECKER_OF_RECORD:stage_052
+  L054.json: target CHECKER_OF_RECORD:stage_054
+  L055.json: target CHECKER_OF_RECORD:stage_055
+  L056.json: target CHECKER_OF_RECORD:stage_056
+  L057.json: target CHECKER_OF_RECORD:stage_057
+  L058.json: target CHECKER_OF_RECORD:stage_058
+  L059.json: target CHECKER_OF_RECORD:stage_059
+  L060.json: target CHECKER_OF_RECORD:stage_060
+  L061.json: target CHECKER_OF_RECORD:stage_061
+  L062.json: target CHECKER_OF_RECORD:stage_062
+  L063.json: target CHECKER_OF_RECORD:stage_063
+  L064.json: target CHECKER_OF_RECORD:stage_064
+  L065.json: target CHECKER_OF_RECORD:stage_065
+  L066.json: target CHECKER_OF_RECORD:stage_066
+  L067.json: target CHECKER_OF_RECORD:stage_067
+  L068.json: target CHECKER_OF_RECORD:stage_068
+  L069.json: target CHECKER_OF_RECORD:stage_069
+  L070.json: target CHECKER_OF_RECORD:stage_070
+  L071.json: target CHECKER_OF_RECORD:stage_071
+  L072.json: target CHECKER_OF_RECORD:stage_072
+  L073.json: target CHECKER_OF_RECORD:stage_073
+  L074.json: target CHECKER_OF_RECORD:stage_074
+  L075.json: target CHECKER_OF_RECORD:stage_075
+  L076.json: target CHECKER_OF_RECORD:stage_076
+  L077.json: target CHECKER_OF_RECORD:stage_077
+  L078.json: target CHECKER_OF_RECORD:stage_078
+  L079.json: target CHECKER_OF_RECORD:stage_079
+  L080.json: target CHECKER_OF_RECORD:stage_080
+  L081.json: target CHECKER_OF_RECORD:stage_081
+  L083.json: target CHECKER_OF_RECORD:stage_083
+  L085.json: target CHECKER_OF_RECORD:stage_085
+  L087.json: target CHECKER_OF_RECORD:stage_087
+  L088.json: target CHECKER_OF_RECORD:stage_088
+  L089.json: target CHECKER_OF_RECORD:stage_089
+  L092.json: target CHECKER_OF_RECORD:stage_092
+  L094.json: target CHECKER_OF_RECORD:stage_094
+  L098.json: target CHECKER_OF_RECORD:stage_098
+  L099.json: target CHECKER_OF_RECORD:stage_099
+  L100.json: target CHECKER_OF_RECORD:stage_100
+  T023.json: target CHECKER_OF_RECORD:stage_023
+  T058.json: target CHECKER_OF_RECORD:stage_058
+  T059.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T059.json: target CHECKER_OF_RECORD:stage_059
+  T060.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T060.json: target CHECKER_OF_RECORD:stage_060
+  T061.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T061.json: target CHECKER_OF_RECORD:stage_061
+  T062.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T062.json: target CHECKER_OF_RECORD:stage_062
+  T065.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T065.json: target CHECKER_OF_RECORD:stage_065
+  T066.json: probe lists_emptied left to the target schema (needs_target_schema)
+  T066.json: target CHECKER_OF_RECORD:stage_066
+  T072.json: target CHECKER_OF_RECORD:stage_072
+== lifts
+  $ C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\.venv-level\Scripts\python.exe -B -m omega_engine_operations.use_cases.level_engine --workspace C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine --vendor C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\research\level_engine\vendor\19L57G1 --lean-root C:\Users\a343o\source\repos\the_symbol_game\.worktrees\level-engine\lean4\research_programs\level_engine lift_check
+step0 (carrier down map): licensed=False conditions failing=non_descent
+step1 (carrier down map): licensed=False conditions failing=rollback,non_descent
+step0 (harness restriction, diagnostic): licensed=True conditions failing=-
+step1 (harness restriction, diagnostic): licensed=True conditions failing=-
+chain: PASS (unbroken)
+computed depth D = 0
+  exit 0
+
+== summary
+  FAIL  tests
+  PASS  types
+  PASS  pins
+  PASS  records
+  PASS  hygiene
+  PASS  embargo
+  PASS  freeze
+  PASS  preflight
+  PASS  lifts

@@ -1,0 +1,61 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_alpha_projection_obstruction_retraction_geometry:v1.0.0
+title: '§§2.3, 3 — the graph retraction `Π(x, y, z) = (x, y, x²)` with one skew generator:
+  the projected generator in the `(x...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/retraction_geometry.rs
+module: primitives::alpha_projection_obstruction::retraction_geometry
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::alpha_projection_obstruction::retraction_geometry
+  file: crates_rs/omega_wdp/src/primitives/alpha_projection_obstruction/retraction_geometry.rs
+symbols:
+- Poly2
+- zero
+- constant
+- x
+- y
+- is_zero
+- add
+- sub
+- scale
+- mul
+- diff
+- eval
+- PMatrix
+- column
+- from_matrix
+- get
+- GraphRetraction
+- lift
+- retract
+- chart
+- is_on_manifold
+- jacobian
+- jacobian_symbolic
+- contraction_generator
+- rotation
+- projected_generator_symbolic
+- projected_generator_chart
+- AffineNonlinearityInstance
+- affine_nonlinearity_instance
+- projected_family
+owns:
+- poly2
+- zero
+- constant
+- x
+- y
+- is_zero
+- add
+- sub
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

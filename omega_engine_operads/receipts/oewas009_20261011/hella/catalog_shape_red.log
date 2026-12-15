@@ -1,0 +1,120 @@
+FF..                                                                     [100%]
+================================== FAILURES ===================================
+_ test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[[]] __
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_catalog_red_01/test_wrong_catalog_container_r0')
+raw = b'[]'
+
+    @pytest.mark.parametrize("raw", [b"[]", b'{"antibodies": []}'])
+    def test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes(tmp_path, raw):
+        catalog = PharmacyCatalogRepository.catalog_path(tmp_path)
+        catalog.parent.mkdir(parents=True)
+        catalog.write_bytes(raw)
+>       result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_woland\infrastructure\estates\oeeis_immune.py:79: in record_candidates
+    farmed = PharmacySeeder(repo_root=self.repo_root).farm_antibodies_from_defects(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <omega_engine_epistemic_immune_system.domain.pharmacy_seeder.PharmacySeeder object at 0x0000027B9B086E40>
+defects = ('CHECKER_UNBOUND: no independent witness',), run_id = 'run-A'
+task_id = 'task-A'
+
+    def farm_antibodies_from_defects(
+        self,
+        defects: Sequence[str],
+        *,
+        run_id: str,
+        task_id: str,
+    ) -> List[Antibody]:
+        farmed: List[Antibody] = []
+        self.refused_retired = []
+        self.preserved_judged = []
+        existing_catalog = self.repository.load_catalog()
+        # Include repeated observations in this input; consulting only the
+        # original on-disk snapshot loses every duplicate after the first.
+        observed_counts: Dict[str, int] = {}
+    
+        for defect in defects:
+            clean_defect = defect.strip()
+            if not clean_defect:
+                continue
+    
+            failure_class = classify_failure(clean_defect)
+            template = ANTIBODY_TEMPLATES.get(failure_class) or generic_template(clean_defect)
+            antibody_id = f"ab_{failure_class}_{hashlib.sha256(clean_defect.encode('utf-8')).hexdigest()[:8]}"
+            prior_count = observed_counts.get(
+                antibody_id,
+>               existing_catalog.get("antibodies", {})
+                ^^^^^^^^^^^^^^^^^^^^
+                .get(antibody_id, {})
+                .get("times_seen", 0),
+            )
+E           AttributeError: 'list' object has no attribute 'get'
+
+omega_engine_epistemic_immune_system\domain\pharmacy_seeder.py:82: AttributeError
+_ test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[{"antibodies": []}] _
+
+tmp_path = WindowsPath('C:/Users/a343o/.codex/visualizations/2026/10/10/01a127b2-5f0c-7d82-b8b1-13d6885bde43/oewas009_hella_catalog_red_01/test_wrong_catalog_container_r1')
+raw = b'{"antibodies": []}'
+
+    @pytest.mark.parametrize("raw", [b"[]", b'{"antibodies": []}'])
+    def test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes(tmp_path, raw):
+        catalog = PharmacyCatalogRepository.catalog_path(tmp_path)
+        catalog.parent.mkdir(parents=True)
+        catalog.write_bytes(raw)
+>       result = OeeisImmuneAdapter(tmp_path).record_candidates(
+            ["CHECKER_UNBOUND: no independent witness"], run_id="run-A", task_id="task-A"
+        )
+
+omega_engine_woland\tests\spine\test_oeeis_candidate_custody.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+omega_engine_woland\infrastructure\estates\oeeis_immune.py:79: in record_candidates
+    farmed = PharmacySeeder(repo_root=self.repo_root).farm_antibodies_from_defects(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <omega_engine_epistemic_immune_system.domain.pharmacy_seeder.PharmacySeeder object at 0x0000027B9B19CF50>
+defects = ('CHECKER_UNBOUND: no independent witness',), run_id = 'run-A'
+task_id = 'task-A'
+
+    def farm_antibodies_from_defects(
+        self,
+        defects: Sequence[str],
+        *,
+        run_id: str,
+        task_id: str,
+    ) -> List[Antibody]:
+        farmed: List[Antibody] = []
+        self.refused_retired = []
+        self.preserved_judged = []
+        existing_catalog = self.repository.load_catalog()
+        # Include repeated observations in this input; consulting only the
+        # original on-disk snapshot loses every duplicate after the first.
+        observed_counts: Dict[str, int] = {}
+    
+        for defect in defects:
+            clean_defect = defect.strip()
+            if not clean_defect:
+                continue
+    
+            failure_class = classify_failure(clean_defect)
+            template = ANTIBODY_TEMPLATES.get(failure_class) or generic_template(clean_defect)
+            antibody_id = f"ab_{failure_class}_{hashlib.sha256(clean_defect.encode('utf-8')).hexdigest()[:8]}"
+            prior_count = observed_counts.get(
+                antibody_id,
+                existing_catalog.get("antibodies", {})
+>               .get(antibody_id, {})
+                 ^^^
+                .get("times_seen", 0),
+            )
+E           AttributeError: 'list' object has no attribute 'get'
+
+omega_engine_epistemic_immune_system\domain\pharmacy_seeder.py:83: AttributeError
+=========================== short test summary info ===========================
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[[]]
+FAILED omega_engine_woland/tests/spine/test_oeeis_candidate_custody.py::test_wrong_catalog_container_returns_typed_refusal_and_preserves_bytes[{"antibodies": []}]
+2 failed, 2 passed in 3.18s

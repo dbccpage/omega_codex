@@ -1,0 +1,411 @@
+{
+ "authority_effect": "None",
+ "families": {
+  "crash_recovery": {
+   "invariants": [
+    "no duplicate publication",
+    "charges unchanged",
+    "raw replies kept",
+    "recovery bounded by the lease"
+   ],
+   "terms": "One writer at a time holds the run state, with an owner and a lease. A writer killed at any boundary is recovered by the next one; the event log is an exact prefix of the state's events.",
+   "vectors": [
+    {
+     "expected": "RECOVER",
+     "id": "CR-01",
+     "kill_after": "lock_created"
+    },
+    {
+     "expected": "RECOVER",
+     "id": "CR-02",
+     "kill_after": "temp_state_written"
+    },
+    {
+     "expected": "RECOVER",
+     "id": "CR-03",
+     "kill_after": "state_replaced"
+    },
+    {
+     "expected": "RECOVER",
+     "id": "CR-04",
+     "kill_after": "event_appended"
+    },
+    {
+     "expected": "RECOVER",
+     "id": "CR-05",
+     "kill_after": "final_publication"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "CR-06",
+     "operation": "live_lock_held_by_another_writer"
+    },
+    {
+     "expected": "RECOVER",
+     "id": "CR-07",
+     "operation": "expired_lease_on_another_host"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "CR-08",
+     "note": "same line count, different bytes",
+     "operation": "event_log_differs_from_state_prefix"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "CR-09",
+     "operation": "writer_lost_its_lock_before_publishing"
+    }
+   ]
+  },
+  "lineage_taint": {
+   "links": [
+    {
+     "child": "child",
+     "parent": "parent",
+     "relationship": "DirectMutation"
+    },
+    {
+     "child": "grandchild",
+     "parent": "child",
+     "relationship": "DirectMutation"
+    },
+    {
+     "child": "precedent_reader",
+     "parent": "parent",
+     "relationship": "RetrievedPrecedent"
+    },
+    {
+     "child": "second_reader",
+     "parent": "child",
+     "relationship": "RetrievedPrecedent"
+    }
+   ],
+   "terms": "Taint passes only over inheritance links whose sealed witness hashes to its body and names the same parent and child. A reference (retrieved precedent) carries no taint.",
+   "vectors": [
+    {
+     "expected_tainted": [
+      "child",
+      "grandchild",
+      "parent"
+     ],
+     "id": "LT-01",
+     "seeds": [
+      "parent"
+     ]
+    },
+    {
+     "expected_tainted": [
+      "child",
+      "grandchild"
+     ],
+     "id": "LT-02",
+     "seeds": [
+      "child"
+     ]
+    },
+    {
+     "expected": "REFUSE",
+     "id": "LT-03",
+     "witness_of_first_link": "missing"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "LT-04",
+     "witness_of_first_link": "placeholder sha256:00"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "LT-05",
+     "witness_of_first_link": "body altered after sealing"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "LT-06",
+     "witness_of_first_link": "names another parent"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "LT-07",
+     "witness_of_first_link": "names another child"
+    }
+   ]
+  },
+  "receipt_custody": {
+   "items": [
+    "candidate",
+    "checker_receipt",
+    "verdict_record",
+    "death_record"
+   ],
+   "terms": "A recorded verdict counts only when its checker receipt is kept, its digest matches, and the receipt names the same candidate, checker, task and verdict. A death record names its cause and the receipt digest as evidence.",
+   "vectors": [
+    {
+     "expected": "REPLAYS",
+     "id": "RC-01",
+     "operation": "none"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-02",
+     "item": "checker_receipt",
+     "operation": "delete"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-03",
+     "item": "checker_receipt",
+     "operation": "flip_one_byte"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-04",
+     "item": "verdict_record",
+     "operation": "remove_digest_reference"
+    },
+    {
+     "expected": "REFUSE",
+     "field": "candidate digest",
+     "id": "RC-05",
+     "item": "checker_receipt",
+     "operation": "rewrite_field"
+    },
+    {
+     "expected": "REFUSE",
+     "field": "checker identity",
+     "id": "RC-06",
+     "item": "checker_receipt",
+     "operation": "rewrite_field"
+    },
+    {
+     "expected": "REFUSE",
+     "field": "killed/alive status contradicting the receipt verdict",
+     "id": "RC-07",
+     "item": "verdict_record",
+     "operation": "rewrite_field"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-08",
+     "note": "all kept evidence agrees but a fresh checker run gives the other verdict",
+     "operation": "fresh_run_disagrees"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-09",
+     "item": "death_record",
+     "operation": "flip_one_byte"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-10",
+     "item": "death_record",
+     "operation": "delete"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-11",
+     "operation": "add_death_record_for_survivor"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RC-12",
+     "item": "death_record",
+     "operation": "remove_evidence_reference"
+    }
+   ]
+  },
+  "reply_shape": {
+   "invariants": [
+    "stage does not advance on REFUSE",
+    "raw reply bytes are kept",
+    "the attempt is charged",
+    "no unhandled exception"
+   ],
+   "terms": "The controller expects one JSON object per stage reply. An invalid reply is refused, recorded with its raw bytes, charged as an attempt, and never advances the stage.",
+   "vectors": [
+    {
+     "expected": "REFUSE",
+     "id": "RS-01",
+     "raw_utf8": "null"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-02",
+     "raw_utf8": "true"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-03",
+     "raw_utf8": "0"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-04",
+     "raw_utf8": "\"done\""
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-05",
+     "raw_utf8": "[]"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-06",
+     "raw_utf8": "[{}]"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-07",
+     "note": "an object missing every required field",
+     "raw_utf8": "{}"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-08",
+     "note": "truncated JSON",
+     "raw_utf8": "{\"verdict\": \"ESTABLISHED\""
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-09",
+     "note": "invalid UTF-8 byte 0xff inside a string",
+     "raw_hex": "7b2276657264696374223a22ff227d"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-10",
+     "note": "3000-deep nesting; must refuse, not crash on recursion",
+     "raw_utf8": "[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-11",
+     "note": "a required field present but null",
+     "raw_utf8": "{\"verdict\": null}"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-12",
+     "note": "a required string field given a number",
+     "raw_utf8": "{\"verdict\": 1}"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-13",
+     "note": "a required string field given a boolean",
+     "raw_utf8": "{\"verdict\": true}"
+    },
+    {
+     "expected": "REFUSE",
+     "id": "RS-14",
+     "note": "an empty reply",
+     "raw_utf8": ""
+    },
+    {
+     "expected": "ACCEPT",
+     "id": "RS-15",
+     "note": "a well-formed reply for the stage; supply your own controller's minimal valid object",
+     "valid_for_your_schema": true
+    }
+   ]
+  },
+  "two_signal": {
+   "content": "{\"phi1\":\"0\"}",
+   "terms": "A learned guard acts only on two independent signals. A detector match and a host danger observation of the same characters are one observation. The host's own danger still refuses on its own.",
+   "vectors": [
+    {
+     "danger_spans": [
+      [
+       1,
+       7
+      ]
+     ],
+     "expected": "TWO_SIGNAL_COLLAPSE",
+     "id": "TS-01",
+     "match_spans": [
+      [
+       2,
+       6
+      ]
+     ]
+    },
+    {
+     "danger_spans": [
+      [
+       1,
+       7
+      ]
+     ],
+     "expected": "ACTIVATED",
+     "id": "TS-02",
+     "match_spans": [
+      [
+       9,
+       10
+      ]
+     ]
+    },
+    {
+     "danger_spans": [],
+     "expected": "TWO_SIGNAL_COLLAPSE",
+     "id": "TS-03",
+     "match_spans": [
+      [
+       2,
+       6
+      ]
+     ],
+     "note": "located match, unlocated danger"
+    },
+    {
+     "danger_spans": [
+      [
+       1,
+       7
+      ]
+     ],
+     "detector_evaluates": [
+      "PROTECTED_FIELD_VIOLATION"
+     ],
+     "expected": "TWO_SIGNAL_COLLAPSE",
+     "id": "TS-04",
+     "match_spans": []
+    },
+    {
+     "expected": "MALFORMED",
+     "id": "TS-05",
+     "spans": [
+      [
+       3,
+       3
+      ]
+     ]
+    },
+    {
+     "expected": "MALFORMED",
+     "id": "TS-06",
+     "spans": [
+      [
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "expected": "MALFORMED",
+     "id": "TS-07",
+     "spans": [
+      [
+       -1,
+       2
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "how_to_use": "Each family names what a controller must hold. A controller passes a vector when it reaches the expected outcome without an unhandled exception. Vectors carry exact bytes; nothing here depends on Woland's code.",
+ "schema": "omega.woland.v1-adversarial-vectors.v1",
+ "source": "Woland V1 external review 2026-11-17; fixes in anomalon #1700-#1703, PFP #155 and the evidence-span and checker-adapter PRs"
+}

@@ -1,0 +1,36 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_tree:v1.0.0
+title: 'Primitive — the **branch tree**: breadth-first expansion quotiented by the
+  implemented isomorphism, with its exact ex...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/tree.rs
+module: primitives::tree
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::tree
+  file: crates_rs/omega_wdp/src/primitives/tree.rs
+symbols:
+- Node
+- Edge
+- Tree
+- Stats
+- stats
+- terminal_branches
+- build_tree
+owns:
+- node
+- edge
+- tree
+- stats
+- terminal_branches
+- build_tree
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

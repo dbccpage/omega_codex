@@ -1,0 +1,63 @@
+# Shared Kernel Domain Constants Catalog
+# AuthorityEffect: None
+# Declarative schema for domain-wide constants and tokens.
+
+authority_effect: "None"
+default_policy_id: "SPK-001"
+
+patterns:
+  sha256_hex: "^[0-9a-f]{64}$"
+  stage: "^s[0-9]+$"
+  default_id: "^[a-zA-Z0-9_\\-\\.:]{1,128}$"
+  schema_version: "^[a-zA-Z0-9_\\-\\.]+\\.v[0-9]+$"
+
+terminal_statuses:
+  pass: "PASS"
+  fail: "FAIL"
+  refused: "REFUSED"
+  accepted: "ACCEPTED"
+  open: "OPEN"
+  closed: "CLOSED"
+
+verification_outcomes:
+  rederived: "rederived"
+  contradicted: "contradicted"
+  uncheckable: "uncheckable"
+  refused: "refused"
+
+common_keys:
+  schema_version: "schema_version"
+  task_id: "task_id"
+  packet_id: "packet_id"
+  candidate_id: "candidate_id"
+  carrier_id: "carrier_id"
+  receipt_id: "receipt_id"
+  source_id: "source_id"
+  case_id: "case_id"
+  status: "status"
+  terminal_status: "terminal_status"
+  disposition: "disposition"
+  objective: "objective"
+  family: "family"
+  reason: "reason"
+  content_sha256: "content_sha256"
+  source_sha256: "source_sha256"
+  proposal_sha256: "proposal_sha256"
+  prompt_sha256: "prompt_sha256"
+  authority_effect: "authority_effect"
+
+extension_kinds:
+  markdown: "markdown"
+  structured_data: "structured_data"
+  notebook: "notebook"
+  source_code: "source_code"
+  asset: "asset"
+  tabular_data: "tabular_data"
+  diagram_source: "diagram_source"
+  text_record: "text_record"
+  placeholder: "placeholder"
+  other: "other"
+
+pydantic_configs:
+  extra_forbid: "forbid"
+  mode_after: "after"

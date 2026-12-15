@@ -1,0 +1,14 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_directorate
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+directorate:
+  directorate_number: 7
+  name_en: Seventh Main Directorate — Directorate for Counter-Manipulation and Internal
+    Security
+  name_ru: Управление контрманипулирования и внутренней безопасности
+  fictional_scope: Defensive cognitive security, ideological boundary defense, and
+    integrity auditing.
