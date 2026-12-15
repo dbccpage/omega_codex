@@ -123,9 +123,11 @@ gates; CI check-runs were unreadable via the connector (403).
 - Merge of PR #1428.
 - Eventual deletion of the 58 shims after bare-name consumers migrate.
 - 39 bridge-external and 36 fenced Sciences files: unchanged, Sciences-owned.
-- Lake roots naming bare Sciences modules: existing roots unchanged;
-  `SciencesQuantumShims`/`SciencesRelativityShims` added because only
-  16/58 bare names were rooted by an owning srcDir (5 rooted-elsewhere
-  expecting missing `fm/lean/<Name>.lean`, 37 unrooted) in both the real
-  and stale-assembled lakefiles. Repointing existing roots at
-  `Aleph.Sciences.*` is optional follow-up.
+- Lake roots naming bare Sciences modules: existing roots unchanged.
+  `SciencesQuantumShims` (38) and `SciencesRelativityShims` (4) root the
+  42 bare names with no owning srcDir (5 rooted only at `srcDir="."`
+  on a missing `fm/lean/<Name>.lean`, 37 unrooted). The other 16 stay on
+  `QuantumPhysics`, `MajoranaQuantum`, `AlephCochainConsumerSources`,
+  `AlephQubitMatrixSource`, and `AlephReggeSource`, which Lake already
+  prefers over the stale `srcDir="."` roots. Repointing existing roots
+  at `Aleph.Sciences.*` is optional follow-up.

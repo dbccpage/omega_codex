@@ -44,9 +44,15 @@ control failing as required). However only 16 of the 58 bare module
 names were rooted by a library whose srcDir owns the file (5 more were
 rooted in `SpineReferenceModules`/`SpineReplays` with `srcDir="."`,
 expecting nonexistent `fm/lean/<Name>.lean`; 37 unrooted), so bare
-imports beyond the 16 did not resolve through Lake. Two libraries,
-`SciencesQuantumShims` (51 roots) and `SciencesRelativityShims`
-(7 roots), now root all 58 shims; no existing target changed.
+imports beyond the 16 did not resolve through Lake. Two libraries root
+only that gap: `SciencesQuantumShims` (38 roots) and
+`SciencesRelativityShims` (4 roots). The 16 names that already had an
+owning srcDir stay on `QuantumPhysics`, `MajoranaQuantum`,
+`AlephCochainConsumerSources`, `AlephQubitMatrixSource`, and
+`AlephReggeSource`. Lake selects the last library that owns a module
+name, and each of those owners is registered after the stale
+`srcDir="."` root, so an import still resolves to the shim file.
+No existing target changed.
 
 The remaining 108 Sciences files (39 bridge-external, 36 fenced, rest
 transitive/unresolved) are untouched and remain Sciences-owned.

@@ -220,7 +220,11 @@ Verification (scope stated per item; none is an exact-tree full build):
    (51 roots) + `SciencesRelativityShims` (7 roots); in the assembled
    tree `lake build SciencesQuantumShims SciencesRelativityShims`
    PASS (120 jobs, 4.33.0), and a 16-shim + `Aleph.Sciences` co-import
-   check passed (78 jobs).
+   check passed (78 jobs). Follow-up on this PR: those libraries no
+   longer repeat the 16 bare names an owning-srcDir library already
+   roots (`SciencesQuantumShims` 38, `SciencesRelativityShims` 4).
+   Lookup of the 16 is unchanged, because those owners are registered
+   after the stale `srcDir="."` roots and Lake selects the last owner.
 5. **Assembled-closure aggregate build (stale, labelled).** Copy of a
    2026-12-13 local aggregate (Aleph.lean 440 imports vs current 467)
    overlaid with annex + 58 shims + `import Aleph.Sciences`:
