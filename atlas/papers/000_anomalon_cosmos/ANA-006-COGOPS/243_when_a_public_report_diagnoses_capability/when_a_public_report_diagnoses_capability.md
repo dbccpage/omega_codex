@@ -10,4 +10,4 @@ Separating one fixed policy's failure from the nonexistence of every permitted s
 
 ## Supporting material
 
-[Diagnosis and repair derivation](CAND-04_capability_diagnosis_vs_repair_limits.md) · [Survey of public transcripts](../capability_behind_a_public_transcript/README.md).
+[Diagnosis and repair derivation](CAND-04_capability_diagnosis_vs_repair_limits.md) · [Survey of public transcripts](../TEMP/paper.md#what-a-public-transcript-can-tell-us-about-capability).

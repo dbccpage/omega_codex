@@ -14,7 +14,7 @@ Limit. The rows are specified examples. They are not a law of all graders, not a
 
 ## Collapsed provenance treated as independence
 
-Repeating a report preserves the same kernel, so duplicated witnesses cannot resolve a split fiber (`auditing_routes_and_shared_testimony/README.md`). A hearing-graph count of declared observers is provenance deduplication, not by itself a certificate that two signals are independent (`code/rust/cognitive_warfare/witness_independence.rs`).
+Repeating a report preserves the same kernel, so duplicated witnesses cannot resolve a split fiber (`../TEMP/paper.md#what-changes-when-a-route-witness-or-cutoff-changes`). A hearing-graph count of declared observers is provenance deduplication, not by itself a certificate that two signals are independent (`code/rust/cognitive_warfare/witness_independence.rs`).
 
 For agents, a swarm that cites one upstream trace through many seats can look like many witnesses. The split between two live answers stays unresolved. Alignment on the testimony would require a witness outside that kernel. Repetition does not supply one. A union of origin sets of size two is still one shared provenance when the sets are not disjoint. The test that records this is `union_size_is_not_two_signal_independence`.
 
