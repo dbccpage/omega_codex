@@ -19,4 +19,4 @@
 
 | `2026-12-14` | `v0.0.0.6`. The carried-section prose in `paper.md` now points at the ledger index. The host checks ONE-SAY-01 through ONE-GRM-09 are unchanged. The index is not deleted. No host theorem was added. | working manuscript |
 | `2026-12-14` | `v0.0.0.7`. Sentence D keeps the collision obstruction, the section-sufficiency direction, and the effective-epimorphism biconditional as separate carried formulations. None is identified with `induced_iff_factors`. No host theorem was added. | working manuscript |
-
+| `2026-12-15` | `v0.0.0.8`. Relocated the full original `_ow/one_ring_to_rule_them_all.md` transcript to `docs/one_ring_to_rule_them_all.md` without changing its Git blob (`2771226359b478b04dde948fd21dc12a8d2578f6`). The source was present again at the integration base; its old path is removed in the same commit. ONE-EXT-RING, the README and the ledger now point to the preserved transcript. No host theorem added; no new build receipt; `AuthorityEffect: None`. | manuscript consolidation |

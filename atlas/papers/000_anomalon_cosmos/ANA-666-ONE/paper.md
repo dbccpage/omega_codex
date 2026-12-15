@@ -1,14 +1,14 @@
 ---
 title: "One"
 author: "Jeremy H. Carroll"
-version: "v0.0.0.7"
+version: "v0.0.0.8"
 authority_effect: "None"
 ---
 
 # One
 
 **Author:** Jeremy H. Carroll  
-**Version:** v0.0.0.7  
+**Version:** v0.0.0.8  
 **AuthorityEffect:** None.
 
 Nothing further follows.
@@ -299,7 +299,9 @@ The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carrie
 
 # ONE-EXT-RING: The prompt's question and the review's dispute
 
-**Statement.** The prompt's obstruction list, the review's three formulations, and the open problems remain `UNCOMPILED_EXTERNAL` on the ledger. They are not the saying.
+**Statement.** The prompt's obstruction list, the review's three formulations, and the open problems remain `UNCOMPILED_EXTERNAL` on the ledger. The full [One Rule for the Universe research transcript](docs/one_ring_to_rule_them_all.md) is retained here as external evidence: the original prompt, responses from DeepSeek V4, DeepSeek V4.1 Flash, Muse Ember 1.1, Gemini 4 Neon High and Sakana Fugu Ultra V2, and the DeepSeek V4 review. They are not the saying.
+
+The transcript investigates stable observational refinement, descent, universal admissible repair, congruence closure, and refusal relative to supplied commitments. Its selection principle does not establish that the commitments themselves arise from One. The physical distinction between representation, derivation, prediction, and empirical law remains; the proposed IR experiments are not performed receipts. The review compares three formulations, not all five responses. In particular, the Gemini response is present and contains mathematical claims and Lean sketches. The transcript is preserved verbatim, including disputed statements; its presence does not certify them.
 
 **Holds On (Terms).** The ledger rows. Not a host derivation.
 
@@ -307,7 +309,7 @@ The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carrie
 
 **Counterexamples / Excluded Scope.** obstructs: using the review's verdict as a host theorem. The review's claim that the Gemini section is empty is false of the copied source and is not used.
 
-**Lean / Rust / Receipt Pointers.** Ledger rows `ONE-EXT-RING` and `ONE-C01` through `ONE-C05`.
+**Lean / Rust / Receipt Pointers.** [Original research transcript](docs/one_ring_to_rule_them_all.md), ledger rows `ONE-EXT-RING` and `ONE-C01` through `ONE-C05`. No new Lean or Rust receipt.
 
 ## Assumptions that enter
 
