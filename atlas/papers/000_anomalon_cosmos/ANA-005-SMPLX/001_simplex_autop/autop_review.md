@@ -9,7 +9,7 @@ This document sits beside `autop_defined.md`. It records what the shipped Python
 Command, from the repo root:
 
 ```text
-py -3.12 -m pytest -q atlas/papers/001_simplex_cosmos/001_simplex_autop/tests --basetemp={SCRATCH}/autop_pytest
+py -3.12 -m pytest -q atlas/papers/000_anomalon_cosmos/ANA-005-SMPLX/001_simplex_autop/tests --basetemp={SCRATCH}/autop_pytest
 ```
 
 Result: **blocked**. Exit code **2**. Pytest printed `1 error in 4.00s` and `Interrupted: 1 error during collection`.

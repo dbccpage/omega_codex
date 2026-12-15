@@ -2,7 +2,7 @@
 
 **Status:** Consolidated Design Ideas — Non-Authoritative  
 **Scope:** Architectural, systems, OS, virtualization, networking, security, and repository-landing design notes consolidated from legacy `smplx_000_simplex_cosmos` drafts.  
-**Prior Audit Reference:** [`old_ideas_autop_and_simplex_cosmos.md`](../../../../dag/derivations/integration/rust_source_review_2026-11-12/old_ideas_autop_and_simplex_cosmos.md) (read-only review dated 2026-11-12).
+**Prior Audit Reference:** [`old_ideas_autop_and_simplex_cosmos.md`](../../../../../dag/derivations/integration/rust_source_review_2026-11-12/old_ideas_autop_and_simplex_cosmos.md) (read-only review dated 2026-11-12).
 
 ## Source Provenance and Numbering Notes
 

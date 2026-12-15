@@ -2,7 +2,7 @@
 
 **Status:** Consolidated Design Ideas — Non-Authoritative  
 **Sources Consolidated:** `nf_q01_draft_v0002.md`, `sql_server_vs_smpl_cache.md` (from retired `smplx_000_simplex_cosmos/`).  
-**Prior Audit Reference:** [`old_ideas_autop_and_simplex_cosmos.md`](../../../../dag/derivations/integration/rust_source_review_2026-11-12/old_ideas_autop_and_simplex_cosmos.md) (read-only review dated 2026-11-12).
+**Prior Audit Reference:** [`old_ideas_autop_and_simplex_cosmos.md`](../../../../../dag/derivations/integration/rust_source_review_2026-11-12/old_ideas_autop_and_simplex_cosmos.md) (read-only review dated 2026-11-12).
 
 > **Scope Boundary:** In NF Q.01, terms borrowed from quantum mechanics ("quantum", "superposition", "measurement", "partial trace", "noncommutativity") are strictly **finite and metaphorical** labels for observer-relative finite state complexes; they do not describe quantum computation or infinite-dimensional Hilbert spaces. Unmeasured performance multipliers, revenue/pricing projections, and assistant-supplied web links from earlier chat drafts are omitted.
 
