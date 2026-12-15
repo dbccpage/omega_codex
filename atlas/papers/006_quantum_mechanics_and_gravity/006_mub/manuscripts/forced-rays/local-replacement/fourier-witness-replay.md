@@ -1,6 +1,6 @@
 # Fourier–Diţă witness replay
 
-The two checks use the same 36,636,590-byte input. Its file SHA-256 is `347f32a19ac6ce42a2d84ddecaeffd188107950f5688798d843594c139757a25`. The manifest SHA-256 reported by `verify-dita` is `b4dbd55e87473bbd9f5ae895a1e7aa59a664edae84513afc24482248ae4b8086`. [Committed input](../../../lean4/MUB/dita_torus_global_cover.json)
+The two checks use the same 36,636,590-byte input. Its file SHA-256 is `347f32a19ac6ce42a2d84ddecaeffd188107950f5688798d843594c139757a25`. The manifest SHA-256 reported by `verify-dita` is `b4dbd55e87473bbd9f5ae895a1e7aa59a664edae84513afc24482248ae4b8086`. [Committed input](../../../implementation/lean4/dita_torus_global_cover.json)
 
 ## Geometry and label soundness
 

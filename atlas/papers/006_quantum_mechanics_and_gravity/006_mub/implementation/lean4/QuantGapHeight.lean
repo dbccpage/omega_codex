@@ -8,7 +8,7 @@ import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
 /-!
 # MUB.QuantGapHeight (`Q6-HEIGHT`)
 
-Formalizes Section 3 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md`:
+Formalizes Section 3 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/research/quantitative-gap/proof.md`:
 1. `q6N := 9 ^ 156` and `q6N_lt_pow10 : q6N < 10 ^ 156`.
 2. `q6_exists_cube_min`: compactness attainment of the minimum `μ = min_{Cube156} F > 0`
    via `ExtensionCurvatureObstruction.exists_min_on_compact`.
@@ -194,7 +194,7 @@ private lemma entry_height_gen (a k M : ℕ) (ha : a ≤ 10 ^ 10) (hk : 10 * k +
     exact le_trans (Nat.mul_le_mul_left _ (by decide : 2 ≤ 10 ^ 9)) h9.le
   exact lt_of_le_of_lt hlt1 (lt_of_lt_of_le h6 h7)
 
-/-- Exact matrix-entry height bound from `quantitative-gap/proof.md` §3:
+/-- Exact matrix-entry height bound from `research/quantitative-gap/proof.md` §3:
 `1 + (10^10 + 156) * (8 * 10^9)^1258 < 10^12600`. -/
 theorem q6_entry_height_lt :
     1 + (10 ^ 10 + 156) * (8 * 10 ^ 9) ^ 1258 < 10 ^ 12600 :=

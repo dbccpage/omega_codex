@@ -4,7 +4,7 @@ AuthorityEffect: None.
 
 This checkpoint follows the [152-coordinate polynomial reduction](bounded_polynomials_20261011.md).
 The receipt is
-[`mub6_bounded_expressions_20261011_receipt.json`](../../mub6/artifacts/mub6_bounded_expressions_20261011_receipt.json).
+[`mub6_bounded_expressions_20261011_receipt.json`](../../evidence/mub6/artifacts/mub6_bounded_expressions_20261011_receipt.json).
 Global quartet exclusion and `N(6)=3` remain open.
 
 ## Checked expression semantics

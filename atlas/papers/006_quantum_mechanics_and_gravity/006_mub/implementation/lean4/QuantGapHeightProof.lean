@@ -13,7 +13,7 @@ import Mathlib.Algebra.Polynomial.Eval.Degree
 /-!
 # MUB.QuantGapHeightProof (`Q6-HEIGHT`)
 
-Formalizes the complete §3 proof of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md`,
+Formalizes the complete §3 proof of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/research/quantitative-gap/proof.md`,
 constructing `Q6AlgebraicHeightTerms F` unconditionally for every `F : Poly156` with
 `F.totalDegree ≤ 8`, `l1Norm F < 10^9`, and strict positivity on `Cube156`:
 1. Perturbation `G_t(x) = 10 F(x) + t ∑_i x_i^{10}` along `t_n = 1/(n+1)` and extraction of a

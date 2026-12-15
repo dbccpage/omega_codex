@@ -10,7 +10,7 @@ import Mathlib.Topology.Order.Compact
 /-!
 # MUB.QuantGapReduction (`Q6-REDUCE`)
 
-Formalizes Section 1 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md`:
+Formalizes Section 1 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/research/quantitative-gap/proof.md`:
 1. Original-order 126-tuple enumeration (`tupleAt : Fin 126 → ...`) and left-unitary
    invariance (`origProb_left_unitary`, reducing `B₀` to `I` via `B₀ᴴ`).
 2. Embedding of `(A, B, v)` into `Cube156 := Fin 156 → Set.Icc (-1 : ℝ) 1`.
@@ -287,7 +287,7 @@ def probPoly (k : Fin 126) : Poly156 :=
     let i : Coord := ⟨k.val - 120, by omega⟩
     normSqDotPoly (colBRe i) (colBIm i) vecVRe vecVIm
 
-/-- The 156-variable integer residual polynomial `F` of `quantitative-gap/proof.md` §1. -/
+/-- The 156-variable integer residual polynomial `F` of `research/quantitative-gap/proof.md` §1. -/
 def q6ResidualPoly : Poly156 :=
   gramErrorPoly colARe colAIm +
   gramErrorPoly colBRe colBIm +

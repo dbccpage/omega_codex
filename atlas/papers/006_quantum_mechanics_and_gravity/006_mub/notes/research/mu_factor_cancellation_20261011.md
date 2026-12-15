@@ -8,7 +8,7 @@ The [complete bounded coefficient system](bounded_export_20261011.md) has
 of degree at most four. The other equations, box and determinant inequality
 are retained. Global infeasibility and `N(6)=3` remain open.
 
-The receipt is [`mub6_mu_factor_20261011_receipt.json`](../../mub6/artifacts/mub6_mu_factor_20261011_receipt.json).
+The receipt is [`mub6_mu_factor_20261011_receipt.json`](../../evidence/mub6/artifacts/mub6_mu_factor_20261011_receipt.json).
 
 ## Polynomial identity and domain
 
@@ -43,7 +43,7 @@ of the full quartet system.
 ## Coefficient replacement artifact
 
 The 36 replacement rows are in
-[`mub6_mu_factor_replacements_20261011.jsonl`](../../documentation/mub6/artifacts/mub6_mu_factor_replacements_20261011.jsonl).
+[`mub6_mu_factor_replacements_20261011.jsonl`](../mub6/artifacts/mub6_mu_factor_replacements_20261011.jsonl).
 They replace only IDs `108..125` and `144..161` in the pinned
 [`bounded_quartet_coefficients_20261011.jsonl.gz`](https://github.com/dbccpage/anomalon/blob/2d03b504106356593d76f5a6bafc259019d52247/omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/bounded_quartet_coefficients_20261011.jsonl.gz).
 Retain every other row, all coordinate IDs, the determinant polynomial,

@@ -1,6 +1,6 @@
 # Two proof tasks for a forced-ray proof of N(6) = 3
 
-Use Jeremy Carroll’s [eight-page edition](paper-with-mub.pdf), [Grassl, Theorem 2](https://arxiv.org/pdf/quant-ph/0406175v2#page=6), the [fixed-cap replay](../../kits/seed-2312-fixed-cap/README.md), and the [pinned CWT global proof](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md). The target is a shorter global proof with an independently checkable certificate. Cite every imported theorem and say which existing exclusion it replaces.
+Use Jeremy Carroll’s [eight-page edition](paper-with-mub.pdf), [Grassl, Theorem 2](https://arxiv.org/pdf/quant-ph/0406175v2#page=6), the [fixed-cap replay](../../verification/kits/seed-2312-fixed-cap/README.md), and the [pinned CWT global proof](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/PROOF.md). The target is a shorter global proof with an independently checkable certificate. Cite every imported theorem and say which existing exclusion it replaces.
 
 The two-product route now covers two complete Fourier–Diţă tiles. A Fourier-centered box of component radius 1/200 covers normalized ordered reference matrices at maximum column distance at most 1/500, and the full 3/2000 collar on $[-1/2048,1/2048]^2$. That witness uses unions of phase boxes. The first task below specifically asks whether every completion hits the prescribed eight neighborhoods. [Certified two-product route](local-replacement/region-pairs/README.md)
 

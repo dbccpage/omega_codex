@@ -11,9 +11,9 @@ Global infeasibility and `N(6)=3` remain open.
 
 Artifacts:
 
-- [Complete coefficient table](../../documentation/mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl).
-- [Source and execution receipt](../../mub6/artifacts/mub6_quadratic_coefficients_20261011_receipt.json).
-- [Literal-table formatter](../../mub6/scripts/reflect_quadratic_lift.py).
+- [Complete coefficient table](../mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl).
+- [Source and execution receipt](../../evidence/mub6/artifacts/mub6_quadratic_coefficients_20261011_receipt.json).
+- [Literal-table formatter](../../implementation/mub6/scripts/reflect_quadratic_lift.py).
 
 ## Defined coefficients and numbering
 
@@ -85,7 +85,7 @@ lake env lean --run MubQuadraticLiftExport.lean OUTPUT.jsonl
 ```
 
 That command is the checkpoint command. The current wrapper is
-`lean4/MubQuadraticLiftExport.lean`.
+`implementation/lean4/MubQuadraticLiftExport.lean`.
 
 From the repository root, regenerate a separate Lean source file with:
 

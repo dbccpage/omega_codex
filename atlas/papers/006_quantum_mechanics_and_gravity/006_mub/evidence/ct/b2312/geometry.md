@@ -2,7 +2,7 @@
 
 The level-zero chart is the radius-`r` ball in four real coordinates. Its enclosing cube is `r[-1,1]^4`. The deposited tree splits that cube once. Each of the sixteen bit vectors chooses a closed half-interval on each axis. The verifier checks the addresses and both endpoints, so adjacent children meet on the same face. This establishes coverage of the chart ball on the terms of its parametrization.
 
-The seed index supplies the tree digest and scope. The actual center, radius, frame, orientation and box count come from element 2312 of the original seed atlas. The five fields in [seed-chart.json](seed-chart.json) reproduce that element's `theta0`, `Mth`, `r`, `o` and `k`. The upstream compressed atlas has SHA-256 `33ad9798eb7a5585c486f2427a6b223867a43b308b7f184467b4cd5956bd8baf`. The tree and leaf tar together have the indexed certificate digest `51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc`. The deposited data carry the authors' notice. [Pinned atlas](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/proof/seed_atlas/results/seed_atlas_certificate.json.gz) · [Seed index](../balls.tsv) · [Upstream license](LICENSE)
+The seed index supplies the tree digest and scope. The actual center, radius, frame, orientation and box count come from element 2312 of the original seed atlas. The five fields in [seed-chart.json](seed-chart.json) reproduce that element's `theta0`, `Mth`, `r`, `o` and `k`. The upstream compressed atlas has SHA-256 `33ad9798eb7a5585c486f2427a6b223867a43b308b7f184467b4cd5956bd8baf`. The tree and leaf tar together have the indexed certificate digest `51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc`. The deposited data carry the authors' notice. [Pinned atlas](https://github.com/JoeyT1994/NoFourMUBS/blob/ab10f340db18562797139a8e8cd2abc72aaf9fb4/proof/seed_atlas/results/seed_atlas_certificate.json.gz) · [Seed index](../../classification/balls.tsv) · [Upstream license](../../../classification/evidence/b2312/LICENSE)
 
 For each child let `u` be the center of its normalized cube, `M` the seed frame, and `t` and `s` the seed and leaf centers. Both implementations read the printed hexadecimal coordinates as exact dyadic rationals. They check that the leaf uses the same frame, orientation and box count and evaluate
 
@@ -17,12 +17,12 @@ Here `r` is also the child's circumradius because each of its four half-edges ha
 From the repository root run
 
 ```sh
-python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/check_parity.py --ct-seed-geometry
+python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/implementation/code/python/check_parity.py --ct-seed-geometry
 ```
 
 Both verifiers require a positive seed radius and exactly four center coordinates in every chart. They rejected zero and negative seed radii and a fifth coordinate added to either center. Both checked all 16 cells of the deposited seed. On the first cell they rejected a leaf radius reduced to the seed radius and a face moved inward by exactly `1/10^12` in chart coordinates. These controls mutate the mathematical inputs after the archive checks. The matching refusal codes were `cell_not_contained` and `incomplete_split`.
 
-Independent classification still requires the Stage C preconditions, construction of the complete column-pattern cover, and the inequalities for each excluded or classified pattern. The geometry receipt reports zero normal-form leaves replayed. The separate upstream replay records eight empty and eight classified leaves. [Upstream replay receipt](../b2312-replay.json)
+Independent classification still requires the Stage C preconditions, construction of the complete column-pattern cover, and the inequalities for each excluded or classified pattern. The geometry receipt reports zero normal-form leaves replayed. The separate upstream replay records eight empty and eight classified leaves. [Upstream replay receipt](../../classification/b2312-replay.json)
 
 ## The two side systems at each center
 
@@ -78,7 +78,7 @@ A changed tangent leaves the center phases and center completion intact. Setting
 
 ## Matching parent and child branches
 
-The parent phases and 144 tangent coordinates come from the same original atlas element as the five chart fields. To reproduce the extraction, decompress the pinned atlas, select `seeds[2312]`, and serialize its `P`, `U`, and `gauge` fields with Python's `json.dumps(..., sort_keys=True, indent=2)` and a final newline. The SHA-256 of those bytes is `0b0a0d463b500a0b9a5cb1b1239f5644bfa42922bae6c6837627496f0970e424`. The parent passes the same center orientation and whole-ball contraction as its children. [Parent phase data](parent-phases.json) · [Authors’ license](LICENSE)
+The parent phases and 144 tangent coordinates come from the same original atlas element as the five chart fields. To reproduce the extraction, decompress the pinned atlas, select `seeds[2312]`, and serialize its `P`, `U`, and `gauge` fields with Python's `json.dumps(..., sort_keys=True, indent=2)` and a final newline. The SHA-256 of those bytes is `0b0a0d463b500a0b9a5cb1b1239f5644bfa42922bae6c6837627496f0970e424`. The parent passes the same center orientation and whole-ball contraction as its children. [Parent phase data](parent-phases.json) · [Authors’ license](../../../classification/evidence/b2312/LICENSE)
 
 Each child has a convenient point in common with the parent. In child coordinates it is `w = M⁻¹(t_parent − t_child)`. The exact squared-norm check puts this point strictly inside the child radius. At that parameter, the parent root lies within a cube of radius `2⁻³²` around the dephased parent-center phases. The child predicts the dephased phases of `P_child + U_child w`. For each of the six labelled phases, in each orientation, both verifiers check that the absolute difference between these two predictions plus `2⁻³²` is strictly smaller than the child's tube radius `1/64`. Thus the parent root lies inside the child's uniqueness region. The calculation uses the deposited labels and phase representatives throughout.
 

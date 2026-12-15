@@ -1,8 +1,8 @@
 # Exact replay of the direct-product construction
 
-For each pair of tetrahedral qubit axes and each pair of qutrit columns, this test computes the squared overlap of the corresponding product columns. It checks all 36 entries on each of the six basis pairs, including their multiplicities. The Gram-matrix proof supplies the lower bound for arbitrary direct product bases in a common factorization. [Proof](../documentation/what_remains.md#a-sharp-benchmark-for-four-direct-tensor-product-bases)
+For each pair of tetrahedral qubit axes and each pair of qutrit columns, this test computes the squared overlap of the corresponding product columns. It checks all 36 entries on each of the six basis pairs, including their multiplicities. The Gram-matrix proof supplies the lower bound for arbitrary direct product bases in a common factorization. [Proof](../../notes/what_remains.md#a-sharp-benchmark-for-four-direct-tensor-product-bases)
 
-Run from the repository root with `rustdoc --test --edition=2021 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/direct-product-replay.md`.
+Run from the repository root with `rustdoc --test --edition=2021 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/research/quantitative-gap/direct-product-replay.md`.
 
 ```rust
 // Each nonzero coordinate is a power of ω before column normalization.

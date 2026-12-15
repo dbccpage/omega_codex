@@ -5,7 +5,7 @@ AuthorityEffect: None.
 This checkpoint extends the
 [bounded block equations](bounded_quartet_equations_20261011.md).
 Its receipt is
-[`mub6_bounded_polynomials_20261011_receipt.json`](../../mub6/artifacts/mub6_bounded_polynomials_20261011_receipt.json).
+[`mub6_bounded_polynomials_20261011_receipt.json`](../../evidence/mub6/artifacts/mub6_bounded_polynomials_20261011_receipt.json).
 It does not establish `N(6)=3` or supply a quartet.
 
 ## Exact coordinate domain

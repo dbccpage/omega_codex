@@ -32,7 +32,7 @@ This document provides the audited, kernel-checked Foundation Release Receipt fo
    - Created `lean4/PolynomialEncoding.lean` and `polynomial_manifest.json`.
    - Formalized 55 real polynomial equations in 50 real variables over `ℚ`, proved master `bidirectional_equivalence`, completeness, and real solution existence (`exists_real_solution_of_isCH6`). Validated 55/55 on Fourier matrix $F_6$ and verified high sensitivity on 1-entry corruptions.
 5. **Certificate Interface & Verified Pilot (Prompt 05)**:
-   - Created `lean4/CertificatePilot.lean` and `rejection_suite_receipt.json`.
+   - Created `implementation/lean4/CertificatePilot.lean` and `rejection_suite_receipt.json`.
    - Proved general evaluation soundness `general_evaluation_soundness`, pilot identity on $\mathbb{R}$, pilot branch elimination `x^2+y^2=1 ∧ x=1 → y=0`, implemented a computable, decidable `checkCertificate` with AST term reduction, and verified 4 negative rejection controls and 1 positive acceptance control.
 
 ### 1.2 Explicit Global Classification Status: OPEN
@@ -234,7 +234,7 @@ All digests computed independently via SHA-256 over exact file bytes:
 |---|---|
 | `lean4/ConcreteSemantics.lean` | `9D14DAFB99692BD394D68262AFB9B274AE49A6C47436DC99FC6022741EE31A82` |
 | `lean4/PolynomialEncoding.lean` | `513782DB1825A41DE04AA29FB949BEF8B3A303B6BDAAF8FE355635BA45C65980` |
-| `lean4/CertificatePilot.lean` | `AC2AA9A27887C95376ABD15EFCF6FEB9E855010167E398761A27FB90C76AEB6C` |
+| `implementation/lean4/CertificatePilot.lean` | `AC2AA9A27887C95376ABD15EFCF6FEB9E855010167E398761A27FB90C76AEB6C` |
 | `lean4/MUB.lean` | `29E89A466ED59B14A809CFB6C36E6D097566A49361C1D6FCC0A559F59CC181E9` |
 | `lean4/012_mutually_unbiased_bases/lakefile.toml` | `3A180EF78A4A258E32D409D318785193DE53D782EB3881BFB7009D56476C0A09` |
 | `lean4/012_mutually_unbiased_bases/lake-manifest.json` | `197FFE29D0350C69DA85E97B6517D9642FAD412FC2470B77ED9EEF688792F9A3` |
@@ -254,7 +254,7 @@ All digests computed independently via SHA-256 over exact file bytes:
 ## 6. Comparison with A11 Dependency Chain in `lean4/gluing/`
 
 ### 6.1 The A11 Grand Synthesis Chain
-In `lean4/TargetA11OrbitExhaustiveness.lean`, the theorem `target_a11_canonical_grand_synthesis` attempts to prove `NoCompleteMUB6` via the following formal deduction chain:
+In `implementation/lean4/TargetA11OrbitExhaustiveness.lean`, the theorem `target_a11_canonical_grand_synthesis` attempts to prove `NoCompleteMUB6` via the following formal deduction chain:
 ```text
 ClassificationExhaustivenessPremise
   ∧ TransitionHadamardProperty

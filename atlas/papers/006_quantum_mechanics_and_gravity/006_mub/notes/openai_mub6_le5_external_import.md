@@ -58,7 +58,7 @@ messages, exit code 0): upstream `Model.lean` (356 s, includes the cold `import 
 
 ## 3. What this repository does with it
 
-`lean4/MubOpenAIBridge.lean` (compiled 2026-10-21 under Lean 4.35.0 / Mathlib v4.35.0, exit code 0, axioms propext, Classical.choice, Quot.sound only; receipt in `mub_openai_bridge_compile_receipt.md`; not a lake root) states the imported bound as the Prop
+`implementation/lean4/MubOpenAIBridge.lean` (compiled 2026-10-21 under Lean 4.35.0 / Mathlib v4.35.0, exit code 0, axioms propext, Classical.choice, Quot.sound only; receipt in `mub_openai_bridge_compile_receipt.md`; not a lake root) states the imported bound as the Prop
 `OpenAIFamilyBound := ∀ n, OAI.MUB6.Attainable n → n ≤ 5`, proves that `OAI.MUB6.Attainable n` is the
 existence of an `n`-member pairwise-MU family of unitary `6 x 6` matrices
 (`ConcreteMubPolynomialSystem.Candidate`, `SzollosiQuartetSystem.Quartet` form), proves

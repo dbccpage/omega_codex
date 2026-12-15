@@ -8,7 +8,7 @@ import QuantGapHeightProof
 /-!
 # MUB.QuantGapWitness (`Q6-BOUND`, `Q6-WITNESS`)
 
-Formalizes Section 4 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md`:
+Formalizes Section 4 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/research/quantitative-gap/proof.md`:
 1. `q6Eta := (10 : ℚ) ^ (-(6379 * (q6N : ℤ)))` and `q6_slack_ineq`:
    `181440 * q6Eta^2 < 10 ^ (-(12756 * q6N))`.
 2. `exists_gt_two_eta_of_min_bound`: forces at least one of the 126 original

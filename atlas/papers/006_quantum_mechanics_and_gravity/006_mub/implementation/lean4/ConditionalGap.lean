@@ -7,14 +7,14 @@ set_option exponentiation.threshold 256
 /-!
 Conditional gap for a rational reading.
 
-We use the witness radius `10^(-6379 * 9^156)` from `quantitative-gap/proof.md`.
+We use the witness radius `10^(-6379 * 9^156)` from `research/quantitative-gap/proof.md`.
 A `Reading` contains 126 rational probabilities and a rational Gram defect.
 The theorem assumes zero Gram defect and the residual inequality. Connecting
 these data to the real squared overlaps of four orthonormal bases remains open.
 
 The open hypothesis is `ResidualLower`: `1 / 10^(12756 * 9^156) ≤ residual10`.
 The geometric clock-extraction sentence is not a field and not a theorem. It
-is stated only in `quantitative-gap/slice_C_stall.md`. Sun's Theorem 8.2 and
+is stated only in `research/quantitative-gap/slice_C_stall.md`. Sun's Theorem 8.2 and
 the identification of `10μ` as a root of the critical determinant are not
 formalized. No lemma takes an atlas class or an evidence flag.
 -/

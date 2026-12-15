@@ -3,7 +3,7 @@
 AuthorityEffect: None.
 
 This checkpoint follows the [expression and degree reduction](bounded_expressions_20261011.md).
-Its receipt is [`mub6_bounded_export_20261011_receipt.json`](../../mub6/artifacts/mub6_bounded_export_20261011_receipt.json).
+Its receipt is [`mub6_bounded_export_20261011_receipt.json`](../../evidence/mub6/artifacts/mub6_bounded_export_20261011_receipt.json).
 The global quartet exclusion and `N(6)=3` remain open.
 
 ## Checked coverage and polynomial semantics
@@ -106,7 +106,7 @@ lake env lean --run MubBoundedExport.lean OUTPUT.jsonl
 ```
 
 That command is the checkpoint command. The current wrapper is
-`lean4/MubBoundedExport.lean`, because the library module no longer declares
+`implementation/lean4/MubBoundedExport.lean`, because the library module no longer declares
 root `main`.
 
 The output directory must already exist. An interrupted file lacks its final

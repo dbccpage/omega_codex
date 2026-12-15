@@ -1,14 +1,14 @@
-# Compile receipt: `lean4/MubOpenAIBridge.lean`
+# Compile receipt: `implementation/lean4/MubOpenAIBridge.lean`
 
 > **AuthorityEffect**: None. Dated 2026-10-21. Companion of `openai_mub6_le5_external_import.md`.
 
 | Field | Value |
 |---|---|
-| File | `lean4/MubOpenAIBridge.lean` (not a lake root; not in the default target) |
+| File | `implementation/lean4/MubOpenAIBridge.lean` (not a lake root; not in the default target) |
 | File SHA-256 | `b1e325ed5a5ade354736155489d05860d51d8ec2c453b0efe424493b020e12e1` |
 | Toolchain | Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release) |
-| Mathlib | `56a005855ea17e0b0958f73ec801ae140b0a1679` (tag v4.35.0, as in `lean4/lake-manifest.json`; the shared cache `C:\lq\l4\.lake` has this HEAD) |
-| Command | `lean -o <scratch>/MubOpenAIBridge.olean MubOpenAIBridge.lean` run in `lean4/` with `LEAN_PATH` = the cache's package libs plus a scratch directory holding the oleans of the two repo modules it imports (`Conjecture2GeneralMechanization`, `MubMonomialTransport`, compiled the same way). No `lake build`. |
+| Mathlib | `56a005855ea17e0b0958f73ec801ae140b0a1679` (tag v4.35.0, as in `implementation/lean4/lake-manifest.json`; the shared cache `C:\lq\l4\.lake` has this HEAD) |
+| Command | `lean -o <scratch>/MubOpenAIBridge.olean MubOpenAIBridge.lean` run in `implementation/lean4/` with `LEAN_PATH` = the cache's package libs plus a scratch directory holding the oleans of the two repo modules it imports (`Conjecture2GeneralMechanization`, `MubMonomialTransport`, compiled the same way). No `lake build`. |
 | Exit code | 0 |
 | Warnings | none; no `sorry` warning; no `sorry`, `axiom` or `native_decide` in the file |
 

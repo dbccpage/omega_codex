@@ -4,11 +4,11 @@
 
 **Holds on (terms).** Bases are ordered by columns, numbered from zero. For a fixed triple, the task is to minimize the mean collision probability over unit pure states. With $p_{rj}(x)=|\langle b_{r,j},x\rangle|^2$, the cost is $C_T(x)=\frac13\sum_{r,j}p_{rj}(x)^2$ and its minimum is $m(T)$. Each state has 18 readings. The triple has three transitions of 36 entries each.
 
-**Discharges / extends.** Evaluating one state gives $m(T)\le C_T(v)$. This example refutes every uniform lower bound $m(T)\ge L$ with $L>409/2400$ on triples in the $1/40$ band. The conditional agreement lemma still applies whenever a lower bound on $C_T(x)$ is supplied for the state in question. [MUB-04](../paper_claim_ledger.md#mub-04--a-tolerance-for-a-prospective-fourth-ray)
+**Discharges / extends.** Evaluating one state gives $m(T)\le C_T(v)$. This example refutes every uniform lower bound $m(T)\ge L$ with $L>409/2400$ on triples in the $1/40$ band. The conditional agreement lemma still applies whenever a lower bound on $C_T(x)$ is supplied for the state in question. [MUB-04](../paper/paper_claim_ledger.md#mub-04--a-tolerance-for-a-prospective-fourth-ray)
 
 **Counterexamples / excluded scope.** The countermodel obstructs extending the exact-triple floor to all triples in that band. It supplies three bases and one state. In fact $p_{0,1}(v)=29/205$, with discrepancy $31/1230>1/40$. Thus the low collision cost is compatible with an individual reading outside the band. The fourth-basis question at $1/40$ remains open. A smaller uniform gap follows on imported symmetry and single-ray terms. [Remaining four-basis obligation](what_remains.md#the-fourth-basis-obligation)
 
-**Lean / Rust / receipt pointers.** The replay below uses exact Rust arithmetic. The existing Lean lemma takes the floor as a hypothesis. The starting triple is the $\alpha=1$ boundary example from the deposited family. Only its displayed matrices are needed here. [Rust verifier](../code/rust/approximate_triple_floor.rs) · [Lean agreement lemma](../lean4/MUB/AgreementMargin.lean) · [Family and source credits](https://github.com/dbccpage/omega_codex/blob/f69dc2db5da356c757319a773618d48211a07051/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md#L246-L273)
+**Lean / Rust / receipt pointers.** The replay below uses exact Rust arithmetic. The existing Lean lemma takes the floor as a hypothesis. The starting triple is the $\alpha=1$ boundary example from the deposited family. Only its displayed matrices are needed here. [Rust verifier](../implementation/code/rust/approximate_triple_floor.rs) · [Lean agreement lemma](../implementation/lean4/AgreementMargin.lean) · [Family and source credits](https://github.com/dbccpage/omega_codex/blob/f69dc2db5da356c757319a773618d48211a07051/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md#L246-L273)
 
 ## Matrices and state
 
@@ -44,7 +44,7 @@ Averaging the three rows gives $409/2400-C_T(v)=2154060461/7045696332000>0$.
 ## Reproduce from the repository root
 
 ```sh
-cargo run --locked --offline --manifest-path atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml --bin verify_approximate_triple_floor
+cargo run --locked --offline --manifest-path atlas/papers/006_quantum_mechanics_and_gravity/006_mub/implementation/code/Cargo.toml --bin verify_approximate_triple_floor
 ```
 
 The normalized overlap is computed by taking the squared modulus of the inner product of the column numerators and dividing by their two squared norms. The field $\mathbb Q(\zeta_{120})$ represents the phases exactly. Squaring each real discrepancy gives a rational number for these matrices, so the maximum comparison uses rational ordering throughout.

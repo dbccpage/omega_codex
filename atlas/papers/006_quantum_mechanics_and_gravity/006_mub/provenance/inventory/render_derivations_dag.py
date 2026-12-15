@@ -207,9 +207,9 @@ def render(dag):
         f"The [global witness](#{dag['target_node'].lower()}) is the sole active target. "
         "[The indexed witness](#q6-witness) establishes an explicit gap on imported symmetry and single-ray terms. "
         "The quantitative landing and direct polynomial routes remain open for an independent proof. "
-        f"[What remains]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/what_remains.md')}) · "
+        f"[What remains]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/notes/what_remains.md')}) · "
         "[Dependency record](derivations_dag.json)", "",
-        "Rebuild this edition with `python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/render_derivations_dag.py`. "
+        "Rebuild this edition with `python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/provenance/inventory/render_derivations_dag.py`. "
         "Add `--check` to compare it to the JSON and check the linked source declarations.", "",
     ]
     for node in dag["nodes"]:
@@ -258,7 +258,7 @@ def render(dag):
         dag["preferred_compression_reason"], "",
         f"Local inputs are {local_inputs}. The open exact landing is [{landing}](#{landing.lower()}). "
         f"The qualitative route is {local_conclusion}. "
-        f"[Fourier theorem and proof]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/fourier-witness.md')})", "",
+        f"[Fourier theorem and proof]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscripts/forced-rays/local-replacement/fourier-witness.md')})", "",
     ])
     return "\n".join(lines).rstrip() + "\n"
 

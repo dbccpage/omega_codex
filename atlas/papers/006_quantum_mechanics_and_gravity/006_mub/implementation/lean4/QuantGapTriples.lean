@@ -7,7 +7,7 @@ import Mathlib.Tactic.LinearCombination
 /-!
 # MUB.QuantGapTriples (`Q6-TRIPLES`, `Q6-SYMMETRY`)
 
-Formalizes Section 2 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md`:
+Formalizes Section 2 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/research/quantitative-gap/proof.md`:
 1. `clockDiagT`, `HasOrderThreeClockSymmetry`, and the open math-only frontier
    `OrderThreeTripleSymmetry` (`Q6-SYMMETRY`).
 2. Sun (arXiv:2610.12180v1) eq. (6.1) basis `sunK` and Theorem 8.2 single-vector

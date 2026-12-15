@@ -1,26 +1,26 @@
-# Symbol-by-Symbol Definition Check: `lean4/MubOpenAIBridge.lean` Against Upstream `openai/math`
+# Symbol-by-Symbol Definition Check: `implementation/lean4/MubOpenAIBridge.lean` Against Upstream `openai/math`
 
 > **AuthorityEffect**: None.
 > **Audit Date**: 2026-10-22
 > **Branch**: `run_g/openai-bridge-check`
 > **Upstream Repository**: `https://github.com/openai/math` (shallow clone outside the repository, deleted after comparison)
 > **Pinned Upstream Commit**: `1581d4cbdd69a0faf34b2089614fe2a814316a6a`
-> **Local Bridge File**: `lean4/MubOpenAIBridge.lean` (SHA-256: `b1e325ed5a5ade354736155489d05860d51d8ec2c453b0efe424493b020e12e1`)
+> **Local Bridge File**: `implementation/lean4/MubOpenAIBridge.lean` (SHA-256: `b1e325ed5a5ade354736155489d05860d51d8ec2c453b0efe424493b020e12e1`)
 > **DAG Node Status**: `MUB6-OPENAI-FAMILY-LE-FIVE` remains `IMPORTED_ASSUMPTION`
 
 ---
 
 ## 1. Executive Summary & Claim Hygiene
 
-This report records a symbol-by-symbol audit of the six upstream definitions restated in `lean4/MubOpenAIBridge.lean` (namespace `MUB.OpenAIBridge.OAIModel`) and the hypothesis `OpenAIFamilyBound` against the pinned upstream commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a` of `https://github.com/openai/math`.
+This report records a symbol-by-symbol audit of the six upstream definitions restated in `implementation/lean4/MubOpenAIBridge.lean` (namespace `MUB.OpenAIBridge.OAIModel`) and the hypothesis `OpenAIFamilyBound` against the pinned upstream commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a` of `https://github.com/openai/math`.
 
-All six definitions in `MUB.OpenAIBridge.OAIModel` (`Coord`, `Space`, `Basis`, `IsMUBFamily`, `Attainable`, `taoExponent`) match `lean/OAI/Analysis/MutuallyUnbiased/Model.lean` (and `lean/ComparatorChallenges/MUBSix.lean`) character for character, including types, implicit and explicit binders, index sets, normalisation constants, and matrix entries. The hypothesis `OpenAIFamilyBound` matches the second conjunct of `OAI.MUB6.fourier_and_family_bound` in `lean/OAI/Analysis/MutuallyUnbiased/Main.lean` character for character (modulo the `OAIModel.` namespace prefix on `Attainable`) and is definitionally equal to the proposition of `OAI.MUB6.family_size_le_five` in `lean/OAI/Analysis/MutuallyUnbiased/Results/Bounds.lean`. Because zero mismatches were found, no edit to `lean4/MubOpenAIBridge.lean` or `atlas/papers/core/mub6/documentation/mub_openai_bridge_compile_receipt.md` was needed.
+All six definitions in `MUB.OpenAIBridge.OAIModel` (`Coord`, `Space`, `Basis`, `IsMUBFamily`, `Attainable`, `taoExponent`) match `lean/OAI/Analysis/MutuallyUnbiased/Model.lean` (and `lean/ComparatorChallenges/MUBSix.lean`) character for character, including types, implicit and explicit binders, index sets, normalisation constants, and matrix entries. The hypothesis `OpenAIFamilyBound` matches the second conjunct of `OAI.MUB6.fourier_and_family_bound` in `lean/OAI/Analysis/MutuallyUnbiased/Main.lean` character for character (modulo the `OAIModel.` namespace prefix on `Attainable`) and is definitionally equal to the proposition of `OAI.MUB6.family_size_le_five` in `lean/OAI/Analysis/MutuallyUnbiased/Results/Bounds.lean`. Because zero mismatches were found, no edit to `implementation/lean4/MubOpenAIBridge.lean` or `atlas/papers/core/mub6/documentation/mub_openai_bridge_compile_receipt.md` was needed.
 
 ### Claim Hygiene Summary
 
-1. **What it supports:** The six definitions restated in `MUB.OpenAIBridge.OAIModel` (`Coord`, `Space`, `Basis`, `IsMUBFamily`, `Attainable`, `taoExponent`) and the proposition `OpenAIFamilyBound` in `lean4/MubOpenAIBridge.lean` match their upstream counterparts in `openai/math` at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a` symbol for symbol.
+1. **What it supports:** The six definitions restated in `MUB.OpenAIBridge.OAIModel` (`Coord`, `Space`, `Basis`, `IsMUBFamily`, `Attainable`, `taoExponent`) and the proposition `OpenAIFamilyBound` in `implementation/lean4/MubOpenAIBridge.lean` match their upstream counterparts in `openai/math` at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a` symbol for symbol.
 2. **What it does not support:** This definition audit does not replay or verify the upstream 3,381-file certificate closure of `OAI.MUB6.family_size_le_five` inside this repository, nor does it establish $N(6) \le 5$ or $N(6) = 3$ as an internal theorem of this repository.
-3. **Narrowest defensible claim:** Under the pinned upstream definitions at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, the conditional theorems `MUB.OpenAIBridge.mub6_family_le_five` and `MUB.OpenAIBridge.mub6_card_le_five` in `lean4/MubOpenAIBridge.lean` take as their premise the exact `Attainable` predicate and bound statement used in `lean/OAI/Analysis/MutuallyUnbiased/Model.lean` and `lean/OAI/Analysis/MutuallyUnbiased/Results/Bounds.lean`.
+3. **Narrowest defensible claim:** Under the pinned upstream definitions at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, the conditional theorems `MUB.OpenAIBridge.mub6_family_le_five` and `MUB.OpenAIBridge.mub6_card_le_five` in `implementation/lean4/MubOpenAIBridge.lean` take as their premise the exact `Attainable` predicate and bound statement used in `lean/OAI/Analysis/MutuallyUnbiased/Model.lean` and `lean/OAI/Analysis/MutuallyUnbiased/Results/Bounds.lean`.
 4. **Next test needed:** If a full standalone verification of the upstream proof closure is desired in the future, replay `OAI.Analysis.MutuallyUnbiased.Main` in an isolated external environment pinned to upstream's `leanprover/lean4:v4.34.1` toolchain and Mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612`.
 
 ---
@@ -46,7 +46,7 @@ The upstream repository was shallow-fetched at commit `1581d4cbdd69a0faf34b20896
 
 All upstream definitions below reside in `namespace OAI` / `namespace MUB6` (`OAI.MUB6`), within a `noncomputable section` with `open scoped BigOperators ComplexConjugate`. All local restated definitions reside in `namespace MUB.OpenAIBridge` / `namespace OAIModel` (`MUB.OpenAIBridge.OAIModel`), within a `noncomputable section` with `open scoped BigOperators ComplexConjugate`.
 
-| # | Symbol | Upstream Location (`openai/math`) | Local Location (`lean4/MubOpenAIBridge.lean`) | Verdict | Explanation (Types, Binders, Normalisation, Index Sets) |
+| # | Symbol | Upstream Location (`openai/math`) | Local Location (`implementation/lean4/MubOpenAIBridge.lean`) | Verdict | Explanation (Types, Binders, Normalisation, Index Sets) |
 |---|---|---|---|---|---|
 | 1 | `Coord` | `Model.lean:10`, `MUBSix.lean:10` | Line 45 | **MATCH** | Both write `abbrev Coord := Fin 6` character for character. `Coord` is the 6-element index type `Fin 6` used for coordinates and basis vectors. |
 | 2 | `Space` | `Model.lean:47`, `MUBSix.lean:47` | Line 47 | **MATCH** | Both write `abbrev Space := EuclideanSpace ℂ Coord` character for character. In Mathlib, `EuclideanSpace ℂ Coord` is `PiLp 2 (fun _ : Coord => ℂ)` equipped with the standard $\ell^2$ inner product `inner ℂ x y = ∑ k, conj (x k) * y k`. |
@@ -87,7 +87,7 @@ def IsMUBFamily {n : ℕ} (B : Fin n → Basis) : Prop :=
 def Attainable (n : ℕ) : Prop := ∃ B : Fin n → Basis, IsMUBFamily B
 ```
 
-### 4.2 Local `lean4/MubOpenAIBridge.lean` (lines 43–66, 215)
+### 4.2 Local `implementation/lean4/MubOpenAIBridge.lean` (lines 43–66, 215)
 
 ```lean
 namespace OAIModel
@@ -126,7 +126,7 @@ def OpenAIFamilyBound : Prop := ∀ n : ℕ, OAIModel.Attainable n → n ≤ 5
    - In upstream `Model.lean`, two distinct conventions appear for two distinct roles:
      - **Unnormalised Complex Hadamard Matrices (`IsHadamard`):** Lines 14–16 define `IsHadamard (H : CMatrix) : Prop := (∀ i j, Complex.normSq (H i j) = 1) ∧ H.conjTranspose * H = (6 : ℂ) • (1 : CMatrix)`. Here entries have modulus $1$ (`normSq = 1`) and columns have squared norm $6$. This is the convention used in the first conjunct of `fourier_and_family_bound` (`∀ H : CMatrix, IsHadamard H → ¬Equivalent H tao → ...`).
      - **Orthonormal Basis Families (`Basis`, `IsMUBFamily`, `Attainable`):** Lines 47–54 define `Basis := OrthonormalBasis Coord ℂ Space`, where each vector `B r i` has $\ell^2$ norm $1$, and `IsMUBFamily` requires `Complex.normSq (inner ℂ (B r i) (B s j)) = (1 : ℝ) / 6` for `r ≠ s`.
-   - In `lean4/MubOpenAIBridge.lean`:
+   - In `implementation/lean4/MubOpenAIBridge.lean`:
      - `MatrixMUBFamily` (lines 74–76) uses unitary $6 \times 6$ matrices `(B a).conjTranspose * B a = 1` with `Complex.normSq (((B a).conjTranspose * B b) i j) = 1 / 6` for `a ≠ b`. Because the columns of a unitary matrix have unit $\ell^2$ norm and `inner ℂ (colVec M i) (colVec N j) = (M.conjTranspose * N) i j` (`inner_colVec`, line 87), `attainable_iff` (line 121) establishes `OAIModel.Attainable n ↔ ∃ B : Fin n → Cand, MatrixMUBFamily B` without any rescaling factor.
      - For the repository's unnormalised Hadamard convention `MonomialTransport.RawHadamard H` (`|H i j|^2 = 1` and `Hᴴ H = 6 • 1`) and `MonomialTransport.RawMU H U` (`|(Hᴴ U) i j|^2 = 6`), `MubOpenAIBridge.lean` defines the explicit $1/\sqrt{6}$ scaling map `scale (H : Cand) : Cand := (((Real.sqrt 6 : ℝ) : ℂ)⁻¹) • H` (line 138) and establishes `rawMU_iff_pairMU` (line 168), `scale_unitary` (line 191), and `scale_one_overlap` (line 198).
 2. **Index Sets (`Fin n` and `Coord = Fin 6`):**
@@ -140,4 +140,4 @@ def OpenAIFamilyBound : Prop := ∀ n : ℕ, OAIModel.Attainable n → n ≤ 5
 
 ## 6. Conclusion
 
-All six restated model definitions in `MUB.OpenAIBridge.OAIModel` and `OpenAIFamilyBound` in `lean4/MubOpenAIBridge.lean` match upstream `openai/math` at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a` without discrepancy. No modification to `lean4/MubOpenAIBridge.lean` or `atlas/papers/core/mub6/documentation/mub_openai_bridge_compile_receipt.md` is required, and `MUB6-OPENAI-FAMILY-LE-FIVE` remains `IMPORTED_ASSUMPTION`.
+All six restated model definitions in `MUB.OpenAIBridge.OAIModel` and `OpenAIFamilyBound` in `implementation/lean4/MubOpenAIBridge.lean` match upstream `openai/math` at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a` without discrepancy. No modification to `implementation/lean4/MubOpenAIBridge.lean` or `atlas/papers/core/mub6/documentation/mub_openai_bridge_compile_receipt.md` is required, and `MUB6-OPENAI-FAMILY-LE-FIVE` remains `IMPORTED_ASSUMPTION`.

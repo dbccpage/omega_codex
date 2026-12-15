@@ -8,7 +8,7 @@
 
 **Counterexamples / excluded scope.** Does not establish $\neg\exists X,\ \operatorname{IsUnbiasedQuadMatrix}\ ![1, A, B]\ X$, $\mathcal{V} = \emptyset$, or a classification-free quartet lower bound $S_4 \ge \gamma > 0$. Pure $C^0$/$C^1$ projection routes are refuted by orthogonal 5D subspaces $D_0,D_1,D_2 \subset (6P-I_6)^\perp$; naive $k=1$ Welch and moment bounds fail on $d=4,5$ positive controls and random $d=6$ unitaries; cross-basis doubly stochasticity is an unmechanized prose corollary; DFT commutator defects and alternating anticommutator kernels were checked numerically on sampled dimensions ($d=3..8$), not generalized analytically beyond Fourier/even-$d$ matrices.
 
-**Lean / Rust / receipt pointers.** [OneRayQuadBridge.lean](../../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean) · [QuantGapWitness.lean](../../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [Mirror: OneRayQuadBridge.lean](../lean4/OneRayQuadBridge.lean) · [Quantitative proof](proof.md) · [Slice C stall](slice_C_stall.md) · [README](README.md)
+**Lean / Rust / receipt pointers.** [OneRayQuadBridge.lean](../../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean) · [QuantGapWitness.lean](../../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [Mirror: OneRayQuadBridge.lean](../../implementation/lean4/OneRayQuadBridge.lean) · [Quantitative proof](proof.md) · [Slice C stall](slice_C_stall.md) · [README](README.md)
 
 ---
 
@@ -62,7 +62,7 @@ Both `fugu-ultra-v2.0` and `fugu-max` converge on the same boundary:
 
 ## 2. Hypothesis Ledger (`801984fe0e2d9a5821b9237079d8379bd5d9efd9`)
 
-- **Atlas packet (`omega_memory.py build-packet "MUB Q6-REDUCE Q6-HEIGHT Q6-SYMMETRY Q6-WITNESS" --token-budget 3000`):** Snapshot `27fd981d06bc7ea03b2a2c638846dbaf33e18a87`, `estimated_tokens_used = 121`, `included_result_cards = []` (the `Q6-*` claims are registered in `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/derivations_dag.json` rather than active PostgreSQL `DER` sections).
+- **Atlas packet (`omega_memory.py build-packet "MUB Q6-REDUCE Q6-HEIGHT Q6-SYMMETRY Q6-WITNESS" --token-budget 3000`):** Snapshot `27fd981d06bc7ea03b2a2c638846dbaf33e18a87`, `estimated_tokens_used = 121`, `included_result_cards = []` (the `Q6-*` claims are registered in `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper/dag/derivations_dag.json` rather than active PostgreSQL `DER` sections).
 - **Lean module hypotheses at `801984fe0e` (plus `OneRayQuadBridge.lean`):**
 
 | Module | Key Declarations | Hypotheses / Terms Consumed |

@@ -72,7 +72,7 @@ Other records corrected here:
   the 2026-10-11 checkpoint in favour of the finite-corner classification. The
   registry also put Conjecture 3 and Prop 4.2 under arXiv:2503.14752. Both are
   corrected.
-- [Atlas](../../mub6/mub6_global_proof_atlas.md): the R6 to R9 rows, and the native gap
+- [Atlas](../../manuscripts/mub6/mub6_global_proof_atlas.md): the R6 to R9 rows, and the native gap
   solver row. Its Φ1 values are fixtures (`mub6_g1_variety.rs:385`, "no
   circulation is computed here"). Its 13/13 count cannot fail, because the
   classifier always returns one of its classes

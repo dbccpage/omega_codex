@@ -6,13 +6,13 @@ The [mathematical proof](proof.md) gives $\eta=10^{-6379\cdot9^{156}}$ and a wit
 
 ## What Lean proves
 
-For a degree-at-most-eight integer polynomial of coefficient absolute sum strictly below $10^9$, strict positivity on the 156-dimensional cube supplies the height bound. For the MUB residual, `q6_global_gap_witness_of_clock` derives this positivity from the two fields of `ExactTripleClockTerms` and returns original basis and column indices. On the published terms this gives $\eta=10^{-6379\cdot9^{156}}$. An independent proof can use the exact zero characterization: a zero would give a mutually unbiased triple and one further unbiased unit vector. Excluding a fourth basis directly is another sufficient route. [Zero characterization](../lean4/QuantGapReduction.lean) · [Height proof](../lean4/QuantGapHeightProof.lean) · [Witness](../lean4/QuantGapWitness.lean)
+For a degree-at-most-eight integer polynomial of coefficient absolute sum strictly below $10^9$, strict positivity on the 156-dimensional cube supplies the height bound. For the MUB residual, `q6_global_gap_witness_of_clock` derives this positivity from the two fields of `ExactTripleClockTerms` and returns original basis and column indices. On the published terms this gives $\eta=10^{-6379\cdot9^{156}}$. An independent proof can use the exact zero characterization: a zero would give a mutually unbiased triple and one further unbiased unit vector. Excluding a fourth basis directly is another sufficient route. [Zero characterization](../../implementation/lean4/QuantGapReduction.lean) · [Height proof](../../implementation/lean4/QuantGapHeightProof.lean) · [Witness](../../implementation/lean4/QuantGapWitness.lean)
 
-The preserved [Sun draft](../lean4/SunTheorem82.lean) contains intermediate lemmas. Its introduction names `sun_thm82_proved`, but the source contains no declaration of that name. It also defines clock terms separately from [the active module](../lean4/QuantGapTriples.lean). It is outside the default build. The [local transfer theorem](../lean4/DeltaBandTransfer.lean) takes a region certificate and a global landing hypothesis for its global conclusion. Its concrete check covers one phase corner on the reflected tile for $0\leq\delta\leq1/144$.
+The preserved [Sun draft](../../implementation/lean4/SunTheorem82.lean) contains intermediate lemmas. Its introduction names `sun_thm82_proved`, but the source contains no declaration of that name. It also defines clock terms separately from [the active module](../../implementation/lean4/QuantGapTriples.lean). It is outside the default build. The [local transfer theorem](../../implementation/lean4/DeltaBandTransfer.lean) takes a region certificate and a global landing hypothesis for its global conclusion. Its concrete check covers one phase corner on the reflected tile for $0\leq\delta\leq1/144$.
 
 ## Proof obligations and prompts
 
-The active [program DAG](../_dag/derivations_dag.json) records these nodes, terms and proof dependencies. The existing local cover route has its own obligations.
+The active [program DAG](../../paper/dag/derivations_dag.json) records these nodes, terms and proof dependencies. The existing local cover route has its own obligations.
 
 | Node | Task |
 | --- | --- |
@@ -56,7 +56,7 @@ Two other answers proposed much larger gaps. The Welch-bound argument asserts an
 From the repository root, use Python with `openai`, `anthropic`, and `python-dotenv` installed, and point the runner at your private credential file and a fresh output directory. It issues each selected request once. Use a new output path to record a new attempt.
 
 ~~~powershell
-python -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/run_swarm.py --env-file /path/to/.env --run-dir /path/to/new/run astra:03_effective_cube groq:05_witness_audit
+python -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/research/quantitative-gap/run_swarm.py --env-file /path/to/.env --run-dir /path/to/new/run astra:03_effective_cube groq:05_witness_audit
 ~~~
 
 The existing classification results and their certificate scope are documented by Cárdenes Wuttig–Tindall. The present work proves the quantitative implication using those source results. The remaining task for removing the computer-assisted input is a proof of the order-three symmetry of exact triples. [Triple classification and certificate scope](https://arxiv.org/html/2611.06917v1)

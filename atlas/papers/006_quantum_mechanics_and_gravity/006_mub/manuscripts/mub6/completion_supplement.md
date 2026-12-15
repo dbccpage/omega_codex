@@ -44,10 +44,10 @@ witness. A polynomial identity has an explicit coefficient ring and input
 polynomials. Neither checked result silently quantifies over every MUB candidate.
 That additional quantifier needs representation, coverage, and overlap arguments.
 
-The [gap registry](research/mub6_gap_registry.json) and the paper state the
+The [gap registry](../../notes/research/mub6_gap_registry.json) and the paper state the
 remaining obligations. Status lines in older research files that call Route C
 "unconditional" are withdrawn; see the
-[superseded notice](research/superseded_notice.md). In particular, synthetic matrix diagnostics need a bridge from every
+[superseded notice](../../notes/research/superseded_notice.md). In particular, synthetic matrix diagnostics need a bridge from every
 candidate into the checked matrix model, and local cover data need complete
 coverage and relative-interior overlap arguments. Digest agreement establishes
 byte identity; it cannot fill either gap. This is the same scope discipline used

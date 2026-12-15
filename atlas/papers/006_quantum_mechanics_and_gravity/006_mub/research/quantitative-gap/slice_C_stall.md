@@ -8,7 +8,7 @@
 
 **Counterexamples / excluded scope.** This example obeys column orthogonality as well as row orthogonality. It blocks the proposed two-pattern inference from the Hadamard conditions. A common order-three unitary acting on three bases is a separate statement. C3–C5 have no proofs in this slice.
 
-**Lean / Rust / receipt pointers.** The Rust verifier checks the six alternating quotients using exact arithmetic in the sixth roots of unity. [Rust verifier](../code/rust/mub_gap_identities.rs) · [Lean module](../lean4/MUB/ConditionalGap.lean)
+**Lean / Rust / receipt pointers.** The Rust verifier checks the six alternating quotients using exact arithmetic in the sixth roots of unity. [Rust verifier](../../implementation/code/rust/mub_gap_identities.rs) · [Lean module](../../implementation/lean4/ConditionalGap.lean)
 
 ## What the conditional gap proves
 
