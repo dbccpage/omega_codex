@@ -30,4 +30,6 @@ roots = [
   "MajKitaevEdgeIndexDisjoint",
   "MajTrichotomyPairwiseExclusion",
   "MajTrivialH1NoClosed",
+  "QcH103",
+  "Audit",
 ]

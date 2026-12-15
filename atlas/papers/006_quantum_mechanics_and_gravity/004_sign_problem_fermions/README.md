@@ -2,11 +2,14 @@
 
 **AuthorityEffect:** None.
 
-Read the combined [manuscript](paper.md), the [claim ledger](paper_claim_ledger.md), and the [edition history](paper_change_log.md). The five source manuscripts are Parts I–V of `paper.md`. The 21 October 2026 audit in the claim ledger is the current disposition where it is lower than a source label.
+Read the combined [manuscript](paper.md), the [claim ledger](paper_claim_ledger.md), and the [edition history](paper_change_log.md). The source manuscripts are Parts I–VII of `paper.md`. Parts VI and VII are the meron benchmark and the Hubbard paper. The 21 October 2026 audit in the claim ledger is the current disposition where it is lower than a source label.
 
 ## Directory Index and Live Replay Pointers
 
-- [paper.md](paper.md) — Parts I–V: the monograph, the SQL reading, the finite-graph manuscript, the long problem manuscript, and the derivation inventory.
+- [paper.md](paper.md) — Parts I–VII: the monograph, the SQL reading, the finite-graph manuscript, the long problem manuscript, the derivation inventory, the meron benchmark, and the Hubbard paper.
+- [code/sign_sql](code/sign_sql) — exact models plus the Hubbard model, schema, and reproducibility tests.
+- [lean4](lean4) — finite-sign modules plus the meron census files.
+- [docs](docs) — fermion-sign notes plus the meron records.
 - [Claim ledger](paper_claim_ledger.md) — the 2 October rows, including `INV-INVOL-CANC`, `INV-DISJOINT-SPEC`, and `INV-PHYS-FENCE`, plus `FSP-SWITCHING-NORMAL-FORM` and `FSP-EFFICIENT-SAMPLING-OBLIGATIONS`.
 - [`lean4/FermionSignAll.lean`](lean4/FermionSignAll.lean) — existing finite-graph sign module.
 - [`lean4/ContainerlessSignPushforward.lean`](lean4/ContainerlessSignPushforward.lean) — Core Lean 4.33.0 containerless pushforward, odd-cycle contact, and Schur-complement lower-bound theorems (zero Mathlib, zero `sorry`, zero `native_decide`).

@@ -2,7 +2,7 @@
 QC-H1-03 finite formal core: disorder-ABS indistinguishability,
 correlated quasiparticle poisoning, M-R6.
 
-AuthorityEffect: None. Staged only; not pushed.
+AuthorityEffect: None. MajoranaPaper root.
 
 Evidence class: kernel-checked finite statements on declared Terms.
 Exact Int arithmetic only. Lean core / Init only; no imports.
