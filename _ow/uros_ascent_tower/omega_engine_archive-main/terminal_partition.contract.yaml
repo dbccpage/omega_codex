@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:terminal_partition:v0.1.0
+title: TerminalPartition Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: partition
+  symbol: 'P = {B_1, ..., B_k}, B_i = {x in S : t(x) = l_i}'
+  ascii_symbol: terminal_partition
+  notation: 'P = {B_1, ..., B_k}, B_i = {x in S : t(x) = l_i}'
+  domain:
+  - 'base_set: S (finite set being partitioned)'
+  - 'label_set: L (finite set of terminal class labels)'
+  - 'classification_function: t : S -> L'
+  - 'blocks: {B_1, ..., B_k} where B_i = t^{-1}(l_i)'
+  - 'block_count: k (number of partition blocks)'
+  codomain:
+    description: 'A collection {B_1, ..., B_k} of non-empty, pairwise disjoint subsets of S with union equal to S, together with a labeling function l : {B_1, ..., B_k} -> L.
+
+      '
+requirements:
+  required_structures:
+  - Base set S must be finite and non-empty
+  - Union of all blocks must equal S
+  - Blocks must be pairwise disjoint
+  - Each block must be non-empty
+  - Classification function must be defined on every element of S
+laws:
+- B_1 ∪ B_2 ∪ ... ∪ B_k = S
+- B_i ∩ B_j = empty for all i != j
+- Each B_i is non-empty
+- t is defined on all elements of S
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Partition block ordering is canonical (sorted by label)
+  - Element ordering within blocks is canonical
+relationships:
+- urn:math:contract:EquivalenceRelation:v0.1.0 serves as partition_induces_equivalence_relation
+- urn:math:contract:TotalMap:v0.1.0 serves as classification_function_is_total
+negative_tests:
+- Empty base set must be rejected
+- Blocks not covering S must be rejected
+- Overlapping blocks must be rejected
+- An empty partition block must be rejected
+- Classification undefined on some element must be rejected
+- Partition artifact claiming authority must be rejected
+doctrine:
+  summary: 'A TerminalPartition is a partition of a finite set S into disjoint, non-empty subsets {B_1, ..., B_k} induced by a terminal classification function t : S -> L, where L is a finite label set. Each block B_i contains exactly those elements mapping to a common label. The partition satisfies: (1) coverage: union of all blocks equals S, (2) disjointness: blocks are pairwise disjoint, (3) non-emptiness: each block is non-empty. This contract defines the structure and validation without conferring any authority.'
+  non_role:
+  - Does not decide which partition is correct or preferred
+  - Does not classify admissibility of elements
+  - Does not emit policy decisions based on partition membership
+  - Does not emit certificates or trust markers
+  - Does not produce customer-facing claims
+wip:
+- Should we support infinite partitions or only finite?
+- How to handle refinement of partitions?
+- Should partition blocks be ordered or unordered?
+- Currently assumes finite base set S
+- Block ordering is canonical (sorted by label hash)
+- Relationship to EquivalenceRelation contract needs formalization

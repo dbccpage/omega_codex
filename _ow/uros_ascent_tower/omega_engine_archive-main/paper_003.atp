@@ -1,0 +1,111 @@
+// Paper 003: Discrete de Rham Complex and L1-Native Hodge Decomposition
+// Domain: Homological Algebra / LP Duality — de Rham, cut duality, L1 vs L2
+// Dependency: Paper 002, L028 (Homological Algebra), L023 (Algebraic Topology)
+//
+// Target contract:
+//   proof   → Lean4 theorem
+//   certify → Rust runtime verifier
+//   observe → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+functional Phi : CohomologicalNorm
+
+// ////////////////////////////////////////////////////////////////////////////
+// S3 -- Discrete de Rham Complex
+// ////////////////////////////////////////////////////////////////////////////
+complex DiscreteDeRham where
+  degree 0 : VertexFunctions
+  degree 1 : EdgeCochains
+  boundary d0 : VertexFunctions -> EdgeCochains
+  emits rust
+  proof d0_const_zero : forall f_const, d0(f_const) = 0
+
+  proof betti_1_simple_cycle :
+    forall n, n >= 3 implies beta_1(simple_cycle(n)) = 1
+
+  proof cycle_flow_divergence_free :
+    forall c, cycle_1_chain(c) implies d0_adjoint(c) = 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// S5 -- The Discrete Hodge Decomposition (observe only — not core)
+// ////////////////////////////////////////////////////////////////////////////
+// The L2 decomposition uses inner product structure, which is forbidden
+// in the L1 core. Retained as experimental observation for comparison.
+observe hodge_l2_reconstruction(delta, epsilon) :
+  l2_norm(delta - delta_exact_l2(delta) - delta_harmonic_l2(delta)) < epsilon
+
+observe hodge_l2_orthogonality(delta, epsilon) :
+  abs(inner(delta_exact_l2(delta), delta_harmonic_l2(delta))) < epsilon
+
+observe hodge_l2_harmonic_kernel(delta, epsilon) :
+  l2_norm(d0_adjoint(delta_harmonic_l2(delta))) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// S6 -- The L1/L2 Tension and Conditional Minimality (observe only)
+// ////////////////////////////////////////////////////////////////////////////
+observe inflation_cycle(n, epsilon) :
+  abs(inflation_ratio(n) - theoretical_ratio(n)) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// S7 -- Theorem 7.2: Cohomological L1 Norm
+// ////////////////////////////////////////////////////////////////////////////
+operator CohomologicalNorm : QuotientSpace(C1, im_d0) -> Phi where
+  // Phi is a norm on the quotient C^1(P)/im(d0) -> R>=0
+  // Evaluated on EdgeCochains only through the class [delta]
+  CohomologicalNorm(class_delta) = Phi(class_delta)
+  emits rust
+  requires lean theorem PhiIsNorm
+
+  proof positive_definite :
+    forall delta, cohomology_class(delta) != 0 implies Phi(delta) > 0
+  proof zero_on_exact : forall f, Phi(d0(f)) = 0
+  proof homogeneity :
+    forall delta lam, Phi(lam * delta) = abs(lam) * Phi(delta)
+  proof triangle_inequality :
+    forall d1 d2, Phi(d1 + d2) <= Phi(d1) + Phi(d2)
+
+// ////////////////////////////////////////////////////////////////////////////
+// S9 -- Theorem 9.1: Cut Duality (Strong Duality)
+// ////////////////////////////////////////////////////////////////////////////
+correspondence CutDuality : PrimalPhi <-> DualPhi where
+  primal(delta) = min_f(l1_norm(delta - d0(f)))
+  dual(delta) =
+    max_phi(pairing(phi, delta))
+    subject_to d0_adjoint(phi) = 0 and inf_norm(phi) <= 1
+
+  proof strong_duality : forall delta, primal(delta) = dual(delta)
+
+  certify DualFeasibility(phi_star) where
+    condition divergence_free : d0_adjoint(phi_star) = 0
+    condition inf_bounded : inf_norm(phi_star) <= 1
+    emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// S10 -- Theorem 10.3: L1-Native Decomposition (PRIMARY)
+// ////////////////////////////////////////////////////////////////////////////
+cohomology L1NativeDecomposition : EdgeCochains -> EdgeCochains where
+  emits rust
+
+  proof conditional_existence :
+    forall delta, exists delta_exact delta_irr,
+      delta = delta_exact + delta_irr
+      and delta_exact in im(d0)
+      and l1_norm(delta_irr) = min_f(l1_norm(delta - d0(f)))
+
+  proof canonical_selection :
+    canonical_representative_selected_by_deterministic_tie_breaker
+
+  proof strong_duality :
+    forall delta, primal(delta) = dual(delta)
+
+  proof tree_zero :
+    forall tree delta, Phi(tree, delta) = 0
+
+  certify SaturationContract(phi_star, delta_irr) where
+    condition divergence_free : d0_adjoint(phi_star) = 0
+    condition inf_bounded : inf_norm(phi_star) <= 1
+    condition saturation : pairing(phi_star, delta_irr) = l1_norm(delta_irr)
+    emits rust
+
+  observe l1_sparser(delta) :
+    nnz(delta_irr(delta)) <= nnz(delta_harmonic_l2(delta))

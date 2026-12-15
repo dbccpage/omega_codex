@@ -1,0 +1,15 @@
+{"process_id": 1, "process_name": "Selective Attention", "process_type": "executive", "description": "Focusing on relevant stimuli while filtering irrelevant", "time_scale": "milliseconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 2, "process_name": "Working Memory", "process_type": "memory", "description": "Temporary storage and manipulation of information", "time_scale": "seconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 3, "process_name": "Long-term Memory Encoding", "process_type": "memory", "description": "Converting information to durable storage", "time_scale": "seconds", "is_conscious": false, "is_automatic": true}
+{"process_id": 4, "process_name": "Long-term Memory Retrieval", "process_type": "memory", "description": "Accessing stored information", "time_scale": "milliseconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 5, "process_name": "Visual Perception", "process_type": "perceptual", "description": "Processing visual information", "time_scale": "milliseconds", "is_conscious": true, "is_automatic": true}
+{"process_id": 6, "process_name": "Language Comprehension", "process_type": "linguistic", "description": "Understanding spoken/written language", "time_scale": "milliseconds", "is_conscious": true, "is_automatic": true}
+{"process_id": 7, "process_name": "Language Production", "process_type": "linguistic", "description": "Generating spoken/written language", "time_scale": "milliseconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 8, "process_name": "Decision Making", "process_type": "executive", "description": "Selecting among options", "time_scale": "seconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 9, "process_name": "Inhibition", "process_type": "executive", "description": "Suppressing prepotent responses", "time_scale": "milliseconds", "is_conscious": false, "is_automatic": false}
+{"process_id": 10, "process_name": "Planning", "process_type": "executive", "description": "Organizing future actions", "time_scale": "seconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 11, "process_name": "Emotion Regulation", "process_type": "affective", "description": "Modulating emotional responses", "time_scale": "seconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 12, "process_name": "Social Inference", "process_type": "social", "description": "Inferring others mental states", "time_scale": "milliseconds", "is_conscious": true, "is_automatic": true}
+{"process_id": 13, "process_name": "Motor Control", "process_type": "motor", "description": "Coordinating movement", "time_scale": "milliseconds", "is_conscious": false, "is_automatic": true}
+{"process_id": 14, "process_name": "Metacognition", "process_type": "executive", "description": "Thinking about thinking", "time_scale": "seconds", "is_conscious": true, "is_automatic": false}
+{"process_id": 15, "process_name": "Implicit Learning", "process_type": "learning", "description": "Learning without awareness", "time_scale": "minutes", "is_conscious": false, "is_automatic": true}

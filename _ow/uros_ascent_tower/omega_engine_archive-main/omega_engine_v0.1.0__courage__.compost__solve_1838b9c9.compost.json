@@ -1,0 +1,33 @@
+{
+  "original_file": "solve_1838b9c9.prompt",
+  "composted_at": "2026-03-14T09:24:05.069186+00:00",
+  "run_id": "1838b9c9-aef7-4742-88e5-b4b16af1dcb5",
+  "fingerprint": "33a5e36abff6e5ae",
+  "failure_categories": [
+    "GOO_STATE",
+    "HIGH_ENTROPY"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.0,
+    "quality": 0.0,
+    "reason": "Mini-SBE Goo rejection: entropy 2.1395 bits > 1.8.",
+    "failure_modes": [
+      "GOO_STATE",
+      "HIGH_ENTROPY"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Generate",
+    "entropy": 0.686916621107782,
+    "coherence": 0.8952702702702703,
+    "decidability": 0.31308337889221804,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.36931295,
+    "entropy_bits": 2.13949819,
+    "l1_coherence": 5.34130089
+  }
+}

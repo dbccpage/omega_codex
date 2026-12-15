@@ -1,0 +1,19 @@
+category Cat where
+  object A
+  object B
+end
+
+morphism f : A -> B
+morphism g : A -> B
+
+natural alpha : f => g where
+  component A : proof
+
+morphism h : B -> C
+morphism k : B -> C
+
+natural beta : h => k where
+  component B : proof
+
+proof interchange_law :
+  (alpha >>> beta) || (alpha >>> beta) = (alpha || alpha) >>> (beta || beta)

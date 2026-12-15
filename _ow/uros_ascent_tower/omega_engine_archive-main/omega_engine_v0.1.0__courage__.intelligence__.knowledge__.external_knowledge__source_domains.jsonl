@@ -1,0 +1,25 @@
+{"domain_id": 1, "domain_code": "behavioral_design", "domain_name": "Behavioral Design", "field_category": "design", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 2, "domain_code": "chess", "domain_name": "Chess", "field_category": "game_theory", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 3, "domain_code": "cognitive_psychology", "domain_name": "Cognitive Psychology", "field_category": "psychology", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 4, "domain_code": "community_safety", "domain_name": "Community Safety", "field_category": "social", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 5, "domain_code": "consumer_protection", "domain_name": "Consumer Protection", "field_category": "legal", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 6, "domain_code": "cult_studies", "domain_name": "Cult Studies", "field_category": "psychology", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 7, "domain_code": "digital_wellness", "domain_name": "Digital Wellness", "field_category": "health", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 8, "domain_code": "epistemology", "domain_name": "Epistemology", "field_category": "philosophy", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 9, "domain_code": "extremism_prevention", "domain_name": "Extremism Prevention", "field_category": "security", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 10, "domain_code": "game_theory", "domain_name": "Game Theory", "field_category": "mathematics", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 11, "domain_code": "information_warfare", "domain_name": "Information Warfare", "field_category": "military", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 12, "domain_code": "institutional_theory", "domain_name": "Institutional Theory", "field_category": "sociology", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 13, "domain_code": "military", "domain_name": "Military", "field_category": "military", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 14, "domain_code": "network_theory", "domain_name": "Network Theory", "field_category": "mathematics", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 15, "domain_code": "organizational_psychology", "domain_name": "Organizational Psychology", "field_category": "psychology", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 16, "domain_code": "physics_metaphor", "domain_name": "Physics Metaphor", "field_category": "science", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 17, "domain_code": "platform_economics", "domain_name": "Platform Economics", "field_category": "economics", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 18, "domain_code": "political_psychology", "domain_name": "Political Psychology", "field_category": "psychology", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 19, "domain_code": "political_science", "domain_name": "Political Science", "field_category": "politics", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 20, "domain_code": "security_threat_modeling", "domain_name": "Security Threat Modeling", "field_category": "security", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 21, "domain_code": "social_psychology", "domain_name": "Social Psychology", "field_category": "psychology", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 22, "domain_code": "ux_design", "domain_name": "UX Design", "field_category": "design", "created_at": "2025-12-04T04:20:15.470746+00:00"}
+{"domain_id": 23, "domain_code": "consciousness_research", "domain_name": "Consciousness Research", "field_category": "psychology", "created_at": "2025-12-04T22:48:58.828782+00:00"}
+{"domain_id": 24, "domain_code": "perceptual_decision_making", "domain_name": "Perceptual Decision Making", "field_category": "psychology", "created_at": "2025-12-04T22:48:58.828782+00:00"}
+{"domain_id": 25, "domain_code": "computational_modeling", "domain_name": "Computational Modeling", "field_category": "mathematics", "created_at": "2025-12-04T22:48:58.828782+00:00"}

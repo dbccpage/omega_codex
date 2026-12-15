@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:path:v0.1.0
+title: Path Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: path
+  symbol: 'γ: [0,1] → X (topological) or p: a =_A b (HoTT)'
+  ascii_symbol: path
+  notation: 'γ: [0,1] → X (topological) or p: a =_A b (HoTT)'
+  domain:
+  - 'domain: [0,1] (unit interval) or identity type'
+  - 'codomain: topological space X or type A'
+  - 'start_point: γ(0) = a'
+  - 'end_point: γ(1) = b'
+  codomain:
+    description: 'A continuous function γ: [0,1] → X (topological context) or a term p: a =_A b (HoTT context)
+
+      '
+requirements:
+  required_structures:
+  - space_id must resolve to a valid TopologicalSpace or Type artifact
+  - start_point and end_point must be elements of the space
+  - path_data must be continuous (topological) or well-typed (HoTT)
+  - γ(0) = start_point and γ(1) = end_point
+laws:
+- γ(0) = start_point and γ(1) = end_point
+- γ is continuous (for topological paths)
+- p is a well-typed term of type a =_A b (for HoTT paths)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Path data serialized according to context conventions
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:TopologicalSpace:v0.1.0 serves as Provides the space X for topological paths
+- urn:math:contract:Type:v0.1.0 serves as Provides the type A for HoTT paths
+negative_tests:
+- space_id does not resolve
+- context = 'singular' (invalid)
+- start_point is not an element
+- end_point is not an element
+- γ(0) ≠ start_point
+- γ(1) ≠ end_point
+- γ has a discontinuity (topological)
+- p is not a term of type a =_A b (HoTT)
+doctrine:
+  summary: A Path is a continuous map from the unit interval [0,1] to a topological space X, representing a journey from a starting point to an ending point. In HoTT, a path is a term of the identity type. The contract validates the domain/codomain, endpoints, and continuity (for topological paths) or type correctness (for HoTT paths).
+  non_role:
+  - Path spaces (the type/space of all paths from a to b) are separate contracts
+  - Thin homotopy for higher category theory is not addressed
+  - Reparameterizations are not considered equivalent; different parameterizations produce different artifacts
+wip:
+- For topological paths, continuity may be verified symbolically or assumed for simplicial paths - which approach should be default?
+- Should the contract distinguish reparameterizations? Currently paths with different parameterizations but same image are different artifacts.
+- How to address thin homotopy for higher category theory?
+- Should path spaces (the type/space of all paths from a to b) be integrated or remain separate?
+- Current implementation treats all reparameterizations as distinct artifacts
+- Simplicial paths assume continuity by construction
+- HoTT paths rely on type checker for well-typedness verification

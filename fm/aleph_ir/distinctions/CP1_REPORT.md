@@ -76,7 +76,7 @@ contract validation, `DEFAULT_LEAN` = 4.35.0 toolchain L159-160),
 (`reference_sweep()` accessor loading `llr/reference_sweep.py` by path;
 oracle `canonical` = last-occurrence, `decode`, `conflicting`).
 
-Lean (main, copies in `owners/`; line numbers in fetched copies):
+Lean (main, copies in `owners/`; line numbers in fetched copies). The `Discovery/` paths below are the pre-retirement module paths. The declarations now live in the numbered owners of `fm/lean/verification/aleph_discovery_crosswalk.tsv`. The line numbers were not re-measured:
 
 - `fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean`
   (ns `Aleph.FiniteReport.IR`, imports TransformationDescent +

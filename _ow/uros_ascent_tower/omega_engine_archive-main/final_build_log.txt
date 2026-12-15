@@ -1,0 +1,30 @@
+ΓÜá [625/782] Replayed Anomalon.Algebra.FreeConstruction
+warning: Anomalon/Algebra/FreeConstruction.lean:47:0: automatically included section variable(s) unused in theorem `Anomalon.Algebra.evaluate_free_word_generator`:
+  [Group G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Anomalon/Algebra/FreeConstruction.lean:47:38: unused variable `phi`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Anomalon/Algebra/FreeConstruction.lean:47:52: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ΓÜá [3249/3257] Replayed Anomalon.Physics.CohomologyFoundations
+warning: Anomalon/Physics/CohomologyFoundations.lean:46:22: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ΓÜá [3251/3257] Replayed Anomalon.Physics.SingleObstruction
+warning: Anomalon/Physics/SingleObstruction.lean:55:5: unused variable `h_proj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Anomalon/Physics/SingleObstruction.lean:167:62: unused variable `h_non_commuting`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Anomalon/Physics/SingleObstruction.lean:168:5: unused variable `h_zero_at_origin`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Γ£ö [3255/3257] Built Anomalon.Physics.Grassmann (47s)
+Γ£ö [3256/3257] Built Anomalon.Physics (118s)
+Build completed successfully (3257 jobs).

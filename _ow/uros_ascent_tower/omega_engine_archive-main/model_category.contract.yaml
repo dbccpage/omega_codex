@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:model_category:v0.1.0
+title: Model Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: model_category
+  symbol: M with classes (W, F, C)
+  ascii_symbol: model_category
+  notation: M with classes (W, F, C)
+  domain:
+  - 'category: underlying_category'
+  - 'weak_equivalences: class_W'
+  - 'fibrations: class_F'
+  - 'cofibrations: class_C'
+  codomain:
+    description: A category M with three distinguished classes of morphisms
+requirements:
+  required_structures:
+  - Category M must have all limits
+  - Category M must have all colimits
+  - Weak equivalences satisfy two-of-three property
+  - W, F, C are closed under retracts
+  - C ⋔ (W∩F) and (W∩C) ⋔ F
+  - Any morphism has both required factorizations
+laws:
+- M is complete and cocomplete
+- 'Two-of-three property for weak equivalences: if f∘g is defined and two of {f, g, f∘g} are in W, then so is the third'
+- W, F, C are closed under retracts
+- 'Lifting axioms: C ⋔ (W∩F) and (W∩C) ⋔ F'
+- 'Factorization axioms: any morphism f factors as f = p∘i with i ∈ W∩C, p ∈ F and as f = q∘j with j ∈ C, q ∈ W∩F'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+  - Given same data, any conforming implementation produces identical artifact hash
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Provides the underlying category structure
+- urn:math:contract:Morphism:v1.0.0 serves as Defines morphisms for weak equivalences, fibrations, cofibrations
+negative_tests:
+- Category not complete/cocomplete
+- Weak equivalences fail two-of-three property
+- W, F, or C not closed under retracts
+- Lifting axioms fail
+- Factorization axioms fail
+doctrine:
+  summary: A model category is a category M with three distinguished classes of morphisms (weak equivalences, fibrations, cofibrations) satisfying Quillen's axioms MC1-MC5. Model categories provide a framework for doing homotopy theory. The contract validates the model structure.
+  non_role:
+  - Does not construct the homotopy category Ho(M) automatically
+  - Does not compute specific factorizations or lifting problems
+  - Does not handle simplicial or combinatorial model category structures
+wip:
+- Cofibrantly generated model categories have sets I, J generating cofibrations and acyclic cofibrations
+- Quillen equivalences relate model categories with equivalent homotopy categories
+- The ∞-category associated to M is obtained by inverting W
+- Contract validates Quillen's axioms MC1-MC5
+- 'Future work: handle cofibrantly generated structures'
+- 'Future work: support Quillen equivalence validation'
+- 'Future work: ∞-category construction from model category'

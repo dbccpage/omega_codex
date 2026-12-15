@@ -1,0 +1,34 @@
+// Fracture Test F1: Dimensional Stress Fracture
+// A chain of morphisms where each crosses a dimensional boundary.
+// The boundary checker must catch ALL dimension mismatches,
+// not just the first.
+//
+// Expected: Coal (3x H1TypeDimensionMismatch)
+
+manifold D1 : Dim(1) where
+  section a : D1
+  proof p1 : ok
+
+manifold D2 : Dim(2) where
+  section b : D2
+  proof p2 : ok
+
+manifold D3 : Dim(3) where
+  section c : D3
+  proof p3 : ok
+
+manifold D4 : Dim(4) where
+  section d : D4
+  proof p4 : ok
+
+morphism f : D1 -> D2 where
+  f(a) = b
+  proof pf : ok
+
+morphism g : D2 -> D3 where
+  g(b) = c
+  proof pg : ok
+
+morphism h : D3 -> D4 where
+  h(c) = d
+  proof ph : ok

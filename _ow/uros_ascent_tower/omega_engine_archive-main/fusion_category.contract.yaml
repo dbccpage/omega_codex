@@ -1,0 +1,76 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:fusion_category:v0.1.0
+title: Fusion Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: monoidal_category
+  symbol: C with X_i ⊗ X_j = ⊕ N_{ij}^k X_k
+  ascii_symbol: fusion_category
+  notation: C with X_i ⊗ X_j = ⊕ N_{ij}^k X_k
+  domain:
+  - 'simple_objects: finite list of simple objects'
+  - 'fusion_rules: tensor product decomposition coefficients N_{ij}^k'
+  - 'associator: 6j-symbols / F-matrices'
+  - 'base_field: ground field k'
+  codomain:
+    description: 'A k-linear semisimple monoidal category with finitely many simple objects, finite-dimensional Hom spaces, and rigid structure (duals).
+
+      '
+requirements:
+  required_structures:
+  - Category must be semisimple
+  - Finitely many simple objects
+  - Associator satisfies pentagon axiom
+  - Duals exist with correct evaluation/coevaluation
+laws:
+- Every object is a direct sum of simple objects
+- Finitely many simple objects up to isomorphism
+- dim Hom(X, Y) < ∞ for all objects X, Y
+- Every object has a dual with evaluation and coevaluation maps
+- Associator satisfies the pentagon axiom
+- The unit object 1 is simple
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:MonoidalCategory:v1.0.0 serves as Provides monoidal category structure
+- urn:math:contract:LinearCategory:v1.0.0 serves as Provides k-linear structure
+negative_tests:
+- Category that is not semisimple
+- Infinitely many simple objects
+- Associator violating pentagon axiom
+- Objects without duals
+doctrine:
+  summary: A fusion category is a rigid semisimple linear monoidal category with finitely many simple objects and finite-dimensional Hom spaces. Fusion categories encode quantum symmetries and appear in conformal field theory and topological phases.
+  non_role:
+  - Classification of all fusion categories
+  - Morita equivalence of fusion categories
+  - Module categories over fusion categories
+wip:
+- Classification of fusion categories
+- Morita equivalence
+- Module categories over fusion categories
+- Contract defines core validation requirements
+- Pentagon validator implementation pending
+- S-matrix computation for modular categories is optional extension

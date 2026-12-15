@@ -1,0 +1,80 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:group:v0.1.0
+title: Group Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: group
+  symbol: (G, *, e)
+  ascii_symbol: group
+  notation: (G, *, e)
+  domain:
+  - 'element_set_hash: set_of_group_elements'
+  - 'operation_hash: binary_operation_table_or_rule'
+  - 'identity_element_hash: identity_element'
+  - 'inverse_map_hash: inverse_function'
+  - 'order: cardinality_of_element_set (optional for infinite groups)'
+  - 'is_abelian: boolean'
+  - 'representation_mode: enum (cayley_table | presentation | matrix_group | permutation_group)'
+  codomain:
+    description: Set with associative binary operation, identity, and inverses
+requirements:
+  required_structures:
+  - Element set is a well-defined set (finite or with decidable membership)
+  - The binary operation is associative
+  - The identity element satisfies e * g = g * e = g for all g
+  - Every element has a two-sided inverse
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- For all g, h in G, g * h is in G
+- For all g, h, k in G, (g * h) * k = g * (h * k)
+- There exists e in G such that e * g = g * e = g for all g
+- For all g in G, there exists inv(g) such that g * inv(g) = inv(g) * g = e
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All element and operation data are fixed byte arrays
+  - Multiplication and inverse computations are deterministic
+relationships:
+- urn:math:contract:Monoid:v0.1.0 serves as monoid_superstructure (group is monoid with inverses)
+- urn:math:contract:EquivalenceRelation:v0.1.0 serves as congruence_for_quotient_groups
+negative_tests:
+- Non-associative binary operation must be rejected
+- Element that is not a two-sided identity must be rejected
+- Element set with missing inverses must be rejected
+- Operation producing elements outside the set must be rejected
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: 'A group (G, *, e) is a set G equipped with an associative binary operation * : G x G -> G, an identity element e in G such that e * g = g * e = g for all g, and an inverse map inv : G -> G such that g * inv(g) = inv(g) * g = e for all g. Groups are the foundational algebraic structure for symmetry, appearing throughout algebra, topology, geometry, and physics. This contract defines the structure, validation, and witness requirements for groups. The contract is purely structural and does not confer authority.'
+  non_role:
+  - Topological groups or Lie groups (separate contracts)
+  - Group rings or group algebras (separate contracts)
+  - Specific group classification (e.g., simple groups)
+  - Infinite group word problem decidability
+wip:
+- Canonical representation for infinite groups
+- Integration with subgroup lattice and quotient group contracts
+- How to handle finitely presented infinite groups efficiently
+- Currently supports finite groups via Cayley table and permutation groups
+- Finite presentations supported for infinite groups
+- Matrix group representation supported but not fully validated
+- Topological and Lie group extensions deferred to separate contracts

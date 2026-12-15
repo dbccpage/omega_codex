@@ -1,0 +1,66 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:image:v0.1.0
+title: Image Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: subspace
+  symbol: im(f) ⊆ W
+  ascii_symbol: image
+  notation: im(f) ⊆ W
+  domain:
+  - 'linear_map: linear map f: V -> W'
+  - 'domain: vector space V'
+  - 'codomain: vector space W'
+  - 'image_subspace: subspace of W'
+  codomain:
+    description: Image subspace of the codomain vector space
+requirements:
+  required_structures:
+  - All image basis vectors must belong to the codomain vector space
+  - Image basis vectors must span the image subspace
+  - Image dimension must equal the rank of the linear map
+  - Image basis computation must be deterministic
+laws:
+- im(f) is a subspace of the codomain W
+- im(f) = span({f(v) | v ∈ V})
+- dim(im(f)) = rank(f)
+replay:
+  requirements:
+  - Recomputing the image basis with the same matrix, bases, and algorithm must reproduce the same image_basis_hash or a declared normal-form equivalent
+  - No external state
+  - No randomness
+  - No time-dependent data
+relationships:
+- urn:math:contract:VectorSpace:v1.0.0 serves as Domain and codomain vector spaces
+- urn:math:contract:LinearMap:v1.0.0 serves as Source linear map
+- urn:math:contract:Field:v1.0.0 serves as Underlying field
+- urn:math:contract:Subspace:v1.0.0 serves as Image is a subspace of codomain
+negative_tests:
+- Reject image basis vector outside codomain
+- Reject vector claimed in image without preimage or combination witness
+- Reject image dimension inconsistent with rank
+- Reject field or basis mismatch
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: 'Image records the image im(f) of a linear map f: V -> W as a subspace of the codomain vector space.'
+wip:
+- Define canonical image basis normalization
+- Decide interaction with sparse linear-map encodings

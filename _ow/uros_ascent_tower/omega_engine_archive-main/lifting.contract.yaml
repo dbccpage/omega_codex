@@ -1,0 +1,106 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:lifting:v0.1.0
+title: Lifting Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: lifting_problem_solution
+  symbol: 'h: X -> E such that h . i = f and p . h = g'
+  ascii_symbol: lifting
+  notation: 'h: X -> E such that h . i = f and p . h = g'
+  domain:
+  - 'domain_a: topological_space_or_object'
+  - 'codomain_x: topological_space_or_object'
+  - 'total_space_e: topological_space_or_object'
+  - 'base_space_b: topological_space_or_object'
+  - 'cofibration_i: continuous_map_a_to_x'
+  - 'fibration_p: continuous_map_e_to_b'
+  - 'map_f: continuous_map_a_to_e'
+  - 'map_g: continuous_map_x_to_b'
+  - 'lift_h: continuous_map_x_to_e_optional'
+  codomain:
+    description: 'A Lifting consists of: - Domain A: the source object (domain of cofibration) - Codomain X: the target of the cofibration i: A -> X - Total space E: the total space of the fibration p: E -> B - Base space B: the base space of the fibration - Cofibration i: A -> X - Fibration p: E -> B - Map f: A -> E (initial condition) - Map g: X -> B (base map to lift) - Lift h: X -> E (the solution, if it exists) The commutativity conditions p . f = g . i, h . i = f, and p . h = g must all hold.
+
+      '
+requirements:
+  required_structures:
+  - All four space references (A, X, E, B) must resolve to valid artifacts
+  - All four map references (i, p, f, g) must resolve to valid map artifacts
+  - 'Map domains and codomains are consistent with the diagram: dom(i)=A, cod(i)=X, dom(p)=E, cod(p)=B, dom(f)=A, cod(f)=E, dom(g)=X, cod(g)=B'
+  - p . f = g . i as maps A -> B
+  - 'i: A -> X is referenced as a valid cofibration'
+  - 'p: E -> B is referenced as a valid fibration'
+  - If lift h is provided, h . i = f
+  - If lift h is provided, p . h = g
+  - StructureArtifact hash matches canonical serialization
+laws:
+- p . f = g . i (the outer square of the lifting diagram commutes)
+- h . i = f (the lift restricts to f on A)
+- p . h = g (the projection of the lift equals the base map)
+- 'i: A -> X is a cofibration (has left lifting property with respect to acyclic fibrations)'
+- 'p: E -> B is a fibration (has homotopy lifting property)'
+- Domain and codomain of all maps are consistent with the diagram structure
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Space and map IDs serialized as 32-byte big-endian hashes
+  - 'Diagram structure serialized in canonical order: A, X, E, B, i, p, f, g, h (if present)'
+  - Optional lift_h_id serialized as 1-byte presence flag followed by 32-byte hash if present
+  - All validators and computation functions are content-addressed
+relationships:
+- 'urn:math:contract:Fibration:v0.1.0 serves as Provides the fibration p: E -> B and its homotopy lifting property'
+- 'urn:math:contract:Cofibration:v0.1.0 serves as Provides the cofibration i: A -> X and its left lifting property'
+- urn:math:contract:ObstructionClass:v0.1.0 serves as Provides obstruction cohomology classes when lifts fail to exist
+negative_tests:
+- domain_a_id does not resolve to a valid artifact
+- total_space_e_id does not resolve to a valid artifact
+- fibration_p_id does not resolve to a valid map artifact
+- dom(f) != A (map f does not have domain A)
+- cofibration_i_id does not reference a valid Cofibration artifact
+- fibration_p_id does not reference a valid Fibration artifact
+- p . f != g . i (outer square does not commute)
+- Lift h provided but h . i != f
+- Lift h provided but p . h != g
+- Different serialization conventions produce different hashes
+doctrine:
+  summary: 'A Lifting is a solution to a lifting problem in homotopy theory. Given a commutative square with cofibration i: A -> X, fibration p: E -> B, and compatible maps f: A -> E, g: X -> B satisfying p . f = g . i, a lift is a map h: X -> E such that h . i = f and p . h = g.  The contract validates the diagram structure, the commutativity conditions, and compatibility with fibration and cofibration data.  It supports both existence checks and explicit lift construction.  The lifting problem is central to fiber bundle theory, covering space theory, and model categories (left lifting property, right lifting property).'
+  non_role:
+  - Does not verify the full homotopy lifting property (undecidable in general)
+  - Does not classify whether a map is a fibration or cofibration (see Fibration, Cofibration contracts)
+  - Does not compute all possible lifts (lifts are unique only up to homotopy)
+  - Does not handle enriched or infinity-categorical lifting problems
+  - Does not encode path lifting or unique path lifting (see CoveringSpace contract)
+wip:
+- Should the contract distinguish Serre lifting (CW pairs) from Hurewicz lifting (all spaces)?
+- How should the contract handle lifts that exist only up to homotopy vs strict lifts?
+- Should model category axioms (factorization, retract) be referenced or assumed?
+- How to encode the left lifting property (LLP) and right lifting property (RLP) as FactEnvelope predicates?
+- Should path lifting and unique path lifting for covering spaces be a specialization of this contract or a separate contract?
+- How to handle the iterative obstruction theory approach (cell-by-cell lifting through a CW complex)?
+- Contract encodes the lifting problem diagram and optionally an explicit lift
+- Lift existence is a FactEnvelope claim; explicit lift construction is a separate operation
+- Obstruction class computation delegates to ObstructionClass contract
+- Homotopy uniqueness of lifts is a FactEnvelope predicate, not structural
+- Cofibration and Fibration references are validated against their respective contracts
+- The contract does not verify the full HLP (undecidable); it validates specific diagram instances
+- Acyclic cofibration/fibration detection uses FactEnvelope claims from the respective contracts
+- All operations are deterministic and content-addressed for replay

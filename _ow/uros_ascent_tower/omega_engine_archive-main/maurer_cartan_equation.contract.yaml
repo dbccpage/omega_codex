@@ -1,0 +1,98 @@
+contract_id: "urn:math:contract:MaurerCartanEquation:v1.0.0"
+title: "Maurer-Cartan Equation Contract"
+version: "1.0.0"
+status: "staged"
+authority_level: "implementation_contract"
+kind: "mathematical-structure"
+description: >
+  The Maurer-Cartan equation specifies flat connections and deformation elements
+  within a Differential Graded Lie Algebra (DGLA) or L-infinity algebra.
+  An element x satisfies the MC equation if dx + 1/2[x, x] = 0.
+
+owner:
+  crate: "omega_homological"
+  module: "maurer_cartan.rs"
+  rust_symbols: ["MaurerCartanElement", "MaurerCartanSolver"]
+
+purpose:
+  summary: >
+    Verifies and solves for elements governing deformations of mathematical structures.
+  mathematical_role: >
+    The zeros of the Maurer-Cartan functor represent valid deformations in formal moduli problems.
+  non_goals: []
+
+mathematical_object:
+  kind: "equation"
+  carrier:
+    description: "An element of degree 1 in a DGLA."
+  notation: "dx + \frac{1}{2}[x,x] = 0"
+  axioms:
+    - id: "mc_equation"
+      statement: "dx + 1/2[x, x] = 0"
+      enforcement: "runtime"
+
+dependencies:
+  math_contracts:
+    - contract_id: "urn:math:contract:DifferentialGradedLieAlgebra:v1.0.0"
+      role: "The ambient algebra"
+  non_math_contracts: []
+
+required_properties: []
+
+operations:
+  constructors: []
+  methods:
+    - name: "is_mc_element"
+      inputs: ["GradedElement"]
+      output: "bool"
+      preconditions:
+        - "Element must be of degree 1"
+      postconditions: []
+      deterministic: true
+
+refusal_conditions: []
+
+allowed_artifacts:
+  - "ValidationWitness"
+  - "ComputationWitness"
+
+forbidden_artifacts:
+  - "DecisionEnvelope"
+  - "Action"
+
+forbidden_authority:
+  - "This contract is purely mathematical and confers no authority"
+  - "No signing, certification, or trust markers allowed"
+  - "No key material or identity information"
+  - "authority_effect fixed to 'none'"
+  - "No customer-facing claims"
+
+validation:
+  validators: []
+  replay_requirements:
+    deterministic: true
+    algorithm: "SHA-256"
+    restrictions:
+      - "No external state"
+      - "No randomness"
+      - "No time-dependent data"
+
+rust_descriptor:
+  struct_name: "MaurerCartanContractDescriptor"
+  derives:
+    - "Debug"
+    - "Clone"
+    - "PartialEq"
+    - "Eq"
+    - "Serialize"
+    - "Deserialize"
+  fields: []
+
+tests:
+  required: []
+  negative_tests: []
+
+products_using:
+  - "Omega Engine"
+
+last_audited: "2026-06-15"

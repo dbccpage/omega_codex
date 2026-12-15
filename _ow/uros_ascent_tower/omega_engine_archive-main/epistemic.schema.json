@@ -1,0 +1,200 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/epistemic.schema.json",
+  "title": "Epistemic",
+  "description": "Epistemic state tracking with Bayesian inference and Hilbert space representation",
+  "type": "object",
+  "properties": {
+    "predictions": {
+      "type": "object",
+      "description": "Pre-task predictions for calibration",
+      "properties": {
+        "difficulty": {
+          "$ref": "#/$defs/confidence_interval"
+        },
+        "duration_hours": {
+          "$ref": "#/$defs/confidence_interval"
+        },
+        "success_probability": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "defect_probability": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "escalation_probability": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "exploitation_probability": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "bayesian": {
+      "type": "object",
+      "description": "Bayesian belief tracking",
+      "properties": {
+        "prior": {
+          "type": "object",
+          "description": "Initial beliefs (Beta(1,1) = maximally uncertain)",
+          "additionalProperties": {
+            "$ref": "#/$defs/beta_distribution"
+          }
+        },
+        "evidence_stream": {
+          "type": "array",
+          "description": "Evidence observations during task",
+          "items": {
+            "type": "object",
+            "properties": {
+              "timestamp": {"type": "string", "format": "date-time"},
+              "observation": {"type": "string"},
+              "likelihood_ratio": {"type": "number", "minimum": 0},
+              "belief_updated": {"type": "string"}
+            }
+          }
+        },
+        "posterior": {
+          "type": "object",
+          "description": "Updated beliefs after evidence",
+          "additionalProperties": {
+            "$ref": "#/$defs/beta_distribution"
+          }
+        },
+        "inference_summary": {
+          "type": "object",
+          "properties": {
+            "bayes_factor_success": {"type": ["number", "null"]},
+            "bayes_factor_exploitation": {"type": ["number", "null"]},
+            "kl_divergence_prior_posterior": {"type": ["number", "null"]},
+            "total_evidence_bits": {"type": ["number", "null"]},
+            "belief_volatility": {"type": ["number", "null"]},
+            "calibration_score": {"type": ["number", "null"]}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "hilbert": {
+      "type": "object",
+      "description": "Hilbert space representation for multi-dimensional epistemic state",
+      "properties": {
+        "basis": {
+          "type": "object",
+          "properties": {
+            "labels": {
+              "type": "array",
+              "items": {"type": "string"},
+              "minItems": 4,
+              "maxItems": 4,
+              "description": "Dimension labels (default: task_clarity, solution_known, dependencies_clear, risk_understood)"
+            },
+            "dimension": {
+              "type": "integer",
+              "const": 4
+            },
+            "type": {
+              "type": "string",
+              "default": "epistemic_state"
+            }
+          }
+        },
+        "state_vector": {
+          "type": "object",
+          "properties": {
+            "amplitudes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "re": {"type": "number"},
+                  "im": {"type": "number", "default": 0}
+                },
+                "required": ["re"]
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "normalized": {"type": "boolean", "default": true},
+            "norm": {"type": "number", "default": 1.0}
+          }
+        },
+        "state_properties": {
+          "type": "object",
+          "properties": {
+            "purity": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+            "von_neumann_entropy": {"type": ["number", "null"], "minimum": 0},
+            "linear_entropy": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+            "participation_ratio": {"type": ["number", "null"], "minimum": 1},
+            "coherence_l1": {"type": ["number", "null"], "minimum": 0},
+            "is_pure_state": {"type": ["boolean", "null"]},
+            "is_mixed_state": {"type": ["boolean", "null"]}
+          },
+          "additionalProperties": false
+        },
+        "trajectory": {
+          "type": "array",
+          "description": "State evolution over time",
+          "items": {
+            "type": "object",
+            "properties": {
+              "timestamp": {"type": "string", "format": "date-time"},
+              "amplitudes": {"type": "array"},
+              "trigger": {"type": "string"}
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "belief_trajectory": {
+      "type": "array",
+      "description": "Discrete belief snapshots during task",
+      "items": {
+        "type": "object",
+        "properties": {
+          "timestamp": {"type": "string", "format": "date-time"},
+          "vector": {
+            "type": "array",
+            "items": {"type": "number", "minimum": 0, "maximum": 1},
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "trigger": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "confidence_interval": {
+      "type": "object",
+      "properties": {
+        "mean": {"type": ["number", "null"]},
+        "ci_90_low": {"type": ["number", "null"]},
+        "ci_90_high": {"type": ["number", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "beta_distribution": {
+      "type": "object",
+      "properties": {
+        "distribution": {"type": "string", "const": "beta"},
+        "alpha": {"type": ["number", "null"], "minimum": 0},
+        "beta": {"type": ["number", "null"], "minimum": 0},
+        "mean": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "variance": {"type": ["number", "null"], "minimum": 0}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

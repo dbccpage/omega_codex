@@ -1,0 +1,90 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:obstruction_signature:v0.1.0
+title: Obstruction Signature Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: content_addressed_fingerprint
+  symbol: sig(o_n) in {0,1}^{256}
+  ascii_symbol: obstruction_signature
+  notation: sig(o_n) in {0,1}^{256}
+  domain:
+  - 'carrier_group_hash: SHA-256 hash of the carrier group H^{n+1}(X; pi_n(F))'
+  - 'skeleton_degree: Integer n identifying the skeleton level'
+  - 'coefficient_hash: SHA-256 hash of the coefficient system pi_n(F)'
+  - 'class_hash: SHA-256 hash of the obstruction class representative [o_n]'
+  - 'vanishing_status: Boolean: true if [o_n] = 0, false otherwise'
+  - 'indeterminacy_hash: SHA-256 hash of the indeterminacy subgroup I_n'
+  - 'signature_digest: SHA-256 hash of the tuple of all components above'
+  codomain:
+    description: 'A fixed-size digest computed from the canonical serialization of an obstruction class''s essential algebraic data, serving as a unique identifier within the obstruction tower.
+
+      '
+requirements:
+  required_structures:
+  - Same obstruction data always produces the same signature
+  - All required components are included in the signature
+  - Components are serialized in the prescribed canonical order
+  - Signature digest is correctly computed SHA-256
+laws:
+- 'The signature is a deterministic function of the obstruction data.  The same obstruction data always produces the same signature digest.
+
+  '
+- 'Distinct obstruction classes (modulo indeterminacy) produce distinct signatures with overwhelming probability (SHA-256 collision resistance).
+
+  '
+- 'All input components are serialized to canonical byte form before hashing.  The serialization order is fixed: carrier_group_hash || degree || coefficient_hash || class_hash || vanishing_status || indeterminacy_hash.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All components serialized in fixed canonical order
+  - Byte encoding is platform-independent (big-endian integers)
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:ObstructionCarrier:v0.1.0 serves as Provides the carrier group whose hash is a signature component
+- urn:math:contract:Obstruction:v0.1.0 serves as Provides the obstruction tower context
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Provides canonical byte serialization for hashing
+negative_tests:
+- Carrier group hash does not resolve to valid carrier
+- Vanishing status says zero but class is nonzero
+- Components serialized in wrong order
+- One of the required components is missing
+doctrine:
+  summary: 'An Obstruction Signature is a deterministic, content-addressed fingerprint of an obstruction class''s essential algebraic data.  It encodes: (1) the carrier group identity (H^{n+1}(X; pi_n(F))), (2) the skeleton degree n, (3) the coefficient system hash, (4) the obstruction class representative hash, (5) the vanishing status (zero or non-zero), (6) the indeterminacy subgroup hash. The signature is computed as a SHA-256 hash over the canonical serialization of these components, providing a fixed-size comparison and lookup key.'
+  non_role:
+  - Does not define the obstruction class itself (see ObstructionClass)
+  - Does not define the carrier group (see ObstructionCarrier)
+  - Does not compute the obstruction -- only fingerprints it
+  - Does not classify admissibility
+  - Does not serve as a certificate or authority token
+wip:
+- Should the signature include the base complex hash for full disambiguation?
+- Whether signatures should form a partially ordered set (by refinement)
+- Compact signature variants (128-bit truncation) for performance
+- Whether the signature should encode the reduction trace length
+- Versioning of the signature format across contract versions
+- The signature is a pure content-address -- not a certificate or authority token
+- Collision resistance relies on SHA-256 properties
+- Signatures enable efficient lookup and comparison without full class recomputation
+- Consider adding a signature registry for deduplication across towers

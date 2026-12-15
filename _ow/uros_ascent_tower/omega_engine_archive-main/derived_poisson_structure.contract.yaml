@@ -1,0 +1,86 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:derived_poisson_structure:v0.1.0
+title: Derived Poisson Structure Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: derived_poisson_structure
+  symbol: (X, P_n)
+  ascii_symbol: derived_poisson_structure
+  notation: (X, P_n)
+  domain:
+  - 'derived_stack: X'
+  - 'shift: n ∈ ℤ'
+  - 'poisson_data: P_n structure on 𝒪_X'
+  codomain:
+    description: 'A derived stack X equipped with a P_n structure: a compatible system of shifted Poisson brackets on the sheaf of functions.
+
+      '
+requirements:
+  required_structures:
+  - The underlying object X must be a valid derived stack
+  - The shift parameter n must be consistently applied
+  - The shifted Jacobi identity must hold for the bracket
+  - All artifact hashes must be deterministically computed
+laws:
+- 'The shifted Poisson bracket {-,-}_n satisfies the shifted Jacobi identity with degree shift 1-n.
+
+  '
+- 'The P_n structure is compatible with the derived stack structure of X.
+
+  '
+- 'The Poisson bracket has degree 1-n for an n-shifted structure.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No non-deterministic floating point
+  - Validator functions are content-addressed
+relationships:
+- urn:math:contract:DerivedStack:v0.1.0 serves as Provides the underlying derived stack structure
+- urn:math:contract:LieAlgebroid:v0.1.0 serves as Used for P_1 (Lie bialgebroid) structures
+- urn:math:contract:ShiftedSymplectic:v0.1.0 serves as Related structures via AKSZ formalism
+negative_tests:
+- Non-derived-stack input must be rejected
+- Shift inconsistent with bracket degree must be rejected
+- Data violating shifted Jacobi must be rejected
+- Attempt to create authority artifacts must fail
+doctrine:
+  summary: 'A derived Poisson structure is a Poisson structure in the context of derived algebraic geometry, existing on derived stacks and allowing singularities. Derived Poisson structures arise from shifted symplectic structures via the AKSZ formalism.
+
+    This contract defines P_n structures on derived stacks with n-shifted Poisson brackets of degree 1-n, encompassing ordinary Poisson structures (P_0), Lie bialgebroid structures (P_1), and higher shifted analogues. The framework supports coisotropic and Lagrangian structures with full validation of shifted Jacobi identities.'
+  non_role:
+  - Complete quantization theory (under active development)
+  - Full AKSZ formalism implementation (partial support only)
+  - Poisson reduction in derived setting (future work)
+  - Non-derived Poisson structures (use classical Poisson contract)
+wip:
+- Complete theory for quantization of derived Poisson structures
+- Full implementation of AKSZ formalism connecting to shifted symplectic
+- Poisson reduction in the derived setting
+- Compatibility with derived intersection theory
+- Basic P_n structure validation is implemented
+- Shifted Jacobi identity checking is functional
+- Examples (BG, derived critical loci) are partially supported
+- AKSZ connection exists but requires expanded symplectic contract
+- Quantization theory is under active mathematical development

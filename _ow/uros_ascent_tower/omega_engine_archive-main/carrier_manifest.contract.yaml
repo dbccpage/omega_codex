@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:carrier_manifest:v0.1.0
+title: CarrierManifest Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: manifest
+  symbol: M = [(name_i, schema_i, dim_i, basis_i, role_i)]_{i=1..n}
+  ascii_symbol: carrier_manifest
+  notation: M = [(name_i, schema_i, dim_i, basis_i, role_i)]_{i=1..n}
+  domain:
+  - 'entries: finite ordered list of CarrierEntry records'
+  - 'carrier_entry: (name, schema_hash, dimension, basis_hash, role)'
+  - 'manifest_hash: SHA-256 hash of entire manifest'
+  - 'owning_contract_id: ContractId of the contract this manifest serves'
+  codomain:
+    description: 'A finite ordered list of carrier entries, each specifying a named carrier set with schema hash, optional dimension, optional basis hash, and role.
+
+      '
+requirements:
+  required_structures:
+  - All carrier entry names must be unique within the manifest
+  - Every carrier entry must have a valid schema hash
+  - If dimension is declared, it must be a non-negative integer
+  - Manifest hash must match canonical hash of the manifest structure
+  - Entry ordering must be deterministic across serialization cycles
+laws:
+- Manifest must contain a finite number of carrier entries
+- Each carrier entry name must be unique within the manifest
+- Each schema_hash must be a valid SHA-256 digest
+- Entry ordering is deterministic and preserved across serialization
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Entry ordering must be deterministic
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Deterministic serialization of manifest entries
+- urn:math:contract:ContractId:v0.1.0 serves as Identifying the owning contract
+negative_tests:
+- Reject manifest with duplicate carrier entry names
+- Reject carrier entry without schema hash
+- Reject carrier entry with negative dimension
+- Reject manifest whose hash does not match canonical computation
+- Reject manifest with non-deterministic entry ordering
+doctrine:
+  summary: CarrierManifest is a declarative inventory of the carrier sets, basis elements, dimension constraints, and schema hashes that a mathematical structure contract requires. It enables pre-validation of inputs before computation by enumerating every carrier set the contract depends on, together with its schema hash, dimensionality, and basis hash. A CarrierManifest does not perform computation; it declares what must be present and valid before computation begins.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Does not perform computation on carrier elements
+  - Does not validate carrier element values, only schema presence
+wip:
+- Decide whether manifest entries should support nested sub-manifests
+- Define exact CarrierEntry struct fields and optional extensions
+- Clarify whether basis_hash is always optional or required for vector spaces
+- Contract is WIP pending integration with computation contracts
+- Validate_against operation requires actual schema storage/lookup
+- May need versioned manifest for schema migration support

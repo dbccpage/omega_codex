@@ -1,0 +1,16 @@
+{
+  "original_file": "solve_e435bb95.prompt",
+  "composted_at": "2026-03-26T21:40:18.835268+00:00",
+  "run_id": "e435bb95-fca0-4993-8cc6-67c353f3e1b0",
+  "fingerprint": "0c868d7f5849b9d5",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated",
+    "failure_modes": []
+  },
+  "perception": {},
+  "sbe": {}
+}

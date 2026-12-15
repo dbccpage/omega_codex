@@ -5,7 +5,6 @@
     "Flat files fm/lean/Aleph/<address>.<Stem>.lean are nested by the numeric components of <address>.",
     "The filename prefix is the path of keys from this tree to that leaf. Files that share an address are listed together on that leaf.",
     "The second address component selects the display rung recorded on each leaf.",
-    "Discovery forwarding imports are redirects. They are not a second address node.",
     "Named root modules have no numeric address and are listed separately."
   ],
   "rung_by_second_component": {
@@ -24,8 +23,7 @@
     "address_files": 796,
     "address_nodes": 781,
     "shared_addresses": 15,
-    "named_root_modules": 2,
-    "discovery_redirects": 29
+    "named_root_modules": 3
   },
   "tree": {
     "0": {
@@ -8892,183 +8890,8 @@
     }
   },
   "named_root_modules": [
+    "fm/lean/Aleph/DescentRelation.lean",
     "fm/lean/Aleph/FiniteDistinctionAlephCheck.lean",
     "fm/lean/Aleph/LGGRPrimitiveDifference.lean"
-  ],
-  "discovery_redirects": [
-    {
-      "legacy": "fm/lean/Aleph/Discovery/FiberWidth.lean",
-      "owner": "fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean",
-      "address": "0.2.1.3.1",
-      "rung": "R4"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/TransformationDescent.lean",
-      "owner": "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
-      "address": "0.2.3.1.1",
-      "rung": "R4"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
-      "owner": "fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
-      "address": "0.2.3.1.2",
-      "rung": "R4"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/FiberDescent.lean",
-      "owner": "fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean",
-      "address": "0.2.3.1.3",
-      "rung": "R4"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/SixPredicates.lean",
-      "owner": "fm/lean/Aleph/0.2.3.1.4.SixPredicates.lean",
-      "address": "0.2.3.1.4",
-      "rung": "R4"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/FutureFaithfulCompression.lean",
-      "owner": "fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean",
-      "address": "0.2.3.1.5",
-      "rung": "R4"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/Diagnostics.lean",
-      "owner": "fm/lean/Aleph/0.2.3.1.6.Diagnostics.lean",
-      "address": "0.2.3.1.6",
-      "rung": "R4"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/GaugeCountermodels.lean",
-      "owner": "fm/lean/Aleph/0.4.1.11.3.GaugeCountermodels.lean",
-      "address": "0.4.1.11.3",
-      "rung": "R5"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/MCompatibleGauge.lean",
-      "owner": "fm/lean/Aleph/0.4.1.11.4.MCompatibleGauge.lean",
-      "address": "0.4.1.11.4",
-      "rung": "R5"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/CoveringDescent.lean",
-      "owner": "fm/lean/Aleph/0.4.1.13.0.CoveringDescent.lean",
-      "address": "0.4.1.13.0",
-      "rung": "R5"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/HigherCellOnset.lean",
-      "owner": "fm/lean/Aleph/0.4.1.13.1.HigherCellOnset.lean",
-      "address": "0.4.1.13.1",
-      "rung": "R5"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/CertifiedHolonomy.lean",
-      "owner": "fm/lean/Aleph/0.4.1.13.2.CertifiedHolonomy.lean",
-      "address": "0.4.1.13.2",
-      "rung": "R5"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/Gluing.lean",
-      "owner": "fm/lean/Aleph/0.4.1.13.3.Gluing.lean",
-      "address": "0.4.1.13.3",
-      "rung": "R5"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/FiniteObstruction.lean",
-      "owner": "fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean",
-      "address": "0.4.1.13.4",
-      "rung": "R5"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/RefineOrCreate.lean",
-      "owner": "fm/lean/Aleph/0.6.4.0.0.RefineOrCreate.lean",
-      "address": "0.6.4.0.0",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/PricedRefinement.lean",
-      "owner": "fm/lean/Aleph/0.6.4.0.1.PricedRefinement.lean",
-      "address": "0.6.4.0.1",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/HandoffRetention.lean",
-      "owner": "fm/lean/Aleph/0.6.4.0.2.HandoffRetention.lean",
-      "address": "0.6.4.0.2",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/WarrantMandate.lean",
-      "owner": "fm/lean/Aleph/0.6.4.1.0.WarrantMandate.lean",
-      "address": "0.6.4.1.0",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/StoppingDisclosure.lean",
-      "owner": "fm/lean/Aleph/0.6.4.1.1.StoppingDisclosure.lean",
-      "address": "0.6.4.1.1",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/Darkening.lean",
-      "owner": "fm/lean/Aleph/0.6.4.2.0.Darkening.lean",
-      "address": "0.6.4.2.0",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/LpBell.lean",
-      "owner": "fm/lean/Aleph/0.6.4.2.1.LpBell.lean",
-      "address": "0.6.4.2.1",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Cogops/CarrierTransport.lean",
-      "owner": "fm/lean/Aleph/0.6.4.2.2.CarrierTransport.lean",
-      "address": "0.6.4.2.2",
-      "rung": "R6"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
-      "owner": "fm/lean/Aleph/0.8.1.0.8.PartitionAppendObstruction.lean",
-      "address": "0.8.1.0.8",
-      "rung": "R7"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/ProposalFidelityCore.lean",
-      "owner": "fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean",
-      "address": "0.8.6.0.0",
-      "rung": "R7"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/ReentryScopeFuel.lean",
-      "owner": "fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean",
-      "address": "0.8.6.0.1",
-      "rung": "R7"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/DetectorCustody.lean",
-      "owner": "fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean",
-      "address": "0.8.6.0.2",
-      "rung": "R7"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/AuthorityFirewall.lean",
-      "owner": "fm/lean/Aleph/0.8.6.0.3.AuthorityFirewall.lean",
-      "address": "0.8.6.0.3",
-      "rung": "R7"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/OperadicInterface.lean",
-      "owner": "fm/lean/Aleph/0.8.6.1.0.OperadicInterface.lean",
-      "address": "0.8.6.1.0",
-      "rung": "R7"
-    },
-    {
-      "legacy": "fm/lean/Aleph/Discovery/Pfp/ChannelsFrontier.lean",
-      "owner": "fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean",
-      "address": "0.8.6.1.1",
-      "rung": "R7"
-    }
   ]
 }

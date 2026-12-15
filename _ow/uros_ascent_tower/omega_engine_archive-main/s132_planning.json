@@ -1,0 +1,100 @@
+{
+  "workflow_id": "s132_planning",
+  "name": "Sprint 132 Planning: Manifold Mapping",
+  "version": "1.0.0",
+  "sprint_id": 132,
+  "phase": "planning",
+  "orchestrator": "blackrod",
+  "duration_minutes": 120,
+  "description": "Map the T-SQL manifold: inventory all objects, build dependency graph, classify by tier difficulty, estimate Nabla for each segment.",
+
+  "inputs": {
+    "source_file": ".anomalon/sprints/132/full_database_schema_utf8.sql",
+    "backlog": ".anomalon/sprints/132/backlog.md",
+    "backlog_extended": ".anomalon/sprints/132/backlog2.md"
+  },
+
+  "steps": [
+    {
+      "step_id": "s132_plan_001",
+      "name": "schema_inventory",
+      "description": "Parse the T-SQL file and inventory all database objects (schemas, tables, views, procedures, indexes, constraints).",
+      "agent": "cartographer",
+      "tools": ["read_file", "measure_gradient"],
+      "inputs": {
+        "file": "{inputs.source_file}"
+      },
+      "outputs": {
+        "inventory": ".anomalon/sprints/132/artifacts/schema_inventory.json"
+      },
+      "acceptance": "inventory.json contains all 6 schemas with object counts"
+    },
+    {
+      "step_id": "s132_plan_002",
+      "name": "dependency_graph",
+      "description": "Build a directed acyclic graph of table dependencies (foreign keys, view references).",
+      "agent": "cartographer",
+      "depends_on": ["s132_plan_001"],
+      "tools": ["read_file"],
+      "outputs": {
+        "graph": ".anomalon/sprints/132/artifacts/dependency_graph.json"
+      },
+      "acceptance": "graph.json has nodes for all tables and edges for all FK relationships"
+    },
+    {
+      "step_id": "s132_plan_003",
+      "name": "tier_classification",
+      "description": "Classify each object by conversion tier (0=regex, 2=local LLM, 3=Opus) based on complexity heuristics.",
+      "agent": "cartographer",
+      "depends_on": ["s132_plan_001"],
+      "tools": ["measure_gradient"],
+      "outputs": {
+        "classification": ".anomalon/sprints/132/artifacts/tier_classification.json"
+      },
+      "acceptance": "Each object has a tier assignment and estimated Nabla"
+    },
+    {
+      "step_id": "s132_plan_004",
+      "name": "plan_synthesis",
+      "description": "Synthesize the sprint plan from inventory, graph, and classification. Produce sprint_132_plan.md.",
+      "agent": "blackrod",
+      "depends_on": ["s132_plan_001", "s132_plan_002", "s132_plan_003"],
+      "outputs": {
+        "plan": ".anomalon/sprints/132/sprint_132_plan.md"
+      },
+      "acceptance": "Plan has stories, points, priorities, and ADRs"
+    }
+  ],
+
+  "quality_gate": {
+    "required": true,
+    "validator": "sentinel",
+    "criteria": [
+      "All 6 schemas inventoried",
+      "Dependency graph has no cycles (DAG)",
+      "Tier classification covers 100% of objects",
+      "Plan document approved by Blackrod"
+    ]
+  },
+
+  "handoff": {
+    "next_workflow": "s132_execution",
+    "artifact_bundle": [
+      "{outputs.inventory}",
+      "{outputs.graph}",
+      "{outputs.classification}",
+      "{outputs.plan}"
+    ]
+  },
+
+  "evaluation": {
+    "blob_type": "BLOB-1",
+    "predictions": {
+      "p_success": 0.90,
+      "expected_duration_minutes": 120,
+      "expected_sub_agents": ["cartographer", "sentinel"],
+      "stories_count": 7,
+      "points_total": 34
+    }
+  }
+}

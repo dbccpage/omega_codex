@@ -1,0 +1,91 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:operator_classification_evidence:v0.1.0
+title: Operator Classification Evidence Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: proof_artifact
+  symbol: ev(T, C) = (type, data, witness)
+  ascii_symbol: operator_classification_evidence
+  notation: ev(T, C) = (type, data, witness)
+  domain:
+  - 'operator_hash: Hash of the operator being classified'
+  - 'target_class: The operator class for which membership is being evidenced'
+  - 'evidence_type: Type of evidence (norm_bound, singular_values, spectral_decomposition, etc.)'
+  - 'computed_quantities: The specific numerical/algebraic data satisfying the class condition'
+  - 'verification_hash: Hash of the verification computation'
+  - 'domain_hash: Hash of the domain space'
+  - 'codomain_hash: Hash of the codomain space'
+  codomain:
+    description: 'A structured proof artifact containing the computed quantities and verification steps that establish an operator''s membership in a specific operator class.
+
+      '
+requirements:
+  required_structures:
+  - Computed quantities satisfy the class definition condition
+  - Evidence is computed from the actual operator and spaces
+  - Evidence computation is deterministic and reproducible
+  - Artifact hash correctly computed from evidence data
+laws:
+- 'The computed quantities in the evidence must be mathematically sufficient to establish the class condition.  A norm bound suffices for boundedness, a convergent singular value sum suffices for trace-class, etc.
+
+  '
+- 'The evidence must be consistent with the operator and space data.  The norm bound must be computed from the actual operator, the singular values must be of the actual operator, etc.
+
+  '
+- 'The evidence computation must be deterministic and reproducible. The same operator and class always produce the same evidence.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Numerical values computed to fixed precision
+  - Singular values sorted in non-increasing order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:OperatorClass:v0.1.0 serves as Provides the class definitions that evidence must satisfy
+- urn:math:contract:OperatorNormBound:v0.1.0 serves as Provides norm bound evidence for boundedness classification
+- urn:math:contract:NormedModule:v0.1.0 serves as Provides normed space structure for domain and codomain
+negative_tests:
+- Norm bound is infinite for boundedness claim
+- Evidence references a different operator than claimed
+- Singular values are not in non-increasing order
+- Singular value evidence for self-adjoint class
+- Singular value sequence contains negative entry
+doctrine:
+  summary: 'Operator Classification Evidence is a structured mathematical proof artifact that justifies the assignment of a linear operator T: X -> Y to a specific operator class.  The evidence contains: (1) the operator and space identifiers, (2) the target class being claimed, (3) the type of evidence (norm bound, singular value sequence, spectral decomposition, kernel/cokernel dimension, etc.), (4) the computed quantities that satisfy the class definition, and (5) a deterministic verification witness.  The evidence is a mathematical fact envelope -- it records what was computed and verified, without making policy decisions or authority claims.'
+  non_role:
+  - Does not compute the operator -- only provides evidence for classification
+  - Does not decide which class to assign -- only verifies membership
+  - Does not classify admissibility
+  - Does not emit certificates or authority
+  - Does not handle approximate classification or epsilon-membership
+wip:
+- Should evidence include error bounds for numerical computations?
+- How to handle evidence for infinite-dimensional operators (truncation strategies)
+- Whether probabilistic evidence (random sampling) is ever acceptable
+- Integration with formal proof systems for verified evidence
+- 'Evidence composition: combining evidence for subclass hierarchy'
+- Evidence is a mathematical fact artifact, not an authority claim
+- Numerical evidence may require precision specifications
+- The evidence type determines which recording method is used
+- Consider adding an evidence strength metric (exact, approximate, estimated)

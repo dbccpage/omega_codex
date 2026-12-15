@@ -1,0 +1,39 @@
+{
+  "original_file": "solve_f11b8c40.prompt",
+  "composted_at": "2026-03-05T16:30:25.767514+00:00",
+  "run_id": "f11b8c40-40e6-4915-b2e9-a0af9cfa8266",
+  "fingerprint": "f57dd4161159064f",
+  "failure_categories": [
+    "tautological_lemma",
+    "underspecified_mathematical_structure",
+    "missing_constructive_definition",
+    "misinterpretation_of_lemma_role",
+    "missing_completeness_property"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.5,
+    "reason": "The provided Lean 4 formalization for Lemma 4.2.1 is fundamentally flawed because the 'lemma' is a direct tautology, merely extracting fields from the `CoboundaryLocal` structure (Axiom 1) rather than proving a new mathematical statement. This renders the 'proof' trivial and devoid of mathematical content. Beyond this, the foundational mathematical structures (`CoveringPoset`, `BanachPresheaf`) are severely underspecified, lacking crucial properties implied by their names (e.g., partial order for a poset, covering relation, restriction maps for a presheaf, completeness for a Banach space). The `coboundary` function is also only given a type signature, not a constructive definition, which is a significant omission for a formalization.",
+    "failure_modes": [
+      "tautological_lemma",
+      "underspecified_mathematical_structure",
+      "missing_constructive_definition",
+      "misinterpretation_of_lemma_role",
+      "missing_completeness_property"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Verify",
+    "entropy": 0.7240067422036093,
+    "coherence": 0.8314424635332253,
+    "decidability": 0.2759932577963907,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.55108837,
+    "entropy_bits": 1.61769801,
+    "l1_coherence": 4.96909921
+  }
+}

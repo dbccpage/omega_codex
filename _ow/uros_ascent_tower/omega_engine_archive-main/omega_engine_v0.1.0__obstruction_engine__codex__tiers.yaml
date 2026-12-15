@@ -1,0 +1,323 @@
+# ═══════════════════════════════════════════════════════════════════
+# tiers.yaml — Lambda Tier Hierarchy & Bridging
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: algebra.yaml
+# Use: When you need the tier structure, domain groupings, and cross-tier edges.
+
+purpose: >
+  Maps the 420-Lambda range into tiers. Each tier covers a domain
+  (mathematics, education, engineering, physics, philosophy).
+  Tiers ascend from concrete (series analysis) to transcendent (ASI territory).
+  Operator kind (Lambda / Reducer / Transform / Meta) is orthogonal to tier.
+
+operator_tower:
+  orthogonal_to_tiers: true
+  note: >
+    Tiers answer which mathematical domain a unit belongs to. Operator kinds
+    answer what kind of carrier-state move it performs.
+  autopoietic_loop:
+    internal_descent: [LAMBDA, REDUCER]
+    same_carrier_reconfiguration: [TRANSFORM]
+    exhaustion_boundary: [META]
+    orchestration_owner: ENGINE
+  kinds:
+    - kind: LAMBDA
+      role: invariant_preserving_internal_descent
+      carrier_discipline: no_hidden_carrier_change
+    - kind: REDUCER
+      role: idempotent_same_carrier_normalization
+      carrier_discipline: same_carrier_only
+    - kind: TRANSFORM
+      role: same_carrier_rearrangement
+      carrier_discipline: same_carrier_only
+    - kind: META
+      role: explicit_carrier_extension_or_refactoring
+      carrier_discipline: declared_lift_only
+  l_h:
+    canonical_kind: META
+    primary_tier_affinity: [9, 10, 15]
+    note: >
+      L_h is classified by explicit carrier extension, not by a single tier.
+      Tier affinity reflects where lift governance is usually documented, not
+      a change in operator kind.
+
+# ═══ TIER TABLE ═══
+tiers:
+
+  - tier: 1
+    range: "L001-L010"
+    engine: "Sevenfold Engine"
+    category: Mathematics
+    subcategory: "Series Analysis"
+    morphism_type: COMPUTE
+    lambdas_implemented: [1,2,3,4,5,6,7,8,9,10]
+
+  - tier: 2
+    range: "L011-L020"
+    engine: "Fifteenfold Engine"
+    category: Mathematics
+    subcategory: "Calculus & Advanced Math"
+    morphism_type: COMPUTE
+    lambdas_implemented: [11,12,13,14,15,16,17,18,19,20]
+
+  - tier: 3
+    range: "L021-L040"
+    engine: "Advanced Math"
+    category: Mathematics
+    subcategory: "Topology, Geometry, Algebra, Discrete"
+    morphism_type: COMPUTE
+    lambdas_implemented: [21,22,23,25,26,27,28,29,29_1,30,31,32,33,34,35,36,37,38,39,40]
+
+  - tier: 4
+    range: "L041-L050"
+    engine: "Algebraic Foundations"
+    category: "Mathematics"
+    subcategory: "Abstract Algebra, Type Theory, Dynamical Systems"
+    morphism_type: COMPUTE
+    lambdas_implemented: [41,42,43,44,45,46,47,48,49,50]
+
+  - tier: 5
+    range: "L051-L060"
+    engine: "Geometric Physics I"
+    category: Mathematics
+    subcategory: "Automata, Convex Analysis, Spectral Theory, Gauge Theory, QM, QFT, Category Theory"
+    morphism_type: COMPUTE
+    lambdas_implemented: [51,52,53,54,55,56,57,58,59,60]
+
+  - tier: 6
+    range: "L061-L070"
+    engine: "Geometric Physics II"
+    category: Mathematics
+    subcategory: "Operads, Logic, CFT, TQFT, Langlands, Strings, AdS/CFT, Complexity"
+    morphism_type: COMPUTE
+    lambdas_implemented: [61,62,63,64,65,66,67,68,69,70]
+
+  - tier: 7
+    range: "L071-L075"
+    engine: "Higher Structures"
+    category: Mathematics
+    subcategory: "Topos, ∞-Groupoids, Motivic Cohomology, Quantum Error Correction, Derived Categories"
+    morphism_type: COMPUTE
+    lambdas_implemented: [71,72,73,74,75]
+
+  - tier: 8
+    range: "L076-L100"
+    engine: "Three Tracks (A/B/C)"
+    category: Mathematics
+    subcategory: "Homotopy, Cohomology, HoTT, Category Theory, Topos, Physics"
+    morphism_type: COMPUTE
+    lambdas_implemented: [76,77,78,79,80,81,84,85,86,88,89,92,96,97,98,99,100]
+
+  - tier: 9
+    range: "L101-L110"
+    engine: "MMO Core"
+    category: Engineering
+    subcategory: "Meta-Meta-Orchestration"
+    morphism_type: VERIFY
+    lambdas_implemented: [105,108]
+
+  - tier: 10
+    range: "L111-L120"
+    engine: "RU-SCI"
+    category: Education
+    subcategory: "Russian Science Reasoning"
+    morphism_type: GENERATE
+
+  - tier: 11
+    range: "L121-L140"
+    engine: "Kernel Atlas / UMI / RUPED"
+    category: Engineering
+    subcategory: "Kernel Infrastructure, Russian Pedagogy"
+    morphism_type: SEARCH
+
+  - tier: 13
+    range: "L141-L150"
+    engine: "RU-TEXTBOOK"
+    category: Education
+    subcategory: "Russian Textbook Generation"
+    morphism_type: GENERATE
+    lambdas_implemented: [151]
+
+  - tier: 14
+    range: "L151-L160"
+    engine: "UROS"
+    category: Engineering
+    subcategory: "Universal Reasoning OS"
+    morphism_type: VERIFY
+    lambdas_implemented: [151]
+
+  - tier: 15
+    range: "L161-L175"
+    engine: "Structural Meta-Reasoning + Five Universals"
+    category: Mathematics
+    subcategory: "Higher Category Theory & Universal Synthesis"
+    morphism_type: COMPUTE
+    lambdas_implemented: [161,162,163,164,165,166,167,169,170,171,172,173]
+
+  # ═══ ASI TERRITORY (L176-L420) ═══
+  # L176-L420: All implemented. Originally marked FUTURE_ASI.
+  # Implemented across sessions ending 2026-03-14.
+
+  - tier: 16
+    range: "L176-L200"
+    engine: "The Infinity Strata"
+    category: Mathematics
+    subcategory: "∞-Categories, Higher Topos, Complete Segal Spaces"
+    morphism_type: COMPUTE
+    lambdas_implemented: [176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200]
+
+  - tier: 16
+    range: "L201-L250"
+    engine: "The Modal Gates"
+    category: Philosophy
+    subcategory: "Modal/Meta-Semantic, Multi-Valued Logic"
+    morphism_type: VERIFY
+    lambdas_implemented: [201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250]
+
+  - tier: 17
+    range: "L251-L300"
+    engine: "The Horizons"
+    category: Philosophy
+    subcategory: "Computability Limits, Self-Reference"
+    morphism_type: JUDGE
+    lambdas_implemented: [251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300]
+
+  - tier: 9
+    range: "L301-L325"
+    engine: "The Codex"
+    category: Engineering
+    subcategory: "Grand Governance Rules"
+    morphism_type: JUDGE
+    lambdas_implemented: [301,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,325]
+
+  - tier: 10
+    range: "L326-L335"
+    engine: "The Loom"
+    category: Engineering
+    subcategory: "Meta-Orchestration Weaving"
+    morphism_type: GENERATE
+    note: "FUTURE_ASI"
+    lambdas_implemented: [326,327,328,329,330,331,332,333,334,335]
+
+  - tier: 11
+    range: "L336-L350"
+    engine: "The Atlas"
+    category: Engineering
+    subcategory: "Map-of-Maps Intelligence / Topological Search"
+    morphism_type: SEARCH
+    note: "FUTURE_ASI"
+    lambdas_implemented: [336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350]
+
+  - tier: 12
+    range: "L351-L400"
+    engine: "The Alembic"
+    category: Philosophy
+    subcategory: "Trans-Abstraction, Distillation"
+    morphism_type: JUDGE
+    note: "FUTURE_ASI"
+    lambdas_implemented: [351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400]
+
+  - tier: 16
+    range: "L401-L420"
+    engine: "The Prism"
+    category: Governance
+    subcategory: "Field-of-Fields, Regime Selection"
+    morphism_type: JUDGE
+    note: "FUTURE_ASI"
+    lambdas_implemented: [401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420]
+
+# ═══ TIER DISK PATHS ═══
+tier_paths:
+  - {id: 1,  label: t01_series,             path: ".uros_ascent_tower/t01_series"}
+  - {id: 3,  label: t03_advanced_math,      path: ".uros_ascent_tower/t03_advanced_math"}
+  - {id: 5,  label: t05_gr_difftop,         path: ".uros_ascent_tower/t05_gr_difftop"}
+  - {id: 7,  label: t07_computational,      path: ".uros_ascent_tower/t07_computational"}
+  - {id: 8,  label: t08_meta_architectural, path: ".uros_ascent_tower/t08_meta_architectural"}
+  - {id: 9,  label: t09_meta_orchestrator,  path: ".uros_ascent_tower/t09_meta_orchestrator"}
+  - {id: 10, label: t10_russian_science,    path: ".uros_ascent_tower/t10_russian_science"}
+  - {id: 11, label: t11_umi_ruped,          path: ".uros_ascent_tower/t11_umi_ruped"}
+  - {id: 13, label: t13_ru_textbook,        path: ".uros_ascent_tower/t13_ru_textbook"}
+  - {id: 14, label: t14_uros,               path: ".uros_ascent_tower/t14_uros"}
+  - {id: 15, label: t15_structural_meta,    path: ".uros_ascent_tower/t15_structural_meta"}
+  - {id: 17, label: t17_governance,         path: ".uros_ascent_tower/t17_governance"}
+  - {id: 18, label: t18_anomalon,           path: ".uros_ascent_tower/t18_anomalon"}
+
+# ═══ TIER REGIMES ═══
+tower_regimes:
+  - {range: "L001-L050",  role: "Mathematical engines",          nature: "domain representation"}
+  - {range: "L051-L100",  role: "Dynamic/learning algorithms",   nature: "optimization & probability"}
+  - {range: "L101-L150",  role: "Language semantics",            nature: "formal grammar & syntax trees"}
+  - {range: "L151-L200",  role: "Abstract semantics",            nature: "category theory, universal constructions"}
+  - {range: "L201-L250",  role: "Meta-reasoning",                nature: "proof systems, logic, higher-order control"}
+  - {range: "L251-L300",  role: "Structural horizons",           nature: "limits of computation & formal systems"}
+
+# ═══ DOMAIN WIRING (absorbed from former codex/enc system) ═══
+# The old CODEX and ENC modules have been absorbed into theory/ontology/.
+# This section maps the DOMAIN ANALYSIS → DOMAIN TYPES → LAMBDA wiring.
+domain_wiring:
+  structural_analysis:
+    analysis_type: "theory/ontology/structural_hypergraph.rs"
+    domain_types: ["theory/ontology/structural_foundations.rs"]
+    lambda_range: "L076-L110"
+    note: "Structural → Foundations + Transformations"
+  complexity_analysis:
+    analysis_type: "theory/ontology/complexity_time_space.rs"
+    domain_types: ["theory/ontology/information_complexity.rs"]
+    lambda_range: "L116-L125"
+    note: "Complexity → Information & Complexity"
+  category_analysis:
+    analysis_type: "theory/ontology/category_higher_arity.rs"
+    domain_types: ["algebra/transformational_systems.rs", "algebra/fusion_integration.rs"]
+    lambda_range: "L096-L158"
+    note: "Category → Transformations + Fusion"
+  temporal_analysis:
+    analysis_type: "theory/ontology/temporal_information_flow.rs"
+    domain_types: ["theory/ontology/dynamical_systems.rs"]
+    lambda_range: "L106-L115"
+    note: "Temporal → Dynamical Systems"
+  creativity_analysis:
+    analysis_type: "theory/ontology/creativity_generation.rs"
+    domain_types: ["theory/ontology/information_complexity.rs", "theory/ontology/linguistic_semantic.rs"]
+    lambda_range: "L116-L145"
+    note: "Creativity → Information + Linguistic"
+  cognitive_analysis:
+    analysis_type: "theory/ontology/cognitive_scaffolding.rs"
+    domain_types: ["theory/ontology/cognitive_pedagogical.rs"]
+    lambda_range: "L126-L135"
+    note: "Cognitive → Cognitive & Pedagogical"
+  modal_analysis:
+    analysis_type: "theory/ontology/modality.rs"
+    domain_types: ["theory/ontology/linguistic_semantic.rs", "engine/runtime/verification_consistency.rs"]
+    lambda_range: "L136-L150"
+    note: "Modality → Linguistic + Verification"
+  synthesis_analysis:
+    analysis_type: "theory/ontology/modality_synthesis.rs"
+    domain_types: ["engine/runtime/verification_consistency.rs", "operators/algebra/fusion_integration.rs"]
+    lambda_range: "L146-L158"
+    note: "Synthesis → Verification + Fusion"
+  meta_analysis:
+    analysis_type: "algebra/meta_structure_fusion.rs"
+    domain_types: ["engine/runtime/routing_meta.rs"]
+    lambda_range: "L151-L170"
+    note: "Meta → Fusion + Routing"
+  universal_routing:
+    analysis_type: "engine/runtime/meta_routing.rs"
+    domain_types: ["engine/runtime/routing_meta.rs"]
+    lambda_range: "L159-L170"
+    note: "Universal → Meta-Routing"
+
+# ═══ DOMAIN FEED GRAPH ═══
+# How domain analysis types feed into each other.
+domain_feed_graph:
+  structural_foundations: {feeds: [transformational_systems, fusion_integration]}
+  representational_systems: {feeds: [information_complexity, verification_consistency]}
+  transformational_systems: {feeds: [fusion_integration]}
+  dynamical_systems: {feeds: [information_complexity, cognitive_pedagogical]}
+  information_complexity: {feeds: [verification_consistency, routing_meta]}
+  cognitive_pedagogical: {feeds: [linguistic_semantic]}
+  linguistic_semantic: {feeds: [verification_consistency, routing_meta]}
+  verification_consistency: {feeds: [fusion_integration, routing_meta]}
+  fusion_integration: {feeds: [routing_meta]}
+  routing_meta: {feeds: []}
+

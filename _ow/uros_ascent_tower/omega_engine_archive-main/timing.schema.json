@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/timing.schema.json",
+  "title": "Timing",
+  "description": "Execution timing metrics common to all agent activations",
+  "type": "object",
+  "properties": {
+    "started_at": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "ISO8601 timestamp when task started"
+    },
+    "completed_at": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "ISO8601 timestamp when task completed"
+    },
+    "duration_seconds": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Total elapsed time in seconds"
+    },
+    "model_invocations": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Number of LLM API calls made"
+    },
+    "tokens_in": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Total input tokens consumed"
+    },
+    "tokens_out": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Total output tokens generated"
+    },
+    "think_time_seconds": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Time spent in reasoning/thinking blocks"
+    },
+    "tool_time_seconds": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Time spent executing tools"
+    }
+  },
+  "additionalProperties": false
+}

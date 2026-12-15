@@ -1,0 +1,344 @@
+# ============================================================================
+# OMEGA ENGINE — MASTER CONFIGURATION
+# ============================================================================
+#
+# ONE FILE. ALL KNOBS. NO HUNTING.
+#
+# This is the single source of truth for every tunable parameter in the
+# Anomalon Kernel pipeline. If a number affects behavior, it lives here.
+#
+# Location: anomalon_kernel/omega_engine.yaml
+# Loaded by: omega_core::config
+# ============================================================================
+# --------------------------------------------------
+# MODELS LOCALLY AVAILABLE
+# ----------------------------------------------------------------------------
+#**Models On My Machine**
+# ollama list
+# ----------------------------------------------------------------------------
+#   codegemma:2b
+#   llama3.2:latest
+#   qwen2.5:0.5b 
+#   gemma3:1b  
+#   gemma3:4b  
+# ----------------------------------------------------------------------------
+# CHARACTERS — Who does what, with which LLM
+# ----------------------------------------------------------------------------
+characters:
+  monkey:
+    # The generator. High-entropy exploration. Three cheap shots.
+    llm: "gemini-2.0-flash"
+    temperature: 0.9
+    max_tokens: 4096
+    count: 3                    # Number of parallel generations
+    role: "generator"
+
+  jester:
+    # The satirist. Attacks weak logic. "Valid enough" arbiter.
+    llm: "gemini-2.5-pro"
+    temperature: 0.7
+    max_tokens: 2048
+    role: "adversary"
+
+  sentinel:
+    # The validator. Structural/semantic integrity.
+    llm: "gemini-2.5-pro"
+    temperature: 0.3
+    max_tokens: 2048
+    role: "validator"
+
+  cartographer:
+    # Maps solutions to invariant archetypes (λ-library).
+    llm: "gemini-2.5-pro"
+    temperature: 0.2
+    max_tokens: 2048
+    role: "mapper"
+
+  stabilizer:
+    # The stronger model for consolidation (called only when needed).
+    llm: "gemini-2.5-pro"
+    temperature: 0.4
+    max_tokens: 8192
+    role: "consolidator"
+
+  curator:
+    # Final acceptance gate. Harsh. Binary.
+    llm: "gemini-2.5-pro"
+    temperature: 0.1
+    max_tokens: 1024
+    role: "judge"
+
+# ----------------------------------------------------------------------------
+# PIPELINE — Round protocol and orchestration
+# ----------------------------------------------------------------------------
+pipeline:
+  # Maximum rounds before forced termination
+  max_rounds: 5
+
+  # Which rounds are adversarial (red team)
+  adversarial_rounds: [2, 3]
+
+  # Which rounds require deliverables (papers, tests, summary)
+  deliverable_rounds: [4, 5]
+
+  # Convergence: stop early if nothing new emerges after N rounds
+  early_stop_after_sterile_rounds: 2
+
+  # How many monkey generations per round
+  monkey_generations_per_round: 3
+
+  # Whether to run cartography after each round (expensive)
+  cartography_every_round: false
+  # Run cartography only on these rounds
+  cartography_rounds: [1, 4]
+
+# ----------------------------------------------------------------------------
+# SBE — Symmetry Breaking Engine thresholds
+# ----------------------------------------------------------------------------
+sbe:
+  # Hilbert space embedding dimension
+  hilbert_dim: 384
+
+  # Coherence threshold: below this = structural incoherence
+  coherence_threshold: 0.5
+
+  # Entropy threshold: above this = too noisy / too symmetric
+  entropy_threshold: 3.0
+
+  # Distance threshold for similarity detection
+  distance_threshold: 2.0
+
+  # Model used for embeddings (when real embeddings are available)
+  embedding_model: "all-MiniLM-L6-v2"
+
+# ----------------------------------------------------------------------------
+# PROMPT GEOMETRY — Perception layer thresholds
+# ----------------------------------------------------------------------------
+prompt_geometry:
+  # Entropy above this = "coal" (rejected before pipeline entry)
+  entropy_rejection_threshold: 0.8
+
+  # Efficiency floor = 1.0 - entropy (clamped to this minimum)
+  min_efficiency_floor: 0.1
+
+  # Threat level thresholds
+  threat_levels:
+    crystal_max_entropy: 0.3     # Below this = Crystal (pristine)
+    low_max_entropy: 0.5         # Below this = Low threat
+    noise_max_entropy: 0.8       # Below this = Noise
+    # Above noise = Hostile (auto-rejected)
+
+# ----------------------------------------------------------------------------
+# CURATOR — Acceptance gate thresholds
+# ----------------------------------------------------------------------------
+curator:
+  # Minimum SBE score for acceptance
+  sbe_threshold: 0.6
+
+  # Maximum severe trap alerts allowed (0 = zero tolerance)
+  max_severe_alerts: 0
+
+  # Consecutive rejections before morphism death
+  death_threshold: 3
+
+  # Minimum epistemic value for registry promotion
+  min_epistemic_value_for_promotion: 0.5
+
+  # Minimum quality for registry promotion
+  min_quality_for_promotion: 0.5
+
+# ----------------------------------------------------------------------------
+# FITNESS — Survival metric weights
+# ----------------------------------------------------------------------------
+fitness:
+  # Composite score weights (epistemic priority ordering)
+  weights:
+    epistemic_value: 5.0         # Truth — highest weight
+    quality: 4.0                 # Testability / curator approval
+    sbe_yield: 3.0               # Structural coherence
+    genealogical_influence: 3.0  # Children's success
+    morphism_productivity: 2.0   # Composition success
+    pagerank_centrality: 2.0     # Social status in prompt society
+    domain_novelty: 1.0          # Distance from cached solutions
+
+  # Anti-metric weights (subtracted)
+  anti_weights:
+    trap_trigger_rate: 4.0
+    conceptual_loop_count: 2.0   # Per occurrence, capped at 5
+    textbook_regression_rate: 1.5
+
+  # Death conditions
+  death:
+    min_epistemic_value: 0.05    # Below this = dead
+    max_conceptual_loops: 3      # At or above = dead
+    # trap_trigger_rate > quality = dead (ratio-based, no threshold)
+
+  # EMA smoothing factor for fitness updates
+  ema_alpha: 0.3
+
+# ----------------------------------------------------------------------------
+# CONVERGENCE — Fixed-point detection for morphism freezing
+# ----------------------------------------------------------------------------
+convergence:
+  # Number of consecutive stable observations required
+  stability_window: 3
+
+  # Edit distance below this = "stable" (near-identical rewrites)
+  edit_distance_threshold: 0.05
+
+  # SBE variance below this = "stable" (consistent quality)
+  sbe_variance_threshold: 0.01
+
+# ----------------------------------------------------------------------------
+# TRAP DETECTORS — Severity weights
+# ----------------------------------------------------------------------------
+trap_detectors:
+  conceptual_attractor_loop: 1.0      # Fatal — orbiting wastes hours
+  circular_formalism: 0.95            # Near-fatal — disguised tautology
+  elegant_nonsense: 0.9               # Very dangerous — seductive
+  renormalized_restatement: 0.8       # Common, highly deceptive
+  textbook_regression: 0.7            # Expected, manageable
+  dimensional_abstraction_drift: 0.6  # Often precedes attractor loop
+  misapplied_symmetry: 0.5            # Catchable with invariant checks
+  hidden_boundary_condition: 0.4      # Subtle but detectable
+
+  # Alert severity at or above this = "severe" (blocks acceptance)
+  severe_threshold: 0.8
+
+# ----------------------------------------------------------------------------
+# GENEALOGY — PageRank and society parameters
+# ----------------------------------------------------------------------------
+genealogy:
+  # PageRank damping factor
+  pagerank_damping: 0.85
+
+  # PageRank iterations
+  pagerank_iterations: 20
+
+  # Maximum lineage depth to track
+  max_lineage_depth: 50
+
+# ----------------------------------------------------------------------------
+# EPISTEMIC SIEVE — Manifold confidence thresholds
+# ----------------------------------------------------------------------------
+epistemic_sieve:
+  # Manifold confidence for in-domain problems
+  in_manifold_confidence: 0.8
+
+  # Manifold confidence for unknown/out-of-domain problems
+  out_of_manifold_confidence: 0.2
+
+  # Minimum invariant structures to avoid termination
+  min_invariants_for_continuation: 1
+
+  # Disallowed output patterns (hard rejection)
+  disallowed_patterns:
+    - "breakthrough"
+    - "revolutionary"
+    - "fundamental discovery"
+    - "unifying framework"
+    - "elegant solution to the deepest"
+
+# ----------------------------------------------------------------------------
+# STORAGE — File paths (design_rules_document_v000)
+# ----------------------------------------------------------------------------
+storage:
+  knowledge_dir: ".intelligence/.knowledge"
+  # §§9,11: hardened lambdas + registry
+  hardened_lambdas_dir: ".intelligence/.knowledge/.hardened_lambdas"
+  lambda_registry_file: ".intelligence/.knowledge/.hardened_lambdas/lambda_registry.jsonl"
+  # §13: prompt cache
+  prompt_cache_dir: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache"
+  prompt_fitness_file: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache/prompt_fitness.jsonl"
+  curator_journal_file: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache/curator_journal.jsonl"
+  hardened_prompt_cache_file: ".intelligence/.knowledge/.promoted_prompts/.prompt_cache/hardened_prompt_cache.jsonl"
+  # §10: promoted prompts
+  promoted_dir: ".intelligence/.promoted_prompts"
+  # §12: universal basis
+  universal_basis_dir: ".intelligence/.knowledge/.universal_basis"
+  prompt_genealogy_file: "prompt_genealogy.jsonl"
+  # §§6-8: transcripts
+  forge_transcripts_dir: ".vault/.forge_transcripts"
+
+# ----------------------------------------------------------------------------
+# COST — Budget controls
+# ----------------------------------------------------------------------------
+cost:
+  # Maximum API cost per problem (USD)
+  max_cost_per_problem: 0.50
+
+  # Maximum total tokens per pipeline run
+  max_tokens_per_run: 50000
+
+  # Prefer cheap models for exploration, expensive for stabilization
+  escalation_policy: "lazy"       # "lazy" | "eager" | "never"
+
+# ----------------------------------------------------------------------------
+# MODELS — Embedding and inference configuration
+# ----------------------------------------------------------------------------
+models:
+  embedding_provider: "local"       # "vertex" | "local"
+  embedding_model: "qwen2.5:0.5b"
+  vector_dimension: 1536            # 1536 for Vertex, 896 for qwen2.5:0.5b
+  ollama_base_url: "http://localhost:11434"
+  batch_size: 100
+
+# ----------------------------------------------------------------------------
+# RULES — Code quality thresholds (rules_registry.md Rule 039)
+# ----------------------------------------------------------------------------
+rules:
+  max_loc: 50
+  max_complexity: 10
+  max_nesting: 3
+  max_args: 5
+  required_docstring: true
+  required_type_hints: true
+
+# ----------------------------------------------------------------------------
+# TIER ROUTING — CosmicTier to LLM backend mapping
+# ----------------------------------------------------------------------------
+tier_routing:
+  preferred_models:
+    hella: "gemini-2.5-flash-lite"
+    behemoth: "gemini-2.5-flash"
+    koroviev: "gemini-2.5-flash-lite"
+    azazello: "gemini-2.5-pro"
+    woland: "gemini-2.5-pro"
+    margarita: "gemini-2.5-flash-lite"
+    yeshua: "gemini-2.5-pro"
+    the_pit: "gemini-2.5-pro"
+
+  # Cost per call (USD)
+  cost_per_call:
+    the_pit: 0.002
+    hella: 0.0
+    behemoth: 0.0
+    koroviev: 0.001
+    azazello: 0.001
+    woland: 0.002
+    margarita: 0.001
+    yeshua: 0.002
+    god: 0.0
+    anomalon: 0.0
+
+  # KAN extension probe (local-first routing)
+  kan_local_model: "qwen2.5:0.5b"
+  kan_magic_gap_threshold: 0.4
+
+# ----------------------------------------------------------------------------
+# LEARNING — Pattern graduation thresholds
+# ----------------------------------------------------------------------------
+learning:
+  enabled: true
+  auto_graduate: false
+  graduation:
+    min_occurrences: 5
+    min_success_rate: 0.95
+    min_cost_savings: 0.10
+    max_complexity_score: 3
+    cooldown_hours: 24
+  metrics:
+    track_cost_savings: true
+    track_token_reduction: true
+    track_latency_improvement: true
+    retention_days: 90

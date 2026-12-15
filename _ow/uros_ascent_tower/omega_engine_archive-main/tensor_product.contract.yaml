@@ -1,0 +1,80 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:tensor_product:v0.1.0
+title: TensorProduct Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: tensor_product
+  symbol: V ⊗_K W
+  ascii_symbol: tensor_product
+  notation: V ⊗_K W
+  domain:
+  - 'left_space: V (finite-dimensional vector space over K)'
+  - 'right_space: W (finite-dimensional vector space over K)'
+  - 'field: K (common field for both spaces)'
+  - 'basis_order: policy for ordering product basis elements'
+  codomain:
+    description: 'Finite-dimensional vector space V ⊗_K W over field K with dimension dim(V) × dim(W), equipped with a declared product basis derived from bases of V and W according to a specified ordering policy.
+
+      '
+requirements:
+  required_structures:
+  - Left and right vector spaces must be over the same field
+  - Output dimension must equal product of input dimensions
+  - Basis ordering policy must be declared and deterministic
+  - Product basis hash must match deterministic construction from input bases
+  - Artifact hash must match canonical serialization
+laws:
+- Both vector spaces must be over the same field K
+- dim(V ⊗_K W) = dim(V) × dim(W)
+- Product basis ordering must be deterministic and reproducible
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Same input bases and basis-order policy must produce identical tensor basis order and artifact hash
+relationships:
+- urn:math:contract:VectorSpace:v1.0.0 serves as Defines the input vector spaces V and W
+- urn:math:contract:Field:v1.0.0 serves as Defines the common field K over which tensor product is formed
+- urn:math:contract:Basis:v1.0.0 serves as Defines the basis structures for input spaces and product space
+negative_tests:
+- Reject input spaces over different fields
+- Reject output dimension not equal to product of input dimensions
+- Reject undeclared basis-order policy
+- Reject product basis hash mismatch
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: TensorProduct is the finite-dimensional vector space V tensor_K W formed from two vector spaces over the same field with a declared product basis. This contract creates the carrier and basis ordering only.
+  non_role:
+  - Does not define multilinear maps or tensor operations
+  - Does not implement contraction or raising/lowering indices
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates, terminalize, or produce customer-facing claims
+  - Does not handle infinite-dimensional tensor products
+wip:
+- Define n-ary tensor products versus binary nested products
+- Define associator witnesses for (U ⊗ V) ⊗ W vs U ⊗ (V ⊗ W)
+- Clarify relationship with monoidal category coherence conditions
+- Determine if symmetric/braided tensor product variants need separate contracts
+- Initial implementation focuses on binary tensor product of finite-dimensional spaces
+- Basis ordering policy currently supports lexicographic (i,j) ordering
+- Associator witnesses for n-ary products deferred to future version
+- Consider splitting into separate contracts for different monoidal structures

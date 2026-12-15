@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:hilbert_space:v0.1.0
+title: HilbertSpace Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: inner_product_space
+  symbol: 'H = (V, G) where G: V × V → K'
+  ascii_symbol: hilbert_space
+  notation: 'H = (V, G) where G: V × V → K'
+  domain:
+  - 'vector_space: VectorSpace V'
+  - 'inner_product: InnerProduct G on V'
+  - 'field: ℝ or ℂ with positivity predicate'
+  codomain:
+    description: 'A finite-dimensional vector space V over a field K (ℝ or ℂ) with an inner product G: V × V → K.
+
+      '
+requirements:
+  required_structures:
+  - inner_product.basis_hash == vector_space.basis_hash
+  - inner_product.dimension == vector_space.dimension
+  - inner_product.field_id == vector_space.field_id
+  - 'For real fields: G[i][j] = G[j][i]'
+  - 'For complex fields: G[i][j] = conj(G[j][i])'
+  - All leading principal minors of G are positive (Sylvester's criterion)
+laws:
+- For all v ∈ V, v ≠ 0 implies G(v,v) > 0
+- G(u,v) = G(v,u) (real) or G(u,v) = conj(G(v,u)) (complex)
+- Inner product is defined on the same V as the vector space
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Symmetry/Hermitian check uses field operations from referenced field artifact
+  - Positive definiteness checked by fixed algorithm (Sylvester's criterion with exact determinants)
+  - All validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:VectorSpace:v0.1.0 serves as Provides the underlying finite-dimensional vector space V
+- urn:math:contract:InnerProduct:v0.1.0 serves as Provides the inner product structure G on V
+- urn:math:contract:Field:v0.1.0 serves as Defines the scalar field K (ℝ or ℂ) with conjugation and positivity
+negative_tests:
+- vector_space_id does not resolve
+- inner_product_id does not resolve
+- inner_product uses a different basis_hash than V
+- inner_product is on a space of dimension 3, but V is dimension 4
+- For real field, G[0][1] ≠ G[1][0]
+- For complex field, G[0][1] ≠ conj(G[1][0])
+- A leading principal minor is non-positive (e.g., det(G[0][0]) ≤ 0)
+- The positivity predicate function fails to execute or returns inconsistent results
+- Two different but equivalent deterministic checks must produce the same result
+doctrine:
+  summary: A HilbertSpace is a finite-dimensional vector space V over ℝ or ℂ (fields with an order-compatible sign) equipped with a positive- definite symmetric (real) or Hermitian (complex) inner product. The contract bundles a VectorSpace artifact and an InnerProduct artifact, validates that the inner product is defined exactly on V, is symmetric/Hermitian, and is positive definite.  Completeness is automatic in finite dimensions.  No continuous or infinite- dimensional aspects are covered.
+  non_role:
+  - Infinite-dimensional Hilbert spaces are not covered
+  - Continuous or topological completeness aspects are excluded
+  - Spectral properties and separability are not asserted by the contract
+  - Linearity and conjugate-symmetry of inner product (enforced by InnerProduct contract)
+wip:
+- Only real and complex fields are supported, and only those with a positivity predicate. An extension to ordered fields (e.g., real closed fields) is possible.
+- Infinite-dimensional Hilbert spaces are not covered; this contract is restricted to finite dimension where completeness is automatic.
+- The positivity predicate is externalized; a future OrderedField contract may embed it.
+- The contract does not verify that the inner product is linear in the first argument and conjugate-symmetric; those are guaranteed by the InnerProduct contract (which does not yet enforce them). Eventually the InnerProduct contract will enforce bilinearity/sesquilinearity.
+- Spectral theorem consequences (self-adjoint operators, eigenvalues) are FactEnvelopes that will reference a HilbertSpace.
+- Completeness is automatic in finite dimensions; no explicit check needed.
+- The Sylvester's criterion algorithm for positive definiteness must be content-addressed.
+- Conjugation operation is obtained from the field specification.
+- 'Future work: integrate with LinearMap contract for operator theory.'
+- 'Future work: integrate with spectral theorem contracts.'

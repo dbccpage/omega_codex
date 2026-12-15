@@ -6,4 +6,5 @@
 | --- | --- | --- |
 | `2026-12-13` | Initialized `ANA-668-ALEPH` layout (`code/`, `code/tests/`, `docs/`, `lean4/`, `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`). | Antigravity |
 | `2026-12-13` | Moved the on-disk contents of `_ow/aleph` into `docs/`. Began `paper.md` at `v0.0.0.2` from a source reading of `fm/lean/Aleph` at `42607a7a8c6c53acd568642aa23d3c509e53c6df`: address tree, filename census, and twelve claims (`ALEPH-C01`–`ALEPH-C12`). No `lake build`. | Jeremy H. Carroll / Grok |
+| `2026-12-14` | `v0.0.0.3` at parent `a8a887c41cb19c5aa84b4ee763b4c85d0dbfa831`. Regenerated the address tree and `aleph_dag.json`. Stated the definitional, propositional, and separating descent relations. Added `ALEPH-C13`. Did not run `lake build`. | Jeremy H. Carroll / Grok |
 
