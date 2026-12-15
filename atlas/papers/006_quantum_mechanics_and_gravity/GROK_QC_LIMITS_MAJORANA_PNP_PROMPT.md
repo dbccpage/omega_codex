@@ -94,3 +94,21 @@ Deliver a structured technical memorandum with:
 1. **Exact Hypothesis Register** (`H1`, `H2`, `H3a`, `H3b`) listing `(Required New Terms, Already Mechanized Core in Repo, Minimal Missing Bridge Lemma, Falsifying Experiment/Counterexample)`.
 2. **Formal Mathematical Definitions & Exact Rational Inequalities** ready for direct translation into Lean 4 (`Init`-only Core) and Rust (`num-rational`, zero `f64` in core invariants).
 3. **Executable Experiment & Falsifier Queue** mapped to node IDs in `qc_limits_and_classical_solvers_dag.json` and `005_majorana/majorana_research_dag.json`.
+
+---
+
+## Task state after 14 December 2026
+
+The sentences in Parts 1–3 are the questions. They are not theorems. In particular, this file does not establish identical spectra as an eigenvalue list, "8 coboundary classes," a joined repair radius, monotone open-system bounds, a cease-point ratio, a threshold theorem, or `P` versus `NP`. The separation of those sentences from the opened proofs is the register [qc_limits_hypothesis_register.md](qc_limits_hypothesis_register.md). This section does not replace that register and does not change node statuses in [qc_limits_and_classical_solvers_dag.json](qc_limits_and_classical_solvers_dag.json).
+
+What was computed, and where:
+
+- Length-2 Pfaffian products \(+1\) and \(-1\), the 8-edge enumeration (32 closed records, 8 coboundary records, 4 loop classes, minimum nontrivial weight 2), the `quarter` / `sixteenth` exposure split, and the two M-R6 refusals are imported from `005_majorana` and recorded again by `007_quantum_computing/code/qc_computation.py`. `QC-H1-03` stays open on the named missing tuple and, separately, on `bridge_lemma`. `QC-H1-GATE` is open because `quarter` is dominated and `sixteenth` is not. No laboratory witness is stored.
+- The declared H2 accounts were recomputed: decoder margins \(-8\) and \(0\) on `d2Burst` and `d2Idle` with equal cooling margins; 15 slots and no stop on `d31Idle`; stop on `d7Heavy`; cooling \(-19\) and decoder \(1500\) on `coolShort`. Distance 15 is not an account. `QC-H2-GATE` stays open. The phase-resolution half of `QC-H2-03` was not derived. The octahedron mass was not recomputed.
+- The three-bit certificate plant accepts one input and rejects the flip and each conjunct split. The three barrier names return `NOT_DERIVED`. `QC-H3A-02` was not run.
+- The unique-mark classical scan for domains 1 through 6 is `EXACT_FINITE_CHECK`. The quantum-query half is `NOT_DERIVED`. The factoring half stays open: `factoring_in_p(None)` returned false and no polynomial record was checked. The one Hadamard image, computed by applying the one gate \(K\), is `EXACT_FINITE_CHECK`. `QC-H3B-01` was not run.
+- Three regime cells with absent witnesses are `OPEN`. `mub6_status(3)` is refused. The MUB sub-check is `NOT_DERIVED`. DAG node `QC-ROOT-01` stays `ESTABLISHED_ON_DECLARED_TERMS` and was not re-proved. `QC-SYNTH-01` stays `OPEN`. `QC-ROOT-02` was not run.
+
+The manuscript for these checks is [007_quantum_computing/paper.md](007_quantum_computing/paper.md), with the ledger [007_quantum_computing/paper_claim_ledger.md](007_quantum_computing/paper_claim_ledger.md).
+
+Separately, [005_majorana/paper.md](005_majorana/paper.md) §8 records independent calculations of definitions stated by Erickson Tjoa, *FermionicLean* (Apache-2.0). He is not a coauthor, he did not approve the manuscript, and the proofs were not imported. That section is not a device claim and not a discharge of any open node above.
