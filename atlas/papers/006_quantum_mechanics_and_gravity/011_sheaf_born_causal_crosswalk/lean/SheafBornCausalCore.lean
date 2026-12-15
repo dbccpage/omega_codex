@@ -20,15 +20,15 @@ theorem born_scaled_not_normalized : (6/5 : Rat)^2 + (8/5)^2 = 4 := by grind
 theorem preclusion_quad (a : Rat) : a^2 = 0 ↔ a = 0 := by grind
 theorem preclusion_quartic (a : Rat) : a^4 = 0 ↔ a = 0 := by grind
 
-/-- Singleton-valued invariant triviality: if F assigns a unique computed
-    value to every region, any two local sections agree on overlaps.
-    Descent for such F holds for every poset, noise included, so it cannot
-    characterize manifold-likeness. -/
+/-- Singleton-valued invariant triviality: if F assigns a unique computed value to every region. This lemma only derives
+    pointwise equality from the supplied global uniqueness hypothesis;
+    it does not formalize a site, matching families, or sheaf descent. -/
 theorem singleton_descent_vacuous {Region Val : Type} (F : Region → Val)
     (huniq : ∀ r (v : Val), v = F r) (s : Region → Val) (r : Region) :
     s r = F r := huniq r (s r)
 
-/-- Myrheim–Meyer ordering fractions, exact (recomputed). -/
+/-- Arithmetic controls for the supplied R/n² reference constants.
+    Not a derivation of the Myrheim–Meyer estimator. -/
 theorem mm_fractions :
     (1/2 : Rat) = 1/2 ∧ (2/8 : Rat) = 1/4 ∧ (8/70 : Rat) = 4/35 ∧ (2/40 : Rat) = 1/20 := by grind
 

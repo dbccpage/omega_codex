@@ -108,8 +108,7 @@ arithmetic only).
 - **Scaling counterexample (smallest):** one history, ψ ↦ 2ψ. Sheaf, descent,
   H¹ unchanged; `P` scales by 4 (recomputed: two outcomes at 1/2 each become
   sum 4). So P is not a probability from sheaf structure; normalization
-  `‖ψ‖=1` + completeness of histories is an extra postulate — precisely the
-  Born-rule content supposedly derived.
+  `‖ψ‖=1` + completeness of histories are additional assumptions; neither alone selects the Born exponent.
 - Additivity: for coarse-graining A∪B one needs
   `D(A∪B,A∪B)=D(A,A)+D(B,B)+2Re D(A,B)` and decoherence `Re D(A,B)=0` to get
   Kolmogorov additivity. Neither follows from D being a section; both are
@@ -120,8 +119,7 @@ arithmetic only).
   family is defined, so "P(A)" has no stated domain.
 
 ### 2.3 H¹ bridge fails in both directions; H¹ is not defined
-- Coefficients: Hilb is not an abelian category / Q is not a sheaf of abelian
-  groups, so `H¹(C,Q)` and subtraction `ρ(p_x)−p_y` are undefined as written.
+- Coefficients: Hilb-valued data may be forgotten to additive coefficients, but no such site/cochain construction is specified, so `H¹(C,Q)` and subtraction `ρ(p_x)−p_y` are undefined as written.
   δ¹ is never defined, so `ker δ¹` is meaningless; "overlap" of two events
   x,y (for C¹) is never defined.
 - H¹=0 with interference: C = singleton or two-element antichain. Any
@@ -208,7 +206,7 @@ vector space and recomputation is not linear.
   extension's type does not produce a Lorentzian manifold.
 - Unit criterion: even for a genuine sprinkling C of a manifold, η_C : C →
   S_ρ(|C|) lands in a fresh Poisson sample whose cardinality differs from
-  |C| with high probability, so η_C is almost never an isomorphism.
+  |C| with high probability, so η_C is not guaranteed to be an isomorphism.
   "Up to coarse-graining" is undefined and does all the work. Conversely,
   small posets (chain, antichain, diamond) embed faithfully into Minkowski
   space, so embeddability at finite size does not separate manifold from
@@ -258,8 +256,8 @@ pairs for complex), no Mathlib, no floats:
    algebra. Plus the unconditional counterexample μ above with I₃=1,
    refuting "finite ⇒ I₃=0".
 8. **Preclusion underdetermination**: two distinct normalized assignments on a
-   2-history set (e.g. (1/2,1/2) vs (1/16,15/16) from quartic rule on
-   amplitudes (1,√3)-shaped rationals — use squared-amplitude rationals)
+   2-history set (e.g. quadratic (1/5,4/5) vs quartic (1/17,16/17) on
+   amplitudes (1,2))
    both satisfying preclusion.
 9. **Finite Čech H¹ for constant Rat coefficients** on a finite poset nerve:
    crown poset H¹≠0 with a gluing classical assignment; singleton/antichain
@@ -287,8 +285,7 @@ H¹(C,Q) for Hilb-valued Q, Born rule derivation.
   sesquilinear D ⇒ I₃=0 and diag positivity — standard, sheaf-free.
 - Causal-set-sheaf: **refuted as stated.** The geometric sheaf descends for
   every poset by construction (doc's own noise row), so descent ⟺
-  manifold-like is false; adjunction/Kan/unit criterion undefined or a.s.
-  false; the working discriminator is one statistic (curvature variance) at
+  manifold-like is false; adjunction/Kan/unit criterion undefined or unsupported as a categorical claim (fresh Poisson cardinality can differ with positive probability); the working discriminator is one statistic (curvature variance) at
   n=40, d=2, flat, one seed, thresholds unstated — supplied, not recomputed.
 - Rust port: supplied test pass; parity and speedup claims refuted/
   unsupported on the doc's own matrix; API example numbers inconsistent with
@@ -296,3 +293,6 @@ H¹(C,Q) for Hilb-valued Q, Born rule derivation.
 - Salvageable: the finite residue in §4, notably formalizing the triviality
   of invariant-sheaf descent and the conditional I₃ identity, which together
   fence exactly where the bridges break.
+
+## Review correction — estimator conventions and evidence
+The published Myrheim–Meyer ratio of expectations R/n² has reference values 1/2, 1/4, 4/35, 1/20; the comparable-pair fraction 2R/[n(n−1)] has fixed-size Alexandrov reference values twice those. See S. Surya, *The causal set approach to quantum gravity*, Living Rev. Relativ. 22, 5 (2019), eqs. 14, 17–18, https://doi.org/10.1007/s41114-019-0023-1. For the dimensionless unsmeared 2D BD bracket use N−2H₀+4H₁−2H₂, Hₖ counting intervals with k interior events (e.g. Surya, *Directions in Causal Set Quantum Gravity*, eq. 8). The archived estimator coefficients are not adopted. The previous chain histogram {0:6,1:4,2:1} on four events was impossible (11 pairs > 6); corrected Python computes the actual histogram. The revised Python controls and Lean comment changes are not a fresh full-toolchain receipt. Lean arithmetic does not derive MM or BD, and the uniqueness lemma does not prove descent. No calibrated classifier, causal-set reconstruction, or continuum convergence is established. Existing 000/010 owners and licensing remain open checks before integration; this package remains a scoped review/diagnostic.

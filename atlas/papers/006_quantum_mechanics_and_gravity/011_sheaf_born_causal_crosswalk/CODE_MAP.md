@@ -217,21 +217,21 @@ Python first for the check harness, Rust port only if n-scaling demands it
 
 ### 5.2 Exact estimators (no gamma, no logs in the decision path)
 
-- **Benincasa–Dowker, exact:** 2D `S = 2n₁ − 2n₂ + n₃` (integer);
-  4D `S = (4n₁ − 24n₂ + 48n₃ − 64n₄ + 32n₅)/3` (rational, denominator 3).
+- **Benincasa–Dowker, exact:** with interior counts H_k, 2D bracket `N - 2H_0 + 4H_1 - 2H_2`;
+  4D bracket `N - H_0 + 9H_1 - 16H_2 + 8H_3` (not implemented). Overall physical prefactors are separate Terms.
   Per-interval BD values likewise exact; mean/variance over intervals as
   `Fraction`. This is the primary discriminator, per doc4 §7.3.
 - **Myrheim–Meyer, exact table:** for integer d, f_d is rational:
-  f₁=1/2, f₂=1/4, f₃=4/35, f₄=1/20 (doc4's decimals, exact forms).
+  for the implemented ordering fraction R/binomial(n,2): 1, 1/2, 8/35, 1/10; the source's half-sized constants use R/n² asymptotically.
   Report observed ordering fraction and its exact distances `|f_obs − f_d|`
   for d=1..4; nearest-d is a *diagnostic*, never a verdict input on box
   sprinklings (doc4 §9.2 distortion). No Lanczos, no binary-search inversion.
 - **Chain-volume dimension bracket, exact:** instead of `log n / log L`,
   report the integer bracket: largest d with `L^d ≤ n` and smallest d with
   `L^d ≥ n` (integer powers, `i128`/big-int safe at stated n bounds), i.e.
-  "dimension in [d_lo, d_hi]" with the missing prefactor `c_d` named as a
+  "log-ratio bracket [d_lo, d_hi], not a certified dimension interval" with the missing prefactor `c_d` named as a
   Term. A bracket that excludes the claimed dimension fails coherence;
-  a wide bracket is `INDETERMINATE`, not a pass.
+  a wide bracket is `INDETERMINATE`, not a pass. For L ≤ 1 refuse the bracket. A finite sample cannot guarantee a dimension interval without a calibrated bound on the prefactor and fluctuations.
 - **Restriction consistency (honest name, not "sheaf descent"):** for sampled
   sub-intervals, recomputed `(V, bracket, S_BD, L)` vs the restriction of the
   parent record; substantive only when ≥ K non-trivial restriction pairs were
@@ -323,3 +323,6 @@ is adopted, its §10 "iff" headline is not).
 2. Home decision for the new core (which 006 subdirectory / new one) and its
    governing license — Jeremy's call.
 3. Threshold pre-registration + seed/n sweep design before any verdict claim.
+
+## Review correction — estimator conventions and evidence
+The published Myrheim–Meyer ratio of expectations R/n² has reference values 1/2, 1/4, 4/35, 1/20; the comparable-pair fraction 2R/[n(n−1)] has fixed-size Alexandrov reference values twice those. See S. Surya, *The causal set approach to quantum gravity*, Living Rev. Relativ. 22, 5 (2019), eqs. 14, 17–18, https://doi.org/10.1007/s41114-019-0023-1. For the dimensionless unsmeared 2D BD bracket use N−2H₀+4H₁−2H₂, Hₖ counting intervals with k interior events (e.g. Surya, *Directions in Causal Set Quantum Gravity*, eq. 8). The archived estimator coefficients are not adopted. The previous chain histogram {0:6,1:4,2:1} on four events was impossible (11 pairs > 6); corrected Python computes the actual histogram. The revised Python controls and Lean comment changes are not a fresh full-toolchain receipt. Lean arithmetic does not derive MM or BD, and the uniqueness lemma does not prove descent. No calibrated classifier, causal-set reconstruction, or continuum convergence is established. Existing 000/010 owners and licensing remain open checks before integration; this package remains a scoped review/diagnostic.
