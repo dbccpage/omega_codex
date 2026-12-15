@@ -279,3 +279,7 @@ w_run_allowed_archive = []
 **Narrowest claim.** The 26 registered offline commands passed on the clean checkout bound by `src/omega_engine/woland/receipts/w-run-closure.json`. That record is not a committed-source W-RUN certificate. Live mode and archive moves stay unauthorized. The family-wave continuation on `feat/woland-w-016` passed the ten-test file set in 1.42s and the eight W-015 gate tests in 2.44s. `w_run_certificate` stays false.
 
 **Next test.** A sprint named by `wave_id`, starting only when Jeremy picks one.
+
+## P2-E16 archive absence
+
+`#1335` deleted `_archive/woland_versions`. `#1336` deleted `_archive/woland_v001_v012`. `#1337` deleted `_archive/wave0_v13`. `w-000-receipt.json`, `w-001-v012-archive.json`, and `w-014-archive.json` still name those trees. `experiments/anomalon/omega_engine_moscow/_archive` is absent. Nothing was restored. `w_run_certificate` stays false. This note is not a PASS.

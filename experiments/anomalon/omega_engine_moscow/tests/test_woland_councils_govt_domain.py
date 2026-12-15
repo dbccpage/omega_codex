@@ -23,8 +23,10 @@ from pathlib import Path
 import pytest
 
 MOSCOW = Path(__file__).resolve().parents[1]
-OPERATIONS = MOSCOW / "operations"
-ELENCHUS_PY = MOSCOW / "pciv" / "moscow" / "pciv" / "domain" / "elenchus.py"
+ROOT = Path(__file__).resolve().parents[4]
+OPERATIONS = ROOT / "omega_engine_operations"
+ELENCHUS_PY = ROOT / "omega_engine_pciv" / "domain" / "socratic_elenchus.py"
+COUNCILS = ROOT / "omega_engine_government" / "anomalon_councils"
 
 
 def _package(name: str, directory: Path) -> types.ModuleType:
@@ -105,6 +107,10 @@ def _gate(packet: dict) -> dict:
 
 def test_t_w023_001_prime_rules_and_missing_alliance_flag() -> None:
     """Each PRIME rule is on the elenchus result. IG-07 flags reused seeds. Authority stays None."""
+    assert COUNCILS.is_dir()
+    assert not (ROOT / "anacouncils").exists()
+    assert not (MOSCOW / "anacouncils").exists()
+    assert not (MOSCOW / "govt").exists()
     elenchus = _load_elenchus()
     bureau = elenchus.SocraticElenchusBureau()
     expected = tuple(f"PRIME_0{i}" for i in range(10))
@@ -218,3 +224,27 @@ def test_t_w024_001_rop_keeps_err_and_refuses_float() -> None:
     with pytest.warns(DeprecationWarning):
         with pytest.raises(FloatForbiddenError, match="exact integer"):
             ExactRational(True)
+
+    types_py = COUNCILS / "documentation" / "types.py"
+    spec = importlib.util.spec_from_file_location("w024_council_types", types_py)
+    assert spec is not None and spec.loader is not None
+    council_types = importlib.util.module_from_spec(spec)
+    sys.modules["w024_council_types"] = council_types
+    spec.loader.exec_module(council_types)
+    roll = council_types.RollCallCompleted(
+        meeting_id="w024",
+        present_members=["margarita", "master"],
+        quorum_verified=True,
+    )
+    assert roll.quorum_verified is True
+    assert not hasattr(roll, "authority_effect")
+    assert council_types.AuthorityEffectEnum.NONE.value == "None"
+    assert "Certified" not in roll.present_members
+    opening = council_types.MeetingSectionOpening(
+        the_scene="local",
+        present=["margarita", "master"],
+        opening_remarks="quorum",
+        agenda_adoption="adopted",
+    )
+    assert opening.quorum_verification is True
+    assert not hasattr(opening, "authority_effect")

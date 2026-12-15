@@ -195,9 +195,12 @@ def _restore(distill, repo: Path, run_dir: Path) -> None:
 
 
 def test_t_w025_001_operations_archive_custody_recomputes_bytes(tmp_path: Path):
-    """AuthorityEffect: None. Temp tree only; does not touch the real archive."""
+    """AuthorityEffect: None. Temp tree only; does not touch the live operations owner."""
     # The source was retired. Exercise restore custody only in the temp tree.
     assert not TEXTBOOK_MD.exists()
+    assert not (MOSCOW / "_archive").exists()
+    live_result = ROOT / "omega_engine_operations" / "domain" / "rop" / "result.py"
+    before_live = live_result.read_bytes()
     distill = _load_py(DISTILL_PY, "matryoshka_distill_w025")
 
     payload = b"w025-custody-bytes\n"
@@ -245,3 +248,5 @@ def test_t_w025_001_operations_archive_custody_recomputes_bytes(tmp_path: Path):
     assert bad_archive.is_file()
     assert not (bad_repo / original_rel).exists()
     assert not TEXTBOOK_MD.exists()
+    assert live_result.read_bytes() == before_live
+    assert not (MOSCOW / "operations").exists()
