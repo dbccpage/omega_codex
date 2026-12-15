@@ -1,0 +1,67 @@
+{
+  "schema_version": "omega.woland.test4-jcs-vectors.v1",
+  "authority_effect": "None",
+  "valid_vectors": [
+    {
+      "id": "V1_int64_9007199254740992_reordered",
+      "tag": "omega.woland.factor-witness.v1",
+      "raw_json": "{ \"z\" : \"1\", \"a\" : \"9007199254740992\", \"nested\" : { \"b\" : true, \"a\" : null } }",
+      "expected_canonical_jcs": "{\"a\":\"9007199254740992\",\"nested\":{\"a\":null,\"b\":true},\"z\":\"1\"}",
+      "expected_envelope_sha256": "72ec8c584b7126199aee14007f3655d82f1a1fd8bdb90a695ac9007bd413e3fd"
+    },
+    {
+      "id": "V2_int64_9007199254740993_distinct",
+      "tag": "omega.woland.factor-witness.v1",
+      "raw_json": "{\"a\":\"9007199254740993\",\"nested\":{\"a\":null,\"b\":true},\"z\":\"1\"}",
+      "expected_canonical_jcs": "{\"a\":\"9007199254740993\",\"nested\":{\"a\":null,\"b\":true},\"z\":\"1\"}",
+      "expected_envelope_sha256": "c6c513eec530b5aea6c23cf40b3546dea01fe2eb710ce64376d80189225a7848"
+    },
+    {
+      "id": "V3_utf16_key_sort_surrogate_before_bmp",
+      "tag": "omega.woland.abstention-receipt.v1",
+      "raw_json": "{\"\\uE000\":\"bmp_private\",\"\\uD83D\\uDE00\":\"non_bmp_emoji\",\"a\":\"ascii\"}",
+      "expected_canonical_jcs": "{\"a\":\"ascii\",\"😀\":\"non_bmp_emoji\",\"\":\"bmp_private\"}",
+      "expected_envelope_sha256": "0d8233f539f5f2e9fcd87fe598658a57f052b983ba471a0eb3642fb1b3834ee2"
+    },
+    {
+      "id": "V4_control_char_escaping",
+      "tag": "omega.woland.parity-solution-witness.v1",
+      "raw_json": "{\"ctrl\":\"line1\\n\\t\\u0001\\\"\\\\\",\"id\":\"0\"}",
+      "expected_canonical_jcs": "{\"ctrl\":\"line1\\n\\t\\u0001\\\"\\\\\",\"id\":\"0\"}",
+      "expected_envelope_sha256": "8a87b79e384a576d1520af1d2021cfdaa5549c1458b8bf56ed128be0f6c793ed"
+    }
+  ],
+  "invalid_vectors": [
+    {
+      "id": "INV1_escaped_duplicate_key",
+      "raw_json": "{\"a\":\"1\",\"\\u0061\":\"2\"}",
+      "expected_error_code": "JCS_DUPLICATE_KEY"
+    },
+    {
+      "id": "INV2_json_number_integer_forbidden",
+      "raw_json": "{\"n\":9007199254740992}",
+      "expected_error_code": "JCS_NUMBER_TOKEN_FORBIDDEN"
+    },
+    {
+      "id": "INV3_json_number_float_forbidden",
+      "raw_json": "{\"x\":1.5}",
+      "expected_error_code": "JCS_NUMBER_TOKEN_FORBIDDEN"
+    },
+    {
+      "id": "INV4_unpaired_high_surrogate",
+      "raw_json": "{\"s\":\"\\uD800\"}",
+      "expected_error_code": "JCS_UNPAIRED_SURROGATE"
+    },
+    {
+      "id": "INV5_unpaired_low_surrogate",
+      "raw_json": "{\"s\":\"\\uDC00\"}",
+      "expected_error_code": "JCS_UNPAIRED_SURROGATE"
+    },
+    {
+      "id": "INV6_reserved_envelope_sha256_in_body",
+      "tag": "omega.woland.factor-witness.v1",
+      "raw_json": "{\"a\":\"1\",\"envelope_sha256\":\"0000\"}",
+      "expected_error_code": "JCS_RESERVED_ENVELOPE_DIGEST_KEY"
+    }
+  ]
+}

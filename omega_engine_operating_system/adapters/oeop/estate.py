@@ -1,7 +1,7 @@
 """Retired: read-only compiler for the declarative ``.agents`` estate.
 
 It was built on the Python higher-operad kernel, retired in f4c6fcf3; the Rust
-successor `omega_engine/crates_rs/omega_operad_theory` has no Python seam yet.
+successor `src/omega_engine/operad` has no Python seam yet.
 Under RULE_RUST_CRATES_RS_EXCLUSIVE_001 every entry point fails closed with a
 typed `RUNTIME_RETIRED` refusal (see `..kernel_retirement`); it reads and
 compiles nothing. The implementation remains in git history before this

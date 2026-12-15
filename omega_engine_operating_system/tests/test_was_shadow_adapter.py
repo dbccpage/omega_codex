@@ -29,7 +29,7 @@ def _assert_runtime_retired(result) -> None:
     assert type(refusal) is Refusal
     assert refusal.code == "RUNTIME_RETIRED"
     assert refusal.locus == LOCUS
-    assert "omega_engine/crates_rs/omega_operad_theory" in refusal.message
+    assert "src/omega_engine/operad" in refusal.message
     with pytest.raises(ValueError):
         result.unwrap()
 

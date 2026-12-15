@@ -1,0 +1,281 @@
+[package]
+autotests = false
+name = "symbol_game"
+version.workspace = true
+edition = "2021"
+description = "Native Symbol Game crate for exact OESOS, evidence, packets, and campaign execution"
+authors = ["Anomalon Contributors"]
+license.workspace = true
+build = "build.rs"
+
+[dependencies]
+policy = { path = "../policy" }
+contracts = { path = "../contracts" }
+engine = { path = "../engine" }
+kernel = { path = "../kernel" }
+solver = { path = "../solver" }
+wdp = { path = "../wdp" }
+functional = { path = "../functional" }
+quantum_physics = { path = "../quantum_physics" }
+category_theory = { path = "../category_theory" }
+pipelines = { path = "../pipelines" }
+type = { path = "../type" }
+local_green_global_red_lggr = { path = "../local_green_global_red_lggr" }
+linear_algebra = { path = "../linear_algebra" }
+homology = { path = "../homology" }
+holonomy = { path = "../holonomy" }
+intelligence = { path = "../intelligence" }
+number_theory = { path = "../number_theory" }
+symbol_game_runtime = { path = "../symbol_game_runtime" }
+task_harness = { path = "../task_harness" }
+prompt_civ = { path = "../prompt_civ" }
+certifiers = { path = "../certifiers" }
+replay = { path = "../replay" }
+sandbox = { path = "../sandbox" }
+woland = { path = "../woland" }
+epistemic_immune_system = { path = "../epistemic_immune_system" }
+operads = { path = "../operads" }
+lifts = { path = "../lifts" }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+serde_yaml = "0.9"
+thiserror = "2"
+sha2 = "0.10"
+hex = "0.4"
+blake3 = "1.8"
+tempfile = "3"
+tiny_http = "0.12"
+getrandom = "0.2"
+prompt_workbench = { path = "../prompt_workbench" }
+
+[[bin]]
+name = "omega_symbol_game"
+path = "src/main.rs"
+
+[dev-dependencies]
+ed25519-dalek = "=3.0.0"
+context_verify = { path = "../context_verify" }
+mcp_client = { path = "../mcp_client" }
+hmac = "0.12"
+
+[[test]]
+name = "e2e_anomalon_pfp"
+path = "../tests/e2e_anomalon_pfp/e2e_tests.rs"
+
+[[test]]
+name = "adversarial_mutation_parity"
+path = "../tests/adversarial/adversarial_mutation_parity.rs"
+
+[[test]]
+name = "daemon_latency_benchmark"
+path = "../tests/adversarial/daemon_latency_benchmark.rs"
+
+[build-dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/symbol_game`.
+
+[[test]]
+name = "context_observation_cost"
+path = "../tests/omega_symbol_game/context_observation_cost.rs"
+
+[[test]]
+name = "context_execution_record"
+path = "../tests/omega_symbol_game/context_execution_record.rs"
+
+[[test]]
+name = "context_offline_verify"
+path = "../tests/omega_symbol_game/context_offline_verify.rs"
+
+[[test]]
+name = "mcp_listing_client"
+path = "../tests/omega_symbol_game/mcp_listing_client.rs"
+
+[[test]]
+name = "context_request_key"
+path = "../tests/omega_symbol_game/context_request_key.rs"
+
+[[test]]
+name = "context_build_attestation"
+path = "../tests/omega_symbol_game/context_build_attestation.rs"
+
+[[test]]
+name = "anti_skill_host"
+path = "../tests/omega_symbol_game/anti_skill_host.rs"
+
+[[test]]
+name = "architecture_dag"
+path = "../tests/omega_symbol_game/architecture_dag.rs"
+
+[[test]]
+name = "arms_matching_validation"
+path = "../tests/omega_symbol_game/arms_matching_validation.rs"
+
+[[test]]
+name = "challenge_commit_reveal"
+path = "../tests/omega_symbol_game/challenge_commit_reveal.rs"
+
+[[test]]
+name = "coda_contract"
+path = "../tests/omega_symbol_game/coda_contract.rs"
+
+[[test]]
+name = "coupled_relational_operad"
+path = "../tests/omega_symbol_game/coupled_relational_operad.rs"
+
+[[test]]
+name = "derivation_dag_witnesses"
+path = "../tests/omega_symbol_game/derivation_dag_witnesses.rs"
+
+[[test]]
+name = "foundation_contract"
+path = "../tests/omega_symbol_game/foundation_contract.rs"
+
+[[test]]
+name = "genesis_contract"
+path = "../tests/omega_symbol_game/genesis_contract.rs"
+
+[[test]]
+name = "glyph_trajectory"
+path = "../tests/omega_symbol_game/glyph_trajectory.rs"
+
+[[test]]
+name = "guard_contract"
+path = "../tests/omega_symbol_game/guard_contract.rs"
+
+[[test]]
+name = "host_contract"
+path = "../tests/omega_symbol_game/host_contract.rs"
+
+[[test]]
+name = "invoke_contract"
+path = "../tests/omega_symbol_game/invoke_contract.rs"
+
+[[test]]
+name = "lean_verify"
+path = "../tests/omega_symbol_game/lean_verify.rs"
+
+[[test]]
+name = "library_contract"
+path = "../tests/omega_symbol_game/library_contract.rs"
+
+[[test]]
+name = "mcp_transport"
+path = "../tests/omega_symbol_game/mcp_transport.rs"
+
+[[test]]
+name = "modular_residue_contract"
+path = "../tests/omega_symbol_game/modular_residue_contract.rs"
+
+[[test]]
+name = "native_cli_intake"
+path = "../tests/omega_symbol_game/native_cli_intake.rs"
+
+[[test]]
+name = "native_permutation_order"
+path = "../tests/omega_symbol_game/native_permutation_order.rs"
+
+[[test]]
+name = "native_ports"
+path = "../tests/omega_symbol_game/native_ports.rs"
+
+[[test]]
+name = "native_wdp_packet"
+path = "../tests/omega_symbol_game/native_wdp_packet.rs"
+
+[[test]]
+name = "ooutwire_contract"
+path = "../tests/omega_symbol_game/ooutwire_contract.rs"
+
+[[test]]
+name = "pressure_cooling"
+path = "../tests/omega_symbol_game/pressure_cooling.rs"
+
+[[test]]
+name = "private_wire_unknown_fields"
+path = "../tests/omega_symbol_game/private_wire_unknown_fields.rs"
+
+[[test]]
+name = "probing_contract"
+path = "../tests/omega_symbol_game/probing_contract.rs"
+
+[[test]]
+name = "qm_classical"
+path = "../tests/omega_symbol_game/qm_classical.rs"
+
+[[test]]
+name = "reply_control_contract"
+path = "../tests/omega_symbol_game/reply_control_contract.rs"
+
+[[test]]
+name = "report_operation"
+path = "../tests/omega_symbol_game/report_operation.rs"
+
+[[test]]
+name = "research_host"
+path = "../tests/omega_symbol_game/research_host.rs"
+
+[[test]]
+name = "lggr_joint_kernel_host"
+path = "../tests/omega_symbol_game/lggr_joint_kernel_host.rs"
+
+[[test]]
+name = "scoring_migration"
+path = "../tests/omega_symbol_game/scoring_migration.rs"
+
+[[test]]
+name = "stationary_attractor"
+path = "../tests/omega_symbol_game/stationary_attractor.rs"
+
+[[test]]
+name = "turn_driver_prompt_contract"
+path = "../tests/omega_symbol_game/turn_driver_prompt_contract.rs"
+
+[[test]]
+name = "woland_host"
+path = "../tests/omega_symbol_game/woland_host.rs"
+
+[[test]]
+name = "woland_ic_routing"
+path = "../tests/omega_symbol_game/woland_ic_routing.rs"
+
+[[test]]
+name = "live_policy"
+path = "../tests/omega_symbol_game/live_policy.rs"
+
+[[test]]
+name = "public_runs"
+path = "../tests/omega_symbol_game/public_runs.rs"
+
+[[test]]
+name = "work_lane"
+path = "../tests/omega_symbol_game/work_lane.rs"
+
+[[test]]
+name = "workbench_api"
+path = "../tests/omega_symbol_game/workbench_api.rs"
+
+[[test]]
+name = "challenge_suite"
+path = "../tests/omega_symbol_game/challenge_suite.rs"
+
+[[bin]]
+name = "verify_phi2"
+path = "src/bin/verify_phi2.rs"
+
+[[bin]]
+name = "verify_phi3"
+path = "src/bin/verify_phi3.rs"
+
+[[bin]]
+name = "verify_phi4"
+path = "src/bin/verify_phi4.rs"
+
+[[bin]]
+name = "verify_wall_functionals"
+path = "src/bin/verify_wall_functionals.rs"

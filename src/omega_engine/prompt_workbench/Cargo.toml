@@ -1,0 +1,76 @@
+[package]
+autotests = false
+name = "prompt_workbench"
+version.workspace = true
+edition = "2021"
+license.workspace = true
+description = "Anomalon PFP Prompt Workbench core: task families, operator catalogue, apply-to-copy, prepare, check, receipt and ZIP package as pure functions. AuthorityEffect: None."
+publish = false
+
+[lib]
+name = "prompt_workbench"
+path = "lib.rs"
+
+[[bin]]
+name = "record_demo"
+path = "bin/record_demo.rs"
+
+[dependencies]
+symbol_game_runtime = { path = "../symbol_game_runtime" }
+prompt_civ = { path = "../prompt_civ" }
+type = { path = "../type" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+sha2 = "0.10"
+hex = "0.4"
+regex = "1.10"
+base64 = "0.22"
+engine = { path = "../engine" }
+number_theory = { path = "../number_theory" }
+homology = { path = "../homology" }
+num-bigint = "0.4"
+num-traits = "0.2"
+
+[dev-dependencies]
+quantum_physics = { path = "../quantum_physics" }
+finite_probability = { path = "../finite_probability" }
+
+[[test]]
+name = "challenger_m1_stress"
+path = "../tests/omega_prompt_workbench/challenger_m1_stress.rs"
+
+[[test]]
+name = "extraction_fallback"
+path = "../tests/omega_prompt_workbench/extraction_fallback.rs"
+
+[[test]]
+name = "formatting"
+path = "../tests/omega_prompt_workbench/formatting.rs"
+
+[[test]]
+name = "revision"
+path = "../tests/omega_prompt_workbench/revision.rs"
+
+[[test]]
+name = "tiered"
+path = "../tests/omega_prompt_workbench/tiered.rs"
+
+[[test]]
+name = "topology"
+path = "../tests/omega_prompt_workbench/topology.rs"
+
+[[test]]
+name = "trajectory"
+path = "../tests/omega_prompt_workbench/trajectory.rs"
+
+[[test]]
+name = "uncertainty_contract"
+path = "../tests/omega_prompt_workbench/uncertainty_contract.rs"
+
+[[test]]
+name = "workbench"
+path = "../tests/omega_prompt_workbench/workbench.rs"
+
+[[bin]]
+name = "ab_workbench"
+path = "bin/ab_workbench.rs"

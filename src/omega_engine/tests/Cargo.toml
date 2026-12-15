@@ -1,0 +1,22 @@
+[package]
+name = "tests"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+publish = false
+workspace = ".."
+
+[dependencies]
+wdp = { path = "../wdp" }
+homology = { path = "../homology" }
+operad = { path = "../operad" }
+
+num-bigint = { version = "0.4", features = ["serde"] }
+
+[[test]]
+name = "e2e_tests"
+path = "e2e/e2e_tests.rs"
+
+[[test]]
+name = "integration_tests"
+path = "integration/integration_tests.rs"

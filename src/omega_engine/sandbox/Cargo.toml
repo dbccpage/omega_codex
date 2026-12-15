@@ -1,0 +1,35 @@
+[package]
+autotests = false
+name = "sandbox"
+version.workspace = true
+edition = "2021"
+description = "Process isolation and sandboxed execution seam for the Symbol Game"
+authors = ["Anomalon Contributors"]
+license.workspace = true
+
+[[bin]]
+name = "omega-sandbox-run"
+path = "main.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tempfile = "3"
+hmac = "0.12"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+
+# Shared integration-test targets. Sources and fixtures live in `../tests/sandbox`.
+
+[[test]]
+name = "hostile_scripts"
+path = "../tests/omega_sandbox/hostile_scripts.rs"
+
+[[test]]
+name = "windows_capture"
+path = "../tests/omega_sandbox/windows_capture.rs"
+
+[lib]
+path = "lib.rs"

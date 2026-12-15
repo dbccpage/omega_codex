@@ -3,8 +3,8 @@
 It selected a cost frontier through the Python `omega_engine/kernel/
 solver_of_solvers` and replayed candidates over the Python higher-operad
 kernel; both were retired in f4c6fcf3. Plan-frontier selection is owned by the
-Rust `omega_solvers::solver_of_solvers` in `omega_engine/crates_rs/
-omega_solvers`, which has no Python seam yet. Under
+Rust `solver::solver_of_solvers` in `src/omega_engine/solver`,
+which has no Python seam yet. Under
 RULE_RUST_CRATES_RS_EXCLUSIVE_001 every entry point fails closed with a typed
 `RUNTIME_RETIRED` refusal (see `..kernel_retirement`); nothing is executed,
 evaluated, replayed or routed. The implementation remains in git history
@@ -25,7 +25,7 @@ from ..kernel_retirement import kernel_retired
 _LOCUS = "omega_engine_operating_system.adapters.oeop.solver_frontier"
 SOLVER_FRONTIER_RETIRED_MESSAGE = (
     "the Python solver_of_solvers and higher-operad kernel are retired; "
-    "plan-frontier selection is owned by omega_engine/crates_rs/omega_solvers "
+    "plan-frontier selection is owned by src/omega_engine/solver "
     "(solver_of_solvers), which has no Python seam yet"
 )
 

@@ -1,8 +1,8 @@
 """Typed refusal for OEOS adapters built on the retired higher-operad kernel.
 
 The Python kernel (`omega_engine/kernel/higher_operad`, bar `result.py`) was
-retired in f4c6fcf3. Its Rust successor, `omega_engine/crates_rs/
-omega_operad_theory`, has no Python seam yet, so under
+retired in f4c6fcf3. Its Rust successor, `src/omega_engine/operad`,
+has no Python seam yet, so under
 RULE_RUST_CRATES_RS_EXCLUSIVE_001 the adapters that needed it fail closed here
 instead of raising import errors.
 
@@ -16,7 +16,7 @@ from omega_engine_operations.domain.rop.result import Err, Refusal
 RUNTIME_RETIRED = "RUNTIME_RETIRED"
 KERNEL_RETIRED_MESSAGE = (
     "the Python higher-operad kernel is retired; its Rust successor "
-    "omega_engine/crates_rs/omega_operad_theory has no Python seam yet"
+    "src/omega_engine/operad has no Python seam yet"
 )
 
 

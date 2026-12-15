@@ -1,0 +1,8 @@
+{
+  "schema": "omega.semconv_pin.v1",
+  "repository": "https://github.com/open-telemetry/semantic-conventions-genai",
+  "commit": "e6658f14c9d9ea0760825f029cb82e7673f48fab",
+  "commit_date": "2026-11-06T03:31:30+00:00",
+  "status": "Development",
+  "attributes_used": ["error.type", "gen_ai.prompt.name", "gen_ai.prompt.version"]
+}
