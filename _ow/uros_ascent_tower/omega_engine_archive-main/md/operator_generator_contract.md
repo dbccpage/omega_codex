@@ -1,2 +1,0 @@
-"# Generator Contract\n\n## Core Role\n\nGenerators (`src/generators/`) are proposal mechanisms.\n\nThey apply domain-specific algebraic, structural, topological, or syntactic transformations to an existing state and return detached candidate states.\n\nGe
-<truncated 3491 bytes>

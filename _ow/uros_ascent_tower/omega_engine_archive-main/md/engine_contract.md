@@ -1,2 +1,0 @@
-"# Engine Contract\n\n## Core Definition\n\n> An Engine is a stateful transition system that iteratively maps `(state, runtime_state)` to `(state, runtime_state, decision)` by measuring obstruction, evaluating Φ, selecting and applying operators, and enfo
-<truncated 6289 bytes>

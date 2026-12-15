@@ -1,2 +1,0 @@
-"//! SNARK/STARK/Halo2/Nova proof backend contracts.\n//!\n//! Extends the existing `ProofValidator` trait with typed proof-system\n//! backends that model ZK verification semantics. Each backend defines:\n//!   - a typed proof representation\n//!   - a ve
-<truncated 27421 bytes>

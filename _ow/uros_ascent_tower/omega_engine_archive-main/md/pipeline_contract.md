@@ -1,2 +1,0 @@
-"# Pipeline Contract\n\n## Core Definition\n\n> A Pipeline is a deterministic or policy-driven orchestration system that transitions between Engines according to an explicit stage graph, enforcing typed handoffs, adapter boundaries, rollback rules, and ter
-<truncated 5484 bytes>
