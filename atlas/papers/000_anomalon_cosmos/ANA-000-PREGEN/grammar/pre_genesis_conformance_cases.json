@@ -28,5 +28,15 @@
   {"id": "PG_027", "start": "pre_genesis_regime", "text": "{<>,}", "accept": false},
   {"id": "PG_028", "start": "pre_genesis_regime", "text": "{", "accept": false},
   {"id": "PG_029", "start": "pre_genesis_regime", "text": "{ <> }", "accept": false},
-  {"id": "PG_030", "start": "pre_genesis_regime", "text": "{supply(<>)}", "accept": false}
+  {"id": "PG_030", "start": "pre_genesis_regime", "text": "{supply(<>)}", "accept": false},
+  {"id": "PG_031", "start": "ground_token", "text": "<><a><ab>", "accept": false},
+  {"id": "PG_032", "start": "inscription", "text": "<><a><ab>", "accept": false},
+  {"id": "PG_033", "start": "pre_genesis_regime", "text": "<><a><ab>", "accept": false},
+  {"id": "PG_034", "start": "pre_genesis_regime", "text": "{<><a><ab>}", "accept": false},
+  {"id": "PG_035", "start": "pre_genesis_regime", "text": "{<>,<a>,<ab>}", "accept": true},
+  {"id": "PG_036", "start": "pre_genesis_regime", "text": "{<a>,<a>}", "accept": true},
+  {"id": "PG_037", "start": "pre_genesis_regime", "text": "{<a>,<b>}", "accept": true},
+  {"id": "PG_038", "start": "pre_genesis_regime", "text": "{<b>,<a>}", "accept": true},
+  {"id": "PG_039", "start": "inscription", "text": "<<cert><t><receipt>>>", "accept": false},
+  {"id": "PG_040", "start": "pre_genesis_regime", "text": "{<<cert><t><receipt>>>}", "accept": false}
 ]

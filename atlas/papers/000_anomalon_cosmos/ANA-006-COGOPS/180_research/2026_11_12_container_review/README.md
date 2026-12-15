@@ -2,7 +2,7 @@
 
 Review dated **November 12, 2026 (America/New_York)**. Prepared by Codex for Jeremy H. Carroll and the continuing ChatGPT conversation. This is a research review and proposal, not a replacement edition of any paper.
 
-Start with [Return to ChatGPT](return_to_chatgpt.md), a standalone prose response. The ordered findings below implement sections I–X of the supplied handoff. The [test matrix](test_matrix.md), [source manifest](sources/source_manifest.json), and [execution records](receipts/) make the claims inspectable.
+Start with [Return to ChatGPT](return_to_chatgpt.md), a standalone prose response. The ordered findings below implement sections I–X of the supplied handoff. The [test matrix](test_matrix.md), [source manifest](sources/source_manifest.json), and [execution records](receipts) make the claims inspectable.
 
 The user's direct request controls the scope: execute the review, propose paper changes, and mechanize any new mathematical claims. The attached dialogue is reconstructed testimony, not a verbatim transcript or an endorsement of every assistant suggestion. Its phase-one boundary is retained for canonical papers. New, isolated review witnesses were added under `lean4/` and `code/python/`; existing paper sources were not rewritten. The subsequent user instruction authorizes a tested PR, merge, and a clean local `main` matching `origin/main`.
 

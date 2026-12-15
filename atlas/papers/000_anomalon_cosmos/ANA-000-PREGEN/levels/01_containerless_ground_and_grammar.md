@@ -53,7 +53,7 @@ Transcript 04 poses a sharpest containerless question: if the object language ha
 
 ## 4. The `pre_genesis.ebnf` Notation
 
-[`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf) is **later host notation** for the inscriptions and lists of inscriptions that appeared in the Pre-Genesis LLM trial transcripts ([`../education/sources/`](../education/sources/README.md)). It was **not** a grammar tested by the original model trials, and parsing a string under it supplies no carrier, transition, or observation predicate.
+[`../grammar/pre_genesis.ebnf`](../grammar/pre_genesis.ebnf) is **later host notation** for the inscriptions and lists of inscriptions that appeared in the Pre-Genesis LLM trial transcripts ([`../docs/pre_genesis_primary_sources.md`](../docs/pre_genesis_primary_sources.md)). It was **not** a grammar tested by the original model trials, and parsing a string under it supplies no carrier, transition, or observation predicate.
 
 It conforms strictly to the EBNF subset of [`check_grammars.py`](../../ANA-003-GEN/code/grammar/check_grammars.py):
 
@@ -93,14 +93,14 @@ payload_glyph = "a" | "b" ;
 
 ### 4.3 Four States Kept Apart
 
-Both [`pre_genesis.ebnf`](../grammar/pre_genesis.ebnf) and [`../grammar/README.md`](../grammar/README.md) keep four states strictly separate:
+Both [`pre_genesis.ebnf`](../grammar/pre_genesis.ebnf) and [`../grammar/README.md`](../grammar/README.md) keep the same four syntactic states apart. The non-string ground carrier is not one of them. Parsing does not produce it. `Unit`, `Empty`, byte recognition, relational witnessing, and Boolean report completeness, as separated in [`../paper.md`](../paper.md), are not these four states.
 
 | State | Status in `pre_genesis.ebnf` | Why the Separation Matters |
 | --- | --- | --- |
 | **Absent input** | Not a word; matched by no start symbol. | A missing document is distinct from an empty string. |
 | **Empty word `""`** | Refused by every public start (`PG_002`, `PG_011`, `PG_025`). | No production accepts the zero-length string. |
 | **Literal `<>`** | Accepted by `ground_token`, `inscription`, and inside `{<>}`. | A literal host token; its shape does not confer a native carrier (`bytes_underdetermine_occurrence`). |
-| **Empty host regime `{}` vs. Ground carrier** | `{}` is accepted by `pre_genesis_regime` as a zero-element host list; the ground carrier is the non-string object adopted by stage $S(0)$. | `{}` is an empty host list notation with no transition semantics, distinct from both `""` and the $S(0)$ carrier. |
+| **Empty host list `{}`** | Accepted by `pre_genesis_regime` as a zero-element host list. | An empty host list. Not `""`, not `<>`, and not a transition. |
 
 ### 4.4 The Three Public Starts
 
@@ -131,16 +131,28 @@ Every case in [`../grammar/pre_genesis_conformance_cases.json`](../grammar/pre_g
 
 ### 4.6 Boundary with `genesis.ebnf` and `sn.ebnf`
 
-The Pre-Genesis grammar contains **no event productions**. The `Sigma36` alphabet extensions, the directed cut `<a->b>`, and event productions beginning with `supply("<>")` enter only in [`genesis.ebnf`](../../ANA-003-GEN/education/primitives/grammar/genesis.ebnf) and [`sn.ebnf`](../../ANA-001-SN/education/grammar/sn.ebnf). Wire-level rewriting strategies over $\Sigma_{\text{pre}}$ (`PG1`–`PG8`) are documented in [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md).
+The Pre-Genesis grammar contains **no event productions**. The `Sigma36` alphabet extensions, the directed cut `<a->b>`, and event productions beginning with `supply("<>")` enter only in [`genesis.ebnf`](../../ANA-003-GEN/docs/primitives__grammar__genesis.ebnf) and [`sn.ebnf`](../../ANA-001-SN/grammar/sn.ebnf). Wire-level rewriting strategies over $\Sigma_{\text{pre}}$ (`PG1`–`PG8`) are a host protocol, documented in [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md). They are not endogenous laws, and nested certificate packets are not words of this grammar.
+
+### 4.7 List-semantics and certificate controls (`PG_031`–`PG_040`)
+
+These cases were added so the conformance file records what the six productions already do. They do not enlarge the grammar.
+
+| Case IDs | Start | Inputs | Expected | Rule Demonstrated |
+| --- | --- | --- | --- | --- |
+| `PG_031`–`PG_033` | all three public starts | `"<><a><ab>"` | **Refuse** | Direct adjacency is not a word of any public start. |
+| `PG_034` | `pre_genesis_regime` | `"{<><a><ab>}"` | **Refuse** | Braces do not license adjacency without commas. |
+| `PG_035` | `pre_genesis_regime` | `"{<>,<a>,<ab>}"` | **Accept** | Commas are required separators, and this list uses them. |
+| `PG_036`–`PG_038` | `pre_genesis_regime` | `"{<a>,<a>}"`, `"{<a>,<b>}"`, `"{<b>,<a>}"` | **Accept** | Ordered lists may repeat. Both orders are syntax. Neither acceptance is set membership. |
+| `PG_039`–`PG_040` | `inscription`, `pre_genesis_regime` | `"<<cert><t><receipt>>>"`, `"{<<cert><t><receipt>>>}"` | **Refuse** | Nested certificate packets are not Pre-Genesis words. |
 
 ---
 
 ## 5. Claim-Hygiene Summary
 
-1. **What this chapter supports:** Faithful documentation of the containerless starting regime (`<>`), Challenge 0 inertia (`genesis_underivable`, `underivable_of_empty`), Challenge 1 `supply_no_op` and observational collapse (`collapsed_of_no_insts`), the side-free entry-order residue from Transcript 04, and all 6 productions, 3 public starts, and 30 conformance cases of `pre_genesis.ebnf`.
+1. **What this chapter supports:** Faithful documentation of the containerless starting regime (`<>`), Challenge 0 inertia (`genesis_underivable`, `underivable_of_empty`), Challenge 1 `supply_no_op` and observational collapse (`collapsed_of_no_insts`), the side-free entry-order residue from Transcript 04, and all 6 productions, 3 public starts, and the conformance cases of `pre_genesis.ebnf` (`PG_001`–`PG_040`).
 2. **What it does not support:** Any claim that `pre_genesis.ebnf` was executed inside the original LLM trials, that bare bytes `<>` force a carrier, or that entry order creates an internal temporal operator.
-3. **Narrowest defensible claim:** Under `AuthorityEffect: None`, `pre_genesis.ebnf` parses finite flat inscriptions and brace lists over $\{<, >, a, b\}$ while separating `""`, `<>`, `{}`, and the non-string ground carrier; in `Inertia.lean` and `PreGenesisOwe05Bridge.lean`, bare `<>` and bare `supply` produce zero internal state transitions or carrier separations without declared `Terms`.
-4. **Next test needed:** Execute `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py` and `pytest` on `test_pre_genesis_grammar.py` to confirm all 30 conformance cases and negative controls pass.
+3. **Narrowest defensible claim:** Under `AuthorityEffect: None`, `pre_genesis.ebnf` parses finite flat inscriptions and brace lists over $\{<, >, a, b\}$ while separating absent input, `""`, `<>`, and `{}`. It does not produce a ground carrier. In `Inertia.lean` and `PreGenesisOwe05Bridge.lean`, bare `<>` and bare `supply` produce zero internal state transitions or carrier separations without declared `Terms`.
+4. **Next test needed:** Execute `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py` and `pytest` on `test_pre_genesis_grammar.py`. This chapter does not record that those commands were run.
 
 ---
 

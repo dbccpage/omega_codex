@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-15 — Education condensation and review repairs
+
+- Condensed `education/README.md` and chapters `01`–`05` into [`docs/pre_genesis_teaching.md`](docs/pre_genesis_teaching.md). Copied `design_derivation_v0.md` and `analysis_derivation_v1.md` verbatim into [`docs/pre_genesis_primary_sources.md`](docs/pre_genesis_primary_sources.md), with a short index. Removed `education/` with `git rm -r`. Left [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) in place and retargeted live links.
+- Corrected the `OWE-05` closure wording in [`paper.md`](paper.md), [`paper_claim_ledger.md`](paper_claim_ledger.md), and the levels that repeated the old criterion. `OWE-05` stays `OPEN`. Requirement B is stronger than Requirement A only through `inducedRel`, and Boolean completeness stays on the `oneOcc`/`d2` bridge.
+- Set the rewriting status to "Host-side protocol specification over Pre-Genesis inscriptions." PG1 now distinguishes no successor from a self-transition. The eight strategies remain and are not stated as endogenous laws.
+- Qualified the `(2, 1)` lex attainment and the chapter 04 pair-separation bound by the declared repair language, a fixed finite population, and preservation of earlier separations.
+- Aligned the four grammar states on absent input, `""`, `<>`, and `{}`, and replaced the obsolete Genesis grammar path in [`grammar/pre_genesis.ebnf`](grammar/pre_genesis.ebnf).
+- Added `PG_031`–`PG_040` and extended [`code/test/test_pre_genesis_grammar.py`](code/test/test_pre_genesis_grammar.py). `py -3.12` on [`code/check_pre_genesis.py`](code/check_pre_genesis.py) reported `PASS: 40 cases`. `pytest` on the grammar test reported `60 passed`. Lean was not compiled. `ListedHistorySummary.recon` was not changed.
+
 ## 2026-12-15 — Verbatim audio transcripts removed
 
 - Removed the five files under `education/audio_transcripts/`. §5 of [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) remains the record of those four discussions.
@@ -32,16 +41,16 @@
 
 ## 2026-12-07 — Relocate `education/001_pregenesis/` to `ANA-000-PREGEN/education/`
 
-- **Moved educational Pre-Genesis strand (`22` files) via `git mv`:** `education/001_pregenesis/` -> [`education/`](education/README.md).
+- **Moved educational Pre-Genesis strand (`22` files) via `git mv`:** `education/001_pregenesis/` -> [`education/`](docs/pre_genesis_teaching.md).
 - **Updated depth-sensitive Python repo-root lookup after moving from depth 2 to depth 5:**
-  - [`education/code/check_pre_genesis.py`](education/code/check_pre_genesis.py) — replaced fixed `HERE.parents[2]` with `_find_repo_root` scanning ancestor directories for `atlas/papers/000_genesis/code/grammar`.
+  - `education/code/check_pre_genesis.py` — replaced fixed `HERE.parents[2]` with `_find_repo_root` scanning ancestor directories for `atlas/papers/000_genesis/code/grammar`.
 - **Updated active navigation links:** [`../README.md`](../README.md), [`paper.md`](paper.md), and former top-level `education/README.md` (since retired), leaving historical provenance manifests, `dag/`, `000_genesis/`, and experimental logs untouched.
 - **Local verification after move:** Checked `education/code/check_pre_genesis.py` and `education/code/tests/` (`pytest -q`).
 
 ## 2026-12-08 — Restructure `ANA-000-PREGEN` with Top-Level `levels/`, `docs/`, `grammar/`, and `rewriting/`
 
-- **Composed primary sources and listed-history note:** Created [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) from [`education/sources/`](education/sources/README.md) and the prior `education/docs/listed_history_summary_note.md`, replacing the prior `docs/u0_eschaton_archive/` placeholder and removing `education/docs/`.
-- **Built and reviewed the original-system encyclopedia:** Created [`levels/`](levels/README.md) (`README.md` plus `01`–`05`) integrating the twelve exercises, the four discussions under [`education/audio_transcripts/`](education/audio_transcripts/README.md), and [`grammar/pre_genesis.ebnf`](grammar/pre_genesis.ebnf), reviewed and approved through Team 1 and independent Team 2 opposition and sign-off before removing `education/levels/`.
-- **Relocated grammar and rewriting directories directly under `ANA-000-PREGEN/`:** Moved `education/grammar/` to [`grammar/`](grammar/README.md) and `education/rewriting/` to [`rewriting/rewriting_strategies_pregen_wire.md`](rewriting/rewriting_strategies_pregen_wire.md), removed `education/curriculum/`, retained [`education/sources/`](education/sources/README.md), [`education/audio_transcripts/`](education/audio_transcripts/README.md), [`education/code/`](education/code/check_pre_genesis.py), [`education/lean4/`](education/lean4/ListedHistorySummary.lean), and chapters `01`–`05`, and updated [`education/code/check_pre_genesis.py`](education/code/check_pre_genesis.py) (`PREGEN_ROOT / "grammar"`).
+- **Composed primary sources and listed-history note:** Created [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) from [`education/sources/`](docs/pre_genesis_primary_sources.md) and the prior `education/docs/listed_history_summary_note.md`, replacing the prior `docs/u0_eschaton_archive/` placeholder and removing `education/docs/`.
+- **Built and reviewed the original-system encyclopedia:** Created [`levels/`](levels/README.md) (`README.md` plus `01`–`05`) integrating the twelve exercises, the four discussions under `education/audio_transcripts/`, and [`grammar/pre_genesis.ebnf`](grammar/pre_genesis.ebnf), reviewed and approved through Team 1 and independent Team 2 opposition and sign-off before removing `education/levels/`.
+- **Relocated grammar and rewriting directories directly under `ANA-000-PREGEN/`:** Moved `education/grammar/` to [`grammar/`](grammar/README.md) and `education/rewriting/` to [`rewriting/rewriting_strategies_pregen_wire.md`](rewriting/rewriting_strategies_pregen_wire.md), removed `education/curriculum/`, retained [`education/sources/`](docs/pre_genesis_primary_sources.md), `education/audio_transcripts/`, `education/code/`, `education/lean4/`, and chapters `01`–`05`, and updated `education/code/check_pre_genesis.py` (`PREGEN_ROOT / "grammar"`).
 - **Updated referencing links:** Updated [`paper.md`](paper.md), [`../README.md`](../README.md), [`../ESTATE_INVENTORY.md`](../ESTATE_INVENTORY.md), [`../ANA-003-GEN/docs/u0_decision_memory/README.md`](../ANA-003-GEN/docs/u0_decision_memory/README.md), [`../ANA-004-WDP/docs/authorization_incompleteness/README.md`](../ANA-004-WDP/docs/authorization_incompleteness/README.md), and [`../../../../experiments/0_u0_u1_genesis_results/reading_path/01_one_report_two_futures.md`](../../../../experiments/0_u0_u1_genesis_results/reading_path/01_one_report_two_futures.md).
 

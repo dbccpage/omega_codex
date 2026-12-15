@@ -2,7 +2,7 @@
 
 The manuscript is [From a stored answer to an answer someone can use](research_report.md).
 
-Its [Markdown claim ledger](paper_claim_ledger.md) maps the manuscript's assertions to the stable IDs, Lean declarations, executable checks, historical evidence and open obligations. The [2026-11-26 review](../institutional_program_review/REVIEW.md) lists needed repairs, further research and overlap with the cognitive warfare programme.
+Its [Markdown claim ledger](paper_claim_ledger.md) maps the manuscript's assertions to the stable IDs, Lean declarations, executable checks, historical evidence and open obligations. The [2026-11-26 review](../TEMP/REVIEW.md) lists needed repairs, further research and overlap with the cognitive warfare programme.
 
 | Interface term | What this paper counts |
 |---|---|
@@ -14,7 +14,7 @@ Its [Markdown claim ledger](paper_claim_ledger.md) maps the manuscript's asserti
 | Cost | Wire bits, delivered copies, cells, lookups, or serial sends named by the comparison. |
 | Time window | The schedule order, including disconnection before a held-out task. |
 
-The installed interpreter, the paid labels, the public metadata, and the held-out task are separate. Companion manuscripts that remain in this worktree are listed from the [cognitive-warfare reading guide](../reading_guide.md). DER-11, DER-209, DER-11010, and DER-16107 keep the results this paper only applies.
+The installed interpreter, the paid labels, the public metadata, and the held-out task are separate. Companion manuscripts that remain in this worktree are listed from the [cognitive-warfare reading guide](../TEMP/reading_guide.md). DER-11, DER-209, DER-11010, and DER-16107 keep the results this paper only applies.
 
 This entry point does not duplicate or replace the historically source-bound `research_report.md`.
 

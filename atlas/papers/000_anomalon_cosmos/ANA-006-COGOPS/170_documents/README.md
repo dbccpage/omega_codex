@@ -15,8 +15,8 @@ Use `git show f563faaed2d54ba907d01801aa4dd74bbfa673ff:<page-path>` to recover a
 
 ## Kept
 
-- [Cognition, evidence, and institutional decisions](cognition_evidence_curriculum/Textbook-00-Index-and-Curriculum.md): the revised 2026-10-31 curriculum. It withdraws earlier teaching claims about a universal drive triad, a guaranteed extraction ratio, direct neurochemical explanations, and unverified personal intent.
-- [RSI and Bell reading guides](../rsi_and_bell_reading.md): agentic-AI notes for papers 000–003, with a `reading_guide.md` inside each package. The monographs in those packages remain the manuscripts. LGGR monitor names in the guides are carried from the wiki and are not rechecked by this move.
+- [Cognition, evidence, and institutional decisions](../TEMP/cognition_evidence_curriculum/Textbook-00-Index-and-Curriculum.md): the revised 2026-10-31 curriculum. It withdraws earlier teaching claims about a universal drive triad, a guaranteed extraction ratio, direct neurochemical explanations, and unverified personal intent.
+- [RSI and Bell reading guides](../TEMP/rsi_and_bell_reading.md): agentic-AI notes for papers 000–003, with a `reading_guide.md` inside each package. The monographs in those packages remain the manuscripts. LGGR monitor names in the guides are carried from the wiki and are not rechecked by this move.
 
 ## Deleted as duplicates
 

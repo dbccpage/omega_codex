@@ -10,7 +10,7 @@ fibers of `π`. Its existence direction selects a representative with the
 choice axiom.
 
 This file states, and gives proofs of, the listed version the teaching text
-(`03_results_and_arguments.md`, "Sufficient summaries") describes in prose:
+(`docs/pre_genesis_teaching.md`, "Sufficient summaries") describes in prose:
 on a listed population `hs : List H` with decidable report equality, the
 first history in `hs` with the given report supplies the answer. No choice
 axiom is used. Values with no listed history reporting them are refused with

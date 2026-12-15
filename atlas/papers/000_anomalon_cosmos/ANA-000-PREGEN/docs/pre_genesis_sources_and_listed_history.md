@@ -3,19 +3,19 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Scope:** Composed archival reference integrating [`../education/sources/README.md`](../education/sources/README.md), [`../education/sources/design_derivation_v0.md`](../education/sources/design_derivation_v0.md), [`../education/sources/analysis_derivation_v1.md`](../education/sources/analysis_derivation_v1.md), and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`../education/03_results_and_arguments.md`](../education/03_results_and_arguments.md), [`../grammar/README.md`](../grammar/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md). Section 5 condenses the four external audio discussions. The verbatim transcript files have been removed; this section is the remaining record.
+**Scope:** Composed archival reference integrating [`pre_genesis_primary_sources.md`](pre_genesis_primary_sources.md) (the verbatim design and analysis, with the short source index) and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`pre_genesis_teaching.md`](pre_genesis_teaching.md), [`../grammar/README.md`](../grammar/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md). Section 5 condenses the four external audio discussions. The verbatim transcript files have been removed; this section is the remaining record.
 
 ---
 
 ## 1. Primary Source Index and Explicit Record Gaps
 
-The primary Pre-Genesis experimental design and analysis remain verbatim under `../education/sources/`. The four preserved model prompt and transcript files live in the Genesis archive, with byte digests recorded in the [archive checksum crosswalk](../../ANA-003-GEN/docs/provenance_crosswalk.md).
+The primary Pre-Genesis experimental design and analysis remain verbatim in [`pre_genesis_primary_sources.md`](pre_genesis_primary_sources.md). The four preserved model prompt and transcript files live in the Genesis archive, with byte digests recorded in the [archive checksum crosswalk](../../ANA-003-GEN/docs/provenance_crosswalk.md).
 
 | Source File | Original Name | Role and Contents |
 | --- | --- | --- |
-| [`../education/sources/README.md`](../education/sources/README.md) | `sources/README.md` | Index of primary sources, archive crosswalk pointers, and explicit gaps in the record. |
-| [`../education/sources/design_derivation_v0.md`](../education/sources/design_derivation_v0.md) | `omega_engine_derivation_v0.md` | Pre-trial experimental design: epistemic constraints, hidden comparison targets, pre-registered continuation branches, blind auditor design, and controls. |
-| [`../education/sources/analysis_derivation_v1.md`](../education/sources/analysis_derivation_v1.md) | `omega_engine_derivation_v1.md` | Post-trial analysis of Trial 1 (lines 1–583) and Trial 2 through Result 16 plus Prompt 17 (lines 585–1190). Written in the second person to the author; author identity unrecorded. |
+| [`pre_genesis_primary_sources.md`](pre_genesis_primary_sources.md) | `sources/README.md` plus the two derivation records | Index of primary sources, archive crosswalk pointers, explicit gaps, and the verbatim design and analysis. |
+| [design record](pre_genesis_primary_sources.md#verbatim-design_derivation_v0md) | `omega_engine_derivation_v0.md` | Pre-trial experimental design: epistemic constraints, hidden comparison targets, pre-registered continuation branches, blind auditor design, and controls. Copied verbatim. |
+| [analysis record](pre_genesis_primary_sources.md#verbatim-analysis_derivation_v1md) | `omega_engine_derivation_v1.md` | Post-trial analysis of Trial 1 (lines 1–583) and Trial 2 through Result 16 plus Prompt 17 (lines 585–1190). Written in the second person to the author; author identity unrecorded. Copied verbatim. |
 | [`trial_1_transcript.txt`](../../ANA-003-GEN/docs/provenance_crosswalk.md) | `oe_prompt_and_response_deepseek_v0.0.md` | Recorded Trial 1 prompts and responses. |
 | [`trial_2_transcript.txt`](../../ANA-003-GEN/docs/provenance_crosswalk.md) | `oe_prompt_and_response_deepseek_v1.0.md` | Recorded Trial 2 prompts and responses. |
 | [`full_replay_prompt_pack.txt`](../../ANA-003-GEN/docs/provenance_crosswalk.md) | `oe_prompt_and_response_deepseek_v1.1.md` | Input packet supplied for the full-history replay. |
@@ -248,7 +248,7 @@ The resulting reconstructed tower separates: $S_0$ (bare `<>`, no transition rul
 
 This section integrates the technical note originally written at `education/docs/listed_history_summary_note.md` against `origin/main` commit `8ac5da188390a93252614dfbb707f15d2c4fba42` (prompt baseline `9ac0cd73d`).
 
-In the `pregenesis_to_minimal_symbol_systems` deposit, `lean4/Paper.lean` (lines 7–24) mechanizes `history_report_criterion`: an answer $\sigma : H \to S$ factors through a report $\pi : H \to V$ on the report image exactly when $\sigma$ is constant on the fibers of $\pi$. That deposit's reverse direction opens `classical` and builds the factor using `Classical.choose`. `paper.md` (lines 186–188) notes that the finite listed-history reconstruction lived only in Python and Rust companions, while [`../education/03_results_and_arguments.md`](../education/03_results_and_arguments.md) (lines 115–122) states the listed version in prose.
+In the `pregenesis_to_minimal_symbol_systems` deposit, `lean4/Paper.lean` (lines 7–24) mechanizes `history_report_criterion`: an answer $\sigma : H \to S$ factors through a report $\pi : H \to V$ on the report image exactly when $\sigma$ is constant on the fibers of $\pi$. That deposit's reverse direction opens `classical` and builds the factor using `Classical.choose`. This note formerly attributed to `paper.md` lines 186–188 the claim that the finite listed-history reconstruction lived only in Python and Rust companions, and cited `03_results_and_arguments.md` lines 115–122 for the listed prose. The current [`../paper.md`](../paper.md) does not contain that sentence. The listed prose is the sufficient-summaries part of [`pre_genesis_teaching.md`](pre_genesis_teaching.md).
 
 [`../lean4/ListedHistorySummary.lean`](../lean4/ListedHistorySummary.lean) mechanizes that listed-history construction in core Lean 4 (zero imports, zero Mathlib) inside namespace `PreMssnListed`. Given `hs : List H`, `report : H -> V`, `answer : H -> S`, and `[DecidableEq V]`:
 
@@ -275,7 +275,7 @@ def recon [DecidableEq V] (hs : List H) (report : H → V) (answer : H → S)
 **Concrete `decide` checks:** On `hs = [0, 1, 2]` with `report h := h % 2`:
 
 - With `answer h := h % 2`, `FiberConstantOn` holds (`decide`), `recon` returns `some 0` at `0` and `some 1` at `1`, and `recon` returns `none` at the off-image value `2`.
-- With `answer h := h`, histories `0` and `2` share report `0` while `0 ≠ 2`, refuting `FiberConstantOn` and Part 2's hypothesis (`recon ... 0 = some 0 ≠ some 2` at witness pair `(0, 2)`).
+- With `answer h := h`, histories `0` and `2` share report `0` while `0 ≠ 2`, refuting `FiberConstantOn` and Part 2's hypothesis (`recon ... 0 = some 0 ≠ some 2` at witness pair `(0, 2)`). `recon` returns `some 0` because `find?` takes the first match. That is the declared function on an ambiguous fiber. It is not a certified reconstruction.
 
 ### 4.3 Prior-Art Audit, Uncovered Boundaries, and Deposit Note
 

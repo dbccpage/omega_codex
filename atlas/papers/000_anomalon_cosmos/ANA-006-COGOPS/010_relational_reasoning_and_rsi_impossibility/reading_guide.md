@@ -70,4 +70,4 @@ mon = StreamingRSIFiberCeilingMonitor(scope_id="self-reflection-audit")
 
 ---
 
-[RSI and Bell reading overview](../rsi_and_bell_reading.md) | [Paper 001 reading guide](../001_contextual_prediction_and_self_certification/reading_guide.md)
+[RSI and Bell reading overview](../TEMP/rsi_and_bell_reading.md) | [Paper 001 reading guide](../001_contextual_prediction_and_self_certification/reading_guide.md)

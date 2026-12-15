@@ -41,6 +41,27 @@ def test_public_starts_and_rules_are_defined(grammar: Grammar) -> None:
     assert {"occupied_token", "payload", "payload_glyph"} <= set(grammar.rules)
 
 
+@pytest.mark.parametrize(
+    ("start", "text", "accept"),
+    [
+        ("ground_token", "<><a><ab>", False),
+        ("inscription", "<><a><ab>", False),
+        ("pre_genesis_regime", "<><a><ab>", False),
+        ("pre_genesis_regime", "{<><a><ab>}", False),
+        ("pre_genesis_regime", "{<>,<a>,<ab>}", True),
+        ("pre_genesis_regime", "{<a>,<a>}", True),
+        ("pre_genesis_regime", "{<a>,<b>}", True),
+        ("pre_genesis_regime", "{<b>,<a>}", True),
+        ("inscription", "<<cert><t><receipt>>>", False),
+        ("pre_genesis_regime", "{<<cert><t><receipt>>>}", False),
+    ],
+)
+def test_list_semantics_and_certificate_controls(
+    grammar: Grammar, start: str, text: str, accept: bool
+) -> None:
+    assert grammar.accepts(start, text) is accept
+
+
 def test_four_state_separation(grammar: Grammar) -> None:
     for start in check_pre_genesis.PUBLIC_STARTS:
         assert not grammar.accepts(start, ""), start

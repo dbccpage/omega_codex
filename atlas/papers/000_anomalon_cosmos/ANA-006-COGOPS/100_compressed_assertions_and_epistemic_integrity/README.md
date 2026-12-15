@@ -2,7 +2,7 @@
 
 - **Status:** Active implementation paper (draft 0.1, 2026-11-15)
 - **Role:** Bridges cogwar Papers `004`–`006` and [longitudinal experiment](../../../documentation/experiments/longitudinal.md) with `omega_codex` Chapters `04`, `05`, and `10` (`omega_codex@3cc9f8506745639cdca9cd4ab83eba1522485b3e`, sibling `HEAD` `33531f7eb06f688db347c9317b2142afc592b0d3`).
-- **Companions:** [Paper 010](../010_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md) (situated inquiry & feedback coupling), [Paper 011](../011_institutions_shared_warrant_and_suppression_of_correction/README.md) (institutions, shared warrant, and dissent suppression), [Papers 009–011 index](../papers_009_011.md).
+- **Companions:** [Paper 010](../010_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md) (situated inquiry & feedback coupling), [Paper 011](../011_institutions_shared_warrant_and_suppression_of_correction/README.md) (institutions, shared warrant, and dissent suppression), [Papers 009–011 index](../TEMP/papers_009_011.md).
 - **Edition 0.2:** [Process-witness separation](editions/0.2/README.md). The draft 0.1 statements on this page are unchanged.
 - **Epistemic Status Policy:** Claims below carry explicit evidence tags (`A0` formal Lean theorem, `A1` exhaustive finite check, `A2` synthetic blind-source fixture run, `A3` engineering hypothesis, `A4` preserved prior baseline, `A5` interpretation).
 

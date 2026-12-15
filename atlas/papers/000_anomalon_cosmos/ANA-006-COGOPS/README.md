@@ -45,7 +45,7 @@ The [worked-example checks](../../../../code/rust/cognitive_warfare/tests/paper_
 
 Each manuscript develops a separate comparison from the earlier editions. Memory is priced in reusable bits, process attribution in trusted inspections, pursuit in regret, a council finding in authenticated returns, interpretation in named anchors, and duplicate detection in distinguishable histories. The final four studies price message width, teaching replies, diagnostic taps and case joins. Each gives a proof and a finite check with a stated comparison class. None estimates the frequency of a mechanism in a human population.
 
-The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../../fm/lean/Archive/CognitiveWarfare/Lean4OwedOwe8032/) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
+The source editions came from Omega revision [a96fc45c5](https://github.com/dbccpage/omega_codex/tree/a96fc45c515d0c9fc261482d94babac8fab8420a/atlas/archive/100_cognitive_warfare). The [source index](#original-source-index) lists the original papers and releases. The [archive guide](TEMP/reading_guide.md) identifies supporting material on observer limits, carrier-relative communication, suppression and repair. The [five OWE-8032 sources](../../../../fm/lean/Archive/CognitiveWarfare/Lean4OwedOwe8032/) belong to the outstanding rational-arithmetic port. Their relocation records no new proof.
 
 Replay the ten finite experiments with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test actor_records --test institutional_interfaces`. Both [actor and record checks](../../../../code/rust/cognitive_warfare/tests/actor_records.rs) and [institutional interface checks](../../../../code/rust/cognitive_warfare/tests/institutional_interfaces.rs) use the standard library and can also run as standalone Rust test targets.
 
@@ -73,9 +73,9 @@ These thirteen manuscripts restate claims already stated in [Institutional Darke
 
 ## Known-unknowns survey
 
-The [survey record](known_unknowns_survey/README.md) preserves all 23 candidate claims and their verifier decisions. Four reading editions organize the retained evidence by question.
+The [survey record](TEMP/known_unknowns_survey_README.md) preserves all 23 candidate claims and their verifier decisions. Four reading editions organize the retained evidence by question.
 
-- [What a verified record can establish](limits_of_a_verified_record/README.md)
+- [What a verified record can establish](TEMP/limits_of_a_verified_record_README.md)
 - [What a public transcript can tell us about capability](capability_behind_a_public_transcript/README.md)
 - [When identification, evidence, and authority come apart](identity_evidence_and_authority/README.md)
 - [What changes when a route, witness, or cutoff changes](auditing_routes_and_shared_testimony/README.md)
@@ -109,7 +109,7 @@ The separate [Contextual Prediction review response](020_contextual_prediction_a
 
 
 - [Paper 003: Bell positive extensions and projection residuals](040_bell_positive_extensions_and_projection_residuals/README.md), version 0.13.0: constructed complete quantum Bell behaviors with unbounded contextual-fraction/negative-mass ratio, Clifford realizations, and declared continuum-shadow limits.
-- [Bell research history](160_bell_research_history/) preserves the preceding release audits.
+- [Bell research history](TEMP/160_bell_research_history) preserves the preceding release audits.
 
 ## Application papers, October–November 2026
 
@@ -119,7 +119,7 @@ The [November 12 presentation and evaluation review](180_research/2026_11_12_con
 
 - [Paper 004: Institutional knowledge and witnessed difference](050_institutional_knowledge_and_witnessed_difference/README.md), draft 0.1, 2026-10-31: proof versus knowledge versus obligation versus authority, exact recoverability and compression audits, institutional presentations without a universal container, testimony and findings, witnessed irreflexivity, the `GIK` claim ledger and the development decisions of 2026-10-31. Supplied sources retained byte for byte in `sources/`.
 - [Paper 005: Cognitive warfare and optimization](060_cognitive_warfare_and_optimization/README.md), draft 0.1, 2026-11-02: review of a supplied Gemini report against the imported catalogues, a 15-node research DAG, the curated case contract and the defined (not yet run) blind source-repair experiment. Checked by `tools/audit_cogwar.py --check` and `tests/test_cogwar_dag.py`.
-- [Paper 006: Uncertainty to whom? Abstraction, shortcuts and the limits of observers](070_uncertainty_abstraction_and_observer_limits/README.md), draft, 2026-11-06: kinds of uncertainty, the collision condition for a consistent coarse-grained rule, a small exhaustive cellular-automaton census (`coarse_grain_check.py`), and metric gaming as fiber steering.
+- [Paper 006: Uncertainty to whom? Abstraction, shortcuts and the limits of observers](TEMP/070_uncertainty_abstraction_and_observer_limits/README.md), draft, 2026-11-06: kinds of uncertainty, the collision condition for a consistent coarse-grained rule, a small exhaustive cellular-automaton census (`coarse_grain_check.py`), and metric gaming as fiber steering.
 - [Paper 007: Mathematics without a human container](080_mathematics_without_a_human_container/README.md), draft 0.3, 2026-11-09: adversarial referee report on whether the Genesis / Omega Codex / Witnessed Difference corpus exposes an obstruction to shared mathematics between observers. Verdict: the objection survives as an accessibility claim (translation iff kernel inclusion; common invariant iff kernel join not total; repair needs occurrence alignment; kernel inclusion undecidable from either side alone) and fails as a claim about mathematics itself. 17 Lean theorems in `lean/ObserverBridge.lean`, exhaustive censuses in `code/`, pinned replays of three upstream repositories.
 - [Paper 008: Carrier-relative first contact](090_carrier_relative_first_contact/README.md), v0.1.0 recreated plus 0.2.0 development, 2026-11-09: the Zenodo deposit `10.5281/zenodo.20439167` transcribed with its PDFs and `WTFATA.lean` preserved in `sources/`, the deposit's five theorems replayed (no axioms), and `lean/CarrierBridge.lean` connecting its carrier model to Paper 007: interpretation transport iff kernel inclusion, acceptance as an independent obligation, and the sender's inability to decide transport existence.
 
@@ -129,6 +129,6 @@ The [November 12 presentation and evaluation review](180_research/2026_11_12_con
 - [What a recipient can decide on a fixed network](institutional_knowledge_transfer/audit/encounters/paper.md)
 - [What four paid examples teach after disconnection](institutional_knowledge_transfer/audit/adversary/paper.md)
 - [What the eight-volume source audit establishes](institutional_knowledge_transfer/audit/lggr/paper.md)
-- [Joint review of the Darkening and transfer claim families](institutional_program_review/REVIEW.md)
+- [Joint review of the Darkening and transfer claim families](TEMP/REVIEW.md)
 
 The [proposal fidelity archive](../../008_proposal_fidelity_protocol/README.md) separates a manager's summary from each participant's account; it does not revise these manuscripts.
