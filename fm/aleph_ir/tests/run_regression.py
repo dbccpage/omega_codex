@@ -14,7 +14,7 @@ artifacts are digest-checked in both modes, and reproduced TSVs are
 compared to pilot evidence as raw bytes (the byte-identical claim),
 not as parsed rows.
 
-Pilot evidence location: $ALEPH_PILOT_DIR, else ~/workspace/user/files.
+Pilot evidence location: $ALEPH_PILOT_DIR, else fm/aleph_ir/pilot/evidence.
 Baseline run location:  $ALEPH_BASELINE_RUN, else
 ~/workspace/aleph_ir/work/baseline/run (decl.jsonl + reproduced TSVs).
 
@@ -113,8 +113,9 @@ def main(argv=None) -> int:
     if STRICT:
         print("STRICT mode: missing required evidence FAILs")
 
-    pilot = Path(os.environ.get("ALEPH_PILOT_DIR",
-                                Path.home() / "workspace/user/files"))
+    pilot = Path(os.environ.get(
+        "ALEPH_PILOT_DIR",
+        Path(__file__).resolve().parent.parent / "pilot" / "evidence"))
     baseline = Path(os.environ.get(
         "ALEPH_BASELINE_RUN",
         Path.home() / "workspace/aleph_ir/work/baseline/run"))

@@ -1,6 +1,8 @@
 # Aleph — continuation prompts
 
-Seven assignments. Each one is meant to be copied alone. Premises are the theorems in [`ALEPH_DEVELOPED.md`](ALEPH_DEVELOPED.md). The open rows in [`ALEPH_INDEX.md`](ALEPH_INDEX.md) are not premises.
+## Round 1
+
+Seven assignments. Each one is meant to be copied alone. Premises are the theorems in [`aleph_developed.md`](aleph_developed.md), §§1–6. The open rows in [`archive/aleph_index.md`](archive/aleph_index.md) are not premises.
 
 Shared rules for every prompt:
 
@@ -208,7 +210,7 @@ Define a judgement `Novel(c, h)` for a comparison result `c` at a history `h`, w
 
 Prove that an idempotent singleton, with `C(A, A)` indistinguishable from `A` or ill-typed as a new argument, fails `Novel`. Prove that the period-two toggle (`toggle_period_two` in the successor-growth note) has no unbounded orbit. Prove that the halting step (`halt_reaches_none`) reaches an absorbing `none` in one step. Prove one positive example in which `Novel` holds: name the type, the reading, the new expression, and the obligation that stays.
 
-Successor growth under a strict successor law on host `Nat` may be cited as a host fact. It is not a theorem about the toggle or the halt. `SRC-20261213-024-prf-successor-growth.pdf` is the one-page refusal of that transfer.
+Successor growth under a strict successor law on host `Nat` may be cited as a host fact. It is not a theorem about the toggle or the halt. `archive/archive_aleph/src-20261213-024-prf-successor-growth.pdf` is the one-page refusal of that transfer.
 
 ### Required countermodel
 
@@ -221,3 +223,207 @@ One Markdown note with the judgement, the positive example, and the controls. St
 ### Do not claim
 
 Do not claim a generator derived from the bare mark. Do not claim a unique sequence named `Sⁿ`. Do not claim that totality of a step function selects growth, a cycle, a halt, or quiescence.
+
+---
+
+## Round 2
+
+Seven assignments. Each one is meant to be copied alone. Premises are the theorems marked Excerpt or Argument in [`aleph_developed.md`](aleph_developed.md), §§7–13. The open rows in [`archive/aleph_index.md`](archive/aleph_index.md) are not premises. The supplied Lean in `archive/archive_aleph/src-20261213-026-trn-criterion-algebra.md` is not a premise that the file typechecks. Round 1 is unchanged. [`glm_prompts.md`](glm_prompts.md) remains the GLM assignments.
+
+Shared rules for every prompt:
+
+- Work in a standalone note or a standalone Lean project. Do not edit `fm/lean` unless a later human assignment says so.
+- Mark each claim as excerpt, argument, supplied, cited, or open, as the index defines those words.
+- A `#print axioms` line counts only if the build that produced it was run for that delivery.
+- `Admission` is the Woland availability event. Aleph `Terms` is the parameter of what a result holds on. The criterion order `le` is neither.
+- Do not identify a nontrivial kernel, an obstruction pair, fibre constancy, and a decoder. Developed §13.3 keeps them apart.
+
+---
+
+## Prompt 1 — Compile the criterion block once
+
+### Mission
+
+The criterion algebra is supplied three times in `archive/archive_aleph/src-20261213-026-trn-criterion-algebra.md` and developed once in §13. Extract one Lean file from the code block in lines 1–304. Compile it, or record that the toolchain is unavailable.
+
+### Theorem to prove
+
+No new theorem. The assignment is the audit of the supplied file. Record which of these five elaboration risks fire:
+
+1. Implicit binders in `SameStruct.mono`.
+2. The `Cchain.mono` match on implicit criteria.
+3. The `▸` motive in `reflects_forces_same`.
+4. The field order in `opaque_example`.
+5. Matching on an explicit `Decidable` in `stable_of_decidable`.
+
+### Required countermodel
+
+None. If a declaration the developed note called an argument fails to elaborate, the note and the binary disagree, and the delivery must say so.
+
+### Deliverable
+
+One Markdown note: command, Lean version, exit code, and a table of declaration to axioms for `lossless_iff`, `reflects_forces_same`, `comp_transports`, `comp_reflects`, `comp_lossless`, `transport_comp_needs_refinement`, `lossless_comp_needs_both`, and `stable_of_decidable`. If `lake` cannot run, say that. Do not copy the response's "not a receipt" forward as a new run.
+
+### Do not claim
+
+Do not claim the uncompiled text already typechecks. Do not claim a corpus-wide axiom audit. Restore original GLM filenames from `archive/archive_glm/src-20261213-g00-manifest.md` only if this prompt is combined with a replay of the GLM receipt, and do that replay in a scratch copy.
+
+---
+
+## Prompt 2 — Opaque is two certificates
+
+### Mission
+
+The supplied file exhibits a map that neither transports nor reflects. It does not define `Opaque`.
+
+### Theorem to prove
+
+Define `Opaque` as `Merges ∧ Splits`. Prove that an opaque map fails both transport and reflection. Prove that `¬ Reflects` yields a `Merges` witness from an explicit pair, or from decidable target sameness together with a failure of reflection. Prove that the bare negation `¬ Reflects`, with no pair and no decision, does not by itself display the certificate.
+
+### Required countermodel
+
+Keep `opaque_example`: the identity from `Sasym` to `SasymR` at criterion `true`. Write both pairs, `(true, false)` and `(false, true)`.
+
+### Deliverable
+
+A standalone note or Lean file with the definition, the two implications, and the example.
+
+### Do not claim
+
+Do not claim that every failure of reflection is already a stored merge certificate. Do not add symmetry of `S` to `SameStruct`.
+
+---
+
+## Prompt 3 — Obstruction dictionary
+
+### Mission
+
+Developed §13.3 states the dictionary. Mechanize it, and separate the sentence that is not a decoder.
+
+### Theorem to prove
+
+On one carrier, let `S_π(a, b)` mean `π(a) = π(b)` and `S_ν(a, b)` mean `ν(a) = ν(b)`.
+
+1. A merge certificate of `id` from `S_ν` to `S_π` is an obstruction pair.
+2. Reflection of that `id` is fibre constancy.
+3. Transport of that `id` is "equal demands imply equal reports."
+4. A nontrivial kernel is a merge certificate of `id` from equality on `X` to `S_π`, and that certificate is not an obstruction pair until the demand separates the two points.
+
+### Required countermodel
+
+One example where equal demands imply equal reports, and no total decoder `R → Q` exists. The image of the report may miss a value, and `Q` may be empty only when the domain of the decoder is nonempty. One example where the report is injective, so there is no obstruction pair, and transport from `S_ν` to `S_π` still fails.
+
+### Deliverable
+
+A note with both examples written out. Lean may use `Bool` and `Empty`.
+
+### Do not claim
+
+Do not call transport of that `id` by the name `Factors`. Do not call a nontrivial kernel an obstruction pair.
+
+---
+
+## Prompt 4 — Two lossless steps
+
+### Mission
+
+Replay the composition law and the chain countermodel with the Bool values written out.
+
+### Theorem to prove
+
+1. Transport of a composite uses `le β β'` and monotonicity of the middle sameness.
+2. Reflection of a composite uses `le β' β`.
+3. Lossless composition uses both inequalities.
+4. On `Cchain`, the identity is lossless at `false` against `false` and at `true` against `true`, `false ≤ true`, `true ≰ false`, and the identity is not lossless from `false` to `true`. Name the pair `(true, false)` and which contract fails.
+
+### Required countermodel
+
+The composite in item 4. A comment that one-way refinement is dangerous, without the pair, is a failed delivery.
+
+### Deliverable
+
+One note. For each Bool pair that the proof mentions, write the source sameness and the target sameness as a true or false sentence.
+
+### Do not claim
+
+Do not state an operad associativity law. Do not claim that two-way refinement is necessary for every composite in every same-structure. The theorem is sufficiency, plus this one composite.
+
+---
+
+## Prompt 5 — The double-negation ceiling
+
+### Mission
+
+The criterion file and the descent boundary have the same ceiling. Write both, and keep the decoder step visible.
+
+### Theorem to prove
+
+1. No merge certificate, plus target sameness of the images, yields `¬¬` of source sameness.
+2. Decidable source sameness upgrades that to source sameness.
+3. No obstruction pair yields `¬¬` of equal demands. Stable equality on `Q` upgrades that to fibre constancy.
+4. A total decoder from fibre constancy still requires `Nonempty Q` and a value off the image.
+
+### Required countermodel
+
+A fibre-constant report whose codomain of demands is empty and whose report type is nonempty, if you can inhabit the function types, or a precise statement of why those types cannot be inhabited together. Do not fill the gap by choosing a default that `Q` does not have.
+
+### Deliverable
+
+One note with the four proofs. Quote the footprint of `factors_of_fiberConstant` as source-reported unless you print axioms from a build you ran.
+
+### Do not claim
+
+Do not remove `Classical.choice` from `factors_of_fiberConstant` by citing `stable_of_decidable`. Do not call `no_O_iff_fiberConstant` constructive.
+
+---
+
+## Prompt 6 — Antisymmetry is extra
+
+### Mission
+
+The supplied essay says that in a discrete criterion algebra, two-way refinement is equality of criteria. `SameStruct` does not assume antisymmetry. Prove the missing hypothesis, and test `leChain`.
+
+### Theorem to prove
+
+1. If `le` is reflexive, transitive, and antisymmetric, then `le β β'` and `le β' β` imply `β = β'`. Under that hypothesis, `comp_lossless` asks for equal middle criteria.
+2. Decide whether `leChain` on `Bool` is a partial order. Check reflexivity, transitivity, and antisymmetry on all four pairs.
+3. State whether `lossless_comp_needs_both` exhibits two distinct mutually related criteria.
+
+### Required countermodel
+
+If you claim that two-way refinement can hold for distinct criteria, give the relation and the two criteria. If every relation you check is antisymmetric, say that the slogan's extra room is not witnessed by `leChain`, and leave a non-antisymmetric model as open.
+
+### Deliverable
+
+One note with the four-pair table for `leChain` and the one-line use of antisymmetry.
+
+### Do not claim
+
+Do not treat the essay's "discrete algebra" sentence as already proved. Do not add antisymmetry to the definition of `SameStruct`.
+
+---
+
+## Prompt 7 — Image is not a merge of kernels
+
+### Mission
+
+The cochain `(1, 1, −2)` separates `d0` from `2 · d0` by image. Their kernels agree. Write that separation in the vocabulary of §13, and stop at the cycle the proof names.
+
+### Theorem to prove
+
+1. `d0 f = d0 g` if and only if `2 · d0 f = 2 · d0 g`, for potentials `Fin 3 → ℤ`.
+2. The edge values of `d0` on the potential `v ↦ v.val` are `1`, `1`, and `−2`.
+3. No potential has doubled difference equal to that cochain, because edge `0` would be even.
+4. The two kernel relations therefore merge the same pairs. The witness is not a merge certificate of one kernel relation against the other. It is an image fact: the cochain is a value of `d0` and not a value of `2 · d0`.
+
+### Required countermodel
+
+The constant potential `1` against the zero potential: equal differences, unequal potentials, before any anchor. This shows what the kernel of `d0` itself contains. It is not the separator between `d0` and `2 · d0`.
+
+### Deliverable
+
+One note with the four edge computations written as integers. Lean may target `Fin 3`.
+
+### Do not claim
+
+Do not claim exactness for a complex other than this cycle. Do not claim that agreement of kernels is losslessness of the two reports as maps into the cochain type. Losslessness would also match images.

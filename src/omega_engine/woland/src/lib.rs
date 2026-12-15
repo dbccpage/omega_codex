@@ -7,7 +7,7 @@
 
 #![forbid(unsafe_code)]
 
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
@@ -83,13 +83,9 @@ pub struct WaveStatus {
 }
 
 impl WaveStatus {
-    /// A finished offline scope is not a finished wave. Live and archive stay separate.
+    /// Offline obligations only. Live authorization and archive authorization stay separate.
     pub fn fully_complete(&self) -> bool {
-        self.required_tests_complete
-            && self.offline_scope_complete
-            && self.live_scope_authorized
-            && self.live_scope_complete
-            && self.archive_authorized
+        self.required_tests_complete && self.offline_scope_complete
     }
 }
 
@@ -132,15 +128,34 @@ pub struct ProviderReply {
     pub ok: bool,
     pub family: String,
     pub model: String,
+    /// Explicit observed HTTP count. A closure call does not set this.
+    pub http_calls: usize,
+    /// Explicit observed provider dispatches. A closure call does not set this.
+    pub provider_dispatches: usize,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct OfflineReceipt {
     pub ok: bool,
     pub error: String,
+    pub mock_invocations: usize,
     pub http_calls: usize,
+    pub provider_dispatches: usize,
     pub transport_calls: usize,
     pub fallback_rejected: bool,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct TestRegistry {
+    pub ids: BTreeSet<String>,
+    pub required_offline: BTreeSet<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct ContentManifestEntry<'a> {
+    pub path: &'a str,
+    pub sha256: &'a str,
+    pub size: u64,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -177,10 +192,73 @@ pub fn w_run_declared_status() -> WaveStatus {
     }
 }
 
-pub fn status_from_execution(report: &WaveReport) -> WaveStatus {
-    // Excluded and blocked rows are not failing defects.
-    let offline_ok =
-        report.failing.is_empty() && report.from_clean_checkout && !report.passing.is_empty();
+/// Read the registry file bytes. Offline required ids are every `W-RUN` id except `T-W-RUN-023`.
+pub fn parse_test_registry(bytes: &[u8]) -> Result<TestRegistry, String> {
+    let value: Value = serde_json::from_slice(bytes).map_err(|err| err.to_string())?;
+    let tests = value
+        .get("tests")
+        .and_then(|item| item.as_array())
+        .ok_or_else(|| "registry tests array is missing".to_string())?;
+    let mut ids = BTreeSet::new();
+    let mut required_offline = BTreeSet::new();
+    for test in tests {
+        let id = test
+            .get("id")
+            .and_then(|item| item.as_str())
+            .ok_or_else(|| "registry test is missing id".to_string())?;
+        if !ids.insert(id.to_string()) {
+            return Err(format!("duplicate registry id {id}"));
+        }
+        let wave = test
+            .get("wave_id")
+            .and_then(|item| item.as_str())
+            .unwrap_or("");
+        if wave == "W-RUN" && id != "T-W-RUN-023" {
+            required_offline.insert(id.to_string());
+        }
+    }
+    Ok(TestRegistry {
+        ids,
+        required_offline,
+    })
+}
+
+fn classification_is_unique_and_known(report: &WaveReport, registry: &BTreeSet<String>) -> bool {
+    let mut seen = BTreeSet::new();
+    for list in [
+        &report.passing,
+        &report.failing,
+        &report.excluded,
+        &report.blocked,
+    ] {
+        for id in list {
+            if !seen.insert(id.as_str()) || !registry.contains(id) {
+                return false;
+            }
+        }
+    }
+    true
+}
+
+/// Offline completion requires the required id set, not the existence of one passing id.
+pub fn status_from_execution(
+    report: &WaveReport,
+    required: &BTreeSet<String>,
+    registry: &BTreeSet<String>,
+) -> WaveStatus {
+    let passing: BTreeSet<&str> = report.passing.iter().map(String::as_str).collect();
+    let failing: BTreeSet<&str> = report.failing.iter().map(String::as_str).collect();
+    let blocked: BTreeSet<&str> = report.blocked.iter().map(String::as_str).collect();
+    let excluded: BTreeSet<&str> = report.excluded.iter().map(String::as_str).collect();
+    let covered = required.iter().all(|id| passing.contains(id.as_str()));
+    let disjoint = required.iter().all(|id| {
+        let id = id.as_str();
+        !failing.contains(id) && !blocked.contains(id) && !excluded.contains(id)
+    });
+    let offline_ok = report.from_clean_checkout
+        && classification_is_unique_and_known(report, registry)
+        && covered
+        && disjoint;
     WaveStatus {
         wave_id: "W-RUN",
         authority_effect: "None",
@@ -201,8 +279,10 @@ pub fn w_run_allowed_archive() -> &'static [&'static str] {
 }
 
 pub fn prose_authorizes_archive(text: &str) -> bool {
-    text.lines()
-        .any(|line| line.trim() == "archive_authorized = true")
+    match parse_authority_record(text) {
+        Ok(record) => record.get("archive_authorized").map(String::as_str) == Some("true"),
+        Err(_) => false,
+    }
 }
 
 /// Consult the exact completeness gate and the schedule. Do not move a file.
@@ -256,13 +336,34 @@ fn refused_receipt(error: &str, fallback_was_rejected: bool) -> OfflineReceipt {
     OfflineReceipt {
         ok: false,
         error: error.to_string(),
+        mock_invocations: 0,
         http_calls: 0,
+        provider_dispatches: 0,
         transport_calls: 0,
         fallback_rejected: fallback_was_rejected,
     }
 }
 
-/// One bout, one counter. The closures do not receive a log.
+fn receipt_from_replies(
+    ok: bool,
+    error: &str,
+    openrouter_reply: &ProviderReply,
+    fugu_reply: &ProviderReply,
+) -> OfflineReceipt {
+    let http_calls = openrouter_reply.http_calls + fugu_reply.http_calls;
+    let provider_dispatches = openrouter_reply.provider_dispatches + fugu_reply.provider_dispatches;
+    OfflineReceipt {
+        ok,
+        error: error.to_string(),
+        mock_invocations: 2,
+        http_calls,
+        provider_dispatches,
+        transport_calls: http_calls,
+        fallback_rejected: false,
+    }
+}
+
+/// One bout. Closure calls are mock invocations. HTTP and provider counts come only from the replies.
 pub fn run_offline(
     env: &BTreeMap<String, String>,
     fallback_url: &str,
@@ -278,39 +379,28 @@ pub fn run_offline(
     if fugu_base(env).is_none() {
         return refused_receipt(MISSING_FUGU_BASE_ERROR, false);
     }
-    let mut calls = 0;
-    calls += 1;
     let openrouter_reply = openrouter();
-    calls += 1;
     let fugu_reply = fugu();
     if !openrouter_reply.ok || !fugu_reply.ok {
-        return OfflineReceipt {
-            ok: false,
-            error: "unsuccessful provider response".to_string(),
-            http_calls: calls,
-            transport_calls: calls,
-            fallback_rejected: false,
-        };
+        return receipt_from_replies(
+            false,
+            "unsuccessful provider response",
+            &openrouter_reply,
+            &fugu_reply,
+        );
     }
     if openrouter_reply.family.is_empty()
         || fugu_reply.family.is_empty()
         || openrouter_reply.family == fugu_reply.family
     {
-        return OfflineReceipt {
-            ok: false,
-            error: "mocked providers did not return two families".to_string(),
-            http_calls: calls,
-            transport_calls: calls,
-            fallback_rejected: false,
-        };
+        return receipt_from_replies(
+            false,
+            "mocked providers did not return two families",
+            &openrouter_reply,
+            &fugu_reply,
+        );
     }
-    OfflineReceipt {
-        ok: true,
-        error: String::new(),
-        http_calls: calls,
-        transport_calls: calls,
-        fallback_rejected: false,
-    }
+    receipt_from_replies(true, "", &openrouter_reply, &fugu_reply)
 }
 
 pub fn otherwise_eligible(path: &str) -> bool {
@@ -380,22 +470,49 @@ pub fn check_historical_contract(bytes: Option<&[u8]>, expected_sha256: &str) ->
     }
 }
 
-pub fn manifest_sha256(paths: &[&str]) -> String {
+/// Digest of path names. This is not file custody.
+pub fn path_set_sha256(paths: &[&str]) -> String {
     let mut ordered = paths.to_vec();
     ordered.sort_unstable();
     ordered.dedup();
     sha256_hex(ordered.join("\n").as_bytes())
 }
 
-pub fn manifest_matches(paths: &[&str], expected: &str) -> bool {
-    manifest_sha256(paths) == expected
+pub fn path_set_matches(paths: &[&str], expected: &str) -> bool {
+    path_set_sha256(paths) == expected
+}
+
+/// Byte custody for manifest entries. A path-name digest is not this check.
+pub fn content_manifest_defects(
+    entries: &[ContentManifestEntry<'_>],
+    files: &[(&str, &[u8])],
+) -> Vec<String> {
+    let mut defects = Vec::new();
+    let mut seen = BTreeSet::new();
+    for entry in entries {
+        if !seen.insert(entry.path) {
+            defects.push(format!("duplicate manifest path: {}", entry.path));
+            continue;
+        }
+        let Some((_, bytes)) = files.iter().find(|(path, _)| *path == entry.path) else {
+            defects.push(format!("missing file bytes: {}", entry.path));
+            continue;
+        };
+        if bytes.len() as u64 != entry.size {
+            defects.push(format!("size mismatch: {}", entry.path));
+        }
+        if sha256_hex(bytes) != entry.sha256 {
+            defects.push(format!("content mismatch: {}", entry.path));
+        }
+    }
+    defects
 }
 
 pub fn execution_receipt_json(
     wave_id: &str,
     git_commit: &str,
     dirty_worktree: bool,
-    test_registry_digest: &str,
+    registry_json: &[u8],
     test_id: &str,
     command: &str,
     exit_code: i32,
@@ -405,13 +522,76 @@ pub fn execution_receipt_json(
         "wave_id": wave_id,
         "git_commit": git_commit,
         "dirty_worktree": dirty_worktree,
-        "test_registry_digest": test_registry_digest,
+        "test_registry_digest": sha256_hex(registry_json),
         "test_id": test_id,
         "command": command,
         "exit_code": exit_code,
         "dependency_digests": dependency_digests,
         "authority_effect": "None",
+        "w_run_certificate": false,
     })
+}
+
+const AUTHORITY_KEYS: [&str; 6] = [
+    "required_tests_complete",
+    "offline_scope_complete",
+    "live_scope_authorized",
+    "live_scope_complete",
+    "archive_authorized",
+    "w_run_allowed_archive",
+];
+
+fn authority_key(key: &str) -> bool {
+    !key.is_empty()
+        && key
+            .chars()
+            .all(|ch| ch.is_ascii_alphanumeric() || ch == '_')
+}
+
+fn authority_value(value: &str) -> bool {
+    value == "true" || value == "false" || value == "[]"
+}
+
+fn strict_assignment(clause: &str) -> Option<(&str, &str)> {
+    let (key, value) = clause.trim().split_once('=')?;
+    let key = key.trim();
+    let value = value.trim();
+    if authority_key(key) && authority_value(value) {
+        Some((key, value))
+    } else {
+        None
+    }
+}
+
+fn record_assignment(
+    record: &mut BTreeMap<String, String>,
+    key: &str,
+    value: &str,
+) -> Result<(), String> {
+    if record.insert(key.to_string(), value.to_string()).is_some() {
+        return Err(format!("duplicate authority field `{key}`"));
+    }
+    Ok(())
+}
+
+/// One authority record. Lines are `key = true|false|[]`. Prose is ignored. Duplicate keys are an error.
+pub fn parse_authority_record(ledger: &str) -> Result<BTreeMap<String, String>, String> {
+    let mut record = BTreeMap::new();
+    for line in ledger.lines() {
+        if line.contains(" AND ") {
+            for clause in line.split(" AND ") {
+                let Some((key, value)) = strict_assignment(clause) else {
+                    return Err("contradictory authority line".to_string());
+                };
+                record_assignment(&mut record, key, value)?;
+            }
+            continue;
+        }
+        if let Some((key, value)) = strict_assignment(line) {
+            record_assignment(&mut record, key, value)?;
+        }
+    }
+    Ok(record)
 }
 
 pub fn check_correspondence(ledger: &str, independent_wave0: &[&str]) -> CorrespondenceReport {
@@ -451,22 +631,21 @@ pub fn check_correspondence(ledger: &str, independent_wave0: &[&str]) -> Corresp
             ));
         }
     }
-    for key in [
-        "required_tests_complete = ",
-        "offline_scope_complete = ",
-        "live_scope_authorized = ",
-        "live_scope_complete = ",
-        "archive_authorized = ",
-    ] {
-        if !ledger.contains(key) {
-            failures.push(format!("ledger missing {key}"));
+    match parse_authority_record(ledger) {
+        Err(err) => failures.push(err),
+        Ok(record) => {
+            for key in AUTHORITY_KEYS {
+                if !record.contains_key(key) {
+                    failures.push(format!("ledger missing {key}"));
+                }
+            }
+            if record.get("archive_authorized").map(String::as_str) != Some("false") {
+                failures.push("ledger archive_authorized is not false".to_string());
+            }
+            if record.get("w_run_allowed_archive").map(String::as_str) != Some("[]") {
+                failures.push("ledger archive allow list is not empty".to_string());
+            }
         }
-    }
-    if !ledger.contains("archive_authorized = false") {
-        failures.push("ledger missing archive_authorized = false".to_string());
-    }
-    if !ledger.contains("w_run_allowed_archive = []") {
-        failures.push("ledger missing empty archive allow list".to_string());
     }
     if ledger.contains("W-RUN finished this session") {
         failures.push("ledger still calls the wave finished".to_string());
@@ -483,15 +662,26 @@ pub fn check_correspondence(ledger: &str, independent_wave0: &[&str]) -> Corresp
             ok: true,
             family: "openrouter".to_string(),
             model: "meta/muse-ember-1.1:free".to_string(),
+            http_calls: 0,
+            provider_dispatches: 0,
         },
         || ProviderReply {
             ok: true,
             family: "fugu".to_string(),
             model: "fugu-ultra-v2.0".to_string(),
+            http_calls: 0,
+            provider_dispatches: 0,
         },
     );
-    if !bout.ok || bout.http_calls != 2 {
-        failures.push("positive offline bout did not measure two calls".to_string());
+    if !bout.ok
+        || bout.mock_invocations != 2
+        || bout.http_calls != 0
+        || bout.provider_dispatches != 0
+    {
+        failures.push(
+            "positive offline bout did not record two mock invocations and zero HTTP calls"
+                .to_string(),
+        );
     }
     let decision = cmd_archive(&ArchiveRequest {
         completeness: "FULL",
@@ -538,6 +728,8 @@ fn reply_from(value: Option<&Value>) -> ProviderReply {
             ok: false,
             family: String::new(),
             model: String::new(),
+            http_calls: 0,
+            provider_dispatches: 0,
         };
     };
     ProviderReply {
@@ -555,6 +747,16 @@ fn reply_from(value: Option<&Value>) -> ProviderReply {
             .and_then(|item| item.as_str())
             .unwrap_or("")
             .to_string(),
+        http_calls: value
+            .get("http_calls")
+            .and_then(|item| item.as_u64())
+            .and_then(|item| usize::try_from(item).ok())
+            .unwrap_or(0),
+        provider_dispatches: value
+            .get("provider_dispatches")
+            .and_then(|item| item.as_u64())
+            .and_then(|item| usize::try_from(item).ok())
+            .unwrap_or(0),
     }
 }
 
@@ -562,7 +764,9 @@ fn offline_json(receipt: &OfflineReceipt) -> Value {
     json!({
         "ok": receipt.ok,
         "error": receipt.error,
+        "mock_invocations": receipt.mock_invocations,
         "http_calls": receipt.http_calls,
+        "provider_dispatches": receipt.provider_dispatches,
         "transport_calls": receipt.transport_calls,
         "fallback_rejected": receipt.fallback_rejected,
         "authority_effect": "None",
@@ -576,7 +780,9 @@ pub fn dispatch(cmd: &str, body: &Value) -> Result<Value, (i32, Value)> {
             json!({
                 "ok": false,
                 "error": LIVE_REFUSAL,
+                "mock_invocations": 0,
                 "http_calls": 0,
+                "provider_dispatches": 0,
                 "transport_calls": 0,
                 "authority_effect": "None",
             }),

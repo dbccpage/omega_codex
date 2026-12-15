@@ -1,7 +1,7 @@
 # ANA-998-WOLAND-RETINUE Claim Ledger
 
 - **Level ID:** `ANA-998`
-- **Status:** The rows below are the `W-RUN` record. Later waves stay closed.
+- **Status:** The rows below explain checks. They are not a committed-source `W-RUN` certificate. Later waves stay closed.
 - **AuthorityEffect:** None.
 - **Owner:** [`fm/lean/Aleph/Woland/RetinueRun.lean`](../../../../fm/lean/Aleph/Woland/RetinueRun.lean)
 - **Python control:** [`code/check_retinue_run.py`](code/check_retinue_run.py)
@@ -18,5 +18,6 @@ The active crosswalk rows are in [`../canonical_aleph_claim_crosswalk.tsv`](../c
 | `ANA998-EMPTY` | `W-RUN` allows no archive path. | `wRun_allows_no_archive` | ledger cell `none` | `CHECKED` |
 | `ANA998-KERNELS` | The four repair kernels are imported and were not run by `W-RUN`. | `AdditiveRepair`, `ProjectionCertificate`, `DirectedSystem`, `GradedFactorization` | none in this wave | `ON_DISK` |
 | `ANA998-LATER` | Waves after `W-RUN` are not marked passed by this paper. | none | none | `CLOSED` |
+| `ANA998-LOCAL` | The Rust receipt with `dirty_worktree` true is a reported local execution, not a committed-source W-RUN certificate. | none | `w-run-closure.json` | `NOT_A_CERTIFICATE` |
 
 `CHECKED` means the Lean declaration reduces and `check_retinue_run.py` calls the shipped function. It does not mean a later wave ran.

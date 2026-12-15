@@ -56,11 +56,14 @@ def _write_wave0_fixture(repo: Path) -> Path:
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.write_bytes(_resolve_wave0_source(rel).read_bytes())
         rows.append(f"{Path(rel).name}\tomega_engine/moscow\tOMEGA_ENGINE\tomega_engine\tdefines\tfixture")
-    (moscow / "_omega_engine_files_sorted.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
     held = moscow / "woland"
     held.mkdir(parents=True, exist_ok=True)
     (held / "002_first_consolidation.md").write_text("held out\n", encoding="utf-8")
     (held / "003_kwik_kwio_and_matryoshka_design.md").write_text("held out\n", encoding="utf-8")
+    (held / "not_presented.md").write_text("never presented\n", encoding="utf-8")
+    rows.append("002_first_consolidation.md\twoland\tOMEGA_ENGINE\twoland\tdefines\tfixture")
+    rows.append("003_kwik_kwio_and_matryoshka_design.md\twoland\tOMEGA_ENGINE\twoland\tdefines\tfixture")
+    (moscow / "_omega_engine_files_sorted.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
     return moscow
 
 
@@ -119,8 +122,21 @@ def test_w_run_e2e_main_plan_on_fixture(tmp_path, monkeypatch):
     assert batch_manifest
     listed = (out_dir / "batches.tsv").read_text(encoding="utf-8")
     assert listed.splitlines()[0].startswith("batch_id\t")
-    assert "002_first_consolidation.md" not in json.dumps(rows)
-    assert "003_kwik_kwio_and_matryoshka_design.md" not in json.dumps(rows)
+    held_rels = (
+        "experiments/anomalon/omega_engine_moscow/woland/002_first_consolidation.md",
+        "experiments/anomalon/omega_engine_moscow/woland/003_kwik_kwio_and_matryoshka_design.md",
+    )
+    exclusions = json.loads((out_dir / "distillation" / "exclusions.json").read_text(encoding="utf-8"))
+    excluded = {row["path"]: row.get("reason") for row in exclusions}
+    for rel in held_rels:
+        assert rel.endswith(".md") and rel.strip()
+        assert m.wave0_feeds_extraction(rel) is False
+        assert rel not in paths
+        assert excluded.get(rel) == "wave0_admission"
+    not_presented = "experiments/anomalon/omega_engine_moscow/woland/not_presented.md"
+    assert (repo / not_presented).is_file()
+    assert not_presented not in paths
+    assert not_presented not in excluded
     held_002 = repo / "experiments" / "anomalon" / "omega_engine_moscow" / "woland" / "002_first_consolidation.md"
     assert held_002.read_text(encoding="utf-8") == "held out\n"
 
@@ -161,16 +177,22 @@ def _archive_tree(tmp_path: Path, completeness: str, stop_after: str):
 def test_w_run_mutation_archive_completeness_near_miss(tmp_path):
     repo, moscow, src, run_dir, dist = _archive_tree(tmp_path, "FULL", "l4")
     before = src.read_bytes()
-    m.cmd_archive(argparse.Namespace(out_dir=str(run_dir), apply=False), repo, moscow)
+    with pytest.raises(RuntimeError) as exc_exact:
+        m.cmd_archive(argparse.Namespace(out_dir=str(run_dir), apply=True), repo, moscow)
+    assert "Complete is not Authorized" in str(exc_exact.value)
     assert src.read_bytes() == before
+    assert src.is_file()
     assert not (dist / "archive_manifest.json").exists()
+    assert m.w_run_archive_authorized(str(src)) is False
 
     near_full = "FULL" + " "
     repo_b, moscow_b, src_b, run_b, dist_b = _archive_tree(tmp_path / "full_space", near_full, "l4")
     with pytest.raises(RuntimeError) as exc_full:
         m.cmd_archive(argparse.Namespace(out_dir=str(run_b), apply=False), repo_b, moscow_b)
     assert repr(near_full) in str(exc_full.value)
+    assert "Complete is not Authorized" not in str(exc_full.value)
     assert src_b.is_file()
+    assert src_b.read_bytes() == before
     assert not (dist_b / "archive_manifest.json").exists()
 
     near_stop = "l4" + " "
@@ -178,6 +200,7 @@ def test_w_run_mutation_archive_completeness_near_miss(tmp_path):
     with pytest.raises(RuntimeError) as exc_stop:
         m.cmd_archive(argparse.Namespace(out_dir=str(run_c), apply=True), repo_c, moscow_c)
     assert repr(near_stop) in str(exc_stop.value)
+    assert "Complete is not Authorized" not in str(exc_stop.value)
     assert src_c.read_bytes() == b"near-miss fixture\n"
     assert not (dist_c / "archive_manifest.json").exists()
 

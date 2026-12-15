@@ -34,7 +34,6 @@ def test_offline_missing_fugu_base_url_fails_closed(monkeypatch, tmp_path, capsy
     monkeypatch.setattr(urllib.request, "urlopen", _bomb)
     monkeypatch.setattr(suite.urllib.request, "urlopen", _bomb)
     monkeypatch.setattr(suite.llm_call.urllib.request, "urlopen", _bomb)
-    suite.TRANSPORT_LOG.clear()
 
     present = tmp_path / "present.env"
     present.write_text(
@@ -46,15 +45,16 @@ def test_offline_missing_fugu_base_url_fails_closed(monkeypatch, tmp_path, capsy
     present_receipt = json.loads(present_out)
     assert code_present == 0
     assert present_receipt["ok"] is True
+    assert present_receipt["mock_invocations"] == 2
     assert present_receipt["http_calls"] == 0
+    assert present_receipt["provider_dispatches"] == 0
     assert present_receipt["fugu_base"] == "https://mocks.invalid/v1"
-    providers = [name for name, _payload in suite.TRANSPORT_LOG]
+    providers = [row["provider"] for row in present_receipt["mock_calls"]]
     assert providers == ["openrouter", "fugu"]
-    fugu_payload = suite.TRANSPORT_LOG[1][1]
+    fugu_payload = present_receipt["mock_calls"][1]["payload"]
     assert fugu_payload["base"] == present_receipt["fugu_base"]
     assert "mocks.invalid" in fugu_payload["base"]
 
-    suite.TRANSPORT_LOG.clear()
     missing = tmp_path / "missing.env"
     missing.write_text(
         "OPENROUTER_API_KEY=offline-openrouter\nFUGU_API_KEY=offline-fugu\n",
@@ -73,7 +73,8 @@ def test_offline_missing_fugu_base_url_fails_closed(monkeypatch, tmp_path, capsy
     assert "FUGU_BASE_URL is not set" in missing_receipt["error"]
     assert missing_receipt["http_calls"] == 0
     assert missing_receipt["transport_calls"] == 0
-    assert suite.TRANSPORT_LOG == []
+    assert missing_receipt["mock_invocations"] == 0
+    assert missing_receipt["mock_calls"] == []
     assert "://" not in missing_receipt["error"]
 
     fallback = "https://silent-fallback.invalid/v1"
@@ -89,5 +90,30 @@ def test_offline_missing_fugu_base_url_fails_closed(monkeypatch, tmp_path, capsy
     assert "FUGU_BASE_URL is not set" in fallback_receipt["error"]
     assert fallback not in json.dumps(fallback_receipt)
     assert "silent-fallback.invalid" not in json.dumps(fallback_receipt)
-    assert suite.TRANSPORT_LOG == []
+    assert fallback_receipt["mock_invocations"] == 0
+    assert fallback_receipt["mock_calls"] == []
     assert fallback_receipt["http_calls"] == 0
+
+    space = suite.run_offline(
+        {"FUGU_BASE_URL": "https://mocks.invalid/v1"},
+        suite._mock_openrouter,
+        suite._mock_fugu,
+        fallback_url=" ",
+    )
+    assert space["ok"] is False
+    assert space["fallback_rejected"] is True
+    assert space["mock_invocations"] == 0
+    assert space["http_calls"] == 0
+    assert space["error"] == "silent fallback URL is a failure"
+
+    unsuccessful = suite.run_offline(
+        {"FUGU_BASE_URL": "https://mocks.invalid/v1"},
+        lambda _payload: {"ok": False, "family": "alpha", "model": "m"},
+        lambda _payload: {"ok": True, "family": "beta", "model": "m"},
+        fallback_url="",
+    )
+    assert unsuccessful["ok"] is False
+    assert "unsuccessful" in unsuccessful["error"]
+    assert unsuccessful["mock_invocations"] == 2
+    assert unsuccessful["http_calls"] == 0
+    assert unsuccessful["provider_dispatches"] == 0

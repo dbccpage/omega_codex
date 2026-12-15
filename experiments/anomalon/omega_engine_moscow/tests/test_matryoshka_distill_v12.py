@@ -884,20 +884,37 @@ def test_archive_and_restore_option_b(tmp_path):
         {"path": "anomalon/omega_engine/live.md", "sha256": _sha(extra_bytes), "bytes": len(extra_bytes), "origin_is_extra_root": True},
     ]), encoding="utf-8")
 
-    # Dry-run leaves source intact and writes no archive_manifest.json
-    m.cmd_archive(_namespace(out_dir=str(run_dir), apply=False), repo, moscow)
-    assert src_file.is_file()
+    # The W-RUN schedule admits FULL+l4 and then refuses. The file stays put.
+    with pytest.raises(RuntimeError, match="Complete is not Authorized"):
+        m.cmd_archive(_namespace(out_dir=str(run_dir), apply=False), repo, moscow)
+    with pytest.raises(RuntimeError, match="Complete is not Authorized"):
+        m.cmd_archive(_namespace(out_dir=str(run_dir), apply=True), repo, moscow)
+    assert src_file.read_bytes() == src_bytes
+    assert extra_file.read_bytes() == extra_bytes
     assert not (dist / "archive_manifest.json").exists()
 
-    # Apply moves Moscow file to _archive/<run_id>/... and leaves extra root untouched
-    m.cmd_archive(_namespace(out_dir=str(run_dir), apply=True), repo, moscow)
+    # Restore still returns a byte-identical file when an archive manifest already exists.
     archived = moscow / "_archive" / "test_run_b" / "woland" / "spec.md"
-    assert not src_file.exists()
-    assert archived.read_bytes() == src_bytes
-    assert extra_file.read_bytes() == extra_bytes
-    assert (dist / "archive_manifest.json").is_file()
-
-    # Restore moves file back byte-identical and cleans _archive/<run_id>
+    archived.parent.mkdir(parents=True, exist_ok=True)
+    archived.write_bytes(src_bytes)
+    src_file.unlink()
+    (dist / "archive_manifest.json").write_text(
+        json.dumps(
+            {
+                "authority_effect": "None",
+                "run_id": "test_run_b",
+                "archive_root": "experiments/anomalon/omega_engine_moscow/_archive/test_run_b",
+                "items": [
+                    {
+                        "original_path": "experiments/anomalon/omega_engine_moscow/woland/spec.md",
+                        "archive_path": "experiments/anomalon/omega_engine_moscow/_archive/test_run_b/woland/spec.md",
+                        "sha256": _sha(src_bytes),
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
     m.cmd_restore(_namespace(out_dir=str(run_dir), apply=True), repo, moscow)
     assert src_file.read_bytes() == src_bytes
     assert not archived.exists()

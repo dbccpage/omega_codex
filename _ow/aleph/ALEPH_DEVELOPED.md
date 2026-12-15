@@ -1,10 +1,21 @@
 # Aleph — developed solutions
 
-This note takes the ideas that survived the Woland rounds and writes the solutions. Definitions and proofs are the content. Broader programme language from the transcripts is left in the archive.
+This note is the handoff for three sources. Sections 1–6 are the Woland solutions. Sections 7–12 are the theorems added by the GLM synthesis witness. Section 13 is the criterion algebra in `archive/archive_aleph/src-20261213-026-trn-criterion-algebra.md`. Definitions and proofs are the content.
 
-Labels: **Excerpt** means the statement is a theorem in a file under `archive/`. That Lean build was not rerun here. **Argument** means the proof is the one written in this note. **Open** means the claim is named and unproved.
+Labels:
 
-Sources are cited by their archive names. The manifest maps those names to the filenames originally read.
+- **Excerpt.** The statement is a theorem in a file under `archive/`. That build was not rerun here.
+- **Receipt.** The claim is the text of `archive/archive_glm/src-20261213-g19-rct-build-receipt.txt`. That `lake build` was not rerun.
+- **Argument.** The proof is the one written in this note.
+- **Supplied.** The proof text is in `archive/archive_aleph/src-20261213-026-trn-criterion-algebra.md`. That file was not compiled. An argument in §13 is a reading of that text. It is not a receipt that the text typechecks.
+- **Cited.** The synthesis names an owner that is not in the vendored package.
+- **Open.** The claim is named and unproved.
+
+`Admission` is the Woland event that changes availability. Aleph `Terms` is the parameter of what a result holds on. The criterion order `le` in §13 is neither of those.
+
+`archive/archive_aleph/src-20261213-026-trn-criterion-algebra.md` repeats one block three times. Lines 1–304 and lines 305–608 are the same text, SHA-256 `4BE10166E52A3D3C61FEF3CB5F3ABA057164D9F977A66F3D5BEE2E5502B458CA`. Lines 609–911 are that text without the trailing blank line. Section 13 develops the block once.
+
+Woland sources are under `archive/archive_aleph/`. The GLM package is under `archive/archive_glm/`. Each manifest maps archive names to the filenames originally read.
 
 ---
 
@@ -28,7 +39,7 @@ A **certificate** is the report, the demand, the two points, and the two receipt
 
 ### 1.2 The collision blocks every decoder
 
-**Theorem (Excerpt, `SRC-20261213-015-wit-aleph-canonical.lean`, `obstruction_blocks_factorization`).** An obstruction pair implies that `(π, ν)` does not factor.
+**Theorem (Excerpt, `archive/archive_aleph/src-20261213-015-wit-aleph-canonical.lean`, `obstruction_blocks_factorization`).** An obstruction pair implies that `(π, ν)` does not factor.
 
 **Proof.** Suppose `d ∘ π = ν` and `π(a) = π(b)`. Then `ν(a) = d(π(a)) = d(π(b)) = ν(b)`.
 
@@ -68,6 +79,8 @@ Equality on `Q` is **stable** when `¬¬(u = v)` implies `u = v`. Decidable equa
 
 Fibre constancy does not by itself exhibit a total decoder `d : R → Q`. On the image of `π` the demand is constant, so a decoder exists there once a preimage can be chosen and the constant value read off. Off the image, `d` needs a value in `Q` for every unrealized report. An empty `Q` with a nonempty set of unrealized reports blocks every total decoder even when `X` itself has no collision. A stored certificate is the pair and the two receipts. The proposition `¬ Factors π ν` does not contain those receipts.
 
+Section 7 is that gap as a proved boundary: a decoder implies fibre constancy with no extra hypothesis, and a total decoder from fibre constancy spends `Nonempty Q`. Section 13 reads an obstruction pair as a merge certificate of `id` from demand-sameness to report-sameness. Fibre constancy is reflection of that `id`. A decoder on report values is a further object.
+
 ### 1.5 Response alphabet and recovery alphabet
 
 Let `I` be a set of `n ≥ 2` cases. Let the actions be `{a_i : i ∈ I}`.
@@ -92,7 +105,7 @@ Separating `n` cases takes `n` report values.
 
 The two-letter response in family E uses the test "is the case equal to `i`?". That test is part of the construction. A function `r` written in the host language is available inside the admitted calculus only when the test and the two actions are admitted.
 
-The same split is recorded in `SRC-20261213-014-syn-erasure-report.md`: failure-certificate size, response alphabet, and recovery alphabet are `(n, 2, n)` for family E and `(2, n, n)` for family O. The proofs above are the development of that table.
+The same split is recorded in `archive/archive_aleph/src-20261213-014-syn-erasure-report.md`: failure-certificate size, response alphabet, and recovery alphabet are `(n, 2, n)` for family E and `(2, n, n)` for family O. The proofs above are the development of that table.
 
 ---
 
@@ -100,7 +113,7 @@ The same split is recorded in `SRC-20261213-014-syn-erasure-report.md`: failure-
 
 ### 2.1 Definitions
 
-A **frame** is a list of glyphs. A **reading** is a relation `R` on frames. The commitments, with the names used in `SRC-20261213-015-wit-aleph-canonical.lean`, are:
+A **frame** is a list of glyphs. A **reading** is a relation `R` on frames. The commitments, with the names used in `archive/archive_aleph/src-20261213-015-wit-aleph-canonical.lean`, are:
 
 | Code | Lean name | Content |
 |---|---|---|
@@ -175,7 +188,7 @@ The carrier of the calculus is a set `X` of conclusions and a set `R` of rule to
 
 A stock `A` is a predicate on tokens. A tree is **live** for `A` when every token it uses lies in `A`. The **closure** `Cl(A)` is the inductive predicate generated by admitting a conclusion-token in `A` and by firing a rule-token in `A` whose premises are already closed. A predicate `P` is **safe** for a negative predicate `N` when no conclusion lies in both.
 
-**Theorem (Excerpt, `SRC-20261213-022-wit-support.lean`, `sound` and `replay`).** A conclusion lies in the closure of the stock cut by a withdrawal `W` when some tree of that conclusion is live for the original stock and uses no token that `W` marks, and conversely.
+**Theorem (Excerpt, `archive/archive_aleph/src-20261213-022-wit-support.lean`, `sound` and `replay`).** A conclusion lies in the closure of the stock cut by a withdrawal `W` when some tree of that conclusion is live for the original stock and uses no token that `W` marks, and conversely.
 
 **Theorem (Excerpt, same file, `lawful`).** For negatives `N` and required positives `K`, the cut stock is safe for `N` and still derives every member of `K` if and only if every live tree of every negative meets `W`, and every positive has a live tree that misses `W`.
 
@@ -195,7 +208,7 @@ The companion reflection principle is elementary. If no point of a carrier `X` s
 
 Tokens are three seeds `A`, `B`, `C`. Masks are Booleans `(cut A, cut B, cut C)`.
 
-**System 1.** Both of the following are available, and `X` is prohibited: a derivation of `X` from `A` and `B` together, and a derivation of `X` from `C`. In `SRC-20261213-018-wit-prices.lean` the predicate `source` is `(cut A ∨ cut B) ∧ cut C`.
+**System 1.** Both of the following are available, and `X` is prohibited: a derivation of `X` from `A` and `B` together, and a derivation of `X` from `C`. In `archive/archive_aleph/src-20261213-018-wit-prices.lean` the predicate `source` is `(cut A ∨ cut B) ∧ cut C`.
 
 **Theorem (Excerpt, `sourceMin`).** Every mask in `source` has size at least `2`. The masks of size exactly `2` are `{A, C}` and `{B, C}`. Every such mask cuts `C`. Enumerating the eight masks in the listed order selects `{A, C}`. Enumerating in reverse order selects `{B, C}`.
 
@@ -223,7 +236,7 @@ Keeping `A` forces the cut of both `B` and `C` once `A` itself cannot be cut. Pr
 
 A stock `B` is **feasible** for an original stock `A`, mandatory tokens `D`, negatives `N`, and positives `K` when `D ⊆ B ⊆ A`, every rule token of `A` remains in `B`, the closure of `B` is safe for `N`, and the closure of `B` contains `K`. It is **maximal** when no strictly larger feasible stock sits between it and `A`.
 
-**Theorem (Excerpt, `SRC-20261213-019-wit-retention.lean`, `retainedExactly`).** In a maximal feasible stock, a seed `x` is retained if and only if `x` belonged to `A` and `x` is still derivable from the stock.
+**Theorem (Excerpt, `archive/archive_aleph/src-20261213-019-wit-retention.lean`, `retainedExactly`).** In a maximal feasible stock, a seed `x` is retained if and only if `x` belonged to `A` and `x` is still derivable from the stock.
 
 **Theorem (Excerpt, `uniqueFromClosure`).** For two maximal feasible stocks, their closures contain the same conclusions if and only if the stocks contain the same tokens.
 
@@ -239,7 +252,7 @@ Positive additive prices make a cost-minimum stock inclusion-minimal among the f
 
 ### 3.4 Five statuses, and no scalar ranking
 
-**Excerpt, `SRC-20261213-020-wit-boundary.lean`.** The five statuses are `absent`, `positive`, `negative`, `prohibited`, and `clash`. The current bit-pair `read` is:
+**Excerpt, `archive/archive_aleph/src-20261213-020-wit-boundary.lean`.** The five statuses are `absent`, `positive`, `negative`, `prohibited`, and `clash`. The current bit-pair `read` is:
 
 | Status | read |
 |---|---|
@@ -261,7 +274,7 @@ A scalar can encode a pair. No total scalar ranking reflects every componentwise
 
 ### 3.5 The publish, erase, extend trace
 
-The machine in `SRC-20261213-023-wit-run.lean` has state `(gone, extra, recorded)`, goals `safe`, `partner`, and `record`, and moves `erase`, `extend`, and `publish`.
+The machine in `archive/archive_aleph/src-20261213-023-wit-run.lean` has state `(gone, extra, recorded)`, goals `safe`, `partner`, and `record`, and moves `erase`, `extend`, and `publish`.
 
 From the definitions in that file:
 
@@ -283,7 +296,7 @@ The extension meets a goal the erasure opened. It does not remove a clash. A pol
 
 **Excerpt `changed`:** every step of this machine leaves a state different from its start, because the goal failed before the step and holds after it.
 
-A one-step menu has a certified optimum or a certified refusal. **Excerpt, `SRC-20261213-021-wit-search.lean`, `optimal`:** on a finite list, `best` returns a minimum-price success, or `none` when no entry succeeds. **Excerpt `refused`:** if the list contains every candidate and `best` returns `none`, every candidate fails. **Excerpt `persistent`:** a negative preserved by every single step is preserved by every finite history.
+A one-step menu has a certified optimum or a certified refusal. **Excerpt, `archive/archive_aleph/src-20261213-021-wit-search.lean`, `optimal`:** on a finite list, `best` returns a minimum-price success, or `none` when no entry succeeds. **Excerpt `refused`:** if the list contains every candidate and `best` returns `none`, every candidate fails. **Excerpt `persistent`:** a negative preserved by every single step is preserved by every finite history.
 
 Rule 0 is the witnessed failure that makes a step legal: the goal does not hold yet. Rule 1 is search inside the enabled moves. Rule 2 is the demand that internal moves be excluded before an extension is selected. In the trace above, after the erase, the internal erases that remain are refused by the pin, and extend is the remaining enabled move. A minimum over a one-step menu is not a minimum over histories. Two locally cheap steps can form a history that is not cheapest among histories, and `twoOrders` already shows two histories with the same endpoint.
 
@@ -291,7 +304,7 @@ Rule 0 is the witnessed failure that makes a step legal: the goal does not hold 
 
 ## 4. Joint preservation
 
-This section proves the countermodel requested in `SRC-20261213-009-trn-joint-obstruction.md`. The proof is an argument of this note. No supplied Lean file contains it.
+This section proves the countermodel requested in `archive/archive_aleph/src-20261213-009-trn-joint-obstruction.md`. The proof is an argument of this note. No supplied Lean file contains it.
 
 ### 4.1 The maps
 
@@ -407,7 +420,7 @@ under a stated rounding of phases. A certified `δ_m > 16/m` would force `δ > 0
 
 **Theorem (Argument).** Suppose a signature has only positive-arity operations and no constants. The set of terms generated from the empty set of inputs is empty.
 
-The two theorems are the precise form of the last lines of `SRC-20261213-025-fig-bolshaya-shtuka.jpg`. Withdrawing generators withdraws generators. The unit remains when the unit was part of the algebra structure admitted in order to speak of generation. The poster's chain from the Monster character formula down through brackets and predicates is a mnemonic for that split. Each intermediate line would need its own admitted rules. Those rules are not derived here, and the Monster group is not selected by the mnemonic.
+The two theorems are the precise form of the last lines of `archive/archive_aleph/src-20261213-025-fig-bolshaya-shtuka.jpg`. Withdrawing generators withdraws generators. The unit remains when the unit was part of the algebra structure admitted in order to speak of generation. The poster's chain from the Monster character formula down through brackets and predicates is a mnemonic for that split. Each intermediate line would need its own admitted rules. Those rules are not derived here, and the Monster group is not selected by the mnemonic.
 
 The same split is already visible in glyph accounting. **Excerpt, `glyphAdmitted` and `glyphCount`:** the count adds one for each of the two named glyphs whose singleton frame is available. Availability of the two-glyph frame `[A, B]` is availability of a different expression. It increments neither counter. A live compound frame can sit beside a zero singleton count. **Excerpt `additiveAccountingLaw`:** under retention of singleton availability the count is nondecreasing, by an explicit nonnegative difference. **Excerpt `S_not_monotone`:** withdrawal of a singleton makes the count fall. The accounting law is retention, not a law of every history.
 
@@ -415,7 +428,7 @@ The same split is already visible in glyph accounting. **Excerpt, `glyphAdmitted
 
 ## 6. Successor growth does not transfer
 
-`SRC-20261213-024-prf-successor-growth.pdf` is one page. Its title is a request: prove that the successor growth result also holds for the toggle and the halting models. Its text refuses the request.
+`archive/archive_aleph/src-20261213-024-prf-successor-growth.pdf` is one page. Its title is a request: prove that the successor growth result also holds for the toggle and the halting models. Its text refuses the request.
 
 The page states that `toggle_period_two` is a two-cycle, and that `halt_reaches_none` sends every halting state to an absorbing `none` in one step. Neither model has successor-style unbounded growth. The result `successor_growth_necessary` depends on the strict successor law on `Nat`. It does not transfer to `Bool` or to `Option Bool`. The page says that adding the requested proof would contradict those theorems or require a different model.
 
@@ -425,8 +438,289 @@ Quiescence is a fourth behaviour, already separated in the canonical witness. **
 
 ---
 
-## 7. Discipline for the next proof
+## 7. The descent boundary
 
-A continuation prompt in `ALEPH_PROMPTS.md` may use a theorem from this note as a premise. It may not upgrade an **Open** row of the index into a premise. A mechanization should import the statement it claims to replay, keep host `Nat`, lists, and equality on the host side of the ledger, and report axiom dependencies from a build that was actually run.
+The witness is `archive/archive_glm/src-20261213-g15-wit-synthesis.lean`, against the vendored Init-only slice at revision `44c8016b6aeeeac6b95c7d5e09e56a1899dc4950`. The recorded toolchain is `leanprover/lean4:v4.33.0`. Definitions of the obstruction and of factoring are the ones in §1.
 
-The first demand, a unique `Sⁿ`, a history-sensitive repair calculus, a single obstruction theorem covering sections and reports, and a Monster selection remain open. The solutions above are the part that can be handed on as mathematics.
+**Theorem (Excerpt, `fiberConstant_of_factors`).** If `π` and `ν` factor, then `ν` is fibre-constant.
+
+**Proof.** From `d ∘ π = ν` and `π(a) = π(b)`, conclude `ν(a) = d(π(a)) = d(π(b)) = ν(b)`. The proof uses the decoder and congruence. This is the same one-line argument as `obstruction_blocks_factorization` in §1.2, read in the forward direction. The file does not call `Classical.choice` in this proof.
+
+**Theorem (Excerpt, `factors_of_fiberConstant`).** Assume `Nonempty Q`. If `ν` is fibre-constant, then `π` and `ν` factor.
+
+**Proof as written.** The decoder on a report value `r` is `ν` of a chosen preimage when a preimage exists, and a chosen default element of `Q` otherwise. On an actual `π(a)`, a preimage exists, namely `a`. Fibre constancy says `ν` of the chosen preimage equals `ν(a)`.
+
+The default is why `Nonempty Q` is a hypothesis. The choice of preimage is why this direction is the classical one. The synthesis cites `Aleph.Discovery.FiberDescent.fiberConstant_not_factors_empty_demand` for the empty-demand counterexample. That file is not in the package. The shape of the gap is the one already in §1.4: fibre constancy does not build a function `R → Q` when `Q` has no element to use off the image.
+
+**Theorem (Excerpt, `factors_iff_fiberConstant`).** With `Nonempty Q`, factoring and fibre constancy are equivalent.
+
+**Theorem (Excerpt, `no_O_iff_fiberConstant`).** There is no obstruction pair if and only if `ν` is fibre-constant.
+
+The file's comment calls this direction constructive. The proof does not match that comment. The forward half takes `π(a) = π(b)` and branches with `by_cases` on `ν(a) = ν(b)`. The crosswalk `archive/archive_glm/src-20261213-g18-syn-crosswalk.tsv` records the footprint `propext`, `Classical.choice`, `Quot.sound` for this declaration. What is axiom-free in the descent block is the decoder-to-constancy direction, and the direct blocking argument `O_blocks_factors`: an exhibited pair is incompatible with every decoder.
+
+**Theorem (Argument).** No obstruction pair means that equal reports imply `¬¬(ν(a) = ν(b))` as soon as one refuses to case-split on equality. With stable equality, that is fibre constancy. A total decoder is a further step, and it is the step that spends `Nonempty Q`.
+
+---
+
+## 8. The kernel pattern
+
+**Kernel relation** of `π`: `π(a) = π(b)`.
+
+**Kernel pattern**, when equality on `R` is decidable: the Boolean function `(a, b) ↦ decide (π(a) = π(b))`.
+
+**Theorem (Excerpt, `kernelPattern_eq_iff`).** Two reports have the same kernel pattern if and only if they identify the same pairs.
+
+**Proof.** Equal Boolean functions agree at each pair, and `decide` recovers the proposition. Conversely, if the relations agree, both `decide` calls are `true` together or `false` together, so the Boolean functions are equal.
+
+The pattern is a normal form for the kernel relation. It is not a normal form for the report values. Two reports can identify the same pairs and take different values. Section 9 is the witness.
+
+**Theorem (Excerpt, `factors_congr_kernel`).** Assume `Nonempty Q`. If `π` and `π'` identify the same pairs, then `ν` factors through `π` if and only if `ν` factors through `π'`.
+
+**Proof.** Fibre constancy mentions the report only through equality of values. The two constancy statements are equivalent. Each is equivalent to factoring by §7, and that equivalence spends `Nonempty Q`.
+
+**Refines:** `p` refines `q` when `p(a) = p(b)` implies `q(a) = q(b)`. A finer report has a smaller kernel.
+
+**Theorem (Excerpt, `postprocess_coarsens`).** `π` refines `g ∘ π`.
+
+**Theorem (Excerpt, `obstruction_persists_coarsening`).** An obstruction pair for a finer report remains an obstruction pair for a coarser report, with the same demand.
+
+**Theorem (Excerpt, `joint_repair`, `joint_coarsest`).** The joint `⟨π, ν⟩` factors the demand, by the vendored `joint_adequate`. Any report that refines both `π` and `ν` refines the joint.
+
+The joint in §1.3 is this joint. `joint_least` is leastness of retained distinctions. `joint_coarsest` is that fact read as refinement of kernels. Postprocessing cannot repair a collision. Refinement can.
+
+The synthesis says the pattern matches `Aleph.FiniteReport.canonicalLabels`. **Cited, open as a bridge.** That owner was read by the investigator and is not in this package. `kernelPattern_eq_iff` does not by itself prove the match.
+
+---
+
+## 9. The separating witness
+
+Let vertices and edges be `Fin 3`. The cycle is `0 → 1 → 2 → 0`. Source of edge `e` is `e`. Target of edge `0` is `1`, of `1` is `2`, of `2` is `0`.
+
+`C0` and `C1` are `Fin 3 → ℤ`.
+
+\[
+(d_0 f)(e) = f(\mathrm{tgt}\, e) - f(\mathrm{src}\, e),
+\qquad
+(d_0^{\times 2} f)(e) = 2 \cdot (d_0 f)(e).
+\]
+
+**Theorem (Excerpt, `d0_d0twice_same_kernel`).** `d0 f = d0 g` if and only if `d0×2 f = d0×2 g`.
+
+**Proof.** Forward: multiply by `2`. Backward: `2x = 2y` in `ℤ` implies `x = y`, edgewise.
+
+**Theorem (Excerpt, `d0_d0twice_same_demand_content`).** For every demand `C0 → ℤ`, factoring through `d0` and factoring through `d0×2` are equivalent.
+
+This is `factors_congr_kernel` applied to the kernel theorem. `ℤ` is nonempty, so the hypothesis of §8 holds. Every decoding question about these two reports has the same answer.
+
+**The cochain.** Let `liftF` send vertex `v` to its integer value `v.val`. Let `witnessG = d0 liftF`.
+
+**Theorem (Argument).** The three edge values of `witnessG` are `1`, `1`, and `−2`.
+
+**Proof.** Edge `0`: `liftF 1 − liftF 0 = 1`. Edge `1`: `2 − 1 = 1`. Edge `2`: `0 − 2 = −2`.
+
+**Theorem (Excerpt, `witnessG_lifts_through_d0`).** `d0 liftF = witnessG`.
+
+**Theorem (Excerpt, `witnessG_not_through_d0twice`).** No potential `f` has `d0×2 f = witnessG`.
+
+**Proof.** Edge `0` of any doubled difference is even. Edge `0` of `witnessG` is `1`.
+
+**Theorem (Excerpt, `ir1_does_not_determine_ir2`).** The two reports pose the same decoding problems for every demand `C0 → ℤ`, and there exists a cochain in the image of `d0` and outside the image of `d0×2`.
+
+Decoding sees the kernel. Lifting sees the image. The kernel can agree while the image does not. Doubling is invisible to every demand-side question and visible to the question "is this cochain a difference?".
+
+The same arithmetic is the division obstruction the synthesis cites from the ladder: there is no `x : ℤ` with `2x = 1`. That ladder file is not vendored. The 3-cycle proof above does not depend on it. Multiplication by `2` on `ℤ` is injective and not surjective.
+
+Section 13's merge certificate compares two sameness relations. It does not detect this image gap. The kernels of `d0` and `d0×2` agree, so neither kernel relation merges a pair the other separates.
+
+---
+
+## 10. Exactness and the anchor
+
+**Period** of a cochain is the sum of its three edge values. The vendored file is `archive/archive_glm/src-20261213-g10-wit-cycle-period.lean`.
+
+**Theorem (Excerpt, `period_comp_d0_zero`).** `period (d0 f) = 0` for every potential `f`.
+
+**Proof.** The sum `(f1 − f0) + (f2 − f1) + (f0 − f2)` cancels.
+
+**Theorem (Excerpt, `exact_iff_period_zero`).** There exists `f` with `d0 f = g` if and only if `period g = 0`.
+
+**Proof.** Forward: the previous theorem. Backward: anchor vertex `0` at `0`, set vertex `1` to `g(0)`, and set vertex `2` to `g(0) + g(1)`. The edge out of `2` closes because the three edges sum to zero, so `g(2) = −g(0) − g(1)`, which is `0 − (g(0) + g(1))`.
+
+**Theorem (Excerpt, `nonzero_period_not_exact`).** The cochain that is `1` on edge `0` and `0` on the other edges has period `1` and is not exact.
+
+**Theorem (Excerpt, `certifyGluing_authority_none`).** The gluing receipt stores the period, stores whether the period is zero, and stores authority `none`.
+
+A green loop sum is an exactness bit on this cycle. The authority field of that receipt is the constant `none`.
+
+**Theorem (Excerpt, `d0_eq_iff_const_shift`).** `d0 f = d0 g` if and only if there is an integer `c` with `f(v) = g(v) + c` at every vertex.
+
+**Proof.** If the differences agree, take `c = f(0) − g(0)`. The two paths around the triangle transport that difference to vertices `1` and `2`. Conversely, a constant shift cancels in every edge difference.
+
+**Theorem (Excerpt, `unanchored_nonunique`).** The zero potential and the constant potential `1` have the same differences and are not equal.
+
+**Theorem (Excerpt, `anchor_unique`).** If `d0 f = d0 g` and `f(0) = g(0)`, then `f = g`.
+
+**Proof.** The constant in the previous theorem is `f(0) − g(0) = 0`.
+
+Equal differences determine the potential once one vertex is fixed. The anchor is that vertex. Without it, the kernel of `d0` is the constant potentials.
+
+The synthesis cites `0.4.1.12.5.AnchoredCycle` as the general owner. **Cited.** The theorem proved in this package is the 3-cycle case.
+
+---
+
+## 11. The two round trips
+
+An **observer** is a difference `δ : X → X → A`, a zero predicate `z : A → Prop`, and three laws: `z(δ(x, x))`, symmetry, and transitivity. The zero relation is `z(δ(a, b))`. It is an equivalence, so it has a quotient. The **class report** sends each point to its class.
+
+**Theorem (Excerpt, `classReport_decode_iff`).** A demand factors through the class report if and only if it is constant on zero-related pairs.
+
+**Proof.** A decoder of the class report pulls back along the quotient map, and quotient soundness turns a zero relation into equal classes. In the other direction, constancy on classes is the hypothesis of `Quotient.lift`, which builds the decoder without a default value. The codomain of the class report is the quotient, so this direction does not spend `Nonempty Q`. It spends `Quot.sound`.
+
+**L** sends a report `π` to the observer whose difference is the pair `(π(a), π(b))` and whose zero predicate is equality of the two components.
+
+**Theorem (Excerpt, `ofReport_zeroRel`).** The zero relation of `L(π)` is the kernel relation of `π`.
+
+**Theorem (Excerpt, `UL_factors`).** Assume `Nonempty Q`. A demand factors through `π` if and only if it factors through the class report of `L(π)`.
+
+Decoding survives the round trip. The report values do not: the class report remembers which pairs `π` identified, and it does not remember the elements of `R`.
+
+**Theorem (Excerpt, `LU_same_decode`).** Two observers with the same zero relation pose the same class-report decoding problems, for every demand.
+
+**The Boolean pair.** `obsId` has difference `0` when the Booleans agree and `1` when they differ, with zero predicate `z = 0`. `obsDouble` has difference `0` or `2` on the same split, with the same zero predicate.
+
+**Theorem (Excerpt, `obsId_obsDouble_same_ZeroRel`).** The two observers have the same zero relation. Both say "zero exactly on the diagonal".
+
+**Theorem (Excerpt, `LU_not_injective`).** The zero relations agree and the difference functions do not. At `(false, true)` the values are `1` and `2`.
+
+`L ∘ U` keeps the quotient and drops the scale of the difference. That is the same split as §9, written for observers instead of cochains.
+
+No adjunction is stated. The proved relationship is the pair of round trips plus the separating witness.
+
+---
+
+## 12. Bridges, and the unpriced split
+
+Each of the following is an excerpt in `archive/archive_glm/src-20261213-g15-wit-synthesis.lean`. Each one says that a vendored predicate is `O`, fibre constancy, or the absence of `O`.
+
+| Declaration | What it identifies |
+|---|---|
+| `auth_adequate_is_fiberConstant` | `Adequate` is fibre constancy, by `Iff.rfl` |
+| `auth_incompleteness_is_DOC` | an `O` pair blocks every `FactorsThrough` authorizer, by `O_blocks_factors` |
+| `resolves_is_fiberConstant` | `Resolves` is fibre constancy of the stage report, by `Iff.rfl` |
+| `capacity_obstruction_is_O` | a capacity obstruction stores `sameRep` and `diffNeed` |
+| `ch03_counting_gives_O` | at glyph count `n` on `Fin (n+1)`, with the capacity hypothesis, the stage report against `id` has an `ExistsPair` |
+| `teaching_obstruction_is_O` | the teaching equality obstruction is `O` |
+| `quotient_welldefined_iff_no_O` | the pushed need-apartness is irreflexive if and only if there is no `O` pair |
+| `woland_depthCert_is_O` | a depth certificate's `obstructs` field is an `O` pair |
+
+`ch03_counting_gives_O` extracts the pair from `ch03_counting_obstruction_at_stage`. It does not recompute the pigeonhole. The vendored module also contains `ch03_counting_forces_minimal_lift`. The receipt includes that module in the successful build. This note does not restate the lift-cost proof.
+
+**Theorem (Excerpt, `free_or_paid`).** Assume `Nonempty Q`. Either `π` and `ν` factor, or an obstruction pair exists.
+
+The proof assumes there is no decoder, assumes there is no pair, invokes `no_O_iff_fiberConstant`, and then invokes `factors_of_fiberConstant`, contradicting the first assumption. It uses `Classical.byContradiction`. This is the classical unpriced split. It is not the vendored trichotomy `eliminate | minimalLift | stuck`. That trichotomy is an inductive type of steps, carrying a minimality field on `minimalLift`. **Open:** a theorem that those three constructors exhaust a declared admissibility class and a declared cost. The prices and the lawful withdrawals of §3 are a different calculus. `free_or_paid` does not select one of them.
+
+**Replacement identity (Excerpt, `aggregate_replaceFirst`, `archive/archive_glm/src-20261213-g11-wit-additive-repair.lean`).** On a list that contains `old`, replacing the first occurrence by `fresh` changes the sum of a contribution by `contribution fresh − contribution old`.
+
+That is a bookkeeping identity for one edit. It does not select which edit to make, and it does not certify a minimum. The copy `archive/archive_glm/src-20261213-g12-wit-additive-repair-copy.lean` is the same 2094 bytes. SHA-256 `F19E88ACDE9324DCD814E049B58216E82A6B25E6D3E6C86C5ECD6E0A87CBDE5A`.
+
+**Receipt, not replayed.** The build receipt says 104 audited declarations, 78 axiom-free, 26 on `propext`, `Quot.sound`, and `Classical.choice` only, `sorry` count 0, Lean 4.33.0, clean `lake build`, exit 0, 17 jobs. Per-declaration footprints in the crosswalk are the investigator's audit of that build. This pass did not repeat it.
+
+The lakefile's phrase "byte-for-byte" is narrower than the synthesis. Section 0.1 of the synthesis records two statement-preserving edits, a `simp` target in `ReportCapacity` and restored universe binders on `depthReport_depth_add`, and one module left out, `DirectedSystem`, because its `Finite` field is a Mathlib declaration. Local lengths that differ from the coverage table are in `archive/archive_glm/src-20261213-g00-manifest.md`. This pass did not diff the vendored files against the pinned revision.
+
+The following stay outside the proved spine.
+
+- Rung universality for the tally, the signed difference, and the ratio. No universal property of those constructions is proved in the synthesis witness.
+- Exactness past the triangle. Proved here for `Fin 3` and `ℤ`.
+- A price computed from the kernel. `FiberWidth.exists_side_fin_recoverable_iff` is cited. It is not vendored and not re-proved.
+- Quantum substance. `z_obstruction` is cited from a module this package did not vendor. The obstruction pattern is an `O` pair. Matrices and a trace formula are not in the package.
+- The Monster. The synthesis reports that listed algebra constraints leave an `S_n` rival. The paper it points to is not in this folder. The report stands as the investigator's citation. Section 5 already keeps the poster as a mnemonic.
+- The mark. Vendored emptiness theorems remain what they were. Nothing in the descent block builds a carrier from the mark.
+- A proof that `kernelPattern` is `canonicalLabels`, and a proof that `Observer` matches `DiffObs`.
+
+---
+
+## 13. Criterion algebra
+
+**Supplied** in `archive/archive_aleph/src-20261213-026-trn-criterion-algebra.md`, developed once. The five elaboration risks named there stay open until a build: implicit binders in `mono`, the `Cchain.mono` match on implicit criteria, the `▸` motive in `reflects_forces_same`, the field order in `opaque_example`, and matching on an explicit `Decidable`.
+
+A **same-structure** supplies a carrier `X`, a criterion carrier `A`, a relation `le` on `A`, a sameness `S` indexed by a criterion, a monotonicity law `le α β → S α x y → S β x y`, and reflexivity `S α x x`. It does not assume symmetry, transitivity, or antisymmetry of `le` or of `S`.
+
+For a map `f : X → Y` and criteria `α`, `β`:
+
+- **Transports** means `S α a b` implies `S β (f a) (f b)`.
+- **Reflects** means `S β (f a) (f b)` implies `S α a b`.
+- **Lossless** means the two sameness statements are equivalent.
+- **Merges** means some pair is target-same and not source-same.
+- **Splits** means some pair is source-same and not target-same.
+
+**Theorem (Argument, reading `lossless_iff`).** Losslessness is transport and reflection together. Each direction of the biconditional is one contract.
+
+**Theorem (Argument, reading `merges_breaks_reflection` and `splits_break_transport`).** A merge certificate refutes reflection. A split certificate refutes transport. A reflecting map therefore has no merge certificate, and a transporting map has no split certificate.
+
+**Theorem (Argument, reading `reflects_forces_same`).** If `f` reflects and `f a = f b`, then `a` and `b` are source-same.
+
+**Proof.** Reflexivity gives `S β (f a) (f a)`. Equality `f a = f b` rewrites the second argument, so `S β (f a) (f b)`. Reflection returns `S α a b`.
+
+**Theorem (Argument, reading `comp_transports`, `comp_reflects`, and `comp_lossless`).** Transport composes along `le β β'`: monotonicity moves the middle sameness from `β` to `β'`, and the second transport finishes the step. Reflection composes along the opposite inequality `le β' β`. Lossless composition uses both inequalities, because it uses both contracts.
+
+These are sufficient conditions. The file does not prove that two-way refinement is necessary for every composite. It proves that one direction is not enough for one composite, below.
+
+The sentence "two-way refinement is equality of criteria" needs antisymmetry of `le`. `SameStruct` does not assume antisymmetry. That sentence is not a theorem of the supplied file.
+
+### 13.1 Bool models
+
+Threshold sameness on `Bool`: `Sthr α a b` means `a = b` or `α = true`. At `false` this is equality. At `true` every pair is same. Identity sameness `Sid` is equality at every criterion. Chain order: `leChain a b` means `a = false` or `b = true`. Asymmetric sameness `Sasym` holds when `a = b` or `(a = true` and `b = false)`. `SasymR` is the opposite orientation.
+
+**Theorem (Argument, reading `lossless_id`).** The identity is lossless for `Sid` at criterion `false` against itself. Both sides are equality.
+
+**Theorem (Argument, reading `merge_example`).** The constant map to `true`, from `Sid` at `false` to `Sthr` at `true`, merges `true` and `false`. The images are equal, so they are target-same. The sources are not equal, so they are not source-same.
+
+**Theorem (Argument, reading `split_example`).** The identity, from `Sthr` at `true` to `Sid` at `false`, splits `true` and `false`. The source criterion makes every pair same. The target criterion is equality, and `true ≠ false`.
+
+**Theorem (Argument, reading `opaque_example`).** The identity from `Sasym` to `SasymR`, both at criterion `true`, neither transports nor reflects.
+
+**Proof.** The pair `(true, false)` is `Sasym`-same and not `SasymR`-same, so transport fails. The pair `(false, true)` is `SasymR`-same and not `Sasym`-same, so reflection fails. Both certificates are exhibited. The file does not define a predicate `Opaque`. `Merges` and `Splits` together imply both contract failures, by the refutation theorems. The converse, from the two negations to the two certificates, is not definitional.
+
+**Theorem (Argument, reading `transport_comp_needs_refinement`).** Identity transports `Sthr` at `true` into `Sthr` at `true`, and transports `Sthr` at `false` into `Sid` at `false`. Identity does not transport `Sthr` at `true` into `Sid` at `false`. The threshold structure's `le` is equality, so `true` is not `≤ false`.
+
+**Proof of the failed transport.** `Sthr true true false` holds because the criterion is `true`. `Sid false true false` is `true = false`.
+
+**Theorem (Argument, reading `lossless_comp_needs_both`).** On the chain structure, with threshold sameness, the identity is lossless at `false` against `false`, and lossless at `true` against `true`. The chain has `false ≤ true` and not `true ≤ false`. The identity is not lossless from criterion `false` to criterion `true`.
+
+**Proof.** At a fixed criterion the two sides use the same sameness, so the identity is lossless. `leChain false true` holds because the left criterion is `false`. `leChain true false` would require `true = false` or `false = true`. For the composite, `Sthr true true false` holds, and `Sthr false true false` does not, so the reflection direction from `false` to `true` fails. The missing fact is the opposite inequality. The example does not exhibit two distinct criteria that refine each other.
+
+### 13.2 Certificates and decidable sameness
+
+**Theorem (Argument, reading `no_merge_gives_double_neg`).** If there is no merge certificate, and `f a`, `f b` are target-same, then `¬¬(S α a b)`.
+
+**Proof.** A failure of source sameness, together with the target sameness, would be a merge certificate.
+
+**Theorem (Argument, reading `no_split_gives_double_neg`).** If there is no split certificate, and `a`, `b` are source-same, then `¬¬(S β (f a) (f b))`.
+
+**Theorem (Argument, reading `stable_of_decidable`).** If there is no merge certificate, source sameness of the pair is decidable, and the images are target-same, then the pair is source-same.
+
+**Proof.** On the positive branch the decision is the result. On the negative branch the double negation is contradicted.
+
+The dual `stable_of_decidable'` upgrades a split-free checker when target sameness is decidable. The shape matches §1.4 and §7: absence of an exhibited pair yields double negation, and a decision or a stability law is what returns the positive statement. A total decoder still spends `Nonempty Q`. The criterion theorem does not remove `Classical.choice` from `factors_of_fiberConstant`.
+
+### 13.3 Dictionary with the obstruction
+
+Let `S_π(a, b)` mean `π(a) = π(b)`, and let `S_ν(a, b)` mean `ν(a) = ν(b)`.
+
+**Theorem (Argument).** A merge certificate of `id` from `S_ν` to `S_π` is an obstruction pair. Reflection of that `id` is fibre constancy. Transport of that `id` is the sentence "equal demands imply equal reports."
+
+**Proof.** A merge pair is target-same and not source-same: `π(a) = π(b)` and `ν(a) ≠ ν(b)`. Reflection says target-same implies source-same: equal reports imply equal demands. Transport says source-same implies target-same: equal demands imply equal reports.
+
+**Theorem (Argument).** A nontrivial kernel is a different merge. It is a merge certificate of `id` from equality on `X` to `S_π`: some `a ≠ b` with `π(a) = π(b)`. An obstruction pair needs the demand to separate that pair. An injective report has no obstruction pair for any demand (§1.2) and can still fail transport from `S_ν` to `S_π`, because two points can carry the same demand and different report values.
+
+Factoring is existence of `d : R → Q` with `d ∘ π = ν`. Losslessness of `id` on `X` talks about pairs in `X`. It does not build a function on unrealized report values. The joint of §1.3 remains the repair that retains both coordinates.
+
+---
+
+## 14. Discipline for the next proof
+
+A continuation prompt in `aleph_prompts.md` may use a theorem marked Excerpt or Argument in this note as a premise. It may not upgrade an **Open** row of the index into a premise. Supplied text in `archive/archive_aleph/src-20261213-026-trn-criterion-algebra.md` is not a premise that the Lean typechecks. A mechanization should import the statement it claims to replay, keep host `Nat`, lists, and equality on the host side of the ledger, and report axiom dependencies from a build that was actually run.
+
+Round 1 of the prompts still stands on §§1–6. Round 2 stands on §§7–13. The GLM prompt file remains the GLM assignments. It is not copied into round 2.
+
+The first demand, a unique `Sⁿ`, a history-sensitive repair calculus, a single obstruction theorem covering sections and reports, and a Monster selection remain open. So do `canonicalLabels`, `DiffObs`, rung universality, exactness past `Fin 3`, the priced trichotomy, side-width, `OWE-05`, a generator from the bare mark, and compilation of §13. The solutions above are the part that can be handed on as mathematics.

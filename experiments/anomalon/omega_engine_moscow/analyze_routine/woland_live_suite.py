@@ -16,8 +16,6 @@ import sys
 import urllib.request
 from pathlib import Path
 
-TRANSPORT_LOG: list[tuple[str, dict]] = []
-
 
 def _load_llm_call():
     path = Path(__file__).resolve().with_name("llm_call.py")
@@ -61,13 +59,44 @@ def resolve_fugu_base(env: dict[str, str]) -> str:
 
 
 def _mock_openrouter(payload: dict) -> dict:
-    TRANSPORT_LOG.append(("openrouter", payload))
     return {"ok": True, "family": "openrouter", "model": payload.get("model", "")}
 
 
 def _mock_fugu(payload: dict) -> dict:
-    TRANSPORT_LOG.append(("fugu", payload))
     return {"ok": True, "family": "fugu", "model": payload.get("model", "")}
+
+
+def _observed_count(reply: dict, key: str) -> int:
+    value = reply.get(key, 0)
+    if type(value) is not int or value < 0:
+        return 0
+    return value
+
+
+def _receipt(
+    *,
+    ok: bool,
+    error: str,
+    http_calls: int = 0,
+    provider_dispatches: int = 0,
+    mock_invocations: int = 0,
+    mock_calls: list | None = None,
+    fallback_rejected: bool = False,
+    fugu_base: str = "",
+) -> dict:
+    body = {
+        "ok": ok,
+        "error": error,
+        "mock_invocations": mock_invocations,
+        "http_calls": http_calls,
+        "provider_dispatches": provider_dispatches,
+        "transport_calls": http_calls,
+        "mock_calls": mock_calls or [],
+        "fallback_rejected": fallback_rejected,
+    }
+    if fugu_base:
+        body["fugu_base"] = fugu_base
+    return body
 
 
 def run_offline(
@@ -76,65 +105,64 @@ def run_offline(
     fugu_transport,
     fallback_url: str = "",
 ) -> dict:
-    """Run one offline bout, or return the fail-closed error when ``FUGU_BASE_URL`` is missing.
+    """Run one offline bout. Observations belong to this call, not a process-global log.
 
-    ``fallback_url`` is never requested. When it is non-empty the bout is a failure
-    and neither transport is called.
+    A closure call is a mock invocation. ``http_calls`` is the sum of explicit
+    counts on the replies and is 0 for the in-process mocks. A non-empty
+    fallback, including ``" "``, is rejected before either transport is called.
     """
-    if str(fallback_url or "").strip():
+    if fallback_url != "":
         try:
             resolve_fugu_base(env)
         except RuntimeError as exc:
-            return {
-                "ok": False,
-                "error": str(exc),
-                "http_calls": 0,
-                "transport_calls": 0,
-                "fallback_rejected": True,
-            }
-        return {
-            "ok": False,
-            "error": "silent fallback URL is a failure",
-            "http_calls": 0,
-            "transport_calls": 0,
-            "fallback_rejected": True,
-        }
+            return _receipt(ok=False, error=str(exc), fallback_rejected=True)
+        return _receipt(
+            ok=False,
+            error="silent fallback URL is a failure",
+            fallback_rejected=True,
+        )
     try:
         base = resolve_fugu_base(env)
     except RuntimeError as exc:
-        return {
-            "ok": False,
-            "error": str(exc),
-            "http_calls": 0,
-            "transport_calls": 0,
-            "fallback_rejected": True,
-        }
-    openrouter_reply = openrouter_transport(
-        {"provider": "openrouter", "model": "meta/muse-ember-1.1:free"}
+        return _receipt(ok=False, error=str(exc), fallback_rejected=False)
+    openrouter_payload = {"provider": "openrouter", "model": "meta/muse-ember-1.1:free"}
+    fugu_payload = {"provider": "fugu", "model": _fugu_entry()[3], "base": base}
+    openrouter_reply = openrouter_transport(openrouter_payload)
+    fugu_reply = fugu_transport(fugu_payload)
+    replies = (
+        ("openrouter", openrouter_payload, openrouter_reply),
+        ("fugu", fugu_payload, fugu_reply),
     )
-    fugu_reply = fugu_transport(
-        {"provider": "fugu", "model": _fugu_entry()[3], "base": base}
-    )
+    http_calls = 0
+    provider_dispatches = 0
+    mock_calls = []
+    for name, payload, reply in replies:
+        if isinstance(reply, dict):
+            http_calls += _observed_count(reply, "http_calls")
+            provider_dispatches += _observed_count(reply, "provider_dispatches")
+        mock_calls.append({"provider": name, "payload": payload})
+    shared = {
+        "http_calls": http_calls,
+        "provider_dispatches": provider_dispatches,
+        "mock_invocations": len(replies),
+        "mock_calls": mock_calls,
+        "fugu_base": base,
+    }
+    if not isinstance(openrouter_reply, dict) or not isinstance(fugu_reply, dict):
+        return _receipt(ok=False, error="unsuccessful provider response", **shared)
+    if openrouter_reply.get("ok") is not True or fugu_reply.get("ok") is not True:
+        return _receipt(ok=False, error="unsuccessful provider response", **shared)
     families = {
         str(openrouter_reply.get("family", "")),
         str(fugu_reply.get("family", "")),
     }
     if "" in families or len(families) < 2:
-        return {
-            "ok": False,
-            "error": "mocked providers did not return two families",
-            "http_calls": 0,
-            "transport_calls": len(TRANSPORT_LOG),
-            "fallback_rejected": False,
-        }
-    return {
-        "ok": True,
-        "error": "",
-        "http_calls": 0,
-        "transport_calls": len(TRANSPORT_LOG),
-        "fugu_base": base,
-        "fallback_rejected": False,
-    }
+        return _receipt(
+            ok=False,
+            error="mocked providers did not return two families",
+            **shared,
+        )
+    return _receipt(ok=True, error="", **shared)
 
 
 def _load_env_file(path: str) -> dict[str, str]:

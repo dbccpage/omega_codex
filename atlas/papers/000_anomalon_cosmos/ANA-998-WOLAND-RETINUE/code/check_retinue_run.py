@@ -6,6 +6,7 @@ AuthorityEffect: None. This script does not open a socket and does not call a mo
 from __future__ import annotations
 
 import importlib.util
+import json
 import sys
 import urllib.request
 from pathlib import Path
@@ -18,6 +19,61 @@ HELD_OUT = (
     "experiments/anomalon/omega_engine_moscow/woland/002_first_consolidation.md",
     "experiments/anomalon/omega_engine_moscow/woland/003_kwik_kwio_and_matryoshka_design.md",
 )
+INDEPENDENT_WAVE0 = (
+    "experiments/anomalon/omega_engine_moscow/omega_engine/moscow/001_the_omega_engine.md",
+    "experiments/anomalon/omega_engine_moscow/omega_engine/moscow/textbook.md",
+    "experiments/anomalon/omega_engine_moscow/omega_engine/moscow/the_white_barn.md",
+    "experiments/anomalon/omega_engine_moscow/omega_engine/moscow/unified_narrative_system.md",
+    "experiments/anomalon/omega_engine_moscow/omega_engine/moscow/unified_trace_system.md",
+)
+AUTHORITY_KEYS = (
+    "required_tests_complete",
+    "offline_scope_complete",
+    "live_scope_authorized",
+    "live_scope_complete",
+    "archive_authorized",
+    "w_run_allowed_archive",
+)
+LOCAL_EXECUTION = "not a committed-source W-RUN certificate"
+
+
+def lean_fallback_rejected(fallback: str) -> bool:
+    """The Lean rule is `fallback != ""`. It does not strip."""
+    return fallback != ""
+
+
+def _authority_assignment(clause: str) -> tuple[str, str] | None:
+    if "=" not in clause:
+        return None
+    key, value = clause.split("=", 1)
+    key = key.strip()
+    value = value.strip()
+    if not key or any(not (ch.isalnum() or ch == "_") for ch in key):
+        return None
+    if value not in {"true", "false", "[]"}:
+        return None
+    return key, value
+
+
+def parse_authority_record(ledger: str) -> dict[str, str]:
+    """One authority record. Prose lines are ignored. A duplicate key is an error."""
+    record: dict[str, str] = {}
+    for line in ledger.splitlines():
+        clauses = [part.strip() for part in line.split(" AND ")] if " AND " in line else [line.strip()]
+        assignments = []
+        for clause in clauses:
+            parsed = _authority_assignment(clause)
+            if parsed is not None and (clause == line.strip() or " AND " in line):
+                assignments.append(parsed)
+        if " AND " in line and len(assignments) != len(clauses):
+            raise ValueError("contradictory authority line")
+        if " AND " not in line and _authority_assignment(line.strip()) is None:
+            continue
+        for key, value in assignments:
+            if key in record:
+                raise ValueError(f"duplicate authority field `{key}`")
+            record[key] = value
+    return record
 
 
 def _load(name: str, path: Path):
@@ -91,12 +147,81 @@ def main() -> int:
     check("fallback_http", fallback["http_calls"] == 0)
     check("fallback_not_requested", "silent-fallback.invalid" not in fallback["error"])
 
+    present_env = {"FUGU_BASE_URL": "https://mocks.invalid/v1"}
+    bout = suite.run_offline(present_env, suite._mock_openrouter, suite._mock_fugu, fallback_url="")
+    check("offline_bout_ok", bout["ok"] is True)
+    check("offline_bout_http", bout["http_calls"] == 0)
+    check("offline_bout_mocks", bout["mock_invocations"] == 2)
+    check("offline_bout_dispatches", bout["provider_dispatches"] == 0)
+    for sample in (" ", "https://silent-fallback.invalid/v1", ""):
+        observed = suite.run_offline(
+            present_env,
+            suite._mock_openrouter,
+            suite._mock_fugu,
+            fallback_url=sample,
+        )
+        check(
+            f"fallback_matches_lean:{sample!r}",
+            (observed["fallback_rejected"] is True) == lean_fallback_rejected(sample),
+        )
+        check(f"fallback_http:{sample!r}", observed["http_calls"] == 0)
+        if sample != "":
+            check(f"fallback_no_mock:{sample!r}", observed["mock_invocations"] == 0)
+
+    ledger_path = ANALYZE / "WOLAND_RETINUE_DONE.md"
+    ledger_text = ledger_path.read_text(encoding="utf-8")
+    try:
+        record = parse_authority_record(ledger_text)
+        check("ledger_parses", True)
+    except ValueError:
+        record = {}
+        check("ledger_parses", False)
+    for key in AUTHORITY_KEYS:
+        check(f"ledger_key:{key}", key in record)
+    check("ledger_archive_false", record.get("archive_authorized") == "false")
+    check("ledger_allow_empty", record.get("w_run_allowed_archive") == "[]")
+    for key in (
+        "required_tests_complete",
+        "offline_scope_complete",
+        "live_scope_authorized",
+        "live_scope_complete",
+    ):
+        check(f"ledger_{key}_false", record.get(key) == "false")
+    check("ledger_keys_unique", len(record) == len(set(record)))
+    try:
+        parse_authority_record(
+            "archive_authorized = false\narchive_authorized = true\n"
+        )
+        check("contradictory_archive", False)
+    except ValueError:
+        check("contradictory_archive", True)
+    try:
+        parse_authority_record("archive_authorized = false AND archive_authorized = true")
+        check("contradictory_archive_and", False)
+    except ValueError:
+        check("contradictory_archive_and", True)
+
+    check("wave0_count", len(INDEPENDENT_WAVE0) == 5)
+    check(
+        "wave0_independent",
+        tuple(sorted(distill.WAVE0_PATHS)) == tuple(sorted(INDEPENDENT_WAVE0)),
+    )
+    check("ledger_local_execution", LOCAL_EXECUTION in ledger_text)
+    paper = (PAPER_DIR / "paper.md").read_text(encoding="utf-8")
+    check("paper_local_execution", LOCAL_EXECUTION in paper)
+    receipt_path = REPO_ROOT / "src" / "omega_engine" / "woland" / "receipts" / "w-run-closure.json"
+    receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+    check("dirty_worktree", receipt.get("dirty_worktree") is True)
+    check("receipt_authority_none", receipt.get("authority_effect") == "None")
+    check("receipt_not_certificate", receipt.get("w_run_certificate") is not True)
+
     if failures:
         print("FAIL")
         for name in failures:
             print(name)
         return 1
     print("PASS ana998-retinue-run")
+    print("reported local execution is " + LOCAL_EXECUTION)
     return 0
 
 

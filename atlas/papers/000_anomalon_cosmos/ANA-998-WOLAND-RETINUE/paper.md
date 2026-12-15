@@ -1,7 +1,7 @@
 # ANA-998: Woland Retinue — The Finished W-RUN Record
 
 - **Level ID:** `ANA-998`
-- **Status:** `W-RUN` is the finished wave. The next `wave_id` stays closed.
+- **Status:** `W-RUN` is not a committed-source certificate. The next `wave_id` stays closed.
 - **Reading order:** This paper follows the Moscow distillation runner. Reading order is not a proof dependency.
 - **Canonical owner:** [`fm/lean/Aleph/Woland`](../../../../fm/lean/Aleph/Woland/README.md). This paper explains. It does not own a second engine.
 - **Shipped runner:** [`matryoshka_distill.py`](../../../../experiments/anomalon/omega_engine_moscow/analyze_routine/matryoshka_distill.py) at `RUNNER_VERSION = "v1.3"`, and [`woland_live_suite.py`](../../../../experiments/anomalon/omega_engine_moscow/analyze_routine/woland_live_suite.py).
@@ -14,9 +14,9 @@ The executable check is [`code/check_retinue_run.py`](code/check_retinue_run.py)
 
 ## 1. What W-RUN built
 
-`W-RUN` exercises the distillation runner offline. The ledger cell says `W-RUN finished this session; next wave_id stays closed`. The file-level status of that ledger remains `plan_only`. The allowed-archive cell for `W-RUN` is `none`.
+`W-RUN` exercises the distillation runner offline. The ledger cell does not call the wave finished. The file-level status of that ledger remains `plan_only`. The allowed-archive cell for `W-RUN` is `none`. Live mode and archive moves stay unauthorized. Those permissions are not part of offline completion.
 
-The wave ran 26 registry commands to exit 0. `T-W-RUN-023` stayed `blocked` and was not run. `--mode live` returns 2 and does not call a provider. Held-out `woland/002_first_consolidation.md` and `woland/003_kwik_kwio_and_matryoshka_design.md` are not Wave 0 extraction inputs.
+The Rust receipt at `src/omega_engine/woland/receipts/w-run-closure.json` records `dirty_worktree: true`. That run is a reported local execution, not a committed-source W-RUN certificate. `T-W-RUN-023` stays `blocked` because live mode is not run. `--mode live` returns 2 and does not call a provider. Held-out `woland/002_first_consolidation.md` and `woland/003_kwik_kwio_and_matryoshka_design.md` are not Wave 0 extraction inputs when they are presented. A path that is not presented stays not encountered.
 
 ```text
 archiveAdmitted completeness stopAfter :=
@@ -26,7 +26,7 @@ liveModeAuthorized mode :=
   mode = "offline"
 ```
 
-A trailing space on either archive field is a refusal. A non-empty fallback URL is a refusal. An empty `FUGU_BASE_URL` raises `fugu-ultra-v2.0: FUGU_BASE_URL is not set in .env` before a socket.
+A trailing space on either archive field is a refusal before the authorization message. Exact `FULL` and `l4` still does not authorize a move: the refusal contains `Complete is not Authorized`. A non-empty fallback, including a single space, is a refusal under the same rule as Lean `fallback != ""`. The comparison does not strip the string. An empty `FUGU_BASE_URL` raises `fugu-ultra-v2.0: FUGU_BASE_URL is not set in .env` before a socket. An offline mock bout records HTTP calls as 0.
 
 ## 2. Family split
 
