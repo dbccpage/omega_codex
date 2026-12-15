@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 660,
-  "raw_stdout_sha256": "3a9fe2e2d07128f83c28d5cc233f3eea55a77b70a04a464856890157211d70f3",
-  "stdout": "   Compiling engine_combinatorics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\combinatorics)\n   Compiling linear_algebra v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\linear_algebra)\n    Finished `test` profile [unoptimized] target(s) in 11.30s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\linear_algebra-41c559699b3f2ea7.exe)\n\nrunning 1 test\ntest exact_field::matrix::tests::dot_is_the_bilinear_sum_and_checks_lengths ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 617 filtered out; finished in 0.00s\n\n"
-}

@@ -1,6 +1,0 @@
-{
-  "encoding": "utf-8",
-  "raw_stdout_bytes": 997,
-  "raw_stdout_sha256": "4b4908c6320b8673f3c751235ffcf0105cc8af645c3f4601ca2c89fecbbf2a38",
-  "stdout": "   Compiling engine_number_theory v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\number_theory)\n   Compiling omega_economics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\sciences\\economics)\n    Finished `test` profile [unoptimized] target(s) in 11.02s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.exe)\n\nrunning 5 tests\ntest arbitrage::exact_arbitrage_tests::crossed_quote_is_arbitrage ... ok\ntest arbitrage::rational_math_ownership::canonical_carrier_keeps_wide_normalization_and_public_values ... ok\ntest arbitrage::exact_arbitrage_tests::consistent_triangle_has_potential_four ... ok\ntest arbitrage::tests::new_and_fence ... ok\ntest arbitrage::rational_math_ownership::raw_product_and_domain_refusals_keep_their_boundaries ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 173 filtered out; finished in 0.00s\n\n"
-}

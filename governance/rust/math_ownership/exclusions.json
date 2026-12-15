@@ -1,9 +1,0 @@
-{
-  "schema": "omega.rust-math-ownership.exclusions/v1",
-  "scope": "code/rust",
-  "directory_names": {
-    "target": "Cargo build output and generated/dependency sources, at any depth.",
-    ".lake": "Lake build and dependency cache, at any depth."
-  },
-  "policy": "Traverse all other directories, including hidden and Git-ignored directories. Check links before exclusions; fail on directory links and out-of-scope file links."
-}
