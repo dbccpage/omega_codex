@@ -238,6 +238,16 @@ P2-E00 put `pfp/` under `anomalon_main`. The live owner is `omega_engine_pfp`. T
 
 P2-E00's `symbol_game/` children were `workflows`, `dag`, `pfp`, `operads`, `pfp_lab`, `_images`, `tests`, `pfp_core`, `pfp_data`, `lggr`, and `contracts`. Those Moscow paths are absent and are not restored. The live crate is `src/omega_engine/symbol_game`. W-028's `d_1(u_0(x)) == x` stays outside this family.
 
+## P2-E20 through P2-E23
+
+P2-E20 is the 40 tracked files under `code/rust/governance`, `code/rust/three_role_gate`, `code/rust/auth_incompleteness`, and `code/rust/po`. No caller in `woland_v013`, `src/omega_engine/woland`, or an ADMIT or PORT Moscow path was found, so there is no PORT row. The sources that speak authority say AuthorityEffect is None.
+
+P2-E21 is `code/rust/core`, 1035 files. The only Woland-named file is `contracts/enforcement_governance_woland.rs`. `Woland::enforce` returns `AuthorityViolation`. `src/omega_engine/contracts` has a separate copy and does not call this file. The row stays OUT. The other files stay OUT.
+
+P2-E22 is the remaining `code/rust` files. The table's historical count is 4,718. These rows cover the 4703 paths the census rule assigns now. `historical/` is absent. No Rust caller was found. `src/omega_engine/woland/claim_terms.rs` cites `code/rust/checks/checks_g03/src/claim_terms.rs` in a port comment. That citation is not a caller.
+
+P2-E23 lists three sets: the `woland_v013` tree and the files a passing family probe already covers, the admitted files whose only check is a hash, and the four PORT rows. This file does not mark those tests passing. There is no P2-E24.
+
 ## Rules every later epic keeps
 
 - Read only the paths on that epic's list.
