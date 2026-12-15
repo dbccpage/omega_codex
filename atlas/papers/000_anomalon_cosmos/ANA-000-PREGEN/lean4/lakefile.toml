@@ -1,11 +1,7 @@
 name = "PreGenesisOwe05"
 version = "0.1.0"
-defaultTargets = ["PreGenesisOwe05Bridge", "ListedHistorySummary"]
+defaultTargets = ["PreGenesisOwe05Bridge"]
 
 [[lean_lib]]
 name = "PreGenesisOwe05Bridge"
 roots = ["PreGenesisOwe05Bridge"]
-
-[[lean_lib]]
-name = "ListedHistorySummary"
-roots = ["ListedHistorySummary"]

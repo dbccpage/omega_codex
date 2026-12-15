@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Teaching exercises `01_two_touches.md` through `06_whose_stroke_reached_me.md` (integrated from exercises `01`–`06`; prior filenames listed in [`README.md`](README.md)); [`../../../../../fm/lean/AnomalonCosmos/U0/U0Beginning.lean`](../../../../../fm/lean/AnomalonCosmos/U0/U0Beginning.lean); [`../../../../../fm/lean/AnomalonCosmos/U1/BypassContact.lean`](../../../../../fm/lean/AnomalonCosmos/U1/BypassContact.lean); [`../../../../../fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here`](../../../../../fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
+**Sources Integrated:** Teaching exercises `01_two_touches.md` through `06_whose_stroke_reached_me.md` (integrated from exercises `01`–`06`; prior filenames listed in [`README.md`](README.md)); [`../../../../../fm/lean/Aleph/0.2.4.0.22.U0Beginning.lean`](../../../../../fm/lean/Aleph/0.2.4.0.22.U0Beginning.lean); [`../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean`](../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean); [`https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here`](https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
 
 This chapter collects the six perceptual and interactive-report exercises. Across all six, the same structural pattern recurs: a compressed report, an uncalibrated reading, a single scoring rule, or a saturated physical channel can match across two distinct histories, leaving a downstream reader unable to separate them without explicitly supplied `Terms`.
 
@@ -27,7 +27,7 @@ Point to the spreading touch in each row. Your friend needs different answers. A
 
 </details>
 
-You have just tested a **comparison**. If the question was “Did both get the label *wet*?”, your record was enough. If it was “Which description came first?”, you needed the participant’s wording tied to each touch. The two histories are invented. They show how the loss can happen even when a person is speaking accurately. Lean’s `oneWordTwoDescriptions` checks the smaller step that two distinct descriptions (`Description.spreadingFilm` and `Description.clingingDamp`) yield the same word (`saysWet .spreadingFilm = saysWet .clingingDamp ∧ Description.spreadingFilm ≠ Description.clingingDamp`, where both evaluate to `true` by `saysWet`'s definition). [Teaching proof (`U0Beginning.lean`)](../../../../../fm/lean/AnomalonCosmos/U0/U0Beginning.lean) · [Pre-Genesis paper (`paper.md`)](../paper.md) · [Genesis paper (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md)
+You have just tested a **comparison**. If the question was “Did both get the label *wet*?”, your record was enough. If it was “Which description came first?”, you needed the participant’s wording tied to each touch. The two histories are invented. They show how the loss can happen even when a person is speaking accurately. Lean’s `oneWordTwoDescriptions` checks the smaller step that two distinct descriptions (`Description.spreadingFilm` and `Description.clingingDamp`) yield the same word (`saysWet .spreadingFilm = saysWet .clingingDamp ∧ Description.spreadingFilm ≠ Description.clingingDamp`, where both evaluate to `true` by `saysWet`'s definition). [Teaching proof (`U0Beginning.lean`)](../../../../../fm/lean/Aleph/0.2.4.0.22.U0Beginning.lean) · [Pre-Genesis paper (`paper.md`)](../paper.md) · [Genesis paper (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md)
 
 You can write the whole test on one line. Let $r$ be the saved words and $q$ the answer to “Which touch was spreading?” The slips give $r(A)=r(B)$ and $q(A)\ne q(B)$. Any reader given only $r$ would have to give the same answer on both slips. That is why even an exact reader of this record would sometimes be wrong.
 
@@ -206,14 +206,14 @@ Both histories give pressure and a quiet bypass in both positions. Your partner 
 
 **Ask the person at the other grip.** “Which choice, if any, did you feel you were answering?” They can correct the question or pass. A mechanical link, a remembered intention and an answer tied to this occasion each need their own evidence.
 
-- **Lean 4 companion modules:** [`BypassContact.lean`](../../../../../fm/lean/AnomalonCosmos/U1/BypassContact.lean) (defining `Trial`, `Stroke`, `Source.hand` vs. `Source.motor`, `Release`, `Terms`, and `quiet_sound`) and [`U1/WORK_QUEUE.md`](../../../../../fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
+- **Lean 4 companion modules:** [`BypassContact.lean`](../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean) (defining `Trial`, `Stroke`, `Source.hand` vs. `Source.motor`, `Release`, `Terms`, and `quiet_sound`) and [`U1/WORK_QUEUE.md`](https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
 
 ---
 
 ## Claim-Hygiene Summary
 
 1. **What this chapter supports:** Six finite comparison exercises demonstrating how compressed word reports, ambiguous adjectival/adverbial grammar, echoing response rules, uncrossed swatches, competing frame-scoring metrics, and saturated physical channels fail to separate distinct underlying histories unless explicit `Terms` and controls are supplied.
-2. **What it does not support:** Empirical psychological findings about real human subjects, or claims that the `Isame`/`Icoarse`/`Icross`/`Idiff`/`reply_can_vary_while_appearance_is_fixed`/`AppearanceFixesReply` labels from the source exercises live inside `fm/lean/AnomalonCosmos/` (`oneWordTwoDescriptions` and `BypassContact.quiet_sound` are the verified Lean declarations linked here).
+2. **What it does not support:** Empirical psychological findings about real human subjects, or claims that the `Isame`/`Icoarse`/`Icross`/`Idiff`/`reply_can_vary_while_appearance_is_fixed`/`AppearanceFixesReply` labels from the source exercises are declarations of the linked files (`oneWordTwoDescriptions` in `U0Beginning.lean` and `quiet_sound` in `BypassContact.lean`).
 3. **Narrowest defensible claim:** Whenever two distinct histories $A$ and $B$ yield equal recorded outputs $r(A) = r(B)$ while requiring different target answers $q(A) \neq q(B)$, any decision rule reading only $r$ collides on at least one history.
 4. **Next test needed:** Cross-check `oneWordTwoDescriptions` in `U0Beginning.lean` and `quiet_sound` in `BypassContact.lean` alongside the symmetry and cut constructions in [Chapter 03](03_primitive_difference_cut_and_non_transitivity.md).
 

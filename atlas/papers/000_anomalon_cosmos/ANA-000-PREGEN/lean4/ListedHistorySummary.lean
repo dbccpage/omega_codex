@@ -2,6 +2,8 @@
 # Listed-history summary: a choice-free reconstruction
 
 AuthorityEffect: None. This file is a proposal.
+Historical evidence of the same `PreMssnListed` body. Not a Lake root.
+The active owner is `fm/lean/Aleph/0.4.4.0.72.ListedHistorySummary.lean`.
 
 The pre-Genesis deposit (`pregenesis_to_minimal_symbol_systems/lean4/Paper.lean`) has a
 proof of `history_report_criterion`: an answer `σ : H → S` factors through a
