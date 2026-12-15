@@ -2,6 +2,10 @@
 
 **AuthorityEffect:** None.
 
+## 2026-12-15 (Live path custody)
+
+Live commands and the capstone verifier now name `experiments/ana_000_to_chalmers/`. The 2026-11-29 receipt remains a historical `PASS` for `experiments/chalmers/` at `e62b834471eaa85453fb23fa0e4a9fc5ec48e070`. It was not rewritten. Section 5.4 now states that three-way exhaustion takes a supplied `QualiaVerdictCertificate`. The capstone stays `UNRESOLVED`. Older entries below keep the historical directory name.
+
 ## 2026-11-27 (Capstone Contract & `F02`/`F03`/Index Recertification, `chalmers-capstone-contract-and-recertification`)
 
 Reconciled `experiments/chalmers/` and `experiments/chalmers_gr_sr_qm_qualia_review/` under one eight-gate finite capstone acceptance contract ([`docs/capstone_contract.md`][doc-capstone]) and manifest ([`capstone_manifest.json`][cap-manifest]) pinned to `e62b834471eaa85453fb23fa0e4a9fc5ec48e070` (`UNRESOLVED`, zero new physical or consciousness claims):

@@ -18,8 +18,8 @@ Provider & Model Policy:
 - max_retries=0 enforced everywhere; .env secrets are never printed or written.
 
 Usage from repo root:
-    py -3.12 experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py --dry-run
-    py -3.12 experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py --run-swarm
+    py -3.12 experiments/ana_000_to_chalmers/code/python/run_prop2_dark_copy_swarm.py --dry-run
+    py -3.12 experiments/ana_000_to_chalmers/code/python/run_prop2_dark_copy_swarm.py --run-swarm
 """
 
 from __future__ import annotations
@@ -113,7 +113,7 @@ DEFAULT_SWARM_PLAN: tuple[SwarmCallSpec, ...] = (
         provider="sakana",
         model="fugu-ultra",
         effort="high",
-        packet_rel="experiments/chalmers/packets/prop2_dark_copy_escapes.yaml",
+        packet_rel="experiments/ana_000_to_chalmers/packets/prop2_dark_copy_escapes.yaml",
         use_background=False,
         obligation_note="Bounded single-obligation audit of X_reprobe, referential answerability, M_refl, GR-BIND, and SD-08 vs UMS-08.",
     ),
@@ -124,7 +124,7 @@ DEFAULT_SWARM_PLAN: tuple[SwarmCallSpec, ...] = (
         provider="openai",
         model="gpt-6.2-astra",
         effort="high",
-        packet_rel="experiments/chalmers/packets/prop2_dark_copy_escapes.yaml",
+        packet_rel="experiments/ana_000_to_chalmers/packets/prop2_dark_copy_escapes.yaml",
         use_background=True,
         obligation_note="Deep cross-hypothesis structural & philosophical audit across all 5 non-constitutive escape families.",
     ),
@@ -135,7 +135,7 @@ DEFAULT_SWARM_PLAN: tuple[SwarmCallSpec, ...] = (
         provider="openai",
         model="gpt-6.2-sol",
         effort="high",
-        packet_rel="experiments/chalmers/packets/prop2_dark_copy_escapes.yaml",
+        packet_rel="experiments/ana_000_to_chalmers/packets/prop2_dark_copy_escapes.yaml",
         use_background=False,
         obligation_note="Exact mathematical lifting and equivalence-boundary derivation on U x_X V and U x {0, 1}.",
     ),
@@ -146,7 +146,7 @@ DEFAULT_SWARM_PLAN: tuple[SwarmCallSpec, ...] = (
         provider="sakana",
         model="fugu-ultra",
         effort="high",
-        packet_rel="experiments/chalmers/packets/prop2_dark_copy_adversary.yaml",
+        packet_rel="experiments/ana_000_to_chalmers/packets/prop2_dark_copy_adversary.yaml",
         use_background=False,
         obligation_note="Adversarial IDEAL_NON_CIRCULAR_BRIDGE_CHECK red-team and finite countermodel extraction.",
     ),
@@ -157,7 +157,7 @@ DEFAULT_SWARM_PLAN: tuple[SwarmCallSpec, ...] = (
         provider="openai",
         model="gpt-6.2-sol",
         effort="high",
-        packet_rel="experiments/chalmers/packets/prop2_dark_copy_adversary.yaml",
+        packet_rel="experiments/ana_000_to_chalmers/packets/prop2_dark_copy_adversary.yaml",
         use_background=False,
         obligation_note="Minimal finite countermodels (<= 6 elements) and Lean 4.33.0 theorem target extraction.",
     ),
@@ -168,7 +168,7 @@ DEFAULT_SWARM_PLAN: tuple[SwarmCallSpec, ...] = (
         provider="openai",
         model="gpt-6.2-astra",
         effort="high",
-        packet_rel="experiments/chalmers/packets/prop2_dark_copy_adversary.yaml",
+        packet_rel="experiments/ana_000_to_chalmers/packets/prop2_dark_copy_adversary.yaml",
         use_background=True,
         obligation_note="Cross-family adversarial critique against AB-PHEN-01..08 and AB-MINED-01..06.",
     ),

@@ -6,9 +6,9 @@ Standard library only; exact arithmetic over int, bool, fractions.Fraction,
 QSqrt2, and QSqrt2I. Zero floating-point or complex AST nodes.
 
 Run full suite:
-    py -3.12 experiments/chalmers/code/python/closed_interferometer_regge_audit.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/closed_interferometer_regge_audit.py -v
 Emit receipt:
-    py -3.12 experiments/chalmers/code/python/closed_interferometer_regge_audit.py --write-receipt experiments/chalmers/evidence/closed_interferometer_regge_receipt.json
+    py -3.12 experiments/ana_000_to_chalmers/code/python/closed_interferometer_regge_audit.py --write-receipt experiments/ana_000_to_chalmers/evidence/closed_interferometer_regge_receipt.json
 """
 
 from __future__ import annotations

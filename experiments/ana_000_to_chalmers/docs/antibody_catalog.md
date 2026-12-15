@@ -1,7 +1,7 @@
 # Chalmers Consolidation — Red-Team Antibody & Falsifier Catalog
 
 **AuthorityEffect:** None.
-**Scope:** Adversarial audit register for Wave 2–11 and Milestones `M0`–`M5-Harness` across `experiments/chalmers/` (`paper.md`, `paper_claim_ledger.md`, `docs/*.md`, Python verifiers, and standalone `lean4/*.lean` modules).
+**Scope:** Adversarial audit register for Wave 2–11 and Milestones `M0`–`M5-Harness` across `experiments/ana_000_to_chalmers/` (`paper.md`, `paper_claim_ledger.md`, `docs/*.md`, Python verifiers, and standalone `lean4/*.lean` modules).
 **Terms:** Every check holds on declared **terms** (`Terms`, `supplies_terms`, `holds_on`). Passing a finite check verifies only the stated mathematical, computational, or lexical relation under its declared terms.
 
 ---
@@ -131,7 +131,7 @@ Captured from Wave-1 audit findings (`F-01`–`F-08`, `F-14`, `F-17`, `F-18`) fi
 
 ## 6. Artifact Audit Summary (4-Point Claim Hygiene Block)
 
-1. **Supports:** A finite checklist of `68` failure modes (`AB-PHYS-01..15`, `AB-WAVE2-01..09`, `AB-PHEN-01..18`, `AB-GOV-01..04`, `AB-MINED-01..06`, `AB-SD-01..08`, `AB-W1-01..08`) for auditing Wave 2–11 and Milestones `M0`–`M5-Harness` in `experiments/chalmers/`.
+1. **Supports:** A finite checklist of `68` failure modes (`AB-PHYS-01..15`, `AB-WAVE2-01..09`, `AB-PHEN-01..18`, `AB-GOV-01..04`, `AB-MINED-01..06`, `AB-SD-01..08`, `AB-W1-01..08`) for auditing Wave 2–11 and Milestones `M0`–`M5-Harness` in `experiments/ana_000_to_chalmers/`.
 2. **Does not support:** Passing all checks does not supply human psychophysics, hardware quantum-gravity data, continuum QFT/GR recovery, or metaphysical refutation of Chalmers's zombie hypothesis.
-3. **Narrowest claim:** Any manuscript, Python verifier, or Lean `4.33.0` module in `experiments/chalmers/` cleared against all `68` entries avoids the documented mathematical, causal, copy-lineage, dyadic-channel, missed-click, detector-loss, receipt-accounting, lexical, presentation, bundle-deck/sub-section, semantic-mutant, AST zero-float, Core-parity, and claim-inflation defects under its declared terms.
-4. **Next test needed:** Run `py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py -v`, standalone `lean` `4.33.0` across all `13` modules (`308` theorems), and `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` offline (`runs/` absent).
+3. **Narrowest claim:** Any manuscript, Python verifier, or Lean `4.33.0` module in `experiments/ana_000_to_chalmers/` cleared against all `68` entries avoids the documented mathematical, causal, copy-lineage, dyadic-channel, missed-click, detector-loss, receipt-accounting, lexical, presentation, bundle-deck/sub-section, semantic-mutant, AST zero-float, Core-parity, and claim-inflation defects under its declared terms.
+4. **Next test needed:** Run `py -3.12 experiments/ana_000_to_chalmers/code/python/qualia_three_way_verdict_audit.py -v`, standalone `lean` `4.33.0` across all `13` modules (`308` theorems), and `py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --verify-history` offline (`runs/` absent).

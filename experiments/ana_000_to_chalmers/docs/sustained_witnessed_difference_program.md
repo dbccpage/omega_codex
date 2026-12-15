@@ -49,10 +49,10 @@ All seven files of [`../sources/qm_path_integral_projection/`](../sources/qm_pat
 | **Lower-bound triple** | *Task:* match `15` `{X_j, Z_j, K_j}` expectations; *class:* factorized `5`-spin product states; *cost:* $d \ge r \approx 0.682328$ ($r^3+r=1$) | *Task:* predict $F_j(\sigma) = \operatorname{Tr}(K_j\sigma)$ on $\{\rho_{C_5}, I_{32}/32\}$ from $q_{\le 2}$; *class:* functions $f(q_{\le 2})$; *cost:* worst-case error $\ge 1/2$ ($\ge 1$ on Bell $\Phi_\pm$) | Distinct triples in [`paper_claim_ledger.md`](../paper_claim_ledger.md) (`PI-03A/B`). |
 | **$C_5$ Bell control (`PI-02C`)** | — | *Task:* max $B = \sum \langle K_j \rangle - \langle X^{\otimes 5} \rangle$ (`5` sites, zero postselection); *class:* `1,024` local `X/Z` assignments & mixtures; *score:* `B` | `B <= 4` classically vs `B_Q = 6` (`v > 2/3` under white noise; [`c5_bell_local_ceiling_four_vs_quantum_six`](../lean4/EnactedProcessCalculus.lean); `4` contexts: `3` for `{K_j}` + `1` `X^{\otimes 5}`). |
 
-| Archived Link in `sources/qm_path_integral_projection/paper.md` | Live Target From `docs/` | Live Target From `experiments/chalmers/` |
+| Archived Link in `sources/qm_path_integral_projection/paper.md` | Live Target From `docs/` | Live Target From `experiments/ana_000_to_chalmers/` |
 | --- | --- | --- |
 | Line 46: `../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md` | [`projection_obstruction.md`](../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md) | `../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md` |
-| Line 62: `../../experiments/chalmers/paper.md` | [`paper.md`](../paper.md) | `paper.md` |
+| Line 62: `../../experiments/ana_000_to_chalmers/paper.md` | [`paper.md`](../paper.md) | `paper.md` |
 
 ---
 

@@ -5,9 +5,9 @@ Standard library only; exact arithmetic over int, bool, fractions.Fraction,
 QSqrt2, and QSqrt2I.
 
 Run full suite:
-    py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/sustained_difference_calculus.py -v
 Emit receipt:
-    py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py --write-receipt experiments/chalmers/evidence/sustained_difference_calculus_receipt.json
+    py -3.12 experiments/ana_000_to_chalmers/code/python/sustained_difference_calculus.py --write-receipt experiments/ana_000_to_chalmers/evidence/sustained_difference_calculus_receipt.json
 """
 
 from __future__ import annotations
@@ -2064,8 +2064,8 @@ def _discover_test_partition() -> tuple[list[str], list[str], list[str]]:
 
 
 _LOCAL_DEPENDENCY_REL_PATHS = (
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
-    "experiments/chalmers/sources/qm_path_integral_projection/code/finite_projection.py",
+    "experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/code/finite_projection.py",
 )
 
 

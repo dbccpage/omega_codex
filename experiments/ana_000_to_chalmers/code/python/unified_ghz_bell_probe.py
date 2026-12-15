@@ -2,7 +2,7 @@
 
 Arithmetic uses only ints, fractions.Fraction, and exact algebraic rings Q(sqrt(2))
 and Q(sqrt(2), i). Run with:
-    py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py -v
 """
 
 from __future__ import annotations
@@ -2024,7 +2024,7 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             out_rec = tmp_dir / "probe_receipt.json"
             write_receipt(
                 out_rec,
-                f"py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py --write-receipt {out_rec}",
+                f"py -3.12 experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py --write-receipt {out_rec}",
             )
             verify_receipt_file(out_rec)
             written_payload = json.loads(out_rec.read_text(encoding="utf-8"))
@@ -2037,21 +2037,21 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             self.assertEqual((verb_a, dest_a, targs_a), (2, out_rec.resolve(), []))
             self.assertEqual(
                 cmd_a,
-                "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --write-receipt <custom_path>",
+                "py -3.12 experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py -v --write-receipt <custom_path>",
             )
             verb_b, dest_b, cmd_b, targs_b = _parse_probe_cli(
-                ["-v", "--receipt-out", "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json"],
+                ["-v", "--receipt-out", "experiments/ana_000_to_chalmers/evidence/unified_ghz_bell_probe_receipt.json"],
                 repo_root,
             )
             self.assertEqual(verb_b, 2)
             self.assertEqual(targs_b, [])
             self.assertEqual(
                 dest_b,
-                (repo_root / "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json").resolve(),
+                (repo_root / "experiments/ana_000_to_chalmers/evidence/unified_ghz_bell_probe_receipt.json").resolve(),
             )
             self.assertEqual(
                 cmd_b,
-                "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
+                "py -3.12 experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py -v --receipt-out experiments/ana_000_to_chalmers/evidence/unified_ghz_bell_probe_receipt.json",
             )
 
             err_sink = io.StringIO()
@@ -2100,7 +2100,7 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         repo_root = Path(__file__).resolve().parents[4]
         default_receipt = (
             repo_root
-            / "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json"
+            / "experiments/ana_000_to_chalmers/evidence/unified_ghz_bell_probe_receipt.json"
         )
         if default_receipt.is_file():
             verify_receipt_file(default_receipt)
@@ -2110,10 +2110,10 @@ _RECEIPT_REPLAY_ONLY_TESTS = frozenset({"test_receipt_binding_when_present"})
 
 
 TRACKED_RECEIPT_REL_PATHS = (
-    "experiments/chalmers/docs/unified_experiment_protocol.md",
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
-    "experiments/chalmers/code/python/correction_carriers.py",
-    "experiments/chalmers/code/python/classical_control.py",
+    "experiments/ana_000_to_chalmers/docs/unified_experiment_protocol.md",
+    "experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/ana_000_to_chalmers/code/python/correction_carriers.py",
+    "experiments/ana_000_to_chalmers/code/python/classical_control.py",
 )
 
 
@@ -2295,7 +2295,7 @@ def _parse_probe_cli(
     rel_cmd: str | None = None
     if receipt_dest is not None and flag_used is not None:
         rel_out = _format_receipt_rel_or_placeholder(receipt_dest, repo_root)
-        cmd_parts = ["py -3.12", "experiments/chalmers/code/python/unified_ghz_bell_probe.py"]
+        cmd_parts = ["py -3.12", "experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py"]
         if parsed.verbose:
             cmd_parts.append("-v")
         cmd_parts.extend([flag_used, rel_out])

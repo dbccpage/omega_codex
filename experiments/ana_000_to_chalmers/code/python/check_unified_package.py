@@ -7,8 +7,8 @@ audits (never running lake build), unified claim-ledger and relative-link valida
 Claim Hygiene and Terms lexicon scans, and SHA-256 receipt verification.
 
 Usage from repository root:
-    py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt --verify-history
-    py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history
+    py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --write-receipt --verify-history
+    py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --verify-history
 """
 
 from __future__ import annotations
@@ -106,211 +106,211 @@ REQUIRED_LEDGER_STATUSES = frozenset(
 )
 REQUIRED_NONEMPTY_LEDGER_STATUSES = REQUIRED_LEDGER_STATUSES - frozenset({"CANDIDATE"})
 
-CHALMERS_CORE_MODULE = "experiments/chalmers/lean4/ChalmersCore.lean"
+CHALMERS_CORE_MODULE = "experiments/ana_000_to_chalmers/lean4/ChalmersCore.lean"
 
 LEAN_MODULES = (
     CHALMERS_CORE_MODULE,
-    "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
-    "experiments/chalmers/lean4/GhzBellSeparation.lean",
-    "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
-    "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
-    "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
-    "experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
-    "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
-    "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
-    "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
-    "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
-    "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
-    "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
+    "experiments/ana_000_to_chalmers/lean4/UnifiedPullbackObstruction.lean",
+    "experiments/ana_000_to_chalmers/lean4/GhzBellSeparation.lean",
+    "experiments/ana_000_to_chalmers/lean4/ReflectiveRevisionBoundary.lean",
+    "experiments/ana_000_to_chalmers/lean4/EnactedProcessCalculus.lean",
+    "experiments/ana_000_to_chalmers/lean4/Prop2DarkCopyResolution.lean",
+    "experiments/ana_000_to_chalmers/lean4/ContinuingCorrectionJunction.lean",
+    "experiments/ana_000_to_chalmers/lean4/ClosedInterferometerRegge.lean",
+    "experiments/ana_000_to_chalmers/lean4/PreregisteredTabletopSeal.lean",
+    "experiments/ana_000_to_chalmers/lean4/WitnessedSecondEndErasure.lean",
+    "experiments/ana_000_to_chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+    "experiments/ana_000_to_chalmers/lean4/QualiaThreeWayVerdict.lean",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
 )
 
 PRESERVED_STD_LEAN_MODULES = frozenset(
     {
-        "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
+        "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
     }
 )
 
 CORE_DEPENDENT_LEAN_MODULES: frozenset[str] = frozenset(
     {
-        "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
-        "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
-        "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
+        "experiments/ana_000_to_chalmers/lean4/WitnessedSecondEndErasure.lean",
+        "experiments/ana_000_to_chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+        "experiments/ana_000_to_chalmers/lean4/QualiaThreeWayVerdict.lean",
     }
 )
 
 QM_PATH_INTEGRAL_HISTORY_COMMIT = "7dcd6b35655eba68f4b7332f0f12a4c103dade60"
 
 QM_PATH_INTEGRAL_HISTORY_BLOBS = {
-    "experiments/chalmers/sources/qm_path_integral_projection/code/finite_projection.py": "c98d20da6b44103d0c6bc93fafaddf9a6383f883",
-    "experiments/chalmers/sources/qm_path_integral_projection/code/tests/test_finite_projection.py": "2e17b35f4328aee2782211f3919c107d2576e9f5",
-    "experiments/chalmers/sources/qm_path_integral_projection/docs/sources.md": "5264c1c6d89b4828d0c00dd42033d066ad10817b",
-    "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean": "900e37520aee26e01be62f90a509cfe532be3ad1",
-    "experiments/chalmers/sources/qm_path_integral_projection/paper.md": "ffb626c8bcc53a9961afc41605fc597fd69069cf",
-    "experiments/chalmers/sources/qm_path_integral_projection/paper_change_log.md": "4455a400b6949c68a9bdb360e11e60848b9ea708",
-    "experiments/chalmers/sources/qm_path_integral_projection/paper_claim_ledger.md": "1d66c25f88ee36e5469a32ec6eaef6644740a554",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/code/finite_projection.py": "c98d20da6b44103d0c6bc93fafaddf9a6383f883",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/code/tests/test_finite_projection.py": "2e17b35f4328aee2782211f3919c107d2576e9f5",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/docs/sources.md": "5264c1c6d89b4828d0c00dd42033d066ad10817b",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean": "900e37520aee26e01be62f90a509cfe532be3ad1",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/paper.md": "ffb626c8bcc53a9961afc41605fc597fd69069cf",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/paper_change_log.md": "4455a400b6949c68a9bdb360e11e60848b9ea708",
+    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/paper_claim_ledger.md": "1d66c25f88ee36e5469a32ec6eaef6644740a554",
 }
 
 ZERO_FLOAT_PYTHON_FILES = (
-    "experiments/chalmers/code/python/verify_paper.py",
-    "experiments/chalmers/code/python/correction_carriers.py",
-    "experiments/chalmers/code/python/classical_control.py",
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
-    "experiments/chalmers/code/python/self_awareness_revision_audit.py",
-    "experiments/chalmers/code/python/sustained_difference_calculus.py",
-    "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
-    "experiments/chalmers/code/python/continuing_correction_audit.py",
-    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
-    "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
-    "experiments/chalmers/code/python/witnessed_second_end_audit.py",
-    "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
-    "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
-    "experiments/chalmers/code/python/test_review_524_preflight.py",
-    "experiments/chalmers/code/python/verify_capstone_recertification.py",
-    "experiments/chalmers/code/python/check_unified_package.py",
+    "experiments/ana_000_to_chalmers/code/python/verify_paper.py",
+    "experiments/ana_000_to_chalmers/code/python/correction_carriers.py",
+    "experiments/ana_000_to_chalmers/code/python/classical_control.py",
+    "experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/ana_000_to_chalmers/code/python/self_awareness_revision_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/sustained_difference_calculus.py",
+    "experiments/ana_000_to_chalmers/code/python/prop2_dark_copy_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/continuing_correction_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/closed_interferometer_regge_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py",
+    "experiments/ana_000_to_chalmers/code/python/witnessed_second_end_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/many_shadows_unified_carrier.py",
+    "experiments/ana_000_to_chalmers/code/python/qualia_three_way_verdict_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/test_review_524_preflight.py",
+    "experiments/ana_000_to_chalmers/code/python/verify_capstone_recertification.py",
+    "experiments/ana_000_to_chalmers/code/python/check_unified_package.py",
 )
 
 CLAIM_HYGIENE_MARKDOWN_FILES = (
-    "experiments/chalmers/paper.md",
-    "experiments/chalmers/paper_claim_ledger.md",
-    "experiments/chalmers/paper_change_log.md",
-    "experiments/chalmers/README.md",
-    "experiments/chalmers/reviews/README.md",
-    "experiments/chalmers/code/rust/README.md",
-    "experiments/chalmers/lean4/README.md",
-    "experiments/chalmers/docs/capstone_contract.md",
-    "experiments/chalmers/capstone_manifest.json",
-    "experiments/chalmers/docs/unified_experiment_protocol.md",
-    "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
-    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
-    "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
-    "experiments/chalmers/docs/continuing_correction_and_junction.md",
-    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
-    "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
-    "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
-    "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
-    "experiments/chalmers/docs/qualia_three_way_verdict.md",
-    "experiments/chalmers/docs/monograph_completion_plan.md",
-    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
-    "experiments/chalmers/docs/antibody_catalog.md",
-    "experiments/chalmers/docs/correction_carriers.md",
-    "experiments/chalmers/docs/Chalmers_condensed.md",
-    "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
-    "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
-    "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
-    "experiments/chalmers/manifests/m4_dark_copy_fork_manifest.json",
+    "experiments/ana_000_to_chalmers/paper.md",
+    "experiments/ana_000_to_chalmers/paper_claim_ledger.md",
+    "experiments/ana_000_to_chalmers/paper_change_log.md",
+    "experiments/ana_000_to_chalmers/README.md",
+    "experiments/ana_000_to_chalmers/reviews/README.md",
+    "experiments/ana_000_to_chalmers/code/rust/README.md",
+    "experiments/ana_000_to_chalmers/lean4/README.md",
+    "experiments/ana_000_to_chalmers/docs/capstone_contract.md",
+    "experiments/ana_000_to_chalmers/capstone_manifest.json",
+    "experiments/ana_000_to_chalmers/docs/unified_experiment_protocol.md",
+    "experiments/ana_000_to_chalmers/docs/ultimate_mystery_synthesis.md",
+    "experiments/ana_000_to_chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/ana_000_to_chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/ana_000_to_chalmers/docs/continuing_correction_and_junction.md",
+    "experiments/ana_000_to_chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
+    "experiments/ana_000_to_chalmers/docs/preregistered_tabletop_execution_guide.md",
+    "experiments/ana_000_to_chalmers/docs/witnessed_second_end_computation_shadow.md",
+    "experiments/ana_000_to_chalmers/docs/many_shadows_one_primitive_model.md",
+    "experiments/ana_000_to_chalmers/docs/qualia_three_way_verdict.md",
+    "experiments/ana_000_to_chalmers/docs/monograph_completion_plan.md",
+    "experiments/ana_000_to_chalmers/docs/five_omega_codex_unification_paths.md",
+    "experiments/ana_000_to_chalmers/docs/antibody_catalog.md",
+    "experiments/ana_000_to_chalmers/docs/correction_carriers.md",
+    "experiments/ana_000_to_chalmers/docs/Chalmers_condensed.md",
+    "experiments/ana_000_to_chalmers/packets/chalmers_stalk_adversary.yaml",
+    "experiments/ana_000_to_chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
+    "experiments/ana_000_to_chalmers/packets/enacted_process_presentation_audit.yaml",
+    "experiments/ana_000_to_chalmers/manifests/m4_dark_copy_fork_manifest.json",
 )
 
 LINK_CHECK_EXPLICIT_FILES = (
-    "experiments/chalmers/paper.md",
-    "experiments/chalmers/paper_claim_ledger.md",
-    "experiments/chalmers/paper_change_log.md",
-    "experiments/chalmers/README.md",
-    "experiments/chalmers/lean4/README.md",
-    "experiments/chalmers/reviews/README.md",
-    "experiments/chalmers/code/rust/README.md",
-    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
-    "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
-    "experiments/chalmers/docs/continuing_correction_and_junction.md",
-    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
-    "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
-    "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
-    "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
-    "experiments/chalmers/docs/qualia_three_way_verdict.md",
-    "experiments/chalmers/docs/monograph_completion_plan.md",
-    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
-    "experiments/chalmers/docs/capstone_contract.md",
+    "experiments/ana_000_to_chalmers/paper.md",
+    "experiments/ana_000_to_chalmers/paper_claim_ledger.md",
+    "experiments/ana_000_to_chalmers/paper_change_log.md",
+    "experiments/ana_000_to_chalmers/README.md",
+    "experiments/ana_000_to_chalmers/lean4/README.md",
+    "experiments/ana_000_to_chalmers/reviews/README.md",
+    "experiments/ana_000_to_chalmers/code/rust/README.md",
+    "experiments/ana_000_to_chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/ana_000_to_chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/ana_000_to_chalmers/docs/continuing_correction_and_junction.md",
+    "experiments/ana_000_to_chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
+    "experiments/ana_000_to_chalmers/docs/preregistered_tabletop_execution_guide.md",
+    "experiments/ana_000_to_chalmers/docs/witnessed_second_end_computation_shadow.md",
+    "experiments/ana_000_to_chalmers/docs/many_shadows_one_primitive_model.md",
+    "experiments/ana_000_to_chalmers/docs/qualia_three_way_verdict.md",
+    "experiments/ana_000_to_chalmers/docs/monograph_completion_plan.md",
+    "experiments/ana_000_to_chalmers/docs/five_omega_codex_unification_paths.md",
+    "experiments/ana_000_to_chalmers/docs/capstone_contract.md",
 )
 
 TRACKED_PACKAGE_FILES = (
-    "experiments/chalmers/paper.md",
-    "experiments/chalmers/paper_claim_ledger.md",
-    "experiments/chalmers/paper_change_log.md",
-    "experiments/chalmers/README.md",
-    "experiments/chalmers/reviews/README.md",
-    "experiments/chalmers/code/rust/README.md",
-    "experiments/chalmers/lean4/README.md",
-    "experiments/chalmers/docs/capstone_contract.md",
-    "experiments/chalmers/capstone_manifest.json",
-    "experiments/chalmers/lean4/ChalmersCore.lean",
-    "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
-    "experiments/chalmers/lean4/GhzBellSeparation.lean",
-    "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
-    "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
-    "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
-    "experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
-    "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
-    "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
-    "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
-    "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
-    "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
-    "experiments/chalmers/docs/unified_experiment_protocol.md",
-    "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
-    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
-    "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
-    "experiments/chalmers/docs/continuing_correction_and_junction.md",
-    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
-    "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
-    "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
-    "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
-    "experiments/chalmers/docs/qualia_three_way_verdict.md",
-    "experiments/chalmers/docs/monograph_completion_plan.md",
-    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
-    "experiments/chalmers/docs/antibody_catalog.md",
-    "experiments/chalmers/docs/correction_carriers.md",
-    "experiments/chalmers/docs/Chalmers_condensed.md",
-    "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
-    "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
-    "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
-    "experiments/chalmers/packets/prop2_dark_copy_escapes.yaml",
-    "experiments/chalmers/packets/prop2_dark_copy_adversary.yaml",
-    "experiments/chalmers/manifests/m1b_swarm_manifest.json",
-    "experiments/chalmers/manifests/m2_sr_gr_holonomy_manifest.json",
-    "experiments/chalmers/manifests/m3_unified_carrier_pi_manifest.json",
-    "experiments/chalmers/manifests/m4_dark_copy_fork_manifest.json",
-    "experiments/chalmers/manifests/m5_tabletop_harness_manifest.json",
-    "experiments/chalmers/code/python/verify_paper.py",
-    "experiments/chalmers/code/python/correction_carriers.py",
-    "experiments/chalmers/code/python/classical_control.py",
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
-    "experiments/chalmers/code/python/self_awareness_revision_audit.py",
-    "experiments/chalmers/code/python/sustained_difference_calculus.py",
-    "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
-    "experiments/chalmers/code/python/continuing_correction_audit.py",
-    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
-    "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
-    "experiments/chalmers/code/python/witnessed_second_end_audit.py",
-    "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
-    "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
-    "experiments/chalmers/code/python/test_review_524_preflight.py",
-    "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
-    "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
-    "experiments/chalmers/code/python/promote_verified_swarm_packets.py",
-    "experiments/chalmers/code/python/verify_capstone_recertification.py",
-    "experiments/chalmers/code/python/check_unified_package.py",
-    "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
-    "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
-    "experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
-    "experiments/chalmers/evidence/prop2_dark_copy_audit_receipt.json",
-    "experiments/chalmers/evidence/prop2_dark_copy_swarm_receipt.json",
-    "experiments/chalmers/evidence/continuing_correction_audit_receipt.json",
-    "experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json",
-    "experiments/chalmers/evidence/closed_interferometer_regge_receipt.json",
-    "experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json",
-    "experiments/chalmers/evidence/preregistered_tabletop_harness_receipt.json",
-    "experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json",
-    "experiments/chalmers/evidence/witnessed_second_end_audit_receipt.json",
-    "experiments/chalmers/evidence/many_shadows_unified_carrier_receipt.json",
-    "experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json",
-    "experiments/chalmers/evidence/qualia_three_way_verdict_receipt.json",
-    "experiments/chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json",
-    "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz",
-    "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz",
-    "experiments/chalmers/evidence/m4_swarm_runs_bundle.tar.gz",
-    "experiments/chalmers/evidence/unified_lean4_receipt.json",
-    "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
-    "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
-    "experiments/chalmers/sources/gerunds_reunion_astra/paper_claim_ledger.md",
-    "experiments/chalmers/sources/gerunds_reunion_astra/tools/check_paper.py",
+    "experiments/ana_000_to_chalmers/paper.md",
+    "experiments/ana_000_to_chalmers/paper_claim_ledger.md",
+    "experiments/ana_000_to_chalmers/paper_change_log.md",
+    "experiments/ana_000_to_chalmers/README.md",
+    "experiments/ana_000_to_chalmers/reviews/README.md",
+    "experiments/ana_000_to_chalmers/code/rust/README.md",
+    "experiments/ana_000_to_chalmers/lean4/README.md",
+    "experiments/ana_000_to_chalmers/docs/capstone_contract.md",
+    "experiments/ana_000_to_chalmers/capstone_manifest.json",
+    "experiments/ana_000_to_chalmers/lean4/ChalmersCore.lean",
+    "experiments/ana_000_to_chalmers/lean4/UnifiedPullbackObstruction.lean",
+    "experiments/ana_000_to_chalmers/lean4/GhzBellSeparation.lean",
+    "experiments/ana_000_to_chalmers/lean4/ReflectiveRevisionBoundary.lean",
+    "experiments/ana_000_to_chalmers/lean4/EnactedProcessCalculus.lean",
+    "experiments/ana_000_to_chalmers/lean4/Prop2DarkCopyResolution.lean",
+    "experiments/ana_000_to_chalmers/lean4/ContinuingCorrectionJunction.lean",
+    "experiments/ana_000_to_chalmers/lean4/ClosedInterferometerRegge.lean",
+    "experiments/ana_000_to_chalmers/lean4/PreregisteredTabletopSeal.lean",
+    "experiments/ana_000_to_chalmers/lean4/WitnessedSecondEndErasure.lean",
+    "experiments/ana_000_to_chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+    "experiments/ana_000_to_chalmers/lean4/QualiaThreeWayVerdict.lean",
+    "experiments/ana_000_to_chalmers/docs/unified_experiment_protocol.md",
+    "experiments/ana_000_to_chalmers/docs/ultimate_mystery_synthesis.md",
+    "experiments/ana_000_to_chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/ana_000_to_chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/ana_000_to_chalmers/docs/continuing_correction_and_junction.md",
+    "experiments/ana_000_to_chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
+    "experiments/ana_000_to_chalmers/docs/preregistered_tabletop_execution_guide.md",
+    "experiments/ana_000_to_chalmers/docs/witnessed_second_end_computation_shadow.md",
+    "experiments/ana_000_to_chalmers/docs/many_shadows_one_primitive_model.md",
+    "experiments/ana_000_to_chalmers/docs/qualia_three_way_verdict.md",
+    "experiments/ana_000_to_chalmers/docs/monograph_completion_plan.md",
+    "experiments/ana_000_to_chalmers/docs/five_omega_codex_unification_paths.md",
+    "experiments/ana_000_to_chalmers/docs/antibody_catalog.md",
+    "experiments/ana_000_to_chalmers/docs/correction_carriers.md",
+    "experiments/ana_000_to_chalmers/docs/Chalmers_condensed.md",
+    "experiments/ana_000_to_chalmers/packets/chalmers_stalk_adversary.yaml",
+    "experiments/ana_000_to_chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
+    "experiments/ana_000_to_chalmers/packets/enacted_process_presentation_audit.yaml",
+    "experiments/ana_000_to_chalmers/packets/prop2_dark_copy_escapes.yaml",
+    "experiments/ana_000_to_chalmers/packets/prop2_dark_copy_adversary.yaml",
+    "experiments/ana_000_to_chalmers/manifests/m1b_swarm_manifest.json",
+    "experiments/ana_000_to_chalmers/manifests/m2_sr_gr_holonomy_manifest.json",
+    "experiments/ana_000_to_chalmers/manifests/m3_unified_carrier_pi_manifest.json",
+    "experiments/ana_000_to_chalmers/manifests/m4_dark_copy_fork_manifest.json",
+    "experiments/ana_000_to_chalmers/manifests/m5_tabletop_harness_manifest.json",
+    "experiments/ana_000_to_chalmers/code/python/verify_paper.py",
+    "experiments/ana_000_to_chalmers/code/python/correction_carriers.py",
+    "experiments/ana_000_to_chalmers/code/python/classical_control.py",
+    "experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/ana_000_to_chalmers/code/python/self_awareness_revision_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/sustained_difference_calculus.py",
+    "experiments/ana_000_to_chalmers/code/python/prop2_dark_copy_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/continuing_correction_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/closed_interferometer_regge_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py",
+    "experiments/ana_000_to_chalmers/code/python/witnessed_second_end_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/many_shadows_unified_carrier.py",
+    "experiments/ana_000_to_chalmers/code/python/qualia_three_way_verdict_audit.py",
+    "experiments/ana_000_to_chalmers/code/python/test_review_524_preflight.py",
+    "experiments/ana_000_to_chalmers/code/python/run_prop2_dark_copy_swarm.py",
+    "experiments/ana_000_to_chalmers/code/python/run_chalmers_derivation_swarm.py",
+    "experiments/ana_000_to_chalmers/code/python/promote_verified_swarm_packets.py",
+    "experiments/ana_000_to_chalmers/code/python/verify_capstone_recertification.py",
+    "experiments/ana_000_to_chalmers/code/python/check_unified_package.py",
+    "experiments/ana_000_to_chalmers/evidence/unified_ghz_bell_probe_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/self_awareness_revision_audit_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/sustained_difference_calculus_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/prop2_dark_copy_audit_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/prop2_dark_copy_swarm_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/continuing_correction_audit_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/m1b_twolook_junction_swarm_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/closed_interferometer_regge_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/preregistered_tabletop_harness_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/witnessed_second_end_audit_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/many_shadows_unified_carrier_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/qualia_three_way_verdict_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/wave1_swarm_runs_bundle.tar.gz",
+    "experiments/ana_000_to_chalmers/evidence/m3_swarm_runs_bundle.tar.gz",
+    "experiments/ana_000_to_chalmers/evidence/m4_swarm_runs_bundle.tar.gz",
+    "experiments/ana_000_to_chalmers/evidence/unified_lean4_receipt.json",
+    "experiments/ana_000_to_chalmers/sources/chalmers_v1/paper_v1.md",
+    "experiments/ana_000_to_chalmers/sources/gerunds_reunion_astra/paper.md",
+    "experiments/ana_000_to_chalmers/sources/gerunds_reunion_astra/paper_claim_ledger.md",
+    "experiments/ana_000_to_chalmers/sources/gerunds_reunion_astra/tools/check_paper.py",
     *sorted(QM_PATH_INTEGRAL_HISTORY_BLOBS),
 )
 
@@ -1031,7 +1031,7 @@ def check_core_definitional_parity() -> dict[str, object]:
 
     parity_specs: tuple[tuple[str, str, tuple[str, ...]], ...] = (
         (
-            "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
+            "experiments/ana_000_to_chalmers/lean4/UnifiedPullbackObstruction.lean",
             "Chalmers.UnifiedPullbackObstruction",
             (
                 "Pullback",
@@ -1049,7 +1049,7 @@ def check_core_definitional_parity() -> dict[str, object]:
             ),
         ),
         (
-            "experiments/chalmers/lean4/GhzBellSeparation.lean",
+            "experiments/ana_000_to_chalmers/lean4/GhzBellSeparation.lean",
             "Chalmers.GhzBellSeparation",
             (
                 "QSqrt2",
@@ -1070,7 +1070,7 @@ def check_core_definitional_parity() -> dict[str, object]:
             ),
         ),
         (
-            "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+            "experiments/ana_000_to_chalmers/lean4/EnactedProcessCalculus.lean",
             "Chalmers.EnactedProcessCalculus",
             (
                 "GaussInt",
@@ -1105,7 +1105,7 @@ def check_core_definitional_parity() -> dict[str, object]:
             ),
         ),
         (
-            "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+            "experiments/ana_000_to_chalmers/lean4/Prop2DarkCopyResolution.lean",
             "Chalmers.Prop2DarkCopyResolution",
             (
                 "Mealy",
@@ -1126,7 +1126,7 @@ def check_core_definitional_parity() -> dict[str, object]:
             ),
         ),
         (
-            "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+            "experiments/ana_000_to_chalmers/lean4/ClosedInterferometerRegge.lean",
             "Chalmers.ClosedInterferometerRegge",
             (
                 "invS3",
@@ -1426,7 +1426,7 @@ def check_standalone_lean_modules(
             "modules": module_summaries,
         }
 
-    readme_rel = "experiments/chalmers/lean4/README.md"
+    readme_rel = "experiments/ana_000_to_chalmers/lean4/README.md"
     readme_sha = sha256_file(REPO_ROOT / readme_rel)
     expected_build_mode = "standalone_direct_lean_with_ephemeral_chalmers_core_olean"
     if write_lean_receipt:
@@ -1531,7 +1531,7 @@ def check_standalone_lean_modules(
 def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, object]]:
     ledger_path = CHALMERS_ROOT / "paper_claim_ledger.md"
     if not ledger_path.exists():
-        raise PackageGateError("Missing experiments/chalmers/paper_claim_ledger.md")
+        raise PackageGateError("Missing experiments/ana_000_to_chalmers/paper_claim_ledger.md")
     lines = ledger_path.read_text(encoding="utf-8").splitlines()
 
     claims: list[dict[str, str]] = []
@@ -1606,7 +1606,7 @@ def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, o
 
     paper_path = CHALMERS_ROOT / "paper.md"
     if not paper_path.exists():
-        raise PackageGateError("Missing experiments/chalmers/paper.md")
+        raise PackageGateError("Missing experiments/ana_000_to_chalmers/paper.md")
     paper_text = paper_path.read_text(encoding="utf-8")
     missing_in_paper = [
         claim["id"] for claim in claims if f"#{claim['anchor']}" not in paper_text
@@ -1788,21 +1788,21 @@ def run_all_python_suites(
     commands: list[tuple[str, list[str]]] = [
         (
             "verify_paper.py",
-            [py, "experiments/chalmers/code/python/verify_paper.py", "-v"],
+            [py, "experiments/ana_000_to_chalmers/code/python/verify_paper.py", "-v"],
         ),
         (
             "correction_carriers.py",
-            [py, "experiments/chalmers/code/python/correction_carriers.py"],
+            [py, "experiments/ana_000_to_chalmers/code/python/correction_carriers.py"],
         ),
         (
             "classical_control.py",
-            [py, "experiments/chalmers/code/python/classical_control.py"],
+            [py, "experiments/ana_000_to_chalmers/code/python/classical_control.py"],
         ),
         (
             "reunion_replay.py",
             [
                 py,
-                "experiments/chalmers/sources/gerunds_reunion_astra/code/python/replay.py",
+                "experiments/ana_000_to_chalmers/sources/gerunds_reunion_astra/code/python/replay.py",
             ],
         ),
         (
@@ -1813,7 +1813,7 @@ def run_all_python_suites(
                 "unittest",
                 "discover",
                 "-s",
-                "experiments/chalmers/sources/gerunds_reunion_astra/code/python",
+                "experiments/ana_000_to_chalmers/sources/gerunds_reunion_astra/code/python",
                 "-p",
                 "test_*.py",
                 "-v",
@@ -1823,7 +1823,7 @@ def run_all_python_suites(
 
     check_paper_cmd = [
         py,
-        "experiments/chalmers/sources/gerunds_reunion_astra/tools/check_paper.py",
+        "experiments/ana_000_to_chalmers/sources/gerunds_reunion_astra/tools/check_paper.py",
     ]
     if verify_history:
         check_paper_cmd.append("--verify-history")
@@ -1839,7 +1839,7 @@ def run_all_python_suites(
                     "unittest",
                     "discover",
                     "-s",
-                    "experiments/chalmers/sources/qm_path_integral_projection/code/tests",
+                    "experiments/ana_000_to_chalmers/sources/qm_path_integral_projection/code/tests",
                     "-v",
                 ],
             ),
@@ -1847,7 +1847,7 @@ def run_all_python_suites(
                 "unified_ghz_bell_probe.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
+                    "experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py",
                     "-v",
                 ],
             ),
@@ -1855,7 +1855,7 @@ def run_all_python_suites(
                 "self_awareness_revision_audit.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/self_awareness_revision_audit.py",
+                    "experiments/ana_000_to_chalmers/code/python/self_awareness_revision_audit.py",
                     "-v",
                 ],
             ),
@@ -1863,7 +1863,7 @@ def run_all_python_suites(
                 "sustained_difference_calculus.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/sustained_difference_calculus.py",
+                    "experiments/ana_000_to_chalmers/code/python/sustained_difference_calculus.py",
                     "-v",
                 ],
             ),
@@ -1871,7 +1871,7 @@ def run_all_python_suites(
                 "prop2_dark_copy_audit.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+                    "experiments/ana_000_to_chalmers/code/python/prop2_dark_copy_audit.py",
                     "-v",
                 ],
             ),
@@ -1879,7 +1879,7 @@ def run_all_python_suites(
                 "continuing_correction_audit.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/continuing_correction_audit.py",
+                    "experiments/ana_000_to_chalmers/code/python/continuing_correction_audit.py",
                     "-v",
                 ],
             ),
@@ -1887,7 +1887,7 @@ def run_all_python_suites(
                 "closed_interferometer_regge_audit.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
+                    "experiments/ana_000_to_chalmers/code/python/closed_interferometer_regge_audit.py",
                     "-v",
                 ],
             ),
@@ -1895,7 +1895,7 @@ def run_all_python_suites(
                 "preregistered_tabletop_harness.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
+                    "experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py",
                     "-v",
                 ],
             ),
@@ -1903,7 +1903,7 @@ def run_all_python_suites(
                 "witnessed_second_end_audit.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/witnessed_second_end_audit.py",
+                    "experiments/ana_000_to_chalmers/code/python/witnessed_second_end_audit.py",
                     "-v",
                 ],
             ),
@@ -1911,7 +1911,7 @@ def run_all_python_suites(
                 "many_shadows_unified_carrier.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
+                    "experiments/ana_000_to_chalmers/code/python/many_shadows_unified_carrier.py",
                     "-v",
                 ],
             ),
@@ -1919,7 +1919,7 @@ def run_all_python_suites(
                 "qualia_three_way_verdict_audit.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
+                    "experiments/ana_000_to_chalmers/code/python/qualia_three_way_verdict_audit.py",
                     "-v",
                 ],
             ),
@@ -1927,7 +1927,7 @@ def run_all_python_suites(
                 "test_review_524_preflight.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/test_review_524_preflight.py",
+                    "experiments/ana_000_to_chalmers/code/python/test_review_524_preflight.py",
                     "-v",
                 ],
             ),
@@ -1935,7 +1935,7 @@ def run_all_python_suites(
                 "run_prop2_dark_copy_swarm_verify",
                 [
                     py,
-                    "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
+                    "experiments/ana_000_to_chalmers/code/python/run_prop2_dark_copy_swarm.py",
                     "--verify-receipt",
                 ],
             ),
@@ -1943,7 +1943,7 @@ def run_all_python_suites(
                 "verify_capstone_recertification.py",
                 [
                     py,
-                    "experiments/chalmers/code/python/verify_capstone_recertification.py",
+                    "experiments/ana_000_to_chalmers/code/python/verify_capstone_recertification.py",
                     "--self-test",
                     *(["--verify-receipt"] if verify_capstone_receipt else []),
                 ],
@@ -2268,7 +2268,7 @@ def main(argv: list[str] | None = None) -> int:
             display_out = format_receipt_display_path(receipt_path)
             cmd_parts = [
                 "py -3.12",
-                "experiments/chalmers/code/python/check_unified_package.py",
+                "experiments/ana_000_to_chalmers/code/python/check_unified_package.py",
             ]
             if args.write_lean_receipt:
                 cmd_parts.append("--write-lean-receipt")

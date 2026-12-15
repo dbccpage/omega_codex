@@ -58,7 +58,7 @@ The handoff inspected revision `2700125bced143ffa796689151bad69553e2f606`. This 
 From the repository root run:
 
 ```sh
-python3 -B experiments/chalmers/code/python/analog_cognition_exact_checks.py --check
+python3 -B experiments/ana_000_to_chalmers/code/python/analog_cognition_exact_checks.py --check
 ```
 
 Organized neural activity, task performance, reportability, reported experience and phenomenal presence are five different targets. A mechanism that selects or carries a usable distinction can advance the first three questions while the premises needed for presence remain open. [CH-11](../paper_claim_ledger.md#ch-11) · [UM-07](../paper_claim_ledger.md#um-07) · [SD-08A](../paper_claim_ledger.md#sd-08a) · [OWE-11004 and report closure](../../../dag/derivations/12_reasoning/der_13004_report_closure.md)

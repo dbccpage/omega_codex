@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="312" viewBox="0 0 920 312">
+<rect width="100%" height="100%" fill="#f7f4ef"/>
+<text x="48" y="44" font-size="15" font-family="Consolas, monospace" fill="#087f78">03_quadratic_supplied.svg</text>
+<text x="48" y="86" font-size="22" font-family="Georgia, serif" fill="#243439">03  Quadratic edge cost is supplied</text>
+<text x="48" y="124" font-size="22" font-family="Georgia, serif" fill="#243439">K(u,h) = m u^2 / (2 h), with m and h nonzero.</text>
+<text x="48" y="162" font-size="22" font-family="Georgia, serif" fill="#243439">Composition alone does not select this quadratic.</text>
+<text x="48" y="200" font-size="22" font-family="Georgia, serif" fill="#243439">The convex family remains open.</text>
+<text x="48" y="238" font-size="22" font-family="Georgia, serif" fill="#243439">Proposed extension, not an implication.</text>
+</svg>

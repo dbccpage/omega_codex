@@ -13,6 +13,10 @@ declared complete; the selection obstruction is stated in
 | `ROUND_TRIP_CONTRACT.md` | Typed F/U audit, spin-factor rivals and completion gate |
 | `round_trip_controls.py` | Exact finite map, chain, demand and spin-factor controls |
 | `claim_ledger.tsv` | 57-row claim/commitment ledger; relationship vs verification status separate |
+| `lean/FiniteFrobenius.lean` | Init-only `F_9` semilinear countermodel. Outside the AlephMonster lake project. |
+| `lean/SymmetryRefinement.lean` | Init-only strict stabilizer step on three points. Outside the AlephMonster lake project. |
+| `docs/RESOURCE_ACCOUNTING.md` | Recovery, selection, and descent kept apart |
+| `docs/FUSION_AND_DESCENT.md` | Investigation notes. Not a selection theorem |
 
 Run the checks:
 

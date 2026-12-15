@@ -6,7 +6,7 @@
 
 ## 1. Main End-to-End Experiment & Companion Trial Arms
 
-This specification organizes `experiments/chalmers/` around **one primary end-to-end causal experiment** on a single prepared quantum pair per trial, paired with **companion studies** logged on the same five-phase record schema without postselection:
+This specification organizes `experiments/ana_000_to_chalmers/` around **one primary end-to-end causal experiment** on a single prepared quantum pair per trial, paired with **companion studies** logged on the same five-phase record schema without postselection:
 
 ### 1.1 Main End-to-End Causal Experiment (`M-ORB-PAD`: Orbital Clock Pair $\to$ Quantum Phase $\to$ Four-Case Matched-Movie Pad $\to$ Pre-Push Prediction, Ballot & Sealed Account)
 
@@ -179,7 +179,7 @@ In [`EncounterTestimony.lean`](../../../lean4/Reasoning/EncounterTestimony.lean)
 Run offline over exact `Fraction`, `QSqrt2`, and `QSqrt2I` arithmetic (`0` float AST nodes):
 
 ```powershell
-py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v
+py -3.12 experiments/ana_000_to_chalmers/code/python/unified_ghz_bell_probe.py -v
 ```
 
 - **Verifier & Receipt:** [`../code/python/unified_ghz_bell_probe.py`](../code/python/unified_ghz_bell_probe.py) · [`../evidence/unified_ghz_bell_probe_receipt.json`](../evidence/unified_ghz_bell_probe_receipt.json)

@@ -1,6 +1,6 @@
 # Finite to Continuum in Omega Codex (`ANA-000` to Continuum)
 
-**[Read the monograph](paper.md)** or start with the [program reading line](ana_000_to_continuum.md). Follow either the [actual-state question](paper.md#owe-10) or the [source of an error bound](paper.md#answer-gap). The [claim ledger](paper_claim_ledger.md) connects each proof and countermodel (`P01`–`P38`) to its sources and 11 Lean receipts, and the [DAG chapter](../../../dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md) records where the original eight results landed.
+**[Read the monograph](paper.md)** or start with the [program reading line](ana_000_to_continuum.md). Follow either the [actual-state question](paper.md#owe-10) or the [source of an error bound](paper.md#answer-gap). The [claim ledger](paper_claim_ledger.md) connects each proof and countermodel (`P01`–`P38`) to its sources and 11 Lean receipts, and the [DAG chapter](../../dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md) records where the original eight results landed.
 
 ## Contents
 
@@ -25,8 +25,8 @@
 Run from the repository root with Python 3.12 (standard library only):
 
 ```text
-python experiments/hamilton_noether_sources/ana_000_to_continuum/check_monograph.py
-python -m unittest discover -s experiments/hamilton_noether_sources/ana_000_to_continuum -p test_monograph.py -v
+python experiments/ana_000_to_continuum/check_monograph.py
+python -m unittest discover -s experiments/ana_000_to_continuum -p test_monograph.py -v
 ```
 
 For a change of claim, edit its proof or countermodel in [paper.md](paper.md), keep its permanent claim ID in [paper_claim_ledger.md](paper_claim_ledger.md), and update this edition summary.

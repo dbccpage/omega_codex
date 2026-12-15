@@ -21,8 +21,8 @@ Covers:
    schedules, semantic-mutant rejection, and M1b swarm receipt custody verification.
 
 Usage from repository root:
-    py -3.12 experiments/chalmers/code/python/continuing_correction_audit.py -v
-    py -3.12 experiments/chalmers/code/python/continuing_correction_audit.py --write-receipt
+    py -3.12 experiments/ana_000_to_chalmers/code/python/continuing_correction_audit.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/continuing_correction_audit.py --write-receipt
 """
 
 from __future__ import annotations
@@ -712,7 +712,7 @@ def verify_m1b_swarm_receipt_offline(
 
     manifest_rel = data.get("manifest_relpath")
     manifest_sha = data.get("manifest_sha256")
-    if manifest_rel != "experiments/chalmers/manifests/m1b_swarm_manifest.json":
+    if manifest_rel != "experiments/ana_000_to_chalmers/manifests/m1b_swarm_manifest.json":
         raise ValueError(f"Unexpected manifest_relpath: {manifest_rel!r}")
     manifest_disk = repo_root / manifest_rel
     if not manifest_disk.is_file():
@@ -1160,7 +1160,7 @@ def write_receipt(receipt_path: Path = DEFAULT_RECEIPT_PATH) -> dict[str, object
         "schema": "omega_codex.chalmers.continuing_correction_audit.v1",
         "status": "PASS",
         "checked_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "command": "py -3.12 experiments/chalmers/code/python/continuing_correction_audit.py -v",
+        "command": "py -3.12 experiments/ana_000_to_chalmers/code/python/continuing_correction_audit.py -v",
         "python_version": platform.python_version(),
         "arithmetic_domain": "exact_int_bool_fraction_only",
         "zero_non_exact_ast_verified": True,
