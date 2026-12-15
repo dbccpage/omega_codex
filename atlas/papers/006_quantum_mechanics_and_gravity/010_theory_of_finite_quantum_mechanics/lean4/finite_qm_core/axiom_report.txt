@@ -1,13 +1,13 @@
 CODA-theory_of_finite_quantum_mechanics axiom dependency report
-Verification date: 2026-12-11
+Verification date: 2026-12-15
 Lean toolchain: leanprover/lean4:v4.35.0
 Build command: lake build
-Inspection result: actual #print axioms output from successful Lean invocation(s).
-Scope: Named declaration census for FiniteQM (lean4/finite_qm_core/FiniteQM.lean, Witnesses.lean, ObserverQM.lean, EverettAndSlit.lean).
-Declarations listed: 37
-Declarations with no axioms: 25
-Note: The named census was replayed on 2026-12-11 with lake build and lake env lean Census.lean under leanprover/lean4:v4.35.0. rotation_population_split depends on no axioms. The other dependency lines matched that replay.
-Declarations with axiom dependencies: 12
+Inspection result: contributor-reported #print axioms output from the 2026-12-15 invocation; not independently replayed on the reviewed repository tree.
+Scope: Named declaration census for FiniteQM (lean4/finite_qm_core/FiniteQM.lean, Witnesses.lean, ObserverQM.lean, EverettAndSlit.lean, ExternalGates.lean).
+Declarations listed: 48
+Declarations with no axioms: 35
+Note: The contributor reports replay on 2026-12-15 with lake build and lake env lean Census.lean under leanprover/lean4:v4.35.0. rotation_population_split depends on no axioms. The ExternalGates additions use only propext and Quot.sound, or no axioms. The other dependency lines matched that replay.
+Declarations with axiom dependencies: 13
 Distinct axioms: Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._native.native_decide.ax_1_1, propext
 
 'l1_total_is_sum_of_born_values' depends on axioms: [propext, Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._native.native_decide.ax_1_1]
@@ -47,3 +47,14 @@ Distinct axioms: Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._n
 'rotation_population_split' does not depend on any axioms
 'eraser_marginals_sum_flat' depends on axioms: [propext, Quot.sound]
 'coherent_reversal_restores_offdiag' does not depend on any axioms
+'cnot_is_an_involution' does not depend on any axioms
+'hadamard_first_doubles' depends on axioms: [propext, Quot.sound]
+'hadamard_first_on_ket00' does not depend on any axioms
+'epr_circuit_bell_amplitude' does not depend on any axioms
+'product_amplitude_is_local_hadamard' does not depend on any axioms
+'bell_amplitude_differs_from_product_amplitude' does not depend on any axioms
+'bell_population_is_fixed_points' does not depend on any axioms
+'product_population_is_fixed_points' does not depend on any axioms
+'bell_born_weights' does not depend on any axioms
+'product_born_weights' does not depend on any axioms
+'bell_and_product_weights_differ' does not depend on any axioms

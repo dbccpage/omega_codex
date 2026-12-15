@@ -7,6 +7,10 @@
 
 This package contains the consolidated **Theory of Finite Quantum Mechanics (TFQM)** monograph (`paper.md`), claim ledger (`paper_claim_ledger.md`), provenance log (`paper_change_log.md`), equation spine (`paper_math_spine.md`, `paper_math_spine.json`), companion expositions and integrated `docs/sources/` reading chains, standalone Lean 4.35.0 kernel (`lean4/finite_qm_core/FiniteQM.lean`), standalone Rust verification crate (`code/rust/finite_qm/`), standalone exact-integer Rust controls (`code/rust/review_controls.rs`, `code/rust/sign_controls.rs`), and relocated Python controls (`code/python/`).
 
+## Formalization
+
+The [standalone FiniteQM package](lean4/finite_qm_core/FiniteQM.lean) includes [ExternalGates](lean4/finite_qm_core/FiniteQM/ExternalGates.lean), an integer-amplitude reconstruction of two preparation circuits. The recorded axiom census is contributor-reported evidence, not an independent replay on this review revision. Open obligations remain open.
+
 ## Scope and Limitations
 
 Passing package checks establishes byte integrity and exact finite algebraic consistency on the declared discrete cases and mechanized Lean declarations. It does not establish continuum Hilbert space, continuum QED/QCD, continuum quantum gravity, or unstated physical interpretations. Where results depend on external terms (such as Born uniqueness, Gleason continuity, CPTP lifting, or product-rule derivations), those terms and scope fences are named explicitly in `paper.md` and `paper_claim_ledger.md`.
@@ -31,7 +35,7 @@ The FQ companion distinguishes a Born value for specified weights from uniquenes
 - `paper_change_log.md` — Relocation, integration, and verification provenance log.
 - `paper_math_spine.md`, `paper_math_spine.json` — Canonical equation spine extracted via Pandoc AST.
 - `docs/` — Companion expositions (`finite_carriers_to_born.md`, `finite_dynamics_and_action.md`, `finite_quantum_mechanics.md`, `observer_qm_l1_l2_regimes.md`), frozen v0.55.0 historical ledger (`finite_quantum_mechanics_claim_ledger.md`), metadata sheets (`descriptions.md`, `keywords.md`, `references.md`, `fsp_references.md`, `claim_code_map.yaml`, `lean_claim_map.md`), and integrated reading chains/sources (`docs/sources/`).
-- `lean4/finite_qm_core/` — Standalone Lean 4.35.0 `FiniteQM` kernel (`FiniteQM.lean`, `FiniteQM/Witnesses.lean`, `FiniteQM/Fences.lean`, `FiniteQM/ObserverQM.lean`, `FiniteQM/EverettAndSlit.lean`, `claim_join.json`, `Census.lean`, `axiom_report.txt`).
+- `lean4/finite_qm_core/` — Standalone Lean 4.35.0 `FiniteQM` kernel (`FiniteQM.lean`, `FiniteQM/Witnesses.lean`, `FiniteQM/Fences.lean`, `FiniteQM/ObserverQM.lean`, `FiniteQM/EverettAndSlit.lean`, `FiniteQM/ExternalGates.lean`, `claim_join.json`, `Census.lean`, `axiom_report.txt`).
 - `code/rust/finite_qm/` — Standalone stdlib Rust verification crate (`finite_qm_witness`, `dag_check`, `lean_join_check`).
 - `code/rust/` — Standalone exact-integer controls (`review_controls.rs`, `sign_controls.rs`).
 - `code/python/` — 24 Python modules (10 stdlib-only runnable scripts, including `observer_qm_witness.py`, `everettian_deutsch_wallace_control.py`, `double_slit_complementarity_control.py`, and `wdp_generator_crosswalk_control.py`, plus 13 `finite_qm`-dependent scripts and the library `exact_carriers.py`).
