@@ -2,7 +2,7 @@
 
 *(Archived historical companion reference sheet preserved from `docs/references.md` during the 2026-12-07 TFQM package consolidation; relative links repaired for the current repository layout. For the Theory of Finite Quantum Mechanics bibliography and claim-reference index, see [`docs/references.md`](references.md).)*
 
-Companion to [fermion_sign_on_finite_graphs.md](../../004_sign_problem_fermions/fermion_sign_on_finite_graphs.md). The paper names no file; this page does.
+Companion to [paper.md](../../004_sign_problem_fermions/paper.md#part-iii-the-fermion-sign-on-finite-graphs). The paper names no file; this page does.
 
 ## Records
 

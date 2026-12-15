@@ -2,6 +2,8 @@
 
 Date: 2026-10-02. Version: 2.5.0. AuthorityEffect: None.
 
+On 15 December 2026 this ledger became the claim ledger of [paper.md](paper.md). The 2 October rows stay. `FSP-SWITCHING-NORMAL-FORM` and `FSP-EFFICIENT-SAMPLING-OBLIGATIONS` are the named claims in that paper which were not already rows. Where the 21 October 2026 Unified DAG audit is lower than a source label, the audited status is the current disposition.
+
 **Withdrawal in place.** Earlier generic GIN/Hubbard and advanced-physics interpretations are withdrawn or narrowed below. The exact previous statements remain under `withdrawal_or_scope_correction` in [claim_ledger.yaml](claim_ledger.yaml). A Lean declaration reference is not a proof that a Python model or a physical interpretation implements it.
 
 | Claim | Status | Current statement |
@@ -43,6 +45,8 @@ Date: 2026-10-02. Version: 2.5.0. AuthorityEffect: None.
 | **ORIGIN-001** — Conditional signed-transport Hamiltonian | ConditionalTheoremAndFiniteEvidence | The pinned post-seal hopping comparison can be coupled to positive edge magnitudes and diagonal energies to define a self-adjoint Hamiltonian. Odd configuration cycles give negative individual shifted-series terms. Vertex sign-gauge removal exists iff every configuration cycle is even. |
 | **HUBBARD-003** — Exact particle-number numerator | ConditionalIdentityAndFiniteEvidence | SQL logarithmic differentiation of the determinant fold preserves zero-determinant derivative terms and yields total number (1/L) dlogZ/dlogz for L slices. The half-filled ring gives exactly four; two-site repulsive and attractive number numerators equal independent full-Fock traces. |
 | **HUBBARD-004** — Dedicated Fermi-Hubbard research package deposit | PackageDepositScope | Full relational schema, dual-number observables, and automated reproducibility tests deposited in hubbard_sign_problem/ passing two-way manifest verification. |
+| **FSP-SWITCHING-NORMAL-FORM** — Vertex sign gauge for closed terms | Open | The sign of a closed term is a property of the supplied magnitudes, parities, and representation. Vertex sign gauges remove all negative entries exactly when every configuration cycle is even. Trotter slicing and its error are separate. The triangle instance of binary graph switching is NF-002. |
+| **FSP-EFFICIENT-SAMPLING-OBLIGATIONS** — Separate the four questions | Open | For a stated model family and input encoding, exact finite identities, protected sign-free representations, efficient samplers, and worst-case hardness are separate obligations. |
 
 ## Cross-cutting corrections
 

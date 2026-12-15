@@ -7882,8 +7882,6 @@ atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/gi
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/hamiltonian_origin.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/sql_meron_hubbard.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_problem.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/lean4/ContainerlessSignPushforward.lean	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/lean4/FermionGinCore.lean	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/lean4/FermionSignAll.lean	atlas-archive		no-direct-reference		
@@ -7892,11 +7890,9 @@ atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/lean4/M
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/lean4/MeronClusterInvolution.lean	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/lean4/NormalFormLaws.lean	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/lean4/regge_wdw_core.lean	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign_claim_ledger.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_of_finite_fsp.jsonl	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_of_finite_fsp.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_of_finite_fsp_audit.jsonl	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/paper.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/paper_change_log.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/paper_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/__init__.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/adjacency.py	atlas-archive		no-direct-reference		
