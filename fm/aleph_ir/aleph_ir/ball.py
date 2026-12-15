@@ -407,6 +407,8 @@ def main(argv=None):
     run_parser.add_argument("--module", action="append", default=None,
                             help="limit the build to these modules and their corpus imports")
     run_parser.add_argument("--limit", type=int, default=None)
+    run_parser.add_argument("--budget-seconds", type=float, default=None)
+    run_parser.add_argument("--pack-byte-cap", type=int, default=None)
     verify_parser = sub.add_parser("verify")
     verify_parser.add_argument("--out", default=None)
     verify_parser.add_argument("--archive", default=None)
@@ -422,6 +424,8 @@ def main(argv=None):
     resume_parser.add_argument("--module-root", default=None)
     resume_parser.add_argument("--module", action="append", default=None)
     resume_parser.add_argument("--limit", type=int, default=None)
+    resume_parser.add_argument("--budget-seconds", type=float, default=None)
+    resume_parser.add_argument("--pack-byte-cap", type=int, default=None)
     inventory_parser = sub.add_parser("inventory")
     inventory_parser.add_argument("--repo", required=True)
     inventory_parser.add_argument("--out", required=True)

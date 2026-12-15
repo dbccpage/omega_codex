@@ -24,6 +24,7 @@ from .index import connect, ingest_records, init_db, upsert_module_build
 from .inventory import (
     canon_module,
     dependency_fingerprint,
+    module_components,
     module_of,
     parse_imports,
 )
@@ -35,9 +36,9 @@ NORMAL_FORM = "AlephIR.BallNormalForm"
 TOOLCHAIN = "4.33.0"
 EXPORTER = "fm/aleph_ir/lean/ExportIR.lean"
 BUILD_LABEL = "direct-lean-4.33.0"
-END_LOCAL = "2026-12-15T06:00:00-05:00"
-REPLAY_RESERVE_S = 44 * 60
+DEFAULT_RUNTIME_BUDGET_S = 6 * 60 * 60
 DISK_FLOOR = 2 * 1024 ** 3
+RUN_SCHEMA = "aleph_ir.ball.run/v1"
 PACK_BYTE_CAP = 80 * 1024 * 1024
 INDEX_BYTE_CAP = 1024 ** 3
 FIELDS = (
@@ -63,6 +64,198 @@ class ProductionRefusal(Exception):
         super().__init__(code if not detail else f"{code}: {detail}")
         self.code = code
         self.detail = detail
+
+
+def budget_exhausted(started_at, now, budget_s=None) -> bool:
+    """Wall-clock budget from the run start. A calendar date is not a stop."""
+    limit = DEFAULT_RUNTIME_BUDGET_S if budget_s is None else budget_s
+    return float(now) >= float(started_at) + float(limit)
+
+
+def environment_digest(env: dict) -> str:
+    """Digest of the Lean environment bindings that change an export."""
+    keys = ("ELAN_TOOLCHAIN", "LEAN_PATH", "LEAN_SYSROOT")
+    lines = [f"{key}={env.get(key, '')}" for key in keys]
+    return hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()
+
+
+def resume_reuse_decision(stored, *, exporter_digest, dependency_digest,
+                          environment_digest, artifact_digest) -> dict:
+    """Accept reuse only when exporter, dependency, environment, and artifact
+    content digests match. An existing path or an exporter path string is
+    not a match."""
+    reasons = []
+    current = {
+        "exporter": exporter_digest,
+        "dependency": dependency_digest,
+        "environment": environment_digest,
+        "artifact": artifact_digest,
+    }
+    for label, value in current.items():
+        if stored.get(f"{label}_digest") != value:
+            reasons.append(f"{label}-digest")
+    path_only = bool(stored.get("jsonl") or stored.get("exporter")) and (
+        "artifact_digest" not in stored or "exporter_digest" not in stored)
+    return {"accept": not reasons, "reasons": reasons, "path_only": path_only}
+
+
+def module_export_identity(name: str) -> dict:
+    """Structured module identity. Distinct component lists stay distinct
+    after a flatten that would otherwise share one filename."""
+    canon = canon_module(name)
+    digest = hashlib.sha256(canon.encode("utf-8")).hexdigest()
+    return {
+        "canon": canon,
+        "components": list(module_components(name)),
+        "digest": digest,
+        "flat": name.replace("«", "").replace("»", "").replace(".", "_"),
+        "jsonl": f"export/{digest}.jsonl",
+        "log": f"logs/{digest}.compile.log",
+    }
+
+
+def verification_report(*, byte_integrity, record_reconstruction, kernel_replay,
+                        mathematical_equivalence, independent_process,
+                        independent_implementation) -> dict:
+    """Byte integrity, reconstruction, kernel replay, and mathematical
+    equivalence are separate. An independent process is not an
+    independently implemented verifier."""
+    byte_integrity = bool(byte_integrity)
+    record_reconstruction = bool(record_reconstruction)
+    kernel_replay = bool(kernel_replay)
+    mathematical_equivalence = bool(mathematical_equivalence)
+    digest_only = (byte_integrity and not record_reconstruction
+                   and not kernel_replay and not mathematical_equivalence)
+    full = (byte_integrity and record_reconstruction and kernel_replay
+            and mathematical_equivalence)
+    return {
+        "byte_integrity": byte_integrity,
+        "record_reconstruction": record_reconstruction,
+        "kernel_replay": kernel_replay,
+        "mathematical_equivalence": mathematical_equivalence,
+        "digest_only": digest_only,
+        "full_verification": full,
+        "independent_process": bool(independent_process),
+        "independent_implementation": bool(independent_implementation),
+    }
+
+
+def digest_only_refusal() -> dict:
+    report = verification_report(
+        byte_integrity=False,
+        record_reconstruction=False,
+        kernel_replay=False,
+        mathematical_equivalence=False,
+        independent_process=False,
+        independent_implementation=False,
+    )
+    report["digest_only"] = True
+    report["full_verification"] = False
+    report["ok"] = False
+    report["reasons"] = ["digest-only"]
+    report["authority_effect"] = "None"
+    return report
+
+
+def archive_contract_problems(archive: dict) -> list:
+    """Schema, declared count, toolchain, and authority are part of the
+    archive contract. Record reconstruction does not replace them."""
+    reasons = []
+    if archive.get("schema") != SCHEMA:
+        reasons.append("schema")
+    if archive.get("encoding") == "literal":
+        actual = len(archive.get("records") or [])
+    else:
+        actual = len(archive.get("declarations") or [])
+    if archive.get("declaration_count") != actual:
+        reasons.append("declared-count")
+    toolchain = archive.get("toolchain")
+    if not isinstance(toolchain, str) or not toolchain.strip():
+        reasons.append("toolchain")
+    if archive.get("authority_effect") != "None":
+        reasons.append("authority")
+    return reasons
+
+
+def manifest_inventory_problems(items, inventory) -> dict:
+    """The manifest must cover the selected current inventory. A missing
+    shard and a shard whose digest differs are refusals."""
+    present = {}
+    for item in items:
+        present.setdefault(item.get("module"), item)
+    missing = []
+    stale = []
+    for row in inventory:
+        module = row["module"]
+        got = present.get(module)
+        if got is None:
+            missing.append(module)
+            continue
+        if got.get("sha256") != row.get("sha256") or got.get("bytes") != row.get("bytes"):
+            stale.append(module)
+    return {"ok": not missing and not stale, "missing": missing, "stale": stale}
+
+
+def exceeds_pack_budget(sizes, cap) -> bool:
+    total = 0
+    for size in sizes:
+        total += int(size)
+        if total > int(cap):
+            return True
+    return False
+
+
+def _package_name_toml(text: str) -> str:
+    for line in text.splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#") or "=" not in stripped:
+            continue
+        key, value = stripped.split("=", 1)
+        if key.strip() == "name":
+            return value.strip().strip('"').strip("'")
+    return ""
+
+
+def _package_name_lean(text: str) -> str:
+    for line in text.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("package "):
+            parts = stripped.split()
+            if len(parts) >= 2:
+                return parts[1].strip('"').strip("'")
+    return ""
+
+
+def package_ownership(source: Path, stop: Path) -> dict:
+    """Package name and pinned toolchain from the lakefile and
+    lean-toolchain that own ``source``. An absent lakefile stays an empty
+    package. The name Aleph is not filled in."""
+    package = ""
+    toolchain = ""
+    stop_resolved = Path(stop).resolve()
+    current = Path(source).resolve()
+    if current.is_file():
+        current = current.parent
+    seen = set()
+    while current not in seen:
+        seen.add(current)
+        if not package:
+            toml = current / "lakefile.toml"
+            lean = current / "lakefile.lean"
+            if toml.is_file():
+                package = _package_name_toml(toml.read_text(encoding="utf-8"))
+            elif lean.is_file():
+                package = _package_name_lean(lean.read_text(encoding="utf-8"))
+        if not toolchain:
+            pin = current / "lean-toolchain"
+            if pin.is_file():
+                toolchain = pin.read_text(encoding="utf-8").strip()
+        if current == stop_resolved or current.parent == current:
+            break
+        if stop_resolved != current and stop_resolved not in current.parents:
+            break
+        current = current.parent
+    return {"package": package, "pinned_toolchain": toolchain}
 
 
 def dumps(obj) -> str:
@@ -400,13 +593,22 @@ def verify_archive(archive_path, reference_path) -> dict:
         reference = load_jsonl(Path(reference_path))
         unpacked = unpack_records(archive)
     except ProductionRefusal as exc:
+        report = verification_report(
+            byte_integrity=False, record_reconstruction=False,
+            kernel_replay=False, mathematical_equivalence=False,
+            independent_process=False, independent_implementation=False)
         return {"ok": False, "reasons": [exc.code], "detail": exc.detail,
-                "digest_only": False}
+                "full_verification": False, **report}
     except (OSError, json.JSONDecodeError) as exc:
+        report = verification_report(
+            byte_integrity=False, record_reconstruction=False,
+            kernel_replay=False, mathematical_equivalence=False,
+            independent_process=False, independent_implementation=False)
         return {"ok": False, "reasons": ["corrupt-archive"], "detail": str(exc),
-                "digest_only": False}
+                "full_verification": False, **report}
     left = [canon_record(row) for row in reference]
     right = [canon_record(row) for row in unpacked]
+    reasons.extend(archive_contract_problems(archive))
     if len(left) != len(right):
         reasons.append("count-mismatch")
     mismatched = []
@@ -415,13 +617,23 @@ def verify_archive(archive_path, reference_path) -> dict:
             mismatched.append(src.get("name") or str(index))
     if mismatched:
         reasons.append("record-mismatch")
+    reconstructed = "record-mismatch" not in reasons and "count-mismatch" not in reasons
+    report = verification_report(
+        byte_integrity=reconstructed and not reasons,
+        record_reconstruction=reconstructed,
+        kernel_replay=False,
+        mathematical_equivalence=False,
+        independent_process=False,
+        independent_implementation=False,
+    )
     return {
         "ok": not reasons,
         "reasons": reasons,
         "mismatched": mismatched[:20],
         "declarations": len(right),
-        "digest_only": False,
         "reference_declarations": len(left),
+        "full_verification": False,
+        **report,
     }
 
 
@@ -672,36 +884,68 @@ def _state_path(out: Path) -> Path:
     return out / "run_state.json"
 
 
+def checkpoint_resume_valid(path: Path) -> bool:
+    """A torn or partial checkpoint is not a resume source."""
+    path = Path(path)
+    if not path.is_file():
+        return False
+    text = path.read_text(encoding="utf-8")
+    if not text.endswith("\n"):
+        return False
+    try:
+        state = json.loads(text)
+    except json.JSONDecodeError:
+        return False
+    return (isinstance(state, dict) and state.get("schema") == RUN_SCHEMA
+            and state.get("checkpoint") == "complete")
+
+
+def _fresh_state() -> dict:
+    return {"schema": RUN_SCHEMA, "modules": {}, "order_exported": [],
+            "checkpoint": "complete"}
+
+
 def _load_state(out: Path) -> dict:
     path = _state_path(out)
     if not path.is_file():
-        return {"schema": "aleph_ir.ball.run/v1", "modules": {}, "order_exported": []}
+        return _fresh_state()
+    if not checkpoint_resume_valid(path):
+        raise ProductionRefusal("torn-checkpoint", str(path))
     return json.loads(path.read_text(encoding="utf-8"))
 
 
 def _save_state(out: Path, state: dict) -> None:
-    _state_path(out).write_text(dumps(state) + "\n", encoding="utf-8", newline="\n")
+    state["schema"] = RUN_SCHEMA
+    state["checkpoint"] = "complete"
+    path = _state_path(out)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".tmp")
+    temporary.write_text(dumps(state) + "\n", encoding="utf-8", newline="\n")
+    os.replace(temporary, path)
 
 
-def _reuse_key(info, fingerprint, lean_version):
+def _reuse_key(info, fingerprint, lean_version, *, exporter_digest,
+               environment_digest):
     payload = {
         "source": info["sha256"],
         "closure": fingerprint,
         "toolchain": lean_version,
         "options": ["lean", "-o"],
-        "exporter": EXPORTER,
+        "exporter_digest": exporter_digest,
+        "environment_digest": environment_digest,
         "export_flags": ["--include-proofs"],
         "format": FORMAT_VERSION,
     }
     return hashlib.sha256(dumps(payload).encode("utf-8")).hexdigest()
 
 
-def _ingest(db_path, module, rows, info, fingerprint, lean_version):
+def _ingest(db_path, module, rows, info, fingerprint, lean_version, *,
+            package, pinned_toolchain):
     conn = connect(str(db_path))
     init_db(conn)
     build_id = upsert_module_build(
-        conn, module, source_sha256=info["sha256"], package="Aleph",
-        import_closure_digest=fingerprint, pinned_toolchain=TOOLCHAIN,
+        conn, module, source_sha256=info["sha256"], package=package,
+        import_closure_digest=fingerprint, pinned_toolchain=pinned_toolchain,
         checked_toolchain=lean_version, compile_status="ok",
         extraction_status="ok")
     records = []
@@ -914,15 +1158,6 @@ def _premise_check(out: Path, module_root: Path, env) -> dict:
     }
 
 
-def _end_reached(now=None) -> bool:
-    # Concrete cap: 06:00 Eastern on 2026-12-15, with the last 44 minutes
-    # held for replay. Compared as an absolute timestamp.
-    cap = time.mktime((2026, 12, 15, 6, 0, 0, 0, 0, -1))
-    # mktime is local. The machine is Eastern. Hold back the reserve.
-    current = now if now is not None else time.time()
-    return current >= cap - REPLAY_RESERVE_S
-
-
 def _hash_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as handle:
@@ -944,6 +1179,8 @@ def _exported_byte_count(out: Path, state: dict) -> int:
 
 
 def _verify_manifest(manifest_path: Path, out: Path) -> dict:
+    """Recompute shard digests in a second process. That process is not a
+    second implementation, and a hash match is not reconstruction."""
     script = (
         "import hashlib, json, sys\n"
         "from pathlib import Path\n"
@@ -952,15 +1189,17 @@ def _verify_manifest(manifest_path: Path, out: Path) -> dict:
         "bad = []\n"
         "for item in manifest['modules']:\n"
         "    path = root / item['jsonl']\n"
+        "    if not path.is_file():\n"
+        "        bad.append(item['module'])\n"
+        "        continue\n"
         "    digest = hashlib.sha256()\n"
         "    with path.open('rb') as handle:\n"
         "        for chunk in iter(lambda: handle.read(1048576), b''):\n"
         "            digest.update(chunk)\n"
         "    if digest.hexdigest() != item['sha256'] or path.stat().st_size != item['bytes']:\n"
         "        bad.append(item['module'])\n"
-        "print(json.dumps({'ok': not bad, 'modules': len(manifest['modules']),"
-        "'mismatched': bad[:20], 'digest_only': False,"
-        "'reconstruction': 'sha256-of-jsonl', 'independent_process': True}))\n"
+        "print(json.dumps({'hash_ok': not bad, 'modules': len(manifest['modules']),"
+        "'mismatched': bad[:20]}))\n"
     )
     proc = subprocess.run(
         [sys.executable, "-c", script, str(manifest_path), str(out)],
@@ -968,31 +1207,89 @@ def _verify_manifest(manifest_path: Path, out: Path) -> dict:
     try:
         payload = json.loads(proc.stdout.decode("utf-8"))
     except json.JSONDecodeError:
-        payload = {"ok": False, "reasons": ["verify-output"],
+        payload = {"hash_ok": False, "reasons": ["verify-output"],
                    "detail": proc.stderr.decode("utf-8", "replace")[:500]}
+    hash_ok = bool(payload.get("hash_ok"))
+    payload.update(verification_report(
+        byte_integrity=hash_ok,
+        record_reconstruction=False,
+        kernel_replay=False,
+        mathematical_equivalence=False,
+        independent_process=True,
+        independent_implementation=False,
+    ))
+    payload["ok"] = hash_ok
+    payload["full_verification"] = False
     payload["exit"] = proc.returncode
     return payload
 
 
-def _finish_sharded(out, state, repo, module_root, env, lean_version, roots) -> tuple:
-    """Hash each exported JSONL instead of loading the estate into one archive."""
+def classify_shards(state, out: Path) -> dict:
+    """Build shard rows for the selected current inventory. Missing files
+    and digest mismatches are recorded. They are not skipped."""
+    modules = state.get("modules") or {}
+    selected = state.get("selected_inventory")
+    if selected is None:
+        selected = list(state.get("order_exported") or [])
+    missing = []
+    stale = []
     items = []
-    for module in state.get("order_exported") or []:
-        info = (state.get("modules") or {}).get(module) or {}
+    inventory = []
+    for module in selected:
+        info = modules.get(module) or {}
         rel = info.get("jsonl")
-        if not rel:
+        path = out / rel if rel else None
+        if path is None or not path.is_file():
+            missing.append(module)
             continue
-        path = out / rel
-        if not path.is_file():
+        digest = _hash_file(path)
+        size = path.stat().st_size
+        expected = info.get("artifact_digest")
+        if expected and expected != digest:
+            stale.append(module)
             continue
         items.append({
             "module": module,
             "jsonl": rel,
-            "sha256": _hash_file(path),
-            "bytes": path.stat().st_size,
+            "sha256": digest,
+            "bytes": size,
             "declarations": info.get("declarations") or 0,
             "theorem_bodies": info.get("theorem_bodies") or 0,
         })
+        inventory.append({"module": module, "sha256": digest, "bytes": size})
+    for module in missing:
+        inventory.append({"module": module, "sha256": None, "bytes": None})
+    coverage = manifest_inventory_problems(items, inventory)
+    return {
+        "ok": not missing and not stale and coverage["ok"],
+        "missing": missing,
+        "stale": stale,
+        "items": items,
+        "coverage": coverage,
+    }
+
+
+def _finish_sharded(out, state, repo, module_root, env, lean_version, roots) -> tuple:
+    """Hash each exported JSONL instead of loading the estate into one archive."""
+    classified = classify_shards(state, out)
+    if not classified["ok"]:
+        counts = _counts(state)
+        payload = {
+            "schema": SCHEMA,
+            "normal_form": NORMAL_FORM,
+            "authority_effect": "None",
+            "ok": False,
+            "full_verification": False,
+            "reasons": ["manifest-incomplete"],
+            "missing": classified["missing"],
+            "stale": classified["stale"],
+            "counts": counts,
+            "stopped": state.get("stopped"),
+        }
+        (out / "result.json").write_text(dumps(payload) + "\n", encoding="utf-8", newline="\n")
+        _save_state(out, state)
+        return 1, payload
+    items = classified["items"]
     manifest = {
         "schema": "aleph_ir.ball.manifest/v1",
         "normal_form": NORMAL_FORM,
@@ -1029,6 +1326,7 @@ def _finish_sharded(out, state, repo, module_root, env, lean_version, roots) -> 
         "verify": verify,
         "premise_check": premise,
         "search": {"deferred": "disk", "verified_pairs": 0},
+        "full_verification": False,
         "stopped": state.get("stopped"),
         "command": "python ballc.py verify --archive <archive> --reference <reference>",
     }
@@ -1038,7 +1336,8 @@ def _finish_sharded(out, state, repo, module_root, env, lean_version, roots) -> 
 
 
 def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
-                   resume) -> tuple:
+                   resume, budget_s=None, pack_byte_cap=None, started_at=None,
+                   now=None) -> tuple:
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     repo = Path(repo) if repo else Path(__file__).resolve().parents[3]
@@ -1046,6 +1345,28 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
     if not module_root_path.is_absolute():
         module_root_path = repo / module_root_path
     state = _load_state(out)
+    started = time.time() if started_at is None else started_at
+    budget = DEFAULT_RUNTIME_BUDGET_S if budget_s is None else budget_s
+    cap = PACK_BYTE_CAP if pack_byte_cap is None else pack_byte_cap
+
+    def clock():
+        return time.time() if now is None else now
+
+    if budget_exhausted(started, clock(), budget):
+        state["stopped"] = "runtime-budget"
+        state["runtime_budget_s"] = budget
+        payload = {
+            "schema": SCHEMA,
+            "ok": False,
+            "full_verification": False,
+            "reasons": ["runtime-budget"],
+            "stopped": "runtime-budget",
+            "runtime_budget_s": budget,
+            "authority_effect": "None",
+        }
+        (out / "result.json").write_text(dumps(payload) + "\n", encoding="utf-8", newline="\n")
+        _save_state(out, state)
+        return 1, payload
     if resume and not roots:
         roots = state.get("roots") or []
     if not roots and not jsonl_paths:
@@ -1089,22 +1410,38 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
         _requeue_resolved_prefix(state, out)
         failed = {name for name, row in state["modules"].items() if row.get("status") == "failed"}
         processed = 0
+        exporter_digest = _hash_file(export_lean) if export_lean.is_file() else "missing"
+        env_digest = environment_digest(env)
+        state["exporter_digest"] = exporter_digest
+        state["environment_digest"] = env_digest
         for module in order:
             if limit is not None and processed >= limit:
                 state["modules"].setdefault(module, {"status": "pending", "declarations": 0,
                                                     "theorem_bodies": 0})
                 continue
-            if _end_reached():
-                state["stopped"] = "time-cap"
+            if budget_exhausted(started, clock(), budget):
+                state["stopped"] = "runtime-budget"
                 break
             if shutil.disk_usage(out).free < DISK_FLOOR:
                 state["stopped"] = "disk-pressure"
                 break
             info = files[module]
-            key = _reuse_key(info, fingerprints[module], lean_version)
+            key = _reuse_key(
+                info, fingerprints[module], lean_version,
+                exporter_digest=exporter_digest, environment_digest=env_digest)
             previous = state["modules"].get(module) or {}
-            if (previous.get("status") == "exported" and previous.get("reuse_key") == key
-                    and previous.get("jsonl") and (out / previous["jsonl"]).is_file()):
+            artifact_path = out / previous["jsonl"] if previous.get("jsonl") else None
+            artifact_digest = (_hash_file(artifact_path)
+                               if artifact_path is not None and artifact_path.is_file()
+                               else "missing")
+            decision = resume_reuse_decision(
+                previous,
+                exporter_digest=exporter_digest,
+                dependency_digest=fingerprints[module],
+                environment_digest=env_digest,
+                artifact_digest=artifact_digest,
+            )
+            if previous.get("status") == "exported" and decision["accept"]:
                 continue
             # An unchanged failure is not a second repair. A new source,
             # closure, or toolchain changes the key and allows one new attempt.
@@ -1128,7 +1465,8 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
                 }
                 continue
             processed += 1
-            log = out / "logs" / (module.replace("«", "").replace("»", "") + ".compile.log")
+            identity = module_export_identity(module)
+            log = out / identity["log"]
             ok, olean, error = _compile(module_root_path, info, olean_root, log, env)
             if not ok:
                 failed.add(module)
@@ -1139,7 +1477,7 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
                 }
                 _save_state(out, state)
                 continue
-            jsonl_rel = "export/" + module.replace("«", "").replace("»", "").replace(".", "_") + ".jsonl"
+            jsonl_rel = identity["jsonl"]
             jsonl_path = out / jsonl_rel
             export_log = log.with_suffix(".export.log")
             text, receipt, export_error = _export(
@@ -1193,12 +1531,15 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
                 _save_state(out, state)
                 continue
             index_status = "ok"
+            ownership = package_ownership(module_root_path / info["rel"], module_root_path)
             db_path = out / "index.sqlite"
             if db_path.is_file() and db_path.stat().st_size >= INDEX_BYTE_CAP:
                 index_status = "skipped-disk"
             else:
                 try:
-                    _ingest(db_path, module, rows, info, fingerprints[module], lean_version)
+                    _ingest(db_path, module, rows, info, fingerprints[module], lean_version,
+                            package=ownership["package"],
+                            pinned_toolchain=ownership["pinned_toolchain"])
                 except Exception as exc:
                     failed.add(module)
                     state["modules"][module] = {
@@ -1215,6 +1556,14 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
                 "status": "exported",
                 "compile": "ok",
                 "reuse_key": key,
+                "exporter_digest": exporter_digest,
+                "dependency_digest": fingerprints[module],
+                "environment_digest": env_digest,
+                "artifact_digest": _hash_file(jsonl_path),
+                "artifact_bytes": jsonl_path.stat().st_size,
+                "package": ownership["package"],
+                "pinned_toolchain": ownership["pinned_toolchain"],
+                "module_canon": identity["canon"],
                 "jsonl": jsonl_rel,
                 "olean": str(olean),
                 "declarations": len(rows),
@@ -1232,7 +1581,17 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
             state["modules"].setdefault(module, {
                 "status": "pending", "declarations": 0, "theorem_bodies": 0,
             })
-    if _exported_byte_count(out, state) > PACK_BYTE_CAP and not jsonl_paths:
+    exported_bytes = _exported_byte_count(out, state)
+    jsonl_sizes = []
+    if jsonl_paths:
+        for raw in jsonl_paths:
+            path = Path(raw)
+            if not path.is_file():
+                raise ProductionRefusal("missing-real-input", str(raw))
+            jsonl_sizes.append(path.stat().st_size)
+        if exceeds_pack_budget([exported_bytes, *jsonl_sizes], cap):
+            raise ProductionRefusal("pack-budget", str(cap))
+    elif exported_bytes > cap:
         return _finish_sharded(
             out, state, repo, module_root_path, env, lean_version, bool(roots))
     rows = []
@@ -1320,7 +1679,8 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
         "premise_check": premise,
         "verify": verify,
         "stopped": state.get("stopped"),
-        "end_local": END_LOCAL,
+        "runtime_budget_s": budget,
+        "full_verification": False,
         "command": "python ballc.py verify --archive <archive> --reference <reference>",
     }
     (out / "investigation.json").write_text(
@@ -1343,6 +1703,10 @@ def _independent_verify(repo: Path, archive: Path, reference: Path) -> dict:
                    "detail": proc.stderr.decode("utf-8", "replace")[:500]}
     payload["exit"] = proc.returncode
     payload["independent_process"] = True
+    payload["independent_implementation"] = False
+    payload["kernel_replay"] = False
+    payload["mathematical_equivalence"] = False
+    payload["full_verification"] = False
     return payload
 
 
@@ -1358,10 +1722,13 @@ def run_command(args) -> tuple:
             only=list(args.module or []),
             limit=args.limit,
             resume=resume,
+            budget_s=getattr(args, "budget_seconds", None),
+            pack_byte_cap=getattr(args, "pack_byte_cap", None),
         )
     except ProductionRefusal as exc:
         return 2 if exc.code in {"missing-real-input", "demo-receipt", "empty-export",
-                                 "wrong-toolchain", "digest-only"} else 1, {
+                                 "wrong-toolchain", "digest-only", "pack-budget",
+                                 "torn-checkpoint"} else 1, {
             "ok": False,
             "reasons": [exc.code],
             "detail": exc.detail,
@@ -1371,7 +1738,7 @@ def run_command(args) -> tuple:
 
 def verify_command(args) -> tuple:
     if getattr(args, "digest_only", False):
-        return 2, {"ok": False, "reasons": ["digest-only"], "authority_effect": "None"}
+        return 2, digest_only_refusal()
     archive = getattr(args, "archive", None)
     reference = getattr(args, "reference", None)
     out = getattr(args, "out", None)
