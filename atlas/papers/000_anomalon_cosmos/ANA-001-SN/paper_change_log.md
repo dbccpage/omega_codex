@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-15 — Manuscript reconciliation: abstract costs, two contracts, Q-01, Q-06, located owners, absent suite paths (`ANA-001-SN`)
+
+- **Quantities:** Near the `S(n)` convention, `P_n`, `S^n = g(P_n)`, `Lambda_n`, `E_n`, `k_n`, and `m` are named. `S^{n+1} = S^n` does not imply `P_{n+1} = P_n`. `same_repair_different_rule` stays one `Bool` readout.
+- **`Q-10`:** `Response.fresh` and the stage index `g` are abstract response costs, not a witnessed glyph collection. No third accounting system was added. `SnKernel.lean` was not edited.
+- **Contracts:** `SnKernel` feasibility preserves old report distinctions. `Aleph.ReportCapacity.LawfulLift` additionally asks for glyph embed, retract, forget, and the other fields in `0.1.5.0.0.ReportCapacity.lean`. The contracts are not identified. No converse theorem was found.
+- **`Q-08`:** On a `Tower`, `NovelSummary` only needs the current summary to differ from the prefix summaries given by `tower_mem_prefix`. `LengthSeparating` remains the hypothesis of `tower_novel`. No new Lean theorem was added.
+- **`Q-03`:** Stays open. The compiled bound remains `history_advances_le_image_gap`.
+- **`Q-01`:** Two questions. A weaker-map extension of an empty carrier can be expressed with supplied host structure. Whether `<>` itself generates the initial admission stays open.
+- **`Q-06`:** Names `realized_fiber_decode_iff`, `subtype_decoder_of_section`, `subtype_decoder_iff_fiber_constant`, both `listed_factor_exists` declarations, and `witness_carrying_image_has_decoder`. Constructive representative selection without a supplied section, listing, or source witness remains. The band is not closed.
+- **Owners:** The listed Aleph files are located owners, not declaration-by-declaration equivalence. The `SnCarrier` and `SnPresentation` namespace bodies match the Aleph copies compared. Paper-local `old_image_base` uses `decide_eq_true`. `fm/lean/Aleph/0.4.4.0.125.SnTheorems.lean` still uses `beq_self_eq_true`. The proof was not ported.
+- **Paths:** `docs/ANA-001_Sn_Suite.zip`, `docs/ANA-001_Sn.md`, `docs/sn_definition_and_review_notes.md`, `docs/signed_sum_audit.md`, `docs/sn.md`, and `education/README.md` are absent. Live manuscript links no longer tell the reader to unpack the zip. Present code entry points are `code/sn_single.py` and `code/test/test_sn_single.py`.
+- **§7:** The Gaussian-smoothed signed prime sum is not derived from `S(n)`. It is a downstream application. The section was not deleted.
+- **Not done:** No Lean edit, no new theorem, no build in this pass.
+
 ## 2026-12-15 — One `S(n)`, Rule I admission, image-gap bound, renewal sufficiency, Heron docstring, `old_image_base` (`ANA-001-SN`)
 
 - **`S(n)`:** §1.4's meaning is used in §6.1. `P_n` is the presentation, `S^n = g(P_n)` is glyph stock, and `k_n` is the fresh-glyph increment when `F` is nonempty. Established infeasibility sets `m_{A,c} = +∞` and does not supply a `k_n`. §1.7 adds `g_readmitted`. `readmit_live` already states `live' = surviving (live) 1 0` and `fresh' = fresh`. `SnAntiAdmission.lean` was not edited.
