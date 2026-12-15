@@ -3,7 +3,7 @@
     {
       "content_sha256": "c23996010254dc12c7e0eef2ea31f0b9ee4725c130228957f069224d181964fa",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.md",
       "role": "document_reference"
     },
     {

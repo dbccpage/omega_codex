@@ -7,7 +7,7 @@
       "file": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
       "kind": "lean_decl",
       "module": "PrimitiveDifference",
-      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts_primitive_difference_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "theorems": [
@@ -61,13 +61,13 @@
     {
       "content_sha256": "1995a79d840d1b6b58acaaea126edf445ded279e3861c4a03ab72c2b1e28d866",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
+      "path": "dag/derivations/01_pregenesis/der_01_evidence_symmetric_primitive_difference.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "7fb55c20bcba7c2ec39c87b5d2ef8ad90e17cd1c36c550b4dc0e2e8ed9603049",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md",
       "role": "document_reference"
     },
     {
@@ -103,7 +103,7 @@
     {
       "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],

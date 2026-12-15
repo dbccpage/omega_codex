@@ -8,7 +8,7 @@
       "file": "fm/lean/AnomalonCosmos/OccurrenceLadder.lean",
       "kind": "lean_decl",
       "module": "OccurrenceLadder",
-      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts_occurrence_ladder_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "946f8d0128b22a77ab3c39b398e2c96e813fe3ac3077f5eaacc5d576e5cc34ba",
       "theorems": [
@@ -101,13 +101,13 @@
     {
       "content_sha256": "c9d19d8eaf0e7eb4f8ba262b171978ae8c6a8255e181393966a08495744a30ef",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_occurrence_ladder.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     },
     {

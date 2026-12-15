@@ -3,7 +3,7 @@
     {
       "content_sha256": "ef6c8a3824af138928b01c419ec5e2cb6c0b1208c5b6c2b0fe0daa1e7dac4f11",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py",
       "role": "document_reference"
     },
     {

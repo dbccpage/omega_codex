@@ -3,7 +3,7 @@
     {
       "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
       "role": "document_reference"
     }
   ],

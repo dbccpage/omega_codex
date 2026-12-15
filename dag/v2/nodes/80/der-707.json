@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/Combinatorics/IncidenceLabelExchange.lean",
       "kind": "lean_decl",
       "module": "IncidenceLabelExchange",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/incidence_label_exchange_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_incidence_label_exchange_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "68397b0f86211c08b49f4eb6251562707f28c142ac4b1c734fdd9d7ad7f435bf",
       "theorems": [
@@ -56,7 +56,7 @@
     {
       "content_sha256": "dac9ca81e20ce1e21bd8d6274ab1b7db7e6f4a662009274c47264d8f7840ddac",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_codex_extension.md",
       "role": "document_reference"
     }
   ],

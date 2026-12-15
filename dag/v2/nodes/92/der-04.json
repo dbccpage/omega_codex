@@ -7,7 +7,7 @@
       "file": "fm/lean/AnomalonCosmos/MirrorNonIdentification.lean",
       "kind": "lean_decl",
       "module": "MirrorNonIdentification",
-      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts_mirror_non_identification_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
       "theorems": [
@@ -69,13 +69,13 @@
     {
       "content_sha256": "13d686952b60e2b0118713de39f2d140986b8c2d0aad99f303dfe0753bd504b2",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
+      "path": "dag/derivations/01_pregenesis/der_04_evidence_mirror_non_identification.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "e9d65e0a6fee74360938857d3d6698e3d4c0aaf433ed116361d2ff364c39f6c2",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_priced_containers.md",
       "role": "document_reference"
     },
     {
@@ -105,7 +105,7 @@
     {
       "content_sha256": "59d7c5d8ea936bf673a37c8877e9a22dd9a0032cbd2b3ec91587028c31894012",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],

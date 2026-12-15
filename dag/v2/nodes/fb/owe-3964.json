@@ -3,7 +3,7 @@
     {
       "content_sha256": "37c7ed86ae0ed902af7f2ff68427d1142fb7f6457851b93db5214e12549328de",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_finite_checks.py",
       "role": "document_reference"
     },
     {

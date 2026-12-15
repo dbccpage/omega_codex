@@ -7,7 +7,7 @@
       "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FirstThings.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FirstThings",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_relocation_first_things_verification.replay-2026-11-24.json",
       "role": "primary_lean_proof",
       "source_sha256": "e30c89c6103519573ce541eddc96fb2a1d4a156abcef359f70d0fe4be9b407c3",
       "theorems": [
@@ -31,19 +31,19 @@
     {
       "content_sha256": "f3ab6f8831f19e1417d171dd9ca6c39d3dd047970dbef782a77fd3039a283fd3",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "9fd940b12a831dfd84d2e18ab5efc2aa3ec47a46ff2aa35660205417fbf40b6b",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/review.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_review.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "0eb85327de927b9865374fcbfda55c320900e610bbc06b86bd768715d643c94b",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json",
+      "path": "dag/derivations/01_pregenesis/owe_05_evidence_floor_census.json",
       "role": "document_reference"
     }
   ],

@@ -4,7 +4,7 @@
       "file": "fm/lean/AnomalonCosmos/BoundaryReceipt.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BoundaryReceipt",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_boundary_receipt_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60",
       "theorems": [
@@ -25,7 +25,7 @@
     {
       "content_sha256": "75fbef00af3db26ecedff95c3a217eaeb688ac7e087b4d7b85aac6394ffbff53",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
+      "path": "dag/derivations/01_pregenesis/owe_05_der_9148_boundary_receipt.md",
       "role": "document_reference"
     }
   ],

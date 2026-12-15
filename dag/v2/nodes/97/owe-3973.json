@@ -3,7 +3,7 @@
     {
       "content_sha256": "c9d19d8eaf0e7eb4f8ba262b171978ae8c6a8255e181393966a08495744a30ef",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_occurrence_ladder.md",
       "role": "document_reference"
     }
   ],

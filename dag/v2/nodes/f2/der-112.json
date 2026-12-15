@@ -7,7 +7,7 @@
       "file": "fm/lean/Math/Logic/HornSoundnessTransfer.lean",
       "kind": "lean_decl",
       "module": "HornSoundnessTransfer",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_horn_soundness_transfer_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5",
       "theorems": [
@@ -71,7 +71,7 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     }
   ],

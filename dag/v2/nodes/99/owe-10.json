@@ -3,19 +3,19 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "a85df05cee6f91e3a7dd9f17f1b8e892c735039141703eaa298b24a238094da5",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "56b52083909c84c02362f4012650e5a2222b8bdd60152698fe855436f96640c8",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],

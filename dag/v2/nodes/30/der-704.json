@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/WitnessedDifference/UnorderedPointing.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.UnorderedPointing",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_unordered_pointing_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_unordered_pointing_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c",
       "theorems": [
@@ -54,7 +54,7 @@
     {
       "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
+      "path": "dag/derivations/01_pregenesis/involution_primitive_WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
     }
   ],

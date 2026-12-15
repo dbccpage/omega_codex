@@ -3,7 +3,7 @@
     {
       "content_sha256": "195e051cb73c9d5cfa4452ffc79eb10cad419d3aeeeec5fdb746c909a5c2182f",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_zero_equivalence.md",
       "role": "document_reference"
     },
     {

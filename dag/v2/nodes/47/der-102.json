@@ -8,7 +8,7 @@
       "file": "fm/lean/AnomalonCosmos/loose_files/PointedInitiality.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PointedInitiality",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointed_initiality_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
       "theorems": [
@@ -83,7 +83,7 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     },
     {

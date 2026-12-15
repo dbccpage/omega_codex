@@ -8,7 +8,7 @@
       "file": "fm/lean/AnomalonCosmos/ZeroEquivalence.lean",
       "kind": "lean_decl",
       "module": "ZeroEquivalence",
-      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/lean_receipts_zero_equivalence_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
       "theorems": [
@@ -138,13 +138,13 @@
     {
       "content_sha256": "195e051cb73c9d5cfa4452ffc79eb10cad419d3aeeeec5fdb746c909a5c2182f",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_zero_equivalence.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "a85df05cee6f91e3a7dd9f17f1b8e892c735039141703eaa298b24a238094da5",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md",
       "role": "document_reference"
     },
     {
@@ -228,7 +228,7 @@
     {
       "content_sha256": "56b52083909c84c02362f4012650e5a2222b8bdd60152698fe855436f96640c8",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],

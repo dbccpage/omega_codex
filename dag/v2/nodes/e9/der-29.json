@@ -7,7 +7,7 @@
       "file": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean",
       "kind": "lean_decl",
       "module": "TorsorAndOperations",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence_lean_receipts_torsor_and_operations_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
       "theorems": [
@@ -44,7 +44,7 @@
     {
       "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "path": "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "role": "document_reference"
     },
     {
@@ -62,7 +62,7 @@
     {
       "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_11_oq05_to_oq08_checks.py",
       "role": "legacy_audit_script_archived"
     }
   ],
