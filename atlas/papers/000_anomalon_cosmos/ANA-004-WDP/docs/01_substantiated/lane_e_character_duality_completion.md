@@ -420,7 +420,7 @@ $$
    p = forget composed with fine. This is an equality/fibre statement.
    CS-T2 identifies equality of a bundled profile with pointwise equality
    at its indices. These definitions do not supply a group law or metric.
-2. [CSQ-T1](source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md)
+2. [CSQ-T1](../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge.md)
    supplies exactly g:p(X) -> Y when q is fibre-constant. Its
    `Coda.CSQ.ImagePoint` retains a source witness and its `ImageFactor`
    retains recovery and invariance under equal profile values. In LE-4,
@@ -447,7 +447,7 @@ LE-1 show exactly when this extra condition holds. A separate positive
 continuity radius at each finite level is insufficient.
 
 The archived
-[`ProfileFactorizationSolver`](source_archive/coda_component_packages/cs_q/code/coda_cs_q_bridge_core.py)
+[`ProfileFactorizationSolver`](../../../ANA-103-CODA-CS-Q/code/coda_cs_q_bridge_core.py)
 accepts `CofinalShadowTower`, `QueryProbe`, and a supplied finite domain.
 Its `evaluate_profile` bundles callable projector values; its solve method
 builds a lookup only on observed profile values or returns a collision.

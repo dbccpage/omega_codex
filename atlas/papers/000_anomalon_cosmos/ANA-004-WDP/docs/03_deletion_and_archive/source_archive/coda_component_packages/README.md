@@ -9,15 +9,15 @@ the component results, with explicit assumptions and implementation limits.
 | Retained component source | WDP construction |
 | --- | --- |
 | [Stack](coda/coda.md) | Witnessed cut, explicit admissions and layer interfaces. |
-| [FOC](foc/coda_foc.md) | Repair quotient, dual certificates and closure modulo a second repair space. |
-| [MUR](mur/coda_mur.md) | Quotient transport, square pasting, collisions and loss. |
+| [FOC](../../../../../ANA-108-CODA-FOC/coda_foc.md) | Repair quotient, dual certificates and closure modulo a second repair space. |
+| [MUR](../../../../../ANA-106-CODA-MUR/coda_mur.md) | Quotient transport, square pasting, collisions and loss. |
 | [CS](cs/coda_cs.md) | Realized-image factorization and refinement. |
-| [CS_Q](cs_q/coda_cs_q_bridge.md) | Approximate decoder bounds and their separation premises. |
+| [CS_Q](../../../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge.md) | Approximate decoder bounds and their separation premises. |
 | [Q](q/coda_q.md) | Uniform completion and common-target enclosures. |
 | [A](a/coda_a.md) | Residual projection and a chosen quotient splitting. |
-| [OR](or/coda_or.md) | Compatible overlap gluing and support conditions. |
-| [FDA](fda/coda_fda.md) | Terminal paths, guards and conditional standing soundness. |
-| [GTLA](coda_gtla/coda_gtla_monograph.md.txt) | Comparison spans, trace erasure, prices and terminal variants. |
+| [OR](../../../../../ANA-105-CODA-OR/coda_or.md) | Compatible overlap gluing and support conditions. |
+| [FDA](../../../../../ANA-107-CODA-FDA/coda_fda.md) | Terminal paths, guards and conditional standing soundness. |
+| [GTLA](../../../../../ANA-109-CODA-GTLA/coda_gtla_monograph.md) | Comparison spans, trace erasure, prices and terminal variants. |
 
 The component manuscripts, proof files, computational companions and release
 artifacts remain retained sources. Their publication records and older

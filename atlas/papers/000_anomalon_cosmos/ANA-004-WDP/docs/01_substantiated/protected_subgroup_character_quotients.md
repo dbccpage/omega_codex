@@ -12,7 +12,7 @@ not a replacement for their completed scope. The actual
 supply the image-factor setting:
 [CS-D1](source_archive/coda_component_packages/cs/coda_cs.md) defines query
 constancy on report fibers;
-[CSQ-T1](source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md)
+[CSQ-T1](../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge.md)
 equates that condition with factorization on the actual image;
 [Q-T3](source_archive/coda_component_packages/q/coda_q.md) extends uniformly
 continuous maps into a complete metric target. These retained source bytes

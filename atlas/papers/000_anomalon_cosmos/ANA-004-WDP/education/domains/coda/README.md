@@ -8,8 +8,8 @@ claim_status: verified
 authority_effect: "None"
 source_paths:
   - atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda.md
-  - atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/coda_fda.md
-  - atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/coda_gtla_monograph.md.txt
+  - ../../../../ANA-107-CODA-FDA/coda_fda.md
+  - ../../../../ANA-109-CODA-GTLA/coda_gtla_monograph.md
 prerequisites:
   - ../0_s_n/README.md
   - ../1_minimal_symbol_system_n_mssn/README.md
