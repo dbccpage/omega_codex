@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:enriched_comparison_environment:v0.1.0
+title: EnrichedComparisonEnvironment Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: enriched-category-environment
+  symbol: (V, C, S)
+  ascii_symbol: enriched_comparison_environment
+  notation: (V, C, S)
+  domain:
+  - 'enriching_category: Monoidal category (V, tensor, unit) providing enrichment'
+  - 'base_category: V-enriched category C'
+  - 'support_sieve: Sieve S on the base specifying locality of comparison'
+  - 'comparison_objects: Objects in C being compared'
+  - 'enriched_hom_objects: Hom-objects C(a, b) in V for comparison pairs'
+  codomain:
+    description: An enriched categorical context for comparison operations
+requirements:
+  required_structures:
+  - enriching_category_hash must resolve to a valid monoidal category V
+  - base_category_hash must resolve to a valid V-enriched category C
+  - support_sieve_hash must resolve to a valid sieve
+  - All comparison object hashes must resolve to valid objects of C
+  - Artifact hash must be deterministic from all components
+laws:
+- C is a well-formed V-enriched category (composition and identity in V)
+- V is a monoidal category with tensor product and unit object
+- S is a valid sieve on the relevant base object
+- All comparison objects are valid objects of C
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Enrichment verification is deterministic from category data
+  - Same inputs must produce identical artifact hash
+relationships:
+- urn:math:contract:EnrichedCategory:v0.1.0 serves as The V-enriched category C
+- urn:math:contract:Category:v1.0.0 serves as The enriching monoidal category V
+negative_tests:
+- enriching_category_hash does not resolve to valid monoidal category
+- base_category_hash does not resolve to valid V-enriched category
+- support_sieve_hash does not resolve to valid sieve
+- Comparison objects are not valid objects of C
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: EnrichedComparisonEnvironment provides the ambient categorical context in which comparison diagrams between authority systems or representations are evaluated. It consists of an enriching monoidal category V, a base category C enriched over V, a support sieve specifying the locality of comparison, and compatibility conditions ensuring that comparison morphisms respect the enrichment structure. This enables rigorous comparison of representations where the hom-sets carry additional algebraic structure (metrics, partial orders, topologies) beyond mere sets.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize
+  - Does not produce customer-facing claims
+  - Does not perform the comparison itself (see ComparisonDiagram)
+  - Does not handle higher enrichment (enriched 2-categories)
+wip:
+- Which monoidal categories V are supported concretely (Set, Ab, Vect, Met)?
+- How to encode the enrichment coherence conditions for content-addressing
+- Relationship to ComparisonEnvelope and ComparisonDiagram contracts
+- Should the environment carry a notion of distance or cost for comparisons?
+- Currently targets finitely-presented enriched categories
+- Higher enrichment (enriched 2-categories) is deferred
+- Support sieve integration with authority_support contract pending
+- May need to support lax enrichment for approximate comparisons

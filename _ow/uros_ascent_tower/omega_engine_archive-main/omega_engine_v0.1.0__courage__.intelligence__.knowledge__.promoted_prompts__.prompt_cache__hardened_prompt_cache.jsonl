@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "purpose": "Crystallized prompt outputs from the Diamond Press pipeline. Each key is a prompt hash; each value is the hardened output that passed all quality gates (Monkey expand, Jester prune, Sentinel compress). This cache prevents re-computation of prompts that have already been crystallized to CRYSTALLIZED_REST energy state.",
+    "authority": "Canonical",
+    "created": "2026-02-18",
+    "schema_version": "1.0",
+    "last_updated": "2026-02-18T04:08:17.552480",
+    "entry_count": 4
+  },
+  "7bb1b45a852c927d": {
+    "intent": "Compute the integral of e^(-x^2) * cos(x) dx from -infinity to +infinity. Use contour integration in the complex plane (Cauchy residue theorem). Show all steps including the choice of contour and evaluation of residues.",
+    "morphism": "MorphismType.COMPUTE",
+    "lambda_latch": "L1_Math_Calculus",
+    "efficiency_floor": 0.34076122642268825,
+    "constraints": [
+      "Rule 013 (Physical Invariants)",
+      "Deterministic Output"
+    ],
+    "fingerprint": "7bb1b45a852c927d",
+    "created_at": "2026-02-18T03:47:51.636639",
+    "last_seen": "2026-02-18T03:47:51.636639",
+    "hit_count": 0
+  },
+  "297786d4b2d61025": {
+    "intent": "ANA000000013 \u2014 Spectral Sequences in Algebraic Topology.\n\nImplement a Python module for computing spectral sequences. Specifically:\n1. Define a `GradedModule` class representing Z-graded abelian groups.\n2. Define a `Differential` class: d: E_{p,q} -> E_{p-r, q+r-1} with d^2 = 0.\n3. Implement the `SpectralSequence` class that computes E_{r+1} = H(E_r, d_r).\n4. Compute the first 3 pages (E_0, E_1, E_2) of the Serre spectral sequence\n   for the Hopf fibration S^1 -> S^3 -> S^2.\n5. Verify that E_2 converges to H*(S^3; Z) = {Z in degree 0 and 3, 0 elsewhere}.\nWhy: Spectral sequences are the workhorse of modern algebraic topology. If your system can compute them, it can compute almost any homological invariant.",
+    "morphism": "MorphismType.COMPUTE",
+    "lambda_latch": "L1_Math_Calculus",
+    "efficiency_floor": 0.2784151009257738,
+    "constraints": [
+      "Rule 013 (Physical Invariants)",
+      "Deterministic Output"
+    ],
+    "fingerprint": "297786d4b2d61025",
+    "created_at": "2026-02-18T03:50:18.599796",
+    "last_seen": "2026-02-18T03:50:18.599796",
+    "hit_count": 0
+  },
+  "50464219462e1cd0": {
+    "intent": "ANA000000013 \u2014 Derived Categories: When Homology Isn't Enough.\n\nImplement the bounded derived category D^b(Ab) of finitely generated abelian groups.\n1. Define `ChainComplex`: a sequence of abelian groups with differentials d_n: C_n -> C_{n-1}, d^2=0.\n2. Define `ChainMap`: a morphism of chain complexes (commuting squares).\n3. Implement `homology(C, n)`: compute H_n(C) = ker(d_n) / im(d_{n+1}).\n4. Implement `is_quasi_isomorphism(f)`: check if f induces isomorphisms on all homology.\n5. Implement `DerivedCategory` that formally inverts quasi-isomorphisms\n   (use roofs: X <- Y -> Z where Y->X is a quasi-iso).\n6. Implement `derived_hom(A, B)` in D^b(Ab).\nTest: Create C = (Z --2--> Z) and D = (Z/2Z), show Ext^1(Z/2, Z/2) = Z/2.\nWhy: Derived categories are where modern algebraic geometry and string theory live.",
+    "morphism": "MorphismType.COMPUTE",
+    "lambda_latch": "L1_Math_Calculus",
+    "efficiency_floor": 0.25439165451086765,
+    "constraints": [
+      "Rule 013 (Physical Invariants)",
+      "Deterministic Output"
+    ],
+    "fingerprint": "50464219462e1cd0",
+    "created_at": "2026-02-18T03:52:08.524700",
+    "last_seen": "2026-02-18T04:01:06.061140",
+    "hit_count": 2
+  },
+  "f5462aa1ea8ae10a": {
+    "intent": "ANA000000014 \u2014 The Unreasonable Effectiveness Problem.\n\nOpen research question: Why does category theory \u2014 an abstract theory of composition \u2014 apply to physics, computation, linguistics, and neuroscience?\nFormalize this as follows:\n1. Given two apparently unrelated domains (e.g., quantum mechanics and database theory),\n   find the common categorification \u2014 the category of which both are shadows.\n2. Start with known examples:\n   - Abramsky's categorical quantum mechanics (compact closed categories, FdHilb)\n   - Spivak's category of databases (functors from schema categories to Set)\n   - Lambek's syntactic categories (pregroup grammars, Lambek calculus)\n   - Baez & Stay's Rosetta Stone (physics/topology/logic/computation correspondence)\n3. Find the pattern of patterns: Is there a 2-category or higher category\n   that has all these domain-specific categories as fiber categories?\n4. Propose a candidate meta-theorem: Under what conditions does a domain\n   admit a faithful categorification? What structure must a domain have?\n5. Implement whatever formalization you can in Python as proof-of-concept.\n\nDifficulty: Open research. Nobody knows if there's a meta-theorem here or just \na long list of coincidences. This is the hardest problem in the queue.",
+    "morphism": "MorphismType.SEARCH",
+    "lambda_latch": "L4_Search",
+    "efficiency_floor": 0.31639292745282843,
+    "constraints": [
+      "Rule 007 (Profunctor Indexing)"
+    ],
+    "fingerprint": "f5462aa1ea8ae10a",
+    "created_at": "2026-02-18T04:05:06.388952",
+    "last_seen": "2026-02-18T04:08:17.552480",
+    "hit_count": 1
+  }
+}

@@ -1,0 +1,95 @@
+// L001: Power Series
+// Domain: Series Analysis — radius of convergence, formal power series, analytic functions
+// Dependency: None (Base Tier 1 Kernel)
+//
+// Mapping:
+//   sheaf FormalPowerSeries    -> algebraic structure generating power series ring
+//   morphism cauchy_hadamard   -> computes the radius of convergence
+//   manifold ConvergenceDomain -> open disc in C where the series converges
+//   category SeriesExpansion   -> category mapping smooth functions to Taylor series
+//   functor taylor_series      -> canonical embedding SmoothFunction -> FormalSeries
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Formal Power Series: Algebraic Foundation
+// ////////////////////////////////////////////////////////////////////////////
+// A formal power series is a sequence of coefficients without convergence
+// constraints, forming a local ring over a field.
+//
+// Grammar ref: §3.3 sheaf_decl = "sheaf", ident, [param_list], "where",
+//              body_sections_proofs ;
+sheaf FormalPowerSeries(K : Field) where
+  section coefficients : FormalPowerSeries(K)
+  section formal_variable : FormalPowerSeries(K)
+  proof ring_structure :
+    forall a b, a + b in FormalPowerSeries(K) and a * b in FormalPowerSeries(K)
+  proof local_ring :
+    forall f, invertible(f) iff coefficient_0(f) != 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Radius of Convergence: Cauchy-Hadamard
+// ////////////////////////////////////////////////////////////////////////////
+// Extracts the maximal radius where a formal power series evaluates
+// to a valid analytic function.
+//
+// Grammar ref: §3.2 morphism_decl = "morphism", ident, {dependent_param},
+//              ":", type_expr, "->", type_expr, "where",
+//              body_equations_proofs ;
+morphism cauchy_hadamard : FormalPowerSeries(K) -> Real where
+  cauchy_hadamard(f) = limsup(root(abs(a_n(f)), n))
+  proof radius_formula :
+    forall f, R(f) = 1 / cauchy_hadamard(f)
+  proof radius_finite_positive :
+    forall f, cauchy_hadamard(f) > 0 implies R(f) in Real and R(f) > 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Convergence Domain: Analytic Continuation
+// ////////////////////////////////////////////////////////////////////////////
+// The region strictly inside the radius of convergence where the series
+// defines an analytic/holomorphic function.
+//
+// Grammar ref: §3.1 manifold_decl = "manifold", ident, ":", "Dim", "(",
+//              int_lit, ")", "where", body_sections_proofs ;
+manifold ConvergenceDomain : Dim(2) where
+  section open_disc : ConvergenceDomain
+  section boundary_circle : ConvergenceDomain
+  proof absolute_convergence :
+    forall z in open_disc, converges_absolutely(f, z)
+  proof uniform_convergence :
+    forall K compact_in open_disc, converges_uniformly(f, K)
+
+  certify AbsoluteConvergenceInside(f, z, R) where
+    condition inside_radius : abs(z) < R
+    condition radius_valid : R = 1 / cauchy_hadamard(f)
+    emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Series Expansion Category: Taylor/Maclaurin
+// ////////////////////////////////////////////////////////////////////////////
+// Category relating smooth/analytic functions to their series representations.
+//
+// Grammar ref: §3.9 category_where_decl = "category", ident, "where",
+//              { "object", ident | proof_decl }, ["end"] ;
+category SeriesExpansion where
+  object SmoothFunction
+  object FormalSeries
+  proof taylor_theorem :
+    forall F in SmoothFunction, exists S in FormalSeries, S = taylor_expansion(F)
+  proof uniqueness :
+    forall F G in SmoothFunction, F = G iff taylor_expansion(F) = taylor_expansion(G)
+
+// ////////////////////////////////////////////////////////////////////////////
+// 5. Taylor Series Functor
+// ////////////////////////////////////////////////////////////////////////////
+// Functor from smooth functions to formal series via Taylor expansion.
+//
+// Grammar ref: §3.7 functor_decl = "functor", ident, ":", ident, "->",
+//              ident, "where", { functor_mapping | proof_decl } ;
+functor TaylorSeries : SeriesExpansion -> SeriesExpansion where
+  object SmoothFunction -> FormalSeries
+  morphism restriction -> coefficient_map
+  proof preserve_id :
+    TaylorSeries(id_SmoothFunction) = id_FormalSeries
+  proof preserve_compose :
+    forall f g, TaylorSeries(g >>> f) = TaylorSeries(g) >>> TaylorSeries(f)
+  proof analyticity :
+    forall f, f is_analytic implies f = evaluate(TaylorSeries(f))

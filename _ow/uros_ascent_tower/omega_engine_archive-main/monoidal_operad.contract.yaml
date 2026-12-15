@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:monoidal_operad:v0.1.0
+title: Monoidal Operad Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: operad_in_monoidal_category
+  symbol: 'P in (V, ⊗, I) with P(n) ∈ V and γ: P(k) ⊗ (⊗ᵢ P(nᵢ)) → P(Σnᵢ)'
+  ascii_symbol: monoidal_operad
+  notation: 'P in (V, ⊗, I) with P(n) ∈ V and γ: P(k) ⊗ (⊗ᵢ P(nᵢ)) → P(Σnᵢ)'
+  domain:
+  - 'monoidal_category: V with tensor product ⊗ and unit I'
+  - 'operations: P(n) ∈ V for each n ≥ 0'
+  - 'symmetric_actions: Σ_n actions on P(n)'
+  codomain:
+    description: Sequence of objects P(n) in monoidal category V for each arity n
+requirements:
+  required_structures:
+  - Each P(n) must be an object in V
+  - Composition maps must be morphisms in V
+  - Associativity, unitality, and equivariance must hold in V
+  - Artifact hash must be deterministic and reproducible
+laws:
+- Composition maps γ are morphisms in V using tensor product
+- Operadic composition is associative in V
+- 'Unit map η: I → P(1) satisfies unit axioms in V'
+- Σ_n actions are compatible with composition in V
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+  - Given same inputs, must produce identical artifact hash
+relationships:
+- urn:math:contract:MonoidalCategory:v1.0.0 serves as Provides the underlying monoidal category V with tensor product
+- urn:math:contract:SymmetricGroup:v1.0.0 serves as Provides Σ_n actions for equivariance
+negative_tests:
+- monoidal_category_id does not resolve
+- P(n) is not an object in V
+- Composition map is not a morphism in V
+- Operad axioms (associativity, unitality, equivariance) fail in V
+doctrine:
+  summary: A monoidal operad is an operad in a monoidal category V where the tensor product interacts with operadic composition. This allows operads valued in chain complexes, spectra, or other monoidal categories. The contract validates the monoidal operad structure.
+  non_role:
+  - Non-symmetric operads (different axioms required)
+  - Operads without monoidal structure
+  - Colored or multicategory operads
+wip:
+- 'DG-operads: V = Ch(k) - full validation needed'
+- 'Spectral operads: V = Sp - implementation details'
+- Symmetric vs non-symmetric operads - separate contracts or unified?
+- Colored operad extension - future work
+- Core structure defined and validated
+- Bar construction algorithm needs testing
+- DG-operad specialization pending
+- Spectral operad specialization pending

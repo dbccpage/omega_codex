@@ -1,0 +1,589 @@
+# ─── Type Registry ────────────────────────────────────────────────────────────
+#
+# 1:1:1 rule: every BaseType has exactly one type definition,
+# one contract file, one validation file, and one YAML entry here.
+#
+# This is the SOLE registry for all BaseType constraints.
+# runtime.yaml holds only non-type runtime constraints (traits, infra).
+
+entries:
+
+# ── Primary State Primitive ──────────────────────────────────────────────────
+
+- id: TYPE_OBSTRUCTION_020
+  subject: Obstruction
+  type_name: Obstruction
+  module: omega_engine_os::types::obstruction
+  source_file: types/obstruction.rs
+  sealed: true
+  base_type: true
+  has_phi: true
+  phi_source: functionals::phi1::phi1
+  contract:
+    rust_file: contracts/types/contract_obstruction.rs
+    descriptor_fn: obstruction_contract
+  validation:
+    rust_file: validation/types/validation_obstruction.rs
+    property: obstruction_laws
+    witness: ObstructionWitness
+    violation: ObstructionViolation
+    violation_types:
+    - DIMENSION_MISMATCH
+    - NON_FINITE_DELTA_VALUE
+  notes: >
+    Primary state primitive. All operators act on Obstruction.
+    Φ is the ℓ¹ norm of the defect vector delta.
+
+# ── Carrier / Substrate ──────────────────────────────────────────────────────
+
+- id: TYPE_FINITE_POSET_GRAPH_016
+  subject: FinitePosetGraph
+  type_name: FinitePosetGraph
+  module: omega_engine_os::types::finite_poset_graph
+  source_file: types/finite_poset_graph.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_finite_poset_graph.rs
+    descriptor_fn: finite_poset_graph_contract
+  validation:
+    rust_file: validation/types/validation_finite_poset_graph.rs
+    property: finite_poset_graph_laws
+    witness: FinitePosetGraphWitness
+    violation: FinitePosetGraphViolation
+    violation_types:
+    - NODE_COUNT_MISMATCH
+    - INVALID_NODE_INDEX
+    - INDEX_OUT_OF_RANGE
+    - SELF_LOOP
+    - DUPLICATE_EDGE
+  notes: >
+    Carrier / incidence structure. Substrate for Obstruction topology.
+
+- id: TYPE_TOPOLOGY_023
+  subject: Topology
+  type_name: Topology
+  module: omega_engine_os::types::topology
+  source_file: types/topology.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_topology.rs
+    descriptor_fn: topology_contract
+  validation:
+    rust_file: validation/types/validation_topology.rs
+    property: topology_laws
+    witness: TopologyWitness
+    violation: TopologyViolation
+    violation_types:
+    - TOPOLOGY_MISMATCH
+  notes: >
+    Enum wrapping Independent or Graph topology.
+
+- id: TYPE_SECTION_028
+  subject: Section
+  type_name: Section
+  module: omega_engine_os::types::section
+  source_file: types/section.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/section_contract.rs
+    descriptor_fn: section_contract_contract
+  validation:
+    rust_file: validation/missing/validation_section_contract.rs
+    property: section_contract_laws
+    witness: SectionContractWitness
+    violation: SectionContractViolation
+    violation_types:
+    - NON_FINITE_VALUE
+  notes: >
+    Vertex-level section values. Used to compute coboundary.
+
+# ── Chain / Cochain Complex ──────────────────────────────────────────────────
+
+- id: TYPE_CHAIN_010
+  subject: Chain
+  type_name: Chain
+  module: omega_engine_os::types::chain
+  source_file: types/chain0.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_chain.rs
+    descriptor_fn: chain_contract
+  validation:
+    rust_file: validation/types/validation_chain.rs
+    property: chain_laws
+    witness: ChainWitness
+    violation: ChainViolation
+    violation_types:
+    - DIMENSION_MISMATCH
+    - NON_FINITE_COEFFICIENT
+
+- id: TYPE_COCHAIN_011
+  subject: Cochain
+  type_name: Cochain
+  module: omega_engine_os::types::cochain
+  source_file: types/cochain.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_cochain.rs
+    descriptor_fn: cochain_contract
+  validation:
+    rust_file: validation/types/validation_cochain.rs
+    property: cochain_laws
+    witness: CochainWitness
+    violation: CochainViolation
+    violation_types:
+    - DIMENSION_MISMATCH
+    - NON_FINITE_COEFFICIENT
+
+- id: TYPE_COCYCLE1_012
+  subject: Cocycle1
+  type_name: Cocycle1
+  module: omega_engine_os::types::cocycle
+  source_file: types/cocycle.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_cocycle1.rs
+    descriptor_fn: cocycle1_contract
+  validation:
+    rust_file: validation/types/validation_cocycle1.rs
+    property: cocycle1_laws
+    witness: Cocycle1Witness
+    violation: Cocycle1Violation
+    violation_types:
+    - INVALID_INNER_CHAIN
+
+- id: TYPE_CYCLE1_013
+  subject: Cycle1
+  type_name: Cycle1
+  module: omega_engine_os::types::cycle
+  source_file: types/cycle.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_cycle1.rs
+    descriptor_fn: cycle1_contract
+  validation:
+    rust_file: validation/types/validation_cycle1.rs
+    property: cycle1_laws
+    witness: Cycle1Witness
+    violation: Cycle1Violation
+    violation_types:
+    - INVALID_INNER_CHAIN
+
+# ── Lift Infrastructure ──────────────────────────────────────────────────────
+
+- id: TYPE_CYCLE_LIFT_SPEC_015
+  subject: CycleLiftSpec
+  type_name: CycleLiftSpec
+  module: omega_engine_os::types::cycle_lift_spec
+  source_file: types/cycle_lift_spec.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_cycle_lift_spec.rs
+    descriptor_fn: cycle_lift_spec_contract
+  validation:
+    rust_file: validation/types/validation_cycle_lift_spec.rs
+    property: cycle_lift_spec_laws
+    witness: CycleLiftSpecWitness
+    violation: CycleLiftSpecViolation
+    violation_types:
+    - CYCLE_TOO_SHORT
+    - NON_FINITE_LIFT_SCALE
+
+- id: TYPE_CYCLE_LIFT_RESULT_014
+  subject: CycleLiftResult
+  type_name: CycleLiftResult
+  module: omega_engine_os::types::cycle_lift_result
+  source_file: types/cycle_lift_result.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_cycle_lift_result.rs
+    descriptor_fn: cycle_lift_result_contract
+  validation:
+    rust_file: validation/types/validation_cycle_lift_result.rs
+    property: cycle_lift_result_laws
+    witness: CycleLiftResultWitness
+    violation: CycleLiftResultViolation
+    violation_types:
+    - ZERO_ADDED_NODES
+    - ZERO_ADDED_EDGES
+    - CREATED_NODE_NAMES_LENGTH_MISMATCH
+
+- id: TYPE_LIFT_PRIMITIVE_035
+  subject: LiftPrimitive
+  type_name: LiftPrimitive
+  module: omega_engine_os::types::lift_primitive
+  source_file: types/lift_primitive.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_lift_primitive.rs
+    descriptor_fn: lift_primitive_contract
+  validation:
+    rust_file: validation/types/validation_lift_primitive.rs
+    property: lift_primitive_laws
+    witness: LiftPrimitiveWitness
+    violation: LiftPrimitiveViolation
+    violation_types:
+    - CYCLE_TOO_SHORT
+    - DUPLICATE_CYCLE_INDEX
+    - SELF_LOOP_EDGE
+  notes: >
+    Typed enum {CycleHub, EdgeSplit} with role separation.
+    CycleHub is resolving (must Φ↓). EdgeSplit is refinement (preserves β₁).
+    Φ-contract (CycleHub ⇒ Φ↓, EdgeSplit ⟂ Φ↓) enforced via enforce_lift_contract.
+
+- id: TYPE_LIFT_RESULT_036
+  subject: LiftResult
+  type_name: LiftResult
+  module: omega_engine_os::types::lift_primitive
+  source_file: types/lift_primitive.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_lift_result.rs
+    descriptor_fn: lift_result_contract
+  validation:
+    rust_file: validation/types/validation_lift_result.rs
+    property: lift_result_laws
+    witness: LiftResultWitness
+    violation: LiftResultViolation
+    violation_types:
+    - ZERO_ADDED_NODES
+    - ZERO_ADDED_EDGES
+    - NODE_NAMES_LENGTH_MISMATCH
+  notes: >
+    Pure structural record of what a lift changed.
+
+# ── Analysis / Solver Types ──────────────────────────────────────────────────
+
+- id: TYPE_SAFE_STEP_RESULT_021
+  subject: SafeStepResult
+  type_name: SafeStepResult
+  module: omega_engine_os::types::safe_step_result
+  source_file: types/safe_step_result.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_safe_step_result.rs
+    descriptor_fn: safe_step_result_contract
+  validation:
+    rust_file: validation/types/validation_safe_step_result.rs
+    property: safe_step_result_laws
+    witness: SafeStepResultWitness
+    violation: SafeStepResultViolation
+    violation_types:
+    - NON_FINITE_STEP
+    - NON_FINITE_MAX_SV
+    - NEGATIVE_MAX_SV
+    - ZERO_DIMENSION
+    - STEP_OUT_OF_RANGE
+
+- id: TYPE_LATTICE_REGION_017
+  subject: LatticeRegion
+  type_name: LatticeRegion
+  module: omega_engine_os::types::lattice_region
+  source_file: types/lattice_region.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_lattice_region.rs
+    descriptor_fn: lattice_region_contract
+  validation:
+    rust_file: validation/types/validation_lattice_region.rs
+    property: lattice_region_laws
+    witness: LatticeRegionWitness
+    violation: LatticeRegionViolation
+    violation_types:
+    - INVALID_RANGE
+
+# ── Algebraic Types ──────────────────────────────────────────────────────────
+
+- id: TYPE_SIMPLICIAL_COMPLEX_2_022
+  subject: SimplicialComplex2
+  type_name: SimplicialComplex2
+  module: omega_engine_os::types::simplicial_complex_2
+  source_file: types/simplicial_complex_2.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_simplicial_complex_2.rs
+    descriptor_fn: simplicial_complex_2_contract
+  validation:
+    rust_file: validation/types/validation_simplicial_complex_2.rs
+    property: simplicial_complex_2_laws
+    witness: SimplicialComplex2Witness
+    violation: SimplicialComplex2Violation
+    violation_types:
+    - VERTEX_OUT_OF_RANGE
+    - DEGENERATE_FACE
+    - DUPLICATE_FACE
+    - MISSING_EDGE
+    - GRAPH_VALIDITY_ERROR
+
+- id: TYPE_MONOIDAL_019
+  subject: Monoidal
+  type_name: Monoidal
+  module: omega_engine_os::types::monoidal_types
+  source_file: types/monoidal_types.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_monoidal.rs
+    descriptor_fn: monoidal_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_monoidal.rs
+    property: monoidal_laws
+    witness: MonoidalWitness
+    violation: MonoidalViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: TYPE_MCTS_018
+  subject: Mcts
+  type_name: Mcts
+  module: omega_engine_os::types::mcts_scheduler
+  source_file: types/mcts_scheduler.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_mcts.rs
+    descriptor_fn: mcts_contract
+  validation:
+    rust_file: validation/missing/validation_mcts.rs
+    property: mcts_laws
+    witness: MctsWitness
+    violation: MctsViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+# ── Trace Types ──────────────────────────────────────────────────────────────
+
+- id: TYPE_TRACE_ARTIFACT_ID_024
+  subject: TraceArtifactId
+  type_name: TraceArtifactId
+  module: omega_engine_os::types::trace_artifact_id
+  source_file: types/trace_artifact_id.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_trace_artifact_id.rs
+    descriptor_fn: trace_artifact_id_contract
+  validation:
+    rust_file: validation/types/validation_trace_artifact_id.rs
+    property: trace_artifact_id_laws
+    witness: TraceArtifactIdWitness
+    violation: TraceArtifactIdViolation
+    violation_types:
+    - EMPTY_TEST_NAME
+    - INVALID_TIMESTAMP
+    - EMPTY_RUN_ID
+    - INVALID_VERDICT
+
+- id: TYPE_TRACE_CONFIG_025
+  subject: TraceConfig
+  type_name: TraceConfig
+  module: omega_engine_os::types::trace_config
+  source_file: types/trace_config.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_trace_config.rs
+    descriptor_fn: trace_config_contract
+  validation:
+    rust_file: validation/types/validation_trace_config.rs
+    property: trace_config_laws
+    witness: TraceConfigWitness
+    violation: TraceConfigViolation
+    violation_types:
+    - EMPTY_BASE_DIR
+    - NO_OUTPUTS_ENABLED
+
+- id: TYPE_TRACE_PATHS_026
+  subject: TracePaths
+  type_name: TracePaths
+  module: omega_engine_os::types::trace_paths
+  source_file: types/trace_paths.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_trace_paths.rs
+    descriptor_fn: trace_paths_contract
+  validation:
+    rust_file: validation/types/validation_trace_paths.rs
+    property: trace_paths_laws
+    witness: TracePathsWitness
+    violation: TracePathsViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: TYPE_TRACE_STEP_027
+  subject: TraceStep
+  type_name: TraceStep
+  module: omega_engine_os::types::trace_step
+  source_file: types/trace_step.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_trace_step.rs
+    descriptor_fn: trace_step_contract
+  validation:
+    rust_file: validation/types/validation_trace_step.rs
+    property: trace_step_laws
+    witness: TraceStepWitness
+    violation: TraceStepViolation
+    violation_types:
+    - NON_FINITE_SCORE
+
+# ── Meta-00 Associated Types ────────────────────────────────────────────────
+
+- id: TYPE_META_00_GREEDY_PHI_SELECTOR_037
+  subject: Meta00GreedyPhiSelector
+  type_name: Meta00GreedyPhiSelector
+  module: omega_engine_os::types::meta_00_greedy_phi_selector
+  source_file: types/meta_00_greedy_phi_selector.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_meta_00_greedy_phi_selector.rs
+    descriptor_fn: meta_00_greedy_phi_selector_contract
+  validation:
+    rust_file: validation/types/validation_meta_00_greedy_phi_selector.rs
+    property: meta_00_selector_validity
+    witness: Meta00SelectorValidityWitness
+    violation: Meta00SelectorValidityViolation
+    violation_types:
+    - NON_FINITE_THRESHOLD
+  notes: >
+    Configuration type for Meta-00. Holds convergence threshold.
+
+- id: TYPE_META_00_SELECTION_038
+  subject: Meta00Selection
+  type_name: Meta00Selection
+  module: omega_engine_os::types::meta_00_selection
+  source_file: types/meta_00_selection.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_meta_00_selection.rs
+    descriptor_fn: meta_00_selection_contract
+  validation:
+    rust_file: validation/types/validation_meta_00_selection.rs
+    property: meta_00_selection_validity
+    witness: Meta00SelectionValidityWitness
+    violation: Meta00SelectionValidityViolation
+    violation_types:
+    - NON_FINITE_PHI_BEFORE
+    - NON_FINITE_PHI_AFTER
+    - INVALID_PHI_DELTA
+  notes: >
+    Selection result from Meta-00. Records selected index, phi_before,
+    phi_after, phi_delta, and whether the selected operator is Lambda.
+
+# ── Primitive Scalar BaseTypes ──────────────────────────────────────────────
+
+- id: TYPE_PRIMITIVE_BOOL_001
+  subject: PrimitiveBool
+  type_name: bool
+  module: omega_engine_os::algebra::scalars::primitive_bool
+  source_file: algebra/scalars/primitive_bool.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_primitive_scalars.rs
+    descriptor_fn: primitive_bool_contract
+  validation:
+    rust_file: validation/types/validation_primitive_scalars.rs
+    property: primitive_scalar_basetype
+    witness: PrimitiveScalarWitness
+    violation: PrimitiveScalarViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: TYPE_PRIMITIVE_F64_001
+  subject: PrimitiveF64
+  type_name: f64
+  module: omega_engine_os::algebra::scalars::primitive_f64
+  source_file: algebra/scalars/primitive_f64.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_primitive_scalars.rs
+    descriptor_fn: primitive_f64_contract
+  validation:
+    rust_file: validation/types/validation_primitive_scalars.rs
+    property: primitive_scalar_basetype
+    witness: PrimitiveScalarWitness
+    violation: PrimitiveScalarViolation
+    violation_types:
+    - NON_FINITE_F64
+
+- id: TYPE_PRIMITIVE_I64_001
+  subject: PrimitiveI64
+  type_name: i64
+  module: omega_engine_os::algebra::scalars::primitive_i64
+  source_file: algebra/scalars/primitive_i64.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_primitive_scalars.rs
+    descriptor_fn: primitive_i64_contract
+  validation:
+    rust_file: validation/types/validation_primitive_scalars.rs
+    property: primitive_scalar_basetype
+    witness: PrimitiveScalarWitness
+    violation: PrimitiveScalarViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: TYPE_PRIMITIVE_ZN_001
+  subject: PrimitiveZn
+  type_name: Zn<N>
+  module: omega_engine_os::algebra::scalars::primitive_zn
+  source_file: algebra/scalars/primitive_zn.rs
+  sealed: true
+  base_type: true
+  has_phi: false
+  contract:
+    rust_file: contracts/types/contract_primitive_scalars.rs
+    descriptor_fn: primitive_zn_contract
+  validation:
+    rust_file: validation/types/validation_primitive_scalars.rs
+    property: primitive_scalar_basetype
+    witness: PrimitiveScalarWitness
+    violation: PrimitiveScalarViolation
+    violation_types:
+    - INVALID_ZN_REPRESENTATIVE

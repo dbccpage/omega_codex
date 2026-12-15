@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:de_rham_cohomology:v0.1.0
+title: de Rham Cohomology Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: de_rham_cohomology
+  symbol: H^k_dR(M) = ker(d^k) / im(d^{k-1})
+  ascii_symbol: de_rham_cohomology
+  notation: H^k_dR(M) = ker(d^k) / im(d^{k-1})
+  domain:
+  - 'complex_reference: de_rham_complex_artifact_hash'
+  - 'cohomology_groups: quotient_vector_spaces'
+  - 'betti_numbers: dimensions_by_degree'
+  - 'basis_forms: closed_forms_modulo_exact'
+  codomain:
+    description: Cohomology groups as quotient vector spaces
+requirements:
+  required_structures:
+  - de Rham complex artifact must exist and be valid
+  - H^k computed correctly as ker(d^k) / im(d^{k-1})
+  - All basis forms must be closed (dω = 0)
+  - Basis forms must be linearly independent in cohomology
+  - Basis forms must span the cohomology space
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- 'Elements of ker(d^k) are closed k-forms: dω = 0'
+- 'Elements of im(d^{k-1}) are exact k-forms: ω = dη'
+- H^k = ker(d^k) / im(d^{k-1}) is a vector space
+- For compact manifolds, H^k is finite-dimensional
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Cohomology dimensions are integers
+  - Basis forms are referenced by artifact hash
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:deRhamComplex:v0.1.0 serves as underlying_differential_complex
+- urn:math:contract:DifferentialForm:v0.1.0 serves as basis_forms
+- urn:math:contract:VectorSpace:v0.1.0 serves as cohomology_groups
+negative_tests:
+- complex_id does not resolve - must be rejected
+- Provided basis form ω has dω ≠ 0 - basis_verification fails
+- Provided forms are dependent in cohomology - basis_verification fails
+- Provided forms don't span cohomology space - basis_verification fails
+doctrine:
+  summary: 'de Rham cohomology is the cohomology of the de Rham complex: H^k_dR(M) = {closed k-forms} / {exact k-forms} = ker(d^k) / im(d^{k-1}). The contract computes or validates the cohomology groups from the de Rham complex, producing vector space descriptors for each degree.'
+  non_role:
+  - Singular cohomology computations (separate contract)
+  - Cech cohomology (separate contract)
+  - Infinite-dimensional cohomology for non-compact manifolds
+  - Ring structure on H^* from wedge product (separate artifact)
+wip:
+- How to handle infinite-dimensional cohomology for non-compact manifolds? (Currently handles only finite-dimensional cases)
+- How to implement global cohomology requiring gluing via atlas? (Poincare lemma implies H^k = 0 for k > 0 on contractible charts)
+- Should Poincare duality (H^k ≅ H^{n-k}) be a FactEnvelope or separate contract?
+- Should ring structure on H^* from wedge product be separate artifact?
+- Should Cech-de Rham isomorphism comparison be separate ComputationWitness?
+- Currently targets finite-dimensional cohomology only (compact manifolds)
+- Infinite-dimensional cohomology deferred to future versions
+- Poincare duality is a FactEnvelope claim requiring orientability and compactness
+- Wedge product ring structure is a separate artifact
+- Comparison with Cech cohomology is a separate ComputationWitness

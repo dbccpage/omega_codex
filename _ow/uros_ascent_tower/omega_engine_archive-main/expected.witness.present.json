@@ -1,0 +1,6 @@
+{
+  "witness_present": true,
+  "proofs_expect": {
+    "SENTINEL_NO_GLOBAL_MUTABLE": "fail"
+  }
+}

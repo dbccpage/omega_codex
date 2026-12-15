@@ -1,0 +1,83 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:trace:v0.1.0
+title: Trace Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: operator
+  symbol: Tr(T) = ∑_{i=1}^n T_{ii}
+  ascii_symbol: trace
+  notation: Tr(T) = ∑_{i=1}^n T_{ii}
+  domain:
+  - 'input: endomorphism on finite-dimensional vector space'
+  - 'output: scalar in the base field'
+  - 'basis: ordered basis for the vector space'
+  codomain:
+    description: Map from finite-dimensional endomorphisms to scalars
+requirements:
+  required_structures:
+  - Given the same matrix, field, basis, and algorithm, trace computation produces identical results
+  - Trace can only be computed for square matrices (n×n)
+  - All matrix entries and the result must belong to the same field
+  - Trace equals the sum of diagonal entries computed in declared order
+  - All input and output hashes must match their declared values
+laws:
+- Tr(aT + bS) = a·Tr(T) + b·Tr(S) for scalars a,b and endomorphisms T,S
+- Tr(AB) = Tr(BA) for composable endomorphisms A,B
+- Tr(P⁻¹TP) = Tr(T) for invertible P and endomorphism T
+- Trace value is independent of chosen basis (up to field isomorphism)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No nondeterministic summation order
+  - Same matrix entries must reproduce same result
+  - Same field operations must reproduce same result
+relationships:
+- urn:math:contract:Field:v1.0.0 serves as Provides the field structure for scalar operations
+- urn:math:contract:VectorSpace:v1.0.0 serves as Defines the vector space on which endomorphisms act
+- urn:math:contract:LinearMap:v1.0.0 serves as Defines endomorphisms as linear maps
+- urn:math:contract:Matrix:v1.0.0 serves as Provides matrix representation under a basis
+- urn:math:contract:Basis:v1.0.0 serves as Defines ordered basis for matrix representation
+negative_tests:
+- Reject non-square matrix (rows ≠ columns)
+- Reject trace computation without field specification
+- Reject nondeterministic summation order
+- Reject when computed hash doesn't match descriptor
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: Trace records the deterministic diagonal-sum scalar of a finite endomorphism matrix under a declared basis. This is an invariant of finite endomorphisms used by linear algebra, representation theory, operators, quantum mechanics, index formulas, and spectral checks. This contract records the computation, not authority.
+  non_role:
+  - This contract does not compute eigenvalues or eigenvectors
+  - This contract does not perform approximate or numerical trace computations
+  - This contract does not handle infinite-dimensional operators
+  - This contract does not emit authority decisions or certificates
+  - This contract does not classify admissibility or policy
+wip:
+- Define approximate trace contracts separately for floating-point kernels
+- Decide whether cyclic trace facts require a separate theorem envelope
+- Determine handling of trace for infinite-dimensional operators (future extension)
+- Specify relationship between trace and determinant contracts
+- Initial migration from Markdown to YAML format
+- Validators are specified but not yet fully implemented
+- Replay harness integration pending
+- Cyclic property validation needs theorem envelope decision
+- Approximate trace for numerical contexts requires separate contract

@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "updated": "2026-02-11T06:10:17.100669Z",
+  "entries": [
+    {
+      "id": "ENC-1",
+      "title": "Structural Foundations",
+      "topics": [
+        "invariants",
+        "symmetries",
+        "equivalence classes",
+        "embeddings",
+        "morphisms",
+        "adjunctions"
+      ]
+    },
+    {
+      "id": "ENC-2",
+      "title": "Representational Systems",
+      "topics": [
+        "algebraic",
+        "geometric",
+        "analytic",
+        "computational",
+        "linguistic",
+        "Russian-language",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "ENC-3",
+      "title": "Transformational Systems",
+      "topics": [
+        "functors",
+        "natural transformations",
+        "dualities",
+        "lifts",
+        "collapses",
+        "structural rewrites"
+      ]
+    },
+    {
+      "id": "ENC-4",
+      "title": "Dynamical Systems",
+      "topics": [
+        "flows",
+        "update rules",
+        "differential structure",
+        "discrete dynamics",
+        "fixed-point systems"
+      ]
+    },
+    {
+      "id": "ENC-5",
+      "title": "Information & Complexity",
+      "topics": [
+        "entropy",
+        "mutual information",
+        "channel structure",
+        "complexity classes",
+        "representational complexity"
+      ]
+    },
+    {
+      "id": "ENC-6",
+      "title": "Cognitive & Pedagogical Systems",
+      "topics": [
+        "chunking",
+        "scaffolding",
+        "abstraction ladders",
+        "analogy",
+        "multimodal mapping",
+        "curriculum sequencing"
+      ]
+    },
+    {
+      "id": "ENC-7",
+      "title": "Linguistic & Semantic Systems",
+      "topics": [
+        "syntax",
+        "semantics",
+        "aspect",
+        "case",
+        "metaphor",
+        "cross-domain mapping"
+      ]
+    },
+    {
+      "id": "ENC-8",
+      "title": "Verification & Consistency Systems",
+      "topics": [
+        "logical coherence",
+        "structural consistency",
+        "cross-domain alignment",
+        "meta-layer consistency"
+      ]
+    },
+    {
+      "id": "ENC-9",
+      "title": "Fusion & Integration Systems",
+      "topics": [
+        "multi-representation fusion",
+        "cross-domain fusion",
+        "meta-layer fusion",
+        "Russian-language fusion"
+      ]
+    },
+    {
+      "id": "ENC-10",
+      "title": "Routing & Meta-Routing Systems",
+      "topics": [
+        "kernel selection",
+        "kernel ordering",
+        "abstraction control",
+        "meta-layer routing"
+      ]
+    }
+  ]
+}

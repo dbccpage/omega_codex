@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:compactly_generated_category:v0.1.0
+title: Compactly Generated Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: presentable_infinity_category
+  symbol: C with C^ω ⊂ C
+  ascii_symbol: compactly_generated_category
+  notation: C with C^ω ⊂ C
+  domain:
+  - 'infinity_category: underlying ∞-category'
+  - 'compact_objects: small set of compact generators C^ω'
+  - 'accessibility_cardinal: ω (smallest infinite cardinal)'
+  codomain:
+    description: Presentable ∞-category with ω-accessibility
+requirements:
+  required_structures:
+  - Category has all small colimits
+  - All specified compact objects are ω-compact
+  - Every object is a filtered colimit of compact objects
+  - The set C^ω is small (essentially small)
+laws:
+- C has all small colimits
+- For each X ∈ C^ω, Hom(X, -) preserves filtered colimits
+- Every object in C is a filtered colimit of objects from C^ω
+- The accessibility cardinal is ω
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validator functions are content-addressed
+relationships:
+- urn:math:contract:InfinityCategory:v0.1.0 serves as Underlying ∞-category structure
+- urn:math:contract:Colimit:v0.1.0 serves as Colimit computations for filtered diagrams
+- urn:math:contract:HomFunctor:v0.1.0 serves as Hom(X, -) functor for compactness testing
+negative_tests:
+- infinity_category_id does not resolve
+- Category missing some small colimit
+- Some generator fails compactness test
+- Some object not a filtered colimit of compacts
+- contract_version is not '0.1.0'
+- compact_objects list is empty
+doctrine:
+  summary: A compactly generated ∞-category is a presentable ∞-category where the accessibility cardinal is ω (the smallest infinite cardinal). It is generated under filtered colimits by a small set of compact objects. The contract validates ω-accessibility.
+  non_role:
+  - Does not handle non-ω accessibility cardinals
+  - Does not validate non-presentable categories
+  - Does not construct the compact objects, only validates them
+wip:
+- Compact generation is automatic for many natural categories
+- The subcategory C^ω of compact objects is essentially small
+- Compact objects in Sp are finite spectra; in D(R), perfect complexes
+- Initial implementation focuses on stable homotopy theory and derived categories
+- Validator implementation needs concrete examples for testing
+- Integration with colimit computation framework required

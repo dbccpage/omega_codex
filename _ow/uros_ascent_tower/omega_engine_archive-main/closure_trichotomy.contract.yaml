@@ -1,0 +1,75 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:closure_trichotomy:v0.1.0
+title: Closure Trichotomy Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: classification
+  symbol: trichotomy(x) in {exact, survivor, open}
+  ascii_symbol: closure_trichotomy
+  notation: trichotomy(x) in {exact, survivor, open}
+  domain:
+  - 'cochain_complex: cochain complex (C*, d) with coboundary operator'
+  - 'element: element x in C^n for some degree n'
+  - 'classification: one of {exact, survivor, open}'
+  codomain:
+    description: 'The carrier is a cochain complex (C*, d) together with a specific element x in C^n. The trichotomy assigns x to exactly one of {exact, survivor, open}.
+
+      '
+requirements:
+  required_structures:
+  - Every element in the cochain group is assigned exactly one classification
+  - No element is assigned to more than one class
+  - Elements classified as exact must lie in im(d_{n-1})
+  - Elements classified as survivor must satisfy d(x)=0 and x not in im(d_{n-1})
+  - Same cochain complex and element always produce the same classification
+laws:
+- Every element x in C^n is classified as exactly one of {exact, survivor, open}
+- 'The three classes are pairwise disjoint: no element belongs to two classes'
+- x is exact iff x in im(d_{n-1})
+- x is survivor iff d(x) = 0 and x not in im(d_{n-1})
+- x is open iff d(x) != 0
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Element representation canonicalized before hashing
+  - Validators and classification functions are content-addressed
+relationships:
+- urn:math:contract:CochainComplex:v0.1.0 serves as Provides the cochain complex structure with coboundary operator
+- urn:math:contract:Coboundary:v0.1.0 serves as Provides the coboundary map d for computing d(x)
+negative_tests:
+- cochain_complex_id does not resolve
+- element_id does not belong to the cochain complex
+- Element assigned to multiple classes triggers mutual exclusivity failure
+doctrine:
+  summary: 'A ClosureTrichotomy partitions elements or cochains into exactly one of three disjoint classes relative to a closure operator or cochain complex: exact (in the image of the boundary/coboundary), survivor (closed but not exact, i.e., representing a nontrivial cohomology class), or open (not closed, i.e., the coboundary is nonzero). Every element belongs to exactly one class.'
+  non_role:
+  - This contract does not compute cohomology groups
+  - This contract does not classify admissibility or make policy decisions
+  - This contract does not handle higher categorical trichotomies
+wip:
+- Should the trichotomy extend to filtered or spectral sequence settings?
+- How does this interact with the quotient norm from ClosureRatio?
+- Should there be a fourth class for 'indeterminate' in infinite-dimensional settings?
+- This is the core classification used by the finite obstruction calculus engine
+- The exact/survivor/open trichotomy corresponds to im(d)/ker(d)\im(d)/C\ker(d)
+- Batch classification is critical for performance in large cochain complexes

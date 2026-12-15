@@ -1,0 +1,100 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:verified_fiber:v0.1.0
+title: VerifiedFiber Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: verified-structure
+  symbol: VF(p, V_p, W)
+  ascii_symbol: verified_fiber
+  notation: VF(p, V_p, W)
+  domain:
+  - 'base_point_hash: SHA-256 hash of the base point identifier'
+  - 'fiber_dimension: positive integer n'
+  - 'basis_hash: SHA-256 hash of the ordered basis of V_p'
+  - 'field_id: field specification identifier'
+  - 'field_spec_hash: SHA-256 hash of the field specification'
+  - 'projection_map_hash: SHA-256 hash of the projection map pi restricted to fiber'
+  - 'fiber_artifact_hash: SHA-256 hash of the underlying Fiber StructureArtifact'
+  - 'validation_chain_hash: SHA-256 hash of the ordered validation witness list'
+  - 'domain_schema_hash: SHA-256 hash of the fiber vector space schema'
+  - 'codomain_schema_hash: SHA-256 hash of the total space restriction schema'
+  codomain:
+    description: 'A pair (Fiber, ValidationChain) where Fiber is a finite-dimensional vector space at a base point and ValidationChain is the ordered sequence of validation witnesses confirming structural integrity.
+
+      '
+requirements:
+  required_structures:
+  - Underlying Fiber artifact hash must reference a valid Fiber StructureArtifact
+  - Fiber dimension must be a positive integer
+  - Basis hash must match recomputed SHA-256 of the ordered basis
+  - Field specification must be consistent between fiber and declaration
+  - Projection map hash must be consistent with bundle structure
+  - Validation chain hash must match recomputed hash of ordered witness list
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- The underlying fiber is a valid Fiber artifact (passes Fiber contract)
+- Fiber dimension n is a positive integer
+- Basis hash matches the SHA-256 of the canonical serialized basis
+- The fiber vector space is declared over the same field as the field specification
+- The projection map hash is consistent with the bundle structure at base point p
+- All required validation witnesses are present and form a complete chain
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No random numbers
+  - No wall-clock data
+  - No network calls
+  - All fiber and basis data are fixed byte arrays
+  - Validation witnesses are content-addressed
+relationships:
+- urn:math:contract:Fiber:v0.1.0 serves as Underlying fiber structure being verified
+- urn:math:contract:FiberBundle:v0.1.0 serves as Bundle context for projection compatibility
+- urn:math:contract:Field:v0.1.0 serves as Field specification for the vector space
+negative_tests:
+- Reject VerifiedFiber referencing an invalid Fiber artifact hash
+- Reject VerifiedFiber with fiber dimension zero
+- Reject VerifiedFiber where basis hash does not match recomputed hash
+- Reject VerifiedFiber where field spec is inconsistent
+- Reject VerifiedFiber where projection map hash is inconsistent
+- Reject VerifiedFiber with missing required validation witnesses
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: VerifiedFiber pairs a fiber (a finite-dimensional vector space V_p over a field K at a base point p) with its validation witnesses. The verification covers dimension consistency, basis hash integrity, field element membership, and projection compatibility. The result is a self-contained artifact that proves the fiber has been structurally validated without requiring re-computation of the validation chain. This contract is purely structural and confers no authority.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize operations
+  - Does not produce customer-facing claims
+  - Does not define connections or parallel transport (separate contracts)
+  - Does not verify global bundle topology or transition maps
+  - Does not handle infinite-dimensional fibers
+wip:
+- Should VerifiedFiber require a minimum set of validation witness types?
+- Define interaction with connection and parallel transport contracts
+- Extend to verified fibers of principal bundles (not just vector bundles)?
+- How to handle re-verification when the Fiber artifact is updated?
+- Currently targets finite-dimensional vector bundle fibers only
+- Validation chain ordering must be deterministic for replay
+- Projection compatibility check may depend on local trivialization data
+- Consider adding support for verified fibers in sheaf-theoretic context

@@ -1,0 +1,70 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:verdier_localization:v0.1.0
+title: Verdier Localization Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: triangulated_category_quotient
+  symbol: D/N where N ⊆ D thick
+  ascii_symbol: verdier_localization
+  notation: D/N where N ⊆ D thick
+  domain:
+  - 'triangulated_category: triangulated category D'
+  - 'thick_subcategory: thick subcategory N ⊆ D'
+  - 'quotient_category: localized category D/N'
+  codomain:
+    description: Verdier quotient category D/N
+requirements:
+  required_structures:
+  - D is a triangulated category
+  - 'N is thick: closed under cones and direct summands'
+  - D/N is triangulated
+  - Universal property holds for quotient
+  - Artifact hash is SHA-256 over all data
+laws:
+- N is closed under cones and direct summands in D
+- D/N inherits triangulated structure from D
+- 'Triangulated functors F: D → E with F(N) = 0 factor uniquely through D/N'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Content-addressed validators
+relationships:
+- urn:math:contract:TriangulatedCategory:v0.1.0 serves as Underlying triangulated category structure
+- urn:math:contract:Category:v1.0.0 serves as Base category theory
+negative_tests:
+- Reject when D is not triangulated
+- Reject when N is not thick subcategory
+- Reject when quotient does not inherit triangulated structure
+doctrine:
+  summary: Verdier localization (or quotient) of a triangulated category D by a thick subcategory N produces the Verdier quotient D/N. This is fundamental for defining derived categories and singularity categories.
+  non_role:
+  - DG enhancements of Verdier quotients
+  - General localization of non-triangulated categories
+  - Higher categorical generalizations
+wip:
+- DG enhancements of Verdier quotients
+- Idempotent completion and Thomason's theorem
+- Localization sequences and K-theory
+- Core structure defined, validators planned
+- Examples include singularity categories D(A)/Perf = D_sg(A)
+- Universal property must factor triangulated functors

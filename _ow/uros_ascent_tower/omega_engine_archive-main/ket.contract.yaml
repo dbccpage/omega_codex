@@ -1,0 +1,92 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:ket:v0.1.0
+title: Ket Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: hilbert_space_vector
+  symbol: '|ψ⟩ ∈ H'
+  ascii_symbol: ket
+  notation: '|ψ⟩ ∈ H'
+  domain:
+  - 'hilbert_space: H (finite-dimensional Hilbert space)'
+  - 'field: K (ℝ or ℂ)'
+  - 'dimension: n = dim(H)'
+  - 'components_array: Array of n field elements in basis order'
+  - 'domain: K (one-dimensional, canonical basis {1K})'
+  - 'codomain: H (with ordered basis)'
+  codomain:
+    description: 'Element of a finite-dimensional Hilbert space H over field K, represented as a column vector with respect to the ordered basis of H. The domain is the one-dimensional vector space K with canonical basis {1K}.
+
+      '
+requirements:
+  required_structures:
+  - The hilbert_space_id must resolve to a valid HilbertSpace artifact
+  - Length of components array must equal dim(H)
+  - Every component must be a valid serialised element of K
+  - Domain basis is canonical {1K}, codomain basis matches H's basis
+  - StructureArtifact hash computed via SHA-256 over canonical serialisation
+laws:
+- The ket |ψ⟩ is an element of the Hilbert space H
+- Each component is a valid element of the field K
+- The number of components equals dim(H)
+- The domain is the field K with canonical basis {1K}
+- The codomain basis matches the ordered basis of H
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Components serialised per field's canonical format
+  - Canonical basis hash for K is fixed (SHA-256 of '1_K')
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:HilbertSpace:v0.1.0 serves as Defines the Hilbert space H, inner product structure, field, and ordered basis
+- urn:math:contract:VectorSpace:v0.1.0 serves as Provides underlying vector space structure for H
+- urn:math:contract:Field:v1.0.0 serves as Defines the field K and field element validation
+- urn:math:contract:Scalar:v1.0.0 serves as Represents individual field elements (components)
+negative_tests:
+- hilbert_space_id does not resolve
+- H has dimension 3, but components length is 4
+- Component byte string is not a valid element of K (e.g., 0x05 when K=GF(3))
+- Domain basis hash does not equal the known constant
+- Inner product with Ket from different Hilbert space
+- Applying LinearMap whose domain space does not match H's basis hash
+- Two identical Kets but different canonicalisation produce different hashes
+doctrine:
+  summary: A Ket is a state vector |ψ⟩ in a finite-dimensional Hilbert space H over a field K (ℝ or ℂ). It is the concrete representation of an element of H as a column vector with respect to the chosen ordered basis of H. The contract guarantees that the ket lives in the specified Hilbert space, that its components are valid field elements, and that the domain (the field K with canonical basis {1K}) and the codomain (H) are consistent. Norms, inner products, and dual bra vectors are expressed through separate computations.
+  non_role:
+  - Physical interpretation of quantum states (deferred to quantum interpretation contract)
+  - Normalization and phase factor conventions (operational semantics)
+  - Infinite-dimensional Hilbert spaces (deferred)
+  - Dual Bra vectors (separate contract)
+  - Time evolution or dynamics
+wip:
+- Should Ket contract be unified with Vector by allowing optional inner product reference?
+- How to handle dual Bra vectors (covectors from conjugate linear map)?
+- What normalization and phase factor conventions are needed for quantum interpretation?
+- How to extend to infinite-dimensional Hilbert spaces and separable sequences?
+- Should inner product computation be part of this contract or delegated to HilbertSpace?
+- Current separation from Vector makes HilbertSpace dependency explicit
+- Only finite dimensions supported; infinite-dimensional deferred
+- Bra contract not yet defined (would be covector via inner product's conjugate linear map)
+- Normalization and phase factors deferred to operational semantics/quantum interpretation
+- Contract focuses on structural guarantees, not physical interpretation
+- 'Mathematical dependency chain: Scalar → Field → VectorSpace → HilbertSpace → Ket'

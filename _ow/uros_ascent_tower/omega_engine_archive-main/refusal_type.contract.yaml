@@ -1,0 +1,84 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:refusal_type:v0.1.0
+title: RefusalType Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: sum-type
+  symbol: R = R_1 + R_2 + ... + R_k
+  ascii_symbol: refusal_type
+  notation: R = R_1 + R_2 + ... + R_k
+  domain:
+  - 'variants: List of (tag: String, payload_schema_hash: Option<[u8; 32]>)'
+  - 'variant_count: k (number of refusal variants)'
+  - 'tag_set: {t_1, ..., t_k} (set of unique refusal tags)'
+  - 'canonical_serialization: sorted list of (tag, payload_schema_hash) pairs'
+  - 'refusal_type_hash: [u8; 32] SHA-256 of canonical serialization'
+  codomain:
+    description: 'Finite coproduct (sum type) R = R_1 + R_2 + ... + R_k with unique tags identifying each variant and optional payload schemas.
+
+      '
+requirements:
+  required_structures:
+  - All refusal tags must be distinct non-empty strings
+  - Refusal type must have at least one variant
+  - Each tag must be a non-empty string
+  - Each payload_schema_hash (if present) must be a valid 32-byte SHA-256
+  - Refusal type hash must equal SHA-256 of canonical serialization
+laws:
+- All refusal tags t_1, ..., t_k are distinct strings
+- The set of variants is fixed at construction; no dynamic extension
+- refusal_type_hash = SHA-256(canonical_serialization(variants))
+- The refusal type has at least one variant (k >= 1)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Variant ordering for hashing is lexicographic by tag
+  - Canonical serialization is deterministic
+  - Tag comparison is byte-level
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as defines_canonical_serialization_for_hashing
+negative_tests:
+- Refusal type with zero variants must be rejected
+- Refusal type with duplicate tags must be rejected
+- Refusal type with empty string tag must be rejected
+- Variant with invalid payload schema hash must be rejected
+- Refusal type whose hash does not match canonical serialization must be rejected
+- Refusal type artifact claiming authority must be rejected
+- Refusal type artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'Defines the refusal type R: an algebraic data type (sum type / tagged union) enumerating structured reasons for computation refusal. Each variant of R carries a refusal tag (a unique string identifier) and an optional diagnostic payload hash. The refusal type is the object R in the coproduct X + R that forms the RefusalMonad. The contract ensures that refusal tags are unique, the type is closed (no dynamic extension), all variants are content-addressed, and the refusal type itself does not confer authority or make policy decisions. Refusals are purely structural: they record that a computation could not proceed, not that it should not proceed.'
+  non_role:
+  - Refusal policy or decision logic (refusals are structural, not policy)
+  - Dynamic extension of refusal variants at runtime
+  - Refusal monad construction (separate RefusalMonad contract)
+  - Does not classify admissibility or emit policy decisions
+  - Does not produce customer-facing claims
+wip:
+- Should refusal types support hierarchical tags (e.g., domain.subdomain.reason)?
+- Should payload schemas be optional or mandatory for all variants?
+- How to version refusal types when new variants are added in a future contract version?
+- Should there be a universal 'unknown' refusal variant for unexpected failures?
+- Currently assumes a flat namespace for tags
+- Payload schema validation is structural (hash existence) not semantic
+- Versioning strategy for refusal type evolution not yet defined
+- Interaction with RefusalMonad is via type hash reference

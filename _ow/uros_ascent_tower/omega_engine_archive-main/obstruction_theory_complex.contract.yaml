@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:obstruction_theory_complex:v0.1.0
+title: Obstruction Theory Complex Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: perfect_complex_with_obstruction_theory
+  symbol: E → L_X, where E perfect, [X]^vir = virtual fundamental class
+  ascii_symbol: obstruction_theory_complex
+  notation: E → L_X, where E perfect, [X]^vir = virtual fundamental class
+  domain:
+  - 'moduli_space: algebraic stack or scheme X'
+  - 'obstruction_complex: perfect complex E in D^b(Coh(X))'
+  - 'obstruction_map: morphism φ: E → L_X'
+  - 'cotangent_complex: derived cotangent complex L_X'
+  codomain:
+    description: 'A perfect complex E on moduli space X with a morphism to the cotangent complex L_X, satisfying obstruction theory axioms.
+
+      '
+requirements:
+  required_structures:
+  - The obstruction complex E must be perfect
+  - The morphism E → L_X must satisfy obstruction theory axioms
+  - Virtual dimension must be computable as rk(E)
+  - Artifact hash must be deterministic SHA-256
+laws:
+- E is a perfect complex (locally quasi-isomorphic to bounded complex of locally free sheaves)
+- 'The morphism φ: E → L_X satisfies h^0(φ∨) surjective and h^1(φ∨) is an isomorphism'
+- Virtual dimension vdim(X) = rk(E) is well-defined
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+  - Given same data, identical artifact hash must be produced
+relationships:
+- urn:math:contract:ChainComplex:v1.0.0 serves as Underlying chain complex structure
+- urn:math:contract:CotangentComplex:v1.0.0 serves as Target of obstruction theory morphism
+- urn:math:contract:PerfectComplex:v1.0.0 serves as Perfectness requirement for obstruction complex
+negative_tests:
+- Complex E is not perfect
+- Obstruction map φ does not satisfy axioms
+- Virtual dimension computation fails
+doctrine:
+  summary: An obstruction theory complex is a chain complex whose cohomology determines the existence and uniqueness of extensions, lifts, or deformations. Obstruction theory complexes are central to deformation theory and derived algebraic geometry.
+  non_role:
+  - Not a general chain complex (requires perfectness)
+  - Not arbitrary deformation theory (requires moduli space structure)
+  - Does not handle non-perfect obstruction theories
+wip:
+- Symmetric obstruction theories
+- Derived enhancements
+- Cosection localization
+- Current implementation covers basic Behrend-Fantechi theory
+- Symmetric case requires additional axioms
+- Derived enhancements may require separate contract

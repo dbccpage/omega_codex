@@ -1,0 +1,22 @@
+# --- yaml
+# title: jupyter_notebook.manifest
+# file_name: jupyter-notebook.manifest.yaml
+# file_location: ~/anomalon/anomalon_kernel/.skills/manifests/jupyter-notebook.manifest.yaml
+# status: Goo
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Omega)
+# substrate: YAML
+# ---
+
+name: jupyter-notebook
+version: 1.0.0
+description: Execute notebook
+council: UNIV
+engine: research_engine
+inputs:
+  - name: notebook_path
+    type: string
+    description: Path to notebook
+    required: true
+outputs: []
+command: "python -m skills.jupyter"

@@ -1,0 +1,9 @@
+{
+  "verify": "fail",
+  "reason": "post_image_mismatch",
+  "details": {
+    "expected_post_hash": "<hash_from_witness>",
+    "observed_post_hash": "<hash_after_tamper>",
+    "note": "Single-bit mutation must break Merkle inclusion."
+  }
+}

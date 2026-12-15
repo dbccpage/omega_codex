@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:simplicial_object:v0.1.0
+title: Simplicial Object Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: functor
+  symbol: 'X: Δ^op → C'
+  ascii_symbol: simplicial_object
+  notation: 'X: Δ^op → C'
+  domain:
+  - 'source: Δ^op (opposite simplex category)'
+  - 'target: C (arbitrary category)'
+  - 'level_objects: X_n ∈ Ob(C) for each n ≥ 0'
+  - 'face_maps: d_i: X_n → X_{n-1} for i ∈ {0, ..., n}'
+  - 'degeneracy_maps: s_i: X_n → X_{n+1} for i ∈ {0, ..., n}'
+  codomain:
+    description: 'Functor X: Δ^op → C from opposite simplex category to target category C'
+requirements:
+  required_structures:
+  - All level objects X_n must be objects in target category C
+  - All face and degeneracy maps must be morphisms in C
+  - All simplicial identities must hold in C
+  - Simplicial object must have SHA-256 content hash
+laws:
+- d_i ∘ d_j = d_{j-1} ∘ d_i for i < j
+- s_i ∘ s_j = s_{j+1} ∘ s_i for i ≤ j
+- d_i ∘ s_j = s_{j-1} ∘ d_i for i < j
+- d_j ∘ s_j = id = d_{j+1} ∘ s_j
+- d_i ∘ s_j = s_j ∘ d_{i-1} for i > j+1
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Category operations must be deterministic
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Defines the target category C for the simplicial object
+- urn:math:contract:Functor:v1.0.0 serves as Simplicial object is a functor from Δ^op to C
+negative_tests:
+- Target category is not well-defined
+- Level objects are not in target category
+- Simplicial identities do not hold
+- Face or degeneracy maps are not morphisms in C
+doctrine:
+  summary: 'A simplicial object in a category C is a functor X: Δ^op → C. This generalizes simplicial sets to arbitrary target categories, including simplicial groups, simplicial rings, and simplicial spaces.'
+  non_role:
+  - Specific constructions like Kan extensions or nerve functors
+  - Model category structures (Reedy, injective, projective)
+  - Dold-Kan correspondence implementation (covered by separate contract)
+wip:
+- Reedy model structure on simplicial objects
+- Dold-Kan correspondence for simplicial abelian groups
+- Segal conditions for simplicial spaces
+- Kan extension constructions
+- Nerve and realization functors
+- Moore complex construction requires abelian structure in target category
+- Need to specify conditions for when homotopy groups exist
+- Bisimplicial sets require double category structure
+- Consider adding support for augmented simplicial objects

@@ -1,0 +1,482 @@
+# ═══════════════════════════════════════════════════════════════════
+# bridges.yaml — Cross-Tier Lambda Bridges (Graph Edge List)
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: ascent.yaml
+# Use: When you need cross-tier wiring between Lambdas.
+#
+# Format: NetworkX-ready. Each edge = {source, target, type, reason}
+# Usage (Python/NetworkX):
+#   import yaml, networkx as nx
+#   data = yaml.safe_load(open('bridges.yaml'))
+#   G = nx.Graph()
+#   for b in data['bridges']:
+#       G.add_edge(b['source']['id'], b['target']['id'], reason=b['reason'])
+
+bridges:
+
+  # ═══ Tier 1 ↔ Tier 3 (Analysis ↔ Advanced Math) ═══
+  - source: {id: 7,  name: Lambda_closed,    tier: 1}
+    target: {id: 15, name: Lambda_meas,      tier: 3}
+    type: bidirectional
+    reason: "Closed-form series identities become normalizing constants; Lebesgue integrals produce series via eigenexpansion"
+
+  - source: {id: 2,  name: Lambda_integral,  tier: 1}
+    target: {id: 12, name: Lambda_pde,       tier: 3}
+    type: bidirectional
+    reason: "Integral convergence tests validate PDE series solutions; eigenfunction expansions are convergent series"
+
+  # ═══ Tier 7 ↔ Tier 1/3 (ML+PLT ↔ Foundations) ═══
+  - source: {id: 46, name: Lambda_pac,       tier: 7}
+    target: {id: 15, name: Lambda_meas,      tier: 3}
+    type: bidirectional
+    reason: "PAC bounds use measure-theoretic concentration; measure theory grounds learning theory"
+
+  - source: {id: 47, name: Lambda_sgd,       tier: 7}
+    target: {id: 14, name: Lambda_opt,       tier: 3}
+    type: bidirectional
+    reason: "SGD is stochastic optimization; convexity and KKT underpin ML optimization"
+
+  - source: {id: 49, name: Lambda_flow,      tier: 7}
+    target: {id: 12, name: Lambda_pde,       tier: 3}
+    type: bidirectional
+    reason: "ODE flows are characteristic curves of transport PDE; heat equation = gradient flow"
+
+  - source: {id: 58, name: Lambda_automata,  tier: 7}
+    target: {id: 7,  name: Lambda_closed,    tier: 1}
+    type: bidirectional
+    reason: "Regular language generating functions encode automata"
+
+  # ═══ Tier 8a ↔ Tier 7 (Meta-Arch ↔ Pedagogy) ═══
+  - source: {id: 62, name: Lambda_scaffold_meta, tier: "8a"}
+    target: {id: 51, name: Lambda_scaffold,      tier: 7}
+    type: bidirectional
+    reason: "Meta-scaffolding supervises scaffolding strategy"
+
+  # ═══ Tier 8b ↔ Earlier Tiers (Category Theory ↔ Foundations) ═══
+  - source: {id: 76, name: Lambda_monad,     tier: "8b"}
+    target: {id: 66, name: Lambda_effects,   tier: "8a"}
+    type: bidirectional
+    reason: "Categorical monads ground effect abstraction"
+
+  - source: {id: 78, name: Lambda_ccc,       tier: "8b"}
+    target: {id: 56, name: Lambda_plt,       tier: 7}
+    type: bidirectional
+    reason: "CCC is the categorical semantics of typed λ-calculus"
+
+  - source: {id: 80, name: Lambda_coalgebra, tier: "8b"}
+    target: {id: 58, name: Lambda_automata,  tier: 7}
+    type: bidirectional
+    reason: "Automata are coalgebras for appropriate functor"
+
+  - source: {id: 81, name: Lambda_hoare,     tier: "8b"}
+    target: {id: 14, name: Lambda_opt,       tier: 3}
+    type: bidirectional
+    reason: "Loop invariants mirror optimization invariants"
+
+  - source: {id: 82, name: Lambda_temporal,  tier: "8b"}
+    target: {id: 49, name: Lambda_flow,      tier: 7}
+    type: bidirectional
+    reason: "Temporal properties of state machines; dynamical systems have temporal evolution"
+
+  - source: {id: 84, name: Lambda_type_verify, tier: "8b"}
+    target: {id: 57, name: Lambda_compiler,    tier: 7}
+    type: bidirectional
+    reason: "Type safety preserved through compilation"
+
+  - source: {id: 93, name: Lambda_lattice,   tier: "8b"}
+    target: {id: 13, name: Lambda_linalg,    tier: 3}
+    type: bidirectional
+    reason: "Lattice crypto uses linear algebra over Zq"
+
+  - source: {id: 96, name: Lambda_deptypes,  tier: "8b"}
+    target: {id: 78, name: Lambda_ccc,       tier: "8b"}
+    type: bidirectional
+    reason: "Dependent types extend CCC to locally cartesian closed categories"
+
+  # ═══ Tier 9 ↔ Tier 7 (MMO ↔ Pedagogy) ═══
+  - source: {id: 106, name: Lambda_MMO_explain, tier: 9}
+    target: {id: 51,  name: Lambda_scaffold,    tier: 7}
+    type: bidirectional
+    reason: "MMO explanation engine uses pedagogical scaffolding"
+
+  # ═══ Tier 10 ↔ Tier 7/9 (RUSCI ↔ Earlier) ═══
+  - source: {id: 111, name: Lambda_RUSCI_frame, tier: 10}
+    target: {id: 60,  name: Lambda_rus,         tier: 7}
+    type: bidirectional
+    reason: "RU-SCI framing extends Russian linguistics kernel"
+
+  - source: {id: 119, name: Lambda_RUSCI_cross, tier: 10}
+    target: {id: 105, name: Lambda_MMO_fusion,  tier: 9}
+    type: bidirectional
+    reason: "RU-SCI cross-language bridges use MMO fusion engine"
+
+  # ═══ Tier 11 ↔ Tier 8a/10 (UMI/RUPED ↔ Meta/RUSCI) ═══
+  - source: {id: 123, name: Lambda_UMI_crossengine, tier: 11}
+    target: {id: 75,  name: Lambda_transfer,       tier: "8a"}
+    type: bidirectional
+    reason: "UMI cross-engine transfer uses meta-layer transfer mechanism"
+
+  - source: {id: 124, name: Lambda_UMI_ruengine,   tier: 11}
+    target: {id: 111, name: Lambda_RUSCI_frame,     tier: 10}
+    type: bidirectional
+    reason: "UMI Russian engine extends RUSCI frame"
+
+  - source: {id: 131, name: Lambda_RUPED_conceptmap, tier: 11}
+    target: {id: 111, name: Lambda_RUSCI_frame,      tier: 10}
+    type: bidirectional
+    reason: "RUPED concept mapping extends RUSCI frame"
+
+  - source: {id: 132, name: Lambda_RUPED_mathped,   tier: 11}
+    target: {id: 112, name: Lambda_RUSCI_math,      tier: 10}
+    type: bidirectional
+    reason: "RUPED math pedagogy extends RUSCI math"
+
+  - source: {id: 133, name: Lambda_RUPED_physped,   tier: 11}
+    target: {id: 113, name: Lambda_RUSCI_phys,      tier: 10}
+    type: bidirectional
+    reason: "RUPED physics pedagogy extends RUSCI physics (Landau-school)"
+
+  # ═══ Tier 13 ↔ Tier 7/10 (RU-Textbook ↔ RUSCI) ═══
+  - source: {id: 141, name: Lambda_RUTXT_conceptmap, tier: 13}
+    target: {id: 111, name: Lambda_RUSCI_frame,      tier: 10}
+    type: directional
+    reason: "Extends framing for textbook-depth elaboration"
+
+  - source: {id: 142, name: Lambda_RUTXT_style,     tier: 13}
+    target: {id: 116, name: Lambda_RUSCI_style,      tier: 10}
+    type: directional
+    reason: "Extends style for textbook audience calibration"
+
+  - source: {id: 143, name: Lambda_RUTXT_math,      tier: 13}
+    target: {id: 112, name: Lambda_RUSCI_math,       tier: 10}
+    type: directional
+    reason: "Adds theorem-proof-example templates"
+
+  - source: {id: 144, name: Lambda_RUTXT_physics,   tier: 13}
+    target: {id: 113, name: Lambda_RUSCI_phys,       tier: 10}
+    type: directional
+    reason: "Adds Landau-Lifshitz style templates"
+
+  - source: {id: 145, name: Lambda_RUTXT_comp,      tier: 13}
+    target: {id: 114, name: Lambda_RUSCI_comp,       tier: 10}
+    type: directional
+    reason: "Adds Ershov school algorithmic templates"
+
+  - source: {id: 146, name: Lambda_RUTXT_ling,      tier: 13}
+    target: {id: 115, name: Lambda_RUSCI_lingmap,    tier: 10}
+    type: directional
+    reason: "Adds linguistic textbook templates"
+
+  - source: {id: 147, name: Lambda_RUTXT_multimodal, tier: 13}
+    target: {id: 117, name: Lambda_RUSCI_teach,      tier: 10}
+    type: directional
+    reason: "Extends with Russian cultural examples"
+
+  - source: {id: 148, name: Lambda_RUTXT_curriculum, tier: 13}
+    target: {id: 54,  name: Lambda_spiral,           tier: 7}
+    type: directional
+    reason: "Uses spiral curriculum sequencing"
+
+  - source: {id: 149, name: Lambda_RUTXT_solve,     tier: 13}
+    target: {id: 118, name: Lambda_RUSCI_solve,      tier: 10}
+    type: directional
+    reason: "Extends problem-solving for exercises"
+
+  - source: {id: 150, name: Lambda_RUTXT_output,    tier: 13}
+    target: {id: 120, name: Lambda_RUSCI_output,     tier: 10}
+    type: directional
+    reason: "Coordinates with RU-SCI output assembly"
+
+  # ═══ Tier 14 ↔ Tier 7/8a (UROS ↔ Meta) ═══
+  - source: {id: 151, name: Lambda_compress,   tier: 14}
+    target: {id: 152, name: Lambda_expand,     tier: 14}
+    type: bidirectional
+    reason: "Compression and expansion are dual in the UROS pipeline"
+
+  - source: {id: 153, name: Lambda_metatrans,  tier: 14}
+    target: {id: 75,  name: Lambda_transfer,   tier: "8a"}
+    type: bidirectional
+    reason: "UROS meta-transfer extends cross-domain transfer"
+
+  - source: {id: 157, name: Lambda_reason_pattern, tier: 14}
+    target: {id: "M", name: Lambda_META,           tier: "8a"}
+    type: bidirectional
+    reason: "Reasoning pattern detection feeds meta-lambda auto-selection"
+
+  - source: {id: 158, name: Lambda_explain_gen, tier: 14}
+    target: {id: 51,  name: Lambda_scaffold,    tier: 7}
+    type: bidirectional
+    reason: "Explanation generation uses scaffolding"
+
+  # ═══ Tier 15 ↔ Tier 7/8a/9/14 (Structural Meta ↔ Everything) ═══
+  - source: {id: 161, name: Lambda_structcat,     tier: 15}
+    target: {id: 101, name: Lambda_MMO_decomp,    tier: 9}
+    type: bidirectional
+    reason: "Structural categorization feeds problem decomposition"
+
+  - source: {id: 162, name: Lambda_multirepr,     tier: 15}
+    target: {id: 154, name: Lambda_repswitch,     tier: 14}
+    type: bidirectional
+    reason: "Multi-representation extends UROS rep-switching"
+
+  - source: {id: 165, name: Lambda_crossembed,    tier: 15}
+    target: {id: 75,  name: Lambda_transfer,      tier: "8a"}
+    type: bidirectional
+    reason: "Cross-domain embedding generalizes transfer"
+
+  - source: {id: 166, name: Lambda_structgrammar, tier: 15}
+    target: {id: 56,  name: Lambda_plt,           tier: 7}
+    type: bidirectional
+    reason: "Structural grammar uses formal language theory"
+
+  - source: {id: 167, name: Lambda_metaabstract,  tier: 15}
+    target: {id: 72,  name: Lambda_absdesign,     tier: "8a"}
+    type: bidirectional
+    reason: "Meta-abstraction extends abstraction design"
+
+  - source: {id: 170, name: Lambda_univsynth,     tier: 15}
+    target: {id: 160, name: Lambda_UROS_synth,    tier: 14}
+    type: bidirectional
+    reason: "Universal synthesis extends UROS synthesis"
+
+  # ═══ CONSTRUCT LAYER (new) ═══
+  - source: {id: "colimit", name: ColimitEngine, tier: "construct"}
+    target: {id: "limit",   name: LimitEngine,   tier: "construct"}
+    type: bidirectional
+    reason: "Formal duality — every colimit has a dual limit by arrow reversal"
+
+  # ═══ The Loom ↔ Tower (Meta-Orchestration Weaving) ═══
+  - source: {id: 326, name: Lambda_warp, tier: 10}
+    target: {id: 161, name: Lambda_structcat, tier: 15}
+    type: bidirectional
+    reason: "Warp bifunctor uses structural categorization for lambda/tier assignment"
+
+  - source: {id: 327, name: Lambda_weft, tier: 10}
+    target: {id: 77,  name: Lambda_adjunction, tier: 8}
+    type: bidirectional
+    reason: "Weft profunctor generalizes adjunctions via coend composition"
+
+  - source: {id: 328, name: Lambda_heddle, tier: 10}
+    target: {id: 77,  name: Lambda_adjunction, tier: 8}
+    type: bidirectional
+    reason: "Heddle lift implements Lift ⊣ Restrict adjunction"
+
+  - source: {id: 332, name: Lambda_selvedge, tier: 10}
+    target: {id: 76,  name: Lambda_monad, tier: 8}
+    type: bidirectional
+    reason: "Selvedge boundary is an idempotent monad S²=S"
+
+  - source: {id: 334, name: Lambda_loom_inv, tier: 10}
+    target: {id: 89,  name: Lambda_sheaf, tier: 8}
+    type: bidirectional
+    reason: "Loom Invariant checks sheaf gluing condition on composition space"
+
+  - source: {id: 335, name: Lambda_cloth, tier: 10}
+    target: {id: 105, name: Lambda_MMO_fusion, tier: 9}
+    type: bidirectional
+    reason: "Cloth colimit feeds final woven composition to MMO Fusion"
+
+  - source: {id: 331, name: Lambda_pattern, tier: 10}
+    target: {id: 7,   name: Lambda_closed, tier: 1}
+    type: bidirectional
+    reason: "Pattern recognizer uses closed-form recognition for motif compression"
+
+# ═══ STATS ═══
+stats:
+  total_edges: 51
+  bidirectional: 41
+  directional: 10
+  tier_span: "1 ↔ 15 + construct + loom"
+  hub_nodes:
+    - {name: Lambda_transfer,    id: 75,  connections: 4}
+    - {name: Lambda_adjunction,  id: 77,  connections: 4}
+    - {name: Lambda_scaffold,    id: 51,  connections: 3}
+    - {name: Lambda_RUSCI_frame, id: 111, connections: 3}
+    - {name: Lambda_opt,         id: 14,  connections: 2}
+    - {name: Lambda_plt,         id: 56,  connections: 2}
+
+
+  # ═══ The Atlas ↔ Tower (Map-of-Maps Intelligence) ═══
+  - source: {id: 336, name: Lambda_pershom, tier: 11}
+    target: {id: 23,  name: Lambda_homology, tier: 3}
+    type: bidirectional
+    reason: "Persistent homology extends standard homology to filtered complexes"
+
+  - source: {id: 341, name: Lambda_persdgm, tier: 11}
+    target: {id: 336, name: Lambda_pershom, tier: 11}
+    type: directional
+    reason: "Persistence diagram representation of barcodes"
+
+  - source: {id: 342, name: Lambda_spectral, tier: 11}
+    target: {id: 13,  name: Lambda_linalg, tier: 3}
+    type: directional
+    reason: "Spectral search uses Jacobi eigenvalue decomposition"
+
+  - source: {id: 344, name: Lambda_sheafsec, tier: 11}
+    target: {id: 89,  name: Lambda_sheaf, tier: 8}
+    type: directional
+    reason: "Sheaf section search implements abstract sheaf gluing"
+
+  - source: {id: 346, name: Lambda_kan, tier: 11}
+    target: {id: 77,  name: Lambda_adjunction, tier: 8}
+    type: directional
+    reason: "Kan extensions generalize adjunctions for predictive search"
+
+  - source: {id: 349, name: Lambda_galoiscov, tier: 11}
+    target: {id: 37,  name: Lambda_galois, tier: 3}
+    type: directional
+    reason: "Galois covering space computes deck transformations via Galois correspondence"
+
+  - source: {id: 350, name: Lambda_atlascoh, tier: 11}
+    target: {id: 301, name: Lambda_purity, tier: 9}
+    type: bidirectional
+    reason: "Atlas coherence measures global purity across map-spaces via H1 obstructions"
+
+  # ═══ Geography, Meteorology & Climate Science (L437-L446) ═══
+  - source: {id: 21, name: Lambda_topology, tier: 3}
+    target: {id: 444, name: Geographic_Coordinate_Manifold, tier: 4}
+    type: bidirectional
+    reason: "Coordinate manifold is a Riemannian 2-manifold; topology provides atlas/chart structure"
+
+  - source: {id: 444, name: Geographic_Coordinate_Manifold, tier: 4}
+    target: {id: 437, name: Geographic_Surface_Morphisms, tier: 4}
+    type: directional
+    reason: "Elevation field defined over geodetic coordinates; projections consume coordinate data"
+
+  - source: {id: 40, name: Topological_Geology, tier: 4}
+    target: {id: 437, name: Geographic_Surface_Morphisms, tier: 4}
+    type: bidirectional
+    reason: "Problem 18 migrated L040 to L437; subsurface geology interfaces with surface geography"
+
+  - source: {id: 437, name: Geographic_Surface_Morphisms, tier: 4}
+    target: {id: 446, name: Topographic_Hydrology_Network, tier: 5}
+    type: directional
+    reason: "Drainage basins feed into D8 flow routing; elevation field drives hydrology"
+
+  - source: {id: 437, name: Geographic_Surface_Morphisms, tier: 4}
+    target: {id: 438, name: Geomorphology_Sheaf, tier: 5}
+    type: directional
+    reason: "Slope and drainage area are inputs to stream power erosion law"
+
+  - source: {id: 446, name: Topographic_Hydrology_Network, tier: 5}
+    target: {id: 438, name: Geomorphology_Sheaf, tier: 5}
+    type: bidirectional
+    reason: "Discharge drives erosion; erosion modifies topology feeding back to hydrology"
+
+  - source: {id: 39, name: Lambda_attractor, tier: 4}
+    target: {id: 440, name: Atmospheric_Dynamics_Sheaf, tier: 5}
+    type: directional
+    reason: "Rotating fluid attractors (Lorenz) inform atmospheric chaotic dynamics"
+
+  - source: {id: 55, name: Lambda_connections, tier: 5}
+    target: {id: 440, name: Atmospheric_Dynamics_Sheaf, tier: 5}
+    type: bidirectional
+    reason: "Navier-Stokes provides full momentum equations; L440 specializes to geostrophic balance"
+
+  - source: {id: 440, name: Atmospheric_Dynamics_Sheaf, tier: 5}
+    target: {id: 442, name: Ocean_Atmosphere_Coupling, tier: 5}
+    type: bidirectional
+    reason: "Wind stress drives ocean mixing; SST feedback modifies atmospheric state"
+
+  - source: {id: 440, name: Atmospheric_Dynamics_Sheaf, tier: 5}
+    target: {id: 441, name: Weather_Pattern_Classification, tier: 5}
+    type: directional
+    reason: "Pressure/wind fields classified into synoptic types and fronts"
+
+  - source: {id: 442, name: Ocean_Atmosphere_Coupling, tier: 5}
+    target: {id: 443, name: Climate_Modeling_Presheaf, tier: 5}
+    type: directional
+    reason: "Ocean heat uptake enters the planetary energy balance"
+
+  - source: {id: 439, name: Remote_Sensing_Radiative_Transfer, tier: 5}
+    target: {id: 440, name: Atmospheric_Dynamics_Sheaf, tier: 5}
+    type: bidirectional
+    reason: "Remote sensing observes atmospheric state; atmospheric state informs correction models"
+
+  - source: {id: 444, name: Geographic_Coordinate_Manifold, tier: 4}
+    target: {id: 445, name: Spatial_Interpolation_Geostatistics, tier: 5}
+    type: directional
+    reason: "Distance computation on the ellipsoid required for variogram lag calculation"
+
+  # ═══ Computer Science Lambda Bridges ═══
+
+  - source: {id: 447, name: Distributed_Consensus, tier: 8}
+    target: {id: 70,  name: Computational_Complexity, tier: 6}
+    type: directional
+    reason: "FLP impossibility and consensus lower bounds require complexity-theoretic analysis"
+
+  - source: {id: 447, name: Distributed_Consensus, tier: 8}
+    target: {id: 455, name: Concurrency_Theory, tier: 6}
+    type: bidirectional
+    reason: "Consensus protocols are concurrent processes; bisimulation verifies protocol equivalence"
+
+  - source: {id: 448, name: Type_Theory, tier: 8}
+    target: {id: 63,  name: Proof_Theory, tier: 6}
+    type: bidirectional
+    reason: "Curry-Howard: types ↔ propositions, programs ↔ proofs"
+
+  - source: {id: 448, name: Type_Theory, tier: 8}
+    target: {id: 35,  name: Epistemic_Topoi, tier: 5}
+    type: bidirectional
+    reason: "Heyting algebra semantics shared between type theory and intuitionistic logic"
+
+  - source: {id: 452, name: Information_Theory, tier: 5}
+    target: {id: 275, name: Kolmogorov_Complexity, tier: 17}
+    type: bidirectional
+    reason: "Shannon entropy is the probabilistic dual of Kolmogorov complexity"
+
+  - source: {id: 453, name: Quantum_Computing, tier: 6}
+    target: {id: 74,  name: Quantum_Error_Correction, tier: 7}
+    type: directional
+    reason: "Quantum circuits require error correction for fault tolerance"
+
+  - source: {id: 453, name: Quantum_Computing, tier: 6}
+    target: {id: 58,  name: Quantum_Mechanics, tier: 5}
+    type: directional
+    reason: "Quantum gates are unitary evolution operators from QM"
+
+  - source: {id: 454, name: Compiler_Theory, tier: 6}
+    target: {id: 51,  name: Formal_Languages_Automata, tier: 5}
+    type: directional
+    reason: "CFG parsing theory extends formal language hierarchy"
+
+  - source: {id: 454, name: Compiler_Theory, tier: 6}
+    target: {id: 460, name: Graph_Algorithms, tier: 5}
+    type: directional
+    reason: "SSA construction, dominators, and register allocation require graph algorithms"
+
+  - source: {id: 455, name: Concurrency_Theory, tier: 6}
+    target: {id: 70,  name: Computational_Complexity, tier: 6}
+    type: directional
+    reason: "Process equivalence checking has complexity-theoretic bounds"
+
+  - source: {id: 456, name: ML_Theory, tier: 5}
+    target: {id: 452, name: Information_Theory, tier: 5}
+    type: bidirectional
+    reason: "Generalization bounds use information-theoretic measures; mutual information for feature selection"
+
+  - source: {id: 457, name: Computability_Theory, tier: 8}
+    target: {id: 272, name: Halting_Problem, tier: 17}
+    type: bidirectional
+    reason: "Halting problem is the foundational undecidability result; TM reductions extend it"
+
+  - source: {id: 457, name: Computability_Theory, tier: 8}
+    target: {id: 274, name: Rices_Theorem, tier: 17}
+    type: directional
+    reason: "Rice's theorem generalizes halting to all non-trivial semantic properties"
+
+  - source: {id: 458, name: Cryptographic_Primitives, tier: 8}
+    target: {id: 37,  name: One_Way_Functions, tier: 5}
+    type: bidirectional
+    reason: "Cryptographic security reductions to one-way function hardness"
+
+  - source: {id: 458, name: Cryptographic_Primitives, tier: 8}
+    target: {id: 92,  name: Quantum_Hardness, tier: 8}
+    type: bidirectional
+    reason: "Post-quantum crypto lattice assumptions vs quantum hardness"
+
+  - source: {id: 460, name: Graph_Algorithms, tier: 5}
+    target: {id: 336, name: Persistent_Homology, tier: 10}
+    type: directional
+    reason: "Graph connectivity feeds into simplicial complex construction for TDA"

@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:shadow_index:v0.1.0
+title: Shadow Index Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: index_element
+  symbol: n in N (or n in {0, 1, ..., N} for bounded towers)
+  ascii_symbol: shadow_index
+  notation: n in N (or n in {0, 1, ..., N} for bounded towers)
+  domain:
+  - 'level: non_negative_integer'
+  - 'optional_bound: optional_non_negative_integer'
+  codomain:
+    description: 'A Shadow Index consists of: - Level value n: a non-negative integer (u64) - Optional bound: maximum level N for finite towers The index supports total ordering, successor, and predecessor operations.
+
+      '
+requirements:
+  required_structures:
+  - Level value must be a non-negative integer
+  - If a bound N is specified, level must satisfy n <= N
+  - StructureArtifact hash matches canonical serialization
+laws:
+- n >= 0
+- 'For any two indices n, m: exactly one of n < m, n = m, or n > m holds'
+- Every non-empty set of indices has a least element
+- If bound N is specified, then n <= N
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Level serialized as little-endian u64 (8 bytes)
+  - Bound serialized as 1-byte presence flag followed by little-endian u64 if present
+  - All validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:ShadowTower:v0.1.0 serves as The tower structure that this index addresses
+negative_tests:
+- Level is 10 but bound is 5
+- Predecessor requested for level 0
+- Level is N and successor would be N+1 > bound
+- Different serialization conventions produce different hashes
+doctrine:
+  summary: A Shadow Index is a non-negative integer that labels a specific level in a tower (projective/inverse limit system). It serves as the address for a finite-dimensional shadow (truncation) of a potentially infinite-dimensional object. The contract enforces that indices are non-negative, supports ordering comparisons, and provides the foundation for level-indexed operations in the shadow tower. Each index i corresponds to the i-th approximation level.
+  non_role:
+  - Does not encode the object X_n at the level (only the index)
+  - Does not handle transfinite ordinal indices
+  - Does not encode the projection maps between levels
+  - Does not define the tower structure itself
+  - Does not determine maximal or minimal levels (tower may be unbounded)
+wip:
+- Should transfinite ordinal indices be supported for ordinal-indexed towers?
+- Should the bound be part of the index or external metadata on the tower?
+- How should multi-dimensional indices (e.g., bisimplicial levels) be handled?
+- Should the index carry a reference to its parent tower artifact?
+- Shadow indices are represented as u64 values (sufficient for all practical tower heights)
+- Bounded indices enforce the invariant n <= N at construction time
+- Total ordering is inherited from the natural number ordering on u64
+- Predecessor of 0 is an error, not a wrap-around
+- All operations are deterministic and content-addressed for replay

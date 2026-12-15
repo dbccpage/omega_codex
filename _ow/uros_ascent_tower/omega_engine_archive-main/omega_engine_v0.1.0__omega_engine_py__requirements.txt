@@ -1,0 +1,22 @@
+# Python rail dependencies.
+#
+# This file did not exist before 2026-08-04. The rail declared no dependencies
+# anywhere (no pyproject.toml, no requirements.txt, no setup.cfg), so "is X
+# available?" had no answer other than "try importing it". That is why adding
+# BLAKE3 was an operator decision rather than an edit.
+#
+# Scope: the packages under omega_engine_py/ that are imported by tests run from
+# this directory. omega_majorana/ ships its own pyproject.toml and is not covered
+# here.
+
+# Required, not optional: omega_homology.hashing and omega_homology.carrier_manifest
+# emit BLAKE3 digests that must equal the Rust implementation's byte for byte, and
+# that equality is pinned by the shared golden vectors in
+# tests/golden/carrier_manifest_v2.json. BLAKE3 is not in the standard library, and
+# there is no fallback — a SHA-256 path would produce digests Rust cannot reproduce,
+# which is the exact defect the v2 schema was introduced to remove.
+blake3>=1.0
+
+# Test runner (already in use across the rail; recorded here so the set is
+# reproducible rather than assumed).
+pytest>=8.0

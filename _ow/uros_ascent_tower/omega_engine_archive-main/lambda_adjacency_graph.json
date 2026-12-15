@@ -1,0 +1,89 @@
+{
+  "version": "1.0",
+  "description": "Graph-theoretic adjacency map of the Lambda universe (Λ1–Λ420). Edges: dependency, routing, containment, field-flow, meta-layer invocation. UMI-, MMO-, Meta6-, Meta5-ready. For ecosystem_hygiene, sbe_audit, and press workflows.",
+  "LambdaUniverse": {
+    "Tier1_Concrete": {
+      "range": "Λ1–Λ100",
+      "edges_to": ["Tier2_Structural", "Tier3_CrossDomain"]
+    },
+    "Tier2_Structural": {
+      "range": "Λ101–Λ200",
+      "edges_to": ["Tier3_CrossDomain", "Tier4_Universe", "Tier5_Omniverse"]
+    },
+    "Tier3_CrossDomain": {
+      "range": "Λ201–Λ300",
+      "edges_to": ["Tier4_Universe", "Tier5_Omniverse", "Tier6_AbstractionField"]
+    },
+    "Tier4_Universe": {
+      "range": "Λ301–Λ325",
+      "edges_to": ["Tier5_Omniverse", "Tier6_AbstractionField"]
+    },
+    "Tier5_Omniverse": {
+      "range": "Λ326–Λ350",
+      "edges_to": ["Tier6_AbstractionField", "Tier7_Meta5"]
+    },
+    "Tier6_AbstractionField": {
+      "range": "Λ351–Λ400",
+      "edges_to": ["Tier7_Meta5", "Tier8_Meta6"]
+    },
+    "Tier7_Meta5": {
+      "range": "ΛMETA5-1–ΛMETA5-25",
+      "edges_to": ["Tier8_Meta6"]
+    },
+    "Tier8_Meta6": {
+      "range": "Λ401–Λ420",
+      "edges_to": ["Tier7_Meta5", "Tier6_AbstractionField"]
+    }
+  },
+  "MetaSystems": {
+    "MMO": {
+      "range": "Λ326–Λ335",
+      "edges_to": ["UMI", "Tier6_AbstractionField", "Tier7_Meta5"]
+    },
+    "UMI": {
+      "range": "Λ336–Λ350",
+      "edges_to": ["MMO", "Tier6_AbstractionField", "Tier7_Meta5", "Tier8_Meta6"]
+    }
+  },
+  "FieldSystems": {
+    "AbstractionField": {
+      "range": "Λ351–Λ375",
+      "edges_to": ["MultiField", "Meta5"]
+    },
+    "MultiField": {
+      "range": "Λ376–Λ400",
+      "edges_to": ["Meta6", "Meta5"]
+    },
+    "Meta6": {
+      "range": "Λ401–Λ420",
+      "edges_to": ["Meta5", "MultiField"]
+    }
+  },
+  "StablePointClusters": [
+    {
+      "id": "SP1",
+      "label": "Cross-Domain Structural Convergence",
+      "range": "Λ150–Λ200"
+    },
+    {
+      "id": "SP2",
+      "label": "Omniversal Structural Convergence",
+      "range": "Λ250–Λ300"
+    },
+    {
+      "id": "SP3",
+      "label": "Abstraction-Field Stable Points",
+      "range": "Λ351–Λ375"
+    },
+    {
+      "id": "SP4",
+      "label": "Meta6 Trans-Field Stable Points",
+      "range": "Λ401–Λ420"
+    },
+    {
+      "id": "SP5",
+      "label": "Stable-Point Identification",
+      "kernel": "ΛMETA5-2"
+    }
+  ]
+}

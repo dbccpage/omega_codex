@@ -1,0 +1,84 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:dual_space:v0.1.0
+title: Dual Space Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: dual_vector_space
+  symbol: V* = Hom_K(V, K)
+  ascii_symbol: dual_space
+  notation: V* = Hom_K(V, K)
+  domain:
+  - 'primal_space: VectorSpace V over field K'
+  - 'field: Field K (same as primal space field)'
+  - 'functionals: Hom_K(V, K)'
+  - 'dimension: dim(V*) = dim(V)'
+  codomain:
+    description: 'The dual space V* = Hom_K(V, K) consists of all linear functionals from vector space V to field K. Elements are covectors (linear maps).
+
+      '
+requirements:
+  required_structures:
+  - Primal vector space artifact must exist and be valid
+  - Field of dual space must match field of primal space
+  - Dimension of dual space must equal dimension of primal space
+  - Dual basis must satisfy e^i(e_j) = delta^i_j for all i,j
+  - All hashes (primal basis, dual basis, pairing matrix) must be valid
+laws:
+- V* is a vector space over K with addition and scalar multiplication of functionals
+- dim(V*) = dim(V) for finite-dimensional V
+- For basis {e_j} of V, dual basis {e^i} of V* satisfies e^i(e_j) = delta^i_j
+- Evaluation pairing V* × V → K is bilinear
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Dual basis construction must be deterministic from primal basis
+  - Same primal basis and field must produce identical dual basis hash
+  - Identical ordered dual basis hash implies identical DualSpace artifact hash
+relationships:
+- urn:math:contract:VectorSpace:v1.0.0 serves as Provides the primal vector space V that is being dualized
+- urn:math:contract:Field:v1.0.0 serves as Provides the common field K for both V and V*
+- urn:math:contract:LinearMap:v1.0.0 serves as Functionals are linear maps from V to K
+negative_tests:
+- Must reject DualSpace construction without valid primal VectorSpace artifact
+- Must reject field mismatch between primal and dual descriptor
+- Must reject dual basis with wrong length
+- Must reject pairing matrix not equal to identity under declared basis order
+- Must reject artifact claiming authority or admissibility
+doctrine:
+  summary: DualSpace is the finite-dimensional vector space of linear functionals on a declared VectorSpace over the same field. Given a finite-dimensional vector space V over K, DualSpace represents V* = Hom_K(V, K). It supplies the carrier for covectors, dual bases, evaluation maps, adjoints, differential forms, and tensor constructions.
+  non_role:
+  - Infinite-dimensional topological duals are not in scope
+  - Does not handle non-algebraic dual constructions
+  - Does not classify admissibility or emit policy decisions
+  - Does not produce certificates or customer-facing claims
+  - Does not terminalize or emit authority
+wip:
+- Decide whether infinite-dimensional topological duals are explicitly out of scope
+- Decide how to encode dual basis names for symbolic carriers
+- Clarify handling of non-finite-dimensional cases in error messages
+- Determine if we need explicit support for natural pairing with bidual V**
+- Current implementation focuses on finite-dimensional algebraic duals only
+- Dual basis construction algorithm must be specified and deterministic
+- Pairing matrix encoding needs consistent serialization for hash stability
+- Consider adding support for canonical isomorphism V ≅ V** for finite dimension
+- May need to add support for pullback of covectors under linear maps

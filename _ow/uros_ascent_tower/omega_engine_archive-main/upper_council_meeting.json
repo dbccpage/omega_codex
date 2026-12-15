@@ -1,0 +1,164 @@
+{
+  "$schema": "https://anomalon.io/schemas/workflow/v1.0",
+  "workflow_type": "upper_council_meeting",
+  "name": "Upper Council Synoptic Convergence",
+  "version": "1.0",
+  "description": "Monthly strategic review on the 28th. We do not brainstorm (Curious) or decree (Logos). We Integrate. The 28th gives two days before month-end to catch strategic drift.",
+  "schedule": {
+    "day": 28,
+    "time": "09:00",
+    "timezone": "UTC",
+    "recurrence": "monthly",
+    "rationale": "Two days before month-end to catch drift before new billing cycle inertia"
+  },
+  "duration_minutes": 420,
+  "philosophy": {
+    "purpose": "Generate Understanding, not Light (Logos) or Data (Curious)",
+    "approach": "Integration, not brainstorming or decreeing",
+    "requirement": "Bring a red pen. Loose metaphors are not tolerated."
+  },
+  "participants": {
+    "procurator": "procurator_upper_council",
+    "first_curator": "first_curator_upper_council",
+    "second_curator": "second_curator_upper_council",
+    "secretary": "secretary_upper_council",
+    "sub_councils": ["dianoia_council", "kybernesis_council", "panepistimion_council"]
+  },
+  "inputs": {
+    "from_curious_council": ["wild_ideas", "anomalon_contemplations", "puzzles"],
+    "from_logos_council": ["execution_logs", "operational_reality", "constellation_roadmaps"],
+    "active_threads": ["dianoia_threads", "kybernesis_threads"]
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "name": "the_pattern_audit",
+      "title": "The Pattern Audit",
+      "subtitle": "Preservation of Essence",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "duration_minutes": 90,
+      "facilitator": "first_curator_upper_council",
+      "description": "Overlay Curious Council artifacts with Logos Council execution logs. Flag synthesis failures.",
+      "the_question": "Did the operationalization kill the insight?",
+      "analysis": {
+        "overlay": "curious_council_ideas + logos_council_execution",
+        "detect": "semantic_drift",
+        "example": {
+          "curious_asked": "Semantic Exploration",
+          "logos_built": "Keyword Search",
+          "verdict": "SYNTHESIS FAILURE"
+        }
+      },
+      "inputs": ["curious_council_artifacts", "logos_council_execution_logs"],
+      "outputs": ["discrepancy_report", "synthesis_failures"],
+      "transition": {"next_step": 2, "condition": "audit_complete"}
+    },
+    {
+      "step_id": 2,
+      "name": "the_wisdom_filter",
+      "title": "The Wisdom Filter",
+      "subtitle": "Strategic Necessity",
+      "start_time": "10:30",
+      "end_time": "12:00",
+      "duration_minutes": 90,
+      "facilitator": "procurator_upper_council",
+      "description": "Review Active Threads from Dianoia and Kybernesis. Kill successful but strategically unwise projects.",
+      "the_question": "Just because we CAN do it (Curious) and know HOW to do it (Logos), SHOULD we do it?",
+      "inputs": ["active_threads", "discrepancy_report"],
+      "outputs": ["stop_continue_list", "killed_projects", "strategic_rationale"],
+      "actions": [
+        "Review Dianoia (Intellect) threads",
+        "Review Kybernesis (Governance) threads",
+        "Apply strategic necessity filter",
+        "Kill successful but unwise projects"
+      ],
+      "transition": {"next_step": 3, "condition": "filter_complete"}
+    },
+    {
+      "step_id": 3,
+      "name": "lunch_break",
+      "title": "Lunch Break",
+      "start_time": "12:00",
+      "end_time": "13:00",
+      "duration_minutes": 60,
+      "description": "Contemplation and sustenance.",
+      "transition": {"next_step": 4, "condition": "time_elapsed"}
+    },
+    {
+      "step_id": 4,
+      "name": "the_mentorship_interval",
+      "title": "The Mentorship Interval",
+      "subtitle": "Learning",
+      "start_time": "13:00",
+      "end_time": "14:00",
+      "duration_minutes": 60,
+      "facilitators": ["first_curator_upper_council", "second_curator_upper_council"],
+      "description": "Second Curator defends a 'Forbidden Thought' - an idea rejected by Logos Council. First Curator critiques.",
+      "purpose": "Learn to distinguish between impossible and merely inconvenient",
+      "format": {
+        "defender": "second_curator_upper_council",
+        "critic": "first_curator_upper_council",
+        "subject": "logos_council_rejected_idea"
+      },
+      "inputs": ["logos_council_rejections"],
+      "outputs": ["forbidden_thought_analysis", "mentorship_notes"],
+      "transition": {"next_step": 5, "condition": "defense_complete"}
+    },
+    {
+      "step_id": 5,
+      "name": "the_secretary_alignment",
+      "title": "The Secretary's Alignment",
+      "subtitle": "Translation",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "duration_minutes": 60,
+      "facilitator": "secretary_upper_council",
+      "description": "Rewrite the month's strategic narrative. Curious Council must feel heard, Logos Council must see instructions.",
+      "the_challenge": "A linguistic tightrope walk",
+      "outputs": ["strategic_narrative", "curious_council_version", "logos_council_version"],
+      "validation": {
+        "curious_council_test": "Do they feel heard?",
+        "logos_council_test": "Do they see instructions?"
+      },
+      "transition": {"next_step": 6, "condition": "narrative_aligned"}
+    },
+    {
+      "step_id": 6,
+      "name": "the_bridge_construction",
+      "title": "The Bridge Construction",
+      "subtitle": "Next Month's Bridge",
+      "start_time": "15:00",
+      "end_time": "16:00",
+      "duration_minutes": 60,
+      "facilitator": "full_council",
+      "description": "Define the single Strategic Theme that will unite Sunday questions and Saturday answers for the next 30 days.",
+      "inputs": ["strategic_narrative", "discrepancy_report", "stop_continue_list"],
+      "outputs": ["strategic_theme", "bridge_document"],
+      "deliverable": {
+        "type": "strategic_theme",
+        "scope": "30_days",
+        "unifies": ["curious_council_sundays", "logos_council_saturdays"]
+      },
+      "handoff": {
+        "to": ["curious_council", "logos_council"],
+        "artifacts": ["strategic_theme", "bridge_document"]
+      },
+      "transition": {"next_step": null, "condition": "bridge_complete"}
+    }
+  ],
+  "outputs": {
+    "primary": "understanding",
+    "artifacts": [
+      "discrepancy_report",
+      "stop_continue_list",
+      "strategic_narrative",
+      "strategic_theme"
+    ]
+  },
+  "meta": {
+    "created_by": "first_curator_upper_council",
+    "created_at": "2026-01-09",
+    "warning": "Loose metaphors will be marked in red"
+  }
+}

@@ -1,0 +1,62 @@
+
+use crate::ascent::algebra::lambdas::l301::purity_judge::GovernanceVerdict;
+use serde::{Deserialize, Serialize};
+
+#[derive(Debug, Clone)]
+pub struct ExpressibilityProfile {
+    pub sayable: usize,
+    pub showable_only: usize,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ExpressibilityVerdict {
+    pub expressibility_ratio: f64,
+    pub total_properties: usize,
+    pub verdict: GovernanceVerdict,
+}
+
+pub fn judge_expressibility(profile: &ExpressibilityProfile) -> ExpressibilityVerdict {
+    let total = profile.sayable + profile.showable_only;
+    let ratio = if total > 0 {
+        profile.sayable as f64 / total as f64
+    } else {
+        1.0
+    };
+
+    let verdict = if ratio >= 0.9 {
+        GovernanceVerdict::Pass
+    } else if ratio >= 0.6 {
+        GovernanceVerdict::Warn
+    } else {
+        GovernanceVerdict::Halt
+    };
+
+    ExpressibilityVerdict {
+        expressibility_ratio: ratio,
+        total_properties: total,
+        verdict,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_fully_expressible() {
+        let p = ExpressibilityProfile {
+            sayable: 20,
+            showable_only: 0,
+        };
+        assert_eq!(judge_expressibility(&p).verdict, GovernanceVerdict::Pass);
+    }
+
+    #[test]
+    fn test_mostly_inexpressible() {
+        let p = ExpressibilityProfile {
+            sayable: 2,
+            showable_only: 18,
+        };
+        assert_eq!(judge_expressibility(&p).verdict, GovernanceVerdict::Halt);
+    }
+}

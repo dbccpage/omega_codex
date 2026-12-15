@@ -1,0 +1,72 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:modular_tensor_category:v0.1.0
+title: Modular Tensor Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: braided_fusion_category
+  symbol: MTC with (S, T) ∈ SL_2(Z)
+  ascii_symbol: modular_tensor_category
+  notation: MTC with (S, T) ∈ SL_2(Z)
+  domain:
+  - 'braiding: natural isomorphism c_{X,Y}: X ⊗ Y → Y ⊗ X'
+  - 's_matrix: S_{ij} = tr(c_{j,i} ∘ c_{i,j})'
+  - 't_matrix: T_i = θ_i · id'
+  - 'fusion_rules: N_{ij}^k from Verlinde formula'
+  codomain:
+    description: 'A braided fusion category with additional structure: non-degenerate S-matrix and T-matrix satisfying the Verlinde formula and SL_2(Z) representation.
+
+      '
+requirements:
+  required_structures:
+  - S-matrix must be invertible
+  - Fusion coefficients must satisfy Verlinde formula
+  - (S, T) must form SL_2(Z) representation
+laws:
+- S-matrix is invertible
+- N_{ij}^k = Σ_l (S_{il} S_{jl} S_{kl}*) / S_{0l}
+- (S, T) satisfy S^4 = 1, (ST)^3 = S^2
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+  - Identical inputs produce identical artifact hashes
+relationships:
+- urn:math:contract:BraidedFusionCategory:v0.1.0 serves as Underlying braided fusion category structure
+negative_tests:
+- Not a braided fusion category
+- S-matrix incorrectly computed
+- S-matrix is degenerate (not invertible)
+- Verlinde formula is violated
+doctrine:
+  summary: A modular tensor category (MTC) is a non-degenerate braided fusion category. MTCs classify 3D topological field theories and describe anyonic excitations in topological phases of matter.
+  non_role:
+  - Does not implement general ribbon categories without modularity
+  - Does not handle infinite-rank categories
+  - Does not provide physical lattice models
+wip:
+- Classification of MTCs by rank
+- Super-modular categories
+- Witt group of MTCs
+- Contract defines validation structure but implementations pending
+- Need to add SL_2(Z) validator explicitly
+- Consider adding unitarity as optional property

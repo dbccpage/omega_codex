@@ -1,0 +1,83 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:authority_type:v0.1.0
+title: AuthorityType Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: authority_type
+  symbol: t in (P, <=)
+  ascii_symbol: authority_type
+  notation: t in (P, <=)
+  domain:
+  - 'type_element: element_t_in_P'
+  - 'poset: partially_ordered_set_(P, <=)'
+  - 'meet: optional_binary_operation (greatest lower bound)'
+  - 'join: optional_binary_operation (least upper bound)'
+  - 'bottom: optional_minimum_element'
+  - 'top: optional_maximum_element'
+  codomain:
+    description: 'An element of a partially ordered set (P, <=) with optional lattice operations (meet, join) and optional bounds (bottom, top).
+
+      '
+requirements:
+  required_structures:
+  - t <= t for all elements
+  - t <= s and s <= t implies t = s
+  - t <= s and s <= r implies t <= r
+  - meet(t,s) is greatest lower bound (if declared lattice)
+  - join(t,s) is least upper bound (if declared lattice)
+  - Artifact hash is deterministically computed
+laws:
+- t <= t for all t in P
+- If t <= s and s <= t then t = s
+- If t <= s and s <= r then t <= r
+- meet(t,s) <= t and meet(t,s) <= s, and it is the greatest such element (if lattice)
+- t <= join(t,s) and s <= join(t,s), and it is the least such element (if lattice)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Ordering comparisons from canonical table
+  - Rechecking must reproduce poset_axiom_witness_hash
+relationships:
+- urn:math:contract:PartialOrder:v1.0.0 serves as Underlying partial order structure
+- urn:math:contract:Lattice:v1.0.0 serves as Lattice structure (when meet and join exist)
+negative_tests:
+- Poset where some element t is not <= t must be rejected
+- Poset with t <= s, s <= t, t != s must be rejected
+- Poset with t <= s, s <= r but t not <= r must be rejected
+- Meet that is not greatest lower bound must be rejected
+- Artifact claiming authority must be rejected
+doctrine:
+  summary: An authority type is an element of a partially ordered set (P, <=) that serves as a type-level classifier for authority grades. The poset structure ensures that authority levels can be compared, and that operations on typed data respect the ordering. Authority types may form a lattice with meet (greatest lower bound) and join (least upper bound) operations. This contract validates the mathematical structure only and confers no actual authority.
+  non_role:
+  - Runtime authority enforcement (this is type-level classification only)
+  - Specific authority semantics (this is the abstract mathematical structure)
+  - Access control lists or capability systems
+  - Dynamic authority delegation or revocation
+wip:
+- Should distributive lattices be a separate refinement?
+- How to handle infinite posets (not enumerable)?
+- Should Heyting algebra structure be added for constructive reasoning?
+- Currently targets finite posets with explicit ordering tables
+- Lattice operations are optional (poset is the minimum requirement)
+- The 'authority' in the name is a type-system concept, not system authority
+- Connection to information flow lattices (Bell-LaPadula model) is structural

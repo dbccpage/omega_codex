@@ -1,0 +1,61 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:dimension:v0.1.0
+title: Dimension Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: natural_number
+  symbol: dim(V) = n where n ∈ ℕ₀
+  ascii_symbol: dimension
+  notation: dim(V) = n where n ∈ ℕ₀
+  domain:
+  - 'value: u64 (0 to 2^64-1)'
+  codomain:
+    description: Non-negative integer (u64) representing size
+requirements:
+  required_structures:
+  - The dimension value must be within allowed bounds for the associated carrier
+  - The dimension must match the size of the index set for the associated structure
+laws:
+- The dimension value must be non-negative (n ≥ 0)
+- The dimension value must be finite and bounded by u64::MAX
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Deterministic given identical inputs
+negative_tests:
+- Negative value (underflow) must be rejected
+- Value exceeding limits of associated carrier must be rejected
+- Dimension mismatch with carrier index set size
+doctrine:
+  summary: Non-negative integer representing the size of a finite carrier such as a vector space or ordered basis. Provides the dimensionality for carriers and is used by contracts like VectorSpace and OrderedBasis to specify the size of their underlying index sets and structure.
+  non_role:
+  - Does not handle infinite-dimensional spaces
+  - Does not provide dynamic dimension computation
+  - Does not encode dimension-dependent operations
+wip:
+- Integration with dynamic carriers or infinite dimensions
+- How to extend to transfinite dimensions (cardinal numbers)
+- Should dimension support type-level encoding for compile-time checking?
+- Currently limited to finite dimensions representable in u64
+- May need extension for infinite-dimensional Hilbert spaces
+- Consider parameterization for different dimension types (vector, topological, Hausdorff)

@@ -1,0 +1,162 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:execution:engine:v1.0.0
+title: Engine
+kind: execution_contract
+status: mathematical_wip
+layer: 06_execution
+role: Engine
+descriptor:
+  authority_effect: state_transition
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: &id001
+    - Evaluator
+    - Policy
+    - TerminalMapper
+    - LicensingBoundary
+    - ActionLicense
+    - Trace
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+  constitution:
+    contract_dependencies: *id001
+    emits: Action
+    authority_layer: Action
+    replay_certificates:
+    - schema_hash
+  constraints:
+    action_license_required: true
+  runtime_state_type: Carrier
+  capabilities:
+    forbidden:
+    - ComputePhi
+    - ComputeGamma
+    - PolicyInterpretation
+    - Evaluation
+    - CertificateSigning
+    - EmitCertificate
+    required: []
+  laws:
+    effect: Stateful
+doctrine:
+  summary: 'Engine is the only execution-layer contract that may emit StateTransition authority.
+
+    It executes only licensed transitions. It does not measure, solve, evaluate, certify,
+
+    define policy, terminalize, create licenses, or reinterpret evidence.
+
+    '
+  non_role: &id002
+  - measurement
+  - computation
+  - certification
+  - evaluation
+  - policy_definition
+  - solver_reimplementation
+  - license_creation
+  - terminal_mapping
+  - evidence_authority_upgrade
+  authority_defaults:
+    engine_input_license: AuthorizesTransition
+    engine_action: StateTransition
+    engine_trace: Record
+  structural_representation:
+    input:
+      struct_name: LicensedTransitionInput
+      fields:
+      - name: license_ref
+        type: ActionLicenseId
+      - name: decision_ref
+        type: DecisionEnvelopeRef
+      - name: target_state_ref
+        type: StateRef
+      - name: precondition_refs
+        type: Vec<FactEnvelopeRef>
+      - name: trace_parent_refs
+        type: Vec<TraceId>
+    output:
+      struct_name: EngineAction
+      fields:
+      - name: action_id
+        type: ActionId
+      - name: license_ref
+        type: ActionLicenseId
+      - name: pre_state_hash
+        type: Hash256
+      - name: post_state_hash
+        type: Hash256
+      - name: emitted_trace_ref
+        type: TraceId
+      - name: action_hash
+        type: Hash256
+      - name: authority_effect
+        type: AuthorityEffect
+        default: StateTransition
+  flow: 'EvidenceEnvelope / FactEnvelope
+
+    -> Evaluator / Policy
+
+    -> TerminalMapper
+
+    -> LicensingBoundary emits ActionLicense
+
+    -> Engine executes licensed transition
+
+    -> EngineAction
+
+    -> TraceArtifact / Record
+
+    '
+  forbidden_implementation_tokens:
+    scope: behavior, not substring
+    tokens:
+    - terminalize(
+    - mutate_state
+    - authorize_transition
+    - license_transition
+    - self_certify
+    - compute_phi
+    - rank_candidates
+    - score_candidate
+  required_tests:
+  - engine_requires_action_license
+  - engine_executes_only_licensed_transitions
+  - engine_output_authority_effect_is_state_transition
+  - engine_does_not_create_action_license
+  - engine_does_not_evaluate_policy_internally
+  - engine_does_not_compute_phi
+  - engine_does_not_sign_certificate
+  - engine_records_trace_for_each_transition
+  canonical_invariant: 'Engine executes licensed transitions only. StateTransition authority appears only
+    on
+
+    EngineAction artifacts produced from valid ActionLicense inputs.
+
+    '
+  legacy_metadata:
+    name: Engine
+    source_file: non-math/06_execution/engine_contract.md
+    active: true
+    machine_authority: true
+    role: Licensed transition executor
+    version: '2.0'
+    classification: execution
+    effect_class: none
+    depends_on: *id001
+    forbidden_authority: *id002
+    primary_output_family: Action
+    referenced_output_families:
+    - ActionLicense
+    - DecisionEnvelope
+    - EvidenceEnvelope
+    - FactEnvelope
+    - Record

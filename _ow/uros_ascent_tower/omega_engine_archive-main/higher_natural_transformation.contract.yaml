@@ -1,0 +1,92 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:higher_natural_transformation:v0.1.0
+title: Higher Natural Transformation Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: higher_natural_transformation
+  symbol: 'α: F ⇒ G'
+  ascii_symbol: higher_natural_transformation
+  notation: 'α: F ⇒ G'
+  domain:
+  - 'source_functor: HigherFunctor F'
+  - 'target_functor: HigherFunctor G'
+  - 'components: map from objects to morphisms'
+  - 'naturality_data: map from k-morphisms to naturality cells'
+  codomain:
+    description: 'A morphism α: F ⇒ G between higher functors F, G: C → D, consisting of: - Component morphisms αₐ: F(A) → G(A) for each object A in C - Naturality/coherence data at each level k ≥ 1
+
+      '
+requirements:
+  required_structures:
+  - Source and target functors must have the same source and target categories
+  - Each component αₐ must be a valid morphism F(A) → G(A) in target category
+  - Naturality condition must hold for all 1-morphisms
+  - Naturality/modification conditions must hold for all k-morphisms (k ≥ 2)
+  - Coherence axioms must hold for pseudonatural transformations
+  - Artifact hash is SHA-256 over functors, components, and naturality data
+laws:
+- 'For strict 2-natural transformations and each 1-morphism f: A → B, G(f) ∘ αₐ = α_B ∘ F(f)
+
+  '
+- 'For pseudonatural transformations and each 1-morphism f: A → B, there exists an invertible 2-cell α_f: G(f) ∘ αₐ ≅ α_B ∘ F(f)
+
+  '
+- 'For k-morphisms (k ≥ 2), naturality/modification conditions hold according to transformation type
+
+  '
+- 'Coherence axioms for pseudonatural transformations: compatibility with composition and identities
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Components serialized in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:HigherFunctor:v0.1.0 serves as Source and target functors must be validated HigherFunctors with parallel domains/codomains
+- urn:math:contract:HigherCategory:v0.1.0 serves as Source and target categories for functors must be validated HigherCategories
+negative_tests:
+- References don't resolve
+- F and G don't share source/target categories
+- αₐ not a morphism F(A) → G(A)
+- Naturality square doesn't commute (strict case)
+- Pseudonaturality axioms violated
+- Pseudonatural transformation missing comparison cell
+- Pseudonatural transformation with non-invertible cell
+doctrine:
+  summary: A HigherNaturalTransformation is a morphism between higher functors, generalizing natural transformations to 2-categories, bicategories, and ∞-categories. The contract validates the transformation components and naturality/coherence at each level.
+  non_role:
+  - Does not handle enriched natural transformations
+  - Does not compute vertical or horizontal composition automatically
+  - Does not resolve modifications at levels higher than explicitly provided
+wip:
+- Modifications between 2-natural transformations form a 3-category - how to represent?
+- In ∞-categories, transformations are morphisms in Fun(C, D) - integration strategy?
+- Whiskering composition with functors and transformations - full algebra structure?
+- Horizontal and vertical composition of transformations - automatic derivation?
+- Oplax transformations in bicategories - full coherence axioms?
+- Current implementation focuses on 2-categories and bicategories
+- ∞-categorical version requires integration with simplicial/quasi-category framework
+- Whiskering operations need careful domain/codomain tracking
+- Coherence checking for pseudonatural transformations may be computationally expensive
+- Consider lazy validation strategies for large transformation compositions

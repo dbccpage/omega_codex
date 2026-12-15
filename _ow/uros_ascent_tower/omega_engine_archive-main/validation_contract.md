@@ -1,0 +1,2 @@
+"# Validation Contract\n\n## Core Definition\n\n> A ValidationUnit is a deterministic, read-only predicate over a declared subject and property that produces a typed validation artifact consisting of a judgment and verifiable evidence, without performing r
+<truncated 6441 bytes>

@@ -1,0 +1,84 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:section:v0.1.0
+title: Section Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: section_of_fiber_bundle
+  symbol: 's: U → E with pi ∘ s = id_U'
+  ascii_symbol: section
+  notation: 's: U → E with pi ∘ s = id_U'
+  domain:
+  - 'base_region: subset U of base space B'
+  - 'total_space: fiber bundle E → B'
+  - 'assignment: map s: U → E'
+  - 'projection: bundle projection pi: E → B'
+  codomain:
+    description: 'A section s is a map from a base region U to the total space E such that pi ∘ s = id_U, where pi: E → B is the projection map.
+
+      '
+requirements:
+  required_structures:
+  - Section must reference a valid bundle with projection map
+  - Base region must be part of bundle base space
+  - Assignment must be defined for all points in base region
+  - pi(s(b)) = b for all b in region
+  - All assigned values must match fiber schema
+  - Local sections must agree on overlaps when glued
+  - All component hashes must be valid and consistent
+laws:
+- For all b ∈ U, pi(s(b)) = b
+- s is defined for all b ∈ U
+- For all b ∈ U, s(b) ∈ E_b (fiber over b)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Deterministic hash computation for all components
+  - Rechecking same assignment against same bundle must reproduce same artifact hash
+relationships:
+- urn:math:contract:Bundle:v0.1.0 serves as Provides bundle structure, projection map, and fiber schema
+- urn:math:contract:Region:v0.1.0 serves as Defines base region U over which section is defined
+- urn:math:contract:Map:v0.1.0 serves as Section assignment is a map from base region to total space
+negative_tests:
+- Reject assignment missing a base point in the declared region
+- Reject assigned value outside total space
+- Reject section where pi(s(b)) != b
+- Reject incompatible local sections when gluing is claimed
+- Reject artifact claiming authority or admissibility
+- Reject section with invalid bundle reference
+- Reject section with region outside bundle base
+doctrine:
+  summary: Section records a deterministic assignment s over a declared region U of a bundle base such that pi(s(b)) = b for every b in U. Sections are fiberwise fields over a base region supporting vector fields, sheaf sections, local solutions, gluing, obstruction classes, and bundle computations. This contract validates section typing only.
+  non_role:
+  - Classifying section admissibility or emitting policy decisions
+  - Producing certificates or customer-facing claims
+  - Smooth, continuous, or measurable structure (separate contracts needed)
+  - Sheaf-theoretic operations beyond basic section structure
+wip:
+- Should we separate bundle sections from presheaf/sheaf sections into distinct contracts?
+- Do we need separate contracts for smooth, continuous, and measurable sections?
+- How should we handle higher categorical structures (2-sections, etc.)?
+- Should gluing operations be part of this contract or a separate sheaf contract?
+- Current implementation focuses on typing validation only
+- Smooth/continuous structure will require additional contracts
+- Integration with sheaf theory needs further design work
+- Local-to-global gluing mechanics may need separate formalization

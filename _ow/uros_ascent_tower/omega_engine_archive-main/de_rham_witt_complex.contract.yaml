@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:de_rham_witt_complex:v0.1.0
+title: de Rham-Witt Complex Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: de_rham_witt_complex
+  symbol: WΩ^*_X = lim W_n Ω^*_X, operators d, F, V, R
+  ascii_symbol: de_rham_witt_complex
+  notation: WΩ^*_X = lim W_n Ω^*_X, operators d, F, V, R
+  domain:
+  - 'scheme: scheme X in characteristic p'
+  - 'truncation_level: level n for W_n'
+  - 'complex_data: WΩ^*_X sheaf data'
+  - 'operators: d, F, V, R with relations'
+  - 'characteristic: prime p'
+  codomain:
+    description: Pro-sheaf complex with Witt vector operators
+requirements:
+  required_structures:
+  - Scheme X must be valid in characteristic p
+  - Operators F, V, R, d must satisfy all required relations
+  - WΩ^* must form a well-defined complex with d^2 = 0
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- 'd: W_n Ω^i → W_n Ω^{i+1} with d^2 = 0'
+- 'F: W_n Ω^i → W_{n-1} Ω^i compatible with Witt vector Frobenius'
+- 'V: W_{n-1} Ω^i → W_n Ω^i, nilpotent with V^n = 0'
+- 'R: W_n Ω^i → W_{n-1} Ω^i, restriction operator'
+- FV = p, VF = p, dF = pFd, dV = Vd, FR = RF, VR = RV
+- H^i(X, WΩ^*_X) ≅ H^i_crys(X/W) for smooth X
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+  - Computation functions are content-addressed
+relationships:
+- urn:math:contract:Scheme:v0.1.0 serves as underlying_scheme_X
+- urn:math:contract:WittVectors:v0.1.0 serves as witt_vector_structure
+- urn:math:contract:CochainComplex:v0.1.0 serves as complex_structure
+- urn:math:contract:Sheaf:v0.1.0 serves as sheaf_structure
+negative_tests:
+- Invalid scheme - scheme_validator fails
+- Operator relations don't hold - operators_validator fails
+- Complex structure is invalid - complex_validator fails
+doctrine:
+  summary: The de Rham-Witt complex WΩ^*_X is a complex of pro-sheaves on a scheme X in characteristic p, whose hypercohomology computes crystalline cohomology. It provides an explicit model for crystalline computations.
+  non_role:
+  - Prismatic cohomology (separate contract)
+  - Big de Rham-Witt complex (future version)
+  - Computations for singular varieties (not yet supported)
+  - Full hypercohomology spectral sequences (separate artifact)
+wip:
+- Big de Rham-Witt complex
+- Relation to prismatic cohomology
+- Computations for singular varieties
+- Currently handles only smooth schemes
+- Prismatic cohomology is a separate, future contract
+- Big de Rham-Witt complex deferred to future versions
+- Singular variety computations not yet implemented

@@ -1,0 +1,118 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:bicategory:v0.1.0
+title: Bicategory Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: bicategory
+  symbol: B (bicategory with 0-cells, 1-cells, 2-cells, compositions, coherence)
+  ascii_symbol: bicategory
+  notation: B (bicategory with 0-cells, 1-cells, 2-cells, compositions, coherence)
+  domain:
+  - 'zero_cells: collection of objects'
+  - 'one_cells: 1-morphisms with source/target 0-cells'
+  - 'two_cells: 2-morphisms with source/target 1-cells'
+  - 'vertical_composition: composition of 2-cells along 1-cells'
+  - 'horizontal_composition_1: composition of 1-cells'
+  - 'horizontal_composition_2: composition of 2-cells along 0-cells'
+  - 'associator: natural isomorphism a_{f,g,h}: (h ∘ g) ∘ f ⇒ h ∘ (g ∘ f)'
+  - 'left_unitor: natural isomorphism l_f: id ∘ f ⇒ f'
+  - 'right_unitor: natural isomorphism r_f: f ∘ id ⇒ f'
+  codomain:
+    description: 'A bicategory consists of a collection of 0-cells, 1-cells with source/target, 2-cells with source/target 1-morphisms, vertical and horizontal composition operations, and coherence isomorphisms.
+
+      '
+requirements:
+  required_structures:
+  - 'All 1-cells have valid source/target 0-cells, all 2-cells have valid source/target 1-cells with matching boundaries.
+
+    '
+  - 'Vertical composition of 2-cells is associative with identity 2-cells.
+
+    '
+  - 'Horizontal composition of 1-cells and 2-cells respects source/target.
+
+    '
+  - 'The interchange law (δ ∙ γ) * (β ∙ α) = (δ * β) ∙ (γ * α) holds.
+
+    '
+  - 'The pentagon coherence diagram for associators commutes.
+
+    '
+  - 'The triangle coherence diagram for unitors commutes.
+
+    '
+  - 'The artifact hash is deterministically computed from structural data.
+
+    '
+laws:
+- '0-cells form a collection. 1-cells have source and target 0-cells. 2-cells have source and target 1-cells with matching boundaries.
+
+  '
+- 'For each pair of 0-cells A, B, the 1-cells and 2-cells form a category under vertical composition with identity 2-cells.
+
+  '
+- '1-cells compose horizontally with associativity and units up to coherent 2-isomorphisms (associator, unitors).
+
+  '
+- 'The interchange law holds: (δ ∙ γ) * (β ∙ α) = (δ * β) ∙ (γ * α) for composable 2-cells.
+
+  '
+- 'The pentagon axiom for associators: for composable 1-cells f, g, h, k, the diagram of associators commutes.
+
+  '
+- 'The triangle axiom for unitors: for composable 1-cells f, g, the diagram relating associator and unitors commutes.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Cells and morphisms serialized in canonical order
+  - All compositions deterministic
+  - Validators and computation functions content-addressed
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Each hom-collection forms a category under vertical composition
+- urn:math:contract:NaturalTransformation:v1.0.0 serves as 2-cells are natural transformations in Cat example
+negative_tests:
+- 1-cell source/target not in 0-cells
+- Vertical composition not associative or lacks units
+- Interchange law violated
+- Pentagon axiom violated
+- Triangle axiom violated
+- Associator is not a 2-isomorphism
+- Unitor is not a 2-isomorphism
+doctrine:
+  summary: A Bicategory (or weak 2-category) has objects, 1-morphisms, 2-morphisms, with composition of 1-morphisms associative and unital only up to coherent 2-isomorphisms. The contract validates the 2-categorical structure and coherence axioms including the pentagon and triangle laws.
+  non_role:
+  - Strict 2-categories (where associator/unitors are identities)
+  - Tricategories (weak 3-categories)
+  - Double categories (with two independent compositions)
+  - Monoidal categories (which are one-object bicategories but handled separately)
+wip:
+- Should strict 2-categories (with identity associator/unitors) be a separate contract or a refinement?
+- Every bicategory is biequivalent to a 2-category - should this be validated?
+- Monoidal categories are one-object bicategories - should this connection be formalized?
+- How to handle infinite bicategories (e.g., Cat) vs finite presentation?
+- Current implementation focuses on finite bicategories with explicit cell lists
+- Cat (categories, functors, natural transformations) is the primary example
+- Coherence axioms (pentagon, triangle) are checked but not proven automatic
+- Biequivalence to strict 2-categories not yet formalized
