@@ -30,7 +30,7 @@ from majorana_evaluator import (
 
 def test_monograph_claims_e2e_verification_walk():
     """
-    Executes the complete verification walk covering all 18 claims in the_majorana_problem_claim_ledger.md.
+    Executes the complete verification walk for the monograph claims in paper_claim_ledger.md.
     """
     torus22 = build_tetron_carrier("torus", rows=2, cols=2)
     receipt_syn = DetectorAdequacyAudit.audit_syndrome_readout(torus22)

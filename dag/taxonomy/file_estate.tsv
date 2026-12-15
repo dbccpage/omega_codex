@@ -8051,9 +8051,7 @@ atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_en
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/docs/majorana_nonclaims.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/docs/polynomial_algebraic_terminalization_of_finite_majorana_parity_verification_obstructions.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/docs/polynomial_algebraic_terminalization_of_finite_majorana_parity_verification_obstructions_change_log.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/docs/polynomial_algebraic_terminalization_of_finite_majorana_parity_verification_obstructions_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/docs/technical_note.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/docs/tetron_homology_claim_ledger_20260805.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/docs/tetron_homology_design.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/engines/__init__.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/omega_engine_majorana/engines/classifier.py	atlas-archive		no-direct-reference		
@@ -8506,9 +8504,7 @@ atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_files_inven
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.json	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/microsoft_majorana_problem.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qm_212_microsoft_majorana_problem_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/.gitattributes	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_evidence.tsv	atlas-archive		no-direct-reference		

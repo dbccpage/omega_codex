@@ -59,7 +59,7 @@ python -m omega_engine_majorana.demos.tetron_homology_benchmark \
 ```
 
 See [`docs/tetron_homology_design.md`](docs/tetron_homology_design.md) for the
-construction and [`docs/tetron_homology_claim_ledger_20260805.md`](docs/tetron_homology_claim_ledger_20260805.md)
+construction and the paper [claim ledger](../../../../paper_claim_ledger.md)
 for what is finite-exact, what is conditional, and what is explicitly not claimed.
 
 ## Non-claims and Bounded Interpretation
