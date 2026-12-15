@@ -8,9 +8,12 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
+
+import pytest
 
 ROOT = Path(__file__).resolve().parents[4]
 MOSCOW = Path(__file__).resolve().parents[1]
@@ -67,7 +70,7 @@ IC_AGENCIES = (
 )
 
 
-def test_p2_e12_maps_live_application_surfaces() -> None:
+def test_p2_e12_maps_live_application_surfaces(monkeypatch: pytest.MonkeyPatch) -> None:
     """The three application surfaces stay on the live package. No W-026 row is added."""
     apps = ROOT / "omega_engine_applications"
     assert (apps / "anomalon_web").is_dir()
@@ -79,10 +82,9 @@ def test_p2_e12_maps_live_application_surfaces() -> None:
     assert (apps / "wdp_products").is_dir()
     assert not (MOSCOW / "applications").exists()
     ledger = LEDGER.read_text(encoding="utf-8")
-    assert "No retinue row was added." in ledger
-    assert "W-026" in ledger
+    assert "| W-026 | Moscow `applications` family | assessed; existing application suites; no registered retinue test |" in ledger
 
-    sys.path.insert(0, str(ROOT))
+    monkeypatch.syspath_prepend(str(ROOT))
     from omega_engine_applications.wdp_products.kernel.contracts import CheckReceipt
     from omega_engine_applications.wdp_products.p1_abstention_governor.contracts import (
         TerminationLabel,
@@ -109,7 +111,7 @@ def test_p2_e13_ic_warehouse_stays_custody() -> None:
         assert not (MOSCOW / "agents" / "_ic" / agency).exists()
     ledger = LEDGER.read_text(encoding="utf-8")
     assert "agents/_ic/" in ledger
-    assert ledger.count("No retinue row was added.") >= 2
+    assert "| W-029 | Moscow `agents` family | assessed; `_ic` input warehouse; no registered retinue test |" in ledger
 
 
 def test_p2_e14_parent_names_pfp_children_and_does_not_route() -> None:
@@ -160,6 +162,8 @@ def test_p2_e16_archive_absence_matches_receipts() -> None:
     assert wave0["w_run_certificate"] is False
     assert versions["w_run_certificate"] is False
     assert roadmap["w_run_certificate"] is False
+    assert versions["to"] == "experiments/anomalon/omega_engine_moscow/_archive/woland_v001_v012"
+    assert roadmap["to"] == "experiments/anomalon/omega_engine_moscow/_archive/woland_versions"
     assert not (ROOT / versions["to"]).exists()
     assert not (ROOT / roadmap["to"]).exists()
     assert not (archive / "wave0_v13").exists()
@@ -217,6 +221,7 @@ def test_p2_e18_tape_rules_compile_and_refuse_drift(tmp_path: Path) -> None:
     assert compiled.returncode == 0, compiled.stderr
     ran = subprocess.run([str(binary)], capture_output=True, text=True, check=False)
     assert ran.returncode == 0, ran.stdout + ran.stderr
+    assert re.search(r"test result: ok\. [1-9]\d* passed; 0 failed; 0 ignored;", ran.stdout), ran.stdout
 
 
 def test_p2_e19_sandbox_refuses_and_symbol_host_mints_nothing(tmp_path: Path) -> None:
@@ -236,6 +241,8 @@ def test_p2_e19_sandbox_refuses_and_symbol_host_mints_nothing(tmp_path: Path) ->
             "--test",
             "hostile_scripts",
             "unavailable_platform_isolation_refuses_before_command_execution",
+            "--",
+            "--exact",
         ],
         cwd=ROOT,
         env=env,
@@ -243,7 +250,8 @@ def test_p2_e19_sandbox_refuses_and_symbol_host_mints_nothing(tmp_path: Path) ->
         text=True,
         check=False,
     )
-    assert sandbox.returncode == 0, sandbox.stderr
+    assert sandbox.returncode == 0, sandbox.stdout + sandbox.stderr
+    assert "test result: ok. 1 passed; 0 failed; 0 ignored;" in sandbox.stdout, sandbox.stdout
     host = subprocess.run(
         [
             "cargo",
@@ -255,7 +263,9 @@ def test_p2_e19_sandbox_refuses_and_symbol_host_mints_nothing(tmp_path: Path) ->
             "-p",
             "engine_symbol_host_runtime",
             "--lib",
-            "symbol_host_authority_effect_stays_none",
+            "p2_e19_ceiling::symbol_host_authority_effect_stays_none",
+            "--",
+            "--exact",
         ],
         cwd=ROOT,
         env=env,
@@ -263,4 +273,5 @@ def test_p2_e19_sandbox_refuses_and_symbol_host_mints_nothing(tmp_path: Path) ->
         text=True,
         check=False,
     )
-    assert host.returncode == 0, host.stderr
+    assert host.returncode == 0, host.stdout + host.stderr
+    assert "test result: ok. 1 passed; 0 failed; 0 ignored;" in host.stdout, host.stdout

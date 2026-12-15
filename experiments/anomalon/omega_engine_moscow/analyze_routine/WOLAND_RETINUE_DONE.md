@@ -282,4 +282,4 @@ w_run_allowed_archive = []
 
 ## P2-E16 archive absence
 
-`#1335` deleted `_archive/woland_versions`. `#1336` deleted `_archive/woland_v001_v012`. `#1337` deleted `_archive/wave0_v13`. `w-000-receipt.json`, `w-001-v012-archive.json`, and `w-014-archive.json` still name those trees. `experiments/anomalon/omega_engine_moscow/_archive` is absent. Nothing was restored. `w_run_certificate` stays false. This note is not a PASS.
+`#1335` deleted `_archive/woland_versions`. `#1336` deleted `_archive/woland_v001_v012`. `#1337` deleted `_archive/wave0_v13`. `w-001-v012-archive.json` and `w-014-archive.json` name their respective archive destinations. `w-000-receipt.json` is a historical W-000 test/custody receipt, not a path receipt for `wave0_v13`; that deletion is identified by #1337. `experiments/anomalon/omega_engine_moscow/_archive` is absent. Nothing was restored. `w_run_certificate` stays false. This note is not a PASS.
