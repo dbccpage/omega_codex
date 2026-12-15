@@ -1,0 +1,38 @@
+{
+  "requested_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "cost_class": "free",
+  "in_llm_call_registry": true,
+  "requested_max_tokens": 65536,
+  "max_tokens_source": "openrouter-top-provider",
+  "timeout_s": 1200.0,
+  "prompt_path": "prompts/common.md",
+  "completion": true,
+  "failure": false,
+  "finish_reason": "stop",
+  "chars": 14624,
+  "usage": {
+    "prompt_tokens": 1877,
+    "completion_tokens": 14429,
+    "total_tokens": 16306,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 10815,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "response_path": "responses/nvidia_nemotron-3-ultra-550b-a55b_free.md"
+}

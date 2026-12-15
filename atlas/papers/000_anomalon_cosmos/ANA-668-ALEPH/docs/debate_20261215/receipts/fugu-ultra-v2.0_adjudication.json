@@ -1,0 +1,28 @@
+{
+  "requested_model": "fugu-ultra-v2.0",
+  "provider": "fugu",
+  "cost_class": "subscription",
+  "requested_max_tokens": 32768,
+  "max_tokens_source": "runner-default-unverified",
+  "timeout_s": 1200,
+  "prompt_path": "prompts/adjudication.md",
+  "completion": true,
+  "failure": false,
+  "finish_reason": "stop",
+  "chars": 7227,
+  "usage": {
+    "prompt_tokens": 976,
+    "completion_tokens": 13471,
+    "total_tokens": 14447,
+    "completion_tokens_details": {
+      "reasoning_tokens": 12029,
+      "orchestration_output_tokens": 26730
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "orchestration_input_tokens": 14036,
+      "orchestration_input_cached_tokens": 1064
+    }
+  },
+  "response_path": "responses/fugu-ultra-v2.0_adjudication.md"
+}

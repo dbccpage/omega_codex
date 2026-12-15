@@ -1,0 +1,14 @@
+{
+  "requested_model": "~z-ai/glm-latest:free",
+  "provider": "openrouter",
+  "cost_class": "free",
+  "in_llm_call_registry": false,
+  "requested_max_tokens": 943718,
+  "max_tokens_source": "openrouter-top-provider",
+  "timeout_s": 1200.0,
+  "prompt_path": "prompts/common.md",
+  "completion": false,
+  "failure": true,
+  "error": "~z-ai/glm-latest:free: HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov",
+  "traceback_type": "RuntimeError"
+}
