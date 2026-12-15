@@ -156,7 +156,7 @@ The equations of motion below stay distinct from the Hamilton–Jacobi action eq
 
 **Status:** Working Paper Draft (`aleph_to_dynamics`)  
 **AuthorityEffect:** None.  
-**Related Files:** [Program Reading Line](ana_001_to_dynamics.md) · [Claim Ledger](paper_claim_ledger.md) · [Change Log](paper_change_log.md) · [Virtual Work from Difference](virtual_work_from_difference.md) · [Math Sheet v5](math_sheet_v5.md)
+**Related Files:** [Program Reading Line](ana_001_to_dynamics.md) · [Claim Ledger](paper_claim_ledger.md) · [Change Log](paper_change_log.md) · [Virtual Work from Difference](virtual_work_from_difference.md) · [Math Sheet v5](_images/v5/math_sheet_v5.md)
 
 ---
 
@@ -206,8 +206,8 @@ With fixed endpoints, stationarity yields $\dot p = L_q$ (or $\dot p = L_q + f$ 
 
 ## 4. Area-Preserving Flows and the Noether Example `[DYN-04]` `[DYN-05]`
 
-- **Area-preserving planar flow (`DYN-04`, [Math Sheet v5](math_sheet_v5.md) rows 6–7):** On a supplied state plane with conjugate coordinates $(q, p)$ and area form $\omega = dq \wedge dp$, a time-independent $C^1$ flow $X = (u, v)$ preserving every small oriented area satisfies $\partial_q u + \partial_p v = 0$, so $\alpha = u\,dp - v\,dq$ is closed; on a contractible patch $\alpha = dH$ gives $\dot q = H_p$ and $\dot p = -H_q$ (local $H$ unique up to a constant). Choosing $H = (q^2 + p^2)/2$ gives the displayed rotation; finite snapshots alone do not select a continuous generator.
-- **Noether translation example (`DYN-05`, [Math Sheet v5](math_sheet_v5.md) rows 8–9):** For $H = p^2 / 2$, $\Phi_t(q, p) = (q + tp, p)$ commutes with translations $T_a(q, p) = (q + a, p)$, which preserve $\omega$ and $H$. Pairing translation with $\omega$ yields $dp$ and conserved momentum $p$ ($\dot p = -H_q = 0$) along stationary trajectories of $S = \int(p\dot q - H)\,dt$.
+- **Area-preserving planar flow (`DYN-04`, [Math Sheet v5](_images/v5/math_sheet_v5.md) rows 6–7):** On a supplied state plane with conjugate coordinates $(q, p)$ and area form $\omega = dq \wedge dp$, a time-independent $C^1$ flow $X = (u, v)$ preserving every small oriented area satisfies $\partial_q u + \partial_p v = 0$, so $\alpha = u\,dp - v\,dq$ is closed; on a contractible patch $\alpha = dH$ gives $\dot q = H_p$ and $\dot p = -H_q$ (local $H$ unique up to a constant). Choosing $H = (q^2 + p^2)/2$ gives the displayed rotation; finite snapshots alone do not select a continuous generator.
+- **Noether translation example (`DYN-05`, [Math Sheet v5](_images/v5/math_sheet_v5.md) rows 8–9):** For $H = p^2 / 2$, $\Phi_t(q, p) = (q + tp, p)$ commutes with translations $T_a(q, p) = (q + a, p)$, which preserve $\omega$ and $H$. Pairing translation with $\omega$ yields $dp$ and conserved momentum $p$ ($\dot p = -H_q = 0$) along stationary trajectories of $S = \int(p\dot q - H)\,dt$.
 
 ## 5. Verification, Algebraic Bridge, Counterexamples, and Refusals `[DYN-06]` `[DYN-07]` `[DYN-08]`
 

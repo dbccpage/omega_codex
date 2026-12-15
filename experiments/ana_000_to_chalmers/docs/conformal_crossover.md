@@ -23,9 +23,9 @@ From the repository root with the pinned Lean 4.33.0 toolchain and a GR002 build
 ```sh
 (cd atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4 && lake build GR002.ConformalScaleDescent)
 LEAN_PATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4/.lake/build/lib/lean \
-  lean experiments/chalmers/lean4/review/ConformalCrossover.lean
+  lean experiments/ana_000_to_chalmers/lean4/review/ConformalCrossover.lean
 PYTHONPATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src \
-  python experiments/chalmers/code/python/conformal_crossover.py
+  python experiments/ana_000_to_chalmers/code/python/conformal_crossover.py
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml \
   -p checks_g07 --no-default-features --test test_chalmers_conformal_crossover
 ```

@@ -15,8 +15,8 @@ Consolidates verified off-context swarm witnesses from:
 plus Wave-1 PR #521 & #524 P1 review remediations (R1-R7).
 
 Usage from repository root:
-    py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt
-    py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py --write-receipt
+    py -3.12 experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py -v
 """
 
 from __future__ import annotations

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Promote VERIFIED swarm packets from runs/ into experiments/chalmers/{lean4,code/python,docs}.
+"""Promote VERIFIED swarm packets from runs/ into experiments/ana_000_to_chalmers/{lean4,code/python,docs}.
 
 Enforces Certificate != Authority on promotion:
   1. Re-verifies evidence/<campaign>_swarm_receipt.json (LF bytes, SHA-256, zero secrets).

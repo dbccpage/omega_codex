@@ -76,7 +76,7 @@ class EditionControls(unittest.TestCase):
 
     def test_home_to_four_derivations(self):
         home = (book.ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("experiments/hamilton_noether_sources/ana_000_to_continuum/paper.md", book.LINK.findall(home))
+        self.assertIn("experiments/ana_000_to_continuum/paper.md", book.LINK.findall(home))
         paper = book.PAPER.read_text(encoding="utf-8")
         self.assertIn("paper_claim_ledger.md", book.LINK.findall(paper))
         destinations = {label: anchor for _, label, anchor in book.CLAIM.findall(self.ledger)}

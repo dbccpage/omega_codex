@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-15 — Relational defect and image custody
+
+- The v5 sheets now live under `_images/v5/`. The recorded manifest hashes were not recomputed.
+- Ascent plates are under `_images/ascent/`. The first two plates do not use arrows.
+- `HamiltonJacobi.lean` records the cleared integer defect. Lean 4.33.0 accepted that file on 2026-12-15, with no `sorryAx` on the new theorems. The rational quotient and a continuum are not constructed there.
+- HJ-07 stays. The equations-of-motion derivation and the Hamilton–Jacobi derivation stay distinct.
+
 ## 2026-12-14 — Combined package `aleph_to_dynamics`
 
 - Moved `experiments/ana_001_to_dynamics` into `experiments/ana_001_to_hamilton_jacobi` and renamed the package `experiments/aleph_to_dynamics`.
@@ -32,7 +39,7 @@
 ## 2026-12-08 — Initial Paper Package Scaffolding
 
 - Added standard package directories [`code/`](code/.gitkeep), [`code/tests/`](code/tests/.gitkeep), [`lean4/`](lean4/.gitkeep), and [`docs/`](docs/.gitkeep) with `.gitkeep` placeholders.
-- Authored [`paper.md`](paper.md), [`paper_claim_ledger.md`](paper_claim_ledger.md) (`DYN-01`–`DYN-08`), and this `paper_change_log.md` synthesized from [`ana_001_to_dynamics.md`](ana_001_to_dynamics.md), [`virtual_work_from_difference.md`](virtual_work_from_difference.md), [`math_sheet_v5.md`](math_sheet_v5.md), and [`numerical_consistency.json`](numerical_consistency.json).
+- Authored [`paper.md`](paper.md), [`paper_claim_ledger.md`](paper_claim_ledger.md) (`DYN-01`–`DYN-08`), and this `paper_change_log.md` synthesized from [`ana_001_to_dynamics.md`](ana_001_to_dynamics.md), [`virtual_work_from_difference.md`](virtual_work_from_difference.md), [`math_sheet_v5.md`](_images/v5/math_sheet_v5.md), and [`numerical_consistency.json`](numerical_consistency.json).
 - Preserved all pre-existing scripts, manifests, PDFs, SVGs, PNGs, and notes in place without alteration.
 
 ## 2026-12-08 — Python-Only Dynamics Extension & Bridge to Everettian QM

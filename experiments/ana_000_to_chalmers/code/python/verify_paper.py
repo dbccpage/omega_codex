@@ -1,4 +1,4 @@
-"""Run with py -3.12 experiments/chalmers/code/python/verify_paper.py (standard library, zero-float)."""
+"""Run with py -3.12 experiments/ana_000_to_chalmers/code/python/verify_paper.py (standard library, zero-float)."""
 
 import unittest
 from collections import Counter

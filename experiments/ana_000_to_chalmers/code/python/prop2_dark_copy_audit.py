@@ -13,8 +13,8 @@ Covers:
    and SHA-256 receipt custody — zero network calls).
 
 Usage from repository root:
-    py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py -v
-    py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py --write-receipt
+    py -3.12 experiments/ana_000_to_chalmers/code/python/prop2_dark_copy_audit.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/prop2_dark_copy_audit.py --write-receipt
 """
 
 from __future__ import annotations
@@ -836,7 +836,7 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
                         provider="openai",
                         model="gpt-6.2-sol",
                         effort="high",
-                        packet_rel="experiments/chalmers/packets/prop2_dark_copy_escapes.yaml",
+                        packet_rel="experiments/ana_000_to_chalmers/packets/prop2_dark_copy_escapes.yaml",
                         use_background=False,
                         obligation_note="unknown stage",
                     ),

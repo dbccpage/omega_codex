@@ -3,13 +3,13 @@
 
 Standard library only (int, bool, Fraction), deterministic, zero floating-point operations,
 zero network calls. Verifies:
-  1. Combined claim/term/adapter manifest (`experiments/chalmers/capstone_manifest.json`)
-     62/62 parity with `experiments/chalmers/paper_claim_ledger.md` and `OWE-117` vs `OWE-11005`.
+  1. Combined claim/term/adapter manifest (`experiments/ana_000_to_chalmers/capstone_manifest.json`)
+     62/62 parity with `experiments/ana_000_to_chalmers/paper_claim_ledger.md` and `OWE-117` vs `OWE-11005`.
   2. Surgical `F02` (`SD-08B` `FlatBoard`) and `F03` (`SD-02A` 4-phase vs `SD-02B` 6-angle;
      `CH-03` fixed `twoBreidbartOp` vs analytic Helstrom ceiling) semantic-quantifier scopes,
      with negative-control mutation tests.
-  3. Active-index synchronization across `experiments/chalmers/` and
-     `experiments/chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`
+  3. Active-index synchronization across `experiments/ana_000_to_chalmers/` and
+     `experiments/ana_000_to_chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`
      (Slice 3 merged `PR #598`, flattened `code/rust/checks/`, updated `308`/`68` counts).
   4. Exact integer defeating-control replays (4-row classical proper-image table, direct-sum vs
      erased scalar residual, fixed-`w` central variations `(0, 0, 4)` of `action8`, and
@@ -35,10 +35,10 @@ SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
 REPO_ROOT = SCRIPT_PATH.parents[4]
 
-MANIFEST_RELPATH = "experiments/chalmers/capstone_manifest.json"
-CONTRACT_RELPATH = "experiments/chalmers/docs/capstone_contract.md"
+MANIFEST_RELPATH = "experiments/ana_000_to_chalmers/capstone_manifest.json"
+CONTRACT_RELPATH = "experiments/ana_000_to_chalmers/docs/capstone_contract.md"
 SYNTHESIS_RELPATH = (
-    "experiments/chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md"
+    "experiments/ana_000_to_chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md"
 )
 DEFAULT_RECEIPT_PATH = (
     CHALMERS_ROOT / "evidence" / "capstone_recertification_receipt.json"
@@ -77,41 +77,41 @@ FORBIDDEN_TERMS_PATTERNS = (
 TRACKED_RECERTIFICATION_FILES = (
     CONTRACT_RELPATH,
     MANIFEST_RELPATH,
-    "experiments/chalmers/paper.md",
-    "experiments/chalmers/paper_claim_ledger.md",
-    "experiments/chalmers/paper_change_log.md",
-    "experiments/chalmers/README.md",
-    "experiments/chalmers/code/rust/README.md",
-    "experiments/chalmers/lean4/README.md",
-    "experiments/chalmers/reviews/README.md",
-    "experiments/chalmers/docs/monograph_completion_plan.md",
-    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
-    "experiments/chalmers/docs/Chalmers_condensed.md",
-    "experiments/chalmers/docs/qualia_three_way_verdict.md",
-    "experiments/chalmers/code/python/verify_capstone_recertification.py",
+    "experiments/ana_000_to_chalmers/paper.md",
+    "experiments/ana_000_to_chalmers/paper_claim_ledger.md",
+    "experiments/ana_000_to_chalmers/paper_change_log.md",
+    "experiments/ana_000_to_chalmers/README.md",
+    "experiments/ana_000_to_chalmers/code/rust/README.md",
+    "experiments/ana_000_to_chalmers/lean4/README.md",
+    "experiments/ana_000_to_chalmers/reviews/README.md",
+    "experiments/ana_000_to_chalmers/docs/monograph_completion_plan.md",
+    "experiments/ana_000_to_chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/ana_000_to_chalmers/docs/Chalmers_condensed.md",
+    "experiments/ana_000_to_chalmers/docs/qualia_three_way_verdict.md",
+    "experiments/ana_000_to_chalmers/code/python/verify_capstone_recertification.py",
     SYNTHESIS_RELPATH,
     "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
     "fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
-    "experiments/chalmers/lean4/review/JointConstraintResidual.lean",
-    "experiments/chalmers/lean4/review/CausalPresheafReadout.lean",
-    "experiments/chalmers/lean4/review/ForkCNonCircularIndependence.lean",
+    "experiments/ana_000_to_chalmers/lean4/review/JointConstraintResidual.lean",
+    "experiments/ana_000_to_chalmers/lean4/review/CausalPresheafReadout.lean",
+    "experiments/ana_000_to_chalmers/lean4/review/ForkCNonCircularIndependence.lean",
 )
 
 BOUND_EVIDENCE_RECEIPTS = (
-    "experiments/chalmers/evidence/unified_package_receipt.json",
-    "experiments/chalmers/evidence/unified_lean4_receipt.json",
-    "experiments/chalmers/evidence/survival_lean4_compilation_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/unified_package_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/unified_lean4_receipt.json",
+    "experiments/ana_000_to_chalmers/evidence/survival_lean4_compilation_receipt.json",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
 )
 
 ACTIVE_INDEX_RELPATHS = (
-    "experiments/chalmers/README.md",
-    "experiments/chalmers/reviews/README.md",
-    "experiments/chalmers/docs/monograph_completion_plan.md",
-    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
-    "experiments/chalmers/docs/qualia_three_way_verdict.md",
-    "experiments/chalmers/code/rust/README.md",
+    "experiments/ana_000_to_chalmers/README.md",
+    "experiments/ana_000_to_chalmers/reviews/README.md",
+    "experiments/ana_000_to_chalmers/docs/monograph_completion_plan.md",
+    "experiments/ana_000_to_chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/ana_000_to_chalmers/docs/qualia_three_way_verdict.md",
+    "experiments/ana_000_to_chalmers/code/rust/README.md",
 )
 
 HYGIENE_SCANNED_FILES = (
@@ -651,11 +651,11 @@ def run_defeating_control_replays() -> dict[str, object]:
 
 
 def run_all_checks() -> dict[str, object]:
-    ledger_text = (REPO_ROOT / "experiments/chalmers/paper_claim_ledger.md").read_text(encoding="utf-8")
-    paper_text = (REPO_ROOT / "experiments/chalmers/paper.md").read_text(encoding="utf-8")
-    lean_readme_text = (REPO_ROOT / "experiments/chalmers/lean4/README.md").read_text(encoding="utf-8")
+    ledger_text = (REPO_ROOT / "experiments/ana_000_to_chalmers/paper_claim_ledger.md").read_text(encoding="utf-8")
+    paper_text = (REPO_ROOT / "experiments/ana_000_to_chalmers/paper.md").read_text(encoding="utf-8")
+    lean_readme_text = (REPO_ROOT / "experiments/ana_000_to_chalmers/lean4/README.md").read_text(encoding="utf-8")
     sd_doc_text = (
-        REPO_ROOT / "experiments/chalmers/docs/sustained_witnessed_difference_program.md"
+        REPO_ROOT / "experiments/ana_000_to_chalmers/docs/sustained_witnessed_difference_program.md"
     ).read_text(encoding="utf-8")
     synthesis_text = (REPO_ROOT / SYNTHESIS_RELPATH).read_text(encoding="utf-8")
     manifest_obj = json.loads((REPO_ROOT / MANIFEST_RELPATH).read_text(encoding="utf-8"))
@@ -727,6 +727,12 @@ def verify_receipt_file(receipt_path: Path) -> None:
 
 
 def write_receipt_atomic(receipt_path: Path) -> None:
+    raise RecertificationError(
+        "Refusing to mint a PASS. "
+        "evidence/capstone_recertification_receipt.json is the 2026-11-29 historical "
+        "receipt for experiments/chalmers at e62b834471eaa85453fb23fa0e4a9fc5ec48e070. "
+        "It is not current verification of experiments/ana_000_to_chalmers."
+    )
     summary = run_all_checks()
     tracked, receipts = compute_digests()
     payload = {
@@ -734,7 +740,7 @@ def write_receipt_atomic(receipt_path: Path) -> None:
         "schema": "omega_codex.chalmers.capstone_recertification_receipt.v1",
         "status": "PASS",
         "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "command_line": "py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt",
+        "command_line": "py -3.12 experiments/ana_000_to_chalmers/code/python/verify_capstone_recertification.py --write-receipt",
         "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
         "tracked_file_count": len(tracked),
         "tracked_sha256": tracked,
@@ -767,11 +773,11 @@ class CapstoneRecertificationTests(unittest.TestCase):
         self.assertEqual(res["manifest_integrity"]["ledger_claims_matched"], 62)
 
     def test_02_f02_f03_negative_control_mutants_rejected(self) -> None:
-        ledger = (REPO_ROOT / "experiments/chalmers/paper_claim_ledger.md").read_text(encoding="utf-8")
-        paper = (REPO_ROOT / "experiments/chalmers/paper.md").read_text(encoding="utf-8")
-        lean_readme = (REPO_ROOT / "experiments/chalmers/lean4/README.md").read_text(encoding="utf-8")
+        ledger = (REPO_ROOT / "experiments/ana_000_to_chalmers/paper_claim_ledger.md").read_text(encoding="utf-8")
+        paper = (REPO_ROOT / "experiments/ana_000_to_chalmers/paper.md").read_text(encoding="utf-8")
+        lean_readme = (REPO_ROOT / "experiments/ana_000_to_chalmers/lean4/README.md").read_text(encoding="utf-8")
         sd_doc = (
-            REPO_ROOT / "experiments/chalmers/docs/sustained_witnessed_difference_program.md"
+            REPO_ROOT / "experiments/ana_000_to_chalmers/docs/sustained_witnessed_difference_program.md"
         ).read_text(encoding="utf-8")
 
         # Mutant A (F02): drop FlatBoard premise from the coboundary assertion while keeping heading & theorem name intact
@@ -813,9 +819,9 @@ class CapstoneRecertificationTests(unittest.TestCase):
                 syn + "\nexplicit `OWE-117` `FirstPersonEncounterTerms`\n", idxs
             )
         with self.assertRaises(RecertificationError):
-            check_synthesis_and_indexes(syn, {**idxs, "experiments/chalmers/README.md": "code/rust/src/checks"})
+            check_synthesis_and_indexes(syn, {**idxs, "experiments/ana_000_to_chalmers/README.md": "code/rust/src/checks"})
         with self.assertRaises(RecertificationError):
-            check_synthesis_and_indexes(syn, {**idxs, "experiments/chalmers/README.md": "292 theorems"})
+            check_synthesis_and_indexes(syn, {**idxs, "experiments/ana_000_to_chalmers/README.md": "292 theorems"})
 
     def test_04_defeating_control_replays(self) -> None:
         res = run_defeating_control_replays()
@@ -825,7 +831,7 @@ class CapstoneRecertificationTests(unittest.TestCase):
         self.assertTrue(res["contractible_chain_multiplicative_curvature_nonzero"])
 
     def test_05_manifest_schema_and_parity_mutants_rejected(self) -> None:
-        ledger = (REPO_ROOT / "experiments/chalmers/paper_claim_ledger.md").read_text(encoding="utf-8")
+        ledger = (REPO_ROOT / "experiments/ana_000_to_chalmers/paper_claim_ledger.md").read_text(encoding="utf-8")
         base = json.loads((REPO_ROOT / MANIFEST_RELPATH).read_text(encoding="utf-8"))
 
         # 1. Null gates array
@@ -881,7 +887,7 @@ class CapstoneRecertificationTests(unittest.TestCase):
             "schema": "omega_codex.chalmers.capstone_recertification_receipt.v1",
             "status": "PASS",
             "generated_at_utc": "2026-11-27T00:00:00Z",
-            "command_line": "py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt",
+            "command_line": "py -3.12 experiments/ana_000_to_chalmers/code/python/verify_capstone_recertification.py --write-receipt",
             "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
             "tracked_file_count": len(synthetic_tracked),
             "tracked_sha256": synthetic_tracked,
@@ -911,9 +917,9 @@ class CapstoneRecertificationTests(unittest.TestCase):
                 verify_receipt_payload_file(bad_hash_p, summary, synthetic_tracked, synthetic_receipts)
 
             bad_bound = copy.deepcopy(base_payload)
-            orig_b = bad_bound["bound_receipts_sha256"]["experiments/chalmers/evidence/unified_package_receipt.json"]
+            orig_b = bad_bound["bound_receipts_sha256"]["experiments/ana_000_to_chalmers/evidence/unified_package_receipt.json"]
             flipped_b = ("1" if orig_b[0] != "1" else "2") + orig_b[1:]
-            bad_bound["bound_receipts_sha256"]["experiments/chalmers/evidence/unified_package_receipt.json"] = flipped_b
+            bad_bound["bound_receipts_sha256"]["experiments/ana_000_to_chalmers/evidence/unified_package_receipt.json"] = flipped_b
             bad_bound_p = tmp_root / "bad_bound.json"
             bad_bound_p.write_text(json.dumps(bad_bound, indent=2) + "\n", encoding="utf-8", newline="\n")
             with self.assertRaises(RecertificationError):
@@ -925,8 +931,8 @@ class CapstoneRecertificationTests(unittest.TestCase):
                 verify_receipt_payload_file(crlf_p, summary, synthetic_tracked, synthetic_receipts)
 
     def test_07_initialization_regression_without_outer_package_receipt(self) -> None:
-        self.assertNotIn("experiments/chalmers/evidence/unified_package_receipt.json", TRACKED_RECERTIFICATION_FILES)
-        self.assertNotIn("experiments/chalmers/evidence/unified_package_receipt.json", HYGIENE_SCANNED_FILES)
+        self.assertNotIn("experiments/ana_000_to_chalmers/evidence/unified_package_receipt.json", TRACKED_RECERTIFICATION_FILES)
+        self.assertNotIn("experiments/ana_000_to_chalmers/evidence/unified_package_receipt.json", HYGIENE_SCANNED_FILES)
         summary = run_all_checks()
         self.assertEqual(summary["manifest_integrity"]["gate_count"], 8)
 
@@ -937,7 +943,7 @@ class CapstoneRecertificationTests(unittest.TestCase):
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text("stub\n", encoding="utf-8", newline="\n")
             for rel in BOUND_EVIDENCE_RECEIPTS:
-                if rel == "experiments/chalmers/evidence/unified_package_receipt.json":
+                if rel == "experiments/ana_000_to_chalmers/evidence/unified_package_receipt.json":
                     continue
                 p = tmp_root / rel
                 p.parent.mkdir(parents=True, exist_ok=True)
@@ -953,14 +959,14 @@ class CapstoneRecertificationTests(unittest.TestCase):
 
             out_receipt = tmp_root / "fresh_dir" / "unified_package_receipt.json"
             self.assertFalse(out_receipt.exists())
-            sample_tracked = {"experiments/chalmers/paper.md": hashlib.sha256(b"paper").hexdigest()}
+            sample_tracked = {"experiments/ana_000_to_chalmers/paper.md": hashlib.sha256(b"paper").hexdigest()}
             sample_summary = {"python_suites_count": 20}
             sample_payload = {
                 "AuthorityEffect": "None",
                 "schema": "omega_codex.chalmers.unified_package_receipt.v1",
                 "status": "PASS",
                 "generated_at_utc": "2026-11-27T00:00:00Z",
-                "command_line": "py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt",
+                "command_line": "py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --write-receipt",
                 "git_commit": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
                 "python_version": "3.12.0",
                 "verify_history_checked": False,
@@ -992,11 +998,21 @@ def main(argv: list[str] | None = None) -> int:
             if not res.wasSuccessful():
                 return 1
 
-        if args.verify_receipt or (not args.write_receipt and not args.self_test):
-            verify_receipt_file(DEFAULT_RECEIPT_PATH)
-            print("CAPSTONE_RECERTIFICATION_RECEIPT: PASS")
-        elif not args.self_test:
-            run_all_checks()
+        if args.verify_receipt:
+            raise RecertificationError(
+                "The stored receipt is historical for experiments/chalmers at "
+                "e62b834471eaa85453fb23fa0e4a9fc5ec48e070. It is not current "
+                "verification of experiments/ana_000_to_chalmers."
+            )
+        if not args.write_receipt and not args.self_test:
+            summary = run_all_checks()
+            disposition = summary["manifest_integrity"]["current_disposition"]
+            print(f"CAPSTONE_LIVE_CHECKS: {disposition}")
+            print(
+                "HISTORICAL_RECEIPT_NOT_CURRENT: "
+                "evidence/capstone_recertification_receipt.json "
+                "pinned e62b834471eaa85453fb23fa0e4a9fc5ec48e070"
+            )
 
     except RecertificationError as exc:
         sys.stderr.write(f"CAPSTONE RECERTIFICATION FAILED: {exc}\n")

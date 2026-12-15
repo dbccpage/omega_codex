@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-15 — Relocation repair
+
+- `check_monograph.py` now takes the repository root as the parent of `experiments/`.
+- Links that used three `../` segments for the old package depth now use two.
+- `read_inventory` and `check_index` are marked historical. `main` does not call them.
+- The Wilsonian bridge splits finite-sample, extrapolant, scaling, remainder, and certified-limit fields. The certified limit stays absent. Imports from the removed `omega_engine_projects` tree were not replaced.
+- `circle_haar.lean` was not rebuilt. OWE-48 stays open. OWE-10 stays open.
+- After the depth repair, `check_monograph.py` still stops on citations whose targets are absent, including `lean4/PrimitiveDifference.lean`. That run is not a current pass.
+
 ## 2026-12-08 — Standard Paper Package Structure Alignment
 
 - Preserved the existing authored [`paper.md`](paper.md) (Parts I–VI monograph, *What can two marks on a page determine?*) and [`paper_claim_ledger.md`](paper_claim_ledger.md) (`P01`–`P38`, inline Lean 4.33.0 replays, DAG records, and 22 witness bindings) untouched.

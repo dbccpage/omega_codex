@@ -33,8 +33,8 @@ A separate leak control ignores the record and returns the preparation's own cla
 From the repository root:
 
 ```powershell
-py -3.12 -m unittest discover -s experiments/chalmers/code/python -p test_s4b_participation_record.py
-py -3.12 experiments/chalmers/code/python/s4b_participation_record.py
+py -3.12 -m unittest discover -s experiments/ana_000_to_chalmers/code/python -p test_s4b_participation_record.py
+py -3.12 experiments/ana_000_to_chalmers/code/python/s4b_participation_record.py
 ```
 
 The unittest run on this worktree reported 8 tests OK in 21.592 seconds. The script prints the table and the JSON report. The fresh solve matched `evidence/s4b_inlet_solve_fixture.json` and did not rewrite it.

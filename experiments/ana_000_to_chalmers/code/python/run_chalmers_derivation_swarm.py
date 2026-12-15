@@ -835,13 +835,13 @@ def check_zero_float_python_ast(py_source: str) -> tuple[bool, str]:
 
 
 DEFAULT_WAVE1_BUNDLE_RELPATH: str = (
-    "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz"
+    "experiments/ana_000_to_chalmers/evidence/wave1_swarm_runs_bundle.tar.gz"
 )
 DEFAULT_M3_BUNDLE_RELPATH: str = (
-    "experiments/chalmers/evidence/m3_swarm_runs_bundle.tar.gz"
+    "experiments/ana_000_to_chalmers/evidence/m3_swarm_runs_bundle.tar.gz"
 )
 DEFAULT_M4_BUNDLE_RELPATH: str = (
-    "experiments/chalmers/evidence/m4_swarm_runs_bundle.tar.gz"
+    "experiments/ana_000_to_chalmers/evidence/m4_swarm_runs_bundle.tar.gz"
 )
 DEFAULT_SWARM_BUNDLE_RELPATHS = (
     DEFAULT_WAVE1_BUNDLE_RELPATH,
@@ -876,7 +876,7 @@ def ensure_chalmers_core_lean_path(
     lean_bin: str,
     repo_root: Path | None = None,
 ) -> tuple[str | None, str]:
-    """Precompile experiments/chalmers/lean4/ChalmersCore.lean into an ephemeral .olean dir."""
+    """Precompile experiments/ana_000_to_chalmers/lean4/ChalmersCore.lean into an ephemeral .olean dir."""
     root = (
         repo_root.resolve()
         if repo_root is not None
@@ -1789,7 +1789,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument(
         "--manifest",
         type=Path,
-        default=Path("experiments/chalmers/manifests/m1b_swarm_manifest.json"),
+        default=Path("experiments/ana_000_to_chalmers/manifests/m1b_swarm_manifest.json"),
     )
     parser.add_argument(
         "--receipt",

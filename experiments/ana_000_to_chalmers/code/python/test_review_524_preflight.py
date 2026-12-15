@@ -6,7 +6,7 @@ Verifies with zero network/API calls and with git-ignored runs/ absent:
      empty schedule rows across M-ORB-PAD, C-RIM-FRESH, and SD-04B) fail closed.
   2. Strict run_chalmers_derivation_swarm.py --mode verify exits 0 on all 3 Wave-1
      swarm receipts (15, 21, 18 = 54 artifacts resolved from wave1_swarm_runs_bundle.tar.gz
-     when experiments/chalmers/runs/ is absent).
+     when experiments/ana_000_to_chalmers/runs/ is absent).
   3. m3_unified_carrier_pi_manifest.json passes preflight: all 4 Lean-bearing packets
      allow ChalmersCore, compile downstream snippets referencing Chalmers.Core.EnactedCarrierPi
      through check_lean4_module, target UM-06A (keeping UM-06 CANDIDATE), and replace
@@ -182,10 +182,10 @@ class Review524PreflightTests(unittest.TestCase):
         combined_members = {**members, **m3_members}
 
         expected_bundles = (
-            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15, DEFAULT_WAVE1_BUNDLE_RELPATH),
-            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21, DEFAULT_WAVE1_BUNDLE_RELPATH),
-            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18, DEFAULT_WAVE1_BUNDLE_RELPATH),
-            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21, DEFAULT_M3_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21, DEFAULT_M3_BUNDLE_RELPATH),
         )
         swarm_cli = str(PYTHON_DIR / "run_chalmers_derivation_swarm.py")
         for rcpt_rel, expected_n, b_rel in expected_bundles:
@@ -422,11 +422,11 @@ class Review524PreflightTests(unittest.TestCase):
         }
         swarm_cli = str(PYTHON_DIR / "run_chalmers_derivation_swarm.py")
         all_receipts = (
-            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15, DEFAULT_WAVE1_BUNDLE_RELPATH),
-            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21, DEFAULT_WAVE1_BUNDLE_RELPATH),
-            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18, DEFAULT_WAVE1_BUNDLE_RELPATH),
-            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21, DEFAULT_M3_BUNDLE_RELPATH),
-            ("experiments/chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json", 21, DEFAULT_M4_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21, DEFAULT_M3_BUNDLE_RELPATH),
+            ("experiments/ana_000_to_chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json", 21, DEFAULT_M4_BUNDLE_RELPATH),
         )
         for rcpt_rel, expected_n, b_rel in all_receipts:
             rcpt_obj = json.loads((REPO_ROOT / rcpt_rel).read_text(encoding="utf-8"))

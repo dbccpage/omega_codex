@@ -7,9 +7,9 @@ Standard library only; exact int, bool, fractions.Fraction, QSqrt2, and QSqrt2I
 arithmetic. Zero non-exact numeric AST nodes.
 
 Run full suite (generation + receipt replay):
-    py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py -v
+    py -3.12 experiments/ana_000_to_chalmers/code/python/many_shadows_unified_carrier.py -v
 Emit receipt:
-    py -3.12 experiments/chalmers/code/python/many_shadows_unified_carrier.py --write-receipt experiments/chalmers/evidence/many_shadows_unified_carrier_receipt.json
+    py -3.12 experiments/ana_000_to_chalmers/code/python/many_shadows_unified_carrier.py --write-receipt experiments/ana_000_to_chalmers/evidence/many_shadows_unified_carrier_receipt.json
 """
 
 from __future__ import annotations
@@ -43,7 +43,7 @@ _DEFAULT_RECEIPT_PATH = (
 _DEFAULT_SWARM_RECEIPT_PATH = (
     _CHALMERS_ROOT / "evidence" / "m3_unified_carrier_pi_swarm_receipt.json"
 )
-_M3_MANIFEST_RELPATH = "experiments/chalmers/manifests/m3_unified_carrier_pi_manifest.json"
+_M3_MANIFEST_RELPATH = "experiments/ana_000_to_chalmers/manifests/m3_unified_carrier_pi_manifest.json"
 _DEFAULT_M3_BUNDLE_PATH = (
     _CHALMERS_ROOT / "evidence" / "m3_swarm_runs_bundle.tar.gz"
 )
@@ -840,7 +840,7 @@ def build_full_summary() -> dict[str, object]:
     return {
         "claim_id": "UM-06A",
         "um_06_qualia_clause_status": "LEAN4_CHECKED",
-        "lean_module": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
+        "lean_module": "experiments/ana_000_to_chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
         "shared_core_carrier": "Chalmers.Core.EnactedCarrierPi",
         "qm_ghz_num8_flat": PI_STAR_FLAT.qm_ghz_quantum_num8.to_pair(),
         "qm_ghz_cap8_flat": PI_STAR_FLAT.qm_ghz_classical_cap8.to_pair(),

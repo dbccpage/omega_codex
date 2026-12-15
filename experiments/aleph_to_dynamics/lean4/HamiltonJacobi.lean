@@ -15,6 +15,8 @@ Mechanizes:
    identities (`free_particle_cleared_pde_identity`,
    `free_particle_discrete_bellman_cleared_identity`,
    `free_particle_bellman_minimality_cleared`).
+6. Two-clock quadratic defect on `Int` (`relational_quadratic_defect_cleared`).
+   The rational cost `K` is not constructed. A continuum is not imported.
 -/
 
 namespace HamiltonJacobi
@@ -264,6 +266,87 @@ theorem free_particle_bellman_minimality_cleared
     have hsq : 0 < (t * v - delta) ^ 2 := int_sq_pos_of_ne_zero _ hnz
     exact Int.mul_pos (Int.mul_pos hm hh) hsq
 
+
+private theorem fin2_dichotomy (q : Fin 2) : q = 0 ∨ q = 1 := by
+  match q with
+  | 0 => exact Or.inl rfl
+  | 1 => exact Or.inr rfl
+
+/-- Cleared two-clock quadratic defect.
+`K(u,h) = m * u^2 / (2 * h)` is not formed. Clearing `2 * h * k * (h + k)`
+leaves this identity. Positivity of that denominator is a further assumption. -/
+theorem relational_quadratic_defect_cleared (m u h v k : Int) :
+    m * (u ^ 2 * k * (h + k) + v ^ 2 * h * (h + k) - (u + v) ^ 2 * h * k)
+      = m * (k * u - h * v) ^ 2 := by
+  grind
+
+theorem relational_quadratic_defect_nonneg (m u h v k : Int) (hm : 0 ≤ m) :
+    0 ≤ m * (u ^ 2 * k * (h + k) + v ^ 2 * h * (h + k) - (u + v) ^ 2 * h * k) := by
+  rw [relational_quadratic_defect_cleared]
+  by_cases hm0 : m = 0
+  · subst hm0
+    omega
+  · have hmpos : 0 < m := by omega
+    by_cases hz : k * u - h * v = 0
+    · rw [hz]
+      omega
+    · have hlt : 0 < m * (k * u - h * v) ^ 2 :=
+        Int.mul_pos hmpos (int_sq_pos_of_ne_zero _ hz)
+      omega
+
+theorem relational_quadratic_defect_eq_zero_iff
+    (m u h v k : Int) (hm : m ≠ 0) :
+    m * (u ^ 2 * k * (h + k) + v ^ 2 * h * (h + k) - (u + v) ^ 2 * h * k) = 0
+      ↔ k * u = h * v := by
+  rw [relational_quadratic_defect_cleared]
+  constructor
+  · intro hz
+    have hprod : m = 0 ∨ (k * u - h * v) ^ 2 = 0 := (Int.mul_eq_zero).mp hz
+    have hsq : (k * u - h * v) ^ 2 = 0 := hprod.resolve_left hm
+    by_cases h0 : k * u - h * v = 0
+    · omega
+    · have hpos : 0 < (k * u - h * v) ^ 2 := int_sq_pos_of_ne_zero _ h0
+      omega
+  · intro hrate
+    have hz : k * u - h * v = 0 := by omega
+    rw [hz]
+    omega
+
+/-- Same endpoint report, unequal quadratic cost on unit clocks with `m = 2`.
+History A steps `1` then `1` and costs `2`. History B steps `0` then `2` and costs `4`. -/
+theorem endpoint_collision_unequal_quadratic_cost :
+    (2 * (1 : Int) ^ 2 / 2 + 2 * (1 : Int) ^ 2 / 2 = 2) ∧
+      (2 * (0 : Int) ^ 2 / 2 + 2 * (2 : Int) ^ 2 / 2 = 4) ∧
+      (1 + 1 = (0 + 2 : Int)) ∧
+      (2 : Int) ≠ 4 := by
+  decide
+
+/-- `best_append` attains the smaller of two supplied edge costs.
+The costs `2` and `4` are inputs. The defect identity does not select them. -/
+theorem collision_best_append_selects_smaller_supplied_cost :
+    Best (fun _ : Sigma (fun _ : Fin 2 => Unit) => True ∧ True)
+      (fun h => (0 : Int) + (if h.1 = 0 then 2 else 4)) 2 := by
+  have inner : ∀ q : Fin 2, True → Best (fun _ : Unit => True) (fun _ => (0 : Int)) 0 := by
+    intro q _
+    constructor
+    · exact ⟨(), trivial, rfl⟩
+    · intro x _
+      have : (fun _ : Unit => (0 : Int)) x = 0 := rfl
+      omega
+  have outer : Best (fun _ : Fin 2 => True)
+      (fun q => (0 : Int) + (if q = 0 then (2 : Int) else 4)) 2 := by
+    constructor
+    · exact ⟨0, trivial, by decide⟩
+    · intro q _
+      rcases fin2_dichotomy q with hq0 | hq1
+      · subst hq0
+        decide
+      · subst hq1
+        decide
+  exact best_append (eligible := fun _ : Fin 2 => True) (ok := fun _ _ => True)
+    (cost := fun _ _ => (0 : Int)) (prior := fun _ : Fin 2 => 0)
+    (edge := fun q : Fin 2 => if q = 0 then 2 else 4) (value := 2) inner outer
+
 #print axioms apart_irrefl
 #print axioms witnessed_apart_has_distinct_endpoints
 #print axioms fiber_collision_precludes_readback
@@ -276,5 +359,10 @@ theorem free_particle_bellman_minimality_cleared
 #print axioms free_particle_cleared_pde_identity
 #print axioms free_particle_discrete_bellman_cleared_identity
 #print axioms free_particle_bellman_minimality_cleared
+#print axioms relational_quadratic_defect_cleared
+#print axioms relational_quadratic_defect_nonneg
+#print axioms relational_quadratic_defect_eq_zero_iff
+#print axioms endpoint_collision_unequal_quadratic_cost
+#print axioms collision_best_append_selects_smaller_supplied_cost
 
 end HamiltonJacobi

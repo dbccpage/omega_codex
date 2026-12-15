@@ -11,10 +11,10 @@
 | Artifact | Role on Declared Terms | Verification Command |
 | --- | --- | --- |
 | [`m5_tabletop_harness_manifest.json`](../manifests/m5_tabletop_harness_manifest.json) | 3-packet swarm spec (`fugu:fugu-ultra`, `openai:gpt-6.2-sol`, `openai:gpt-5.4-mini`). | SHA-256 bound in swarm receipt |
-| [`m5_tabletop_seal_harness_swarm_receipt.json`](../evidence/m5_tabletop_seal_harness_swarm_receipt.json) | LF-normalized receipt (`3/3` `VERIFIED`, `0` secrets). | `py -3.12 experiments/chalmers/code/python/run_chalmers_derivation_swarm.py --mode verify --receipt experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json` |
-| [`PreregisteredTabletopSeal.lean`](../lean4/PreregisteredTabletopSeal.lean) | Standalone `import Init` Lean `4.33.0` (`37` theorems: `24 []`, `12 [propext]`, `1 [Quot.sound]`, `0 Classical.choice`, `0 sorryAx`). | `lean experiments/chalmers/lean4/PreregisteredTabletopSeal.lean` |
-| [`preregistered_tabletop_harness.py`](../code/python/preregistered_tabletop_harness.py) | Exact `int`/`bool`/`Fraction` + HMAC-SHA256 harness (`19` gen + `2` replay = `21` tests, `0` floats, `0` live trials). | `py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v` |
-| [`preregistered_tabletop_harness_receipt.json`](../evidence/preregistered_tabletop_harness_receipt.json) | Deterministic execution and SHA-256 receipt. | `py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt` |
+| [`m5_tabletop_seal_harness_swarm_receipt.json`](../evidence/m5_tabletop_seal_harness_swarm_receipt.json) | LF-normalized receipt (`3/3` `VERIFIED`, `0` secrets). | `py -3.12 experiments/ana_000_to_chalmers/code/python/run_chalmers_derivation_swarm.py --mode verify --receipt experiments/ana_000_to_chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json` |
+| [`PreregisteredTabletopSeal.lean`](../lean4/PreregisteredTabletopSeal.lean) | Standalone `import Init` Lean `4.33.0` (`37` theorems: `24 []`, `12 [propext]`, `1 [Quot.sound]`, `0 Classical.choice`, `0 sorryAx`). | `lean experiments/ana_000_to_chalmers/lean4/PreregisteredTabletopSeal.lean` |
+| [`preregistered_tabletop_harness.py`](../code/python/preregistered_tabletop_harness.py) | Exact `int`/`bool`/`Fraction` + HMAC-SHA256 harness (`19` gen + `2` replay = `21` tests, `0` floats, `0` live trials). | `py -3.12 experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py -v` |
+| [`preregistered_tabletop_harness_receipt.json`](../evidence/preregistered_tabletop_harness_receipt.json) | Deterministic execution and SHA-256 receipt. | `py -3.12 experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py --write-receipt` |
 
 ---
 
@@ -44,10 +44,10 @@ Aligned with [`EncounterTestimony.lean`](../../../lean4/Reasoning/EncounterTesti
 ## 4. Offline Verification Commands
 
 ```powershell
-py -3.12 experiments/chalmers/code/python/run_chalmers_derivation_swarm.py --mode verify --receipt experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json
-lean experiments/chalmers/lean4/PreregisteredTabletopSeal.lean
-py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt
-py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v
+py -3.12 experiments/ana_000_to_chalmers/code/python/run_chalmers_derivation_swarm.py --mode verify --receipt experiments/ana_000_to_chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json
+lean experiments/ana_000_to_chalmers/lean4/PreregisteredTabletopSeal.lean
+py -3.12 experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py --write-receipt
+py -3.12 experiments/ana_000_to_chalmers/code/python/preregistered_tabletop_harness.py -v
 ```
 
 ---

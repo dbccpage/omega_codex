@@ -37,11 +37,11 @@ From the repository root, use Lean 4.33.0 and the Python GR package dependencies
 (cd atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4 && lake build GR002.ConformalScaleDescent)
 lake build WitnessedDifference.JointLorentzianCausalSpinor
 LEAN_PATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/lean4/.lake/build/lib/lean:.lake/build/lib/lean \
-  lean experiments/chalmers/lean4/review/S4bCoupledCapstone.lean
+  lean experiments/ana_000_to_chalmers/lean4/review/S4bCoupledCapstone.lean
 PYTHONPATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src python \
-  experiments/chalmers/code/python/s4b_coupled_capstone.py
+  experiments/ana_000_to_chalmers/code/python/s4b_coupled_capstone.py
 PYTHONPATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src python -m unittest discover \
-  -s experiments/chalmers/code/python -p 'test_s4b_coupled_capstone.py'
+  -s experiments/ana_000_to_chalmers/code/python -p 'test_s4b_coupled_capstone.py'
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml \
   -p checks_g07 --no-default-features --test test_chalmers_s4b_coupled_capstone
 ```
