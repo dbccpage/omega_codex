@@ -7,7 +7,7 @@
 
 ## Abstract
 
-Volumes I–VII of the *Local Green, Global Red* (LGGR) monograph series analyze when local step verdicts, boundary quotients, finite-stage congruences, or linear observation maps fail to determine a specified global property. In those volumes, obstruction and composition are examined post-hoc on complete offline execution traces, fixed behavior tables, or static cochain complexes. In contrast, running agentic swarms require runtime discovery while intermediate artifacts and handoffs stream through execution. This volume formalizes online, streaming LGGG (Local Green, Global Green) versus LGGR (Local Green, Global Red) discovery and delivers machine-checked Lean 4.35.0 proofs alongside an exact rational Python implementation and live empirical benchmark receipts. First, we formalize the monotonicity of report-fiber collisions under streaming trace extensions, their invariance under deterministic postprocessing, and the report-only evaluator verdict ceiling on colliding fibers. Second, we formalize streaming prefix-by-prefix signed increment telescoping, exhibit the strict separation between online every-prefix admissibility and cumulative endpoint admissibility, derive the persistence of prefix violations that justifies online early stopping, and construct the streaming unsigned magnitude report collision. Third, we establish exactness on open acyclic handoff trees versus incremental cycle closure obstruction, deriving exact rational $\ell^1$ dual witnesses on frustrated cycles. Fourth, we formalize boundary-sufficient runtime gluing certification and forced defect under boundary insufficiency. Fifth, we resolve the Volume I §9 "Next Test Needed" by executing live OpenRouter model benchmarks ($N = 8$ tasks, 16 completions, empirical rates $\mathrm{LPR}=1, \mathrm{GPR}=1, \mathrm{NGD}=0, \mathrm{ZDR}=1, \mathrm{PGD}=0$) and verifying deterministic offline replay receipts across Tests 1–4. Finally, we synthesize a boundary-sufficient runtime guard architecture for practitioner swarms.
+Volumes I–VII of the *Local Green, Global Red* (LGGR) monograph series analyze when local step verdicts, boundary quotients, finite-stage congruences, or linear observation maps fail to determine a specified global property. In those volumes, obstruction and composition are examined post-hoc on complete offline execution traces, fixed behavior tables, or static cochain complexes. In contrast, running agentic swarms require runtime discovery while intermediate artifacts and handoffs stream through execution. This volume formalizes online, streaming LGGG (Local Green, Global Green) versus LGGR (Local Green, Global Red) discovery and delivers machine-checked Lean 4.35.0 proofs alongside an exact rational Python implementation and live empirical benchmark receipts. First, we formalize the monotonicity of report-fiber collisions under streaming trace extensions, their invariance under deterministic postprocessing, and the report-only evaluator verdict ceiling on colliding fibers. Second, we formalize streaming prefix-by-prefix signed increment telescoping, exhibit the strict separation between online every-prefix admissibility and cumulative endpoint admissibility, derive the persistence of prefix violations that justifies online early stopping, and construct the streaming unsigned magnitude report collision. Third, we establish exactness on open acyclic handoff trees versus incremental cycle closure obstruction, deriving exact rational $\ell^1$ dual witnesses on frustrated cycles. Fourth, we formalize boundary-sufficient runtime gluing certification and forced defect under boundary insufficiency. Fifth, we address the Volume I §9 "Next Test Needed" by executing live OpenRouter model benchmarks ($N = 8$ tasks, 16 completions, empirical rates $\mathrm{LPR}=1, \mathrm{GPR}=1, \mathrm{NGD}=0, \mathrm{ZDR}=1, \mathrm{PGD}=0$) and verifying deterministic offline replay receipts across Tests 1–4. Finally, we synthesize a boundary-sufficient runtime guard architecture for practitioner swarms.
 
 **Keywords:** `local-green-global-red`, `online-discovery`, `streaming-monitors`, `prefix-admissibility`, `evaluator-defects`, `cochain-obstruction`, `l1-duality`, `runtime-gluing`, `boundary-sufficiency`, `multi-agent-swarms`
 
@@ -15,7 +15,7 @@ Volumes I–VII of the *Local Green, Global Red* (LGGR) monograph series analyze
 
 ## 1. Introduction: Composable LGGG vs. Obstructed LGGR in Running Swarms
 
-In distributed multi-agent systems and staged language-model pipelines, a pervasive failure mode occurs when every intermediate agent, tool, or stage emits a local "pass" verdict, yet the composed end-to-end task fails or violates an unmonitored system invariant. Within the LGGR framework, this phenomenon is formalized as Local Green, Global Red (LGGR), characterized by a negative evaluated path kernel defect $\Delta_E = E_g - \prod_{i=1}^k E_i = -1$ (Negative Global Defect, `NGD`). Conversely, when local checks compose to satisfy the global requirement without hidden boundary failure, the execution exhibits Local Green, Global Green (LGGG), characterized by $\Delta_E = 0$ (`ZDR`).
+In distributed multi-agent systems and staged language-model pipelines, a pervasive failure mode occurs when every intermediate agent, tool, or stage emits a local "pass" verdict, yet the composed end-to-end task fails or violates an unmonitored system invariant. Within the LGGR framework, this phenomenon is formalized as Local Green, Global Red (LGGR), characterized by a negative evaluated path kernel defect $\Delta_E = E_g - \prod_{i=1}^k E_i = -1$ (Negative Global Defect, `NGD`). Conversely, when local checks compose to satisfy the global requirement without hidden boundary failure, the execution exhibits Local Green, Global Green (LGGG), characterized by both $L_k=1$ and $E_{g,k}=1$ (a subset of `ZDR`; joint rejection also has zero defect).
 
 Prior volumes of this series analyzed these phenomena retrospectively:
 - Volume I formulated evaluated path kernels and conditional gluing hypotheses ($G_1$–$G_4$) on completed paths.
@@ -28,7 +28,7 @@ Volume VIII addresses the problem of **online streaming discovery**: distinguish
 1. Online detection of report-fiber collisions as soon as an incoming state shares a boundary report with an earlier state but diverges on the required query.
 2. Online prefix-by-prefix monitoring of signed state drift, separating `every_prefix` constraints from `endpoint` constraints and enabling early stopping.
 3. Incremental tracking of pairwise agent handoffs as directed edges in a 1-cochain complex, computing the exact rational $\ell^1$ repair distance and dual witness upon cycle closure.
-4. An empirical evaluation resolving the Volume I §9 benchmark specification with live OpenRouter models and deterministic offline replay receipts.
+4. An empirical evaluation addressing the Volume I §9 benchmark specification with live OpenRouter models and deterministic offline replay receipts.
 
 All twelve mathematical theorems are machine-checked in Lean 4.35.0 ([`lean4/LggrVIII.lean`](lean4/LggrVIII.lean)) with zero `sorry` and zero custom axioms, and all algorithmic procedures are verified by reproducible unit tests ([`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py)).
 
@@ -122,7 +122,7 @@ $$D_0 x = (h_1 - 0, (h_1 + h_2) - h_1) = (h_1, h_2).$$
 
 ### 4.2 Incremental Cycle Closure and Dual Witnesses
 
-When a third edge $h_3 = h_{CA}$ arrives, closing the cycle (Agent A $\to$ Agent B $\to$ Agent C $\to$ Agent A), the circulation operator evaluates the closed loop:
+When a third edge is recorded as $h_3=h_{AC}$, the oriented traversal A to B to C to A uses that last edge backwards; the circulation operator in the Lean convention is:
 $$D_1 h = h_1 + h_2 - h_3.$$
 
 **Theorem 4.2 (`LggrVIII.incremental_cycle_closure_obstruction`, Claim C-10).** *Let $h_1, h_2, h_3 \in \mathbb{Z}$ satisfy $h_1 + h_2 \ne h_3$. Then:*
@@ -154,7 +154,7 @@ The live benchmark receipt ([`receipts/empirical_ngd_benchmark.json`](receipts/e
 - Mean evaluator defect: $\bar{\Delta}_E = 0.0$.
 - Partition identity: $1 - \mathrm{GPR} = \mathrm{NGD\_rate} + \mathrm{LRGR\_rate} \implies 0 = 0 + 0$ (verified).
 
-All model prompts, completions, and hashes are preserved in the JSON receipt and verified by deterministic offline replay in [`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py) (`test_empirical_ngd_pgd_rates`, Claim C-13).
+Recorded prompts and completions and a claimed receipt digest are preserved in the JSON. The offline replay recomputes verdict-derived metrics; it does not authenticate provider origin, re-execute completions, or verify the claimed digest. See in [`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py) (`test_empirical_ngd_pgd_rates`, Claim C-13).
 
 ### 5.2 Tests 1–4 Structured Live Swarm Experiments
 
@@ -265,3 +265,7 @@ python -m unittest papers/lggr_viii_online_streaming_discovery_and_runtime_gluin
 cd papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4
 lake build
 ```
+
+## Anomalon integration evidence correction (2026-12-15)
+
+The historical N=8 all-pass receipt addresses, but does not resolve, the broader empirical question in Volume I. Zero observed negative defects is not a universal guarantee. Test 4 establishes only absence of a witnessed report collision on two supplied rows; its historical `COMPOSABLE_LGGG` label is not a proof of G1–G4 or of zero evaluator defect. The Python fiber monitor now returns `NO_COLLISION_OBSERVED` until a collision is witnessed; its replay translates historical status labels. Theorem 5.1 assumes the actual product identity, not a Boolean claim of boundary sufficiency. Theorem 5.2 additionally assumes both local passes and distinct global verdicts; a collision alone need not imply NGD. Prefix rejection is permanent for a fixed every-prefix demand on an append-only history; it does not authorize stopping or imply endpoint rejection. The Python cochain monitor is scoped to a simple directed chain of at most two edges and its directed triangle closure, not arbitrary trees or graphs. In that convention the third edge is C to A, hence circulation is the sum of all three signed edge values; with positive weights the optimum is the minimum edge weight times absolute circulation. Lean's integer lower-bound example uses the opposite orientation for the third edge. Unsupported graphs are refused. Historical receipts are unchanged and no fresh Lean or provider run is asserted.
