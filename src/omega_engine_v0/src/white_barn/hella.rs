@@ -1,6 +1,6 @@
 //! Hella works the front room. She does not judge the idea.
 
-use crate::prompt_geometry::{self, PromptGeometry};
+use super::prompt_geometry::{self, PromptGeometry};
 
 #[derive(Clone, Debug)]
 pub struct Handoff {

@@ -1,4 +1,4 @@
-//! The Omega Engine is this white barn.
+//! The Omega Engine is this white barn, in the same crate as the tower index.
 //!
 //! One wagon-wide wooden bridge, shaped as a parabola, reaches the island.
 //! The front door has a slat. A prompt comes through. A person does not.
@@ -24,6 +24,14 @@ pub use sieve::SieveReceipt;
 pub use site::{Bridge, Crossing, Load, BRIDGE_RISE, BRIDGE_SPAN, SURROUNDED_BY_WATER, WAGON_WIDTH};
 
 pub const AUTHORITY_EFFECT: Option<&'static str> = None;
+
+/// The six tower files are compiled into this crate. The barn does not build without them.
+pub const TOWER_LIVES_HERE: bool = !crate::uros_tower::SOURCE.is_empty()
+    && !crate::uros_tower::LEVELS.is_empty()
+    && !crate::uros_tower::LAYERS.is_empty()
+    && !crate::uros_tower::RANGES.is_empty()
+    && !crate::uros_tower::MACHINE.is_empty()
+    && !crate::uros_tower::DISAGREEMENTS.is_empty();
 
 pub const ROOMS: [&str; 5] = [
     "front_door",

@@ -2,7 +2,7 @@ use std::env;
 use std::io::{self, Read};
 use std::process::ExitCode;
 
-use white_barn::{admit, Arrival};
+use _v0::white_barn::{admit, Arrival};
 
 fn main() -> ExitCode {
     let mut args = env::args().skip(1);

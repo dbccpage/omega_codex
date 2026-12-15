@@ -1,6 +1,8 @@
-# Finite signed-graph experiment
+# Omega Engine v0
 
-Package `_v0` in `src/omega_engine_v0`. AuthorityEffect is None. This is not the Omega Engine, not a Meta tower, and not a 420-slot lambda table. The 2×2 grid is a repair-grid regression fixture. It is not the tower.
+Package `_v0` in `src/omega_engine_v0`. The white barn is `src/white_barn`. The compressed UROS tower index is `src/uros_tower`. They are one crate. AuthorityEffect is None.
+
+The signed-graph section below is the 2×2 repair fixture. It is not the tower, and it is not a 420-slot lambda table. The YAML files do not replace `_ow/uros_ascent_tower/ascent_tower/registry.md` or `registry.json`.
 
 ## Three quantities
 

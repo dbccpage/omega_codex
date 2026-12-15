@@ -4,7 +4,7 @@
 //! Koroviev names a weakness. He does not hold Born weights.
 //! Woland does not remove Φ and does not call an unmeasured Φ zero.
 
-use crate::hella::Handoff;
+use super::hella::Handoff;
 
 pub const ORDER: [&str; 3] = ["begemot", "koroviev", "woland"];
 
@@ -40,7 +40,7 @@ pub struct ForgeRecord {
 
 pub fn work(handoff: &Handoff) -> ForgeRecord {
     let mut weaknesses = Vec::new();
-    if handoff.geometry.prompt_class == crate::prompt_geometry::PromptClass::Hostile {
+    if handoff.geometry.prompt_class == super::prompt_geometry::PromptClass::Hostile {
         weaknesses.push("hostility");
     }
     if handoff.geometry.is_noise() {

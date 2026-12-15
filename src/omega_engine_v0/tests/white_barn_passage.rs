@@ -1,11 +1,12 @@
-use white_barn::{
+use _v0::white_barn::{
     admit, authority_effect, perceive, Arrival, PromptClass, Refusal, BRIDGE_RISE, FORGE_ORDER,
-    ROOMS, SURROUNDED_BY_WATER, WAGON_WIDTH,
+    ROOMS, SURROUNDED_BY_WATER, TOWER_LIVES_HERE, WAGON_WIDTH,
 };
 
 #[test]
 fn a_prompt_walks_the_barn_and_both_gardens_open() {
     assert!(SURROUNDED_BY_WATER);
+    assert!(TOWER_LIVES_HERE);
     assert!((WAGON_WIDTH - 1.0).abs() < 1e-12);
     assert!(authority_effect().is_none());
     assert_eq!(

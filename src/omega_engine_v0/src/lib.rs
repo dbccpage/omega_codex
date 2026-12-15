@@ -1,11 +1,15 @@
-//! Finite signed-graph experiment. A 2×2 repair grid and one GF(2) repair.
+//! Omega Engine v0. One crate.
 //!
-//! AuthorityEffect is None. This crate is not the Omega Engine and not a tower.
+//! The white barn admits a prompt. The compressed UROS tower index is compiled
+//! beside it. The signed-graph code is the 2×2 repair fixture in the same crate.
+//! That grid is not the tower. AuthorityEffect is None.
 //! Phi, epsilon, and operation cost are different quantities.
 
 mod experiments;
 mod measure;
 mod signed;
+pub mod uros_tower;
+pub mod white_barn;
 
 pub use experiments::*;
 pub use measure::*;
