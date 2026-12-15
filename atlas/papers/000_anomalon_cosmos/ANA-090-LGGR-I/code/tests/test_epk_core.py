@@ -39,6 +39,7 @@ from epk_core import (
     calculate_epk,
     calculate_evaluator_defect,
     calculate_proposal_weighted_epk,
+    defect_bounds,
     make_five_trace_phone_test,
 )
 
@@ -909,7 +910,7 @@ class TestRepublicationCounterexampleRegressions:
         with pytest.raises(ValueError, match="Risk must be non-negative"):
             TrajectorySegment(a, c, ("x",), risk=float("nan"))
 
-        with pytest.raises(ValueError, match="Proposal probability must be in \\(0, 1\\]"):
+        with pytest.raises(ValueError, match=r"Proposal probability must be in \[0, 1\]"):
             TrajectorySegment(a, c, ("x",), proposal_prob=float("nan"))
 
     def test_undeclared_segments_rejected_in_g1_validation(self):
@@ -1384,4 +1385,83 @@ class TestReviewRegressionFindings:
                                     e1=e1, e2=e2, w1=w1, w2=w2, delta_e=delta_e, delta_w=delta_w
                                 )
                                 assert actual == pytest.approx(expected)
+
+
+def test_list_sum_can_double_count_one_global_path() -> None:
+    """Two segment pairs can concatenate to one recorded path."""
+    a, b1, b2, c = (State(label) for label in ("a", "b1", "b2", "c"))
+    pair_left = ComposedTrajectory(
+        TrajectorySegment(a, b1, ("go",)),
+        TrajectorySegment(b1, c, ("left", "stop")),
+    )
+    pair_right = ComposedTrajectory(
+        TrajectorySegment(a, b2, ("go", "left")),
+        TrajectorySegment(b2, c, ("stop",)),
+    )
+    assert pair_left != pair_right
+    assert pair_left.combined_actions == ("go", "left", "stop")
+    assert pair_right.combined_actions == pair_left.combined_actions
+    list_sum = 1 + 1
+    recorded = {pair_left.combined_actions: 1}
+    recorded[pair_right.combined_actions] = 1
+    assert list_sum == 2
+    assert sum(recorded.values()) == 1
+
+
+def test_defect_bounds_match_the_eighty_percent_ranges() -> None:
+    assert defect_bounds(100, 80, 80) == {"ngd": (0, 20), "egd": (0, 40)}
+    assert defect_bounds(10, 3, 1) == {"ngd": (2, 3), "egd": (2, 4)}
+    assert defect_bounds(10, 9, 1) == {"ngd": (8, 9), "egd": (8, 10)}
+    assert defect_bounds(10, 1, 9) == {"ngd": (0, 1), "egd": (8, 10)}
+    with pytest.raises(AssertionError):
+        defect_bounds(10, 11, 0)
+    with pytest.raises(AssertionError):
+        defect_bounds(10, 0, 11)
+
+
+def test_constant_accepting_local_evaluator_is_flagged() -> None:
+    triple = EvaluatorVerdictTriple
+    constant_e1 = DetectorAdequacyGuard.audit([triple(1, 1, 0), triple(1, 0, 1)])
+    assert DetectorAdequacyStatus.CONSTANT_LOCAL_EVALUATOR in constant_e1
+    assert DetectorAdequacyStatus.ALL_REJECTING not in constant_e1
+    assert DetectorAdequacyStatus.VACUOUS_LOCAL not in constant_e1
+    assert DetectorAdequacyStatus.NO_LISTED_DEGENERACY_OBSERVED not in constant_e1
+    constant_e2 = DetectorAdequacyGuard.audit([triple(1, 1, 0), triple(0, 1, 1)])
+    assert DetectorAdequacyStatus.CONSTANT_LOCAL_EVALUATOR in constant_e2
+    assert DetectorAdequacyStatus.VACUOUS_LOCAL not in constant_e2
+
+
+def test_four_term_contribution_keeps_unrealizable_algebraic_inputs() -> None:
+    algebraic = EvaluatedPathKernel.four_term_contribution(1, 1, 2.0, 3.0, 1, 0.0)
+    assert 1 * 1 + 1 not in (0, 1)
+    assert algebraic == 12.0
+
+
+def test_diagnostic_quotient_loses_information_only_at_zero_defect() -> None:
+    classes = {(0, 0): 0, (0, 1): 1, (1, 0): -1, (1, 1): 0}
+    assert classes[(0, 0)] == classes[(1, 1)] == 0
+    assert [pair for pair, defect in classes.items() if defect == -1] == [(1, 0)]
+    assert [pair for pair, defect in classes.items() if defect == 1] == [(0, 1)]
+    assert len([pair for pair, defect in classes.items() if defect == 0]) == 2
+
+
+def test_nonzero_defect_is_not_a_one_element_fiber_obstruction() -> None:
+    e1, e2, eg = 1, 1, 0
+    delta = eg - (e1 * e2)
+    assert delta == -1
+    report = ("alpha",)
+    decoder = lambda _report: 0
+    assert decoder(report) == eg
+
+
+def test_zero_proposal_mass_is_recorded_and_adds_nothing() -> None:
+    a, b = State("a"), State("b")
+    admitted = TrajectorySegment(
+        a, b, ("stay",), proposal_prob=0.0, raw_action=1.0, cost=1.0, risk=1.0
+    )
+    mass = EvaluatedPathKernel.compute_proposal_cost_risk_kernel(
+        [admitted], lambda _trace: 1
+    )
+    assert admitted.proposal_prob == 0.0
+    assert mass == 0.0
 

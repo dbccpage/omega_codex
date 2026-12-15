@@ -1,17 +1,16 @@
-"""Tests for exact rational duality certifier on the group algebra Q[G] in LGGR IV.
+"""Tests for the exact rational overlap certificate on Q[G] in LGGR IV.
 
-Validates:
-1. Exact rational group algebra Q[G] vector operations, norms, and dual pairings.
-2. Duality gap vanishing (Primal == Dual == 0) when Mittag-Leffler holds and lifts exist.
-3. Explicit positive lower bound certification (Primal == Dual == 2(B - k*) >= 2 > 0) when Mittag-Leffler fails.
-4. Complete machine verification of dual witness feasibility inequalities on Q[G].
-5. Multi-branch (B = 2, B = 3) consensus certificates and moment matrix state positivity.
+Validates vector operations, a zero defect when the branch sets meet, a positive
+rational lower bound when they do not, and rejection of empty or foreign branch
+sets. No moment matrix or semidefinite program is certified.
 """
 
 from __future__ import annotations
 
 from fractions import Fraction
 from typing import Callable
+
+import pytest
 
 from lggr_iv_core import (
     GroupAlgebraElement,
@@ -55,6 +54,8 @@ def test_group_algebra_operations() -> None:
     assert unif.coeffs[g1] == Fraction(1, 3)
     assert unif.coeffs[g2] == Fraction(1, 3)
     assert unif.coeffs[g3] == Fraction(1, 3)
+    with pytest.raises(ValueError, match="duplicate support member"):
+        GroupAlgebraElement.uniform([g1, g1, g2])
 
     # Dual pairing <W, alpha>
     w = GroupAlgebraElement(coeffs={g1: Fraction(1, 1), g2: Fraction(-1, 1)})
@@ -67,28 +68,26 @@ def test_group_algebra_operations() -> None:
     assert abs(val) <= w.l_inf_norm() * combo.l1_norm()
 
 
-def test_exact_duality_vanishing_when_mittag_leffler_holds() -> None:
-    """Under Mittag-Leffler, lifting defect is 0 and dual lower bound is certified to be 0."""
-    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=3, fail_mittag_leffler=False)
+def test_exact_duality_vanishes_when_branch_sets_meet() -> None:
+    """A common root element gives primal and dual value 0. No PSD field is present."""
+    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=3, scale_kernel=False)
     thread = {node: 1 for node in ladder.poset.nodes}
     report = solve_lifting_obstruction(ladder, thread)
 
     assert report.is_thread_compatible is True
-    assert report.is_mittag_leffler is True
     assert report.obstruction_is_trivial is True
     assert report.duality_certificate is not None
 
     cert = report.duality_certificate
-    assert cert.is_mittag_leffler is True
+    assert not hasattr(cert, "moment_matrix_is_psd")
     assert cert.primal_defect == Fraction(0, 1)
     assert cert.dual_lower_bound == Fraction(0, 1)
     assert cert.duality_gap == Fraction(0, 1)
     assert cert.is_certified is True
-    assert cert.moment_matrix_is_psd is True
 
 
-def test_exact_duality_positive_lower_bound_when_mittag_leffler_fails() -> None:
-    """When a diagram has a genuine obstruction, dual certifier bounds lifting defect strictly from below."""
+def test_exact_duality_positive_when_branch_fibers_are_disjoint() -> None:
+    """Disjoint root fibers give a positive rational overlap bound, not an SDP certificate."""
     ladder = create_reviewer_counterexample_ladder()
     thread = {node: 1 for node in ladder.poset.nodes}
     report = solve_lifting_obstruction(ladder, thread)
@@ -175,7 +174,6 @@ def test_three_branch_exact_duality_consensus() -> None:
         modulus_power=n_mod,
         kernel_transitions=kernel_trans,
         extension_transitions=ext_trans,
-        is_failing_mittag_leffler=True,
     )
 
     # Explicitly separate branch cosets at the root
@@ -199,25 +197,27 @@ def test_three_branch_exact_duality_consensus() -> None:
 
 
 def test_empty_branch_edge_case() -> None:
-    """Empty branch set edge case returns certified zero defect."""
+    """An empty branch family is rejected. It must not become a positive certificate."""
     poset = MultiBranchPoset(nodes=("root",), edges=(), root="root", branches=())
     ladder = MultiBranchLadderSystem(
         poset=poset,
         modulus_power=2,
         kernel_transitions={},
         extension_transitions={},
-        is_failing_mittag_leffler=False,
     )
-    cert = certify_non_abelian_lifting_duality(ladder, [])
-    assert cert.is_certified is True
-    assert cert.primal_defect == Fraction(0, 1)
-    assert cert.dual_lower_bound == Fraction(0, 1)
-    assert cert.duality_gap == Fraction(0, 1)
+    with pytest.raises(ValueError, match="branch sets must be nonempty"):
+        certify_non_abelian_lifting_duality(ladder, [])
+    ident = HeisenbergElement.identity(2)
+    with pytest.raises(ValueError, match="each branch set must be nonempty"):
+        certify_non_abelian_lifting_duality(ladder, [set(), {ident}])
+    foreign = HeisenbergElement(x=0, y=0, z=0, n=3)
+    with pytest.raises(ValueError, match="outside the declared root carrier"):
+        certify_non_abelian_lifting_duality(ladder, [{foreign}])
 
 
 def test_certify_duality_none_cosets_default() -> None:
-    """Validate certify_non_abelian_lifting_duality when branch_cosets is None (computed internally)."""
-    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=2, fail_mittag_leffler=True)
+    """Internal kernel images are nonempty carrier sets, so the overlap contract applies."""
+    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=2, scale_kernel=True)
     cert = certify_non_abelian_lifting_duality(ladder, branch_cosets=None)
     assert cert.is_certified is True
     assert cert.duality_gap == Fraction(0, 1)

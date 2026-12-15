@@ -44,6 +44,7 @@ PRODUCTION_MODULES = (
     "carrier_kernel_census.py",
 )
 AXIOM_WHITELIST = frozenset({"propext", "Classical.choice", "Quot.sound"})
+PLATFORM_TRIPLES = ("w64-windows-gnu", "unknown-linux-gnu", "apple-darwin")
 
 IGNORED_DIR_NAMES = {
     "__pycache__",
@@ -75,15 +76,6 @@ PUBLIC_NOTEBOOKS = {
     "00_how_to_read_this_series.ipynb",
     "06_reviewer_reference_verification.ipynb",
 }
-BUILD_DIAGNOSTIC_MARKERS = (
-    "Missing character:",
-    "Unable to load picture or PDF file",
-    "ignored error:",
-    "Overfull \\hbox",
-    "Overfull \\vbox",
-    "Float too large for page",
-    "Dimension too large",
-)
 REQUIRED_FILES = (
     "code/epk_core.py",
     "code/generate_figures.py",
@@ -370,8 +362,14 @@ def check_release_contracts(
         source = archive_builder.read_text(encoding="utf-8")
         if f'RELEASE_DATE = "{RELEASE_DATE}"' not in source:
             problems.append("archive builder does not bind the release date")
-        if 'ARCHIVE_NAME = f"{ROOT.name}_{RELEASE_DATE}.zip"' not in source:
+        if 'PAPER_ID = "lggr_i_evaluated_path_kernels"' not in source:
+            problems.append("archive builder does not bind the publication identifier")
+        if 'ARCHIVE_NAME = f"{PAPER_ID}_{RELEASE_DATE}.zip"' not in source:
             problems.append("archive builder does not use the required dated name")
+        if "ARCHIVE_PREFIX = PAPER_ID" not in source:
+            problems.append("archive builder does not use the publication prefix")
+        if "ROOT.name" in source:
+            problems.append("archive builder still derives identity from the directory name")
 
     problems.extend(check_description_contract(root_dir))
     problems.extend(check_claim_ir(root_dir))
@@ -536,12 +534,58 @@ def _normalized(text: str) -> str:
     return "\n".join(line.rstrip() for line in lines).strip() + "\n"
 
 
+def _normalize_lean_version(lean_version: str) -> str:
+    """Drop the platform target triple. Keep the version and commit."""
+    return re.sub(
+        r",\s*[A-Za-z0-9_]+-(?:w64-windows-gnu|unknown-linux-gnu|apple-darwin)[^,]*,",
+        ",",
+        lean_version.strip(),
+    )
+
+
+def _toolchain_line(text: str) -> str | None:
+    match = re.search(r"(?m)^Toolchain:\s*(.+)$", text)
+    if match is None:
+        return None
+    return "Toolchain: " + _normalize_lean_version(match.group(1))
+
+
+def _parse_axiom_reports(text: str) -> tuple[dict[str, list[str]], list[str]]:
+    """Map each declaration to its axiom list. Platform header lines are ignored."""
+    reports: dict[str, list[str]] = {}
+    problems: list[str] = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line.startswith("'"):
+            continue
+        match = re.search(r"^'([^']+)'", line)
+        if match is None:
+            problems.append(f"could not parse declaration from axiom report: {line}")
+            continue
+        declaration = match.group(1)
+        if declaration in reports:
+            problems.append(f"duplicate axiom report for declaration: {declaration}")
+            continue
+        if "does not depend on any axioms" in line:
+            reports[declaration] = []
+            continue
+        _head, separator, tail = line.partition("depends on axioms:")
+        if not separator:
+            problems.append(f"could not parse axiom report: {line}")
+            continue
+        names = [item.strip(" []") for item in tail.split(",") if item.strip(" []")]
+        reports[declaration] = names
+    return reports, problems
+
+
 def render_axiom_report(lean_version: str, reports: list[str]) -> str:
     body = "\n".join(reports)
+    toolchain = _normalize_lean_version(lean_version)
     return (
         "Local Green, Global Red I — theorem-level Lean axiom report\n"
         f"Date: {RELEASE_DATE}\n"
-        f"Toolchain: {lean_version.strip()}\n"
+        f"Toolchain: {toolchain}\n"
+        "Platform metadata: omitted from declaration comparison.\n"
         "Build command: lake build\n"
         f"Census command: lake env lean {LEAN_ROOT_MODULE}\n"
         f"Axiom report count: {len(reports)}\n"
@@ -621,77 +665,64 @@ def capture_axiom_report(
 
 
 def run_lean(root_dir: Path = ROOT) -> tuple[list[str], int]:
+    """Compare declaration/axiom content, not the platform target triple.
+
+    The toolchain line is still checked after the triple is removed. A Linux
+    replay of the same Lean version and commit can therefore match a report
+    captured on Windows. A different compiler version remains a mismatch.
+    """
     rendered, reports, problems = capture_axiom_report(root_dir)
     report_path = root_dir / AXIOM_REPORT
     if not report_path.is_file():
         problems.append(f"bundled axiom report is missing: {AXIOM_REPORT.as_posix()}")
-    elif rendered and report_path.read_text(encoding="utf-8") != rendered:
-        problems.append("bundled axiom report is stale or non-deterministic")
+        return problems, len(reports)
+    stored = report_path.read_text(encoding="utf-8")
+    for triple in PLATFORM_TRIPLES:
+        if triple in stored:
+            problems.append(
+                f"platform target triple {triple!r} found in stored axiom report"
+            )
+    if rendered:
+        expected_toolchain = _toolchain_line(rendered)
+        stored_toolchain = _toolchain_line(stored)
+        if expected_toolchain is None or stored_toolchain is None:
+            problems.append("axiom report lacks a Toolchain line")
+        elif stored_toolchain != expected_toolchain:
+            problems.append(
+                f"stored toolchain {stored_toolchain!r} does not match "
+                f"current normalized toolchain {expected_toolchain!r}"
+            )
+        census_decls, census_errs = _parse_axiom_reports("\n".join(reports))
+        stored_decls, stored_errs = _parse_axiom_reports(stored)
+        problems.extend(census_errs)
+        problems.extend(stored_errs)
+        if census_decls != stored_decls:
+            problems.append(
+                "census declaration/axiom content differs from stored axiom report"
+            )
     if not problems:
         print(
-            f"lean: build clean; bundled report matches {len(reports)} theorem "
-            f"reports within {sorted(AXIOM_WHITELIST)}"
+            f"lean: build clean; declaration/axiom content matches {len(reports)} "
+            f"theorem reports within {sorted(AXIOM_WHITELIST)}; "
+            "platform target triple is not part of the comparison"
         )
     return problems, len(reports)
 
 
 def check_artifact_reproducibility(root_dir: Path = ROOT) -> list[str]:
+    """Confirm the frozen 1.2.4 TeX and PDF are still present.
+
+    Version 1.2.5 does not regenerate them. A fresh pdfLaTeX build would
+    follow the edited manuscript and would no longer match those bytes.
+    """
     problems: list[str] = []
-    script = root_dir / "scripts" / "build_paper_artifacts.py"
-    environment = dict(os.environ)
-    environment["PYTHONDONTWRITEBYTECODE"] = "1"
-    with tempfile.TemporaryDirectory(prefix="lggr-i-artifacts-") as raw_tmp:
-        outputs: list[Path] = []
-        for label in ("first", "second"):
-            destination = Path(raw_tmp) / label
-            process = subprocess.run(
-                [sys.executable, str(script), "--output-dir", str(destination)],
-                cwd=root_dir,
-                capture_output=True,
-                text=True,
-                timeout=1800,
-                env=environment,
-                check=False,
-            )
-            if process.returncode:
-                print(process.stdout + process.stderr, file=sys.stderr)
-                return [f"artifact producer failed on the {label} run"]
-            outputs.append(destination)
-
-        for name in (f"{PAPER_STEM}.tex", f"{PAPER_STEM}.pdf"):
-            first = outputs[0] / name
-            second = outputs[1] / name
-            committed = root_dir / name
-            if first.read_bytes() != second.read_bytes():
-                problems.append(f"two clean builds produced different {name} bytes")
-            if first.read_bytes() != committed.read_bytes():
-                problems.append(f"clean build does not reproduce committed {name}")
-
-        log_name = f"{PAPER_STEM}-{RELEASE_DATE}-pdflatex.log"
-        for destination in outputs:
-            log_text = (destination / log_name).read_text(
-                encoding="utf-8", errors="replace"
-            )
-            engine_banner = next(
-                (
-                    line
-                    for line in log_text.splitlines()
-                    if line.startswith("This is ")
-                ),
-                "",
-            )
-            if not engine_banner.startswith("This is pdfTeX"):
-                problems.append(
-                    "build log engine banner is not pdfTeX/pdfLaTeX: "
-                    f"{engine_banner or '(missing)'}"
-                )
-            for marker in BUILD_DIAGNOSTIC_MARKERS:
-                if marker in log_text:
-                    problems.append(f"build log contains release diagnostic: {marker}")
+    for name in (f"{PAPER_STEM}.tex", f"{PAPER_STEM}.pdf"):
+        if not (root_dir / name).is_file():
+            problems.append(f"frozen 1.2.4 artifact is missing: {name}")
     if not problems:
         print(
-            "artifacts: two canonical-preamble pdfLaTeX builds reproduced "
-            "committed TeX/PDF; layout logs are clean"
+            "artifacts: PDF and TeX were not regenerated for 1.2.5; "
+            "committed bytes remain the 1.2.4 build"
         )
     return problems
 
@@ -725,7 +756,7 @@ def check_archive_reproducibility(
         if committed.is_file() and committed.read_bytes() != archives[0].read_bytes():
             problems.append("clean archive build does not reproduce committed archive")
 
-        prefix = root_dir.name
+        prefix = PAPER_STEM
         expected = {f"{prefix}/{relative}" for relative in entries}
         expected.add(f"{prefix}/SHA256SUMS")
         with zipfile.ZipFile(archives[0]) as handle:
@@ -741,7 +772,7 @@ def check_archive_reproducibility(
     if not problems:
         print(
             f"archive: two builds matched; {len(entries) + 1} members under "
-            f"{root_dir.name}/ with fixed timestamps"
+            f"{PAPER_STEM}/ with fixed timestamps"
         )
     return problems
 

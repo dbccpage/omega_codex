@@ -1,6 +1,6 @@
 # Mutation and falsifier audit
 
-Version 1.2.4 — 2026-10-15
+Version 1.2.5 — 2026-10-15. The Zenodo DOI records version 1.2.4. No new DOI is claimed.
 
 The tests do more than replay successful examples. They first inject an invalid
 or misleading case, assert that the implementation catches or exposes it, and

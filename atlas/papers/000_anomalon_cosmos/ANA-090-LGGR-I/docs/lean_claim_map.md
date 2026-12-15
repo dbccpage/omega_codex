@@ -1,6 +1,6 @@
 # Lean claim map
 
-Version 1.2.4 — 2026-10-15
+Version 1.2.5 — 2026-10-15. The Zenodo DOI records version 1.2.4. No new DOI is claimed. The 44-declaration root census is unchanged. Paper-local aggregate bounds are in lean4/23_aggregate_defect_bounds.lean.
 
 The nested Lake project formally mechanizes finite Boolean and integer-weight statements.
 It does not formalize the real exponential path weight or a differentiable

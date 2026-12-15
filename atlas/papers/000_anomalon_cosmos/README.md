@@ -8,6 +8,8 @@ This folder houses the Anomalon Cosmos reconstruction from Pre-Genesis (`<>`) th
 
 Reusable mathematics for ANA-000 through ANA-003 is `fm/lean/Aleph`. The papers explain that library. Reading order is not a proof dependency. The alignment register is [`CANONICAL_ALEPH_ALIGNMENT.md`](CANONICAL_ALEPH_ALIGNMENT.md). The mark does not generate a later paper's carriers.
 
+CODA, ANA-100 through ANA-110, develops consequences on separately supplied terms. It does not own a second cosmos beside `fm/lean/Aleph`. The CODA reading map in the alignment register is not a proof dependency. ANA-666 One does not supply those terms.
+
 The `ANA-001` arithmetic appendix (§7) studies what a signed prime sum can detect about the zeros of zeta and where the independent cancellation argument stops: [Signed prime sums at modulus one](ANA-001-SN/docs/signed_sum_audit.md).
 
 ---

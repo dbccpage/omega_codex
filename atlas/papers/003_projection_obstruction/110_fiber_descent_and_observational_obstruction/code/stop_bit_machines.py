@@ -4,8 +4,12 @@ Provides executable fixtures for the four operational dispositions
 (Completed, Refused, Cyclic, Productive) from the pinned tree 13f5b5b248095eb2c63ad176ac8c1c916311d074:experiments/projection_obstruction
 sources PO-022, PO-023, and `computation/paper.md`, together with the
 1-state silent-cycle variant (`b_silent`, q -> q, no writes), bounded replay,
-finite cycle detection, stopping observation h, disposition mapping,
-collision checks, and state-trace comparison.
+finite cycle detection, the horizon-relative stopping observation h_n,
+disposition mapping, collision checks, and state-trace comparison.
+
+`stopping_observation` reads h_n at a declared depth. It is not an
+eventual-halting predicate: h_n = 0 does not prove that a later stage
+stays unhalted. `b_delayed` is the negative control for that reading.
 """
 from __future__ import annotations
 
@@ -162,6 +166,26 @@ B_SILENT = WriteOnlyMachine(
     disposition=Disposition.CYCLIC,
 )
 
+# Halts at step 4. Kept out of ALL_MACHINES so the four-machine fixture is unchanged.
+B_DELAYED = WriteOnlyMachine(
+    name="b_delayed",
+    initial_state="q0",
+    transitions={
+        "q0": TransitionRule(next_state="q1", write_symbol=""),
+        "q1": TransitionRule(next_state="q2", write_symbol=""),
+        "q2": TransitionRule(next_state="q3", write_symbol=""),
+        "q3": TransitionRule(next_state=HALT_ACCEPT, write_symbol=""),
+    },
+    disposition=Disposition.COMPLETED,
+)
+
+TWO_BIT_TAG: dict[Disposition, tuple[int, int]] = {
+    Disposition.COMPLETED: (0, 0),
+    Disposition.REFUSED: (0, 1),
+    Disposition.CYCLIC: (1, 0),
+    Disposition.PRODUCTIVE: (1, 1),
+}
+
 PRIMARY_MACHINES: tuple[WriteOnlyMachine, ...] = (B_C, B_R, B_Z, B_P)
 ALL_MACHINES: dict[str, WriteOnlyMachine] = {
     "b_c": B_C,
@@ -239,10 +263,22 @@ def stopping_observation(
     run_or_machine: MachineRun | WriteOnlyMachine,
     depth: int = DEFAULT_DEPTH,
 ) -> int:
-    """Stopping observation h: 1 if a halting state is reached, else 0."""
+    """Horizon-relative stop bit h_depth.
+
+    Returns 1 when a halting state has been reached by the declared stage,
+    and 0 otherwise. A stored `MachineRun` reports the bit of its own depth.
+    The value 0 does not prove that the machine never halts.
+    """
     if isinstance(run_or_machine, MachineRun):
         return run_or_machine.stop_bit
     return run_machine(run_or_machine, depth=depth).stop_bit
+
+
+def horizon_stop_bit(machine: WriteOnlyMachine, horizon: int) -> int:
+    """h_horizon for a machine. Negative horizons are rejected."""
+    if horizon < 0:
+        raise ValueError(f"horizon must be non-negative, got {horizon}")
+    return stopping_observation(machine, depth=horizon)
 
 
 def disposition_of(machine: WriteOnlyMachine) -> Disposition:
@@ -342,3 +378,93 @@ def is_sufficient_report(
             return False
         fibers[report_val] = disp
     return True
+
+
+def report_image_size(report_map: Mapping[str, object]) -> int:
+    """Number of realized report values."""
+    return len(set(report_map.values()))
+
+
+def report_kernel_equals_demand(
+    report_map: Mapping[str, object],
+    machines: Sequence[WriteOnlyMachine] = PRIMARY_MACHINES,
+) -> bool:
+    """True iff equal reports are exactly the equal dispositions."""
+    for machine in machines:
+        if machine.name not in report_map:
+            raise KeyError(f"missing report value for machine {machine.name!r}")
+    for left in machines:
+        for right in machines:
+            same_report = report_map[left.name] == report_map[right.name]
+            same_demand = disposition_of(left) == disposition_of(right)
+            if same_report != same_demand:
+                return False
+    return True
+
+
+def two_bit_disposition_report(
+    machines: Sequence[WriteOnlyMachine] = PRIMARY_MACHINES,
+) -> dict[str, tuple[int, int]]:
+    """Fixed two-bit tag of the declared disposition. An encoding, not a search."""
+    return {
+        machine.name: TWO_BIT_TAG[disposition_of(machine)] for machine in machines
+    }
+
+
+def identity_report(
+    machines: Sequence[WriteOnlyMachine] = PRIMARY_MACHINES,
+) -> dict[str, str]:
+    """Report that retains the machine name."""
+    return {machine.name: machine.name for machine in machines}
+
+
+def stop_bit_report(
+    machines: Sequence[WriteOnlyMachine] = PRIMARY_MACHINES,
+    depth: int = DEFAULT_DEPTH,
+) -> dict[str, int]:
+    """Horizon-relative stop bit as a report on the given machines."""
+    return {
+        machine.name: stopping_observation(machine, depth=depth) for machine in machines
+    }
+
+
+def overrefined_machines() -> tuple[WriteOnlyMachine, ...]:
+    """Primary four plus the silent cycle, so Cyclic is realized twice."""
+    return PRIMARY_MACHINES + (B_SILENT,)
+
+
+def sufficient_need_not_match_answer_kernel() -> bool:
+    """Identity on three points refines demand (0, 0, 1) and splits a class.
+
+    Sufficiency is `r(x) = r(y)` implies `D(x) = D(y)`. It does not require
+    the converse. This is the finite shape of
+    `sufficient_not_constant_within_answer_classes`, not a machine run.
+    """
+    carrier = (0, 1, 2)
+    demand = {0: 0, 1: 0, 2: 1}
+    report_map = {0: 0, 1: 1, 2: 2}
+    for left in carrier:
+        for right in carrier:
+            if report_map[left] == report_map[right] and demand[left] != demand[right]:
+                return False
+    splits_answer_class = report_map[0] != report_map[1] and demand[0] == demand[1]
+    return splits_answer_class
+
+
+def state_trace_report_fails(
+    first: WriteOnlyMachine = B_P,
+    second: WriteOnlyMachine = B_SILENT,
+    depth: int = DEFAULT_DEPTH,
+) -> bool:
+    """True when equal control-state traces cannot carry unequal dispositions."""
+    report_map = {
+        first.name: state_trace(first, depth=depth),
+        second.name: state_trace(second, depth=depth),
+    }
+    same_trace = report_map[first.name] == report_map[second.name]
+    different_demand = disposition_of(first) != disposition_of(second)
+    return (
+        same_trace
+        and different_demand
+        and not is_sufficient_report(report_map, machines=(first, second))
+    )

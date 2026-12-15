@@ -1,6 +1,7 @@
 Local Green, Global Red I — theorem-level Lean axiom report
 Date: 2026-10-15
-Toolchain: Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Toolchain: Lean (version 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Platform metadata: omitted from declaration comparison.
 Build command: lake build
 Census command: lake env lean lggr_i_evaluated_path_kernels.lean
 Axiom report count: 44

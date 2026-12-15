@@ -2,7 +2,7 @@
 
 **Paper:** A finite evaluator overlay across six system roles\
 **Date:** 2026-10-15 (evidence-capture baseline: 2026-10-15)\
-**Version:** 1.5.2\
+**Version:** 1.5.3\
 **Primary manuscript:** lggr_iii_epk_gtla_overlay.md\
 **Evidence boundary:** paper-local Python, notebooks, Lean 4, and build scripts
 
@@ -22,11 +22,11 @@ declaration checks as semantic theorems.
 | LGGR3-C05 | Proposition 3 | Zero aggregate defect need not mean zero pointwise defects. | [PROVEN] | binary triples $(0,1,1)$ and $(1,1,0)$; Lean LGGR3.binary_defect_cancellation; Python AggregateAudit.has_aggregate_cancellation in test_mutation_09_aggregate_cancellation_then_pointwise_recovery |
 | LGGR3-C06 | §4.2 | The five archived triples have totals $(G,L,D)=(1,3,-2)$. | [WORKED EXAMPLE] | Python phone_test; Lean LGGR3.phone_totals |
 | LGGR3-C07 | Theorem 2 | If the composite integer weights are the flattened products of the boundary weight lists, the composite sum equals the sum over boundaries of left-sum times right-sum, and the residual is zero. | [PROVEN] | Lean LGGR3.factorized_integer_kernel_has_zero_residual; Python integer_kernel_residual_is_zero in test_integer_kernel_reindexes; Python audit_kernel_composition in test_explicit_boundary_bijection_and_unweighted_kernel. Real exponentials remain PL-025-8. |
-| LGGR3-C08 | Theorem 3 | If $E$ factors through $X/{\sim}$, it is constant on each equivalence class. | [PROVEN] | quotient equality proof; Lean LGGR3.quotient_evaluator_constant; Python quotient_class_violations in test_actual_quotient_classes_construct_descended_evaluator |
+| LGGR3-C08 | Theorem 3 | If $E$ factors through $X/{\sim}$, it is constant on each equivalence class. | [PROVEN] | necessity only; Lean LGGR3.quotient_evaluator_constant does not construct the descended function or prove uniqueness, which remain the prose theorem; Python quotient_class_violations in test_actual_quotient_classes_construct_descended_evaluator |
 | LGGR3-C09 | Corollary 3.1 | Equivalent carrier elements with different verdicts obstruct evaluator descent. | [PROVEN] | Lean LGGR3.quotient_evaluator_obstruction; Python descend_evaluator in test_actual_mixed_class_blocks_descent |
 | LGGR3-C10 | §7 | The six-role overlay is one common defect record with role-specific context fields. | [DEFINITION] | Python data model |
 | LGGR3-C11 | Proposition 4 | For $S_w(R)=wR$, changing $w$ can change the score of fixed $R$. | [PROVEN] | witness $(R,w,w')=(1,1,2)$; Lean LGGR3.observer_weights_can_change_a_score; Python observer_score in test_observer_score_and_fixed_observation |
-| LGGR3-C12 | Proposition 5 | A map that preserves $(e_1,e_2,e_g)$ preserves $\Delta_E$. | [PROVEN, CONDITIONAL + fixed observation] | substitution; Python fixed_observation_preserves_defect; Lean LGGR3.fixed_observation_preserves_defect |
+| LGGR3-C12 | Proposition 5 | A map that preserves $(e_1,e_2,e_g)$ preserves $\Delta_E$. Equal verdict triples are not equal observations. | [PROVEN, CONDITIONAL + fixed verdicts] | substitution; Python fixed_verdicts_preserve_defect, with fixed_observation_preserves_defect kept as an alias; Lean LGGR3.fixed_observation_preserves_defect |
 | LGGR3-C13 | §8 | The paper uses a signed comparison defect, not a claimed $C^0\to C^1\to C^2$ cochain complex. | [SCOPE FENCE] | ordinary-language scope statement in the manuscript |
 | LGGR3-C14 | §10 | Constant-output rejection is not a general detector-adequacy certificate. | [OPEN] | PL-025-6 |
 | LGGR3-C15 | §11 | Sheaf, contract, weighted-automata, and monadic formalisms are related languages, not identified theories. | [INTERPRETIVE] | cited primary literature |
@@ -46,16 +46,22 @@ statement; it does not upgrade a stronger prose claim.
 | C05 | LGGR3.binary_defect_cancellation | MECHANIZED | two explicit binary verdict triples with nonzero cancelling defects. Python test_mutation_09_aggregate_cancellation_then_pointwise_recovery |
 | C06 | LGGR3.phone_totals | MECHANIZED | fixed five-trace fixture. Python test_phone_test_exact_totals |
 | C07 | LGGR3.factorized_integer_kernel_has_zero_residual | MECHANIZED | Lean integer reindexing of factorized weights. Python test_integer_kernel_reindexes. Real exponential kernel remains PL-025-8 |
-| C08 | LGGR3.quotient_evaluator_constant | MECHANIZED | general constancy consequence for a descended Boolean evaluator. Python test_actual_quotient_classes_construct_descended_evaluator |
+| C08 | LGGR3.quotient_evaluator_constant | MECHANIZED | necessity only: a descended Boolean evaluator is constant on each class. Constructive existence and uniqueness remain the prose theorem. Python test_actual_quotient_classes_construct_descended_evaluator |
 | C09 | LGGR3.quotient_evaluator_obstruction | MECHANIZED | obstruction for any equivalent pair with mixed Boolean verdicts. Python test_actual_mixed_class_blocks_descent |
 | C10 | LGGR3.six_roles | MECHANIZED-PARTIAL | length of the declared six-item role list only |
 | C11 | LGGR3.observer_weights_can_change_a_score | MECHANIZED | integer weighted score. Python test_observer_score_and_fixed_observation |
-| C12 | LGGR3.fixed_observation_preserves_defect | MECHANIZED | fixed input verdicts. Python test_observer_score_and_fixed_observation |
+| C12 | LGGR3.fixed_observation_preserves_defect | MECHANIZED | fixed input verdicts, which are not the same fact as equal observations. Python test_observer_score_and_fixed_observation |
 | C14 | — | PROSE / OPEN | no detector-adequacy theorem |
 
 The public file exports only definitions and finite statements used by this
-map. The older schema-oriented modules are research history, not current
-claim evidence.
+map. The byte-order `Nat` example is not a sixteenth claim.
+`LGGR3.direct_agreement_iff` states that the two-byte big-endian and
+little-endian values agree exactly when the bytes are equal.
+`LGGR3.transport_repairs` states that swapping the bytes restores the
+big-endian value. Both specialize the fiber-transport criterion in the
+manuscript. They do not re-prove Volume I's path-kernel theorem. The older
+schema-oriented modules are not in this package and are not current claim
+evidence.
 
 ## 3. Python binding
 
@@ -67,7 +73,7 @@ claim evidence.
 | C08--C09 | quotient_class_violations; descend_evaluator | test_actual_quotient_classes_construct_descended_evaluator; test_actual_mixed_class_blocks_descent; mutation test 10 |
 | C10 | RoleOverlay; ROLE_NAMES | test_role_overlay_has_exact_six_roles_and_context |
 | C11 | observer_score | test_observer_score_and_fixed_observation |
-| C12 | fixed_observation_preserves_defect | test_observer_score_and_fixed_observation; mutation test 12 |
+| C12 | fixed_verdicts_preserve_defect | test_observer_score_and_fixed_observation; mutation test 12 calls the alias fixed_observation_preserves_defect |
 | C14 | require_non_collapsing | test_collapsing_samples_are_rejected; mutation test 11 |
 
 The invasive suite contains twelve paired mutations. Each test first injects

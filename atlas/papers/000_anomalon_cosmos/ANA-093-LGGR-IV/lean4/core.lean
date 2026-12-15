@@ -6,9 +6,10 @@ Formalization of the core mathematical claims:
 3. Finite-stage divisibility: 2^n | (3 * x_n + 1)
 4. Successive stage compatibility: 2^n | (x_{n+1} - x_n)
 5. Impossibility of an integral global solution: ¬ ∃ z : Int, ∀ n : Nat, 2^n | (3 * z + 1)
-6. Reflection descent criterion for completion witnesses
+6. Reflection descent is a definition. Image-level faithfulness is `valid_reflection_iff`
 7. Finite-chain pullback: one top element and a finite list of transitions yield a nonempty compatible thread
-8. Finite overlap identity: primal defect 2*(B-k) equals the dual value, and k=B yields a common element
+8. Finite overlap identity: the integer expressions agree, and k=B yields a common element
+9. Original-carrier repair cost: |x_n| = (2^n - (-1)^n) / 3, and it is minimal in the stage class
 -/
 
 namespace LggrIV
@@ -244,14 +245,185 @@ theorem no_integral_global_solution : ¬ ∃ (z : Int), ∀ (n : Nat), (2 : Int)
   have h_le_m := h_le (3 * z + 1).natAbs
   omega
 
-/-- Criterion 5.1: Reflection descent of a completed witness into the original carrier. -/
+theorem alt_sign_pm (n : Nat) : alt_sign n = 1 ∨ alt_sign n = -1 := by
+  induction n with
+  | zero =>
+    left
+    rfl
+  | succ n ih =>
+    cases ih with
+    | inl h =>
+      right
+      simp [alt_sign, h]
+    | inr h =>
+      left
+      simp [alt_sign, h]
+
+/-- `3 * |x_n| = 2^n - (-1)^n`. The identity `3 * x_n + 1 = (-2)^n` is `finite_stage_identity`. -/
+theorem abs_x_formula (n : Nat) :
+    (3 : Int) * ((x n).natAbs : Int) = (2 : Int)^n - alt_sign n := by
+  have hid := finite_stage_identity n
+  have hp := neg_two_pow_eq n
+  have hpow : (1 : Int) ≤ (2 : Int)^n := by
+    have hpos : (0 : Int) < (2 : Int)^n := Int.pow_pos (n := 2) (m := n) (by decide)
+    omega
+  cases alt_sign_pm n with
+  | inl h =>
+    rw [h] at hp
+    have hx : 3 * x n = (2 : Int)^n - 1 := by
+      simp only [Int.mul_one] at hp
+      omega
+    have hnn : 0 ≤ x n := by omega
+    have habs : ((x n).natAbs : Int) = x n := Int.natAbs_of_nonneg hnn
+    rw [h, habs]
+    omega
+  | inr h =>
+    rw [h] at hp
+    have hx : 3 * x n = -((2 : Int)^n) - 1 := by
+      simp only [Int.mul_neg, Int.mul_one] at hp
+      omega
+    have hnp : x n ≤ 0 := by omega
+    have hpos : 0 ≤ -x n := by omega
+    have hnegabs : ((-x n).natAbs : Int) = -x n := Int.natAbs_of_nonneg hpos
+    have habs : ((x n).natAbs : Int) = -x n := by
+      have hflip : ((-x n).natAbs : Int) = ((x n).natAbs : Int) := by
+        rw [Int.natAbs_neg]
+      rw [hflip] at hnegabs
+      exact hnegabs
+    rw [h, habs]
+    omega
+
+/-- Original-carrier repair cost `c_n = (2^n - (-1)^n) / 3`. -/
+def repairCost (n : Nat) : Int := ((2 : Int)^n - alt_sign n) / 3
+
+theorem repairCost_eq_abs (n : Nat) : repairCost n = (x n).natAbs := by
+  unfold repairCost
+  have hformula := abs_x_formula n
+  exact Int.ediv_eq_of_eq_mul_right (by decide) hformula.symm
+
+/-- `|x_n|` is minimal among integers in the same stage class `x_n + k * 2^n`. -/
+theorem repair_cost_minimum (n : Nat) (k : Int) :
+    (x n).natAbs ≤ (x n + k * (2 : Int)^n).natAbs := by
+  have hformula := abs_x_formula n
+  have hpow : (0 : Int) ≤ (2 : Int)^n := Int.pow_nonneg (n := 2) (m := n) (by decide)
+  have htwoPow : (2 : Int) * ((x n).natAbs : Int) ≤ (2 : Int)^n := by
+    cases alt_sign_pm n with
+    | inl h =>
+      rw [h] at hformula
+      omega
+    | inr h =>
+      rw [h] at hformula
+      cases n with
+      | zero =>
+        simp [alt_sign] at h
+      | succ n =>
+        have hge : (2 : Int) ≤ (2 : Int)^(n + 1) := by
+          have hpos : (0 : Int) < (2 : Int)^n := Int.pow_pos (n := 2) (m := n) (by decide)
+          have hsucc : (2 : Int)^(n + 1) = (2 : Int)^n * 2 := Int.pow_succ 2 n
+          omega
+        omega
+  let a : Int := x n
+  let m : Int := (2 : Int)^n
+  let b : Int := ((x n).natAbs : Int)
+  have hm_nonneg : 0 ≤ m := by simpa [m] using hpow
+  have htwo : (2 : Int) * b ≤ m := by simpa [m, b] using htwoPow
+  have ha_upper : a ≤ b := by simpa [a, b] using (Int.le_natAbs (a := x n))
+  have ha_lower : -b ≤ a := by
+    have base : -a ≤ ((-a).natAbs : Int) := Int.le_natAbs (a := -a)
+    have hneg : -a ≤ b := by simpa [a, b, Int.natAbs_neg] using base
+    omega
+  by_cases hk0 : k = 0
+  · subst hk0
+    simp
+  · by_cases hkpos : 0 < k
+    · have hk1 : (1 : Int) ≤ k := by omega
+      have hdiff : (k - 1) * m = k * m - m := by
+        rw [Int.sub_mul, Int.one_mul]
+      have hkm_nonneg : 0 ≤ (k - 1) * m := Int.mul_nonneg (by omega) hm_nonneg
+      have hkm : m ≤ k * m := by
+        have hsub : 0 ≤ k * m - m := by
+          rw [← hdiff]
+          exact hkm_nonneg
+        omega
+      have hge : b ≤ a + k * m := by
+        have hstep : a + m ≤ a + k * m := by omega
+        have hcenter : -b + m ≤ a + m := by omega
+        have hwidth : b ≤ -b + m := by omega
+        omega
+      have hnn : 0 ≤ a + k * m := by
+        have hb0 : 0 ≤ b := by omega
+        omega
+      have habs : ((a + k * m).natAbs : Int) = a + k * m := Int.natAbs_of_nonneg hnn
+      have hineq : b ≤ ((a + k * m).natAbs : Int) := by
+        rw [habs]
+        exact hge
+      exact Int.ofNat_le.mp (by simpa [a, b, m] using hineq)
+    · have hkneg : k ≤ -1 := by omega
+      have hdiff : (k + 1) * m = k * m + m := by
+        rw [Int.add_mul, Int.one_mul]
+      have hk_nonpos : k + 1 ≤ 0 := by omega
+      have hprod : (k + 1) * m ≤ 0 := by
+        have hnegm : 0 ≤ -((k + 1) * m) := by
+          rw [Int.neg_mul_eq_neg_mul]
+          exact Int.mul_nonneg (by omega) hm_nonneg
+        omega
+      have hkm : k * m ≤ -m := by
+        have : k * m + m ≤ 0 := by
+          rw [← hdiff]
+          exact hprod
+        omega
+      have hle : a + k * m ≤ -b := by
+        have hstep : a + k * m ≤ a - m := by omega
+        have hcenter : a - m ≤ b - m := by omega
+        have hwidth : b - m ≤ -b := by omega
+        omega
+      have hnp : a + k * m ≤ 0 := by
+        have hb0 : 0 ≤ b := by omega
+        omega
+      have hpos : 0 ≤ -(a + k * m) := by omega
+      have hnegabs : ((-(a + k * m)).natAbs : Int) = -(a + k * m) :=
+        Int.natAbs_of_nonneg hpos
+      have habs : ((a + k * m).natAbs : Int) = -(a + k * m) := by
+        have hflip : ((-(a + k * m)).natAbs : Int) = ((a + k * m).natAbs : Int) := by
+          rw [Int.natAbs_neg]
+        rw [hflip] at hnegabs
+        exact hnegabs
+      have hineq : b ≤ ((a + k * m).natAbs : Int) := by
+        rw [habs]
+        omega
+      exact Int.ofNat_le.mp (by simpa [a, b, m] using hineq)
+
+/-- Criterion 5.1: Reflection descent of a completed witness into the original carrier.
+`reflection_descent_criterion` only unfolds this definition. It does not prove that a
+preimage satisfies the original demand. -/
 def ReflectionDescent {X X_hat : Type} (eta : X → X_hat) (R_hat : X_hat → Prop) (r_hat : X_hat) : Prop :=
   R_hat r_hat ∧ ∃ (x : X), eta x = r_hat
 
-/-- Criterion 5.1: A completed witness descends to the original carrier iff it is in the image of eta. -/
+/-- Unfolding of `ReflectionDescent`. This is definitional and does not use image faithfulness. -/
 theorem reflection_descent_criterion {X X_hat : Type} (eta : X → X_hat) (R_hat : X_hat → Prop) (r_hat : X_hat) :
   ReflectionDescent eta R_hat r_hat ↔ (R_hat r_hat ∧ ∃ (x : X), eta x = r_hat) := by
   rfl
+
+/-- Image-level faithfulness gives a valid original preimage exactly when some preimage exists.
+This does not assume injectivity of `eta`, and it is not the pointwise equivalence
+`validX x ↔ validY (eta x)`. -/
+theorem valid_reflection_iff
+    {X Y : Type}
+    (eta : X → Y)
+    (validX : X → Prop)
+    (validY : Y → Prop)
+    (faithful : ∀ y : Y,
+      (∃ x, validX x ∧ eta x = y) ↔
+      (validY y ∧ ∃ x, eta x = y))
+    (y : Y)
+    (hy : validY y) :
+    (∃ x, validX x ∧ eta x = y) ↔
+      (∃ x, eta x = y) := by
+  constructor
+  · rintro ⟨x, _, h⟩
+    exact ⟨x, h⟩
+  · intro h
+    exact (faithful y).mpr ⟨hy, h⟩
 
 /-- Pull `top` back along transitions from later stages to earlier ones.
 `steps[i]` maps stage `i+1` to stage `i`. The result ends with `top`. -/

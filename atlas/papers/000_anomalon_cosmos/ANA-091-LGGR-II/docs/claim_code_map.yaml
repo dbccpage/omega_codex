@@ -1,5 +1,5 @@
 paper_id: lggr_ii_organizational_gluing
-version: 1.3.1
+version: 1.3.2
 date: 2026-10-15
 
 claims:
@@ -46,12 +46,12 @@ claims:
     python_test: code/tests/test_organizational_gluing_core.py::TestDetectorAdequacyGuard::test_audit_verdict_asymmetry_and_diagnostics
 
   - id: M7
-    statement: "The complete local product equaling E_G forces zero defect; copying E_G into one validator is insufficient if a peer makes the product disagree."
+    statement: "The complete local product equaling E_G forces zero defect on that assignment. Identical verdicts do not reveal provenance. Copying E_G into one validator is insufficient if a peer makes the product disagree."
     lean_file: lean4/05_detector_adequacy.lean
     lean_declaration: PaperAE005.aligned_validator_forces_zero_defect
     lean_supporting_declaration: PaperAE005.aligned_validator_proxy_collapsing_detector
-    python_component: organizational_gluing_core.DetectorAdequacyGuard
-    python_test: code/tests/test_organizational_gluing_core.py::TestDetectorAdequacyGuard::test_copied_global_validator_with_failing_peer_is_not_collapsing
+    python_component: organizational_gluing_core.DetectorAdequacyGuard.observed_product_agreement
+    python_test: code/tests/test_organizational_gluing_core.py::TestDetectorAdequacyGuard::test_model_a_and_model_b_agree_without_showing_provenance
 
   - id: M8
     statement: "Carrier mixing blocks factorization through the carrier quotient."
@@ -76,16 +76,24 @@ definitions:
     python_component: organizational_gluing_core.OrganizationalClosureConditions
 
   - id: D2
-    statement: "Checked-closure eligibility also requires zero defect."
+    statement: "Checked agreement is zero defect together with supplied governance flags and is not a passing outcome. Passing agreement also requires the global verdict."
     lean_file: null
     lean_declaration: null
-    python_component: organizational_gluing_core.OrganizationalClosureConditions.is_checked_closure_eligible
+    python_component: organizational_gluing_core.OrganizationalClosureConditions.passing_agreement
 
   - id: D3
     statement: "Owner readiness requires both authority and accountability."
     lean_file: null
     lean_declaration: null
     python_component: organizational_gluing_core.BoundaryOwner.is_complete
+
+examples:
+  - id: J1
+    statement: "Action sets {a,b}, {b,c}, and {c,a} are an organizational specialization of pairwise-versus-global intersection: each set is nonempty, each pair intersects, and the triple intersection is empty."
+    lean_file: lean4/organizational_examples.lean
+    lean_declaration: JointRepairExample.tripleIntersectionEmpty
+    python_component: organizational_gluing_core.organizational_joint_repair_example
+    python_test: code/tests/test_organizational_gluing_core.py::test_organizational_joint_repair_specialization
 
 release_checks:
   notebook: code/tests/test_notebook.py::test_notebook_executes_headlessly

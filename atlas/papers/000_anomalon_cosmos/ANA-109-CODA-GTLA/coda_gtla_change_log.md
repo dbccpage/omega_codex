@@ -1,3 +1,11 @@
+## 2026-12-15 — Aleph alignment fence
+
+AuthorityEffect: None.
+
+Source prose was aligned with ANA-666 One and with `fm/lean/Aleph`. No `Aleph.CODA` module was added. The deposited PDF, TeX, and checksum manifests were not regenerated. Those historical checksums no longer match this source. Candidate crosswalk rows are not `EXACT`. Declarations cited here were opened and not recompiled.
+
+Section 4.3 item 5 is historical commentary. GTLA-T10 is tied to Aleph.Obstruction.O on diagnostic values versus standing. The two seven-guard records stay distinct. The coproduct withdrawal is unchanged.
+
 ## 2026-09-28 — release candidate 3.2.1
 
 Aligned manuscript, code, citation metadata, and rebuilt release artifacts after the review corrections. Historical versions and unresolved claim obligations remain recorded below.

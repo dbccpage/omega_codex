@@ -1,9 +1,9 @@
 Local Green, Global Red III — theorem-level Lean axiom report
 Date: 2026-10-15
-Toolchain: leanprover/lean4:v4.33.1
+Toolchain: leanprover/lean4:v4.35.0
 Default build target: LGGR3 (Core.lean)
 Census command: lake env lean check_axioms.lean
-Theorem reports: 12
+Theorem reports: 14
 
 'LGGR3.defect_range' does not depend on any axioms
 'LGGR3.local_green_global_red' does not depend on any axioms
@@ -17,3 +17,5 @@ Theorem reports: 12
 'LGGR3.quotient_evaluator_obstruction' depends on axioms: [Quot.sound]
 'LGGR3.quotient_evaluator_constant' depends on axioms: [Quot.sound]
 'LGGR3.quotient_obstruction_has_a_witness' does not depend on any axioms
+'LGGR3.direct_agreement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LGGR3.transport_repairs' depends on axioms: [propext, Quot.sound]

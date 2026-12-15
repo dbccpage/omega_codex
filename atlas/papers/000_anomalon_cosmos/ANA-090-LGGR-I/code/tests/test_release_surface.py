@@ -80,6 +80,28 @@ def test_manifest_paths_reject_casefold_duplicates(tmp_path: Path) -> None:
         archive.parse_manifest(manifest, tmp_path)
 
 
+def test_historical_124_manifest_keeps_missing_gitignore_pins() -> None:
+    historical = (
+        PAPER_ROOT / "docs" / "historical" / "SHA256SUMS-1.2.4"
+    ).read_text(encoding="utf-8")
+    current = (PAPER_ROOT / "SHA256SUMS").read_text(encoding="utf-8")
+    assert (
+        "536f81d7700c529dad308a45ffd62c900568d03ed5a5f2c5aaa2fee3d790c6ba  .gitignore"
+        in historical
+    )
+    assert (
+        "37e1b0779ff3e715234ab0de81368f94b627c55326d8678eedeec3080e206a15  lean4/.gitignore"
+        in historical
+    )
+    current_paths = [
+        line.split(None, 1)[1]
+        for line in current.splitlines()
+        if line.strip()
+    ]
+    assert ".gitignore" not in current_paths
+    assert "lean4/.gitignore" not in current_paths
+
+
 def test_public_notebook_set_is_exact() -> None:
     regen = _load(
         PAPER_ROOT / "scripts" / "regen_sha256sums.py",
@@ -105,7 +127,8 @@ def test_release_date_version_and_licences_are_aligned() -> None:
         (PAPER_ROOT / "zenodo_metadata.json").read_text(encoding="utf-8")
     )
     assert metadata["publication_date"] == "2026-10-15"
-    assert metadata["version"] == "1.2.4"
+    assert metadata["version"] == "1.2.5"
+    assert "does not assign a new DOI" in metadata["notes"]
     assert metadata["license"] == "cc-by-4.0"
     for rel in (
         "README.md",
@@ -115,7 +138,7 @@ def test_release_date_version_and_licences_are_aligned() -> None:
     ):
         text = (PAPER_ROOT / rel).read_text(encoding="utf-8")
         assert "2026-10-15" in text
-        assert "1.2.4" in text
+        assert "1.2.5" in text
     assert (PAPER_ROOT / "LICENSE").is_file()
     assert (PAPER_ROOT / "LICENSE-CODE").is_file()
 
@@ -178,9 +201,14 @@ def test_canonical_pdflatex_and_dated_archive_contracts() -> None:
     assert '"--pdf-engine"' not in source
     assert 'need("xelatex")' not in source.casefold()
     assert 'need("lualatex")' not in source.casefold()
+    assert archive.PAPER_ID == "lggr_i_evaluated_path_kernels"
+    assert archive.ARCHIVE_PREFIX == archive.PAPER_ID
     assert archive.ARCHIVE_NAME == (
         "lggr_i_evaluated_path_kernels_2026-10-15.zip"
     )
+    assert "ROOT.name" not in (
+        PAPER_ROOT / "scripts" / "build_deposit_zip.py"
+    ).read_text(encoding="utf-8")
 
 
 def test_claim_map_names_existing_lean_declarations() -> None:

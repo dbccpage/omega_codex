@@ -10,5 +10,9 @@ import core
 #print axioms LggrIV.thread_compatibility
 #print axioms LggrIV.no_integral_global_solution
 #print axioms LggrIV.reflection_descent_criterion
+#print axioms LggrIV.valid_reflection_iff
+#print axioms LggrIV.abs_x_formula
+#print axioms LggrIV.repairCost_eq_abs
+#print axioms LggrIV.repair_cost_minimum
 #print axioms LggrIV.finite_chain_limit_nonempty
 #print axioms LggrIV.overlap_dual_residual

@@ -2,7 +2,7 @@
 
 **Paper:** Local Green, Global Red I: Evaluated Path Kernels for Composed Agent Reliability
 
-**Version:** 1.2.4
+**Version:** 1.2.5
 
 **Republication date:** 2026-10-15
 
@@ -32,8 +32,8 @@ deployed systems. Lean declarations prove only their typed statements.
 | B2 | Computed fixture | The five traces have LPR \(3/5\), GPR \(1/5\), mean defect \(-2/5\), and NGD \(2/5\). | Lean declarations B2_phone_identity and B2b–B2e; make_five_trace_phone_test and EPKMetrics.compute. |
 | B3 | Scope | Trajectories and weights are finite symbolic records with classical non-negative weights. | Model definition. No wavefunction, complex amplitude, or Born rule is used. |
 | B4 | Definition | \(Z_E(b\mid a)=\sum_\gamma E(\gamma)w(\gamma)\). | Manuscript Section 1 and EvaluatedPathKernel. The real exponential instance is prose/Python, not Lean real analysis. |
-| C1 | Conditional theorem | Under G1–G3, evaluated path kernels compose over the boundary slice. | Manuscript Theorem 1; Lean root declarations C1_kernel_composition_under_G1_G2_G3, C1b, C1c, and C1d. Lean formally mechanizes finite integer-weight forms. Python `test_kernel_composition_theorem_under_g1_g3`. |
-| C2 | Definition | G1 is a bijection between global paths and the dependent disjoint union of all compatible segment pairs; G2 is multiplicative weight; G3 is evaluator factorization. | Manuscript Section 3; Lean G1_BoundarySliceDecomposition and C1c_g1_set_isomorphism; Python BoundarySlice.validate_unique_decomposition, including the empty-global/nonempty-segments countermodel. |
+| C1 | Conditional theorem | Under G1–G3, evaluated path kernels compose over the boundary slice. Type equivalence, faithful enumeration, and factorization of the weighted sum are separate obligations. | Manuscript Theorem 1 and the three-way split in Section 3. Lean C1_kernel_composition_under_G1_G2_G3 and C1b are integer-weight identities. C1c_g1_set_isomorphism is type equivalence from supplied splitting and concatenation data. C1d_raw_kernel_composition_under_G1_G2_G3 factors a sum over a generated list and does not by itself require that list to enumerate an external path set once. Python `test_kernel_composition_theorem_under_g1_g3` and `test_list_sum_can_double_count_one_global_path`. |
+| C2 | Definition | G1 is a bijection between global paths and the dependent disjoint union of all compatible segment pairs; G2 is multiplicative weight; G3 is evaluator factorization. G1's faithful enumeration is not implied by C1c or by C1d alone. | Manuscript Section 3; Lean G1_BoundarySliceDecomposition and C1c_g1_set_isomorphism; Python BoundarySlice.validate_unique_decomposition, including the empty-global/nonempty-segments countermodel. The double-count example is two segment pairs whose concatenations are the same recorded path. |
 | D1 | Definition plus finite range theorem | \(\Delta_E=E_g-E_1E_2\in\{-1,0,1\}\). | Lean D1_delta_trichotomy; calculate_evaluator_defect. |
 | D2 | Conditional theorem | Under G1 and G2, \(Z_E=\sum ZZ+R_E\). | Manuscript Section 4; Lean D2_defect_corrected_kernel_identity; Python action residual tests. |
 | D3 | Conditional theorem | With weight defect \(\Delta_w\), the contribution has the four-term expansion in Section 4. | Lean D3_fully_corrected_kernel_identity checks the abstract integer expansion. The displayed real exponential specialization is outside this integer theorem. Python `test_four_term_contribution_expansion`. |
@@ -55,11 +55,11 @@ size.
 | E6 | Finite theorem | EGD count is zero iff every trace is ZDR. | E6_egd_zero_iff_all_zdr. Python `test_e6_egd_zero_iff_all_zdr`. |
 | E7 | Finite theorem | EGD count equals NGD plus PGD and complements ZDR. | E7_egd_decomposition. Python `EPKMetrics.verify_identities`. |
 | E8 | Finite theorem | Signed defect equals PGD count minus NGD count. | E8_signed_defect_balance. Python `EPKMetrics.verify_identities`. |
-| E9 | Finite theorem | LPR and GPR do not determine EGD or the defect partition. | E9_pass_rates_do_not_determine_egd. Python `test_e9_same_pass_counts_different_partition`. |
+| E9 | Finite theorem | LPR and GPR do not determine EGD or the defect partition. With only \(N\), \(l\), and \(g\) retained, \(\max(0,l-g)\le n_-\le\min(l,N-g)\) and \(\lvert l-g\rvert\le n_-+n_+\le\min(l+g,2N-l-g)\). Both endpoint pairs are attained. | E9_pass_rates_do_not_determine_egd. E11_ngd_bounded_by_local_pass_count is the coarser bound \(n_-\le l\) only. No `LggrIDecomposition` or `LggrISignedBalance` is in this package. Paper-local `ngd_bounds`, `egd_bounds`, and `contingencyAt` are in `lean4/23_aggregate_defect_bounds.lean`. Python `defect_bounds`; `defect_bounds(100, 80, 80)` is NGD `(0, 20)` and EGD `(0, 40)`. |
 | E10 | Finite theorem | EGD and signed defect reconstruct NGD and PGD counts. | E10_defect_moment_reconstruction. Python `EPKMetrics.verify_identities`. |
 | E11 | Finite theorem | NGD count is bounded by local-pass count. | E11_ngd_bounded_by_local_pass_count. Python `test_e11_ngd_count_is_bounded_by_local_passes`. |
 | E12 | Finite theorem | The diagnostic pair \((L,E_g)\) carries the defect packet. | E12_diagnostic_dashboard_factors. Python `test_e12_same_dashboard_same_defect`. |
-| E13 | Finite theorem | The defect packet alone does not determine either absolute verdict. | E13_defect_packet_non_sufficiency. Python `test_e13_same_defect_different_verdicts`. |
+| E13 | Finite theorem | The defect packet alone does not determine either absolute verdict. The loss is at zero defect: \((L,E_G)\mapsto\Delta_E\) identifies joint acceptance with joint rejection. A nonzero defect does determine both absolute verdicts. | E13_defect_packet_non_sufficiency. Python `test_e13_same_defect_different_verdicts` and `test_diagnostic_quotient_loses_information_only_at_zero_defect`. |
 | E14 | Finite theorem | The packet plus either absolute verdict determines the other. | E14_defect_packet_plus_local_determines_global and source-file dual theorem. Python `test_e14_defect_plus_local_determines_global`. |
 | E15 | Finite theorem | Defect-packet equality is equivalent to defect-kind equality. | E15_defect_packet_eq_iff_defect_kind_eq. Python `test_e15_defect_kind_agrees_with_defect_value`. |
 | E16 | Finite theorem | No Boolean key exactly represents the three-class diagnostic quotient. | E16_bool_dashboard_cannot_be_exact. Python `test_e16_one_boolean_key_collides`. |
@@ -84,14 +84,14 @@ size.
 | P2 | Computed fixture | Synthetic tables and plots satisfy the finite identities. | generate_figures.py and Python tests. Not sampled deployment data. |
 | P3 | Implementation fact | The reference engine implements states, paths, boundaries, defects, metrics, weights, and observed degeneracy warnings. | code/epk_core.py and code/tests. |
 | P4 | Scope | Design implications and falsification criteria do not establish deployment reliability. | Sections 5, 9, and 10. |
-| P5 | Conditional theorem | Proposal-weighted kernels compose under G1–G4. | Lean P5_proposal_weighted_composition_under_G1_G2_G3_G4; Python proposal/hybrid tests. |
+| P5 | Conditional theorem | Proposal-weighted kernels compose under G1–G4. Recorded proposal mass may be zero. Zero mass is not the absence of an admitted path. | Lean P5_proposal_weighted_composition_under_G1_G2_G3_G4; Python proposal/hybrid tests, including a segment with `proposal_prob=0.0`. |
 | P6 | Positioning | Cellular-sheaf gluing is adjacent language, not an identification with this defect. | Hansen and Ghrist (2019). No sheaf or cohomology class is constructed here. |
 
 ## Evaluator adequacy and modeling boundary
 
 | ID | Status | Statement | Evidence and limit |
 |---|---|---|---|
-| H1 | Finite counterexamples | Constant or tautological evaluator configurations can force an uninformative zero defect. | DetectorAdequacyGuard warnings and finite Lean examples. Python `test_r5_guard_detects_constant_degeneracies`. A warning is not a certificate of adequacy. |
+| H1 | Finite counterexamples | Constant or tautological evaluator configurations can force an uninformative zero defect. An individually constant local evaluator is flagged, including one constantly accepting evaluator paired with a varying evaluator. | DetectorAdequacyGuard warnings, including CONSTANT_LOCAL_EVALUATOR, and finite Lean examples. Python `test_r5_guard_detects_constant_degeneracies` and `test_constant_accepting_local_evaluator_is_flagged`. A warning is not a certificate of adequacy. |
 | H2a | Conditional finite theorem | Under the declared structural detector guard, NGD count is strictly below global-failure count. | Lean H2_structural_guard_implies_ngd_strictly_below_global_failure. The theorem assumes every field of DetectorStructuralGuard. Python `ngd_below_failure_given_both_witnesses` checks the count gap once both witnesses are present. |
 | H2b | Finite theorem | Global failures partition into NGD and local-red/global-red cases. | Lean H2b_one_minus_gpr_eq_ngd_add_lrgr and E18_global_failure_decomposition. Python `failure_partition_holds`. |
 | H2c | Finite model consequence | If every local product equals one, local-red/global-red and PGD cannot occur, so NGD = EGD = one minus GPR. | Direct specialization of H2b; Python test_vacuous_local_accepts_collapse_defect_counts. This is not an adequacy certificate. |
@@ -110,7 +110,7 @@ Let \(\pi:\Omega\to P\) be a finite observation carrier and let
 |---|---|---|---|
 | I1 | Conditional finite theorem | A target verdict that varies within a \(\pi\)-fiber cannot factor through \(\pi\). | Lean I1_verdict_ceiling. Python `verdict_ceiling_witness` on the collapsing carrier. |
 | I2 | Conditional finite theorem | Two realized traces in the same carrier fiber are indistinguishable to every carrier-bounded evaluator. | carrier_kernel_quotient.lean, witness_fabrication_indistinguishable. Python `carrier_verdicts_agree`. The names “witness” and “fabrication” denote supplied predicates, not an automatic semantic classifier. |
-| I3 | Finite theorem | The local product is invariant on joint-carrier fibers. | Lean I3_local_product_invariant. Python `composed_local_product` on the demo pair. |
+| I3 | Finite theorem | If \(E_1=e_1\circ\pi_1\) and \(E_2=e_2\circ\pi_2\), the local product is invariant on joint-carrier fibers. An evaluator that reads outside its declared packet need not be invariant on that packet's fibers. | Lean I3_local_product_invariant, which assumes the factorization by construction and was not modified. Python `composed_local_product` on the demo pair, and the negative control `outside_packet_product`. |
 | I4 | Conditional finite theorem | A locally green fiber with mixed global verdicts contains an NGD trace. | Lean I4_green_mixed_forces_negative_defect. Python `negative_defect_trace`. |
 | I5 | Conditional finite theorem | For a locally green mixed pair, global-pass count is strictly below local-pass count. | Lean I5_green_mixed_strict_pass_gap. Python `strict_pass_gap`. |
 | I6 | Finite theorem | Post-composition cannot separate two already collided carrier records. | Lean I6_no_downstream_refinement. Python `downstream_verdicts_agree`. |

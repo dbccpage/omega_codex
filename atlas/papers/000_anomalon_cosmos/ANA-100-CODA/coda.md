@@ -117,6 +117,21 @@ retain their original context and do not certify current builds.
 
 ## 2. Witnessed difference and admitted observation
 
+### 2.0 One does not supply the signature
+
+[ANA-666 One](../ANA-666-ONE/paper.md) says that nothing further follows from the saying. In particular it does not supply a carrier \(X\), a relation \(D\), elements \(a\) and \(b\), or a witness \(w:D(a,b)\). The tuple below is separately supplied structure. It is not derived from One, and it is not `Aleph.Obstruction.O`.
+
+Reusable ownership stays in `fm/lean/Aleph`. This paper does not define a second obstruction calculus. The word *obstruction* has several meanings in the series. They are related and not interchangeable.
+
+| Meaning | Mathematical type | Where it is owned |
+| --- | --- | --- |
+| Witnessed report collision | Relation or certificate: equal report, unequal demand | `Aleph.Obstruction.O` |
+| Repair exhaustion | Quantified failure of a supplied repair menu | The repair paper that supplies the menu |
+| Linear residual | Quotient class | ANA-108 and ANA-101, on their stated linear terms |
+| Raw closure failure | \(d_1x \ne 0\), as in ANA-110 | ANA-110 notation \(\Gamma_2=\lVert d_1 h\rVert_1\) |
+| Repaired closure | The next defect can be cancelled by an admitted second-stage repair | ANA-108 \(\Gamma_2([d_1x])=\min_u\lVert d_1x+a_2u\rVert_1\) |
+| Operational refusal | Execution outcome | ANA-107 and ANA-109, not a mathematical obstruction type |
+
 ### 2.1 A distinction with an actual witness
 
 A **witnessed difference** is a tuple
@@ -137,6 +152,10 @@ satisfy \(a\ne b\).
 
 **Proof.** Substituting \(a=b\) into \(D(a,b)\) gives \(D(a,a)\), contradicting
 irreflexivity. The witness also rules out an empty carrier. ∎
+
+Witnessed difference and report obstruction are not the same notion. An arbitrary irreflexive relation need not be symmetric. `Aleph.Obstruction.O` is symmetric (`O_symm`). `directed_not_obstruction_relation` shows that the directed pair on `Bool` is not the obstruction relation of any report and demand. `cert_to_witnessed` sends one obstruction certificate to one witnessed irreflexive relation. That direction starts from a certificate. It does not start from One.
+
+A report \(\pi:X\to R\) and a requirement \(N:X\to Q\) are further supplied maps. The canonical obstruction is \(O_{\pi,N}(a,b)\) if and only if \(\pi(a)=\pi(b)\) and \(N(a)\ne N(b)\). A coarsening \(\pi'=f\circ\pi\) cannot remove an existing obstruction for the same requirement. Forgetting is lawful when the protected requirement still descends, that is when \(\pi(a)=\pi(b)\) implies \(N(a)=N(b)\). The joint report \(J(x)=(\pi(x),N(x))\) is the least refinement that keeps both, as in `Aleph.Refinement.Joint` and `joint_adequate`. It is not thereby the cheapest instrument, and it is not an executable repair when access to \(N\) has not been supplied.
 
 A detector is a different signature. It consists of
 \(\delta:X\times X\to V\) and a designated \(0_V\). If
@@ -624,7 +643,7 @@ To prevent epistemic conflation across proposal generation, evidence verificatio
 \[
  \mathbb{T} := \mathbb{T}_{\mathsf{auth}} \amalg \mathbb{T}_{\mathrm{res}} \amalg \mathbb{F}_{\mathrm{term}},
 \]
-where \(\mathbb{T}_{\mathsf{auth}}\) denotes an authorized grant, \(\mathbb{T}_{\mathrm{res}}\) denotes a typed residual with explicit unresolved debt, and \(\mathbb{F}_{\mathrm{term}}\) denotes a terminal refusal. The declared policy requires guards appropriate to each branch. For admission into the authorizing terminal \(\mathbb{T}_{\mathsf{auth}}\), all seven FDA guards must hold, including g₃ `zero_residual_mass` and g₇ `no_refusal`, with the guards derived from an evidence record and an external grant supplied separately (Paper 027). For non-authorizing terminals (\(\mathbb{T}_{\mathrm{res}}\) and \(\mathbb{F}_{\mathrm{term}}\)), admission does not assert zero residual mass or absence of refusal; rather, \(\mathbb{T}_{\mathrm{res}}\) records positive residual mass under valid determinism and structure preservation, while \(\mathbb{F}_{\mathrm{term}}\) routes a terminal refusal upon detecting an obstruction or scope violation. The FDA guard identifiers are g₁ `accepted`, g₂ `deterministic`, g₃ `zero_residual_mass`, g₄ `skeleton_preserving`, g₅ `exhaustive`, g₆ `no_pending_lift`, and g₇ `no_refusal`. These names refer to `coda_fda_core.derive_guards` in the separate FDA package. The finite CODA application uses a different seven-check firewall and does not construct this FDA standing witness.
+where \(\mathbb{T}_{\mathsf{auth}}\) denotes an authorized grant, \(\mathbb{T}_{\mathrm{res}}\) denotes a typed residual with explicit unresolved debt, and \(\mathbb{F}_{\mathrm{term}}\) denotes a terminal refusal. The declared policy requires guards appropriate to each branch. For admission into the authorizing terminal \(\mathbb{T}_{\mathsf{auth}}\), all seven FDA guards must hold, including g₃ `zero_residual_mass` and g₇ `no_refusal`, with the guards derived from an evidence record and an external grant supplied separately (Paper 027). For non-authorizing terminals (\(\mathbb{T}_{\mathrm{res}}\) and \(\mathbb{F}_{\mathrm{term}}\)), admission does not assert zero residual mass or absence of refusal; rather, \(\mathbb{T}_{\mathrm{res}}\) records positive residual mass under valid determinism and structure preservation, while \(\mathbb{F}_{\mathrm{term}}\) routes a terminal refusal upon detecting an obstruction or scope violation. The FDA guard identifiers are g₁ `accepted`, g₂ `deterministic`, g₃ `zero_residual_mass`, g₄ `skeleton_preserving`, g₅ `exhaustive`, g₆ `no_pending_lift`, and g₇ `no_refusal`. These names refer to `coda_fda_core.derive_guards` in the separate FDA package. The finite CODA application uses a different seven-check firewall and does not construct this FDA standing witness. Aleph `SevenGuards` in `fm/lean/Aleph/0.8.6.0.3.AuthorityFirewall.lean` is a third record: `replayHash`, `matchingReplay`, `terminalizer`, `exhaustive`, `zeroDefect`, `descentWitness`, and `fresh`. Sharing the number seven does not identify these records. `asserted_guards_not_evidence` and `no_guard_truth_decoder` say that an all-green guard record is not evidence and is not a decoder of claim truth.
 
 **Policy 8.4 (CODA-22; Role Non-Impersonation Invariant).** The proposal category \(\mathcal{P}\), evaluation category \(\mathcal{E}\), and authorization category \(\mathcal{A}\) have disjoint morphism classes. In particular, no morphism in \(\mathcal{P}\) or \(\mathcal{E}\) can be cast or type-pushed into \(\mathcal{A}\). The policy requires an automated solver, heuristic searcher, or reasoning system to act within \(\mathcal{P}\) without issuing its own verification receipt or execution grant (Paper 004). This is a design requirement; this section supplies no proof that an implementation enforces it.
 
@@ -640,11 +659,7 @@ A vanishing mathematical residual (\(\|\Omega\| = 0\)) or valid dual witness cer
 \]
 Every reasoning loop is **required** to run under a finite budget that can interrupt it (\(T < T_{\max}\)); a check made only between steps does not satisfy this (see change log regarding the 2026-09-23 withdrawal of implementation claims). If the budget is exhausted without terminal certificate generation, the system returns `BudgetUnknown` or a typed refusal, rather than an unearned pass (Paper 028).
 
-**Policy 8.7 (CODA-25; Anomalon Boundary Invariant).** The primitive ontology of the system is partitioned into difference and structure:
-\[
- \mathrm{Real}_0 = \text{Diff} \cup \text{Struct}.
-\]
-The declared policy (Paper 029; see change log): a class whose exact \(\ell^1\) quotient distance (the FOC-T2 optimum, not a feasible dual pairing) is positive is retained, not smoothed, averaged or suppressed, in an append-only register whose fingerprint covers the shape-qualified defect data. The finite CODA application implements this with a JSONL file in which the first registration of a fingerprint wins. The file is persistent, not immutable: whoever controls the file system can delete it.
+**Policy 8.7 (CODA-25; historical register commitment).** The formula \(\mathrm{Real}_0 = \text{Diff} \cup \text{Struct}\), and the same shape in ANA-101 as A-T8, is a historical commitment. It is not a theorem, not a consequence of One, and not an active foundational partition. Primitive Difference in that formula already names a nonzero obstruction posterior to a declared evaluation. The scoped policy that remains (Paper 029; see change log) is narrower: a class whose exact \(\ell^1\) quotient distance (the FOC-T2 optimum, not a feasible dual pairing) is positive is retained, not smoothed, averaged or suppressed, in an append-only register whose fingerprint covers the shape-qualified defect data. The finite CODA application implements this with a JSONL file in which the first registration of a fingerprint wins. The file is persistent, not immutable: whoever controls the file system can delete it. Retention is a declared policy. It does not create authority.
 
 **Policy 8.8 (CODA-26; Verification Limits Invariant).** A finite formal verifier operating over finite states cannot decide arbitrary undecidable authorization envelopes, nor evaluate self-referential authorization envelopes lacking an admitted grounded carrier or stratified fixed point. Self-reference alone does not establish undecidability without a demonstrated diagonal obstruction. When evidence identifies such a scope limitation, the policy requires the system to halt closed into \(\mathbb{F}_{\mathrm{term}}(\text{refusal})\) with explicit scope documentation, rather than defaulting to an open execution license (Paper 030). The condition must be derived from the envelope; an unbound caller assertion does not establish it. This policy does not supply a general decision procedure for undecidable envelopes.
 

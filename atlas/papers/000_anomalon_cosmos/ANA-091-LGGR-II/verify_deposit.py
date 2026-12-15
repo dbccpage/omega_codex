@@ -48,7 +48,8 @@ IGNORED_DIR_NAMES = {
     "rt",
 }
 RELEASE_DATE = "2026-10-15"
-ARCHIVE_NAME = f"{ROOT.name}_{RELEASE_DATE}.zip"
+PUBLICATION_ID = "lggr_ii_organizational_gluing"
+ARCHIVE_NAME = f"{PUBLICATION_ID}_{RELEASE_DATE}.zip"
 IGNORED_FILE_NAMES = {
     "SHA256SUMS",
     ".coverage",
@@ -90,6 +91,7 @@ REQUIRED_FILES = (
     "lean4/05_detector_adequacy.lean",
     "lean4/core.lean",
     "lean4/lggr_ii_organizational_gluing.lean",
+    "lean4/organizational_examples.lean",
     "lean4/primitive_difference.lean",
     "lean4/lakefile.lean",
     "lean4/lake-manifest.json",
@@ -108,6 +110,8 @@ REQUIRED_FILES = (
     "scripts/regen_sha256sums.py",
     "verify_deposit.py",
     "zenodo_metadata.json",
+    "historical_manifests/NOTE.md",
+    "historical_manifests/SHA256SUMS_1.3.1",
 )
 
 AXIOM_WHITELIST = frozenset({"Quot.sound", "Classical.choice"})
@@ -136,6 +140,7 @@ LEDGER_MECHANIZATION = {
     "M1": "LEAN", "M2": "LEAN", "M3": "LEAN", "M4": "LEAN",
     "M5": "LEAN", "M6": "LEAN", "M7": "LEAN", "M8": "LEAN",
     "M9": "LEAN", "D1": "LEAN", "D2": "PYTHON", "D3": "PYTHON",
+    "J1": "PYTHON",
     "I1": "PROSE", "I2": "PYTHON", "R1": "PYTHON", "R2": "PYTHON",
 }
 
@@ -493,7 +498,8 @@ def check_build_contract(root_dir: Path = ROOT) -> list[str]:
     for marker in (
         'ZIP_DATE = (2026, 10, 15, 0, 0, 0)',
         'RELEASE_DATE = "2026-10-15"',
-        'f"{ROOT.name}_{RELEASE_DATE}.zip"',
+        'PUBLICATION_ID = "lggr_ii_organizational_gluing"',
+        'f"{PUBLICATION_ID}_{RELEASE_DATE}.zip"',
     ):
         if marker not in archive_script:
             problems.append(f"archive builder lacks required marker: {marker}")
@@ -774,7 +780,7 @@ def run_lean(root_dir: Path = ROOT) -> list[str]:
 
 def check_release_archive(entries: dict[str, str], root_dir: Path = ROOT) -> list[str]:
     """Verify source-to-release agreement against the release candidate archive."""
-    archive_name = f"{root_dir.name}_{RELEASE_DATE}.zip"
+    archive_name = f"{PUBLICATION_ID}_{RELEASE_DATE}.zip"
     archive_path = root_dir / archive_name
     if not archive_path.is_file():
         return [f"release archive is missing: {archive_name}"]
@@ -796,7 +802,7 @@ def check_release_archive(entries: dict[str, str], root_dir: Path = ROOT) -> lis
             names = zf.namelist()
             if len(names) != len(set(names)):
                 problems.append("release archive contains duplicate member names")
-            prefix = root_dir.name
+            prefix = PUBLICATION_ID
             expected_members = {f"{prefix}/{rel}" for rel in entries}
             expected_members.add(f"{prefix}/SHA256SUMS")
             if set(names) != expected_members:

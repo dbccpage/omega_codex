@@ -88,7 +88,7 @@ def test_claim_ir_drives_all_live_review_stages() -> None:
 
 def test_all_documented_lean_handles_exist_in_public_core() -> None:
     handles = verify_deposit.lean_handles()
-    assert len(handles) == 12
+    assert len(handles) == 14
     assert verify_deposit.check_lean_handles_text() == []
 
 
@@ -135,6 +135,27 @@ def test_checklist_and_metadata_agree_on_exact_frozen_tag_scope() -> None:
     )
     assert "mechanical" in metadata["notes"]
     assert "not evidence" in metadata["notes"]
+
+
+def test_archive_prefix_is_the_stable_publication_id(tmp_path: Path) -> None:
+    import zipfile
+
+    builder = _load(
+        PAPER_ROOT / "scripts" / "build_deposit_zip.py",
+        "build_deposit_zip_prefix",
+    )
+    assert builder.PUBLICATION_ID == "lggr_iii_epk_gtla_overlay_2026-10-15"
+    assert builder.ARCHIVE_NAME == verify_deposit.DATED_ARCHIVE_NAME
+    assert builder.PUBLICATION_ID == verify_deposit.ARCHIVE_PREFIX
+    assert builder.PUBLICATION_ID != builder.ROOT.name
+    destination = tmp_path / "sample.zip"
+    builder.build_archive(destination, [("README.md", "unused")])
+    with zipfile.ZipFile(destination) as archive:
+        names = archive.namelist()
+    assert names == [
+        f"{builder.PUBLICATION_ID}/README.md",
+        f"{builder.PUBLICATION_ID}/SHA256SUMS",
+    ]
 
 
 def test_legacy_omnibus_bytes_match_relocation_manifest() -> None:

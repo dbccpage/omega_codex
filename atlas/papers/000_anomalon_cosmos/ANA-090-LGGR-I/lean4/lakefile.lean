@@ -34,6 +34,7 @@ lean_lib «LGGR» where
     `«20_bool_dashboard_minimality»,
     `«21_carrier_kernel_quotient»,
     `«22_detector_adequacy»,
+    `«23_aggregate_defect_bounds»,
     `core,
     `lggr_i_evaluated_path_kernels
   ]

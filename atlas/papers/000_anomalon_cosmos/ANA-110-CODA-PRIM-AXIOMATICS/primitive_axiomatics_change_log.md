@@ -1,3 +1,11 @@
+## 2026-12-15 — Aleph alignment fence
+
+AuthorityEffect: None.
+
+Source prose was aligned with ANA-666 One and with `fm/lean/Aleph`. No `Aleph.CODA` module was added. The deposited PDF, TeX, and checksum manifests were not regenerated. Those historical checksums no longer match this source. Candidate crosswalk rows are not `EXACT`. Declarations cited here were opened and not recompiled.
+
+The working manuscript and a fence in the markdown source separate raw closure from ANA-108 repaired closure. The deposited PDF and TeX were not rewritten. The proposed exact sequence is not a theorem of this package.
+
 Primitive Axiomatics of Finite Obstruction Calculus — Change Log
 ================================================================
 

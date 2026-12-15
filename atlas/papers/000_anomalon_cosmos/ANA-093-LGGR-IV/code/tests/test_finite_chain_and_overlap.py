@@ -8,6 +8,7 @@ import pytest
 
 from lggr_iv_core import (
     check_finite_chain,
+    combinatorial_overlap,
     create_heisenberg_multi_branch_ladder,
     finite_chain_thread,
     overlap_certificate,
@@ -51,16 +52,18 @@ def test_overlap_certificate() -> None:
     assert dual > 0
 
     empty_fibers = ([], [])
-    assert overlap_certificate(empty_fibers) == (2, 0, 4)
+    assert combinatorial_overlap(empty_fibers) == (2, 0, 4)
+    with pytest.raises(ValueError, match="branch sets must be nonempty"):
+        overlap_certificate(empty_fibers)
 
     with pytest.raises(ValueError, match="families must be nonempty"):
         overlap_certificate(())
 
-    for failing in (False, True):
+    for scale_kernel in (False, True):
         ladder = create_heisenberg_multi_branch_ladder(
             depth=2,
             n_mod=2,
-            fail_mittag_leffler=failing,
+            scale_kernel=scale_kernel,
         )
         thread = {node: 1 for node in ladder.poset.nodes}
         report = solve_lifting_obstruction(ladder, thread)

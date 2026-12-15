@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "epk-org-gluing"
-version = "1.3.1"
+version = "1.3.2"
 description = "Finite Boolean evaluator composition with Lean 4 checks"
 readme = "README.md"
 requires-python = ">=3.11"

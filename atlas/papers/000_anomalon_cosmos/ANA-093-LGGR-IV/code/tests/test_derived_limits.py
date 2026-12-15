@@ -1,13 +1,9 @@
-"""Automated test suite verifying non-abelian derived limits and Mittag-Leffler lifting obstructions.
+"""Finite Heisenberg diagrams and image-size observations for LGGR IV.
 
-Covers:
-1. Non-abelian group axioms and non-commutativity for H3(Z/2^n Z).
-2. Semidirect extension exactness and automorphism equivariance.
-3. Mittag-Leffler satisfaction (control case): surjective transitions yield vanishing derived limits
-   (R^1 projlim K = {*}) and exact coherent global lifts.
-4. Mittag-Leffler failure (test case): strictly shrinking transition images yield non-vanishing
-   derived limits (R^1 projlim K != {*}) and non-trivial lifting obstructions.
-5. Multi-branch divergence: disjoint branch cosets at the root node certify obstruction to lifting.
+Covers group laws, surjective ladders with a compatible lift, the kappa image
+sizes [512, 32, 4, 1, 1, 1, 1], and the nondirected branching diagram.
+Image contraction is not reported as Mittag-Leffler failure, and an empty root
+intersection is a finite compatibility obstruction.
 """
 
 from __future__ import annotations
@@ -18,10 +14,12 @@ import pytest
 from lggr_iv_core import (
     HeisenbergElement,
     SemidirectElement,
-    check_mittag_leffler,
+    classify_inspected_image_sizes,
+    compute_branch_image_history,
     create_heisenberg_multi_branch_ladder,
     create_reviewer_counterexample_ladder,
     heisenberg_automorphism_tau,
+    image_size,
     solve_lifting_obstruction,
 )
 
@@ -92,25 +90,30 @@ def test_semidirect_extension_exactness() -> None:
     assert k_elem.g == 0
 
 
-def test_mittag_leffler_holds_control_case() -> None:
-    """When Mittag-Leffler holds (surjective transitions), R^1 projlim vanishes and global lift exists."""
-    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=3, fail_mittag_leffler=False)
+def test_surjective_transitions_keep_constant_images_and_a_lift() -> None:
+    """Identity transitions keep image size 512 and admit an explicit global lift.
 
-    is_ml, history = check_mittag_leffler(ladder)
-    assert is_ml is True
-    # Image sizes must remain constant at |H3(Z/8Z)| = 512
-    for branch, sizes in history.items():
-        assert all(s == 512 for s in sizes)
+    Constant images are an observation. They are not a proof that a derived limit vanishes.
+    """
+    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=3, scale_kernel=False)
 
-    # Compatible thread with non-trivial quotient g_i = 1 everywhere
+    history = compute_branch_image_history(ladder)
+    assert history.strict_image_contraction is False
+    assert history.observed_stabilization is True
+    assert history.proven_eventual_stabilization is False
+    assert history.proven_non_stabilization is False
+    for sizes in history.image_sizes.values():
+        assert sizes == (512, 512)
+
     thread = {node: 1 for node in ladder.poset.nodes}
 
     report = solve_lifting_obstruction(ladder, thread)
     assert report.is_thread_compatible is True
-    assert report.is_mittag_leffler is True
     assert report.obstruction_is_trivial is True
     assert report.compatible_global_lift is not None
     assert report.divergence_witness is None
+    assert report.image_history is not None
+    assert report.image_history.proven_non_stabilization is False
 
     # Verify that the constructed global lift is 100% compatible across all edges
     lifts = report.compatible_global_lift
@@ -128,11 +131,11 @@ def test_factory_ladder_admits_explicit_global_lift_regardless_of_scaling() -> N
     """
     for depth in (2, 3):
         for n_mod in (2, 3):
-            for fail_ml in (False, True):
+            for scale_kernel in (False, True):
                 ladder = create_heisenberg_multi_branch_ladder(
                     depth=depth,
                     n_mod=n_mod,
-                    fail_mittag_leffler=fail_ml,
+                    scale_kernel=scale_kernel,
                 )
                 ident_k = HeisenbergElement.identity(n_mod)
 
@@ -225,7 +228,12 @@ def test_unsolvable_diagram_counterexample_correctly_obstructed_without_fallback
     assert report.obstruction_is_trivial is False
     assert report.compatible_global_lift is None
     assert report.divergence_witness is not None
-    assert "Multi-branch derived limit obstruction non-vanishing" in report.divergence_witness
+    assert "Finite compatibility obstruction" in report.divergence_witness
+    assert "not a Mittag-Leffler failure" in report.divergence_witness
+    assert "not a derived-limit certificate" in report.divergence_witness
+    assert report.image_history is not None
+    assert report.image_history.proven_non_stabilization is False
+    assert report.image_history.proven_eventual_stabilization is False
 
     # 4. Exact dual certificate of obstruction
     assert report.duality_certificate is not None
@@ -238,7 +246,7 @@ def test_unsolvable_diagram_counterexample_correctly_obstructed_without_fallback
 
 def test_incompatible_thread_rejected() -> None:
     """An incompatible quotient thread must be rejected immediately."""
-    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=3, fail_mittag_leffler=False)
+    ladder = create_heisenberg_multi_branch_ladder(depth=2, n_mod=3, scale_kernel=False)
     # Root has 0, but children have 1
     thread = {node: 1 for node in ladder.poset.nodes}
     thread["root"] = 0
@@ -262,3 +270,54 @@ def test_adversarial_mismatched_modulus() -> None:
 
     with pytest.raises(ValueError, match="Mismatched modulus"):
         _ = s_mod8 * s_mod4
+
+
+def test_heisenberg_kappa_image_sizes_contract_then_stabilize() -> None:
+    """kappa^k on H3(Z/8Z) has sizes [512, 32, 4, 1, 1, 1, 1].
+
+    The list contracts and then stays at 1. That is observed stabilization,
+    not a proof of Mittag-Leffler failure.
+    """
+    sizes = [image_size(3, k) for k in range(7)]
+    assert sizes == [512, 32, 4, 1, 1, 1, 1]
+    assert (
+        classify_inspected_image_sizes(sizes)
+        == "initial_contraction_then_observed_stabilization"
+    )
+
+    modulus = 8
+    image = {
+        HeisenbergElement(x=x, y=y, z=z, n=3)
+        for x in range(modulus)
+        for y in range(modulus)
+        for z in range(modulus)
+    }
+    enumerated = [len(image)]
+    for _ in range(6):
+        image = {
+            HeisenbergElement(
+                x=(2 * element.x) % modulus,
+                y=(2 * element.y) % modulus,
+                z=(4 * element.z) % modulus,
+                n=3,
+            )
+            for element in image
+        }
+        enumerated.append(len(image))
+    assert enumerated == sizes
+
+    ladder = create_heisenberg_multi_branch_ladder(depth=6, n_mod=3, scale_kernel=True)
+    history = compute_branch_image_history(ladder)
+    assert history.strict_image_contraction is True
+    assert history.observed_stabilization is True
+    assert history.proven_eventual_stabilization is False
+    assert history.proven_non_stabilization is False
+    expected_tail = tuple(image_size(3, k) for k in range(1, 7))
+    for branch_sizes in history.image_sizes.values():
+        assert branch_sizes == expected_tail
+        assert (
+            classify_inspected_image_sizes(branch_sizes)
+            == "initial_contraction_then_observed_stabilization"
+        )
+    with pytest.raises(ValueError, match="does not accept"):
+        compute_branch_image_history(ladder, ml_witness=object())

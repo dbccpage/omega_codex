@@ -4,7 +4,7 @@ AuthorityEffect: None.
 
 This folder is the Anomalon Cosmos home for projection obstruction. Paper 000, the projection obstruction anchor, lives here. PO-035 lives with the [general-relativity monograph](../../006_quantum_mechanics_and_gravity/000_general_relativity/README.md). The other manuscripts stay in [`atlas/papers/003_projection_obstruction`](../../003_projection_obstruction/README.md).
 
-A supplied report `p` and a supplied map `T` descend to the report exactly when `T` carries each report fiber into one report fiber. Writing a map on the report by means of a selected section does not establish that descent. Paper 110 records that criterion and the finite models that keep the leftover predicates apart.
+A supplied report `p` and a supplied map `T` descend to the report exactly when `T` carries each report fiber into one report fiber. Writing a map on the report by means of a selected section does not establish that descent. Uniqueness of a total descended map on the whole codomain is not the same statement as surjectivity. The consolidated manuscript records that criterion, the indefinite-plane section, the stop-bit fixtures, and the finite models that keep the leftover predicates apart.
 
 | Folder | Manuscript |
 | --- | --- |
@@ -18,6 +18,7 @@ A supplied report `p` and a supplied map `T` descend to the report exactly when 
 | [080](../../003_projection_obstruction/080_certified_adaptive_quantum_dynamics/README.md) | Adaptive quantum dynamics from projection residuals (PO-033) |
 | [090](../../006_quantum_mechanics_and_gravity/000_general_relativity/090_zero_container_relational_spacetime_and_witness_holonomy/README.md) | Zero-container relational spacetime and witness holonomy (PO-035), in the general-relativity monograph |
 | [100](../../003_projection_obstruction/100_end_to_end_verification_suite/) | End-to-end verification suite |
-| [110](../../003_projection_obstruction/110_set_theoretic_fiber_descent/README.md) | Set-theoretic fiber descent |
-| [120](../../003_projection_obstruction/120_indefinite_metric_split/README.md) | Indefinite metric split |
-| [130](../../003_projection_obstruction/130_stop_bit_fiber_collisions/README.md) | Stop-bit fiber collisions |
+| [110](../../003_projection_obstruction/110_fiber_descent_and_observational_obstruction/README.md) | Fiber descent and observational obstruction (dynamics, indefinite section, stop bit) |
+| [110 stub](../../003_projection_obstruction/110_set_theoretic_fiber_descent/README.md) | Relocation stub for the former set-theoretic fiber-descent note |
+| [120 stub](../../003_projection_obstruction/120_indefinite_metric_split/README.md) | Relocation stub for the former indefinite-metric note |
+| [130 stub](../../003_projection_obstruction/130_stop_bit_fiber_collisions/README.md) | Relocation stub for the former stop-bit note |

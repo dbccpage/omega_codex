@@ -213,6 +213,7 @@ def test_kernel_audit_properties_cover_failure_paths(
 ) -> None:
     failed = KernelCompositionAudit(False, True, True, None, 1.0, 2.0, ("G1: missing",))
     assert not failed.hypotheses_hold
+    assert failed.structural_status == core.HYPOTHESES_FAILED
     assert not failed.identity_holds
     assert failed.residual == -1.0
     monkeypatch.setattr(core, "audit_kernel_composition", lambda *a, **k: failed)
@@ -261,19 +262,39 @@ def test_role_overlay_has_exact_six_roles_and_context() -> None:
         RoleOverlay(role, verdict, (("scope", "declared"),)) for role in ROLE_NAMES
     )
     assert len(records) == 6
+    assert all(record.context_status == core.CONTEXT_DESCRIPTIVE for record in records)
+    assert all(record.evidence_backed is False for record in records)
+    schema_checked = RoleOverlay(
+        ROLE_NAMES[0],
+        verdict,
+        (("scope", "declared"),),
+        context_status=core.CONTEXT_SCHEMA_VALIDATED,
+    )
+    assert schema_checked.context_status == core.CONTEXT_SCHEMA_VALIDATED
+    assert schema_checked.evidence_backed is False
     with pytest.raises(ValueError, match="unknown role"):
         RoleOverlay("seventh role", verdict, (("scope", "declared"),))
     with pytest.raises(ValueError, match="nonempty"):
         RoleOverlay(ROLE_NAMES[0], verdict, ())
     with pytest.raises(ValueError, match="nonempty"):
         RoleOverlay(ROLE_NAMES[0], verdict, (("", "value"),))
+    with pytest.raises(ValueError, match="unknown context status"):
+        RoleOverlay(
+            ROLE_NAMES[0],
+            verdict,
+            (("scope", "declared"),),
+            context_status="evidence-backed",
+        )
 
 
 def test_observer_score_and_fixed_observation() -> None:
     before = EvaluatorVerdictTriple(1, 1, 0)
     assert core.observer_score(1, 1) == 1
     assert core.observer_score(2, 1) == 2
+    assert core.fixed_verdicts_preserve_defect(before, before)
     assert core.fixed_observation_preserves_defect(before, before)
+    with pytest.raises(ObservationChangedError):
+        core.fixed_verdicts_preserve_defect(before, EvaluatorVerdictTriple(1, 1, 1))
     with pytest.raises(ObservationChangedError):
         core.fixed_observation_preserves_defect(before, EvaluatorVerdictTriple(1, 1, 1))
 
@@ -390,7 +411,7 @@ def test_regression_nonfinite_overflow_refusal() -> None:
     assert math.isnan(audit.residual)
     assert audit.is_finite is False
     assert audit.identity_holds is False
-    assert audit.numerical_status in ("nan_residual", "overflow")
+    assert audit.numerical_status == core.NUMERICAL_OVERFLOW
     with pytest.raises(
         NumericalRefusalError, match="numerical representation failed"
     ):
@@ -526,14 +547,247 @@ def test_exact_rational_and_numerical_status_coverage() -> None:
     with pytest.raises(PathDataError, match="unsupported type"):
         core._to_exact_rational("not_a_number", "test")  # type: ignore[arg-type]
 
-    # numerical_status: "finite", "overflow", "nan_residual"
     finite_audit = KernelCompositionAudit(True, True, True, None, 1.0, 1.0, ())
-    assert finite_audit.numerical_status == "finite"
+    assert finite_audit.numerical_status == core.NUMERICAL_AGREEMENT
+    assert finite_audit.structural_status == core.EXACT_HYPOTHESES_HOLD
 
     overflow_audit = KernelCompositionAudit(True, True, True, None, math.inf, 1.0, ())
-    assert overflow_audit.numerical_status == "overflow"
+    assert overflow_audit.numerical_status == core.NUMERICAL_OVERFLOW
 
     nan_audit = KernelCompositionAudit(True, True, True, None, float("nan"), 1.0, ())
-    assert nan_audit.numerical_status == "nan_residual"
+    assert nan_audit.numerical_status == core.NUMERICAL_UNRESOLVED
+    collapsed = KernelCompositionAudit(
+        True,
+        True,
+        True,
+        None,
+        0.0,
+        0.0,
+        (),
+        representation=core.NUMERICAL_UNDERFLOW,
+        collapsed_positive_weight=True,
+    )
+    assert collapsed.identity_holds is False
+    assert math.isclose(0.0, 1e-15, rel_tol=1e-12, abs_tol=1e-12)
+    near_zero = KernelCompositionAudit(True, True, True, None, 0.0, 1e-15, ())
+    assert near_zero.identity_holds is False
+    assert near_zero.numerical_status == core.NUMERICAL_DISAGREEMENT
+    swapped_zero = KernelCompositionAudit(True, True, True, None, 1e-15, 0.0, ())
+    assert swapped_zero.identity_holds is False
+    assert core._floats_agree_without_collapsed_zero(float("nan"), 1.0) is False
+    assert core._floats_agree_without_collapsed_zero(1.0, float("inf")) is False
+
+
+def test_negative_exact_values_are_rejected_before_float_conversion() -> None:
+    from decimal import Decimal
+    from fractions import Fraction
+
+    hidden_negative = Fraction(-1, 10**400)
+    assert hidden_negative < 0
+    assert float(hidden_negative) == -0.0
+    assert not float(hidden_negative) < 0
+    with pytest.raises(PathDataError, match="finite nonnegative"):
+        PathSegment("s", "a", "b", hidden_negative, 1)
+    with pytest.raises(PathDataError, match="finite nonnegative"):
+        PathSegment("s", "a", "b", 0, 1, Decimal("-1E-400"))
+    with pytest.raises(PathDataError, match="decay"):
+        core.audit_kernel_composition((), (), (), decay=Fraction(-1, 10**400))
+
+
+def test_underflow_is_not_verified_kernel_equality() -> None:
+    assert math.exp(-500) > 0
+    assert math.exp(-1000) == 0.0
+    assert math.exp(-500) ** 2 == 0.0
+    first = (PathSegment("p1", "a", "b", cost=500, verdict=1),)
+    second = (PathSegment("p2", "b", "c", cost=500, verdict=1),)
+    composite = (CompositePath("g", "p1", "p2", cost=1000, verdict=1),)
+    audit = core.audit_kernel_composition(
+        first, second, composite, decay=1, source="a", target="c"
+    )
+    assert audit.structural_status == core.EXACT_HYPOTHESES_HOLD
+    assert audit.hypotheses_hold
+    assert audit.composed_value == 0.0
+    assert audit.convolution_value == 0.0
+    assert audit.collapsed_positive_weight
+    assert audit.numerical_status == core.NUMERICAL_UNDERFLOW
+    assert audit.identity_holds is False
+    with pytest.raises(NumericalRefusalError, match="not an exact mathematical zero"):
+        core.assert_kernel_composition(
+            first, second, composite, decay=1, source="a", target="c"
+        )
+
+
+def test_scaled_overflow_and_vanishing_exact_mass_are_underflow() -> None:
+    from fractions import Fraction
+
+    first = (PathSegment("p1", "a", "b", cost=1e308, verdict=1),)
+    second = (PathSegment("p2", "b", "c", cost=0, verdict=1),)
+    composite = (CompositePath("g", "p1", "p2", cost=1e308, verdict=1),)
+    scaled = core.audit_kernel_composition(first, second, composite, decay=1e308)
+    assert scaled.numerical_status == core.NUMERICAL_UNDERFLOW
+    assert scaled.collapsed_positive_weight
+
+    tiny = Fraction(1, 10**400)
+    assert tiny > 0 and float(tiny) == 0.0
+    weighted = core.audit_kernel_composition(
+        (PathSegment("p1", "a", "b", 0, 1, tiny),),
+        (PathSegment("p2", "b", "c", 0, 1, 1),),
+        (CompositePath("g", "p1", "p2", 0, 1, tiny),),
+        decay=0,
+        proposal_weighted=True,
+    )
+    assert weighted.hypotheses_hold
+    assert weighted.numerical_status == core.NUMERICAL_UNDERFLOW
+
+
+def test_convolution_overflow_is_separate_from_hypotheses() -> None:
+    first = (PathSegment("p1", "a", "b", 0, 1, 1e308),)
+    second = (PathSegment("p2", "b", "c", 0, 1, 1e308),)
+    composite = (CompositePath("g", "p1", "p2", 0, 1, 1),)
+    audit = core.audit_kernel_composition(
+        first, second, composite, decay=0, proposal_weighted=True
+    )
+    assert audit.g4_proposal_factorized is False
+    assert audit.numerical_status == core.NUMERICAL_OVERFLOW
+
+
+def test_exact_zero_weights_can_still_agree() -> None:
+    first = (PathSegment("p1", "a", "b", 0, 0),)
+    second = (PathSegment("p2", "b", "c", 0, 0),)
+    composite = (CompositePath("g", "p1", "p2", 0, 0),)
+    audit = core.audit_kernel_composition(first, second, composite, decay=1)
+    assert audit.composed_value == 0.0
+    assert audit.convolution_value == 0.0
+    assert audit.collapsed_positive_weight is False
+    assert audit.numerical_status == core.NUMERICAL_AGREEMENT
+    assert audit.identity_holds
+
+
+def test_kernel_entry_binds_declared_endpoints() -> None:
+    first = (
+        PathSegment("a0b", "a0", "b", 0, 1),
+        PathSegment("a1b", "a1", "b", 0, 1),
+    )
+    second = (
+        PathSegment("bc", "b", "c", 0, 1),
+        PathSegment("bd", "b", "d", 0, 1),
+    )
+    composites = (
+        CompositePath("a0c", "a0b", "bc", 0, 1),
+        CompositePath("a1c", "a1b", "bc", 0, 1),
+        CompositePath("a0d", "a0b", "bd", 4, 1),
+    )
+    assert core.compatible_segment_pairs(first, second) == (
+        ("b", "bc", "a0b"),
+        ("b", "bd", "a0b"),
+        ("b", "bc", "a1b"),
+        ("b", "bd", "a1b"),
+    )
+    assert core.compatible_segment_pairs(first, second, source="a0", target="c") == (
+        ("b", "bc", "a0b"),
+    )
+    assert core.endpoint_group_counts(first, second) == (
+        ("a0", "c", 1),
+        ("a0", "d", 1),
+        ("a1", "c", 1),
+        ("a1", "d", 1),
+    )
+    mixed = core.audit_kernel_composition(first, second, composites, decay=0)
+    bound = core.audit_kernel_composition(
+        first, second, composites, decay=0, source="a0", target="c"
+    )
+    source_only = core.compatible_segment_pairs(first, second, source="a0")
+    source_audit = core.audit_kernel_composition(
+        first, second, composites, decay=0, source="a0"
+    )
+    assert mixed.endpoints_bound is False
+    assert mixed.convolution_value == 4.0
+    assert bound.endpoints_bound
+    assert bound.source == "a0" and bound.target == "c"
+    assert bound.convolution_value == 1.0
+    assert bound.composed_value == 1.0
+    assert bound.excluded_composite_ids == ("a1c", "a0d")
+    assert bound.hypotheses_hold
+    assert bound.identity_holds
+    assert bound.endpoint_groups == mixed.endpoint_groups
+    assert source_only == (
+        ("b", "bc", "a0b"),
+        ("b", "bd", "a0b"),
+    )
+    assert source_audit.endpoints_bound is False
+    assert source_audit.source == "a0" and source_audit.target is None
+    # The bad cost on a0→d is outside Z(c|a0), so it does not fail this entry.
+    assert bound.g2_cost_additive
+
+
+def test_defect_commutes_with_transport_on_a_finite_carrier() -> None:
+    domain = (0, 1, 2, 3)
+
+    def transport(value: int) -> int:
+        return value + 10
+
+    def e1_x(value: int) -> int:
+        return value % 2
+
+    def e2_x(value: int) -> int:
+        return 0 if value < 2 else 1
+
+    def eg_x(value: int) -> int:
+        return 1 if value == 3 else 0
+
+    def e1_y(value: int) -> int:
+        return e1_x(value - 10)
+
+    def e2_y(value: int) -> int:
+        return e2_x(value - 10)
+
+    def eg_y(value: int) -> int:
+        return eg_x(value - 10)
+
+    assert core.defect_commutes_with_transport(
+        domain, transport, e1_x, e2_x, eg_x, e1_y, e2_y, eg_y
+    )
+    for value in domain:
+        image = transport(value)
+        defect_x = eg_x(value) - e1_x(value) * e2_x(value)
+        defect_y = eg_y(image) - e1_y(image) * e2_y(image)
+        assert defect_x == defect_y
+
+    def eg_y_broken(value: int) -> int:
+        return 1
+
+    with pytest.raises(ObservationChangedError, match="does not commute"):
+        core.defect_commutes_with_transport(
+            domain, transport, e1_x, e2_x, eg_x, e1_y, e2_y, eg_y_broken
+        )
+    with pytest.raises(ValueError, match="nonempty"):
+        core.defect_commutes_with_transport(
+            (), transport, e1_x, e2_x, eg_x, e1_y, e2_y, eg_y
+        )
+    with pytest.raises(core.InvalidVerdictError):
+        core.defect_commutes_with_transport(
+            domain,
+            transport,
+            e1_x,
+            e2_x,
+            lambda _value: 2,
+            e1_y,
+            e2_y,
+            eg_y,
+        )
+
+
+def test_byte_order_transport_exhaustive_control() -> None:
+    import byte_order_transport as transport
+
+    assert transport.direct_image(258) == 513
+    assert transport.transported_image(258) == 258
+    direct_pass, transported_pass, failure = transport.scan_domain(range(2**16))
+    assert direct_pass == 256
+    assert transported_pass == 65536
+    assert failure == transport.FAILURE_FRACTION
+    assert failure == __import__("fractions").Fraction(255, 256)
+    with pytest.raises(ValueError, match="nonempty"):
+        transport.scan_domain(range(0))
 
 

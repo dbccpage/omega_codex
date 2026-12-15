@@ -25,9 +25,9 @@
     "reproducible research"
   ],
   "publication_date": "2026-10-15",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "language": "eng",
-  "notes": "Zenodo preprint deposit. Manuscript text is CC-BY-4.0; companion code and Lean 4 sources are Apache-2.0.",
+  "notes": "Version 0.2.0 repair of claim boundaries. Manuscript text is CC-BY-4.0; companion code and Lean 4 sources are Apache-2.0. The bundled PDF was not regenerated and still carries the 0.1.1 prose. Lean overlap facts are integer arithmetic. The L1 simplex minimum is a manuscript proof. No general SDP is claimed. The finite Heisenberg image history and the nondirected branching diagram are not Mittag-Leffler failures.",
   "related_identifiers": [
     {
       "identifier": "https://github.com/dbccpage/the_symbol_game/tree/main/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/001_local_green_global_red_foundational_series/lggr_iv_finite_presentations_completion_relative",

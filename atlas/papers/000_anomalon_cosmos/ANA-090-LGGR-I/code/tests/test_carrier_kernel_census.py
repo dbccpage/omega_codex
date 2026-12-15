@@ -8,10 +8,12 @@ from carrier_kernel_census import (
     carrier_verdicts_agree,
     class_factor,
     collapse_carrier,
+    composed_local_product,
     delta_eval,
     downstream_verdicts_agree,
     locally_green,
     negative_defect_trace,
+    outside_packet_product,
     section_i_census,
     strict_pass_gap,
     verdict_ceiling_witness,
@@ -130,3 +132,16 @@ def test_joint_carrier_refusals_and_green_arms():
     )
     assert early[0] is green
     assert early[1] == -1
+
+
+def test_evaluator_outside_declared_packet_need_not_be_fiber_invariant() -> None:
+    """A reader of raw stage bits is not invariant on a collapsed-packet fiber."""
+    green = Composed(True, True)
+    red = Composed(False, True)
+    pi = collapse_carrier
+    packet_value = lambda _packet: True
+    assert composed_local_product(pi, pi, packet_value, packet_value, green) == 1
+    assert composed_local_product(pi, pi, packet_value, packet_value, red) == 1
+    assert outside_packet_product(green) == 1
+    assert outside_packet_product(red) == 0
+    assert outside_packet_product(green) != outside_packet_product(red)

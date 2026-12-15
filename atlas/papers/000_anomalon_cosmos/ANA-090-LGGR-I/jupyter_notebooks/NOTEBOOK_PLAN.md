@@ -1,6 +1,6 @@
 # Notebook curriculum
 
-Version 1.2.4 — 2026-10-15
+Version 1.2.5 — 2026-10-15. The Zenodo DOI records version 1.2.4. No new DOI is claimed. Notebooks were not rewritten for this revision.
 
 The notebooks take a reader from a concrete five-row table to the finite
 composition theorem and its falsification protocol. Each lesson contains:

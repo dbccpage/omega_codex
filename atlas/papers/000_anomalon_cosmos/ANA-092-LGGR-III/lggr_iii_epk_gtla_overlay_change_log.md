@@ -1,5 +1,22 @@
 # Change log — Local Green, Global Red III
 
+## Version 1.5.3 — 2026-12-15
+
+This repair does not mint a DOI. The PDF was not regenerated. The deposited PDF remains the version 1.5.2 bytes, and `scripts/build_paper_artifacts.py --check` is not expected to pass until a later rebuild. The source manuscript, TeX companion, notebooks, and metadata are version 1.5.3. The publication date stays 2026-10-15. The archived axiom-report date line stays 2026-10-15 because the verifier pins that field; the census itself was repeated on 2026-12-15.
+
+An intended nine-part outline was not adopted: one compositional failure; evaluator defect and finite diagnostics; representation transport; transport failure versus fiber obstruction; six roles; exact finite replay; numerical presentation; canonical Lean correspondence; scope and open obligations. The corrections are integrated into the existing sections. Section 2.1 carries the byte-order failure.
+
+- Nonnegative validation rejects negative exact values, including `Fraction(-1, 10**400)`, before float conversion. Mathematically admissible values are distinguished from float-representable values.
+- Kernel audits separate `EXACT_HYPOTHESES_HOLD` from `NUMERICAL_AGREEMENT`, `NUMERICAL_UNDERFLOW`, `NUMERICAL_OVERFLOW`, `NUMERICAL_UNRESOLVED`, and `NUMERICAL_DISAGREEMENT`. `math.exp(-1000) == 0.0` and `math.exp(-500)**2 == 0.0` are underflow, not verified kernel equality. A float zero is not rewritten as an exact mathematical zero. Theorem 2 is unchanged.
+- An audit of `Z(c|a)` binds the declared source and target. A compatible picture can contain more than that one entry.
+- The deposit archive prefix is the stable publication id `lggr_iii_epk_gtla_overlay_2026-10-15`, not the checkout directory name.
+- `research/legacy_omnibus/` and `docs/rt/` are not in this package. The version 1.5.0 change log is the prose that describes them. They are excluded from release evidence.
+- The teaching name is `fixed_verdicts_preserve_defect`. `fixed_observation_preserves_defect` remains an alias. Equal verdict triples are not equal observations. If `f: X→Y` and the three evaluators commute with `f`, then `Δ_E` commutes with `f`.
+- `code/byte_order_transport.py` is the production byte-order fixture. The exhaustive control is encode big-endian, decode little-endian, transport by reversing bytes, on `range(2**16)`: `direct_pass = 256`, `transported_pass = 65536`, failure fraction `255/256`.
+- The Lean companion adds `LGGR3.direct_agreement_iff` and `LGGR3.transport_repairs` on `Nat`, plus the examples `bigEndian 1 2 = 258`, `littleEndian 1 2 = 513`, and `littleEndian 2 1 = 258`. No Mathlib and no `sorry`. `Fin` 256 cardinalities are omitted. Built with `leanprover/lean4:v4.35.0` from a short temporary directory: `lake build` succeeded. The census has 14 theorem reports. `direct_agreement_iff` depends on `propext`, `Classical.choice`, and `Quot.sound`. `transport_repairs` depends on `propext` and `Quot.sound`. The other reports are unchanged. All of those axioms are inside the existing whitelist. No custom axiom was introduced.
+- Role context status is `descriptive` or `schema_validated`. `(("scope", "declared"),)` is not evidence-backed. PL-025-9 is unchanged.
+- `quotient_evaluator_constant` and `quotient_evaluator_obstruction` cover necessity and obstruction. Constructive existence and uniqueness remain the prose theorem. Ledger C08 stays narrowed. Absolute disagreement cites Volume I `E6_egd_zero_iff_all_zdr`, `E7_egd_decomposition`, and `E8_signed_defect_balance` by name and does not copy that library. Nonnegative weights force agreement only on the positive-weight support.
+
 ## Version 1.5.2 — 2026-10-15
 
 - Synchronized release date (`2026-10-15`) and version (`1.5.2`) across manuscript, metadata, claim ledger, notebooks, and release scripts.

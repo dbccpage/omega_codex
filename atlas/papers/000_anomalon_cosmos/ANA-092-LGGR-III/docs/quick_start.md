@@ -1,12 +1,12 @@
 # Quick start — LGGR III
 
-**Version:** 1.5.2\
+**Version:** 1.5.3\
 **Date:** 2026-10-15
 
 ## Prerequisites
 
 - Python 3.11 or newer
-- Lean 4.33.1 through Elan/Lake
+- Lean 4.35.0 through Elan/Lake, as pinned by `lean4/lean-toolchain`
 - a TeX/Pandoc toolchain only when rebuilding the PDF
 
 ## Python

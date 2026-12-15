@@ -139,15 +139,18 @@ def generate_figure_1(export_dir: str):
         "Weak-sufficiency counterexample (Proposition 2):\n\n"
         "  G_rep ∧ G_auth ∧ G_time DOES NOT FORCE E_G = ∏ E_i\n"
         "  (Counterexample: R recovers E_G, yet Δ_E = -1)\n\n"
-        "Checked-closure eligibility (definition):\n\n"
-        "  Requires BOTH evaluator agreement (Δ_E = 0)\n"
-        "  AND verified governance prerequisites.\n"
-        "  GovernanceReady ==> G_auth  [conjunction elimination]\n\n"
+        "Checked agreement is not a passing outcome:\n\n"
+        "  Agreement: local product equals E_G\n"
+        "  Governance readiness: supplied G_rep, G_auth, G_time\n"
+        "  Passing agreement: agreement, readiness, and E_G = 1\n"
+        "  Joint failure with the flags true is not success.\n"
+        "  Flags are supplied assertions, not one-system witnesses.\n\n"
         "Detector note:\n\n"
-        "  • RED (Δ_E = -1): Sound detection of non-factorization\n"
-        "  • GREEN (Δ_E = 0): Unsound certificate without adequacy\n"
+        "  Observed product agreement is not provenance.\n"
+        "  RED (Δ_E = -1): sound detection of non-factorization\n"
+        "  Δ_E = 0: agreement, including joint failure\n"
     )
-    ax_d.text(0.04, 0.5, formula_text, fontsize=9.5, family="monospace", va="center",
+    ax_d.text(0.02, 0.5, formula_text, fontsize=8.2, family="monospace", va="center",
               bbox=dict(boxstyle="round,pad=0.8", fc="#f8f9fa", ec="#dee2e6", lw=2))
 
     plt.tight_layout()

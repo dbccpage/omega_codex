@@ -1,6 +1,6 @@
 # Quick start
 
-Version 1.2.4 — 2026-10-15
+Version 1.2.5 — 2026-10-15. The Zenodo DOI records version 1.2.4. No new DOI is claimed. PDF and TeX were not regenerated.
 
 From the paper directory:
 

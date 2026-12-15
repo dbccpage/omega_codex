@@ -4,7 +4,7 @@
 
 **Author:** Jeremy H. Carroll\
 **Date:** 2026-10-15\
-**Version:** 1.3.1\
+**Version:** 1.3.2\
 **DOI:** [10.5281/zenodo.22882042](https://zenodo.org/records/22882042) (lineage / previous version: [10.5281/zenodo.20674787](https://doi.org/10.5281/zenodo.20674787))
 
 An interface can pass every local check and still fail its global check. This
@@ -20,11 +20,12 @@ Boolean characterization, gives a counterexample showing that a weak boundary
 representation does not imply evaluator factorization, and derives a quotient
 obstruction when the global evaluator varies inside one local carrier class.
 
-The governance interpretation is deliberately small. A checked boundary must
-have representational sufficiency, an accountable owner with power to change
-the interface, temporal coherence, and evaluator agreement. These are defined
-requirements; the Lean proofs establish the finite Boolean statements, not an
-empirical theorem about organizations.
+The governance interpretation is deliberately small. Governance readiness is
+the conjunction of representational sufficiency, an accountable owner with
+power to change the interface, and temporal coherence. Those flags are
+supplied assertions. Agreement is a separate predicate, and passing agreement
+also requires a passing global verdict. The Lean proofs establish the finite
+Boolean statements, not an empirical theorem about organizations.
 
 ## Read and reproduce
 
@@ -99,7 +100,7 @@ historical records, not a review pass for the archive rebuilt from this repair.
 | Product sufficiency equivalence | `PaperAE005.product_sufficiency_iff_evaluator_factorization` | `FiniteTheoremCensus.product_sufficiency_iff_factorization_census` |
 | Owner necessity in the declared conjunction | `PaperAE005.governance_prerequisites_require_auth` | `DefinitionalNecessityGuard` |
 | Zero defect is not a passing certificate | `PaperAE005.zero_defect_does_not_imply_all_pass` | `DetectorAdequacyGuard` |
-| Product-aligned detector collapse | `PaperAE005.aligned_validator_forces_zero_defect` | `DetectorAdequacyGuard.is_aligned_validator_collapsing` |
+| Observed product agreement | `PaperAE005.aligned_validator_forces_zero_defect` | `DetectorAdequacyGuard.observed_product_agreement` |
 | Carrier-class quotient obstruction | `PaperAE005.boundary_carrier_mixing_blocks_quotient_factorization` | `FiniteTheoremCensus.quotient_factor_table` |
 | Local-green mixing forces defect `-1` | `PaperAE005.boundary_carrier_mixing_forces_lggr` | `FiniteTheoremCensus.negative_defect_witness` |
 
@@ -110,7 +111,7 @@ historical records, not a review pass for the archive rebuilt from this repair.
   author  = {Jeremy H. Carroll},
   title   = {Local Green, Global Red II: Organizational Evaluator Gluing},
   year    = {2026},
-  version = {1.3.1},
+  version = {1.3.2},
   doi     = {10.5281/zenodo.22882042},
   url     = {https://zenodo.org/records/22882042},
   note    = {Zenodo version lineage 10.5281/zenodo.20674787}

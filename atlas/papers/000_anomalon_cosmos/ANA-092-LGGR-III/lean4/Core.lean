@@ -208,4 +208,30 @@ theorem quotient_obstruction_has_a_witness :
   let evaluate : Carrier → Bool := fun z => z.itemId == 0
   exact ⟨evaluate, x, y, rfl, rfl, rfl⟩
 
+-- Two-byte endian encodings on Nat. Fin 256 cardinalities are omitted.
+def bigEndian (a b : Nat) : Nat :=
+  256 * a + b
+
+def littleEndian (a b : Nat) : Nat :=
+  a + 256 * b
+
+theorem direct_agreement_iff (a b : Nat) :
+    bigEndian a b = littleEndian a b ↔ a = b := by
+  unfold bigEndian littleEndian
+  omega
+
+theorem transport_repairs (a b : Nat) :
+    littleEndian b a = bigEndian a b := by
+  unfold littleEndian bigEndian
+  omega
+
+example : bigEndian 1 2 = 258 := by
+  decide
+
+example : littleEndian 1 2 = 513 := by
+  decide
+
+example : littleEndian 2 1 = 258 := by
+  decide
+
 end LGGR3

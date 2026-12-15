@@ -6,9 +6,9 @@
 
 **Date:** 2026-10-15
 
-**Version:** 1.2.4
+**Version:** 1.2.5
 
-**DOI:** [10.5281/zenodo.22881911](https://zenodo.org/records/22881911) (lineage / previous version: [10.5281/zenodo.20675803](https://doi.org/10.5281/zenodo.20675803))
+**DOI:** [10.5281/zenodo.22881911](https://zenodo.org/records/22881911) records version 1.2.4. This text does not assign a new DOI. Lineage / previous version: [10.5281/zenodo.20675803](https://doi.org/10.5281/zenodo.20675803).
 
 ## Abstract
 
@@ -204,6 +204,27 @@ Z_E(c\mid a)
 The theorem is sufficient, not biconditional: an aggregate equality can hold
 through cancellation even when G3 fails pointwise.
 
+Three obligations stay distinct.
+
+1. **Type equivalence.** Given splitting and concatenation data,
+   `C1c_g1_set_isomorphism` is an equivalence of types. It does not audit an
+   external path list.
+2. **Faithful finite enumeration.** Lists used as \(\Omega(a,b)\) must
+   contain each admitted path once. That correspondence is a further
+   hypothesis when the lists are generated rather than supplied as the
+   original finite sets.
+3. **Factorization of the weighted sum.**
+   `C1d_raw_kernel_composition_under_G1_G2_G3` is an identity for a sum over
+   a generated list of segment pairs. It does not by itself require that
+   list to enumerate the original path set exactly once.
+
+A list sum can count one global path twice. The pairs
+\(((\mathtt{go}),(\mathtt{left},\mathtt{stop}))\) and
+\(((\mathtt{go},\mathtt{left}),(\mathtt{stop}))\) are distinct, and both
+concatenate to \((\mathtt{go},\mathtt{left},\mathtt{stop})\). The sum of
+their weights counts that recorded path twice. The set of recorded paths
+contains it once.
+
 ## 4. Residual decomposition
 
 Assume G1 and G2, but do not assume G3. Substituting
@@ -247,6 +268,13 @@ This is the fully corrected two-channel bookkeeping identity. The Lean
 development checks the abstract integer-weight expansion. The displayed
 real-exponential instance is not a Lean real-analysis theorem.
 
+The expansion is algebraic in \(\Delta_E\in\{-1,0,1\}\) and a finite weight
+defect. A realizable Boolean global verdict also requires
+\(E_g=E_1E_2+\Delta_E\in\{0,1\}\). The four-term identity still names the
+terms when that sum leaves \(\{0,1\}\); those inputs are not realizable
+evaluator defects. `four_term_contribution` checks the algebraic ranges and
+does not add that Boolean gate.
+
 ![Finite defect diagnostics and model curves](public_export/figure_lggr_phase_boundary.png)
 
 ## 5. Information retained by a dashboard
@@ -264,15 +292,49 @@ The claim identifiers below match the Lean root module and the claim ledger.
    by the local-pass count.
 4. **E12–E16.** The pair \((L,E_g)\) carries the defect packet
    \((\Delta_E,\mathrm{kind})\). The packet alone does not recover the two
-   absolute verdicts, but the packet plus either one does. Three diagnostic
-   classes exist, so no single Boolean key can encode the exact diagnostic
-   quotient.
+   absolute verdicts in every case. A nonzero defect does determine both.
+   The information loss is at zero defect, where joint acceptance and joint
+   rejection share \(\Delta_E=0\). The packet plus either absolute verdict
+   recovers the other. Three diagnostic classes exist, so no single Boolean
+   key can encode the exact diagnostic quotient. Lean
+   `E13_defect_packet_non_sufficiency` is the counterexample to universal
+   recovery from the defect packet.
 5. **E17–E18.** A collision under an observed carrier becomes a zero-relation
    in the induced quotient, and global failures partition into NGD and
    local-red/global-red traces.
 
 These are statements about information in finite records. They do not assess
 whether the evaluators themselves are semantically adequate.
+
+### 5.1 Bounds retained by the two pass counts
+
+Suppose a sample of size \(N\) retains only the local-pass count
+\(l=\sum_i L_i\) and the global-pass count \(g=\sum_i E_{G,i}\). Let
+\(n_-\) be the NGD count and let \(n_-+n_+\) be the EGD count. Then
+
+\[
+\max(0,l-g)\le n_-\le\min(l,N-g)
+\]
+
+and
+
+\[
+|l-g|\le n_-+n_+\le\min(l+g,2N-l-g).
+\]
+
+Both endpoint pairs are attained by a contingency table
+\((k,n_-,n_+,N-k-n_--n_+)\), where \(k\) is the joint-acceptance count.
+In particular, \(N=100\) and \(l=g=80\) force signed defect zero while still
+allowing NGD from 0 to 20 and EGD from 0 to 40. Identical 80% pass rates are
+compatible with disagreement on 40 traces.
+
+`E11_ngd_bounded_by_local_pass_count` proves only the coarser inequality
+\(n_-\le l\). This package does not contain `LggrIDecomposition` or
+`LggrISignedBalance`. The paper-local file
+`lean4/23_aggregate_defect_bounds.lean` proves `ngd_bounds` and `egd_bounds`
+and constructs the four counts in `contingencyAt`. The matching Python
+control is `defect_bounds`. The numerical example is not an executed
+benchmark.
 
 ## 6. Proposal-weighted paths
 
@@ -286,7 +348,11 @@ E(\gamma)P_\theta(\gamma)
 \exp[-\lambda C(\gamma)-\mu R(\gamma)],
 \]
 
-where \(\lambda,\mu\ge0\). For the displayed proposal–cost–risk kernel, G2
+where \(\lambda,\mu\ge0\). A recorded path may have
+\(P_\theta(\gamma)=0\). Zero proposal mass is not the absence of an admitted
+path: the path remains in \(\Omega\), and it contributes nothing to a
+proposal-weighted sum. The implementation accepts
+\(0\le P_\theta(\gamma)\le 1\). For the displayed proposal–cost–risk kernel, G2
 is ensured by additive cost and risk under concatenation. At fixed penalties,
 equality of the combined weighted cost is sufficient; requiring factorization
 for all independently variable nonnegative penalties forces the separate
@@ -372,15 +438,75 @@ fiber, no packet-bounded evaluator realizes that target exactly.
 
 For two local carriers, let
 \(\Pi(\gamma_2,\gamma_1)=(\pi_2(\gamma_2),\pi_1(\gamma_1))\).
-The local product is constant on every \(\Pi\)-fiber. If such a fiber is
-locally green but contains two different global verdicts, one member has
-\(\Delta_E=-1\). Any downstream map applied only after \(\Pi\) preserves the
-collision. Conversely, when \(E_g\) is constant on every fiber, the diagnostic
-pair \((L,E_g)\) descends to the packet quotient.
+The local product is constant on a \(\Pi\)-fiber under the hypothesis
+
+\[
+E_1=e_1\circ\pi_1,\qquad E_2=e_2\circ\pi_2.
+\]
+
+Only then does \(\Pi(\gamma)=\Pi(\gamma')\) imply \(L(\gamma)=L(\gamma')\).
+Lean `I3_local_product_invariant` assumes that form by construction: each
+local evaluator is applied to its own carrier value. The hypothesis is not
+automatic. An evaluator that reads information outside its declared packet
+need not stay invariant on that packet's fibers. On the collapsed-carrier
+demo, `outside_packet_product` reads the raw stage bits. The two traces share
+one joint packet and their packet-bounded local product agrees, while the
+outside-packet product does not.
+
+If a fiber is locally green under that hypothesis but contains two different
+global verdicts, one member has \(\Delta_E=-1\). Any downstream map applied
+only after \(\Pi\) preserves the collision. Conversely, when \(E_g\) is
+constant on every fiber, the diagnostic pair \((L,E_g)\) descends to the
+packet quotient.
+
+### 8.1 Product failure is not a report obstruction
+
+Write \(L=E_1E_2\) and \(\Delta_E=E_G-L\). A nonzero defect says that this
+particular product decoder failed at that trace. A report obstruction says
+that every decoder of the supplied report fails somewhere.
+
+On the one-element carrier \(X=\{\alpha\}\) with
+\(E_1(\alpha)=E_2(\alpha)=1\) and \(E_G(\alpha)=0\),
+
+\[
+\Delta_E(\alpha)=-1.
+\]
+
+The constant decoder \(d(r)=0\) still recovers \(E_G\). There is no second
+point in the fiber, so there is no report-fiber obstruction. A nonzero
+defect is not by itself a fiber obstruction.
+
+| Condition | Meaning |
+|---|---|
+| \(\Delta_E(x)\ne 0\) | The product prediction fails at \(x\). |
+| \(\forall x,\Delta_E(x)=0\) | The product prediction succeeds everywhere. |
+| \(E_G=d\circ\pi\) | Some report-only decoder succeeds everywhere. |
+| \(\pi(a)=\pi(b)\) and \(E_G(a)\ne E_G(b)\) | No report-only decoder succeeds everywhere. |
+
+### 8.2 The diagnostic quotient
+
+The map \((L,E_G)\mapsto\Delta_E\) sends four absolute verdict classes to
+three defect values. It identifies joint acceptance \((L,E_G)=(1,1)\) with
+joint rejection \((0,0)\). Both have defect zero.
+
+| \(L\) | \(E_G\) | \(\Delta_E\) | Classification |
+|---:|---:|---:|---|
+| 0 | 0 | 0 | Joint rejection |
+| 0 | 1 | \(+1\) | PGD |
+| 1 | 0 | \(-1\) | NGD |
+| 1 | 1 | 0 | Joint acceptance |
+
+The defect alone cannot reconstruct the absolute verdicts in every case.
+A nonzero defect does determine both: \(\Delta_E=-1\) is local acceptance
+with global rejection, and \(\Delta_E=+1\) is local rejection with global
+acceptance. The information loss is exactly at zero defect. Lean
+`E13_defect_packet_non_sufficiency` supplies the counterexample to universal
+recovery from the defect packet. The colliding examples are the two
+zero-defect classes.
 
 These statements explain a finite information ceiling. They neither identify
 the correct packet nor prove that any deployed packet has the required
-collision.
+collision. The falsification protocol in Section 9 was not executed.
 
 ## 9. Falsification protocol
 

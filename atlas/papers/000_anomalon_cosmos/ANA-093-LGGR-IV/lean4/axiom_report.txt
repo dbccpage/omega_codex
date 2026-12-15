@@ -1,6 +1,6 @@
 Paper IV Lean axiom report
-Date: 2026-10-15
-Toolchain: Lean (version 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Date: 2026-12-15
+Toolchain: Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
 Build target: LGGR4
 Build result: success
 Census command: lake env lean check_axioms.lean
@@ -14,5 +14,9 @@ Census command: lake env lean check_axioms.lean
 'LggrIV.thread_compatibility' depends on axioms: [propext, Quot.sound]
 'LggrIV.no_integral_global_solution' depends on axioms: [propext, Quot.sound]
 'LggrIV.reflection_descent_criterion' does not depend on any axioms
+'LggrIV.valid_reflection_iff' does not depend on any axioms
+'LggrIV.abs_x_formula' depends on axioms: [propext, Quot.sound]
+'LggrIV.repairCost_eq_abs' depends on axioms: [propext, Quot.sound]
+'LggrIV.repair_cost_minimum' depends on axioms: [propext, Quot.sound]
 'LggrIV.finite_chain_limit_nonempty' depends on axioms: [propext]
 'LggrIV.overlap_dual_residual' depends on axioms: [propext, Quot.sound]
