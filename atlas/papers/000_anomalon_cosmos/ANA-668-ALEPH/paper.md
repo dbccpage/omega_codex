@@ -1,14 +1,14 @@
 ---
 title: "ANA-668-ALEPH"
 author: "Jeremy H. Carroll"
-version: "v0.0.0.4"
+version: "v0.0.0.5"
 authority_effect: "None"
 ---
 
 # ANA-668-ALEPH
 
 **AuthorityEffect:** None.  
-**Status:** Draft (`v0.0.0.4`). The opened theorems of `v0.0.0.2` stay. This pass states which descent relations are the same definition, which are a specialization, and which stay apart. `lake build` of the Aleph library was not run. `adequate_iff_fiberConstant` is declared beside `Adequate` in `0.2.3.1.1.TransformationDescent.lean`. `twisted_period_is_one` is declared beside `nonzero_period_not_exact` in `0.4.0.0.0.CyclePeriod.lean`. Acceptance item 14.3 is not complete. Section 5 records the families that were opened and the modules that were not.
+**Status:** Draft (`v0.0.0.5`). The opened theorems of `v0.0.0.2` stay. This pass states which descent relations are the same definition, which are a specialization, and which stay apart. `lake build` of the Aleph library was not run. `adequate_iff_fiberConstant` is declared beside `Adequate` in `0.2.3.1.1.TransformationDescent.lean`. `twisted_period_is_one` is declared beside `nonzero_period_not_exact` in `0.4.0.0.0.CyclePeriod.lean`. Acceptance item 14.3 is not complete. Section 5 records the families that were opened and the modules that were not.
 
 **Survey parent:** `a8a887c41cb19c5aa84b4ee763b4c85d0dbfa831`. The earlier survey revision remains `42607a7a8c6c53acd568642aa23d3c509e53c6df`.
 
@@ -105,7 +105,7 @@ The 29 Discovery forwarding modules are not in this tree. Each public declaratio
 
 `InducedTransition` is defined as `Descends`. `induced_iff_factors` already says that proposition is `Factors` of `p ∘ t`, again by `Iff.rfl`. It was not restated.
 
-`adequate_iff_quotient` is a propositional equivalence for an endomorphism of `Image p`: adequacy of one total step against that image quotient. `Factors` asks for a map whose domain is all of `R`. Those are different types. The total-decoder gap is the one already stated by `factors_empty_report_empty_demand` and by `factors_iff_recoverable_and_nonempty_of_nonempty_report`. `realized_fiber_decode_iff` is the equivalence of a decoder on `RealizedReportFiber` with fiber constancy. It does not mention an unrealized value of `R` or `Factors`.
+`adequate_iff_quotient` is a propositional equivalence for an endomorphism of `Image p`: adequacy of one total step against that image quotient. `Factors` asks for a map whose domain is all of `R`. Those are different types. `factors_empty_report_empty_demand` is the case where a total decoder exists: `Factors (id : Empty → Empty) id` and `¬ Nonempty Empty`. The separation, fiber constancy without a total decoder, is `fiberConstant_not_factors_empty_demand`. The FiberWidth boundary is `factors_iff_recoverable_and_nonempty_of_nonempty_report`: `Factors p q ↔ Recoverable p q ∧ (Nonempty R → Nonempty Q)`. `realized_fiber_decode_iff` is the equivalence of a decoder on `RealizedReportFiber` with fiber constancy. It does not mention an unrealized value of `R` or `Factors`.
 
 `Stable` in `FutureFaithfulCompression` is a predicate on a `FutureTable` and a report. `adequacy_not_stable_cost` is a conjunction. The first conjunct says `currentReport` is fiber-constant under the constant step `if x = 2 then 2 else 2`. The second conjunct says `¬ Stable costTable currentReport`. The theorem does not say that the constant function fails `Stable`. The theorem stays in that file.
 

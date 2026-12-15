@@ -1,12 +1,15 @@
 """Elaborate the adequacy and period owners, Bridge, and the LggrI pair.
 
 Temp oleans stay in a temporary directory. A non-zero lean status exits
-non-zero. #print axioms names the two moved theorems.
+non-zero. A sorry warning or sorryAx in the combined output exits non-zero
+even when lean's status is 0. #print axioms names the two moved theorems.
+The lean binary is the toolchain named in fm/lean/lean-toolchain.
 """
 from __future__ import annotations
 
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -17,9 +20,8 @@ REPO = HERE.parents[2]
 sys.path.insert(0, str(REPO / "fm" / "lean" / "Aleph" / "Education"))
 import build_aleph_dag as dag
 
-LEAN = Path(
-    r"C:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin\lean.exe"
-)
+PIN_FILE = REPO / "fm" / "lean" / "lean-toolchain"
+_HOLE = re.compile(r"uses\s+[`']?sorry[`']?|sorryAx")
 TARGETS = (
     REPO / "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
     REPO / "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
@@ -114,18 +116,180 @@ def compile_order(targets: list[Path], roots: list[Path]) -> list[tuple[Path, Pa
     return order
 
 
+def read_pin() -> str:
+    text = PIN_FILE.read_text(encoding="utf-8")
+    for line in text.splitlines():
+        line = line.strip()
+        if line and not line.startswith("#"):
+            return line
+    raise SystemExit(f"empty toolchain pin: {PIN_FILE}")
+
+
+def pin_version(pin: str) -> str:
+    if ":" not in pin:
+        raise SystemExit(f"toolchain pin has no version: {pin}")
+    version = pin.split(":", 1)[1]
+    if version.startswith("v"):
+        version = version[1:]
+    if not version:
+        raise SystemExit(f"toolchain pin has no version: {pin}")
+    return version
+
+
+def version_matches(pin: str, reported: str) -> bool:
+    version = pin_version(pin)
+    return re.search(rf"version {re.escape(version)}(?![\d.])", reported) is not None
+
+
+def elan_homes() -> list[Path]:
+    homes: list[Path] = []
+    env_home = os.environ.get("ELAN_HOME")
+    if env_home:
+        homes.append(Path(env_home))
+    homes.append(Path.home() / ".elan")
+    elan = shutil.which("elan")
+    if elan:
+        homes.append(Path(elan).resolve().parent.parent)
+    unique: list[Path] = []
+    seen: set[Path] = set()
+    for home in homes:
+        key = home.resolve() if home.exists() else home
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(home)
+    return unique
+
+
+def toolchain_lean(pin: str) -> Path | None:
+    name = pin.replace("/", "--").replace(":", "---")
+    for home in elan_homes():
+        bindir = home / "toolchains" / name / "bin"
+        for exe in ("lean.exe", "lean"):
+            candidate = bindir / exe
+            if candidate.is_file():
+                return candidate
+    return None
+
+
+def version_text(lean: Path) -> str:
+    proc = subprocess.run(
+        [str(lean), "--version"],
+        cwd=REPO,
+        text=True,
+        capture_output=True,
+    )
+    reported = (proc.stdout or "") + (proc.stderr or "")
+    if proc.returncode != 0:
+        raise SystemExit(f"lean --version failed for {lean}: {reported}")
+    return reported
+
+
+def command_lean(argv: list[str]) -> Path | None:
+    proc = subprocess.run(
+        argv,
+        cwd=REPO / "fm" / "lean",
+        text=True,
+        capture_output=True,
+    )
+    if proc.returncode != 0:
+        return None
+    line = proc.stdout.strip().splitlines()
+    if not line:
+        return None
+    candidate = Path(line[-1].strip())
+    if candidate.is_file():
+        return candidate
+    return None
+
+
+def fallback_lean() -> list[Path]:
+    found: list[Path] = []
+    on_path = shutil.which("lean")
+    if on_path:
+        found.append(Path(on_path))
+    if shutil.which("lake"):
+        located = command_lean(["lake", "env", "which", "lean"])
+        if located is not None:
+            found.append(located)
+    return found
+
+
+def resolve_lean(pin: str) -> Path:
+    named = toolchain_lean(pin)
+    if named is not None:
+        reported = version_text(named)
+        if not version_matches(pin, reported):
+            raise SystemExit(
+                f"toolchain binary {named} reported {reported.strip()!r}, pin is {pin}"
+            )
+        return named
+    for candidate in fallback_lean():
+        reported = version_text(candidate)
+        if version_matches(pin, reported):
+            return candidate
+    raise SystemExit(f"no lean binary matches pin {pin}")
+
+
+def refuse_holes(returncode: int, output: str) -> None:
+    if returncode != 0 or _HOLE.search(output):
+        raise SystemExit(returncode or 1)
+
+
+def self_test() -> None:
+    try:
+        refuse_holes(0, "warning: declaration uses `sorry`\n")
+    except SystemExit as exc:
+        if exc.code in (0, None):
+            raise SystemExit("sorry warning was accepted") from exc
+    else:
+        raise SystemExit("sorry warning was accepted")
+    try:
+        refuse_holes(0, "'t' depends on axioms: [sorryAx]\n")
+    except SystemExit as exc:
+        if exc.code in (0, None):
+            raise SystemExit("sorryAx was accepted") from exc
+    else:
+        raise SystemExit("sorryAx was accepted")
+    try:
+        refuse_holes(2, "")
+    except SystemExit as exc:
+        if exc.code in (0, None):
+            raise SystemExit("nonzero lean status was accepted") from exc
+    else:
+        raise SystemExit("nonzero lean status was accepted")
+    refuse_holes(
+        0,
+        "'Aleph.CyclePeriod.twisted_period_is_one' depends on axioms: [propext, Quot.sound]\n",
+    )
+    pin = "leanprover/lean4:v4.33.0"
+    if not version_matches(pin, "Lean (version 4.33.0, x86_64-w64-windows-gnu)"):
+        raise SystemExit("pinned version was not recognized")
+    if version_matches(pin, "Lean (version 4.34.0, x86_64-w64-windows-gnu)"):
+        raise SystemExit("a different version matched the pin")
+    if version_matches(pin, "Lean (version 4.33.0.1, x86_64-w64-windows-gnu)"):
+        raise SystemExit("a longer version matched the pin")
+    live = read_pin()
+    binary = resolve_lean(live)
+    if not binary.is_file():
+        raise SystemExit(f"resolved lean is not a file: {binary}")
+    if not version_matches(live, version_text(binary)):
+        raise SystemExit(f"resolved lean does not match {live}")
+
+
 def main() -> None:
-    pin = (REPO / "fm/lean/lean-toolchain").read_text(encoding="utf-8").strip()
-    if pin != "leanprover/lean4:v4.33.0":
-        raise SystemExit(f"unexpected toolchain pin {pin}")
-    if not LEAN.is_file():
-        raise SystemExit(f"lean binary missing: {LEAN}")
+    if "--self-test" in sys.argv:
+        self_test()
+        print("LEAN_STATEMENTS_SELF_TEST_PASS")
+        return
+    pin = read_pin()
+    lean = resolve_lean(pin)
     roots = search_roots()
     for target in TARGETS:
         if not target.is_file():
             raise SystemExit(f"missing target {target}")
     order = compile_order(list(TARGETS), roots)
-    toolchain_lib = LEAN.parent.parent / "lib" / "lean"
+    toolchain_lib = lean.parent.parent / "lib" / "lean"
     if not toolchain_lib.is_dir():
         raise SystemExit(f"toolchain library missing: {toolchain_lib}")
     with tempfile.TemporaryDirectory(prefix="lean-aleph-") as tmp:
@@ -146,7 +310,7 @@ def main() -> None:
             olean.parent.mkdir(parents=True, exist_ok=True)
             env["LEAN_PATH"] = lean_path()
             proc = subprocess.run(
-                [str(LEAN), "-o", str(olean), f"--root={root}", str(path)],
+                [str(lean), "-o", str(olean), f"--root={root}", str(path)],
                 cwd=REPO,
                 env=env,
                 text=True,
@@ -154,8 +318,7 @@ def main() -> None:
             )
             sys.stdout.write(proc.stdout)
             sys.stderr.write(proc.stderr)
-            if proc.returncode != 0:
-                raise SystemExit(proc.returncode)
+            refuse_holes(proc.returncode, proc.stdout + proc.stderr)
             try:
                 label = path.resolve().relative_to(REPO).as_posix()
             except ValueError:
