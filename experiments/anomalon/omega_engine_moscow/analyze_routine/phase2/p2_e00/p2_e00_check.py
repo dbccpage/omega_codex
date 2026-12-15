@@ -227,6 +227,64 @@ def empty_file_defects(byte_size: int, digest: str, segments: list[Any], semanti
     return defects
 
 
+def tests_for_paths(obligations: list[dict[str, Any]], paths: set[str]) -> list[str]:
+    """Registry rows whose file or source_paths name one of `paths`."""
+    chosen: list[str] = []
+    for item in obligations:
+        named = {str(path) for path in (item.get("source_paths") or [])}
+        if item.get("file"):
+            named.add(str(item["file"]))
+        if named & paths:
+            chosen.append(str(item.get("id")))
+    return chosen
+
+
+def batch_segment_defects(batches: list[Any], admitted: dict[str, bytes]) -> list[str]:
+    """Check batch rows against admitted git bytes.
+
+    A batch row's sha256 is the whole-file digest, the same value the
+    distiller copies onto every segment. The byte_range is the segment.
+    Joining those ranges for one path must rebuild the admitted file.
+    """
+    found: list[str] = []
+    ranges: dict[str, list[tuple[int, int]]] = collections.defaultdict(list)
+    for batch in batches:
+        files = batch.get("files") or []
+        recomputed: list[dict[str, Any]] = []
+        batch_id = str(batch.get("batch_id"))
+        for item in files:
+            path = str(item.get("path"))
+            span = item.get("byte_range")
+            content = admitted.get(path)
+            if (
+                content is None
+                or not isinstance(span, list)
+                or len(span) != 2
+                or isinstance(span[0], bool)
+                or isinstance(span[1], bool)
+                or not isinstance(span[0], int)
+                or not isinstance(span[1], int)
+                or not (0 <= span[0] <= span[1] <= len(content))
+            ):
+                found.append(f"batch_segment_bytes:{batch_id}:{path}")
+                continue
+            file_sha = sha256_bytes(content)
+            if item.get("sha256") != file_sha:
+                found.append(f"batch_file_sha256:{batch_id}:{path}#{item.get('seg_index')}")
+            ranges[path].append((span[0], span[1]))
+            checked = dict(item)
+            checked["sha256"] = file_sha
+            recomputed.append(checked)
+        if len(recomputed) == len(files) and batch_input_sha256(recomputed) != batch.get("input_sha256"):
+            found.append("batch_input_sha256:" + batch_id)
+    for path, spans in sorted(ranges.items()):
+        content = admitted[path]
+        rebuilt = sha256_bytes(b"".join(content[start:end] for start, end in sorted(spans)))
+        if rebuilt != sha256_bytes(content):
+            found.append("batch_segment_rejoin:" + path)
+    return found
+
+
 def batch_input_sha256(files: list[dict[str, Any]]) -> str:
     """Same byte formula as matryoshka_distill._finalize_batch."""
     hasher = hashlib.sha256()
@@ -902,7 +960,47 @@ def _python_conditional(node: ast.AST, parents: dict[ast.AST, ast.AST | None]) -
     return False
 
 
-def rust_edges(path: str, text: str, files: set[str]) -> list[dict[str, Any]]:
+def rust_module_directory(path: str) -> str:
+    """Directory Rust searches for `mod name;` declared in `path`.
+
+    `lib.rs`, `main.rs`, and `mod.rs` search their parent. Any other
+    `foo.rs` searches `foo/`, so `lean.rs` resolves `mod compiler` to
+    `lean/compiler.rs`.
+    """
+    parent, name = path.rsplit("/", 1) if "/" in path else ("", path)
+    if name in {"mod.rs", "lib.rs", "main.rs"}:
+        return parent
+    if name.endswith(".rs"):
+        stem = name[:-3]
+        return f"{parent}/{stem}" if parent else stem
+    return parent
+
+
+def crate_lib_roots(manifests: list[tuple[str, str]]) -> dict[str, str]:
+    """Map a Cargo package name to its lib source, when that file is known."""
+    roots: dict[str, str] = {}
+    for path, text in manifests:
+        try:
+            data = tomllib.loads(text)
+        except tomllib.TOMLDecodeError:
+            continue
+        package = data.get("package")
+        if not isinstance(package, dict) or not isinstance(package.get("name"), str):
+            continue
+        lib = data.get("lib") if isinstance(data.get("lib"), dict) else {}
+        lib_rel = lib.get("path") if isinstance(lib.get("path"), str) else "src/lib.rs"
+        parent = path.rsplit("/", 1)[0] if "/" in path else ""
+        target = f"{parent}/{lib_rel}" if parent else lib_rel
+        roots[package["name"]] = target
+    return roots
+
+
+def rust_edges(
+    path: str,
+    text: str,
+    files: set[str],
+    crate_roots: dict[str, str],
+) -> list[dict[str, Any]]:
     edges: list[dict[str, Any]] = []
     lines = text.splitlines()
     for number, line in enumerate(lines, start=1):
@@ -919,11 +1017,9 @@ def rust_edges(path: str, text: str, files: set[str]) -> list[dict[str, Any]]:
             name, closer = match.group(1), match.group(2)
             if closer == "{":
                 continue
-            base = path.rsplit("/", 1)[0]
-            candidates = [f"{base}/{name}.rs", f"{base}/{name}/mod.rs"]
-            if path.endswith("/mod.rs") or path.endswith("/lib.rs") or path.endswith("/main.rs"):
-                parent = base
-                candidates = [f"{parent}/{name}.rs", f"{parent}/{name}/mod.rs"]
+            directory = rust_module_directory(path)
+            prefix = f"{directory}/" if directory else ""
+            candidates = [f"{prefix}{name}.rs", f"{prefix}{name}/mod.rs"]
             hits = [item for item in candidates if item in files]
             if len(hits) == 1:
                 edges.append(_edge(path, number, hits[0], None, evidence, "rust_mod"))
@@ -937,6 +1033,10 @@ def rust_edges(path: str, text: str, files: set[str]) -> list[dict[str, Any]]:
         head = clause.split("::", 1)[0].split("{", 1)[0].strip()
         if head in {"crate", "self", "super"}:
             edges.append(_edge(path, line, None, clause, "unresolved_dynamic", "rust_use"))
+            continue
+        target = crate_roots.get(head)
+        if target in files:
+            edges.append(_edge(path, line, target, head, evidence, "rust_use"))
         else:
             edges.append(_edge(path, line, None, head, "external", "rust_use"))
     return edges
@@ -1160,14 +1260,12 @@ def main() -> int:
         hashed.update(hash_blobs(repo, missing_hash))
 
     git_meta: dict[str, dict[str, Any]] = {}
+    admitted_bytes: dict[str, bytes] = {}
     segment_lines: list[str] = []
     empty_paths: list[str] = []
     batch_paths: list[str] = []
     for batch in batch_rows:
-        files = batch.get("files") or []
-        if batch_input_sha256(files) != batch.get("input_sha256"):
-            defects.append("batch_input_sha256:" + str(batch.get("batch_id")))
-        for item in files:
+        for item in batch.get("files") or []:
             batch_paths.append(str(item.get("path")))
 
     manifest_oids = []
@@ -1208,6 +1306,7 @@ def main() -> int:
             }
             continue
         content = view["admitted"]
+        admitted_bytes[path] = content
         admitted_sha = sha256_bytes(content)
         line_count = mat.count_lines(content)
         if line_count != meta.get("total_lines"):
@@ -1244,6 +1343,8 @@ def main() -> int:
             defects.append(f"segment_coverage:{coverage}:{path}")
         elif sha256_bytes(b"".join(content[start:end] for start, end in sorted(ranges))) != admitted_sha:
             defects.append("segment_rejoin:" + path)
+    defects.extend(batch_segment_defects(batch_rows, admitted_bytes))
+    del admitted_bytes
     del manifest_blobs
 
     equation = coverage_equation(list(manifest_by_path), batch_paths, empty_paths)
@@ -1283,10 +1384,7 @@ def main() -> int:
     citation_defects: list[dict[str, Any]] = []
     l1_by_structure: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
     l1_batch_numbers: dict[str, list[int]] = collections.defaultdict(list)
-    mechanism_paths = {
-        MOSCOW + "woland_v0001/contracts.py",
-        MOSCOW + "woland/anomalon_main/use_cases/base_swarm/woland_swarm.py",
-    }
+    mechanism_paths = {MOSCOW + "woland_v0001/contracts.py"}
     mechanism_l1: dict[str, list[str]] = collections.defaultdict(list)
     validation_manifest = {
         path: {"sha256": meta["admitted_sha256"], "total_lines": meta["total_lines"]} for path, meta in git_meta.items()
@@ -1594,6 +1692,20 @@ def main() -> int:
     parsed: set[str] = set()
     queue = sorted(seed_set)
     rust_files = {row["path"] for row in cited_s0 if row["path"].endswith(".rs")}
+    rust_files.update(item["path"] for item in s0_rows if item["path"].endswith(".rs"))
+    cargo_rows = [
+        row
+        for row in s0_rows + cited_s0
+        if row["path"].endswith("Cargo.toml") and row["object_type"] == "blob"
+    ]
+    cargo_blobs = cat_blobs(repo, [row["git_oid"] for row in cargo_rows])
+    crate_roots = crate_lib_roots(
+        [
+            (row["path"], (cargo_blobs.get(row["git_oid"]) or b"").decode("utf-8", "replace"))
+            for row in cargo_rows
+            if cargo_blobs.get(row["git_oid"]) is not None
+        ]
+    )
     oid_by_path = {row["path"]: row for row in s0_rows + cited_s0}
     while queue and len(parsed) < 8000:
         path = queue.pop(0)
@@ -1614,7 +1726,7 @@ def main() -> int:
         if path.endswith(".py"):
             new_edges.extend(python_edges_from_source(path, text, py_index, known_py))
         elif path.endswith(".rs"):
-            new_edges.extend(rust_edges(path, text, rust_files | {item["path"] for item in s0_rows if item["path"].endswith(".rs")}))
+            new_edges.extend(rust_edges(path, text, rust_files, crate_roots))
         elif path.endswith("Cargo.toml"):
             new_edges.extend(cargo_edges(path, text))
         for match in STRING_PATH_RE.finditer(text):
@@ -1724,40 +1836,29 @@ def main() -> int:
             }
         )
 
-    digest_path = MOSCOW + "woland/anomalon_main/use_cases/base_swarm/woland_swarm.py"
     canon_path = MOSCOW + "woland_v0001/contracts.py"
-    digest_text = _text_at(repo, by_s0, digest_path)
     canon_text = _text_at(repo, by_s0, canon_path)
-    digest_body = function_body(digest_text, "_digest")
     canon_body = function_body(canon_text, "canonical_json_dumps")
     mechanism = {
         "admitted": False,
         "disposition_assigned": False,
         "id": "M-CAND-canonical-json",
         "implementation_paths": [canon_path],
-        "l1_ids": sorted(set(mechanism_l1.get(canon_path, []) + mechanism_l1.get(digest_path, []))),
+        "l1_ids": sorted(set(mechanism_l1.get(canon_path, []))),
         "l2_ids": [],
         "observations": {
             "canonical_json_dumps_body_found": canon_body is not None,
             "canonical_body_calls_json_dumps": bool(canon_body and "json.dumps" in canon_body),
             "canonical_body_refuses_float": bool(canon_body and "CANONICAL_JSON_FLOAT_REFUSED" in canon_body),
-            "digest_body_found": digest_body is not None,
-            "digest_body_calls_canonical_json_dumps": bool(digest_body and "canonical_json_dumps(" in digest_body),
-            "digest_body_calls_json_dumps": bool(digest_body and "json.dumps(" in digest_body),
         },
         "owners": [],
-        "residual": "The two function bodies were compared as text. This census did not execute either function. The registry status of any related test is historical, not a current replay.",
+        "residual": "The function body was read as text. This census did not execute it. A registry row is listed only when its file or source_paths name this implementation.",
         "status": "candidate",
-        "swarm_digest_path": digest_path,
-        "tests": [
-            item["id"]
-            for item in obligations
-            if "digest" in json.dumps(item).lower() or "canonical" in json.dumps(item).lower()
-        ],
+        "tests": tests_for_paths(obligations, {canon_path}),
     }
     for record in [item for structure in structures for item in (objects.get(WAVE1_ROOT + f"l2/{structure}/fold.json") or {}).get("records") or []]:
         for source in record.get("sources") or []:
-            if isinstance(source, dict) and source.get("path") in {canon_path, digest_path}:
+            if isinstance(source, dict) and source.get("path") == canon_path:
                 mechanism["l2_ids"].append(record.get("id"))
     mechanism["l2_ids"] = sorted(set(mechanism["l2_ids"]))
 
@@ -2029,7 +2130,12 @@ def main() -> int:
 
     output_hashes = {}
     for path in sorted(out_dir.rglob("*")):
-        if path.is_file() and path.name not in {"verification_receipt.json", "verification_receipt.sha256"}:
+        if (
+            path.is_file()
+            and "__pycache__" not in path.parts
+            and path.suffix != ".pyc"
+            and path.name not in {"verification_receipt.json", "verification_receipt.sha256"}
+        ):
             output_hashes[path.relative_to(repo).as_posix()] = sha256_bytes(path.read_bytes())
     for structure in structures:
         fold_file = repo / WAVE1_ROOT / "l2" / structure / "fold.json"
@@ -2044,6 +2150,7 @@ def main() -> int:
         "defects": defects,
         "exit_status": exit_status,
         "head": head,
+        "head_role": "commit_read",
         "input_blobs": {path: wave_by_path[path]["git_oid"] for path in needed if path in wave_by_path},
         "interpreter": sys.executable,
         "measured": measured,

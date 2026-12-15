@@ -176,6 +176,71 @@ class CensusChecks(unittest.TestCase):
         self.assertEqual(typed["relation"], "manifest_type")
         self.assertIsNone(typed["admitted"])
 
+    def test_rust_mod_resolves_under_the_file_stem(self) -> None:
+        path = "src/rust/omega_engine/woland_v013/src/lean.rs"
+        target = "src/rust/omega_engine/woland_v013/src/lean/compiler.rs"
+        edges = checker.rust_edges(path, "mod compiler;\n", {target}, {})
+        mod_edges = [edge for edge in edges if edge["kind"] == "rust_mod"]
+        self.assertEqual(mod_edges[0]["target"], target)
+        self.assertEqual(mod_edges[0]["evidence"], "static")
+        sibling = checker.rust_edges(path, "mod compiler;\n", {"src/rust/omega_engine/woland_v013/src/compiler.rs"}, {})
+        self.assertIsNone(sibling[0]["target"])
+
+    def test_local_crate_use_is_not_external(self) -> None:
+        lib = "src/rust/omega_engine/woland_v013/src/lib.rs"
+        edges = checker.rust_edges(
+            "src/rust/omega_engine/woland_v013/src/main.rs",
+            "use woland_v013::Profile;\n",
+            {lib},
+            {"woland_v013": lib},
+        )
+        use_edges = [edge for edge in edges if edge["kind"] == "rust_use"]
+        self.assertEqual(use_edges[0]["target"], lib)
+        self.assertEqual(use_edges[0]["evidence"], "static")
+        external = checker.rust_edges("src/lib.rs", "use serde_json::json;\n", set(), {})
+        self.assertEqual(external[0]["evidence"], "external")
+        self.assertIsNone(external[0]["target"])
+
+    def test_mechanism_tests_follow_named_paths(self) -> None:
+        canon = "experiments/anomalon/omega_engine_moscow/woland_v0001/contracts.py"
+        obligations = [
+            {"id": "T-W-020-001", "file": "experiments/anomalon/omega_engine_moscow/tests/test_woland_pciv_cogops_domain.py", "source_paths": [], "title": "pciv commit-reveal rejects a tampered digest."},
+            {"id": "T-CANON", "file": canon, "source_paths": []},
+        ]
+        self.assertEqual(checker.tests_for_paths(obligations, {canon}), ["T-CANON"])
+
+    def test_batch_segment_hash_uses_admitted_bytes(self) -> None:
+        content = b"abc\n"
+        digest = hashlib.sha256(content).hexdigest()
+        item = {"path": "a.py", "seg_index": 1, "sha256": digest, "byte_range": [0, len(content)]}
+        batches = [
+            {
+                "batch_id": "B0001",
+                "input_sha256": checker.batch_input_sha256([item]),
+                "files": [item],
+            }
+        ]
+        self.assertEqual(checker.batch_segment_defects(batches, {"a.py": content}), [])
+        wrong = dict(item)
+        wrong["sha256"] = "f" * 64
+        defects = checker.batch_segment_defects(
+            [{"batch_id": "B0001", "input_sha256": "0" * 64, "files": [wrong]}],
+            {"a.py": content},
+        )
+        self.assertTrue(any(entry.startswith("batch_file_sha256:") for entry in defects))
+        whole = b"abcd"
+        file_sha = hashlib.sha256(whole).hexdigest()
+        left = {"path": "b.py", "seg_index": 1, "sha256": file_sha, "byte_range": [0, 2]}
+        right = {"path": "b.py", "seg_index": 2, "sha256": file_sha, "byte_range": [3, 4]}
+        split = checker.batch_segment_defects(
+            [
+                {"batch_id": "B0002", "input_sha256": checker.batch_input_sha256([left]), "files": [left]},
+                {"batch_id": "B0003", "input_sha256": checker.batch_input_sha256([right]), "files": [right]},
+            ],
+            {"b.py": whole},
+        )
+        self.assertTrue(any(entry.startswith("batch_segment_rejoin:") for entry in split))
+
     def test_relative_import_resolves_one_file(self) -> None:
         known = {"experiments/one/pkg/mod.py"}
         node = ast.parse("from . import mod").body[0]
