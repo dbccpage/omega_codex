@@ -1,0 +1,10 @@
+name = "quantumComputingPaper"
+defaultTargets = ["QuantumComputingPaper"]
+
+[[lean_lib]]
+name = "QuantumComputingPaper"
+roots = [
+  "HadamardGate",
+  "UniqueMarkQuery",
+  "UnorderedPairs",
+]
