@@ -1,0 +1,704 @@
+{
+  "batch_id": "B0119",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0119-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Boundary-quotient normal form (BQNF) decisions for one change event against a declared query boundary.",
+      "scope": "omega_solvers::bqnf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf.rs",
+          "sha256": "7b9ec0bd344096c96cb4e33b372a9801a7ac7290033ac19daa4916c784fe9280",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Amounts are exact rationals (integers, p/q or finite decimal text); the retired Python evaluator used floats here.",
+      "scope": "omega_solvers::bqnf",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf.rs",
+          "sha256": "7b9ec0bd344096c96cb4e33b372a9801a7ac7290033ac19daa4916c784fe9280",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Extremum repair steps for one CDC removal or addition.",
+      "scope": "omega_solvers::bqnf_extrema",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The region cache is an insertion-ordered list of region states (the Python dict of dicts); every repair step is logged to extrema_repair_log in the in-memory store.",
+      "scope": "omega_solvers::bqnf_extrema",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Counters and the batch terminal accumulated over one repair batch.",
+      "scope": "omega_solvers::bqnf_extrema::RepairTally",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            15,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Region states in insertion order, as the Python current_cache dict keeps them.",
+      "scope": "omega_solvers::bqnf_extrema::RegionCache",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            47,
+            49
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Insert or replace; a new region goes to the end.",
+      "scope": "omega_solvers::bqnf_extrema::insert",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            63,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Net change of one region accumulated over a batch.",
+      "scope": "omega_solvers::bqnf_extrema::RegionDelta",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            88,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Fold one CDC event into the per-region deltas; missing images raise ValueError.",
+      "scope": "omega_solvers::bqnf_extrema::accumulate_delta",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            137,
+            138
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Remove one amount from a region's cached state, repairing min/max from the extremum cochain when it was an extremum, else recomputing from base_sales.",
+      "scope": "omega_solvers::bqnf_extrema::apply_removal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+          "sha256": "4785afb7e6b2fb90b508cf55d4241962d74dd32d548fe992fc1126168de48df6",
+          "lines": [
+            196,
+            198
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact boundary-quotient normal form for fermion-sign certificates (BQNF-FSIGN).",
+      "scope": "omega_solvers::bqnf_fsign",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-12",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Terminal routes: Positivity and DeterminantalPositivity (Preserve), ExactCancellation (Repair), OpenGaugeObstruction and OpenSignObstruction (Quarantine), Refused (Refuse).",
+      "scope": "omega_solvers::bqnf_fsign",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Terminal to action map of the certificate gate.",
+      "scope": "omega_solvers::bqnf_fsign::TERMINAL_ACTION_MAP",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            23,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Failure of one rational read: a float (escapes) or any other malformed value (caught).",
+      "scope": "omega_solvers::bqnf_fsign::RatErr",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            83,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "_bqnf_rational: ints and strings become exact rationals; floats are contamination.",
+      "scope": "omega_solvers::bqnf_fsign::bqnf_rational",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            99,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Alternating-series enclosure (lower, upper) of exp(-x) for exact x in [0, 1].",
+      "scope": "omega_solvers::bqnf_fsign::exp_minus_rational_bounds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            136,
+            137
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-17",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The 64 occupation states of the C3 Fock carrier in itertools.product order.",
+      "scope": "omega_solvers::bqnf_fsign::c3_states",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            173,
+            174
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Positive and negative closed three-hop paths on the C3 carrier.",
+      "scope": "omega_solvers::bqnf_fsign::c3_signed_paths",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+          "sha256": "df24cae56bc19fc50e8f28974616be4d4b4769479dcfd39629ee6ced40de3e6b",
+          "lines": [
+            188,
+            189
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Incremental BQNF repair of the region sales cache.",
+      "scope": "omega_solvers::bqnf_repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs",
+          "sha256": "130fa368389922f72b96a1bc9cdef3f884e8775bf2ca5f38bea71e8b94276b30",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Copied from omega_codex code/rust/checks/normal_forms/src/cochain/bqnf_repair.rs (port of simplex-normal-forms 17a9adf normal_forms/bqnf_repair.py).",
+      "scope": "omega_solvers::bqnf_repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs",
+          "sha256": "130fa368389922f72b96a1bc9cdef3f884e8775bf2ca5f38bea71e8b94276b30",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Keys the Python leaves out on a path are None here (deltas_applied on the idle and unsupported paths, error except on the unsupported path).",
+      "scope": "omega_solvers::bqnf_repair::RepairReport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs",
+          "sha256": "130fa368389922f72b96a1bc9cdef3f884e8775bf2ca5f38bea71e8b94276b30",
+          "lines": [
+            18,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Options of the repair batch (the Python keyword defaults).",
+      "scope": "omega_solvers::bqnf_repair::RepairOptions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs",
+          "sha256": "130fa368389922f72b96a1bc9cdef3f884e8775bf2ca5f38bea71e8b94276b30",
+          "lines": [
+            37,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Per-region (SUM, COUNT, MIN, MAX) of base_sales, GROUP BY region.",
+      "scope": "omega_solvers::bqnf_repair::base_aggregates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs",
+          "sha256": "130fa368389922f72b96a1bc9cdef3f884e8775bf2ca5f38bea71e8b94276b30",
+          "lines": [
+            101,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Drain the unprocessed sales CDC log into the region sales cache.",
+      "scope": "omega_solvers::bqnf_repair::process_bqnf_incremental_repair",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs",
+          "sha256": "130fa368389922f72b96a1bc9cdef3f884e8775bf2ca5f38bea71e8b94276b30",
+          "lines": [
+            294,
+            295
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "BQNF incremental repair over the sales cochains, and the BQNF-FSIGN fermion-sign certificate gate.",
+      "scope": "omega_solvers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/mod.rs",
+          "sha256": "4d30912e61d78001733622e3df23e9c2b8f161a3f04791d3e45add4022887564",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0119-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Copied from omega_codex code/rust/checks/normal_forms/src/cochain/ (the Rust port of simplex-normal-forms 17a9adf, checked there against pinned Python reference outputs).",
+      "scope": "omega_solvers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/mod.rs",
+          "sha256": "4d30912e61d78001733622e3df23e9c2b8f161a3f04791d3e45add4022887564",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf.rs",
+      "lines": [
+        7,
+        13
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_extrema.rs",
+      "lines": [
+        11,
+        13
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_fsign.rs",
+      "lines": [
+        14,
+        21
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/bqnf_repair.rs",
+      "lines": [
+        12,
+        16
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_solvers/src/cert_normal_forms/bqnf_cochain/mod.rs",
+      "lines": [
+        35,
+        37
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    }
+  ]
+}

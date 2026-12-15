@@ -1,0 +1,363 @@
+{
+  "batch_id": "B0430",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0430-01",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A portable mirror is not estate ownership, and a lightweight panel fingerprint is not full-tree custody or an authenticated decision.",
+      "scope": "live residual input boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_live_residual_input_boundary.py",
+          "sha256": "fd631ad0cb5097a394a0bf085b29cbfa43d540a000415fbdd6c06af4ce3a8493",
+          "lines": [1, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A candidate redirect outside the explicit root is refused, and a redirect to the root itself does not expand scope.",
+      "scope": "live residual path containment",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_live_residual_input_boundary.py",
+          "sha256": "fd631ad0cb5097a394a0bf085b29cbfa43d540a000415fbdd6c06af4ce3a8493",
+          "lines": [252, 311]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Malformed tree digests are refused, a bad fingerprint does not issue, and forged legacy apply flags do not open apply.",
+      "scope": "live residual fingerprint and apply fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_live_residual_input_boundary.py",
+          "sha256": "fd631ad0cb5097a394a0bf085b29cbfa43d540a000415fbdd6c06af4ce3a8493",
+          "lines": [379, 411]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_live_residual_input_boundary.py",
+          "sha256": "fd631ad0cb5097a394a0bf085b29cbfa43d540a000415fbdd6c06af4ce3a8493",
+          "lines": [528, 575]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "No multi-host presence gaps pass with AuthorityEffect None and claims_global_green false; drift is REFUSED_DRIFT.",
+      "scope": "SCALE-007 multi-host parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_oears_host_scale_007_s2_multi_host_parity.py",
+          "sha256": "984db3deb8a6b3370a630caab8edd640e20624e03eda604eb576711e179a7ed4",
+          "lines": [1, 37]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-05",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The estate path gate refuses a paper outside the program estate and allows one under the published estate path.",
+      "scope": "program map estate gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_program_map_and_estate_gate.py",
+          "sha256": "9726d9a9c30bd0b401bf2a6fd77b1c3f15bdf30e335107c4e58f565d07192eec",
+          "lines": [51, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-06",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Archive readiness never deletes skills now, and mapped program profiles declare AuthorityEffect None.",
+      "scope": "program skill map and cull readiness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_program_map_and_estate_gate.py",
+          "sha256": "9726d9a9c30bd0b401bf2a6fd77b1c3f15bdf30e335107c4e58f565d07192eec",
+          "lines": [23, 43]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_program_map_and_estate_gate.py",
+          "sha256": "9726d9a9c30bd0b401bf2a6fd77b1c3f15bdf30e335107c4e58f565d07192eec",
+          "lines": [90, 104]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-07",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A proposer receipt that claims pass is refused, and a mutation after build requires a new build stage.",
+      "scope": "stage tape transition gates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/research/test_stage_transition_gates.py",
+          "sha256": "45f23e38b0ae6f9a9517afcc8ef1b5098a910fb964b8b5f48d6208c9decef7a4",
+          "lines": [1, 80]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A valid OEWAS wire keeps subject identity and holds before runtime; coerced, rebound, or non-exact wires are refused.",
+      "scope": "cross-engine disconnected contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/spine/test_cross_engine_disconnected_contract.py",
+          "sha256": "b91fceb62b03a6015822a74455e3e7c64e22b813b70958ecded3fc4a93ef4ecd",
+          "lines": [1, 49]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Workload profiles may only narrow the base ports and budget; budget widening is refused before the spine.",
+      "scope": "swarm specialization contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/spine/test_specialization_contract.py",
+          "sha256": "25aa42fba794ed370dfb4c5564c879faf97a217c7ce2305d55a8e150d0c113f8",
+          "lines": [1, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/spine/test_specialization_contract.py",
+          "sha256": "25aa42fba794ed370dfb4c5564c879faf97a217c7ce2305d55a8e150d0c113f8",
+          "lines": [39, 51]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-10",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Every repository swarm must be a Woland specialization or a bound holder, and the exemption list is empty.",
+      "scope": "swarm specialization gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/spine/test_swarm_specialization_gate.py",
+          "sha256": "83a330d551354bfabf255e8bcd02cf882f569f66eadec62e9abea73014ad2a24",
+          "lines": [1, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-11",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Nine-pair wire conformance passes with AuthorityEffect None, and executed consumers equal declared consumers.",
+      "scope": "swarm wire-pair conformance tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/swarm/test_wire_contracts.py",
+          "sha256": "1802f25e5dc82539ec216cee06cc35c8ebaff762965c608922433ea758322cdf",
+          "lines": [1, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Ten thousand generated task keys using a 12-hex nonce suffix must contain zero collisions.",
+      "scope": "M1-1 task key probe",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_adversarial_m1_1_challenger.py",
+          "sha256": "a9d5e1cc7f0e88175a2277ace938e5e77949a7c9f87ce5acd37a99a369016254",
+          "lines": [63, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-13",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Domain imports nothing outer, use cases avoid the composition root, and domain bout models are frozen dataclasses.",
+      "scope": "omega_engine_woland architecture fitness",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_architecture_fitness.py",
+          "sha256": "ddd95d200a72c2ce0b4be78fd073882895ecffaca5f1668cd2ca8722bfe85f55",
+          "lines": [1, 15]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_architecture_fitness.py",
+          "sha256": "ddd95d200a72c2ce0b4be78fd073882895ecffaca5f1668cd2ca8722bfe85f55",
+          "lines": [86, 114]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-14",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "An architecture allowlist entry must still name a live violation, and primary bout execution returns a Result.",
+      "scope": "architecture fitness allowlist and ROP",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_architecture_fitness.py",
+          "sha256": "ddd95d200a72c2ce0b4be78fd073882895ecffaca5f1668cd2ca8722bfe85f55",
+          "lines": [96, 101]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_architecture_fitness.py",
+          "sha256": "ddd95d200a72c2ce0b4be78fd073882895ecffaca5f1668cd2ca8722bfe85f55",
+          "lines": [133, 135]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0430-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Seed 6102 is local-green global-red and blocked unresolved, with no API attempts, waves, or escalations.",
+      "scope": "wave-0 linear settlement seeds",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_code_pipeline_gate.py",
+          "sha256": "16618631994bbdcf1ddbf99b5a7e64d4a140578e30ca0af9babab8d02426ca5c",
+          "lines": [1, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_code_pipeline_gate.py",
+          "sha256": "16618631994bbdcf1ddbf99b5a7e64d4a140578e30ca0af9babab8d02426ca5c",
+          "lines": [19, 55]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "woland-B0430-X01",
+      "note": "The M1-1 module docstring lists six probes, but the file only implements the 12-hex task-key collision test.",
+      "records": ["woland-B0430-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_adversarial_m1_1_challenger.py",
+          "sha256": "a9d5e1cc7f0e88175a2277ace938e5e77949a7c9f87ce5acd37a99a369016254",
+          "lines": [3, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_adversarial_m1_1_challenger.py",
+          "sha256": "a9d5e1cc7f0e88175a2277ace938e5e77949a7c9f87ce5acd37a99a369016254",
+          "lines": [63, 70]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_adversarial_m1_1_challenger.py",
+      "lines": [43, 61],
+      "kind": "boilerplate",
+      "note": "Empty challenge-area comment banners with no assertions."
+    }
+  ]
+}

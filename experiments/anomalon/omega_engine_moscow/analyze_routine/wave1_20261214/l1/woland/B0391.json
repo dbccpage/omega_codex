@@ -1,0 +1,448 @@
+{
+  "batch_id": "B0391",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0391-01",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A repair cycle refuses a duplicate allowed channel id at Stage A, even if a later copy separates.",
+      "scope": "descent allowed channels",
+      "assumptions": [
+        "The reviewer counterexample uses channel id c, first non-separating and second separating."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            1632,
+            1654
+          ]
+        }
+      ],
+      "evidence": [
+        "code DUPLICATE_ALLOWED_CHANNEL_ID, variant OperationalRefused, envelope still verifies"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-02",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The disk receipt reader refuses a symlink or junction ancestor as RECEIPT_BYTES_UNREADABLE at Stage A.",
+      "scope": "descent receipt path confinement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            1658,
+            1732
+          ]
+        }
+      ],
+      "evidence": [
+        "reason variant OperationalRefused and the envelope still verifies"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-03",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A descent refusal holds the bout, composts it with reentry guidance, and does not publish a run directory.",
+      "scope": "Act VII descent refusal",
+      "assumptions": [
+        "Collapse stays blocked and is_check_passed is false."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            1922,
+            1938
+          ]
+        }
+      ],
+      "evidence": [
+        "status HOLD, terminal_verdict COMPOSTED, consecration_state COMPOSTED_WITH_REENTRY_GUIDANCE"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-04",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "The blocked Act VII event is a single REFUSAL carrying DESCENT_GATE_REFUSED, not a CHECK_PASSED crystallization.",
+      "scope": "Act VII intelligence event",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0391-03"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            1940,
+            1961
+          ]
+        }
+      ],
+      "evidence": [
+        "exactly one oeas.act7 event; event_kind REFUSAL"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-05",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Blocked collapse records one composted genealogy reentry, no gate authorization, DDC letter M, and no novella.",
+      "scope": "Act VII blocked side effects",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0391-03"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            1963,
+            1991
+          ]
+        }
+      ],
+      "evidence": [
+        "host gate_authorization_record is empty; DDC after_class TerminalVerdict uses letter M"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-06",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The check-gate CLI rejects a report collision, accepts a valid factor, and refuses a required gate with no request.",
+      "scope": "woland check-gate CLI",
+      "assumptions": [
+        "Collision and missing request exit 1; a valid factor exits 0."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            2079,
+            2111
+          ]
+        }
+      ],
+      "evidence": [
+        "collision gate_outcome DESCENT_GATE_REFUSED; valid decision Admitted"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-07",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Abstention and descent-gate sources contain no f32 or f64 and use checked integer arithmetic.",
+      "scope": "descent arithmetic audit",
+      "assumptions": [
+        "Checked arithmetic is evidenced by checked_add or try_from."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            2115,
+            2130
+          ]
+        }
+      ],
+      "evidence": [
+        "banned tokens are f32 and f64 in abstention_receipt.rs and descent_gate.rs"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-08",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A substituted table cannot replace protected colliding output; only a truly empty protected output admits an empty table.",
+      "scope": "protected output binding",
+      "assumptions": [
+        "Parity-only tasks and receipt payloads that declare report_records are also bound."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            2186,
+            2256
+          ]
+        }
+      ],
+      "evidence": [
+        "mismatch code DESCENT_TASK_OUTPUT_MISMATCH; derived collision is SemanticObstruction::ReportResidue"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-09",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A complete bout does not publish when the request table differs from the protected output.",
+      "scope": "protected output publication",
+      "assumptions": [
+        "The carrier value overrides a caller-declared protected record list."
+      ],
+      "dependencies": [
+        "woland-B0391-08"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            2331,
+            2355
+          ]
+        }
+      ],
+      "evidence": [
+        "run_directory is none, status HOLD, verdict COMPOSTED, code DESCENT_TASK_OUTPUT_MISMATCH"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-10",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Request SHA-256 commits the full request into certificates and refusals, excluding advisory cache and receipt files.",
+      "scope": "descent request commitment",
+      "assumptions": [
+        "Changing any Stage A field changes the commitment."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            2359,
+            2417
+          ]
+        }
+      ],
+      "evidence": [
+        "factor and parity certificates repeat request_sha256; refusals carry it too"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A repair receipt binds initial and refined request hashes, and an empty channel catalog is an explicit refusal.",
+      "scope": "obstruction repair wire",
+      "assumptions": [
+        "Schema is omega.woland.obstruction-repair-progress.v1."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            2421,
+            2478
+          ]
+        }
+      ],
+      "evidence": [
+        "empty catalog code NO_ALLOWED_SEPARATING_CHANNEL; non-array catalogs are ALLOWED_CHANNELS_INVALID"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-12",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An embedded descent request is validated and cannot be bypassed by a passing external request.",
+      "scope": "contract-embedded descent request",
+      "assumptions": [
+        "A malformed embedded request is CONTRACT_INVALID."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            2482,
+            2600
+          ]
+        }
+      ],
+      "evidence": [
+        "conflict exits 1 with DESCENT_CONTRACT_REQUEST_CONFLICT and collapse blocked"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-13",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Independent witness requests match frozen round counts, survivors, kills, critiques, and narrative on 119 vectors.",
+      "scope": "witness parity",
+      "assumptions": [
+        "Vectors come from fixtures/python_witness_v1.json."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/witness_parity.rs",
+          "sha256": "0dc5722d342b3174ba05e9ae11b14b0b27f8acc4ce71d1a0f75a1eabb554afee",
+          "lines": [
+            116,
+            258
+          ]
+        }
+      ],
+      "evidence": [
+        "WH-01 strict-flag row count is pinned at 3"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0391-14",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A WH-01 witness refusal happens before any port or emitter call, so those rows expect an empty trace.",
+      "scope": "witness call accounting",
+      "assumptions": [
+        "The pin, not the live refusal, supplies the strict expectation."
+      ],
+      "dependencies": [
+        "woland-B0391-13"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/witness_parity.rs",
+          "sha256": "0dc5722d342b3174ba05e9ae11b14b0b27f8acc4ce71d1a0f75a1eabb554afee",
+          "lines": [
+            228,
+            235
+          ]
+        }
+      ],
+      "evidence": [
+        "calls_expected is empty when a strict flag matches"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "statement": "The Act VII test name says descent refusal blocks before genealogy, but the body requires one genealogy reentry entry when the verdict is COMPOSTED.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            1793,
+            1793
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/test4_descent_gate.rs",
+          "sha256": "e15d0957790622712482c1f9a24325a3b81c69188b6ffdf9827ab4b7c9a609d9",
+          "lines": [
+            1963,
+            1968
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_woland/witness_parity.rs",
+      "lines": [
+        260,
+        264
+      ],
+      "kind": "boilerplate",
+      "note": "Repeated origin, L4 claim URN, authority-none fence, and mutation-accounting footer."
+    }
+  ]
+}

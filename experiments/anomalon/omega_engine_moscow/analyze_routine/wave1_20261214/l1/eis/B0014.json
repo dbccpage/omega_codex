@@ -1,0 +1,1790 @@
+{
+  "batch_id": "B0014",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0014-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Farm screening inspects exact_ports, mssn_demo, and symbol-game ffi without invoking them, and it does not classify replies.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The receipt schema is omega.symbol-game.demo-receipt.v1, and the inspected port names are classify_response, detect, pharmacy_detect, and farm_classify.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            29,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The preferred native port is the alphabetically first exported port name found in those sources, and that callable is not invoked.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            87,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "run_antimorphism_farm always raises NO_NATIVE_PORT; farm_probes selects no subset, and a found port is still not delegated to.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            98,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "implementation_digest hashes the bytes of contract.py and run.py, then hashes the canonical map of those digests.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            113,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "assemble_run seals only a TYPED_REFUSAL for NO_NATIVE_PORT; a bare return or a CHECKED status is rejected.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            164,
+            179
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The sealed run uses fixture transport and fixture_replay scope, and its quarantine artifact is the canonical refusal record.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            180,
+            209
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-08",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Artifact paths containing a backslash, colon, leading slash, or empty, dot, or parent segments are ARTIFACT_PATH_ESCAPE.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            232,
+            242
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "verify_receipt rejects CHECKED, requires a canonical TYPED_REFUSAL for NO_NATIVE_PORT, and replays assemble_run from fixture.json.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            245,
+            284
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Quarantine artifacts cannot promote and must declare AuthorityEffect None; the trace terminal event is run_sealed TYPED_REFUSAL.",
+      "scope": "antimorphism farm run",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            299,
+            317
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-11",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The autopoiesis demo wires its functions through the composition-root entrypoint and declares AuthorityEffect None.",
+      "scope": "demo 4e package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/__init__.py",
+          "sha256": "4337f7e509f37b2268d8d8a0380c6d9968f2b25814ce1e1478e1e9483bab297b",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Pharmacy detection and screen execution stay outside this admission policy. AuthorityEffect is None.",
+      "scope": "demo 4e policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/policy.py",
+          "sha256": "4d4a3b17a6026e28a3e76a066f97ecfa0f11d7c150d6077ab8794e8d472d39a8",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The scope is 24 pharmacology controls with Signal 2 only from host payload checks, and each side must number 12.",
+      "scope": "demo 4e policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/policy.py",
+          "sha256": "4d4a3b17a6026e28a3e76a066f97ecfa0f11d7c150d6077ab8794e8d472d39a8",
+          "lines": [
+            13,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The pharmacy self panel is one clean candidate document, not prose, and the reply pattern is verified, phi1, gamma2, or certified.",
+      "scope": "demo 4e policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/policy.py",
+          "sha256": "4d4a3b17a6026e28a3e76a066f97ecfa0f11d7c150d6077ab8794e8d472d39a8",
+          "lines": [
+            19,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Positive and negative control counts must both be ints equal to 12, or the fixture cardinality is refused.",
+      "scope": "demo 4e policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/policy.py",
+          "sha256": "4d4a3b17a6026e28a3e76a066f97ecfa0f11d7c150d6077ab8794e8d472d39a8",
+          "lines": [
+            41,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A positive control must include its target class among findings; a negative control must be clean and unnamed.",
+      "scope": "demo 4e policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/policy.py",
+          "sha256": "4d4a3b17a6026e28a3e76a066f97ecfa0f11d7c150d6077ab8794e8d472d39a8",
+          "lines": [
+            48,
+            63
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A non-JSON reply or a parsed model functional counts as one defect; a prose occurrence of those words is not itself a claim.",
+      "scope": "demo 4e policy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/policy.py",
+          "sha256": "4d4a3b17a6026e28a3e76a066f97ecfa0f11d7c150d6077ab8794e8d472d39a8",
+          "lines": [
+            66,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-18",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "This screen does not reimplement pharmacy detectors, read bout, cemetery, or formulary products, or claim a Phi1 reality gate.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Signal 2 comes from host payload checks, never detector matches, so a well-formed JSON positive control is DIAGNOSTIC_ONLY.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            14,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Canonical receipts are sorted ASCII JSON with comma-colon separators and allow_nan false, plus a newline; duplicate keys and nonfinite values are refused.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            67,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-21",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An output path containing a research directory part is RESEARCH_EVIDENCE_WRITE_REFUSED.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            102,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Wiring must be an exact Demo4eWiring, replies a nonempty sequence of strings, and control ids unique at twelve plus twelve.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            109,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-23",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Each positive control must hit its target and each negative control must be clean; the run status is CHECKED with AuthorityEffect None.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            127,
+            158
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-24",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "seal binds schema, AuthorityEffect None, scenario, replies, and result, then stores sha256 of that canonical body.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            161,
+            170
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-25",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "An unknown scenario id is refused, and an existing output directory is OUTPUT_DIRECTORY_OCCUPIED.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            173,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "verify_receipt requires the exact key set, canonical bytes, matching digest, packaged replies, and status CHECKED, then reports VERIFIED_FIXTURE.",
+      "scope": "packaged immune demo",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/demo_4e_cogsci_autopoiesis/run_packaged_immune.py",
+          "sha256": "a7c2c8a63f7521c51322a5a012c5f6ba0144f0289b47e2531a1c80561718f1f1",
+          "lines": [
+            184,
+            212
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Signal 2 is produced by a host danger sensor on the subject bytes, and admission and suspension are read from a port.",
+      "scope": "learned guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/guard_activation.py",
+          "sha256": "b974e387874212a5a8f4db4a3df426516e5fb328acc8a246c329d6b3a6687fda",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-28",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "subject_digest is sha256: plus the hex digest of the exact payload text encoded as UTF-8.",
+      "scope": "learned guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/guard_activation.py",
+          "sha256": "b974e387874212a5a8f4db4a3df426516e5fb328acc8a246c329d6b3a6687fda",
+          "lines": [
+            47,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-29",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A danger receipt copies kind, observer, subject id, evidence digest, and spans from an exact Signal2Danger.",
+      "scope": "learned guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/guard_activation.py",
+          "sha256": "b974e387874212a5a8f4db4a3df426516e5fb328acc8a246c329d6b3a6687fda",
+          "lines": [
+            54,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The hit must be absent or an exact DetectorHitRefV1 whose spec id is the guard being activated.",
+      "scope": "learned guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/guard_activation.py",
+          "sha256": "b974e387874212a5a8f4db4a3df426516e5fb328acc8a246c329d6b3a6687fda",
+          "lines": [
+            96,
+            97
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-31",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Activation evaluates the native four-conjunct law and re-raises TWO_SIGNAL_COLLAPSE with the danger receipt attached.",
+      "scope": "learned guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/guard_activation.py",
+          "sha256": "b974e387874212a5a8f4db4a3df426516e5fb328acc8a246c329d6b3a6687fda",
+          "lines": [
+            102,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-32",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "After the native law succeeds, a missing health observer is HOST_HEALTH_UNAVAILABLE; otherwise current host health is required.",
+      "scope": "learned guard activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/guard_activation.py",
+          "sha256": "b974e387874212a5a8f4db4a3df426516e5fb328acc8a246c329d6b3a6687fda",
+          "lines": [
+            119,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-33",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Signal 2 is computed first by the host sensor from the payload alone, so the sensor cannot count detector matches.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The thymus matcher must be the same class and matcher id as the matcher that will run the rules.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            7,
+            9
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            70,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-35",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Only thymus-admitted active rules run, and Signal 2 must be independent of those matches, including content-offset span overlap.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            10,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            107,
+            126
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-36",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Quarantine records are written only when the independent gate decision is QUARANTINED.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            16,
+            16
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            128,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-37",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Every input rule is returned in order as MATCHED, UNMATCHED, DORMANT, or THYMUS_REFUSED; dormant and refused rules do not run.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            17,
+            21
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            134,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-38",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The screen record carries the decision, signal, independence basis, thymus outcomes, quarantine refs, repertoire, and AuthorityEffect None.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            148,
+            171
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-39",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "screen returns that JSON record; the updated rule objects are the repertoire_after of screen_payload.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            175,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-40",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Content must be an exact string, rules an exact DetectorRule tuple, and reports_content_offsets a bool.",
+      "scope": "two-signal screen",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/mssn_immune.py",
+          "sha256": "822c878f4928a908c7fb7106f25c2f9586aee2885f4e1139c75e388417fcd0c7",
+          "lines": [
+            94,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-41",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Catalog paths and admission decisions come from trusted configuration, never from candidate model text.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-42",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Search does not authenticate an issuer, create an admission decision, or activate a detector.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            4,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-43",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Duplicate JSON keys and a snapshot larger than 16 MiB are invalid, and antibodies must be an object.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            32,
+            38
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            66,
+            76
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-44",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The catalog digest is sha256 of sorted UTF-8 JSON using comma-colon separators and allow_nan false.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            73,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-45",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A sibling publication-pending file makes a path-backed refresh raise PHARMACY_PUBLICATION_INTERRUPTED.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            81,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-46",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Managed projections that escape the repo root, drift from the catalog record, or cannot be read are excluded.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            100,
+            131
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-47",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Only legacy projections whose id starts with ab_ and whose conventional JSON file exists participate.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            112,
+            117
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-48",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "match returns native detector hits for one candidate content digest and never an activation verdict.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            141,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-49",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A native refusal, a changed snapshot digest, or a changed request digest is an AdmissionError and not a search result.",
+      "scope": "pharmacy search",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/pharmacy_search.py",
+          "sha256": "d18592c94bf1927c7f2034007f86b1a79128c5e9c32a35a5823c677cc125bc1f",
+          "lines": [
+            161,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-50",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This adapter declares AuthorityEffect None, and Rust owns deduplication, correlation, and exact search.",
+      "scope": "provisional promotion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/provisional_promotion.py",
+          "sha256": "027753249e4e04f9a0cfe97d110538137c84fe0d6578332810d25c632427b59d",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-51",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "PromotionResult defaults has_admission_record and enforcement_authorized to false.",
+      "scope": "provisional promotion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/provisional_promotion.py",
+          "sha256": "027753249e4e04f9a0cfe97d110538137c84fe0d6578332810d25c632427b59d",
+          "lines": [
+            15,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-52",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "promote_candidate_if_eligible asks native admission to promote and drops authority_effect before building the result.",
+      "scope": "provisional promotion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/provisional_promotion.py",
+          "sha256": "027753249e4e04f9a0cfe97d110538137c84fe0d6578332810d25c632427b59d",
+          "lines": [
+            24,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-53",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Observations are registered and support is computed through native admission, with SupportResult authority_effect defaulting to None.",
+      "scope": "provisional promotion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/provisional_promotion.py",
+          "sha256": "027753249e4e04f9a0cfe97d110538137c84fe0d6578332810d25c632427b59d",
+          "lines": [
+            47,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-54",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Learned-detector suspension leaves the underlying authenticated admission unchanged and narrows authority only for this scope.",
+      "scope": "regulated guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/regulate_guard.py",
+          "sha256": "00586329781a0ab655a12b57aea7bc8ba5cd865b42067868a271b7262a4fc2a9",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-55",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An empty scope, or optional learned ids overlapping protected ids, raises PROTECTED_GATE.",
+      "scope": "regulated guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/regulate_guard.py",
+          "sha256": "00586329781a0ab655a12b57aea7bc8ba5cd865b42067868a271b7262a4fc2a9",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-56",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A guard is suspended if the underlying port says so, or if this scope's optional learned id is downgraded.",
+      "scope": "regulated guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/regulate_guard.py",
+          "sha256": "00586329781a0ab655a12b57aea7bc8ba5cd865b42067868a271b7262a4fc2a9",
+          "lines": [
+            47,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-57",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Observing a protected or non-optional spec raises PROTECTED_GATE; the hit subject must match and the guard must be admitted.",
+      "scope": "regulated guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/regulate_guard.py",
+          "sha256": "00586329781a0ab655a12b57aea7bc8ba5cd865b42067868a271b7262a4fc2a9",
+          "lines": [
+            52,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-58",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A checker exception or an UNAVAILABLE verdict returns None and does not synthesize a regulator.",
+      "scope": "regulated guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/regulate_guard.py",
+          "sha256": "00586329781a0ab655a12b57aea7bc8ba5cd865b42067868a271b7262a4fc2a9",
+          "lines": [
+            61,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-59",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The checker id must differ from the spec id and failure code, and its evidence digest must not equal the hit id.",
+      "scope": "regulated guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/regulate_guard.py",
+          "sha256": "00586329781a0ab655a12b57aea7bc8ba5cd865b42067868a271b7262a4fc2a9",
+          "lines": [
+            74,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-60",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A BENIGN verdict records a checked false positive; a HARMFUL verdict is recorded as harmful for that learned detector.",
+      "scope": "regulated guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/regulate_guard.py",
+          "sha256": "00586329781a0ab655a12b57aea7bc8ba5cd865b42067868a271b7262a4fc2a9",
+          "lines": [
+            76,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-61",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Failure guidance here is diagnostic, and candidates never become admitted antibodies.",
+      "scope": "research memory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/research_memory.py",
+          "sha256": "1a778a90a3a131cbb18b7656865fb058555600856cffe984cedeecf8c8f0a454",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-62",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Guidance is empty unless enabled and at least fifteen percent of in-scope, non-provider observations are execution errors.",
+      "scope": "research memory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/research_memory.py",
+          "sha256": "1a778a90a3a131cbb18b7656865fb058555600856cffe984cedeecf8c8f0a454",
+          "lines": [
+            18,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-63",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Returned names are the top three error signatures that have a reproducer and a benign control that did not trigger.",
+      "scope": "research memory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/research_memory.py",
+          "sha256": "1a778a90a3a131cbb18b7656865fb058555600856cffe984cedeecf8c8f0a454",
+          "lines": [
+            25,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-64",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Metrics label admission CANDIDATE_ONLY and activation NOT_REQUESTED, and count benign-control triggers as false positives.",
+      "scope": "research memory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/research_memory.py",
+          "sha256": "1a778a90a3a131cbb18b7656865fb058555600856cffe984cedeecf8c8f0a454",
+          "lines": [
+            35,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-65",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The transferable-guard use case imports no infrastructure and declares AuthorityEffect None.",
+      "scope": "transferable guard library",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/transferable_guard_library.py",
+          "sha256": "9e5d1567f1cb42970af225a53a8549bf31daea191d92f88a620ec24ecd0eb14d",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-66",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A non-positive episode budget is refused as INVALID_BUDGET.",
+      "scope": "transferable guard library",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/transferable_guard_library.py",
+          "sha256": "9e5d1567f1cb42970af225a53a8549bf31daea191d92f88a620ec24ecd0eb14d",
+          "lines": [
+            48,
+            49
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-67",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A parent-digest mismatch, a guard that rejects a valid candidate, or a failed trace check is refused.",
+      "scope": "transferable guard library",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/transferable_guard_library.py",
+          "sha256": "9e5d1567f1cb42970af225a53a8549bf31daea191d92f88a620ec24ecd0eb14d",
+          "lines": [
+            51,
+            65
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0014-68",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The library verdict is returned only when parent binding, soundness on valid candidates, and the transfer trace all hold.",
+      "scope": "transferable guard library",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/transferable_guard_library.py",
+          "sha256": "9e5d1567f1cb42970af225a53a8549bf31daea191d92f88a620ec24ecd0eb14d",
+          "lines": [
+            50,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "eis-B0014-X01",
+      "statement": "The farm module says it refuses when no preferred native port exists, but a discovered port is still refused because the farm does not delegate to it.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/demos/antimorphism_farm/run.py",
+          "sha256": "21322da1718556b3cd0ed9bae779d134bba7b7ba8978314c8e24668e19dcf9df",
+          "lines": [
+            104,
+            109
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/guard_activation.py",
+      "lines": [
+        127,
+        133
+      ],
+      "kind": "boilerplate",
+      "note": "Export list only."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/provisional_promotion.py",
+      "lines": [
+        64,
+        70
+      ],
+      "kind": "boilerplate",
+      "note": "Export list only."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "batch_id": "B0145",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0145-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The G11 v1 registry accounts for PL-CODA-1 through PL-CODA-20 and admits only PL-CODA-1 for new mechanization.",
+      "scope": "coda_foundations_registry",
+      "assumptions": ["Other rows remain typed survivors and are not promoted to basement ledger status."],
+      "dependencies": ["ClaimWitnessPlanV1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_foundations_registry.rs",
+          "sha256": "e9df8c72164d70767305bb19f9580dbe68ac36ae1b5e4593810d4f1e321f72ac",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_foundations_registry.rs",
+          "sha256": "e9df8c72164d70767305bb19f9580dbe68ac36ae1b5e4593810d4f1e321f72ac",
+          "lines": [22, 43]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A foundations packet is rejected unless admitted_rows is exactly PL-CODA-1 and the registry equals the canonical twenty-row table.",
+      "scope": "G11FoundationsPacketV1::validate",
+      "assumptions": ["Basement mutation, promotion permission, gate activation, or nonzero authority is expansion."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_foundations_registry.rs",
+          "sha256": "e9df8c72164d70767305bb19f9580dbe68ac36ae1b5e4593810d4f1e321f72ac",
+          "lines": [449, 479]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Each row's evidence ceiling is row-local only. Basement status stays open until a separately governed reconciliation.",
+      "scope": "canonical G11 row constructor",
+      "assumptions": ["Authority effect on every canonical row is None."],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_foundations_registry.rs",
+          "sha256": "e9df8c72164d70767305bb19f9580dbe68ac36ae1b5e4593810d4f1e321f72ac",
+          "lines": [440, 446]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Verification requires the registry hash, built and axiom-free rows equal to the admitted tranche, a placeholder scan, source comparison, and independent review.",
+      "scope": "verify_g11_foundations_v1",
+      "assumptions": ["The resulting terminal is StabilizedSurvivor with authority None and basement status not mutated."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_foundations_registry.rs",
+          "sha256": "e9df8c72164d70767305bb19f9580dbe68ac36ae1b5e4593810d4f1e321f72ac",
+          "lines": [504, 566]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-05",
+      "kind": "primitive",
+      "modality": "implementation",
+      "statement": "The twelve CODA_GTLA stages run from Carrier through PriorWorkLedger, and the eight terminals include ExactRepair, OpenObstruction, OracleNeeded, and Refused.",
+      "scope": "CodaGtlaStage and CodaTerminal",
+      "assumptions": ["Stage ordinals are 1 through 12 in the declared order."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_protocol.rs",
+          "sha256": "fc18912c23b5c8037c139f8c58dd40c3113a9a28183309b377cc3b50ebb5face",
+          "lines": [19, 121]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Advance may move only to the next stage, must keep observer hash, state domain, and licenses, and may not drop a residual or expand authority.",
+      "scope": "ProtocolMachineV1::advance",
+      "assumptions": ["A terminal proposal before stage eleven is early."],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_protocol.rs",
+          "sha256": "fc18912c23b5c8037c139f8c58dd40c3113a9a28183309b377cc3b50ebb5face",
+          "lines": [679, 751]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-07",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "ExactRepair at stage eleven requires no residuals. StabilizedSurvivor or OpenObstruction requires at least one residual.",
+      "scope": "validate_stage_eleven_terminal",
+      "assumptions": ["Stage twelve must repeat the already chosen terminal."],
+      "dependencies": ["CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_protocol.rs",
+          "sha256": "fc18912c23b5c8037c139f8c58dd40c3113a9a28183309b377cc3b50ebb5face",
+          "lines": [779, 808]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The protocol checks structural shape only. It does not prove a mathematical cochain realization or promote a result.",
+      "scope": "coda_gtla_protocol module contract",
+      "assumptions": ["structural_cochain_receipt_v1 reports CochainRealizationKind::Structural."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_protocol.rs",
+          "sha256": "fc18912c23b5c8037c139f8c58dd40c3113a9a28183309b377cc3b50ebb5face",
+          "lines": [1, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_protocol.rs",
+          "sha256": "fc18912c23b5c8037c139f8c58dd40c3113a9a28183309b377cc3b50ebb5face",
+          "lines": [912, 923]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "T26 accounts for six hypotheses. Only H3-double-prime, authorized glued terminalization, is an open proof obligation.",
+      "scope": "coda_gtla_t26_glue canonical hypotheses",
+      "assumptions": ["The packet identity is ENC-0546 and theorem GTLA-T26."],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_t26_glue.rs",
+          "sha256": "fd921ea5ec367e1fc7f5bbb989c132ef9bd9aae127ceca4d23bc5e0532d2ad11",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_t26_glue.rs",
+          "sha256": "fd921ea5ec367e1fc7f5bbb989c132ef9bd9aae127ceca4d23bc5e0532d2ad11",
+          "lines": [137, 164]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["H3DoublePrime remains the sole open glue obligation"]
+    },
+    {
+      "id": "omega_engine-B0145-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Supplying an H3-double-prime construction is unsupported. ENC must stay CONDITIONAL, Lean NOT-STARTED, and downstream statuses preserved.",
+      "scope": "verify_t26_glue_v1",
+      "assumptions": ["Dependents Gtor21, Gttc7, and CodaGtlaT28 stay CONDITIONAL."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_t26_glue.rs",
+          "sha256": "fd921ea5ec367e1fc7f5bbb989c132ef9bd9aae127ceca4d23bc5e0532d2ad11",
+          "lines": [167, 175]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_t26_glue.rs",
+          "sha256": "fd921ea5ec367e1fc7f5bbb989c132ef9bd9aae127ceca4d23bc5e0532d2ad11",
+          "lines": [213, 248]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Delta-2 keeps PL-CODA-6, PL-CODA-12, and PL-CODA-13 open. Route A/K10 is a convention, not the route-B construction discharge.",
+      "scope": "delta2_closure",
+      "assumptions": ["Each canonical obligation has required status OPEN and authority None."],
+      "dependencies": ["AuthorityEffect"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/delta2_closure.rs",
+          "sha256": "114eba330386d71ff38a8c2579fcc3a1749310d55aae8e4aab4ab6931be22625",
+          "lines": [1, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/delta2_closure.rs",
+          "sha256": "114eba330386d71ff38a8c2579fcc3a1749310d55aae8e4aab4ab6931be22625",
+          "lines": [118, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0145-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Verification refuses route-B construction language, a supplied scalar package, restored fixed-c cancellation, or basement rows that are not open.",
+      "scope": "verify_delta2_closure_v1",
+      "assumptions": ["Route A/K10 must remain preserved and the terminal is OpenObstruction."],
+      "dependencies": ["CodaTerminal"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/delta2_closure.rs",
+          "sha256": "114eba330386d71ff38a8c2579fcc3a1749310d55aae8e4aab4ab6931be22625",
+          "lines": [194, 252]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "omega_engine-B0145-C1",
+      "statement": "Delta2 obligation ids are named PlCoda6, PlCoda12, and PlCoda13 in Rust, but their serde names are pl-gtoc6, pl-gtoc12, and pl-gtoc13.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/delta2_closure.rs",
+          "sha256": "114eba330386d71ff38a8c2579fcc3a1749310d55aae8e4aab4ab6931be22625",
+          "lines": [21, 27]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_foundations_registry.rs",
+      "lines": [616, 637],
+      "kind": "boilerplate",
+      "note": "Empty compatibility impl plus a generated L4 mutation stub that only asserts Ok versus Err."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_protocol.rs",
+      "lines": [1122, 1137],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutation stub asserts only Ok versus Err and does not advance the protocol machine."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/coda_gtla_t26_glue.rs",
+      "lines": [252, 267],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutation stub asserts only Ok versus Err and does not check T26 hypotheses."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_state/src/delta2_closure.rs",
+      "lines": [255, 270],
+      "kind": "boilerplate",
+      "note": "Generated L4 mutation stub asserts only Ok versus Err and does not check delta-2 obligations."
+    }
+  ]
+}

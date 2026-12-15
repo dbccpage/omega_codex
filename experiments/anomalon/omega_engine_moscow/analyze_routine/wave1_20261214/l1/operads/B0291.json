@@ -1,0 +1,1004 @@
+{
+  "batch_id": "B0291",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0291-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Skill memory prefers the canon skills directory, else .agents/skills, and stores MEMORY.md inside the package.",
+      "scope": "skill memory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/skill_memory_support.py",
+          "sha256": "9bb092c9913fb216c58ac094940c798ba224886cda801c7a0570276c51edaf9b",
+          "lines": [
+            14,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Memory selection refuses a short ledger, no invocations, or a granted cohort below the minimum, and then grants nothing.",
+      "scope": "skill memory selection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/skill_memory_support.py",
+          "sha256": "9bb092c9913fb216c58ac094940c798ba224886cda801c7a0570276c51edaf9b",
+          "lines": [
+            17,
+            21
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/skill_memory_support.py",
+          "sha256": "9bb092c9913fb216c58ac094940c798ba224886cda801c7a0570276c51edaf9b",
+          "lines": [
+            47,
+            83
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Memory writes trim to 50 lines and 4096 UTF-8 bytes. An empty observation or a package without SKILL.md is refused.",
+      "scope": "skill memory write",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/skill_memory_support.py",
+          "sha256": "9bb092c9913fb216c58ac094940c798ba224886cda801c7a0570276c51edaf9b",
+          "lines": [
+            86,
+            128
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A memory cohort receipt uses schema omega.skill_garden.memory_cohort.v1 and authority effect none.",
+      "scope": "skill memory cohort",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/skill_memory_support.py",
+          "sha256": "9bb092c9913fb216c58ac094940c798ba224886cda801c7a0570276c51edaf9b",
+          "lines": [
+            131,
+            150
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-05",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The usage ledger records explicit invocations only. Absence is not evidence of non-use. Authority effect is none.",
+      "scope": "skill usage ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            1,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The repository root needs both .git and .agents. The garden excludes names starting with underscore or dot.",
+      "scope": "skill usage ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            76,
+            121
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A scoped invocation keeps the text after the last colon, and only when that name is in the roster.",
+      "scope": "skill usage ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            124,
+            141
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A usage event id is sha256 of identity fields excluding observed_at, with authority effect none.",
+      "scope": "skill usage event",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            51,
+            67
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            154,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Appending usage skips an entry id already on that day, under an exclusive lock, and fsyncs the JSONL.",
+      "scope": "skill usage append",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            199,
+            217
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            242,
+            283
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-10",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A malformed usage row raises UsageLedgerError. A missing usage directory loads as empty.",
+      "scope": "skill usage load",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            228,
+            238
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/usage_ledger.py",
+          "sha256": "94f44137ea556e7345b97e9d33cf512953094d70b9cd61b7095ef07bce9ec0b8",
+          "lines": [
+            285,
+            302
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A skill measurement stores name, lines, and size. It breaches when either count exceeds its cap.",
+      "scope": "skill measurement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_measurement.py",
+          "sha256": "a774185a9bec0a05f972faa19ad9153c3ccb70aa4c5013aa0d8ede2617713123",
+          "lines": [
+            30,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "SSH verification requires a signature file of at most 8192 bytes and an allowed-signers file.",
+      "scope": "SSH signature verifier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ssh_signature_verifier.py",
+          "sha256": "6a8e0aa0700927cc1e3576c16731ff52d7a34037ccc45d56b0b34de84537a8d9",
+          "lines": [
+            14,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Verification runs ssh-keygen -Y verify with a five-second timeout. A nonzero code is SIGNATURE_INVALID.",
+      "scope": "SSH signature verifier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/ssh_signature_verifier.py",
+          "sha256": "6a8e0aa0700927cc1e3576c16731ff52d7a34037ccc45d56b0b34de84537a8d9",
+          "lines": [
+            33,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-14",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Anchored delivery keeps a signed tip outside the database. Custody does not certify event truth. Authority effect is none.",
+      "scope": "anchored ledger tip",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A tip path refuses dot-dot, a trailing dot or space, a link, a reparse point, or a regular file whose link count is not one.",
+      "scope": "anchored ledger tip",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            38,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The operator key must be at least 32 bytes. Delivery requires a file database separate from the tip, pending file, and lock.",
+      "scope": "anchored ledger tip",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            58,
+            92
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            98,
+            100
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A tip file must carry a matching HMAC, profile omega.oewas.authenticated-ledger-tip.v1, and the same ledger id.",
+      "scope": "anchored ledger tip",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            35,
+            36
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            125,
+            138
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-18",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A populated database with no tip is TIP_MISSING. Recovery refuses a foreign pending intent.",
+      "scope": "anchored ledger recovery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            177,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A repeated event id with the same payload returns Ok. A changed payload is INBOX_EVENT_CONFLICT.",
+      "scope": "anchored ledger delivery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/anchored_ledger_subscriber.py",
+          "sha256": "1d9aab4fb5790d8c961d92f11bd9e7813cae60580cbc6b8b42881283cc872de0",
+          "lines": [
+            205,
+            216
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Chain completion is intact only when the verdict is INTACT and the observed tip equals the pinned tip.",
+      "scope": "chain completion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/chain_completion.py",
+          "sha256": "29b312a3474e0baf49f901ca849a5ea3032ee9b5f409237b23e68cbfdf3ccb23",
+          "lines": [
+            18,
+            28
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/chain_completion.py",
+          "sha256": "29b312a3474e0baf49f901ca849a5ea3032ee9b5f409237b23e68cbfdf3ccb23",
+          "lines": [
+            44,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Chain status is INTACT, TAMPERED, or EMPTY. INTACT does not claim that every written entry is still present.",
+      "scope": "chain status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/chain_status.py",
+          "sha256": "afce4b77f14837bc3e19a12817dc15704ccb2772edc979c50e4e4a41dbbf997d",
+          "lines": [
+            17,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-22",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A chain verdict records status, checked count, total count, and detail. Intact means status INTACT.",
+      "scope": "chain verdict",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/chain_verdict.py",
+          "sha256": "47e084daeb471407ec54a88fde4668b332fdb2f3a7d99b4f8a1c120c154ce4b9",
+          "lines": [
+            18,
+            35
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A ledger entry stores sequence, payload, previous digest, and entry digest.",
+      "scope": "ledger entry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/ledger_entry.py",
+          "sha256": "eb254eb0e7b070d36f2226b68afa6dee85abd0948b3faf66b2e1ed460adf10b5",
+          "lines": [
+            17,
+            24
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "LedgerError formats LEDGER_ERROR, the code, and the message, and stores both fields.",
+      "scope": "ledger error",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/ledger_error.py",
+          "sha256": "5adf92ab84d244492395d91017356d493a308ddddb840eae866084270ea19ba0",
+          "lines": [
+            17,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-25",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "The outbox dispatcher barrel delivers queued events with at-least-once semantics.",
+      "scope": "outbox dispatcher barrel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/outbox_dispatcher.py",
+          "sha256": "0377999ca70f5d12a3efc180926b60e649ea8f85ade4c86c608bcde1b9ca0140",
+          "lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A subscriber must return None, Ok, or Err. Err becomes RuntimeError. Any other return is TypeError.",
+      "scope": "outbox subscriber invoke",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/outbox_dispatcher_support.py",
+          "sha256": "5c1fc202c6bb715798d5ec7eb819cb5a85482627bafd0df630a7d65c9becd9b6",
+          "lines": [
+            16,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-27",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Retry delay must be a finite nonnegative number. Err and unknown returns leave the message pending.",
+      "scope": "outbox dispatcher",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/outbox_message_dispatcher.py",
+          "sha256": "1e45d98fbba200755b378411276d5d0da6a51942f9b5b9dce3ad17d855c8fbc5",
+          "lines": [
+            26,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "With a worker id, pending rows are claimed under a lease. Without one, they are fetched. An empty subscriber set polls nothing.",
+      "scope": "outbox dispatcher",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/outbox_message_dispatcher.py",
+          "sha256": "1e45d98fbba200755b378411276d5d0da6a51942f9b5b9dce3ad17d855c8fbc5",
+          "lines": [
+            47,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A failed handler releases the lease with a capped exponential delay. Success marks the outbox delivered.",
+      "scope": "outbox dispatcher",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/outbox_message_dispatcher.py",
+          "sha256": "1e45d98fbba200755b378411276d5d0da6a51942f9b5b9dce3ad17d855c8fbc5",
+          "lines": [
+            91,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-30",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Inbox delivery is at-least-once and deduped by subscriber name and event id. The callback is not a sandbox.",
+      "scope": "sqlite inbox",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_inbox_subscriber.py",
+          "sha256": "4901b1cc9dabdc1133386a17deeba4dbdb060597db91a008cfd9da4a853b375f",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An event id must be a nonempty unpadded string. The digest is SHA-256 of profile, NUL, and canonical UTF-8 JSON.",
+      "scope": "sqlite inbox envelope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_inbox_subscriber.py",
+          "sha256": "4901b1cc9dabdc1133386a17deeba4dbdb060597db91a008cfd9da4a853b375f",
+          "lines": [
+            25,
+            25
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_inbox_subscriber.py",
+          "sha256": "4901b1cc9dabdc1133386a17deeba4dbdb060597db91a008cfd9da4a853b375f",
+          "lines": [
+            65,
+            82
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The effect authorizer allows main-database writes except the inbox table, and denies schema and transaction changes.",
+      "scope": "sqlite inbox authorizer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_inbox_subscriber.py",
+          "sha256": "4901b1cc9dabdc1133386a17deeba4dbdb060597db91a008cfd9da4a853b375f",
+          "lines": [
+            41,
+            62
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-33",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The inbox requires a file database, WAL, synchronous FULL, and a nonempty unpadded subscriber name.",
+      "scope": "sqlite inbox subscriber",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_inbox_subscriber.py",
+          "sha256": "4901b1cc9dabdc1133386a17deeba4dbdb060597db91a008cfd9da4a853b375f",
+          "lines": [
+            100,
+            123
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    },
+    {
+      "id": "operads-B0291-34",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The same event id and digest is Ok. A changed digest is INBOX_EVENT_CONFLICT. The effect must return None, Ok, or Err.",
+      "scope": "sqlite inbox delivery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/sqlite_inbox_subscriber.py",
+          "sha256": "4901b1cc9dabdc1133386a17deeba4dbdb060597db91a008cfd9da4a853b375f",
+          "lines": [
+            137,
+            176
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "residual": [],
+      "status": [
+        "RECOVERED"
+      ]
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_garden/skill_memory_support.py",
+      "lines": [
+        152,
+        156
+      ],
+      "kind": "boilerplate",
+      "note": "Type-checking import after the memory helpers."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/skill_measurement.py",
+      "lines": [
+        1,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Unused census imports ahead of SkillMeasurement."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/chain_completion.py",
+      "lines": [
+        1,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Unused ledger imports ahead of ChainCompletion."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/chain_status.py",
+      "lines": [
+        1,
+        14
+      ],
+      "kind": "boilerplate",
+      "note": "Unused ledger imports ahead of ChainStatus."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/chain_verdict.py",
+      "lines": [
+        1,
+        15
+      ],
+      "kind": "boilerplate",
+      "note": "Unused ledger imports ahead of ChainVerdict."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/ledger_entry.py",
+      "lines": [
+        1,
+        14
+      ],
+      "kind": "boilerplate",
+      "note": "Unused ledger imports ahead of LedgerEntry."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/ledger_error.py",
+      "lines": [
+        1,
+        14
+      ],
+      "kind": "boilerplate",
+      "note": "Unused ledger imports ahead of LedgerError."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/outbox_dispatcher.py",
+      "lines": [
+        4,
+        16
+      ],
+      "kind": "boilerplate",
+      "note": "Reexports after the dispatcher description."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/operads/anomalon_main/infrastructure/storage/outbox_message_dispatcher.py",
+      "lines": [
+        134,
+        137
+      ],
+      "kind": "boilerplate",
+      "note": "Type-checking import after the dispatcher."
+    }
+  ]
+}

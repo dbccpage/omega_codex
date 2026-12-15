@@ -1,0 +1,373 @@
+{
+  "batch_id": "B0327",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0327-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The clause-restart carrier restarts word positions in every clause and weights each count by t over the total. AuthorityEffect is None, and arithmetic is exact rational.",
+      "scope": "restart module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/restart.rs",
+          "sha256": "0e5f8cbd75f908c655132e7639e3054ff1c2cf2a58b132d607cc892105074e59",
+          "lines": [1, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Clauses are operad leaves when those leaves match the text byte for byte. Otherwise they are non-blank lines. A state with nothing to weigh is NO_CLAUSES, which is not the same as zero.",
+      "scope": "clauses_of and restart read",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/restart.rs",
+          "sha256": "0e5f8cbd75f908c655132e7639e3054ff1c2cf2a58b132d607cc892105074e59",
+          "lines": [148, 187]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/restart.rs",
+          "sha256": "0e5f8cbd75f908c655132e7639e3054ff1c2cf2a58b132d607cc892105074e59",
+          "lines": [215, 252]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Duplicate-clause pairs are unordered pairs of clauses whose density operators are equal. An overlap table is withheld above 16 observed clauses, while purity and the duplicate count stay exact.",
+      "scope": "restart duplicate witness",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/restart.rs",
+          "sha256": "0e5f8cbd75f908c655132e7639e3054ff1c2cf2a58b132d607cc892105074e59",
+          "lines": [38, 38]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/restart.rs",
+          "sha256": "0e5f8cbd75f908c655132e7639e3054ff1c2cf2a58b132d607cc892105074e59",
+          "lines": [255, 296]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A revision is a proposal, not a quality verdict. Only one whitespace-normalized research-procedure seed is supported. Other wording returns no revision.",
+      "scope": "research_procedure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/revision.rs",
+          "sha256": "140e4115744eda31769579f810632de16e952e8cc907bdefe6349c54a60eb89f",
+          "lines": [1, 46]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The supported revision protects the whole seed and appends a fixed procedure note at the end. Status is proposed. Semantic improvement and task success are not measured.",
+      "scope": "research_procedure mutation",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/revision.rs",
+          "sha256": "140e4115744eda31769579f810632de16e952e8cc907bdefe6349c54a60eb89f",
+          "lines": [79, 99]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Tiered family procurement_tiered.v2 accepts only its exact line grammar. Duplicate or unsupported lines are TIERED_INPUT_UNSUPPORTED and are not guessed.",
+      "scope": "tiered.extract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/tiered.rs",
+          "sha256": "3e89d3fd58041b9d877db6dd21dfc13ee7c352799d26c8afadd5e125e5f72145",
+          "lines": [1, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/tiered.rs",
+          "sha256": "3e89d3fd58041b9d877db6dd21dfc13ee7c352799d26c8afadd5e125e5f72145",
+          "lines": [144, 149]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "USD amounts with a dollar sign and exactly two decimals become integer cents. Quantity, days, and tier minima are positive integers. Suppliers need two to eight unique names and one to ten tiers.",
+      "scope": "tiered dollars and options",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/tiered.rs",
+          "sha256": "3e89d3fd58041b9d877db6dd21dfc13ee7c352799d26c8afadd5e125e5f72145",
+          "lines": [119, 138]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/tiered.rs",
+          "sha256": "3e89d3fd58041b9d877db6dd21dfc13ee7c352799d26c8afadd5e125e5f72145",
+          "lines": [194, 267]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The effective hard deadline is the minimum of all hard latest days. Preferred dates are ignored for that minimum. Equality meets the deadline and the budget. One cent over the budget does not.",
+      "scope": "tiered CONTRACT_RULES",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/tiered.rs",
+          "sha256": "3e89d3fd58041b9d877db6dd21dfc13ee7c352799d26c8afadd5e125e5f72145",
+          "lines": [11, 12]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Clause topology joins clauses that mention the same required slot and fills a triangle only when three clauses share one slot. AuthorityEffect is None. The reading carries no healthier verdict.",
+      "scope": "topology module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/topology.rs",
+          "sha256": "9979761cc083d661015e1a9b6855bd31e93fb037ee9ed1eb0d782d17b5961b38",
+          "lines": [1, 16]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/topology.rs",
+          "sha256": "9979761cc083d661015e1a9b6855bd31e93fb037ee9ed1eb0d782d17b5961b38",
+          "lines": [66, 67]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Negation of a slot is a four-word heuristic and is prompt_only. The resulting GF(2) cohomology is host_checked. A vertex flip is gauge and cannot change the class.",
+      "scope": "topology signed reading",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/topology.rs",
+          "sha256": "9979761cc083d661015e1a9b6855bd31e93fb037ee9ed1eb0d782d17b5961b38",
+          "lines": [23, 37]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/topology.rs",
+          "sha256": "9979761cc083d661015e1a9b6855bd31e93fb037ee9ed1eb0d782d17b5961b38",
+          "lines": [76, 77]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Topology is withheld above 40 clauses or 600 filled triangles. No clauses is NO_CLAUSES, not one component and not zero loops.",
+      "scope": "topology.read",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/topology.rs",
+          "sha256": "9979761cc083d661015e1a9b6855bd31e93fb037ee9ed1eb0d782d17b5961b38",
+          "lines": [53, 54]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/topology.rs",
+          "sha256": "9979761cc083d661015e1a9b6855bd31e93fb037ee9ed1eb0d782d17b5961b38",
+          "lines": [405, 448]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A trajectory point carries gates G1 through G6, which decide healthier, and a quantum picture that never enters the verdict. AuthorityEffect is None. Purity is not good or bad.",
+      "scope": "trajectory module",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/trajectory.rs",
+          "sha256": "cc9de3105e617a3f12263ed74a95eaba988a2338ef25165c79f4ca87b99d14f8",
+          "lines": [1, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "G1 passes when residual change is nonpositive and nothing new is introduced. G2 requires every required slot and no coverage loss. G3 requires the chosen byte-preservation rule.",
+      "scope": "step_gates G1 G2 G3",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/trajectory.rs",
+          "sha256": "cc9de3105e617a3f12263ed74a95eaba988a2338ef25165c79f4ca87b99d14f8",
+          "lines": [329, 422]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "G4 fails if duplicate-clause pairs rise. G5 fails if a critical authority check is rejected or accepted checks fall. G6 fails above twice the previous token count.",
+      "scope": "step_gates G4 G5 G6",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/trajectory.rs",
+          "sha256": "cc9de3105e617a3f12263ed74a95eaba988a2338ef25165c79f4ca87b99d14f8",
+          "lines": [45, 56]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/trajectory.rs",
+          "sha256": "cc9de3105e617a3f12263ed74a95eaba988a2338ef25165c79f4ca87b99d14f8",
+          "lines": [283, 450]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A repair is healthier only when no blocking gate fails and the residual strictly fell. The seed is a start. The template step is not judged healthier.",
+      "scope": "trajectory.verdict",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/trajectory.rs",
+          "sha256": "cc9de3105e617a3f12263ed74a95eaba988a2338ef25165c79f4ca87b99d14f8",
+          "lines": [478, 514]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0327-16",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The QJSD cell is labelled float and decides nothing. If either sealed observation is unavailable, that cell is UNAVAILABLE.",
+      "scope": "qjsd_cell",
+      "assumptions": [],
+      "dependencies": ["pciv-B0327-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/trajectory.rs",
+          "sha256": "cc9de3105e617a3f12263ed74a95eaba988a2338ef25165c79f4ca87b99d14f8",
+          "lines": [3, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_workbench/src/trajectory.rs",
+          "sha256": "cc9de3105e617a3f12263ed74a95eaba988a2338ef25165c79f4ca87b99d14f8",
+          "lines": [521, 524]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

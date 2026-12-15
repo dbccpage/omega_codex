@@ -1,0 +1,561 @@
+{
+  "batch_id": "B0402",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0402-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A provider reply is checked as raw octets before parsing. An oversized body hashes only the first limit-plus-one bytes and raises ReplyTooLarge.",
+      "scope": "provider reply bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/types.py",
+          "sha256": "071cdf3bb6f7379429de593900e7320de459a952868de7321a8f714b45af3353",
+          "lines": [
+            106,
+            140
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "provider response bytes must be C-contiguous"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Decoding temperature must lie from zero through two, top_p must lie above zero through one, and thinking is only disabled or adaptive.",
+      "scope": "decoding parameters",
+      "assumptions": [
+        "allow_fallbacks defaults false and require_parameters defaults true. Seed must be an exact integer."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/types.py",
+          "sha256": "071cdf3bb6f7379429de593900e7320de459a952868de7321a8f714b45af3353",
+          "lines": [
+            169,
+            199
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "QA evidence value objects are distinct from omega_engine_woland.domain.evidence, with authority None.",
+      "scope": "QA evidence package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/qa_evidence/__init__.py",
+          "sha256": "5f7068d765867ad5a8cf488ed7a9d0d9faeae1c8fda87494a832f6101d67270d",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Operations must not import the concrete QA receipt factory. The use case depends on QaReceiptPort and receives the factory from outside.",
+      "scope": "QA receipt factory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/qa_evidence/factory.py",
+          "sha256": "211a75a0e98e2f990dfdaba7f7f8dd71b9421471c7ed4e0ba8b4b2097fef9931",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The research package tells callers to import the canonical leaf modules.",
+      "scope": "research package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/__init__.py",
+          "sha256": "1a529d2675e1ea45ad0258a8fe26f1f3666c1a7c0af76eccfb37e2fca2f4cc86",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Human terminal authorization applies, and agents cannot self-authorize. The deny-only receipt check is host-owned, and ACCEPT stays fenced.",
+      "scope": "research authorization",
+      "assumptions": [
+        "AuthorityEffect is None."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/authorization.py",
+          "sha256": "5730217d8f36e096eee0e1cc6a47bcd2d058064242cbe7a1f83dd058afd3b87f",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Claim IR document schemas match claim_ir.yaml, with authority None.",
+      "scope": "claim IR",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/claim_ir.py",
+          "sha256": "087aa2b71afd7059843066434f7992525f478abac26f7154068afd640af835af",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ClaimNode is a declared research claim in the run graph, with authority None.",
+      "scope": "claim node",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/claim_node.py",
+          "sha256": "8901b995d585a7f0c8ab652504a9abe32c08f86946c24ffbb04c58156f45bbec",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-09",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A code plan requires authority None and refuses claims_global_green.",
+      "scope": "code plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/code_plan.py",
+          "sha256": "4556d6c621a5e8f04a0e1151181523e175a0c0de20ca2ac18698c9909a792939",
+          "lines": [
+            39,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "must not claim GlobalGreen"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The research dispatch profile binds candidate and propose to complete_task_turn. Any other route is PFP_ROUTE_UNBOUND.",
+      "scope": "research dispatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/dispatch_profile.py",
+          "sha256": "79564bbebaed422afb6b2028ed482fdce72d50c4329a7650ae0e9a75667c8758",
+          "lines": [
+            10,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "PFP_ROUTE_PROFILE_INVALID",
+        "PFP_ROUTE_PROFILE_UNSUPPORTED",
+        "PFP_ROUTE_UNBOUND"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Research repair workflows use closed domain enumerations, with authority None.",
+      "scope": "research enums",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/enums.py",
+          "sha256": "7ad24dc9c5ce7ae8dac8348a33e98d09d6853328b61097ffa070ca984052a883",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Research run-graph failures share one domain exception hierarchy, with authority None.",
+      "scope": "research errors",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/errors.py",
+          "sha256": "42026ef242493bdb43bc40bee0cc574f4fac59e08b9e62fbcf4ff0459c037b81",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An OEARS job moves DRAFT, QUALIFIED, FROZEN, RUNNING, PROPOSED, AWAITING_HUMAN, AUTHORIZED_APPLY, SNAPSHOTTED, then COMPLETE, FAILED, or UNDONE, with no auto-promote.",
+      "scope": "OEARS job",
+      "assumptions": [
+        "The transition table is decided by omega_woland::oears_job. The record must not claim GlobalGreen."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/job.py",
+          "sha256": "f43287ca9a15bf5e4ad171966fe9bd36e65afcf5efcaa25885abd6d13ecebdd7",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/job.py",
+          "sha256": "f43287ca9a15bf5e4ad171966fe9bd36e65afcf5efcaa25885abd6d13ecebdd7",
+          "lines": [
+            72,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A math skeleton captures headings, math, theorem-like environments, and claim-ledger rows. It does not prove, rank, or mint authority.",
+      "scope": "math skeleton",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/math_skeleton.py",
+          "sha256": "4c514424b89d23e46d61a43292a73e4abe9f85c3576093a22a221203f131487d",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ObligationNode is a proof or audit obligation in the run graph, with authority None.",
+      "scope": "obligation node",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/obligation_node.py",
+          "sha256": "63c7ca999b04b9e8cc617f2621b6e43f124e981d2577914d04fee30b0d7fffdd",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "PaperRunGraph is the typed aggregate for a research repair carrier, with fail-closed transition checks and authority None.",
+      "scope": "paper run graph",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/paper_run_graph.py",
+          "sha256": "ce6d186a222e57ed93e0f2063a5bb410a924d5a98df184a5edb0635ecedbd7cb",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A program profile is a pure domain model, and its authority_effect must be None.",
+      "scope": "program profile",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/program_profile.py",
+          "sha256": "c518ef66c3b697a82d89082c0ddb4519863a6524a5471e4a8f9da74996d87289",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/program_profile.py",
+          "sha256": "c518ef66c3b697a82d89082c0ddb4519863a6524a5471e4a8f9da74996d87289",
+          "lines": [
+            42,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A cloud job kind is lake, cargo, or panel, kill_domain is required, and auto_resume is forbidden. The receipt has authority None and must not claim GlobalGreen.",
+      "scope": "cloud kill dispatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/protocols.py",
+          "sha256": "72b55b955afd9c5f0340b3f0cf61e132f53a2cae9be12bb1edc2772ebf7173f1",
+          "lines": [
+            157,
+            223
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "auto_resume forbidden",
+        "must not claim GlobalGreen"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-19",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Stage route, increment pad, and claim queue ports raise a named unregistered error until a host binds them.",
+      "scope": "research ports",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/protocols.py",
+          "sha256": "72b55b955afd9c5f0340b3f0cf61e132f53a2cae9be12bb1edc2772ebf7173f1",
+          "lines": [
+            77,
+            77
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/protocols.py",
+          "sha256": "72b55b955afd9c5f0340b3f0cf61e132f53a2cae9be12bb1edc2772ebf7173f1",
+          "lines": [
+            107,
+            107
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/protocols.py",
+          "sha256": "72b55b955afd9c5f0340b3f0cf61e132f53a2cae9be12bb1edc2772ebf7173f1",
+          "lines": [
+            143,
+            143
+          ]
+        }
+      ],
+      "evidence": [
+        "STAGE_ROUTE_PORT_UNREGISTERED",
+        "INCREMENT_PAD_PORT_UNREGISTERED",
+        "CLAIM_QUEUE_PORT_UNREGISTERED"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0402-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A RunPlan is a value object of required stages and budgets, with authority None.",
+      "scope": "run plan",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/research/run_plan.py",
+          "sha256": "3d9072ce6ae5d5be3b62579386284e4a68c66bc040fba8889ef814b6573997d9",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

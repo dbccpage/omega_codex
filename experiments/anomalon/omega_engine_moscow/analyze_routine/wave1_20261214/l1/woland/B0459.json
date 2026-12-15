@@ -1,0 +1,422 @@
+{
+  "batch_id": "B0459",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0459-01",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Loop A is LLM-assisted and Loop B is LLM-free. Both carry AuthorityEffect None, and Stage 10 authorized_by stays None.",
+      "scope": "autopoietic swarm claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+          "sha256": "7ad0891c088f040d61ec1348339e557082a84566a45a3b02aad8573db7ee54a9",
+          "lines": [3, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+          "sha256": "7ad0891c088f040d61ec1348339e557082a84566a45a3b02aad8573db7ee54a9",
+          "lines": [22, 22]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-02",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This design does not claim post-consolidation test passes or a delivery gain from offline immune replay. The recorded offline delivery delta is zero.",
+      "scope": "autopoietic swarm claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+          "sha256": "7ad0891c088f040d61ec1348339e557082a84566a45a3b02aad8573db7ee54a9",
+          "lines": [24, 26]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Protected spans cannot be mutated. Newly mined rules enter as candidates and need the thymus gate before human review.",
+      "scope": "operad and immune handoff",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+          "sha256": "7ad0891c088f040d61ec1348339e557082a84566a45a3b02aad8573db7ee54a9",
+          "lines": [182, 182]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-04",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Promoted operand injection allows at most three operands, 1600 bytes each, 400 tokens each, and 1200 tokens in total.",
+      "scope": "PFP to operad handoff",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+          "sha256": "7ad0891c088f040d61ec1348339e557082a84566a45a3b02aad8573db7ee54a9",
+          "lines": [181, 181]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-05",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Signal 2 alone must stay diagnostic and must not lock down. A candidate operand is never injected. Gamma_2 above zero never becomes Resolved.",
+      "scope": "recomposition falsification gates",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+          "sha256": "7ad0891c088f040d61ec1348339e557082a84566a45a3b02aad8573db7ee54a9",
+          "lines": [502, 503]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-06",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Only human-promoted artifacts re-enter Loop A. A relapsed candidate is buried and blocked as a known regression.",
+      "scope": "Loop B to Loop A feedback",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+          "sha256": "7ad0891c088f040d61ec1348339e557082a84566a45a3b02aad8573db7ee54a9",
+          "lines": [184, 184]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-07",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The roadmap carries AuthorityEffect None and a null authorizer. A plan is not a receipt, and a milestone has a receipt only after it is built and run.",
+      "scope": "roadmap v013 through v025",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/07_roadmap_v013_v025.md",
+          "sha256": "e6e92734cff113dba415358cf9164597439f9968e2bb0a0c4cd185107646fa4c",
+          "lines": [3, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/07_roadmap_v013_v025.md",
+          "sha256": "e6e92734cff113dba415358cf9164597439f9968e2bb0a0c4cd185107646fa4c",
+          "lines": [13, 17]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-08",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Named residuals RQ-WOL-04, DX1, OBS-04, OBS-11, CHAL-12, and NEXT-W-1 stay open unless a separate receipt discharges one obligation.",
+      "scope": "roadmap open obligations",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/07_roadmap_v013_v025.md",
+          "sha256": "e6e92734cff113dba415358cf9164597439f9968e2bb0a0c4cd185107646fa4c",
+          "lines": [19, 20]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-09",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Woland output stays non-authorizing. Replaying a consumed grant, or using an expired, revoked, or wrong-scope grant, must refuse and write nothing.",
+      "scope": "roadmap v024 authority boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/07_roadmap_v013_v025.md",
+          "sha256": "e6e92734cff113dba415358cf9164597439f9968e2bb0a0c4cd185107646fa4c",
+          "lines": [286, 299]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-10",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Final source retirement must block on a live import, a dangling document link, a missing fixture, or a weakened historical coverage check.",
+      "scope": "roadmap v025 retained-source release",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/07_roadmap_v013_v025.md",
+          "sha256": "e6e92734cff113dba415358cf9164597439f9968e2bb0a0c4cd185107646fa4c",
+          "lines": [319, 321]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-11",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The falsifier is advisory. Model agreement and passing generated programs do not establish correspondence to the frozen mathematical claim.",
+      "scope": "swarm3 five-seat runner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [7, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-12",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Default runs do not execute generated code. The harness is not a sandbox, and removing the API key does not isolate the filesystem or parent process.",
+      "scope": "swarm3 execution option",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [10, 15]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-13",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A problem that names no family, two families, or a missing family file is refused before any key is read. No run changes a DAG status or merges.",
+      "scope": "swarm3 family dispatch",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [17, 17]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [37, 38]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-14",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "A narrowed statement is a new version and never closes the original. Running out of rounds is not a refutation.",
+      "scope": "swarm3 record vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [45, 47]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-15",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The harness accepts only the axioms propext and Quot.sound. It does not audit every declaration or the natural-language statement.",
+      "scope": "swarm3 Lean audit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [112, 115]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-16",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "There is no automatic established promotion. Exit 0 does not mean the mathematical claim is established, and reviewed does not mean accepted.",
+      "scope": "swarm3 verdicts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [132, 141]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-17",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The run receipt is replaced whole, never torn. Runs do not resume, and a crashed run is restarted.",
+      "scope": "swarm3 receipt swap",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/README.md",
+          "sha256": "70e524c3f7641b7fbaf94735a8dd87e82458c4b75d6e5f39a06d08422636f593",
+          "lines": [150, 152]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-18",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This directory is not a Cargo package and does not replace a quantum simulator. A passing test is evidence for that finite example only.",
+      "scope": "v0000 code directory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/code/README.md",
+          "sha256": "008765ec990fe6844adea67fcafdc97ea73a1c5e0fe9386f29675bd2ae5e78ae",
+          "lines": [3, 5]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0459-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The finite checks use exact rational arithmetic and ValueError refusals. They do not compile the archived Mathlib sketch and do not call a quantum device.",
+      "scope": "v0000 finite test notes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/code/tests/README.md",
+          "sha256": "a32545eab74eee8266ebfdb1f013ee0837eefb1e1c66c8c298cc1d28d4c6568a",
+          "lines": [10, 10]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+      "lines": [28, 28],
+      "kind": "hype",
+      "note": "Calls split crates sovereign primitives."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/05_autopoietic_swarm_architecture_and_prompts.md",
+      "lines": [59, 59],
+      "kind": "hype",
+      "note": "Section title brands the topology as sovereignty."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/v0000/code/tests/README.md",
+      "lines": [6, 7],
+      "kind": "stale_path",
+      "note": "Commands point at experiments/qm_reasoner, not this woland v0000 tree."
+    }
+  ]
+}

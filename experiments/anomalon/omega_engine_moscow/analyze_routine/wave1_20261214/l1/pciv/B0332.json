@@ -1,0 +1,428 @@
+{
+  "batch_id": "B0332",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0332-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "JSONL ingestion refuses a path outside the root, a rewritten prefix, or a record larger than the byte budget.",
+      "scope": "JsonlTelemetrySource",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "ccc4d20399c148965b2f50cd6d1905d2d1b045ea87bff975d8bb49e42fd2767c",
+          "lines": [16, 47]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-02",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A line without a terminating newline is not committed, and a checkpoint offset must match the stored offset.",
+      "scope": "telemetry commit boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "ccc4d20399c148965b2f50cd6d1905d2d1b045ea87bff975d8bb49e42fd2767c",
+          "lines": [48, 107]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A candidate id is minted only after distinct witness support meets the required count, and custody is Candidate with authority None.",
+      "scope": "SqliteMetabolismStore",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "ccc4d20399c148965b2f50cd6d1905d2d1b045ea87bff975d8bb49e42fd2767c",
+          "lines": [122, 146]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-04",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The same observation with a different checker or witness digest raises OBSERVATION_IDENTITY_CONFLICT.",
+      "scope": "metabolism witness identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "ccc4d20399c148965b2f50cd6d1905d2d1b045ea87bff975d8bb49e42fd2767c",
+          "lines": [118, 123]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This projection copy verifies sequence, previous digest, and event digest, and names only four corruption codes.",
+      "scope": "verified_projection corruption set",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/infrastructure/verified_projection.py",
+          "sha256": "31e7e673dfc278cb57bdacbfb1f746e855644dca3066598ab83ecd6a6c51271a",
+          "lines": [1, 34]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["It imports RecoveredProjections from infrastructure.persistence."]
+    },
+    {
+      "id": "pciv-B0332-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Phi1 is the exact weighted ell-1 distance from omega to the image of d0, certified by a zero-gap dual witness.",
+      "scope": "prompt cochain profile",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [5, 7]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Active curvature Gamma2 is the ell-1 norm of d1 omega, and a positive value means no 0-cochain rewrite clears the defect.",
+      "scope": "cochain closure",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [8, 9]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The trichotomy statuses are Exact, ClosedResidual, and ActiveClosureFailure.",
+      "scope": "DER-54 trichotomy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [47, 51]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Positive Gamma2 is ActiveClosureFailure and halts retries; zero Phi1 is Exact; otherwise the status is ClosedResidual.",
+      "scope": "evaluate_1cochain classification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [199, 208]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Matrix entries must be exact ints or Fractions, weights must be positive and match the C1 dimension, and floats are refused.",
+      "scope": "cochain exactness fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [164, 230]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A Phi1 dual certificate requires primal feasibility, the dual bound, a zero circulation, and a zero duality gap.",
+      "scope": "verify_phi1_dual_certificate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [313, 336]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A complex is admitted only when d1 is present, the shapes compose, and d1 composed with d0 is exactly zero.",
+      "scope": "verify_cochain_complex",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [498, 518]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-13",
+      "kind": "design_decision",
+      "modality": "implementation",
+      "statement": "Syndrome evaluation always stores xi as zero rather than computing a third obstruction coordinate.",
+      "scope": "CochainSyndromeResultV1 export",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [214, 214]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-14",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "On a ten-node chain with ceiling 10, the test requires weights one-half to the hop for hops 1 through 5 and excludes hops 6 and above.",
+      "scope": "transitive immunity attenuation test",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+          "sha256": "b1e3a78fbfa1cabf1990957966bc5ab1b3c094a9334405e585560d922f2506df",
+          "lines": [53, 95]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "When several paths reach an ancestor, attenuation uses the shortest hop, not a longer path.",
+      "scope": "transitive immunity shortest hop",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+          "sha256": "b1e3a78fbfa1cabf1990957966bc5ab1b3c094a9334405e585560d922f2506df",
+          "lines": [115, 138]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-16",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Negative or boolean hop ceilings are refused, and pretend_as_new_origin raises HORIZON_RESET_PROHIBITED.",
+      "scope": "transitive immunity parameter fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+          "sha256": "b1e3a78fbfa1cabf1990957966bc5ab1b3c094a9334405e585560d922f2506df",
+          "lines": [140, 155]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-17",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Zero-width characters inside a seed, adjacent to its boundaries, or inside the initial seed are refused.",
+      "scope": "seed fence unicode controls",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+          "sha256": "b1e3a78fbfa1cabf1990957966bc5ab1b3c094a9334405e585560d922f2506df",
+          "lines": [272, 339]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-18",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Exact means both Phi1 and Gamma2 are zero and retries continue; active closure failure sets Gamma2 to 3 and halts retries.",
+      "scope": "DER-54 trichotomy tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+          "sha256": "b1e3a78fbfa1cabf1990957966bc5ab1b3c094a9334405e585560d922f2506df",
+          "lines": [472, 525]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0332-19",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A tampered dual witness, a broken dual bound, or a misreported Phi1 is refused by the certificate check.",
+      "scope": "dual witness tamper tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+          "sha256": "b1e3a78fbfa1cabf1990957966bc5ab1b3c094a9334405e585560d922f2506df",
+          "lines": [618, 670]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0332-X01",
+      "statement": "AdmittedComplexV1.phi1 is the ell-1 mass of the composition residual, while syndrome Phi1 is the distance from omega to the image of d0.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [499, 524]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/profile/cochain_profile.py",
+          "sha256": "b62d60bee9ecfd0e846b5353e70c4c4c27b3e4f4fea5808172b90167d962867f",
+          "lines": [5, 7]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0332-X02",
+      "statement": "The ten-node test excludes hops 6 and above at ceiling 10, while Lamarckian Rule 3 keeps attenuation through hop 10.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+          "sha256": "b1e3a78fbfa1cabf1990957966bc5ab1b3c094a9334405e585560d922f2506df",
+          "lines": [63, 92]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/domain/lamarckian.py",
+          "sha256": "b574d0e641a225c27f0039fd8bd84380b36ecc0909b6ae69f05953bfac24d4f8",
+          "lines": [9, 9]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/anomalon_main/tests/falsifiers/test_adversarial_m3_immunity_cochain.py",
+      "lines": [46, 48],
+      "kind": "boilerplate",
+      "note": "Section banner only."
+    }
+  ]
+}

@@ -1,0 +1,3039 @@
+{
+  "batch_id": "B0345",
+  "structure": "root_notes",
+  "records": [
+    {
+      "id": "root_notes-B0345-01",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A day's milestone closes only when its executable check passes with zero floats, zero sorry or custom Lean axioms, and AuthorityEffect None.",
+      "scope": "experiments/pfp day milestones from v0.0 to v1.0RC",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            5,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-02",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Operads calls immune checks only through a fail-closed ImmuneScreenPort, with no silent fallback when the immune host is absent.",
+      "scope": "operads to eis boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            31,
+            31
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            22,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-03",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Prompt-civilization candidates enter operads only as untrusted PROPOSED or CANDIDATE records checked against C_10, arity, and dual-control fixtures.",
+      "scope": "pciv intake into operads",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            32,
+            32
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            38,
+            38
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-04",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Operads enforces AgentSlice confinement and orthogonal four-wing boundaries over composed trees.",
+      "scope": "actors and operads confinement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            33,
+            33
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            57,
+            57
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-05",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The four actor wings are Techne, Panepistimion, Ooutwire, and Thanatos, each with a non-empty licensed operation set.",
+      "scope": "experiments/pfp actors AgentSlice manifests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            70,
+            70
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            56,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-06",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Institutions consumes AuthorityEffect-None DeliberationReceipt chains, and operads never confers institutional authority.",
+      "scope": "institutions boundary with operads",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            34,
+            34
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            73,
+            73
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-07",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The workflows execution tape uses the eight-letter DDC alphabet E, R, C, I, Lambda, D, M, and T.",
+      "scope": "experiments/pfp workflows DDC tape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            35,
+            35
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            104,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-08",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Workflows executes checked planar OpResolver plans and persists append-only replay ledgers.",
+      "scope": "experiments/pfp workflows execution",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-07"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            35,
+            35
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            103,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-09",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Swapping two distinct subcolours of one base colour must yield OI5_REFINES or COLOUR_MISMATCH in Python and Rust.",
+      "scope": "operads subcolour refinement exit check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            56,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-10",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "A missing immune host or empty thymus evidence must return a typed refusal and make zero constructive executor calls.",
+      "scope": "eis ImmuneScreenPort falsifier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            64,
+            64
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-11",
+      "kind": "law",
+      "modality": "design",
+      "statement": "An undeclared enum variant or an unlicensed operation must fail the drift or confinement gate with exit code 1.",
+      "scope": "operad type registry and actors manifests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            72,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-12",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Rust emits the ordered OperadPlan, and Python callbacks must not take tree validation back from Rust.",
+      "scope": "workflows host execution",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            77,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-13",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Truncating the final entry of a receipt log must trigger a typed integrity refusal.",
+      "scope": "append-only receipt logs",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            80,
+            80
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            103,
+            103
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            108,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-14",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "StructureBench outcomes are SATISFIED, VIOLATED, UNVERIFIABLE, or NOT_APPLICABLE.",
+      "scope": "structurebench constraint evaluator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            85,
+            85
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-15",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "is_clean rejects any UNVERIFIABLE outcome or vacuous pass, and bot self-promotion returns AUTHORITY_VIOLATION.",
+      "scope": "structurebench and pciv promotion",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-14"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            85,
+            88
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-16",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Promotion beyond experiments/pfp requires zero floats, zero sorry or custom axioms, parity, AuthorityEffect None, and claim-ledger parity.",
+      "scope": "exit from experiments/pfp into dag, root Lean, or root Rust",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            100,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-17",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This roadmap does not support completion of Day 2 through Day 7, live sibling-pillar execution, or production cutover.",
+      "scope": "02_roadmap claim boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            115,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-18",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Day-1 independent verification across docs, Lean, Python, Rust, the paper, and the claim ledger is still required.",
+      "scope": "v0.0 operads kernel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            117,
+            117
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-19",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The sibling-pillar plans are PROPOSED and await human review, with no execution started.",
+      "scope": "eis, pciv, actors, institutions, and workflows plans",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            5,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-20",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Each sibling reconstruction uses zero floats, import-Init Lean 4.33.0, offline zero-dependency Rust, and AuthorityEffect None.",
+      "scope": "experiments/pfp sibling pillar layout",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            7,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-21",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Thymus negative selection admits a detector only after a sealed benign panel yields zero false positives.",
+      "scope": "eis thymus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            19,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-22",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The two-signal danger gate blocks lockdown unless both a syntactic signal and an independent danger signal are present.",
+      "scope": "eis danger_gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            20,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-23",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Allosteric quorum requires at least two independent detectors before escalation.",
+      "scope": "eis allostery",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            21,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-24",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Which Rust crate is primary, pfp_immune or omega_epistemic_immune_system, remains open when their error enums differ.",
+      "scope": "eis Rust crate choice",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            25,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-25",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "A prompt lineage DAG must stay acyclic, and prior generations must not be mutated.",
+      "scope": "pciv lineage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            37,
+            37
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-26",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Held-out merge requires exact rational scoring, a held-out pass, and non-regression before a promotion packet is emitted.",
+      "scope": "pciv held-out merge gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            39,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-27",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The cemetery append-only records an abandoned mutation and its killing counterexample so that path is not silently re-proposed.",
+      "scope": "pciv negative-result register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            40,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-28",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Whether pciv should ingest experiments/pfp/pfp_data as its initial v0.0 replay corpus is undecided.",
+      "scope": "pciv v0.0 corpus",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            43,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-29",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Core actor runtime stays domain-generic, and lore tokens in core modules fail the static purity check.",
+      "scope": "actors base runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            55,
+            55
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            60,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-30",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A specialization may only narrow a base seat; adding an unlicensed operation or colour is refused as slice widening.",
+      "scope": "actors narrowing checker",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-04"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            59,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-31",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Whether seats are four generic wings or a Woland 22-seat table isolated under actors/profiles is undecided.",
+      "scope": "actors seat taxonomy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            61,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-32",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The human promotion firewall refuses any non-human or unsigned transition into PROMOTED.",
+      "scope": "institutions promotion state machine",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            74,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-33",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Council quorum requires independent seats and distinct wings, and identical witness digests are rejected.",
+      "scope": "institutions anti-capture checks",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            75,
+            75
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            78,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-34",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The canonical human attestation envelope for HUMAN_CONSENT_REQUIRED is undecided.",
+      "scope": "institutions human sign-off",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            79,
+            79
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-35",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Workflow migration starts with read-only three-tier triage, and Tier C historical runs are never copied.",
+      "scope": "wf01 through wf57 triage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            92,
+            99
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-36",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Bounded repair decrements a monotone budget and halts when fuel is exhausted, with no silent reset.",
+      "scope": "workflows fuel controller",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            105,
+            105
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            108,
+            108
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-37",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Every verifier verdict must bind to the SHA-256 of the frozen candidate bytes and the isolated answer packet.",
+      "scope": "workflows commit-reveal custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            106,
+            106
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-38",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The fifteen-workflow Tier A list must be confirmed before the triage ledger is authored.",
+      "scope": "workflows Tier A selection",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-35"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            109,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-39",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The recommended sequence is operads first, then eis, workflows, actors, pciv, and institutions.",
+      "scope": "cross-pillar implementation order",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            115,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-40",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Prompt, packet, stage, and mode are orthogonal, and none of them by itself is mathematical acceptance.",
+      "scope": "PFP four-axis separation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            23,
+            23
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            41,
+            41
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-41",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The four bounded regimes are observational, opaque normalizer, undecidable, and fence-only.",
+      "scope": "omega_engine_pfp regimes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            30,
+            31
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-42",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "CarrierOrigin states CarrierOriginStatus, seven ProtoSupport obligations, Simplex1, distinguishability, and nilpotent composition.",
+      "scope": "004_oepfp CarrierOrigin.lean",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            33,
+            33
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-43",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "When screened predicate P differs from executed predicate E, a self-panel pass can still fire on a self record.",
+      "scope": "ThymusScreening Lemma C negative control",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            34,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-44",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "The default pharmacy catalog path is absent, so resolution must fail closed as CATALOG_MISSING.",
+      "scope": "caller_feedback pharmacy path",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            42,
+            42
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            42,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-45",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "NativeImmuneFenceRenderer reads a v1 error field on a v2 refusal envelope.",
+      "scope": "immune fence envelope decode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            43,
+            43
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            43,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-46",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Budget code can book transport errors as zero micro-USD and default missing token counts to zero.",
+      "scope": "model backend accounting",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            44,
+            44
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            44,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-47",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "A pilot grader accepted REFUSED status as a pass, and prompt lineage stayed empty in receipts.",
+      "scope": "pilot_runner refusal separation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            45,
+            45
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            45,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-48",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Pilots 001 and 002 graded prompt words by regex, unlike pilot 003 blind exact-arithmetic grading.",
+      "scope": "pilot evaluator leakage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            46,
+            46
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            46,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-49",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Prompt docs cited version 1.0.3 while the selector used 1.0.4, without a content-addressed pin.",
+      "scope": "prompt version drift",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            47,
+            47
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            47,
+            47
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-50",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Retired pilot corpora and unmigrated historical tests are not bulk-copied and stay pinned by SHA only.",
+      "scope": "004_oepfp migration exclusions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            60,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-51",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Checkpoint C-01 asks whether the shared turn and packet core lives in workflows or a new protocol pillar.",
+      "scope": "protocol core placement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            68,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-52",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Checkpoint C-02 asks whether ThymusScreening Lemma C is ported into eis Lean or left in 004_oepfp.",
+      "scope": "Lemma C placement",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-43"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            69,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-53",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Checkpoint C-03 asks whether actors, institutions, and workflows need full seven-day plans before any execution.",
+      "scope": "plan depth before execution",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            70,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-54",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Checkpoint C-04 records the root fugu runner as removed, with combined records kept in experiments/pfp/pfp_data.",
+      "scope": "fugu runner placement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            71,
+            71
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-55",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This protocol review does not support implementing the legacy runtime under experiments/pfp or promoting it into the DAG.",
+      "scope": "07_oepfp claim boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            78,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-56",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Proposal Fidelity Protocol keeps generation, transport, host checking, immune screening, lineage, and human promotion separated.",
+      "scope": "PFP purpose in omega_codex_1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            11,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-57",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "World A is the deposited experiments/pfp archive, and its Cargo workspace is isolated from root code/rust.",
+      "scope": "three-world reconciliation, World A",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            17,
+            17
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-58",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "World B is the live code/rust workspace of protocol, runtime, core, and checks crates.",
+      "scope": "three-world reconciliation, World B",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            18,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-59",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "World C external Anomalon packages are absent from root Cargo and must not be assumed to compile at repo root.",
+      "scope": "three-world reconciliation, World C",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            19,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-60",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Canonical planning retires pre-deposit assumptions that named README, actors, institutions, and Lean paths exist on disk.",
+      "scope": "plans 00 through 07 path assumptions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            23,
+            26
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-61",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Deposited eis, operads, and pciv trees are populated overlays, not untouched README placeholders.",
+      "scope": "experiments/pfp dual-origin trees",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            27,
+            27
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-62",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Actor and institution duties are mapped through ops/adversary and governance because those pillar directories are absent.",
+      "scope": "actors and institutions relocation",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-60"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            39,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-63",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Two plan files are rejected: a superseded pre-PR task prompt and a point-in-time eis/pciv review snapshot.",
+      "scope": "experiments/pfp/plans retention",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            51,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-64",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "pfp_data keeps seven verified artifacts, expands nine witness or lineage files, and rejects nineteen failed or unverified logs.",
+      "scope": "experiments/pfp/pfp_data partition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            53,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-65",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "NO_RESPONSE, TIMEOUT, JSON_DECODE_ERROR, and completed runs with empty hv_keys are not authoritative evidence.",
+      "scope": "pfp_data rejected logs",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-64"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            66,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-66",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Five layers separate contracts and replay, the sovereign host, exact math, immunity and learning, and a thin Python firewall.",
+      "scope": "canonical five-layer topology",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            78,
+            116
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-67",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Every result holds only on declared Terms and is backed by a content-addressed Receipt.",
+      "scope": "all five PFP layers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            120,
+            120
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-68",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "No agent, daemon, or model reply may self-certify or move a candidate to PROMOTED or ACCEPT.",
+      "scope": "human promotion firewall across Python, Rust, and EIS",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-32"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            121,
+            121
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-69",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Models may only propose typed payloads; the host strips forbidden expected-answer keys and computes the verdict.",
+      "scope": "untrusted proposer versus sovereign host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            122,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-70",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Live sandbox code returns IsolationUnavailable on both POSIX and Windows until full OS isolation exists.",
+      "scope": "code/rust/protocol/sandbox",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            123,
+            123
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            167,
+            167
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-71",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "New emissions should use omega-canonical-v1 and rfc8785-jcs, keeping the two older JSON profiles as legacy decoders.",
+      "scope": "symbol-host canonical encodings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            127,
+            129
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-72",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Immune-fence rendering allows at most three items and 2048 bytes, and it binds a catalog SHA-256 without copying fixtures.",
+      "scope": "symbol_host_runtime immune_fence prompt rendering",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            132,
+            132
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-73",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Seven committee defects in wf0001 through wf0005 remain open, including premature HOST_ACCEPTED on wrong sums.",
+      "scope": "experiments/pfp/pfp/workflows wf0001-wf0005",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            139,
+            139
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-74",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Live Rust pfp_operads has forty-two workflow modules, and wf19, wf41, and wf51 are still absent there.",
+      "scope": "workflow family Rust coverage",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            142,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-75",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Pass-one mining must not supply target answers; numerical guidance is forbidden outside a verbatim Quote.found_in.",
+      "scope": "pfp_operads mining",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            145,
+            145
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-76",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Tier-three funnel replay fails closed when the pinned Lean compiler or the print-axioms report is missing or inadmissible.",
+      "scope": "funnel survivor replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            146,
+            146
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-77",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Authoritative checks must stay exact, but live prompt, driver, and skill-garden code still parses f64.",
+      "scope": "exact arithmetic versus diagnostic floats",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            150,
+            155
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-78",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "driver next_prompt emits residual colours RED, BLUE, and RED_BLUE, which prompt validation rejects outside Open, Closed, and Exact.",
+      "scope": "driver versus prompt_artifact colour check",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            154,
+            154
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-79",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Across twenty-four graded WF52 attempts, none were free of mathematical errors, and the sidecar receipt points at a moved binary.",
+      "scope": "wf52_finite_qm_benchmark",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            162,
+            162
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-80",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Offline, the regulated EIS-PCIV arm equals direct public checks on every WF53 task and policy, a zero delivery delta.",
+      "scope": "wf53_industry_replacement_benchmark",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            163,
+            163
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-81",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "In the six-arm sealed curriculum replay, full-loop holdout accuracy equals PFP alone, a zero holdout delta.",
+      "scope": "GUEST_SHOWCASE_V1RC",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            164,
+            164
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-82",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "Recorded swarm experiments measured a -0.001 delta for in-prompt guidance versus +0.268 for deterministic host enforcement.",
+      "scope": "in-prompt versus host enforcement controls R2-R4",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            165,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-83",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "A 14.30x lexical compression ratio is not semantic evidence, and an empty output was previously marked passed.",
+      "scope": "COPP-v2-COMPACT lexical compression",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            166,
+            166
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-84",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Engineering order is path hygiene, exactness repairs, workflow-family completion, then pillar and Woland expansion.",
+      "scope": "omega_codex_1 ordered slices",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            175,
+            184
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-85",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Non-promoted operands are skipped with a silent continue instead of an UnpromotedOperandRefused diagnostic.",
+      "scope": "symbol_host_runtime operand filter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            178,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-86",
+      "kind": "obstruction",
+      "modality": "design",
+      "statement": "Signal-2-alone defensive lockdown is still live and must be gated by the two-signal independence check.",
+      "scope": "EIS pfp_turn_loop and pfp_immune decide",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-22"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            180,
+            180
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-87",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "This canonical note is an internal synthesis and roadmap, not an executable gate or promotion decision.",
+      "scope": "03_pfp document authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            5,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-88",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Decisions D-01 through D-05 remain open on sequencing, Rust home, Tier A focus, package split, and promotion criteria.",
+      "scope": "post-deposit human rulings",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            194,
+            194
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-89",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Crate-ownership ruling D-wo_005-1 stays proposed, and all nine crate-pair rulings are unruled.",
+      "scope": "Rust crate ownership",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            50,
+            50
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            195,
+            195
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-90",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "EIS and PCIV still need telemetry sign-off, Python-fallback retirement, a WF52 re-pin, and typed canon enums.",
+      "scope": "EIS and PCIV open decisions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            197,
+            197
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-91",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "Whether new pfp_task_turn emissions leave sorted_ascii_json for omega-canonical-v1 and rfc8785-jcs is undecided.",
+      "scope": "P5 encoding migration",
+      "assumptions": [],
+      "dependencies": [
+        "root_notes-B0345-71"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            198,
+            198
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-92",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "This architecture note does not support cargo, pytest, or lake pass verdicts, live accuracy gains, or DAG promotion.",
+      "scope": "03_pfp claim boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            205,
+            205
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-93",
+      "kind": "open_question",
+      "modality": "design",
+      "statement": "The next stated test is offline cargo test on the named crates, then targeted pytest under experiments/pfp.",
+      "scope": "baseline verification still unrun in this note",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            207,
+            207
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-94",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Day 3 plans to extend binary polarity to CONSTRUCTIVE, INTERROGATIVE, CORRECTIVE, and GATE.",
+      "scope": "operads polarized vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            59,
+            59
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "root_notes-B0345-95",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The v1.0RC register must keep unclosed items, including symmetric operads, live transports, and asymmetric cross-party signing.",
+      "scope": "operads non-claim register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            95,
+            95
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "root_notes-B0345-x01",
+      "statement": "Sibling plans call eis, pciv, actors, institutions, and workflows README placeholders, while the canonical note says actors and institutions are absent and eis, operads, and pciv are populated overlays.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            12,
+            12
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            31,
+            31
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            49,
+            49
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            66,
+            66
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            85,
+            85
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            123,
+            123
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            25,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0345-x02",
+      "statement": "The protocol review cites education/9_omega_engine_documentation/004_oepfp, which the canonical architecture marks as a historical path moved under education/0_anomalon_repo.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            7,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            14,
+            14
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            26,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0345-x03",
+      "statement": "The sibling plan cites institutional_dark_age and institutional_knowledge_transfer READMEs that the canonical note marks absent on disk.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            70,
+            70
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            25,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0345-x04",
+      "statement": "The protocol review says pfp_data holds 33 files and the fugu runner removal is done, while the canonical note counts 35 pfp_data files and marks fugu as a historical moved path.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            55,
+            55
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+          "sha256": "6b503d5b7ae6efad9133e6da82e0951feb2ee26ffc0611cc08355c06477c0190",
+          "lines": [
+            79,
+            79
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            17,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0345-x05",
+      "statement": "The roadmap treats the v0.0 operad kernel as the current slice still to establish, while the canonical note preserves that Day-1 kernel as already verified.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            41,
+            48
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            38,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root_notes-B0345-x06",
+      "statement": "Roadmap and sibling plans place actor and institution boundaries in experiments/pfp/actors and institutions, which the canonical note remaps to ops/adversary and governance.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+          "sha256": "ee9acf0510c3c724c412da7965c8932102fa4afd37d883ebebf06b96d5f1bdc9",
+          "lines": [
+            33,
+            34
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+          "sha256": "b3a32a029a8aed2c8b072d9b6b9f66a774b7d0dd0a7d7dc82351b169f988ab84",
+          "lines": [
+            47,
+            74
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+          "sha256": "c99977a3e871236af07ed29c5369f3cc3fe8c6d45e869dc0a1aba3efbb440733",
+          "lines": [
+            39,
+            39
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+      "lines": [
+        11,
+        27
+      ],
+      "kind": "boilerplate",
+      "note": "Mermaid diagram repeats the sibling boundary table."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+      "lines": [
+        31,
+        35
+      ],
+      "kind": "stale_path",
+      "note": "Relative README links assume a pfp/plans location, not this omega_engine_moscow path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+      "lines": [
+        112,
+        114
+      ],
+      "kind": "boilerplate",
+      "note": "Claim-discipline preamble stating what the roadmap supports."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_roadmap_v0_to_v1rc.md",
+      "lines": [
+        116,
+        116
+      ],
+      "kind": "boilerplate",
+      "note": "Narrowest-claim sentence restates the milestone and boundary records."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        1,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Title and AuthorityEffect or GenesisEffect header with no extra rule."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        12,
+        12
+      ],
+      "kind": "superseded",
+      "note": "Placeholder-only eis state is retired by the canonical disk review."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        16,
+        16
+      ],
+      "kind": "stale_path",
+      "note": "Local 009_oeeis link uses education/9_omega_engine_documentation, later marked moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        31,
+        31
+      ],
+      "kind": "superseded",
+      "note": "Placeholder-only pciv state is retired by the canonical disk review."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        36,
+        36
+      ],
+      "kind": "stale_path",
+      "note": "Local 010_oepciv link uses education/9_omega_engine_documentation, later marked moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        49,
+        49
+      ],
+      "kind": "superseded",
+      "note": "Placeholder-only actors state is retired; the canonical note says actors/ is absent."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        53,
+        53
+      ],
+      "kind": "stale_path",
+      "note": "Local 011 and 012 links use education/9_omega_engine_documentation, later marked moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        66,
+        66
+      ],
+      "kind": "superseded",
+      "note": "Placeholder-only institutions state is retired; the canonical note says institutions/ is absent."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        70,
+        70
+      ],
+      "kind": "stale_path",
+      "note": "Cites institutional README paths the canonical note marks ABSENT_ON_DISK."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        71,
+        71
+      ],
+      "kind": "stale_path",
+      "note": "Local 013_oegov link uses education/9_omega_engine_documentation, later marked moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        85,
+        85
+      ],
+      "kind": "superseded",
+      "note": "Placeholder-only workflows state is retired by the deposited workflow tree described in the canonical note."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        90,
+        90
+      ],
+      "kind": "stale_path",
+      "note": "Local 004 and 019 links use education/9_omega_engine_documentation, later marked moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        120,
+        122
+      ],
+      "kind": "boilerplate",
+      "note": "Claim-discipline summary of what the sibling plan supports."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        123,
+        123
+      ],
+      "kind": "superseded",
+      "note": "Claims the five pillars hold only placeholder READMEs; the canonical note says that disk claim is stale."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/02_sibling_pillars_migration_plans.md",
+      "lines": [
+        124,
+        125
+      ],
+      "kind": "boilerplate",
+      "note": "Narrowest-claim and next-step sentences restate open questions already recorded."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+      "lines": [
+        1,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Title and AuthorityEffect or GenesisEffect header."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+      "lines": [
+        7,
+        7
+      ],
+      "kind": "stale_path",
+      "note": "holds_on cites education/9_omega_engine_documentation/004_oepfp, which the canonical note marks moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+      "lines": [
+        14,
+        14
+      ],
+      "kind": "stale_path",
+      "note": "Inventory link targets education/9_omega_engine_documentation/004_oepfp, later marked moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+      "lines": [
+        33,
+        34
+      ],
+      "kind": "stale_path",
+      "note": "Lean module links use the education/9 tree that the canonical note marks moved."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+      "lines": [
+        40,
+        40
+      ],
+      "kind": "stale_path",
+      "note": "Defect section links 004_oepfp under education/9_omega_engine_documentation."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+      "lines": [
+        75,
+        77
+      ],
+      "kind": "boilerplate",
+      "note": "Claim-discipline summary of what the protocol review supports."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/07_oepfp_protocol_core_review_and_plan.md",
+      "lines": [
+        79,
+        80
+      ],
+      "kind": "boilerplate",
+      "note": "Narrowest-claim and next-step sentences restate the review boundary and checkpoints."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+      "lines": [
+        1,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Title and AuthorityEffect or GenesisEffect header."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+      "lines": [
+        5,
+        5
+      ],
+      "kind": "stale_path",
+      "note": "Inspection terms name a machine-local omega_codex_1 checkout path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+      "lines": [
+        202,
+        204
+      ],
+      "kind": "boilerplate",
+      "note": "Claim-hygiene summary of what the canonical note supports."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/03_pfp_canonical_architecture_and_plan.md",
+      "lines": [
+        206,
+        206
+      ],
+      "kind": "boilerplate",
+      "note": "Narrowest-claim sentence restates the architecture and open seams."
+    }
+  ]
+}

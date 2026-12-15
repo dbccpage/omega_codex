@@ -1,0 +1,470 @@
+{
+  "batch_id": "B0401",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0401-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "An admitted carrier is degree one, and every declared edge has one source span. A source span does not prove the prompt's meaning. The caller authors the encoding.",
+      "scope": "projection carrier",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/projection.py",
+          "sha256": "bdd99ef5245b3d9ffc480893e93239357dcd4331f4f3daed37b4430ab039898b",
+          "lines": [
+            1,
+            6
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Prompt bytes must fit an exact ceiling from 1 through 1048576. A longer prompt is PROMPT_BOUND_EXCEEDED and is never silently truncated.",
+      "scope": "prompt bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/projection.py",
+          "sha256": "bdd99ef5245b3d9ffc480893e93239357dcd4331f4f3daed37b4430ab039898b",
+          "lines": [
+            74,
+            80
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "PROMPT_BOUND_EXCEEDED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A carrier has 2 to 32 distinct nodes, 1 to 64 edges, and at most 64 faces. Tetrahedra or four-simplices are CARRIER_DEGREE_UNLICENSED.",
+      "scope": "carrier degree",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0401-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/projection.py",
+          "sha256": "bdd99ef5245b3d9ffc480893e93239357dcd4331f4f3daed37b4430ab039898b",
+          "lines": [
+            89,
+            104
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "CARRIER_DEGREE_UNLICENSED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Edges and faces must be unique and ascending. Every face edge must be declared, and every declared edge needs one in-order UTF-8 source span.",
+      "scope": "source spans",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/projection.py",
+          "sha256": "bdd99ef5245b3d9ffc480893e93239357dcd4331f4f3daed37b4430ab039898b",
+          "lines": [
+            141,
+            184
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "MISSING_FACE_BOUNDARY",
+        "source span splits a UTF-8 character"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An adapter loss ledger with the wrong envelope, authority, entry count, or digest is LossLedgerTampered.",
+      "scope": "adapter loss ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/projection.py",
+          "sha256": "bdd99ef5245b3d9ffc480893e93239357dcd4331f4f3daed37b4430ab039898b",
+          "lines": [
+            446,
+            464
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "LossLedgerTampered: invalid ledger envelope",
+        "LossLedgerTampered: count or digest mismatch"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The same prompt bytes read by a different reader are a different node. Family validation and link reading are native operations, and this module claims nothing about model quality.",
+      "scope": "prompt family",
+      "assumptions": [
+        "Unknown stays None. Repaired needs an external ACCEPT. A checker may not be a proposing reader."
+      ],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/prompt_family.py",
+          "sha256": "4c2b169679079cf061b415b10f3598b7ff3c1d9a6a4208cacc16588d17204f2c",
+          "lines": [
+            1,
+            25
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/prompt_family.py",
+          "sha256": "4c2b169679079cf061b415b10f3598b7ff3c1d9a6a4208cacc16588d17204f2c",
+          "lines": [
+            199,
+            207
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-07",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The providers package holds request, refusal, allowlist, and budget domain types, with authority None.",
+      "scope": "provider domain package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/__init__.py",
+          "sha256": "e8b862b766730237ec8069674bf9d5b0883a830e869dd8275ab2bdb61a2f81c6",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A model allowlist is fail-closed. A provider and model pair outside the list raises ModelNotAllowed.",
+      "scope": "model allowlist",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/allowlist.py",
+          "sha256": "910875bd0ca8a1f50845ecf7cb14a25e88bc9387c0f540f757100bfa47de86fa",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/allowlist.py",
+          "sha256": "910875bd0ca8a1f50845ecf7cb14a25e88bc9387c0f540f757100bfa47de86fa",
+          "lines": [
+            54,
+            56
+          ]
+        }
+      ],
+      "evidence": [
+        "Qwen2.5-72B and Qwen3-235B-A22B are absent because they exceed the 70B open-weight ceiling."
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A pricing observation requires effective time at or before observed time, and observed time before stale time, with a canonical sha256 digest and authority None.",
+      "scope": "pricing observation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/budget.py",
+          "sha256": "6dabf299a4545bdba6ef81d3bd763147295cc50bfe4aba9c4a26b38cad325d5d",
+          "lines": [
+            93,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Settlement costs are nonnegative integers. A repeat with a different binding conflicts. Billed cost above the precharge, or settlement outside CompletedPendingSettlement, is refused.",
+      "scope": "budget settlement",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/budget.py",
+          "sha256": "6dabf299a4545bdba6ef81d3bd763147295cc50bfe4aba9c4a26b38cad325d5d",
+          "lines": [
+            420,
+            447
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "generation settlement identity or cost conflict",
+        "billed cost exceeds admitted maximum liability"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Parameter ceilings come from the registry table, never from a model id. The open-weight ceiling is 70000000000. Undisclosed size, a larger model, or closed weights is refused.",
+      "scope": "model registry ceiling",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/model_registry.py",
+          "sha256": "c43d4f8e958da6a016a25c900ce51e340aed5e25fb2e9ec0859d34dd27879618",
+          "lines": [
+            1,
+            19
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/model_registry.py",
+          "sha256": "c43d4f8e958da6a016a25c900ce51e340aed5e25fb2e9ec0859d34dd27879618",
+          "lines": [
+            212,
+            232
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "MODEL_SIZE_UNDISCLOSED",
+        "MODEL_OVER_PARAMETER_CEILING",
+        "MODEL_NOT_OPEN_WEIGHTS"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Concrete budget execution is composed outside the domain. With no injected runtime, budget_runtime raises NATIVE_BUDGET_UNAVAILABLE.",
+      "scope": "budget runtime port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/ports.py",
+          "sha256": "8021b68d03c1e58c5d98db524ad0c0605d84f80c306cee0cd5e73fa4ea777020",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/ports.py",
+          "sha256": "8021b68d03c1e58c5d98db524ad0c0605d84f80c306cee0cd5e73fa4ea777020",
+          "lines": [
+            21,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-13",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "ScriptedWaveTransport is an injected offline port. No default transport is supplied.",
+      "scope": "scripted wave transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/scripted_wave_transport.py",
+          "sha256": "018fe1e60b5fbfe5c7c9b6cc8b699da7d3e259a2cbdb92d484a2fd4f460a853f",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An admitted provider request, its usage observation, and its failure or completion outcome are immutable domain states.",
+      "scope": "provider attempt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/attempt.py",
+          "sha256": "51fbcd15be5397469d3b886629581bb49f7392edfd50f86fe7c6b7f7585cdf20",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/attempt.py",
+          "sha256": "51fbcd15be5397469d3b886629581bb49f7392edfd50f86fe7c6b7f7585cdf20",
+          "lines": [
+            18,
+            18
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/attempt.py",
+          "sha256": "51fbcd15be5397469d3b886629581bb49f7392edfd50f86fe7c6b7f7585cdf20",
+          "lines": [
+            60,
+            60
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/attempt.py",
+          "sha256": "51fbcd15be5397469d3b886629581bb49f7392edfd50f86fe7c6b7f7585cdf20",
+          "lines": [
+            118,
+            118
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0401-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A memory budget ledger refuses to open when its stored limit differs from the configured limit.",
+      "scope": "budget ledger",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/ledger.py",
+          "sha256": "9952157ec7f474e023f8cbf1d8933c1054daa4dbbbb4c6a46ea058691fe5413a",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/providers/ledger.py",
+          "sha256": "9952157ec7f474e023f8cbf1d8933c1054daa4dbbbb4c6a46ea058691fe5413a",
+          "lines": [
+            26,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

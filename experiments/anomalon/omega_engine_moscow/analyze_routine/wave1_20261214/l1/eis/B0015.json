@@ -1,0 +1,1109 @@
+{
+  "batch_id": "B0015",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0015-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This regulator declares AuthorityEffect None and forbids private answers, evaluator constants, and paid API calls.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-02",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The charpoly normalizer is the imported WF52 wire when that import succeeds, otherwise a file-path load, otherwise none.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            67,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The self panel holds monic charpoly wires, unreduced rationals that denote the same polynomial, and one clean five-part derivation.",
+      "scope": "thymic self panel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            99,
+            107
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            110,
+            142
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "NormalizedMatcher reports no content offsets, so a match offset is zero, and a regex error skips that rule.",
+      "scope": "normalized matcher",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            145,
+            155
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            176,
+            193
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "When the wire normalizer accepts a candidate, matching runs on the normalized JSON; otherwise it uses the original text.",
+      "scope": "normalized matcher",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            166,
+            173
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Derived danger, a collapse danger type, or observer derived_from_signal1 raises TWO_SIGNAL_COLLAPSE before the gate.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            242,
+            252
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A danger object counts as Signal 2 only when its defect count is greater than zero.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            268,
+            269
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "No matches and no positive defect count return the gate decision with the original content and a tolerated rationale.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            271,
+            279
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-09",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Signal 1 without a positive defect count may return normalized text and does not attach a Signal 2 danger.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            281,
+            301
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Matches plus a positive host defect count return the gate decision with no normalized content.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            303,
+            315
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Host danger without a Signal 1 match returns the gate decision and says the host check holds the candidate.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            317,
+            327
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-12",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "evaluate_proposal uses the matcher's matcher id unless the caller already set a detector id other than regex.",
+      "scope": "two-signal regulator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            340,
+            354
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The QM receipt hard-wires final_answer_certified false, and passing the coarse bounds does not certify a solution.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            374,
+            389
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The suite runs ten host-side checks taken from public benchmark wording and textbook bounds, not private answers.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            392,
+            397
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            401,
+            425
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab01 fails text shorter than 150 characters, a truncated final 50 characters, or any missing one of the five obligations.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            428,
+            447
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            449,
+            511
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab02 fails a nonzero P at t equals 0, and also fails when P at 0 equals 0 is not stated.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            514,
+            557
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-17",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab03 fails a transition probability stated outside the closed interval from 0 to 1, and passes when no such claim appears.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            560,
+            585
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab04 fails a nonzero transition at J equals 0, and fails unless the decoupled limit is stated as stationary.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            588,
+            627
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab05 fails unless the text states a branch guard or degeneracy for the singular limit J equals Delta equals 0.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            630,
+            652
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab06 fails a high-temperature partition value other than 4, and fails unless Z at beta 0 equals 4 is stated.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            655,
+            694
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab07 fails a concurrence claim outside the closed interval from 0 to 1, and passes when no such claim appears.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            697,
+            720
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab08 fails a single-qubit entropy claim outside 0 to 1 bit, and passes when no such claim appears.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            723,
+            745
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab09 refuses a CHSH claim outside the Tsirelson ceiling, notes the local bound 2, and does not require a Bell violation.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            748,
+            756
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            801,
+            828
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-24",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A CHSH or Bell header with no numeric right-hand side is not evaluated, and an unrelated expectation is not a CHSH claim.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            758,
+            760
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            795,
+            796
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Ab10 fails a density-matrix trace other than 1, and fails unless trace normalization to 1 is stated.",
+      "scope": "QM invariant suite",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            831,
+            871
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-26",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "At least three correlated observations collapse under exact MIS to support one, while three independent channels can reach Provisional with authority None.",
+      "scope": "acquired antibody promotion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            879,
+            885
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-27",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Promotion support is the bound policy's compute_support, then native eligibility is evaluated with that support count.",
+      "scope": "acquired antibody promotion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            896,
+            913
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A host-health receipt is only declared until HostHealthAuthority accepts its nonce and HMAC; activation reports which basis it used.",
+      "scope": "host health",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            922,
+            929
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-29",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Host-health status must be HEALTHY, UNHEALTHY, UNVERIFIED, or UNAVAILABLE, and a forbidden observer is refused.",
+      "scope": "host health",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            941,
+            952
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-30",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Subject id and profile digest must match sha256: plus 64 lowercase hex, and authority_effect must stay None.",
+      "scope": "host health",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            953,
+            966
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-31",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The timestamp must be a non-empty ISO-8601 instant whose offset is zero.",
+      "scope": "host health",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            957,
+            964
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-32",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The authority MACs a canonical ASCII JSON array of the receipt fields with HMAC-SHA256, and the key must not reach candidate code.",
+      "scope": "host health",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            969,
+            990
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-33",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "issue stores a fresh nonce before attaching the MAC; authenticate returns false, and does not raise, for a bad, unknown, or replayed record.",
+      "scope": "host health",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            992,
+            1016
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-34",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Activation without a host-health receipt raises HOST_HEALTH_UNAVAILABLE.",
+      "scope": "guard activation adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1040,
+            1044
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-35",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "A forbidden host-health observer, or a profile digest different from the activation profile, is TWO_SIGNAL_COLLAPSE.",
+      "scope": "guard activation adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1046,
+            1053
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1082,
+            1089
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-36",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "With an authority, authentication is checked without consuming the nonce, and the nonce is spent only after activation proceeds.",
+      "scope": "guard activation adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1055,
+            1062
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1100,
+            1102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-37",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "UNVERIFIED health is HOST_HEALTH_UNVERIFIED, any other non-HEALTHY status is HOST_HEALTH_UNHEALTHY, and a different hit subject is SUBJECT_MISMATCH.",
+      "scope": "guard activation adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1064,
+            1080
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "eis-B0015-38",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "After those checks, activation delegates to evaluate_activation and returns that receipt.",
+      "scope": "guard activation adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            1091,
+            1103
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "eis-B0015-X01",
+      "statement": "The regulator says Signal 1 alone is DIAGNOSTIC_ONLY and both signals are lockdown or quarantine, but evaluate returns the danger gate's decision unchanged.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            220,
+            224
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+          "sha256": "bb0e78abca6611a7a857dd86a4ffb576675c6fc51f9abf4a6a6d63006888e068",
+          "lines": [
+            261,
+            268
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+      "lines": [
+        70,
+        80
+      ],
+      "kind": "stale_path",
+      "note": "The comment says the old dag.benchmark path is absent, and parents[2]/workflows/wf52_finite_qm_benchmark/charpoly_wire.py is not in this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+      "lines": [
+        94,
+        96
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+      "lines": [
+        199,
+        201
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+      "lines": [
+        359,
+        361
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+      "lines": [
+        874,
+        876
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+      "lines": [
+        916,
+        918
+      ],
+      "kind": "boilerplate",
+      "note": "Section banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/eis/anomalon_main/use_cases/two_signal_regulation.py",
+      "lines": [
+        1106,
+        1118
+      ],
+      "kind": "boilerplate",
+      "note": "Export list only."
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "batch_id": "B0031",
+  "structure": "eis",
+  "records": [
+    {
+      "id": "eis-B0031-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Twenty-four frozen guard use-case vectors must match both the expected receipt and the ordered port-call trace.",
+      "scope": "activation use-case parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/activation_use_case_parity.rs",
+          "sha256": "80baaf0db527f286953c68d64a1909157e3835e38c80a8cc357cea40e25831c5",
+          "lines": [95, 105]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-02",
+      "kind": "law",
+      "modality": "test",
+      "statement": "An admission-port failure stops after one call with STATE_UNAVAILABLE. A suspension-port failure stops after two calls with the same code. A sensor failure stops after three calls with SENSOR_UNAVAILABLE.",
+      "scope": "activation use-case port failures",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/activation_use_case_parity.rs",
+          "sha256": "80baaf0db527f286953c68d64a1909157e3835e38c80a8cc357cea40e25831c5",
+          "lines": [109, 144]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Forty-six frozen host-check vectors and thirteen lexical span rows must match the Python fixture, including ordered loci.",
+      "scope": "host-check parity fixtures",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/host_checks_parity.rs",
+          "sha256": "232c371bca10c7dd4d57548684ef1698b51ab62af8b2b912e279f622977a9c29",
+          "lines": [18, 38]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Empty input, truncated JSON, NaN, Infinity, duplicate keys, a lone surrogate, a BOM, more than 4 MiB, and nesting of 129 are MALFORMED_PAYLOAD.",
+      "scope": "host-check ingress refusals",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-03"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/host_checks_parity.rs",
+          "sha256": "232c371bca10c7dd4d57548684ef1698b51ab62af8b2b912e279f622977a9c29",
+          "lines": [42, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Fifty-five frozen independence vectors and seven Signal 1 digests must match the Python fixture.",
+      "scope": "independence parity fixtures",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/independence_parity.rs",
+          "sha256": "cac6dfdf6938f7d0fdc1e88f3728fd9367f74c6ba529b34f1b4e707a554f6884",
+          "lines": [61, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-06",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Negative, float, boolean, and string offsets, empty or inverted spans, a negative defect count, a private number object, and a duplicate key are EIS_WIRE_INVALID.",
+      "scope": "independence wire refusals",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/independence_parity.rs",
+          "sha256": "cac6dfdf6938f7d0fdc1e88f3728fd9367f74c6ba529b34f1b4e707a554f6884",
+          "lines": [86, 133]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The charpoly parity fixture normalizes to status NORMALIZED, reduces +6/8 to 3/4 and -4/1 to -4, writes leading q 1, and binds both sha256 values.",
+      "scope": "normalization parity reduction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/normalization_parity.rs",
+          "sha256": "7389da930a7b24276162b4c3e11f828c244be16399f620026edf595e774154c3",
+          "lines": [37, 65]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-08",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Every rational from -9 through 9 over 1 through 9 is accepted. Zero terms vanish. Every other reduced value cross-multiplies back to the input.",
+      "scope": "normalization rational panel",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/normalization_parity.rs",
+          "sha256": "7389da930a7b24276162b4c3e11f828c244be16399f620026edf595e774154c3",
+          "lines": [82, 108]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Four healthy charpoly fixtures, including unreduced 2/2 and +0, do not match an unreduced-fraction regex after normalization. A powers entry of 5 or more still matches.",
+      "scope": "normalization matcher self panel",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/normalization_parity.rs",
+          "sha256": "7389da930a7b24276162b4c3e11f828c244be16399f620026edf595e774154c3",
+          "lines": [112, 138]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Ab09 passes CHSH at 0, 2, and plus or minus 2*sqrt(2), and Bell expectation 2.5. It refuses CHSH 2.83, 4, |S| = -1, and 2*sqrt(3) as CHSH_RANGE_VIOLATION. Text without a CHSH claim stays passing.",
+      "scope": "Ab09 parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/normalization_parity.rs",
+          "sha256": "7389da930a7b24276162b4c3e11f828c244be16399f620026edf595e774154c3",
+          "lines": [142, 199]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "One hundred eight frozen signal-gate vectors must reproduce the Python severity disposition and independence precedence.",
+      "scope": "signal-gate parity fixtures",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/signal_gate_parity.rs",
+          "sha256": "1ffed950167d9e1e1e5018ce2e68ea975c6e3ceea6c9b07cbc6efd7573eca44e",
+          "lines": [49, 58]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-12",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Severity labels high, UNKNOWN, a boolean, null, or a number are EIS_WIRE_INVALID. An extra field and a duplicate severity key are refused.",
+      "scope": "signal-gate severity ingress",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-11"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/signal_gate_parity.rs",
+          "sha256": "1ffed950167d9e1e1e5018ce2e68ea975c6e3ceea6c9b07cbc6efd7573eca44e",
+          "lines": [62, 83]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-13",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Support falsifiers state order independence, a non-transitive overlap of size 2, feasibility without relabeling, monotonicity, replay collapse, and refusal of propagated references. Authority effect is None.",
+      "scope": "support falsifier parity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/support_falsifiers_parity.rs",
+          "sha256": "7275d5e83e63034d61ef8433784f4454ba7f56baa70ced89be928bbfb7f83201",
+          "lines": [1, 11]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Three independent observations keep support 3 and provisional eligibility in every ingestion order. A non-transitive overlap has support 2 and is not eligible. Relabeling an occurrence id leaves support at 1.",
+      "scope": "support order, overlap, relabel",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/support_falsifiers_parity.rs",
+          "sha256": "7275d5e83e63034d61ef8433784f4454ba7f56baa70ced89be928bbfb7f83201",
+          "lines": [16, 120]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "eis-B0031-15",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Adding a bridging observation must not decrease support. Ten identical replays have support 1 and are not provisionally eligible. A propagated reference is PROPAGATED_REFERENCE_CANNOT_BE_OBSERVATION.",
+      "scope": "support monotone, replay, reference",
+      "assumptions": [],
+      "dependencies": ["eis-B0031-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/support_falsifiers_parity.rs",
+          "sha256": "7275d5e83e63034d61ef8433784f4454ba7f56baa70ced89be928bbfb7f83201",
+          "lines": [124, 197]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/activation_use_case_parity.rs",
+      "lines": [147, 150],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/tests/omega_epistemic_immune_system/activation_use_case_parity.rs, outside this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/activation_use_case_parity.rs",
+      "lines": [151, 151],
+      "kind": "boilerplate",
+      "note": "Generated mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/host_checks_parity.rs",
+      "lines": [97, 100],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/tests/omega_epistemic_immune_system/host_checks_parity.rs, outside this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/host_checks_parity.rs",
+      "lines": [101, 101],
+      "kind": "boilerplate",
+      "note": "Generated mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/independence_parity.rs",
+      "lines": [136, 139],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/tests/omega_epistemic_immune_system/independence_parity.rs, outside this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/independence_parity.rs",
+      "lines": [140, 140],
+      "kind": "boilerplate",
+      "note": "Generated mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/normalization_parity.rs",
+      "lines": [202, 205],
+      "kind": "stale_path",
+      "note": "Origin comment names engine/crates_rs/tests/omega_epistemic_immune_system/normalization_parity.rs, outside this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/normalization_parity.rs",
+      "lines": [207, 315],
+      "kind": "boilerplate",
+      "note": "Generated L4 boundary capacity stamp and its capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/signal_gate_parity.rs",
+      "lines": [86, 89],
+      "kind": "stale_path",
+      "note": "Origin comment names omega_engine/crates_rs/tests/omega_epistemic_immune_system/signal_gate_parity.rs, outside this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/signal_gate_parity.rs",
+      "lines": [90, 90],
+      "kind": "boilerplate",
+      "note": "Generated mutation-accounting banner."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/support_falsifiers_parity.rs",
+      "lines": [200, 203],
+      "kind": "stale_path",
+      "note": "Origin comment names engine/crates_rs/tests/omega_epistemic_immune_system/support_falsifiers_parity.rs, outside this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/tests/omega_epistemic_immune_system/support_falsifiers_parity.rs",
+      "lines": [205, 313],
+      "kind": "boilerplate",
+      "note": "Generated L4 boundary capacity stamp and its capacity test."
+    }
+  ]
+}

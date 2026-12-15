@@ -1,0 +1,127 @@
+{
+  "batch_id": "B0423",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0423-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Cleanup never sweeps directories. A DISCHARGED decision covers only the declared disposable source, not the run OPEN_RESIDUAL verdict or a detector admission. Authority is None.",
+      "scope": "teamwork cleanup host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/teamwork_cleanup_host.py",
+          "sha256": "f0b8c4d1a38727738e1050d6b74440745adbcb058beea887a4a4f70d1f541bd0",
+          "lines": [
+            1,
+            16
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0423-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The working root must be a dedicated directory under _ic/woland/working. Copies are preflighted before removal. A sealed run and a path outside that root stay protected. Recovery pins a 40-hex Git revision.",
+      "scope": "teamwork cleanup scope",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0423-01"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/teamwork_cleanup_host.py",
+          "sha256": "f0b8c4d1a38727738e1050d6b74440745adbcb058beea887a4a4f70d1f541bd0",
+          "lines": [
+            12,
+            14
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/teamwork_cleanup_host.py",
+          "sha256": "f0b8c4d1a38727738e1050d6b74440745adbcb058beea887a4a4f70d1f541bd0",
+          "lines": [
+            263,
+            299
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "CLEANUP_WORKING_ROOT",
+        "CLEANUP_SEALED_SOURCE_PROTECTED",
+        "CLEANUP_PATH_OUTSIDE_WORKING_SCOPE",
+        "CLEANUP_GIT_REVISION_INVALID"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0423-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The file host writes only the operator-selected path and never runs model commands. Historical feedback cannot dispatch. An existing or changed artifact blocks the write. A new build uses exclusive create and fsync.",
+      "scope": "teamwork file host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/teamwork_file_host.py",
+          "sha256": "d60c59417445d6f9d3184c51ebc00da8bd32e5d9b89becb2b068ce75f6595bae",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/teamwork_file_host.py",
+          "sha256": "d60c59417445d6f9d3184c51ebc00da8bd32e5d9b89becb2b068ce75f6595bae",
+          "lines": [
+            20,
+            38
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/teamwork_file_host.py",
+          "sha256": "d60c59417445d6f9d3184c51ebc00da8bd32e5d9b89becb2b068ce75f6595bae",
+          "lines": [
+            54,
+            75
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/teamwork_file_host.py",
+          "sha256": "d60c59417445d6f9d3184c51ebc00da8bd32e5d9b89becb2b068ce75f6595bae",
+          "lines": [
+            101,
+            113
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "LEGACY_FEEDBACK_READ_ONLY",
+        "OUTPUT_EXISTS",
+        "ARTIFACT_CHANGED",
+        "RECOVERED_ARTIFACT_MISMATCH"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

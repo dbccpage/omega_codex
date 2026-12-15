@@ -1,0 +1,354 @@
+{
+  "batch_id": "B0416",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0416-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Pilot035 public replay keeps the checker-pinned source bytes. A capture mismatch, or a refusal whose parent differs, is refused.",
+      "scope": "Pilot035 replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/pilot035_replay.py",
+          "sha256": "77e1fd58a281d53eab4ed23daede9587bd841f90f167c5382803f9eea1dfd6f9",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/pilot035_replay.py",
+          "sha256": "77e1fd58a281d53eab4ed23daede9587bd841f90f167c5382803f9eea1dfd6f9",
+          "lines": [
+            33,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "PILOT035_REPLAY_CAPTURE_MISMATCH",
+        "PILOT035_REPLAY_REFUSAL_PARENT_MISMATCH"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Prime continuation enforces Prime-002 CanContinue_n rules and budget bounds over the OEOS seam. Authority is None.",
+      "scope": "prime continuation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/prime_continuation_adapter.py",
+          "sha256": "43ea22be80658ee8de18ac535eabb85023cc57c4fdfce379f4f356f758e46cae",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Prime descent returns a typed receipt. With no host it returns NOT_MEASURED. Cochain length must match the edge count, and values must be exact integers.",
+      "scope": "prime descent",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/prime_descent_adapter.py",
+          "sha256": "02ab28ec9e949ec83c0a1abadab610f610072bfa9b6743cddbad658dfbfd1092",
+          "lines": [
+            1,
+            8
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/prime_descent_adapter.py",
+          "sha256": "02ab28ec9e949ec83c0a1abadab610f610072bfa9b6743cddbad658dfbfd1092",
+          "lines": [
+            79,
+            84
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "cochain length differs from edge count",
+        "cochain values must be exact integers"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Python projection neither builds coboundary matrices nor evaluates a functional. A receipt bound to another declaration or request is refused.",
+      "scope": "projection adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/projection_adapter.py",
+          "sha256": "95a62c33bed966bb1e5762032141e00c6f3c4ea1a39da18b720ed51612ea89b7",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/projection_adapter.py",
+          "sha256": "95a62c33bed966bb1e5762032141e00c6f3c4ea1a39da18b720ed51612ea89b7",
+          "lines": [
+            186,
+            205
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "PROJECTION_SOURCE_BINDING_MISMATCH",
+        "PROJECTION_INPUT_BINDING_MISMATCH"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Prompt-family binding refuses an unreproduced failure and an immune scope that does not match the selected failure.",
+      "scope": "prompt family binder",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/prompt_family_binder.py",
+          "sha256": "41fd027187d548bcc963304a33e349b5edda7faf9c53de6e080d5ead1eb5a39a",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/prompt_family_binder.py",
+          "sha256": "41fd027187d548bcc963304a33e349b5edda7faf9c53de6e080d5ead1eb5a39a",
+          "lines": [
+            25,
+            29
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/prompt_family_binder.py",
+          "sha256": "41fd027187d548bcc963304a33e349b5edda7faf9c53de6e080d5ead1eb5a39a",
+          "lines": [
+            72,
+            72
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "UNREPRODUCED_FAILURE_CANNOT_ATTACH",
+        "FAILURE_TEXT_REQUIRED",
+        "IMMUNE_SCOPE_MISMATCH"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Prompt-geometry observations are source-bound diagnostics and never task acceptance. This adapter does not create another transcript store.",
+      "scope": "prompt geometry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/prompt_geometry.py",
+          "sha256": "2e72ea26b42296f613737d4dae83d86c86a10116f7f52c7972b35b1669261cf1",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "DENSITY_SOURCE_BINDING_MISMATCH",
+        "FORGE_NOT_SELECTED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Importing the provider package binds the Rust budget runtime and performs no process, filesystem, or network access. Authority is None.",
+      "scope": "provider package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/__init__.py",
+          "sha256": "6e31eb4aa716f8b7d2891077c6e9327604488072efc8ed5c5eedacc2c9ba42b4",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The provider-adapter package lazily exports live-model proposers, with authority None. An unknown name raises AttributeError.",
+      "scope": "provider adapters",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/__init__.py",
+          "sha256": "62d9bd09c61cac1cf70f0e82131c29b19e0627bf21e89a167e1863dd5a701929",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/__init__.py",
+          "sha256": "62d9bd09c61cac1cf70f0e82131c29b19e0627bf21e89a167e1863dd5a701929",
+          "lines": [
+            44,
+            44
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Graph-task generation constraints are requested, not attested. Rust validates retained UTF-8 replies, and an offline response requires explicit fixture_mode.",
+      "scope": "graph task adapter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/graph_task_adapter.py",
+          "sha256": "4d8c09d838b2789b6f13206451bb2a6de3a422829cbd05d487043ece2340e0c0",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/graph_task_adapter.py",
+          "sha256": "4d8c09d838b2789b6f13206451bb2a6de3a422829cbd05d487043ece2340e0c0",
+          "lines": [
+            51,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "GRAPH_REQUEST_INVALID",
+        "GRAPH_PROVIDER_MODE_MISMATCH"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0416-10",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "The governed live proposer is retired and raises ProposerRuntimeRetired before any model call. A move that cannot be read exactly is refused rather than repaired.",
+      "scope": "retired LLM proposer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/llm_proposer.py",
+          "sha256": "581248bb61b1cbba4a5e6d288d91ed026e1ea328f0a94b15b8fbc8a770f4c021",
+          "lines": [
+            9,
+            17
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/llm_proposer.py",
+          "sha256": "581248bb61b1cbba4a5e6d288d91ed026e1ea328f0a94b15b8fbc8a770f4c021",
+          "lines": [
+            56,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "RUNTIME_RETIRED",
+        "claim is not in lowest terms"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/infrastructure/providers/adapters/llm_proposer.py",
+      "lines": [
+        4,
+        8
+      ],
+      "kind": "stale_path",
+      "note": "Deleted paper-tree search paths and hermetic deposits that must not be imported."
+    }
+  ]
+}

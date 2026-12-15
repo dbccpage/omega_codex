@@ -1,0 +1,363 @@
+{
+  "batch_id": "B0105",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0105-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Math Contract: a bounded proposal/evaluation metabolism totalizes every admitted problem.",
+      "scope": "omega_pipelines::runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It retains only a domain-separated prompt hash, keeps producer and evaluator identities distinct, makes every upper-role handoff typed, and cannot mint authority.",
+      "scope": "omega_pipelines::runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The pure runtime has no constructor for this receipt; distinct strings and self-declared modes produce only a SeparationClaim.",
+      "scope": "omega_pipelines::runtime::IndependenceReceipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            376,
+            380
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Construct a reference-only proposal without claiming an artifact hash.",
+      "scope": "omega_pipelines::runtime::new",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            633,
+            634
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Bind proposal identity, artifact reference, length, and exact artifact bytes.",
+      "scope": "omega_pipelines::runtime::from_artifact",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            646,
+            647
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Oppositional evaluation authority, separate from the producer identity.",
+      "scope": "omega_pipelines::runtime::IndependentEvaluator",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            948,
+            949
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-07",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The function totalizes missing/invalid packets, role refusals, open residuals, budget exhaustion, infrastructure failures, and explicit halts.",
+      "scope": "omega_pipelines::runtime::run_omega",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1315,
+            1324
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-08",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "It deliberately performs no persistence, external effect, or authority promotion.",
+      "scope": "omega_pipelines::runtime::run_omega",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1315,
+            1324
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-09",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A forged Uncertified authority effect is rejected because the authority effect must remain None.",
+      "scope": "omega_pipelines::runtime::OmegaResult",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1901,
+            1905
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-10",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Evidence references must come from attempt receipts, and host independence receipts cannot be rebuilt from wire data.",
+      "scope": "omega_pipelines::runtime::OmegaResult",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1907,
+            1923
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-11",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Budget exhaustion keeps both residual rounds, authority effect None, and effect status NotApplied.",
+      "scope": "omega_pipelines::runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1927,
+            1961
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0105-12",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Evaluator acceptance without descent replay or host independence stays an open residual and applies no effect.",
+      "scope": "omega_pipelines::runtime",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+          "sha256": "c53f81ee4bb19053a9f7e9c8f7152a66bc437988a8f4dc61563e4b37b7150766",
+          "lines": [
+            1965,
+            1991
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+      "lines": [
+        10,
+        13
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+      "lines": [
+        1744,
+        1744
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+      "lines": [
+        1745,
+        1745
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+      "lines": [
+        1746,
+        1746
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+      "lines": [
+        1747,
+        1747
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_pipelines/src/runtime.rs",
+      "lines": [
+        1748,
+        1748
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

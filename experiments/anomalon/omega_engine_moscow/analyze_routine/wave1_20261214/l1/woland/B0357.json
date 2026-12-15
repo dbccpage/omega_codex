@@ -1,0 +1,661 @@
+{
+  "batch_id": "B0357",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0357-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Council assembly reads retinue and scene YAML into immutable Arena records.",
+      "scope": "council assembly",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Retinue and scene YAML must each be one string-keyed mapping. A duplicate key refuses WOLAND_COUNCIL_PROFILE_INVALID.",
+      "scope": "council YAML",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            22,
+            45
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Retinue mode is core or full. Core is one seat per trust domain. Full is the eight scene seats of the compiled layout.",
+      "scope": "retinue mode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            79,
+            92
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The core seats are Begemot, Koroviev, Margarita, Woland, and The Master. An act with no retinue seat is handled by seat_woland.",
+      "scope": "core seats",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            101,
+            111
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-05",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "scenes.yaml must declare exactly ten canonical scenes, each with a nonempty normalized unique id.",
+      "scope": "canonical scenes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            147,
+            165
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Characters must be a nonempty list of mappings with string names. Distinct names that normalize to one seat id are refused.",
+      "scope": "retinue names",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            168,
+            196
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "pipeline_acts must be an array, a string, or an object. Any other value is refused as not iterable.",
+      "scope": "pipeline acts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            209,
+            227
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Role or pipeline-act text classifies a seat as producer, critic, evaluator, selector, or tester, each with a fixed colour pair.",
+      "scope": "seat classification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            235,
+            259
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-09",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Core mode refuses a missing core seat, then retains only the five core seats and their skills.",
+      "scope": "core retinue filter",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            286,
+            298
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An act whose declared seats are all outside the retinue is assigned to seat_woland with handling ASSIGNED_TO_EVALUATOR.",
+      "scope": "seatless acts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            368,
+            372
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The scene graph enters at act1_perception, with authority_effect None and schema omega.oeas.scene-graph.v1.",
+      "scope": "scene graph",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            379,
+            381
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The catalog digest hashes the profile-yaml domain separator and both raw documents with their lengths.",
+      "scope": "catalog digest",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            385,
+            392
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The licensed plan status is PROPOSED with authority_effect None. The stop bounds are budget 100, 20 scene steps, and 5 dry rounds.",
+      "scope": "plan and stop",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            421,
+            431
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-14",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The swarm definition allows one parallel seat. Definition and profile both carry authority_effect None.",
+      "scope": "swarm definition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            463,
+            467
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. Council assembly does not claim authority promotion outside declared finite bounds.",
+      "scope": "council scope fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+          "sha256": "13cfb0661580de8b297d763ebb6d6c1b78ec0784013e0e2c9726c0c87f915bec",
+          "lines": [
+            490,
+            491
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Seat custody records turns with write-ahead journal guards and has no infrastructure dependencies.",
+      "scope": "seat custody",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A retained scene observation must have authority_effect None, or the port refuses WOLAND_SCENE_AUTHORITY_VIOLATION.",
+      "scope": "scene observation authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            26,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Retained scene evidence is capped at 64 visits and 64KiB. Beyond that the port refuses WOLAND_SCENE_CONTEXT_EXHAUSTED.",
+      "scope": "scene observation bound",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            36,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Failed visits stay visible. Observations cannot replace instructions or attest that a candidate passed the native checker.",
+      "scope": "observation non-authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            26,
+            28
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            171,
+            172
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-20",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A Rust panic on the seat port becomes WOLAND_SEAT_EXECUTION_RAISED. An ExecutionInterruption is resumed, not recorded as that refusal.",
+      "scope": "seat panic",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            182,
+            201
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-21",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The seat turn is journaled as started and checkpointed before the inner port runs. A journal failure is recorded as REFUSED.",
+      "scope": "write-ahead seat turn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            230,
+            245
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-22",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A reply whose request digest differs from the request it answers refuses WOLAND_SEAT_REPLY_UNBOUND.",
+      "scope": "unbound seat reply",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            154,
+            160
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            263,
+            270
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-23",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Journal checkpoint and outcome-checkpoint failures are kept as journal residuals.",
+      "scope": "journal residuals",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            84,
+            96
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0357-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "AuthorityEffect is None. Seat custody does not claim authority promotion outside declared finite bounds.",
+      "scope": "custody scope fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+          "sha256": "fe71ed20cff0a8d390020d53391d2c53a957545c2074bd9a7e46262a924a43a7",
+          "lines": [
+            281,
+            282
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+      "lines": [
+        488,
+        488
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/council.rs",
+      "lines": [
+        493,
+        604
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecordcab24c4f capacity scaffold."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+      "lines": [
+        279,
+        279
+      ],
+      "kind": "stale_path",
+      "note": "Origin drops the experiments/anomalon/omega_engine_moscow prefix."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_woland/src/custody.rs",
+      "lines": [
+        284,
+        395
+      ],
+      "kind": "boilerplate",
+      "note": "Dead generated BoundaryRecord18775900 capacity scaffold."
+    }
+  ]
+}

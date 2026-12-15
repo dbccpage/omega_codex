@@ -1,0 +1,196 @@
+{
+  "batch_id": "B0408",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0408-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The DDC operad runner returns 1 unless ddc.jsonl, uns.md, and uts.jsonl exist and no duplicate dda tape was materialized. Completion states authority None.",
+      "scope": "DDC operad bout runner",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/run_ddc_operad_bout.py",
+          "sha256": "3c80763bdf646cee80490ecb152d6f2f54507143195db3e77c367cef2dc95bdd",
+          "lines": [
+            1,
+            10
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/run_ddc_operad_bout.py",
+          "sha256": "3c80763bdf646cee80490ecb152d6f2f54507143195db3e77c367cef2dc95bdd",
+          "lines": [
+            82,
+            94
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/run_ddc_operad_bout.py",
+          "sha256": "3c80763bdf646cee80490ecb152d6f2f54507143195db3e77c367cef2dc95bdd",
+          "lines": [
+            141,
+            141
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0408-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The Soviet QA entrypoint may bind QaReceiptFactory because woland already imports operations. The operations module must not import woland.",
+      "scope": "Soviet gate CLI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/soviet_gate_cli.py",
+          "sha256": "ca01d9250ce07c9b12f474953f98ea85dbc8e69c57e80a72fc867de1564e699d",
+          "lines": [
+            1,
+            7
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0408-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The synthetic memory experiment checks the whole mediated request before network I/O and refuses any input other than the generated specimen.",
+      "scope": "synthetic memory experiment",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/synthetic_memory_experiment.py",
+          "sha256": "4296a8d9fd500501b8c20a57774ffc8652cc22ec1ac95ae9845cbaf2f0458cf7",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/synthetic_memory_experiment.py",
+          "sha256": "4296a8d9fd500501b8c20a57774ffc8652cc22ec1ac95ae9845cbaf2f0458cf7",
+          "lines": [
+            60,
+            74
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "NON_SYNTHETIC_EXPORT_REFUSED",
+        "EXPERIMENT_PROVIDER_CHANGED",
+        "SYNTHETIC_SOURCE_MISMATCH"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0408-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Teamwork CLI JSON is a host status record and makes no admission claim. Authority is None.",
+      "scope": "teamwork CLI status",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/teamwork_cli.py",
+          "sha256": "d12fea8a121c33495089488b1ea9a58548a0881243710704a89cd9aba3ff1c92",
+          "lines": [
+            1,
+            5
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0408-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Resume requires the original durable financial binding, with unbounded cost false, and the stored accounting bytes must equal that budget. A changed continuation parent is refused.",
+      "scope": "teamwork resume binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/teamwork_cli.py",
+          "sha256": "d12fea8a121c33495089488b1ea9a58548a0881243710704a89cd9aba3ff1c92",
+          "lines": [
+            47,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "DURABLE_RUN_FINANCIAL_POLICY_MISMATCH",
+        "DURABLE_RUN_SCOPE_MISMATCH",
+        "CONTINUATION_PARENT_CHANGED",
+        "OPENROUTER_RESUME_UNBOUND"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0408-06",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A run that is not stopped cannot be resumed. Pending recovery cannot add repairs or actions.",
+      "scope": "teamwork pending recovery",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0408-05"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/teamwork_cli.py",
+          "sha256": "d12fea8a121c33495089488b1ea9a58548a0881243710704a89cd9aba3ff1c92",
+          "lines": [
+            81,
+            91
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "RUN_NOT_STOPPED",
+        "PENDING_RECOVERY_CANNOT_ADD_WORK_ALLOWANCE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

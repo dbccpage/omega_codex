@@ -1,0 +1,823 @@
+{
+  "batch_id": "B0349",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0349-01",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "This file is the locked Pass 1 through Pass 4 prompt pack for condensing the Moscow and Woland corpus.",
+      "scope": "analyze_routine pass prompt pack",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [1, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-02",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Each pass has one locked prompt; do not rephrase it between batches, because schema drift is the main multi-pass failure.",
+      "scope": "pass prompt lock",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [3, 4]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-03",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The prompts were sized for 2622 files, about 24.5 million raw tokens, 1312 markdown docs, and 75 to 90 content batches.",
+      "scope": "pass prompt sizing assumption",
+      "assumptions": ["Those counts are the sizing target stated in the prompt pack, not a census of this worktree."],
+      "dependencies": ["woland-B0349-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [5, 6]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-04",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Pass 0 runs without a model and emits corpus_extract.jsonl, batches.tsv, path_check.tsv, and rollup.md for later passes to consume.",
+      "scope": "Pass 0 corpus extract",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [15, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-05",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Later passes do not re-derive Pass 0 artifacts; rollup.md is fed first as ground truth for what exists.",
+      "scope": "Pass 0 handoff",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [27, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-06",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "The STATE block is pasted fresh into every pass; chat history is not a carrier of corpus state.",
+      "scope": "multi-pass STATE block",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [32, 32]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-07",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "Front matter treated as schema includes AuthorityEffect, GenesisEffect, authorized_by, and Terms with holds_on, supplies_terms, and Receipt.",
+      "scope": "corpus documentation conventions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [41, 41]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-08",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "The required closing section is Claim Hygiene Summary: supports, does-not-support, narrowest claim, and next test needed.",
+      "scope": "corpus documentation conventions",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [42, 42]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-09",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "Path markers are ABSENT_ON_DISK, HISTORICAL_PATH_MOVED, NONE_DIRECT, and EXTERNAL_ANOMALON.",
+      "scope": "corpus marker vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [43, 43]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-10",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "The Woland stage list carried in STATE is INTAKE, PROPOSE, CHECK, CRITIQUE, INTEGRATE, MINE, then SEAL.",
+      "scope": "Woland stage vocabulary in the prompt STATE",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [45, 45]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-11",
+      "kind": "primitive",
+      "modality": "design",
+      "statement": "The seven components are operating_system, pfp, woland, operads, eis, pciv, and cog_ops, with worlds A, B, and C.",
+      "scope": "corpus component vocabulary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [46, 46]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-12",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The receipt contract uses status sealed, incomplete, or refused, plus input_sha256, cost_usd as integer 0, and authorized_by null.",
+      "scope": "receipt contract in the prompt STATE",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [47, 47]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-13",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Host-verified requires a host receipt, exit code, or sha-bound receipt; empty hv_keys stays host_verified false.",
+      "scope": "host verification rule",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [48, 48]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [111, 112]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-14",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Confirmed negative controls must survive every merge verbatim and must not be merged, dropped, or improved.",
+      "scope": "negative-control preservation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [50, 54]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [108, 108]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-15",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "WF52 had 0 of 24 live runs error-free, with a best score of 88 out of 100.",
+      "scope": "confirmed negative controls in STATE",
+      "assumptions": ["Carried as prompt STATE, not rechecked in this file."],
+      "dependencies": ["woland-B0349-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [51, 51]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-16",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "WF53 recorded a zero delivery delta: pfp_eis_pciv_regulated equals direct_with_public_checks.",
+      "scope": "confirmed negative controls in STATE",
+      "assumptions": ["Carried as prompt STATE, not rechecked in this file."],
+      "dependencies": ["woland-B0349-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [51, 52]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-17",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "GUEST_SHOWCASE_V1RC recorded a null holdout delta.",
+      "scope": "confirmed negative controls in STATE",
+      "assumptions": ["Carried as prompt STATE, not rechecked in this file."],
+      "dependencies": ["woland-B0349-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [52, 53]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-18",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "R2 through R4 showed minus 0.001 in-prompt LGGR against plus 0.268 host enforcement.",
+      "scope": "confirmed negative controls in STATE",
+      "assumptions": ["Carried as prompt STATE, not rechecked in this file."],
+      "dependencies": ["woland-B0349-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [53, 53]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-19",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "COPP-v2-COMPACT recorded a 14.30 times lexical-only pass.",
+      "scope": "confirmed negative controls in STATE",
+      "assumptions": ["Carried as prompt STATE, not rechecked in this file."],
+      "dependencies": ["woland-B0349-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [54, 54]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-20",
+      "kind": "negative_control",
+      "modality": "design",
+      "statement": "The World-B sandbox negative control is IsolationUnavailable.",
+      "scope": "confirmed negative controls in STATE",
+      "assumptions": ["Carried as prompt STATE, not rechecked in this file."],
+      "dependencies": ["woland-B0349-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [54, 54]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-21",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "Description levels run from L0 master map, through L1 component spec, L2 workflow, L3 run evidence, to L4 education.",
+      "scope": "document description levels",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [56, 59]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-22",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Pass 1 classifies every file and extracts claims with evidence; it is extraction, not summarization, and emits only the locked JSON.",
+      "scope": "Pass 1 extraction",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [68, 75]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-23",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Every Pass 1 claim must name its source path; a claim with no path is not recorded.",
+      "scope": "Pass 1 citation rule",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-22"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [107, 107]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-24",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Markers ABSENT_ON_DISK and HISTORICAL_PATH_MOVED are copied into stale_signals with the path; truncated files are questions, not guesses.",
+      "scope": "Pass 1 marker and truncation rules",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [109, 115]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-25",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Batches come from Pass 0 batches.tsv, grouped by directory and kind; run logs and specs are not mixed unless the directory forces it.",
+      "scope": "Pass 1 batch composition",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [117, 119]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-26",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A pattern reported by at least two batches is CONFIRMED; a single-batch pattern stays CANDIDATE.",
+      "scope": "Pass 2 merge",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-22"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [127, 128]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-27",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A component with no L1 document is a finding, not a gap to paper over.",
+      "scope": "Pass 2 component-level matrix",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-21"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [132, 135]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-28",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Two documents disagreeing on a claim status set a contradiction flag; disputes are recorded, never silently resolved.",
+      "scope": "Pass 2 claim ledger",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [142, 156]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-29",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Pass 2 emits a component-level matrix, workflow catalog, claim ledger, document version graph with a stale list, and contradictions.",
+      "scope": "Pass 2 artifacts",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [130, 152]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-30",
+      "kind": "law",
+      "modality": "design",
+      "statement": "A confirmed pattern that cannot name a specific disproving file is demoted to CANDIDATE.",
+      "scope": "Pass 3 disproof check",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-26"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [174, 176]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-31",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Pass 3 checks path integrity for absent, moved, or regex-artifact citations, then samples files no batch cited.",
+      "scope": "Pass 3 adversarial verification",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [163, 183]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-32",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Regenerated dossiers set AuthorityEffect and GenesisEffect to None; prose has zero enforcement authority.",
+      "scope": "Pass 4 dossier header",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [196, 203]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-33",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Operational boundaries hold only in compiled Rust and checked test suites, and only paths verified against the manifest are used.",
+      "scope": "Pass 4 dossier terms",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-32"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [199, 203]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-34",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "The master map replaces moscow_system_map.md only by an explicit supersession note, never by silent overwrite.",
+      "scope": "Pass 4 condensation order",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-32"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [228, 230]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-35",
+      "kind": "operation",
+      "modality": "design",
+      "statement": "Micro-prompts cover marker audit, run-result triage under pfp_data disposition rules, staleness ranking without merging, and education-series alignment.",
+      "scope": "optional single-purpose micro-prompts",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [234, 252]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-36",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "If the router cannot honor the locked schema, refuse and record; do not grade text with the model that wrote it.",
+      "scope": "model routing for extraction versus grading",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-22"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [262, 266]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-37",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Passes 1 and 3 use temperature 0 and a fixed seed; only Pass 4 prose may run warm.",
+      "scope": "pass temperature rule",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [267, 267]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-38",
+      "kind": "law",
+      "modality": "design",
+      "statement": "If more than ten percent of a batch's files end in open questions, re-split by subdirectory and rerun before merging.",
+      "scope": "pass stop condition",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [271, 272]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "woland-B0349-39",
+      "kind": "design_decision",
+      "modality": "design",
+      "statement": "Pass 1 is scripted rather than pasted, because seventy-five to ninety manual batches drift.",
+      "scope": "Pass 1 execution method",
+      "assumptions": [],
+      "dependencies": ["woland-B0349-02"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+          "sha256": "5d458a8591ad0fc5a99ea68526cc8f83c70455893aa771032d5455ed081f9534",
+          "lines": [260, 261]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+      "lines": [17, 22],
+      "kind": "stale_path",
+      "note": "Example Pass 0 command roots the corpus at C:\\Users\\a343o\\source\\repos\\omega_codex_1, not this worktree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+      "lines": [161, 161],
+      "kind": "hype",
+      "note": "Heading calls Pass 3 the pass that makes the map trustworthy; the checks themselves are recorded separately."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+      "lines": [268, 270],
+      "kind": "boilerplate",
+      "note": "Chat-window token hygiene for the operator, not a corpus law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/analyze_routine/pass_prompts_moscow.md",
+      "lines": [273, 275],
+      "kind": "boilerplate",
+      "note": "Cost-shape estimate for running the prompts, not a structural claim."
+    }
+  ]
+}

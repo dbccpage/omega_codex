@@ -1,0 +1,419 @@
+{
+  "batch_id": "B0255",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0255-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The forest is breadth-first, with roots in vertex order and neighbours in edge order. A coboundary is head minus tail, and its defect is zero exactly then.",
+      "scope": "graph tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/graph.rs",
+          "sha256": "1a3fd940e348c4853b5fd8cfe44a08f69b26b88245f6b6b7ec2666d6c0e6d6b3",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/graph.rs",
+          "sha256": "1a3fd940e348c4853b5fd8cfe44a08f69b26b88245f6b6b7ec2666d6c0e6d6b3",
+          "lines": [
+            110,
+            137
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/graph.rs",
+          "sha256": "1a3fd940e348c4853b5fd8cfe44a08f69b26b88245f6b6b7ec2666d6c0e6d6b3",
+          "lines": [
+            205,
+            219
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/graph.rs",
+          "sha256": "1a3fd940e348c4853b5fd8cfe44a08f69b26b88245f6b6b7ec2666d6c0e6d6b3",
+          "lines": [
+            285,
+            328
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-02",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "A potential or value list shorter than the vertices or edges it is read against ends in zeros.",
+      "scope": "graph padding tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/graph.rs",
+          "sha256": "1a3fd940e348c4853b5fd8cfe44a08f69b26b88245f6b6b7ec2666d6c0e6d6b3",
+          "lines": [
+            220,
+            227
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/graph.rs",
+          "sha256": "1a3fd940e348c4853b5fd8cfe44a08f69b26b88245f6b6b7ec2666d6c0e6d6b3",
+          "lines": [
+            273,
+            284
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-03",
+      "kind": "law",
+      "modality": "test",
+      "statement": "A labelled value covers the graph only when its keys are exactly the vertex names. A missing or unreadable entry is not a potential.",
+      "scope": "labelled graph tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/labelled.rs",
+          "sha256": "a995749a6a06b49ba9640251bb177cf98893aaec065d3f12946cbc560c2baa57",
+          "lines": [
+            1,
+            5
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/labelled.rs",
+          "sha256": "a995749a6a06b49ba9640251bb177cf98893aaec065d3f12946cbc560c2baa57",
+          "lines": [
+            71,
+            116
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Colours come from the canon only. A false Symmetric claim on difference or pack is a symmetry violation, and the battery refuses to run past its bound.",
+      "scope": "law battery tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/laws.rs",
+          "sha256": "9708b6e462715ef76a15c19980605fb6b631b848b8032f13cef981de841132ad",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/laws.rs",
+          "sha256": "9708b6e462715ef76a15c19980605fb6b631b848b8032f13cef981de841132ad",
+          "lines": [
+            65,
+            81
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/laws.rs",
+          "sha256": "9708b6e462715ef76a15c19980605fb6b631b848b8032f13cef981de841132ad",
+          "lines": [
+            261,
+            296
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/laws.rs",
+          "sha256": "9708b6e462715ef76a15c19980605fb6b631b848b8032f13cef981de841132ad",
+          "lines": [
+            399,
+            413
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-05",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Evaluation refuses OVERFLOW when a product or sum does not fit in 64 bits, and tree cost overflow is refused the same way.",
+      "scope": "exact evaluation tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/laws.rs",
+          "sha256": "9708b6e462715ef76a15c19980605fb6b631b848b8032f13cef981de841132ad",
+          "lines": [
+            138,
+            206
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-06",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "The composition check reports no defect when one side refuses VALUE_SHAPE and the other refuses OVERFLOW.",
+      "scope": "refusal-order test",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/laws.rs",
+          "sha256": "9708b6e462715ef76a15c19980605fb6b631b848b8032f13cef981de841132ad",
+          "lines": [
+            435,
+            446
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-07",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Layer 4 tests certify WF6, WF8, WF16, and WF17, and refuse query mutation, packet tamper, a bad crosswalk sign, and a non-separating witness.",
+      "scope": "layer 4 family tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layer4.rs",
+          "sha256": "797ce732010a3cccb9e4c90519d50d50ff1e9a560c731dec8ee1b5ecf5644cd4",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layer4.rs",
+          "sha256": "797ce732010a3cccb9e4c90519d50d50ff1e9a560c731dec8ee1b5ecf5644cd4",
+          "lines": [
+            27,
+            171
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Layer 4 tests also block a fence edit or sealed leak, catch a base64 custody leak, refuse a false checker rejection, and refuse a decimal certificate.",
+      "scope": "layer 4 refusal tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layer4.rs",
+          "sha256": "797ce732010a3cccb9e4c90519d50d50ff1e9a560c731dec8ee1b5ecf5644cd4",
+          "lines": [
+            173,
+            307
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-09",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Layer 5 tests refuse unmatched controls, certify a materialisation retry and an abstention, and block authority escalation.",
+      "scope": "layer 5 control tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layer5.rs",
+          "sha256": "38fc13acb2c4040608b3b585aff56524f6f54b32c97ed23f4f25b9dcd633b3a4",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layer5.rs",
+          "sha256": "38fc13acb2c4040608b3b585aff56524f6f54b32c97ed23f4f25b9dcd633b3a4",
+          "lines": [
+            27,
+            178
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-10",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Layer 5 tests report a trace obstruction, refuse a slash-keyword gate, and refuse a weak commit-reveal checker.",
+      "scope": "layer 5 certificate tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layer5.rs",
+          "sha256": "38fc13acb2c4040608b3b585aff56524f6f54b32c97ed23f4f25b9dcd633b3a4",
+          "lines": [
+            180,
+            293
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-11",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Layers 6 to 8 tests refuse a tampered opening, pin or byte drift, a broken cost cap, a dropped compression reference, and a channel's own accept label.",
+      "scope": "upper-layer refusal tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layers678.rs",
+          "sha256": "1d43abab2e9bc7e52d5fd5ba57d4862d6d13613e040010c5591e0ba85ebc3766",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layers678.rs",
+          "sha256": "1d43abab2e9bc7e52d5fd5ba57d4862d6d13613e040010c5591e0ba85ebc3766",
+          "lines": [
+            28,
+            270
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0255-12",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Those tests also block a tainted challenger, stop a lane on injection, refuse zero transfer gain, refuse a caller-assigned signal-2 observer, and refuse an empty falsifier.",
+      "scope": "upper-layer admission tests",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/layers678.rs",
+          "sha256": "1d43abab2e9bc7e52d5fd5ba57d4862d6d13613e040010c5591e0ba85ebc3766",
+          "lines": [
+            272,
+            502
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "operads-B0255-X01",
+      "statement": "The laws module says agreement needs the same refusal code, while the composition test accepts VALUE_SHAPE against OVERFLOW as no defect.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/laws.rs",
+          "sha256": "6382ae807ce4d644b3bccbd99f512f477b8a4d8b5e1004a6a87a7e41ecf44f7f",
+          "lines": [
+            14,
+            15
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/tests/laws.rs",
+          "sha256": "9708b6e462715ef76a15c19980605fb6b631b848b8032f13cef981de841132ad",
+          "lines": [
+            435,
+            446
+          ]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

@@ -1,0 +1,88 @@
+{
+  "batch_id": "B0314",
+  "structure": "os",
+  "records": [
+    {
+      "id": "os-B0314-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "The public skill CLI refuses unbound output routes before native persistence.",
+      "scope": "skill persist-run routing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_skill_run_ic_routing.py",
+          "sha256": "f7a65929a30c25534829cdb6c17e61b1f13c5fab595a425fe5310b9b0ee89d80",
+          "lines": [1, 1]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["With no activation files, the projection test still calls persist_skill_run."]
+    },
+    {
+      "id": "os-B0314-02",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "persist-run with verdict OPEN_RESIDUAL and --no-digest exits 2 when the stub returns FIXTURE_STOP. The projected directory is the repo plus _ic/woland, with or without activation.",
+      "scope": "skill CLI storage projection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_skill_run_ic_routing.py",
+          "sha256": "f7a65929a30c25534829cdb6c17e61b1f13c5fab595a425fe5310b9b0ee89d80",
+          "lines": [16, 60]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "os-B0314-03",
+      "kind": "definition",
+      "modality": "test",
+      "statement": "The activated fixture uses schema omega.ic.activation.v1, state ACTIVATED, authority None, the repo root, source revision a repeated 40 times, and the inventory digest.",
+      "scope": "skill CLI activation fixture",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_skill_run_ic_routing.py",
+          "sha256": "f7a65929a30c25534829cdb6c17e61b1f13c5fab595a425fe5310b9b0ee89d80",
+          "lines": [18, 34]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["MigrationInventory is built for dbccpage/the_symbol_game with three empty tuple fields."]
+    },
+    {
+      "id": "os-B0314-04",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "An activation.json of {} never calls persist_skill_run. persist-run exits 2 and stderr contains ACTIVATION_INVALID.",
+      "scope": "invalid skill activation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_skill_run_ic_routing.py",
+          "sha256": "f7a65929a30c25534829cdb6c17e61b1f13c5fab595a425fe5310b9b0ee89d80",
+          "lines": [63, 90]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

@@ -1,0 +1,370 @@
+{
+  "batch_id": "B0165",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0165-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A homology dimension must be an integer from 0 through 256. Unknown fields are refused. A failed perturbation side condition returns success false inside the result.",
+      "scope": "native_homology",
+      "assumptions": [],
+      "dependencies": ["verify_normalized", "transfer_perturbation"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_homology.rs",
+          "sha256": "8277fa1c2518a497913201f279c42284a67813fa69e7799ecbbfa9145e5b4763",
+          "lines": [12, 39]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_homology.rs",
+          "sha256": "8277fa1c2518a497913201f279c42284a67813fa69e7799ecbbfa9145e5b4763",
+          "lines": [208, 257]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Rational matrix adapters cap a side at 256 and a scalar at 4096 bytes. Scalar operations stop at 50000000. GF(2) entries must be the integers 0 or 1.",
+      "scope": "native_matrix",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_matrix.rs",
+          "sha256": "f797efc2a197778c9dd906eb46130d950b8d12ffc896ff3981348173a44c3884",
+          "lines": [1, 18]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_matrix.rs",
+          "sha256": "f797efc2a197778c9dd906eb46130d950b8d12ffc896ff3981348173a44c3884",
+          "lines": [265, 269]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_matrix.rs",
+          "sha256": "f797efc2a197778c9dd906eb46130d950b8d12ffc896ff3981348173a44c3884",
+          "lines": [595, 606]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Normal-form and finite DPO checks keep a rule refusal inside result. Only a non-object payload or an unknown action is a transport error.",
+      "scope": "normal_forms",
+      "assumptions": ["AuthorityEffect is None. Checking lives in omega_solvers::cert_normal_forms::wire."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/normal_forms.rs",
+          "sha256": "de2a5a02d5041639c6afa173be0dfa335a96f5856cc7f4c58ebe4f738f9e953f",
+          "lines": [1, 25]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-04",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "oeos_verify_event_chain replays the eleven-state harness lifecycle. A chain refusal stays inside result with code, message, and index.",
+      "scope": "oeos",
+      "assumptions": ["AuthorityEffect is None. The owner is omega.oeos.harness-event.v1."],
+      "dependencies": ["omega_task_harness::harness_event_v1"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/oeos.rs",
+          "sha256": "364e5dfc0958d3808f78cda6510fe6d958c52be65b0a75c78767f549d2e5267c",
+          "lines": [1, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "operad_compose, skill listing, and op inventory checks OI2 through OI7 are routed here. None of these answers grants execution authority.",
+      "scope": "operads",
+      "assumptions": ["A compose refusal is a decided result with status REFUSED."],
+      "dependencies": ["omega_operads"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/operads.rs",
+          "sha256": "f4188f6af3b9a4350f4a0fa1b5a8c5f5df4d69dcd287f5901d5ab8d15171b390",
+          "lines": [1, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Paper rule actions only route. A file request must be at most 64 MiB and match its declared size and sha256.",
+      "scope": "paper_rules",
+      "assumptions": ["AuthorityEffect is None."],
+      "dependencies": ["omega_symbol_game_runtime::paper_rules"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/paper_rules.rs",
+          "sha256": "96c9b7fb21b49cab221eab16c439a426a3c142e23b75f2313b881bf5b8dc8255",
+          "lines": [1, 63]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A malformed aggregate request is a transport error. A reply-block parse failure is a decided error object. AuthorityEffect is None.",
+      "scope": "pfp_aggregates",
+      "assumptions": ["A Python lifecycle refusal is the decided object {\"error\": message}."],
+      "dependencies": ["omega_symbol_game_runtime::aggregate_rules"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_aggregates.rs",
+          "sha256": "35816b74e11f9ebcada12ae3761d1086619a9cf38744870918a0d8d5cf85d3d5",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_aggregates.rs",
+          "sha256": "35816b74e11f9ebcada12ae3761d1086619a9cf38744870918a0d8d5cf85d3d5",
+          "lines": [33, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-08",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A code-change terminal naming VERIFIER_RECEIPT_REQUIRED is DeclaredUnverified. Touching a protected path and a path outside the owned set yields both fence refusals.",
+      "scope": "code_change_fences",
+      "assumptions": [],
+      "dependencies": ["derive_code_change_terminal", "path_fence_refusals"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_aggregates.rs",
+          "sha256": "35816b74e11f9ebcada12ae3761d1086619a9cf38744870918a0d8d5cf85d3d5",
+          "lines": [102, 120]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Tree-cochain actions forward the payload unchanged. A refusal is CODE: message and creates no execution authority.",
+      "scope": "pfp_cochain",
+      "assumptions": ["AuthorityEffect is None."],
+      "dependencies": ["omega_homology::tree_cochain_wire"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_cochain.rs",
+          "sha256": "81c9c3d6313ad19eb52f8f1432103c67c7ede3b978c0e7bf44c2422e63ee8d19",
+          "lines": [1, 16]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A refused PFP candidate is a decided verdict. Only a malformed request is a transport failure. Host stages answered here are 1, 8, or 9.",
+      "scope": "pfp_gate",
+      "assumptions": ["AuthorityEffect is None."],
+      "dependencies": ["omega_symbol_game_runtime::pfp_gate"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_gate.rs",
+          "sha256": "920afd3195f433ce248ed8094ede5c49baf52c76e2426ff2f30629299a674598",
+          "lines": [1, 22]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-11",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The immune loop accepts danger_gate, allostery, complement, mhc, proofread, proofread_status, and turn. A rule refusal stays inside result.",
+      "scope": "pfp_immune",
+      "assumptions": ["AuthorityEffect is None. A non-object payload is a transport error."],
+      "dependencies": ["omega_epistemic_immune_system::pfp_turn_loop"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_immune.rs",
+          "sha256": "0722864137d52884e049462067f81b94cf5068557d7151aa9a773b630bc3afbb",
+          "lines": [1, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A malformed cohomology case is a decided error object. A missing case or result is a transport error. AuthorityEffect is None.",
+      "scope": "pfp_math",
+      "assumptions": ["ast_dependency_complex_build encodes a failed build as a transport error."],
+      "dependencies": ["omega_solvers::cert_cohomology_c011"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_math.rs",
+          "sha256": "b1d3a8481622370870bd87e13ac51fdd9fa376f49e89fd4ef0382495353e459e",
+          "lines": [1, 55]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A tower grammar refusal is ok false inside the result. Stage lookup answers the pinned 101-row table. Separation requires exactly two strings.",
+      "scope": "pfp_tower",
+      "assumptions": ["AuthorityEffect is None. Schema for a parse answer is omega.pfp.tower_parse.v1."],
+      "dependencies": ["mssn_tower", "mssn_sn_stages"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/pfp_tower.rs",
+          "sha256": "bd658d9040e4f0c27f29ee3247b97a7cf127a933f8d39fe8d93bfecc9fee9cf8",
+          "lines": [1, 93]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Local CI evaluates the request text unchanged. A REFUSAL or FAIL status stays inside the receipt and creates no execution authority.",
+      "scope": "local_ci_gate",
+      "assumptions": ["The request schema is omega.policy.local_ci_gate_request.v1. The receipt schema is omega.policy.local_ci_gate_receipt.v1."],
+      "dependencies": ["omega_policy::local_ci_gates"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/policy.rs",
+          "sha256": "f66a276dd3dea14809a6c3ee0f3d4aaa4fe2fc99f928618a7fd61bb1e9986d7a",
+          "lines": [1, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0165-15",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Named port-host actions return the port host value as a successful outcome. Direct host actions may refuse. Any other action is unsupported.",
+      "scope": "ports",
+      "assumptions": [],
+      "dependencies": ["port_host::dispatch"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/ports.rs",
+          "sha256": "cf21e0287e8ddaa336280867e70fd473ce12bf69d2ebfc1d6b4ff4112c247aae",
+          "lines": [1, 1]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/ports.rs",
+          "sha256": "cf21e0287e8ddaa336280867e70fd473ce12bf69d2ebfc1d6b4ff4112c247aae",
+          "lines": [231, 273]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_homology.rs",
+      "lines": [259, 348],
+      "kind": "boilerplate",
+      "note": "L4 origin banner and injected BoundaryRecord capacity helper. Real perturbation tests follow."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_homology.rs",
+      "lines": [483, 514],
+      "kind": "boilerplate",
+      "note": "Generated capacity test and its mutation-accounting comment."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_matrix.rs",
+      "lines": [409, 498],
+      "kind": "boilerplate",
+      "note": "L4 origin banner and injected BoundaryRecord capacity helper. Real matrix tests follow."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/native_matrix.rs",
+      "lines": [610, 641],
+      "kind": "boilerplate",
+      "note": "Generated capacity test and its mutation-accounting comment."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/ports.rs",
+      "lines": [3, 26],
+      "kind": "boilerplate",
+      "note": "Injected CheckedInvariantExt panics through unreachable and is not a port law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/invoke/ports.rs",
+      "lines": [275, 397],
+      "kind": "boilerplate",
+      "note": "L4 origin banner, injected BoundaryRecord capacity helper, and its capacity test."
+    }
+  ]
+}

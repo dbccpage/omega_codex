@@ -1,0 +1,822 @@
+{
+  "batch_id": "B0434",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0434-01",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Diagnostic gate scans are not Retinue role-flow traversals, and a second scan does not invent a repeated role traversal.",
+      "scope": "pilot035 diagnostic scans",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            36,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-02",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "An actual repeated traversal stays in native input, and residual_descent_observed is not invented in the urgency payload.",
+      "scope": "pilot035 traversal history",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            46,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-03",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Unknown history profiles raise NATIVE_GATE_HISTORY_PROFILE_INVALID, while legacy scan history stays available for exact historical replay.",
+      "scope": "pilot035 history profiles",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            56,
+            68
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-04",
+      "kind": "law",
+      "modality": "test",
+      "statement": "After the scan repair, native urgency still refuses real repetition with INTERGATE_DESCENT_UNMEASURED, and the first outcome can PASS.",
+      "scope": "pilot035 native urgency",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            89,
+            113
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-05",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Natasha consumes captured and independently reconstructed fields; historical facts and operator witnesses stay unchanged, and fixture prose stays UNVERIFIED.",
+      "scope": "pilot035 Natasha transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            116,
+            118
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            134,
+            156
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-06",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Prompt-capture tampering is rejected before native dispatch, and changed bytes or dropped coordinates refuse as CONTEXT_TRANSPORT_CORRUPTED with can_authorize false.",
+      "scope": "pilot035 prompt transport",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            159,
+            190
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-07",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A v4 explicit successor retains ancestor native batches and rejects scope tampering with NATIVE_GATE_SCOPE_CHANGED or NATIVE_GATE_REFERENCE_MISMATCH.",
+      "scope": "pilot035 v4 successor scope",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_teamwork_pilot035_gates.py",
+          "sha256": "4c96ae3b33d1adbf63642077fc2bdce615a92a5191dc38b3fb4b70ce921789a8",
+          "lines": [
+            193,
+            240
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-08",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Test 4 compares Rust and Python commitment bytes on frozen descent inputs, and authority_effect is None.",
+      "scope": "H_transfer descent commitments",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            1,
+            8
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-09",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Adjacent integers 9007199254740992 and 9007199254740993 must not collapse, and non-canonical decimals are refused.",
+      "scope": "descent JCS decimal identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            102,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-10",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Hella consumes the authoritative Rust gate across 60 frozen cases, with zero false positives, zero false negatives, 21 positives, and 39 negatives.",
+      "scope": "Hella frozen benchmark",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            146,
+            251
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-11",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Post-cache disk mutation fails Stage A as RECEIPT_BYTES_MUTATED, and deletion fails as RECEIPT_BYTES_UNREADABLE.",
+      "scope": "descent receipt bytes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            336,
+            354
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-12",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "An AbstentionReceiptV1 smuggled as Admitted, a mismatched certificate_kind, or a missing certificate_kind is rejected.",
+      "scope": "descent envelope binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            357,
+            360
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            459,
+            478
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-13",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A gate decision that mismatches run identity, task scope, or task input hash raises DESCENT_GATE_REQUEST_MISMATCH and blocks.",
+      "scope": "descent request binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            516,
+            517
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            576,
+            653
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-14",
+      "kind": "law",
+      "modality": "test",
+      "statement": "On a report collision, run_scene records DESCENT_GATE_BLOCKED, withholds the licensing token, and writes no receipt.",
+      "scope": "controller descent persistence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            677,
+            740
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-15",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "require_descent_gate without a descent request fails closed as DESCENT_GATE_REQUIRED and writes nothing.",
+      "scope": "controller required descent gate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            742,
+            751
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-16",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Replaying an admitted decision against any single-field Stage A request mutation is refused; cache_hit and receipt_files are outside the commitment.",
+      "scope": "descent request sha256",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            825,
+            848
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-17",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Repair receipts commit to the initial request and selected channel and cannot be replayed against other tasks.",
+      "scope": "descent repair receipts",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            899,
+            956
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-18",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Absent allowed channels means automatic selection; an empty list refuses NO_ALLOWED_SEPARATING_CHANNEL, and a non-array is ALLOWED_CHANNELS_INVALID.",
+      "scope": "allowed separating channels",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            962,
+            990
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-19",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Protected scene output records are screened; a substituted output is DESCENT_TASK_OUTPUT_MISMATCH and is not persisted.",
+      "scope": "controller protected scene output",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_test4_descent_gate.py",
+          "sha256": "894619bcae59d3fa0e30821fb21eb38fac5560db1cfa4b95c1c6302e4418e14f",
+          "lines": [
+            1001,
+            1044
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-20",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Finite immune screening is not challenge acceptance or human admission, and YAML status or model danger flags cannot decide.",
+      "scope": "thymus immune screening",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            103,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-21",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Without admission configuration the independent checker is not invoked, and a configured guard without a challenge checker stays NOT_MEASURED.",
+      "scope": "thymus admission configuration",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            120,
+            129
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            213,
+            218
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-22",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A guard on the protected key itself earns no activation credit, and the host vetoes that collapse as TWO_SIGNAL_COLLAPSE.",
+      "scope": "thymus two-signal rule",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            249,
+            262
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-23",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A detector observation cannot become a host refusal (OEEIS_GUARD_UNVERIFIED), and a foreign checker result is OEEIS_CHALLENGE_CHECK_UNBOUND.",
+      "scope": "thymus host refusal binding",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            301,
+            317
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            383,
+            401
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-24",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Required-guard tamper refuses before the independent checker, and lacking a composition-owned expected set stays NOT_MEASURED.",
+      "scope": "thymus required guards",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            459,
+            484
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            514,
+            529
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-25",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Ambiguous required guard identities are refused before screening.",
+      "scope": "thymus guard identities",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/tests/test_woland_thymus_gate_integration.py",
+          "sha256": "4d00e08f316aa93aa10b9173da1e1f6e9d425792d435fdb2f09629e2de879516",
+          "lines": [
+            535,
+            536
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-26",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "This directory indexes 22 primary retinue gates, ten intergate transitions, and empirical PFP-EMP-GATE contracts, with AuthorityEffect None.",
+      "scope": "PFP gates directory",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/the_master_and_margarita/gates/README.md",
+          "sha256": "8144c5e15d73c405ae7432fe947878fa4f0174c6ed013dcaa57469f4cb28378c",
+          "lines": [
+            1,
+            12
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-27",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "The YAML index does not replace compiled Rust omega_certifiers gates; executable suites and checker receipts verify the contracts.",
+      "scope": "PFP claim hygiene",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/the_master_and_margarita/gates/README.md",
+          "sha256": "8144c5e15d73c405ae7432fe947878fa4f0174c6ed013dcaa57469f4cb28378c",
+          "lines": [
+            16,
+            20
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-28",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "The typed register is PrimaryGate 22, Intergate 10, and EmpiricalGate 3, matched by gate_register.yaml.",
+      "scope": "PFP typed gate register",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/the_master_and_margarita/gates/README.md",
+          "sha256": "8144c5e15d73c405ae7432fe947878fa4f0174c6ed013dcaa57469f4cb28378c",
+          "lines": [
+            22,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-29",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Three mirrored empirical YAML contracts retain their original bytes, and Woland empirical delegates to the same PFP entrypoint.",
+      "scope": "empirical gate mirror",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/the_master_and_margarita/gates/empirical/README.md",
+          "sha256": "214ca74b607f7b393a600f121bf14b1da90c7a9aa058c2938fdef19631c73dce",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0434-30",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "No narrative or stored PASS supplies measurement, and historical receipts plus native predicate semantics stay unchanged.",
+      "scope": "empirical measurement limits",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/the_master_and_margarita/gates/empirical/README.md",
+          "sha256": "214ca74b607f7b393a600f121bf14b1da90c7a9aa058c2938fdef19631c73dce",
+          "lines": [
+            12,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

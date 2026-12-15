@@ -1,0 +1,827 @@
+{
+  "batch_id": "B0341",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0341-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A Genesis carrier word uses only angle brackets, never has negative depth, and ends at depth zero. The empty word is valid.",
+      "scope": "validate_carrier_word",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [57, 77]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Host status REFUSED blocks a local ACCEPTED verdict. A missing status is treated as REFUSED. A host Err is recorded as REFUSED.",
+      "scope": "admission_beside_host",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [124, 138]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [207, 214]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["OeosHostAdapter is imported from operating_system and is not defined in this batch."]
+    },
+    {
+      "id": "pciv-B0341-03",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The baseline turn stores prompt bytes, creates a generation-zero genome with birth custody Admitted, and registers that genome as the lineage root.",
+      "scope": "execute_baseline_turn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [221, 275]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["ContentAddressedStorageV1 and PromptGenomeV1.create_verified are imported, not defined here."]
+    },
+    {
+      "id": "pciv-B0341-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A grammatical mutation refuses an unbalanced carrier before the mutation engine is called.",
+      "scope": "execute_grammatical_mutation_turn",
+      "assumptions": [],
+      "dependencies": ["pciv-B0341-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [294, 296]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-05",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "An admitted grammar child is born Candidate at parent generation plus one, with a sealed causal witness and a DIRECT_MUTATION edge.",
+      "scope": "execute_grammatical_mutation_turn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [308, 329]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["seal_causal_witness and LineageGraphV1 are imported from other modules."]
+    },
+    {
+      "id": "pciv-B0341-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Protected-span, malformed-carrier, and authority turns always append a QUARANTINED result, including when the forged authority string is None.",
+      "scope": "adversarial attack turns",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [407, 418]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [434, 465]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [477, 503]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-07",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "Float smuggling calls freeze on the float, then stores that same float inside the quarantined event payload.",
+      "scope": "execute_adversarial_float_smuggling_attack",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [516, 532]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["freeze is imported from pfp.domain.shared_kernel.canonical."]
+    },
+    {
+      "id": "pciv-B0341-08",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "The sealed receipt sets rank_certificates_verified to 1. is_consistent is true only when four turns are quarantined and none are ACCEPTED with host REFUSED.",
+      "scope": "seal_session",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [650, 669]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The receipt digest is sha256 of sorted compact JSON that includes authority_effect None.",
+      "scope": "seal_session",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [640, 648]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-10",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The scripted session runs baseline, one balanced mutation, four quarantined attacks, ancestral ranking, then seals.",
+      "scope": "run_full_session",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [679, 732]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Genesis previous digest is sixty-four zeros. Corruption codes are HASH_CHAIN_MISMATCH, EVENT_DIGEST_TAMPERED, SEQUENCE_GAP, and TRUNCATED_JSON_RECORD.",
+      "scope": "VerifiedProjectionEngineV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/verified_projection.py",
+          "sha256": "4c843869ac58522173e9b98e3301e9c3625bdb4a82ba881f542c8a724bcc634b",
+          "lines": [22, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-12",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Event digest is the sha256 of a sorted compact JSON list of sequence, prompt id, kind, payload, and previous digest.",
+      "scope": "compute_event_sha256",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/verified_projection.py",
+          "sha256": "4c843869ac58522173e9b98e3301e9c3625bdb4a82ba881f542c8a724bcc634b",
+          "lines": [45, 62]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-13",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Strict JSON rejects duplicate keys and non-finite constants. A bool sequence, extra fields, or a non-object payload fails shape checks.",
+      "scope": "verified projection record shape",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/verified_projection.py",
+          "sha256": "4c843869ac58522173e9b98e3301e9c3625bdb4a82ba881f542c8a724bcc634b",
+          "lines": [85, 121]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A previous-digest mismatch is HASH_CHAIN_MISMATCH. A recomputed digest mismatch is EVENT_DIGEST_TAMPERED.",
+      "scope": "_validate_single_record",
+      "assumptions": [],
+      "dependencies": ["pciv-B0341-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/verified_projection.py",
+          "sha256": "4c843869ac58522173e9b98e3301e9c3625bdb4a82ba881f542c8a724bcc634b",
+          "lines": [135, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-15",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Append raises APPEND_REFUSED_CORRUPTED_LOG when the current replay is inconsistent.",
+      "scope": "append_event",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/verified_projection.py",
+          "sha256": "4c843869ac58522173e9b98e3301e9c3625bdb4a82ba881f542c8a724bcc634b",
+          "lines": [213, 217]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-16",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Replay returns empty projections and is_consistent false on decode or chain failure. ExecutionPass increments pass_count.",
+      "scope": "recover_from_crash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/verified_projection.py",
+          "sha256": "4c843869ac58522173e9b98e3301e9c3625bdb4a82ba881f542c8a724bcc634b",
+          "lines": [292, 342]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["PromptProjectionV1 is imported from pciv.infrastructure.persistence."]
+    },
+    {
+      "id": "pciv-B0341-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A non-positive record byte budget raises RECORD_BYTE_BUDGET_REQUIRED. A path outside the root raises TELEMETRY_PATH_ESCAPES_ROOT.",
+      "scope": "JsonlTelemetrySource",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [16, 28]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-18",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A short prefix, a prefix digest mismatch, or a changed digest at the same offset raises TELEMETRY_SOURCE_REWRITTEN. An overlong line raises TELEMETRY_RECORD_TOO_LARGE.",
+      "scope": "JsonlTelemetrySource and SqliteMetabolismStore.record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [34, 47]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [98, 100]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-19",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A line without a trailing newline is not committed. A skipped checkpoint offset raises TELEMETRY_CHECKPOINT_CONFLICT.",
+      "scope": "telemetry ingestion",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [48, 50]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [102, 107]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A changed checker or witness for the same defect and observation raises OBSERVATION_IDENTITY_CONFLICT.",
+      "scope": "SqliteMetabolismStore.record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [118, 123]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-21",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A candidate id is candidate_ plus sha256 of sorted compact JSON with custody Candidate and authority_effect None, minted once support meets the required count.",
+      "scope": "SqliteMetabolismStore.record",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [128, 146]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["DefectWitnessV1 and SourceRecordV1 are imported from pciv.domain.prompt_ecology.protocols."]
+    },
+    {
+      "id": "pciv-B0341-22",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The metabolism store opens SQLite with PRAGMA synchronous FULL.",
+      "scope": "SqliteMetabolismStore",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+          "sha256": "078fe17b2ee038cef2233a432589add5f0d8dcd0e6c8e8bbc9cdfdc2d622e411",
+          "lines": [63, 64]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The cochain profile name is prompt_cochain_complex_v1. Phi1 is the exact l1 mass of the composition residual. An AST defect count is not phi1.",
+      "scope": "prompt_cochain_complex_v1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/profile/cochain_profile.py",
+          "sha256": "118b5a32f2d9bfc8844af57528e1bbd4cb898229eacf134af22d864b37f80346",
+          "lines": [1, 20]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["The header names a Rust verify_cochain_complex that is not in this batch."]
+    },
+    {
+      "id": "pciv-B0341-24",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Only a real int or a Fraction is an exact matrix entry. A bool is refused.",
+      "scope": "_exact_entry",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/profile/cochain_profile.py",
+          "sha256": "118b5a32f2d9bfc8844af57528e1bbd4cb898229eacf134af22d864b37f80346",
+          "lines": [81, 86]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-25",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Missing d1 raises HigherDifferentialUnavailable. A nonzero d1 composed with d0 raises ComplexConditionFailed. An admitted phi1 is zero.",
+      "scope": "verify_cochain_complex",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/profile/cochain_profile.py",
+          "sha256": "118b5a32f2d9bfc8844af57528e1bbd4cb898229eacf134af22d864b37f80346",
+          "lines": [132, 158]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-26",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The profile runs only the checker function named verify_cochain_complex.",
+      "scope": "PromptCochainProfile.admit",
+      "assumptions": [],
+      "dependencies": ["pciv-B0341-25"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/profile/cochain_profile.py",
+          "sha256": "118b5a32f2d9bfc8844af57528e1bbd4cb898229eacf134af22d864b37f80346",
+          "lines": [168, 174]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-27",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "Invalid adversary composition, including authority_effect AUTHORIZED, is refused before runtime construction, and adapter factories are not called.",
+      "scope": "test_adversary_composition_refuses_before_runtime_construction",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [90, 128]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["validate_adversary_swarm_composition lives in adversary.domain.circuit."]
+    },
+    {
+      "id": "pciv-B0341-28",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Act VII gate status AUTHORIZED keeps authority_effect None, and prompt fitness success credit is zero.",
+      "scope": "F-ADVERSARY-01",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [131, 156]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["PromptFitnessCalculatorV1 is imported from operating_system.adapters.prompt_civ.fitness."]
+    },
+    {
+      "id": "pciv-B0341-29",
+      "kind": "law",
+      "modality": "test",
+      "statement": "Preflight refusal, a missing acts runner, execution failure, cancellation, and a generic circuit failure end at gate_status NOT_RUN with is_completed_gated_run false.",
+      "scope": "F-ADVERSARY-02",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [159, 236]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-30",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "The same model lineage may not both propose and adjudicate one subject. That assignment raises ROLE_SEPARATION_REQUIRED.",
+      "scope": "F-BIO-01",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [239, 282]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-31",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A REJECTED candidate cannot be evaluated again by the same frozen checker set. That raises STAGE_REENTRY_REFUSED.",
+      "scope": "F-BIO-02",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [285, 303]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["CandidateEvaluationGateV1 is imported from pfp.gate."]
+    },
+    {
+      "id": "pciv-B0341-32",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Swapped debate order is reported unstable with diagnostic code JUDGE_ORDER_UNSTABLE.",
+      "scope": "F-RES-01",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [306, 327]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-33",
+      "kind": "invariant",
+      "modality": "test",
+      "statement": "Disabling the novella renderer leaves the gate receipt digest and the host records digest unchanged.",
+      "scope": "F-RES-02",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [330, 345]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-34",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A timed-out seat is REFUSED with SEAT_TIMEOUT while the other seats complete and the scheduler is not stalled.",
+      "scope": "F-RES-08",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [348, 365]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-35",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "A body over 64 KiB or a field over 16 KiB is refused before any provider call. A reply over 1 MiB raises REPLY_LIMIT_EXCEEDED and stores a truncation marker.",
+      "scope": "F-RES-10",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [368, 402]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0341-36",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A REFUSED host request ends the bout at gate_status NOT_RUN with HOST_REQUEST_REFUSED, writes no acts run, and replay adds no provider calls.",
+      "scope": "test_e2e_authenticated_oeos_host_adversary_bout",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+          "sha256": "99dcaca30dede9eb198e22d757915f41a9462a220501e3c6fe605ea76917b1d2",
+          "lines": [405, 498]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0341-X01",
+      "statement": "The probe header forbids floats, while the float-smuggling turn stores the float in the event payload.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [10, 10]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [523, 527]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0341-X02",
+      "statement": "Session consistency is four quarantines and no accepted-refused row, while verified replay requires a matching hash chain before is_consistent is true.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [665, 669]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/verified_projection.py",
+          "sha256": "4c843869ac58522173e9b98e3301e9c3625bdb4a82ba881f542c8a724bcc634b",
+          "lines": [292, 339]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0341-X03",
+      "statement": "Ancestral ranking computes a certificate boolean, while the sealed receipt always records rank_certificates_verified as 1.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [574, 580]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+          "sha256": "af2dfce3e76c27a7cd4f47da7e92b9b45e06fdbcaf9653fdbcc1ae297fb65bf2",
+          "lines": [663, 663]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/probes/adversarial_session_probe.py",
+      "lines": [26, 54],
+      "kind": "stale_path",
+      "note": "Imports operating_system, pfp, adversary, and missing cas and event_log modules."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/infrastructure/prompt_ecology/telemetry.py",
+      "lines": [9, 12],
+      "kind": "stale_path",
+      "note": "Imports pciv.domain.prompt_ecology.protocols, which is not in this tree."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/profile/cochain_profile.py",
+      "lines": [3, 4],
+      "kind": "stale_path",
+      "note": "Cites Rust core_ooutwire_primitives::alpha_projection_obstruction::cochain_presentation::verify_cochain_complex."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/pciv/moscow/pciv/tests/falsifiers/test_falsifiers_spine_and_adversary.py",
+      "lines": [435, 435],
+      "kind": "stale_path",
+      "note": "The bout output directory is tmp_path/_intelligence."
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "batch_id": "B0319",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0319-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Treg is suppressive exactly when global defect Phi_1 is zero. A present alarm is then suppressed, and authority stays None.",
+      "scope": "TregRegulator::evaluate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/treg.rs",
+          "sha256": "e6c0ae6e9095f86223ec207a10cb7eddfcf7acfdefb082af6be375cdc5d1b525",
+          "lines": [1, 7]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/treg.rs",
+          "sha256": "e6c0ae6e9095f86223ec207a10cb7eddfcf7acfdefb082af6be375cdc5d1b525",
+          "lines": [37, 63]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-02",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A Treg batch must be nonempty, and its suppressive plus permissive counts must equal the number of rows examined.",
+      "scope": "try_treg_batch",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/treg.rs",
+          "sha256": "e6c0ae6e9095f86223ec207a10cb7eddfcf7acfdefb082af6be375cdc5d1b525",
+          "lines": [65, 125]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The header states F-IMMUNE-09 as no horizon-reset relay: the original acquisition id and origin stay preserved.",
+      "scope": "immunity module header",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [1, 10]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Backward immunity weight is one over two to the shortest parent-hop distance, and hops beyond the requested maximum are dropped.",
+      "scope": "ImmunityEngineV1::compute_backward_propagation",
+      "assumptions": ["The caller supplies the hop cap. The F-IMMUNE-10 test uses 10."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [5, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [46, 80]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Forward taint follows inheritance children: a child is tainted when any recorded parent is tainted. Custody removal is global for named antibodies.",
+      "scope": "immunity taint and armed repertoire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [6, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [103, 137]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The transitive engine clamps requested backward hops to at most 5, skips the origin, and disarms every receipt when the rule is revoked.",
+      "scope": "TransitiveImmunityEngineV1",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [155, 196]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-07",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A 12-edge chain propagated with cap 10 keeps distance 10 and drops distances 11 and 12. Suspended antibody ab2 is removed from the repertoire.",
+      "scope": "immunity hop and custody tests",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-04", "pciv-B0319-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [333, 364]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Lamarckian rule 1 requires equal protected-core bytes. Rule 3 sets influence to one over two to the d for d from 1 through 10.",
+      "scope": "lamarckian mutation verification",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [1, 12]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [231, 271]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-09",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A receipt id must equal the SHA-256 of canonically sorted JSON, and the witness field must be 64 lowercase hex digits.",
+      "scope": "LamarckianMutationReceiptV1::validate",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [135, 201]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-10",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Cochain components are signed integer over positive denominator strings. Child phi1 must not exceed parent phi1.",
+      "scope": "CochainResidualV1 and history tracker",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [40, 83]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [294, 320]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-11",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Hop distances 0 and 11 are out of bounds. A residual rise from 1/2 to 2/3 is refused as regression.",
+      "scope": "lamarckian attenuation and history tests",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-08", "pciv-B0319-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [500, 541]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-12",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Learning-signal custody and publication stay with the skill estate. AuthorityEffect is None, and an applied-true object is skipped.",
+      "scope": "learning_signals collection",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/learning_signals.rs",
+          "sha256": "a884cfc8e2abceea3b0743b68711750ac945f90e1f6b67ce24249335d813384b",
+          "lines": [1, 2]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/learning_signals.rs",
+          "sha256": "a884cfc8e2abceea3b0743b68711750ac945f90e1f6b67ce24249335d813384b",
+          "lines": [81, 94]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "execute maps feedback and preferences to corrections, successful approaches to successes, and decisive blockers to errors, then dedupes each bucket.",
+      "scope": "learning_signals.execute",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/learning_signals.rs",
+          "sha256": "a884cfc8e2abceea3b0743b68711750ac945f90e1f6b67ce24249335d813384b",
+          "lines": [141, 190]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A learning object is refused when its canonical spelling differs from the decoded members, or when an object key is duplicated.",
+      "scope": "learning_signals canonical check",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-13"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/learning_signals.rs",
+          "sha256": "a884cfc8e2abceea3b0743b68711750ac945f90e1f6b67ce24249335d813384b",
+          "lines": [52, 57]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/learning_signals.rs",
+          "sha256": "a884cfc8e2abceea3b0743b68711750ac945f90e1f6b67ce24249335d813384b",
+          "lines": [103, 110]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-15",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "This crate's authority_effect is always None. It mints zero authority.",
+      "scope": "omega_prompt_civilization crate root",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lib.rs",
+          "sha256": "1ac9546cced53a2e29c6716c8f566458b301b15f3f8ae5a934e2d01ffb7d282e",
+          "lines": [1, 3]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lib.rs",
+          "sha256": "1ac9546cced53a2e29c6716c8f566458b301b15f3f8ae5a934e2d01ffb7d282e",
+          "lines": [65, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-16",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "try_rational_spend adds two reduced fractions and refuses a nonpositive denominator, overflow, or a sum above the cap.",
+      "scope": "crate rational spend",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-15"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lib.rs",
+          "sha256": "1ac9546cced53a2e29c6716c8f566458b301b15f3f8ae5a934e2d01ffb7d282e",
+          "lines": [111, 159]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-17",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "One half plus one half fills a unit cap. One half plus two thirds exceeds that cap.",
+      "scope": "rational_spend_tests",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lib.rs",
+          "sha256": "1ac9546cced53a2e29c6716c8f566458b301b15f3f8ae5a934e2d01ffb7d282e",
+          "lines": [178, 185]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-18",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Evaporated weight sums one over two to the completed half-lives of each past contribution and skips future epochs.",
+      "scope": "ReferenceTrailEvaporationCalculatorV1",
+      "assumptions": ["Half-life is a positive epoch count. The comment's default is 10."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+          "sha256": "3c818483431babacb9e3a55c8688f7d66b75dda1e0d02f24bce87fffef4561d3",
+          "lines": [19, 42]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-19",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Precedent selection keeps only Active placements that pass hard domain eligibility, then orders Unmeasured prompts ahead of front index and id.",
+      "scope": "PrecedentMatcherV1::select_precedents",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+          "sha256": "3c818483431babacb9e3a55c8688f7d66b75dda1e0d02f24bce87fffef4561d3",
+          "lines": [3, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+          "sha256": "3c818483431babacb9e3a55c8688f7d66b75dda1e0d02f24bce87fffef4561d3",
+          "lines": [56, 83]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0319-20",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A Shelved prompt with PROPOSED disposition is not selected, even when it is Unmeasured and the query domain matches.",
+      "scope": "matching domain exclusion test",
+      "assumptions": [],
+      "dependencies": ["pciv-B0319-19"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+          "sha256": "3c818483431babacb9e3a55c8688f7d66b75dda1e0d02f24bce87fffef4561d3",
+          "lines": [198, 215]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0319-X01",
+      "statement": "The header defines F-IMMUNE-09 as preserving acquisition id and origin, but the test of that id only checks a 10-hop cutoff.",
+      "records": ["pciv-B0319-03", "pciv-B0319-07"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [4, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+          "sha256": "68cf5c3e0dc52014a4fd1646c5014a43da9588f7ee3fb25fadb3f739f99f5375",
+          "lines": [333, 353]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0319-X02",
+      "statement": "Rule 2 requires a verified falsification witness, while receipt validation only checks that the witness is 64 lowercase hex digits.",
+      "records": ["pciv-B0319-08", "pciv-B0319-09"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [8, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+          "sha256": "f42d150b6c37de5e7c2a199e39b73d800b953a107f826776a9a59dcd5abc354a",
+          "lines": [174, 176]
+        }
+      ]
+    },
+    {
+      "id": "pciv-B0319-X03",
+      "statement": "F-BIO-04 cites worked example 281/256, but the test adds 1 and 25/256 directly and never calls the evaporation calculator.",
+      "records": ["pciv-B0319-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+          "sha256": "3c818483431babacb9e3a55c8688f7d66b75dda1e0d02f24bce87fffef4561d3",
+          "lines": [6, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+          "sha256": "3c818483431babacb9e3a55c8688f7d66b75dda1e0d02f24bce87fffef4561d3",
+          "lines": [182, 194]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/treg.rs",
+      "lines": [127, 130],
+      "kind": "stale_path",
+      "note": "Origin comment says engine/crates_rs/... rather than this omega_engine crate path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/treg.rs",
+      "lines": [132, 261],
+      "kind": "boilerplate",
+      "note": "Generated BoundaryRecord3c199cd0 capacity template and its unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+      "lines": [199, 289],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecord5eddf435 capacity template before the immunity tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immunity.rs",
+      "lines": [427, 458],
+      "kind": "boilerplate",
+      "note": "Generated L4 boundary unit test, separate from the hop and taint tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lamarckian.rs",
+      "lines": [341, 345],
+      "kind": "boilerplate",
+      "note": "Origin stamp and mutation-accounting comment before the Lamarckian tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/learning_signals.rs",
+      "lines": [192, 314],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecord38a6f461 capacity template and unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lib.rs",
+      "lines": [83, 86],
+      "kind": "boilerplate",
+      "note": "Origin stamp embedded before the rational-spend implementation."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/lib.rs",
+      "lines": [171, 171],
+      "kind": "boilerplate",
+      "note": "Mutation-accounting comment that does not state a spend rule."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+      "lines": [86, 176],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecordf8183583 capacity template."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/matching.rs",
+      "lines": [218, 249],
+      "kind": "boilerplate",
+      "note": "Generated L4 boundary unit test, separate from the evaporation and matcher tests."
+    }
+  ]
+}

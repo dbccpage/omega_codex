@@ -1,0 +1,647 @@
+{
+  "batch_id": "B0318",
+  "structure": "pciv",
+  "records": [
+    {
+      "id": "pciv-B0318-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-LINEAGE-01 creates an inheritance edge only from a witness that binds that parent, child, and relationship. Matching objectives never create an edge.",
+      "scope": "genealogy inheritance edges",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [1, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [84, 105]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [196, 210]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An inheritance witness digest is the SHA-256 of the JSON array omega.lineage.edge.v1, parent, child, and relationship label.",
+      "scope": "inheritance_witness_digest",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [27, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-03",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Empty, unverified, placeholder, uppercase, short, or unbound sha256 digests are refused. A self-edge or a path that would cycle is refused.",
+      "scope": "LineageGraphV1::add_inheritance_edge",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [84, 105]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [196, 217]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "F-PHARM-04 descent uses declared inheritance edges. A child's generation becomes at least one more than its parent's derived generation.",
+      "scope": "genealogy generation and parent lookup",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-01"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [5, 6]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [235, 284]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Ancestor and lineage traversal refuse max_depth above 5 and a root that is not already in the graph.",
+      "scope": "LineageGraphV1 traversal",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-04"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [286, 324]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [349, 361]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-06",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "add_reference_edge records a precedent id without a witness and does not insert an inheritance edge.",
+      "scope": "LineageGraphV1 reference graph",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [244, 249]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-07",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "A 64-zero digest and a digest bound to another pair are refused, and depth 6 or 10 returns DepthBoundExceeded.",
+      "scope": "genealogy witness and depth tests",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-03", "pciv-B0318-05"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [439, 455]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [556, 573]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-08",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The immune kernel lists eight gates: danger, thymus, clonal, treg, allostery, proofreading, complement, and mhc. AuthorityEffect is None.",
+      "scope": "immune module kernel",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mod.rs",
+          "sha256": "9f0ca30135a3ee6eca703d78283f5648fba5cec3d51152407b0bfb1129f97388",
+          "lines": [1, 45]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-09",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An admitted Hill quorum needs unique named gates, a positive coefficient, and a reduced fraction with numerator from 1 through the denominator.",
+      "scope": "AdmittedHillQuorum::try_new",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-08"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mod.rs",
+          "sha256": "9f0ca30135a3ee6eca703d78283f5648fba5cec3d51152407b0bfb1129f97388",
+          "lines": [68, 127]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The allosteric response is theta to the n over Kd to the n plus theta to the n, in exact rationals. Theta 0 yields 0.",
+      "scope": "AllostericGate::compute_response",
+      "assumptions": ["Hill coefficient and Kd are positive integers."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/allostery.rs",
+          "sha256": "7095ce4dac7b7698b388be84d4c7dde97ce8641503328a5b38c0e1f18d3295c5",
+          "lines": [1, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/allostery.rs",
+          "sha256": "7095ce4dac7b7698b388be84d4c7dde97ce8641503328a5b38c0e1f18d3295c5",
+          "lines": [64, 81]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-11",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Default quorum bounds mark a response at or below 1/10 quiescent and at or above 7/10 active; the open interval is indeterminate.",
+      "scope": "AllostericGate::evaluate",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-10"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/allostery.rs",
+          "sha256": "7095ce4dac7b7698b388be84d4c7dde97ce8641503328a5b38c0e1f18d3295c5",
+          "lines": [40, 103]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Clone affinity decays by one over two to the completed half-lives, with the shift capped at 60, since the last confirmation.",
+      "scope": "DetectorClone::compute_decayed_affinity",
+      "assumptions": ["The affinity denominator and half-life are positive."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/clonal.rs",
+          "sha256": "c27a5bc261a669b9b71aee1eb1e4f979c96fe58ebf92a70215af030430e11d43",
+          "lines": [3, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/clonal.rs",
+          "sha256": "c27a5bc261a669b9b71aee1eb1e4f979c96fe58ebf92a70215af030430e11d43",
+          "lines": [43, 62]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "A clonal pool prunes clones whose decayed affinity is below its minimum threshold and returns the pruned clone ids.",
+      "scope": "ClonalPool::prune",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-12"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/clonal.rs",
+          "sha256": "c27a5bc261a669b9b71aee1eb1e4f979c96fe58ebf92a70215af030430e11d43",
+          "lines": [109, 129]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-14",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Complement recruitment is the trigger count times the amplification factor, capped by a positive budget. AuthorityEffect stays None.",
+      "scope": "ComplementCascade::execute",
+      "assumptions": ["Construction asserts that budget and amplification are positive."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/complement.rs",
+          "sha256": "c69ab01bb296ba28b0c68681c93bfc102e89817c15edcadcca67deb10cf57dfd",
+          "lines": [1, 12]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/complement.rs",
+          "sha256": "c69ab01bb296ba28b0c68681c93bfc102e89817c15edcadcca67deb10cf57dfd",
+          "lines": [41, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-15",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Zero triggers stay at C1 with no effectors. Terminal MAC is reached only when recruited effectors are at least 3.",
+      "scope": "complement stage rule",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-14"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/complement.rs",
+          "sha256": "c69ab01bb296ba28b0c68681c93bfc102e89817c15edcadcca67deb10cf57dfd",
+          "lines": [50, 76]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-16",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Quarantine requires both a structural-defect signal and a context-breach signal. Either signal alone does not quarantine.",
+      "scope": "DangerGate::evaluate",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/danger_gate.rs",
+          "sha256": "e75d1198e3c82c3b69f58e508c43126b7756c39ff01a08dec807603bd5406253",
+          "lines": [1, 10]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/danger_gate.rs",
+          "sha256": "e75d1198e3c82c3b69f58e508c43126b7756c39ff01a08dec807603bd5406253",
+          "lines": [49, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Signal 1 alone is FindingOnly, signal 2 alone is AlertOnly, and neither signal is Clear. The receipt authority is None.",
+      "scope": "DangerDisposition",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-16"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/danger_gate.rs",
+          "sha256": "e75d1198e3c82c3b69f58e508c43126b7756c39ff01a08dec807603bd5406253",
+          "lines": [23, 70]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-18",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "MHC presentation slices a payload into character windows of a positive size and stride, stopping at the last partial window.",
+      "scope": "MhcPresentationWindow::present_slices",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mhc.rs",
+          "sha256": "6980546f8e0aa638047e6151ec3653d24feaf4e7f3e8b41388199dbe72b4367b",
+          "lines": [1, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mhc.rs",
+          "sha256": "6980546f8e0aa638047e6151ec3653d24feaf4e7f3e8b41388199dbe72b4367b",
+          "lines": [46, 88]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-19",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "slice_count is 0 for an empty payload, 1 when length fits the window, and otherwise one plus the strided remainder.",
+      "scope": "mhc.slice_count",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mhc.rs",
+          "sha256": "6980546f8e0aa638047e6151ec3653d24feaf4e7f3e8b41388199dbe72b4367b",
+          "lines": [111, 131]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-20",
+      "kind": "fence",
+      "modality": "test",
+      "statement": "try_new refuses a zero window, and slice_count refuses a zero stride.",
+      "scope": "mhc window construction test",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-18"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mhc.rs",
+          "sha256": "6980546f8e0aa638047e6151ec3653d24feaf4e7f3e8b41388199dbe72b4367b",
+          "lines": [152, 160]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-21",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A finding is confirmed only after it persists for the required delay. A missing observation dissociates and discards that finding.",
+      "scope": "KineticProofreader",
+      "assumptions": ["Default delay steps must be at least 1."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/proofreading.rs",
+          "sha256": "81f557aab9c4d416e92390533d684f92977a8e0219f8918defa405ac8b8aa4ea",
+          "lines": [1, 11]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/proofreading.rs",
+          "sha256": "81f557aab9c4d416e92390533d684f92977a8e0219f8918defa405ac8b8aa4ea",
+          "lines": [23, 74]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-22",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A discrimination ratio is the reduced power of two positive rates. It is refused when that power is below one.",
+      "scope": "DiscriminationRatioWitness::try_ratio",
+      "assumptions": [],
+      "dependencies": ["pciv-B0318-21"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/proofreading.rs",
+          "sha256": "81f557aab9c4d416e92390533d684f92977a8e0219f8918defa405ac8b8aa4ea",
+          "lines": [77, 93]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/proofreading.rs",
+          "sha256": "81f557aab9c4d416e92390533d684f92977a8e0219f8918defa405ac8b8aa4ea",
+          "lines": [149, 180]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "pciv-B0318-23",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Thymic selection admits a detector only when it flags no self-panel fixture. Any self hit triggers apoptosis and refuses admission.",
+      "scope": "Thymus::evaluate_candidate",
+      "assumptions": ["The detector predicate is supplied by the caller."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/thymus.rs",
+          "sha256": "156ca4bf01d4a04e3f8ef1d20a3a865711a9d1a759fcfc9dd965bd2e9bff0850",
+          "lines": [1, 9]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/thymus.rs",
+          "sha256": "156ca4bf01d4a04e3f8ef1d20a3a865711a9d1a759fcfc9dd965bd2e9bff0850",
+          "lines": [44, 71]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "pciv-B0318-X01",
+      "statement": "F-LINEAGE-01 says edges require a witnessed causal relation, but add_reference_edge stores a precedent with no witness.",
+      "records": ["pciv-B0318-01", "pciv-B0318-06"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [4, 4]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+          "sha256": "63ccf3fee5c8bda48d6c85b5ba174cfe4a7319652874b8f822bf37bd894ffd7b",
+          "lines": [244, 249]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/genealogy.rs",
+      "lines": [397, 401],
+      "kind": "boilerplate",
+      "note": "Generated origin stamp and mutation-accounting comment before the real lineage tests."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/allostery.rs",
+      "lines": [106, 109],
+      "kind": "stale_path",
+      "note": "Origin comment says engine/crates_rs/... rather than this omega_engine crate path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/allostery.rs",
+      "lines": [111, 228],
+      "kind": "boilerplate",
+      "note": "Generated BoundaryRecord4e00f2f7 capacity template and its unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/clonal.rs",
+      "lines": [132, 135],
+      "kind": "stale_path",
+      "note": "Origin comment says engine/crates_rs/... rather than this omega_engine crate path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/clonal.rs",
+      "lines": [137, 274],
+      "kind": "boilerplate",
+      "note": "Generated BoundaryRecord44bdf492 capacity template and its unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/complement.rs",
+      "lines": [90, 212],
+      "kind": "boilerplate",
+      "note": "Origin stamp and generated BoundaryRecordddf77818 capacity template and unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/danger_gate.rs",
+      "lines": [83, 86],
+      "kind": "stale_path",
+      "note": "Origin comment says engine/crates_rs/... rather than this omega_engine crate path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/danger_gate.rs",
+      "lines": [88, 205],
+      "kind": "boilerplate",
+      "note": "Generated BoundaryRecord8de3536a capacity template and its unit test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mhc.rs",
+      "lines": [98, 101],
+      "kind": "boilerplate",
+      "note": "Origin stamp inserted before slice_count; it states no presentation law."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mod.rs",
+      "lines": [55, 58],
+      "kind": "boilerplate",
+      "note": "Origin stamp embedded before the Hill-quorum implementation."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/mod.rs",
+      "lines": [143, 143],
+      "kind": "boilerplate",
+      "note": "Mutation-accounting comment that does not state a Hill-quorum rule."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/proofreading.rs",
+      "lines": [95, 98],
+      "kind": "boilerplate",
+      "note": "Origin stamp inserted between the proofreading types and the discrimination-ratio implementation."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/proofreading.rs",
+      "lines": [192, 203],
+      "kind": "boilerplate",
+      "note": "Generated mutation test rejects a hard-coded error string and does not exercise proofreading."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/thymus.rs",
+      "lines": [94, 97],
+      "kind": "stale_path",
+      "note": "Origin comment says engine/crates_rs/... rather than this omega_engine crate path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_prompt_civilization/src/immune/thymus.rs",
+      "lines": [99, 216],
+      "kind": "boilerplate",
+      "note": "Generated BoundaryRecord548d988c capacity template and its unit test."
+    }
+  ]
+}

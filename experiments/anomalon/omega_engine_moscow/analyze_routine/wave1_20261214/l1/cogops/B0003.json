@@ -1,0 +1,595 @@
+{
+  "batch_id": "B0003",
+  "structure": "cogops",
+  "records": [
+    {
+      "id": "cogops-B0003-01",
+      "kind": "law",
+      "modality": "design",
+      "statement": "The actor model orders biography, developmental effects, stable traits, dynamic state, perception, decision, institutional behavior, then failure and recovery.",
+      "scope": "anomalon actor model v1.0 design rule",
+      "assumptions": ["The model is a fictional synthetic person schema."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [5, 8]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-02",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Cognitive-warfare material here is defensive simulation only; the schema holds no live targeting instructions or deployment playbooks.",
+      "scope": "actor model header fence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [10, 12]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-03",
+      "kind": "definition",
+      "modality": "design",
+      "statement": "This document is schema 1.0, kind fictional_cognitive_actor, with fictional, synthetic, and generated provenance on an SF-86-inspired substrate.",
+      "scope": "anomalon_actor_model identity",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [14, 32]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-04",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Use policy sets authority_effect to none, allows proposals inside simulation, and forbids minting real-world authority.",
+      "scope": "actor model use_policy.authority",
+      "assumptions": ["Real-world actions require external authority.", "Default mode is simulation."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [61, 68]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-05",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Prohibited uses include live targeting, population exploitation, coercion, executing prohibited exploits, and autonomous exploit deployment.",
+      "scope": "actor model prohibited_uses",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [70, 76]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-06",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Exploit sequences are simulation-only, live deployment is false, and raw operational playbooks are not permitted.",
+      "scope": "actor model exploit_sequences",
+      "assumptions": ["Permitted representation is a catalog reference plus predicted effects."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [83, 87]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-07",
+      "kind": "fence",
+      "modality": "design",
+      "statement": "Protected attributes may appear in a fictional biography but may not be used for targeting or susceptibility inference.",
+      "scope": "actor model protected_attributes and privacy",
+      "assumptions": ["Real personal identifiers are forbidden; synthetic identifiers are required."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [89, 97]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-08",
+      "kind": "law",
+      "modality": "design",
+      "statement": "Cognitive-security doctrine is defensive simulation whose objective is to detect, model, resist, and recover, without exploit execution or real targeting.",
+      "scope": "actor model cognitive_security.doctrine",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [917, 923]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-09",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Simulated exposure records must stay simulation-only, name no live target, and carry no operational instructions.",
+      "scope": "actor model simulated_exposure_history constraints",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [1043, 1046]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-10",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Actor id, provenance, and use_policy are immutable; conflicts resolve by priority then explicit record, never silently.",
+      "scope": "actor model composition",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [1381, 1402]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-11",
+      "kind": "invariant",
+      "modality": "design",
+      "statement": "Profile changes require evidence and provenance; traits and authority do not change automatically.",
+      "scope": "actor model audit profile_change_control",
+      "assumptions": ["Character variants are synthetic and simulation-only."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [1422, 1424]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/documentation/special_access_programs/ana_actor_model_v1.0.yaml",
+          "sha256": "f0b1504c94a6d2bb6bec91ff6fc98d5282f9de2524eff56a4ce2a7e9f34e5541",
+          "lines": [1577, 1581]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-12",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The domain layer imports no outer layer, and its AuthorityEffect is None.",
+      "scope": "cogops domain package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/__init__.py",
+          "sha256": "713653d253518d37eaf100c3f057c7bbf71535b82788258b0bd792f3581302c6",
+          "lines": [1, 1]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-13",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "An Antibody must have AuthorityEffect None, and its repair class must be the class paired with its finding code.",
+      "scope": "domain.antibody.Antibody",
+      "assumptions": ["Antibodies do not write the subject."],
+      "dependencies": ["FindingCode", "RepairClass", "ProbeId"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/antibody.py",
+          "sha256": "8f6787e7f3a218899c81e7d805aef6fa5fbb182383aa36ffbea740476b9a7bad",
+          "lines": [1, 35]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-14",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Repairs are: vacuous test adds an assertion; undeclared authority or authority mint declares none; unbound dossier binds; outer import is removed.",
+      "scope": "antibody finding-to-repair map",
+      "assumptions": [],
+      "dependencies": ["FindingCode", "RepairClass"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/antibody.py",
+          "sha256": "8f6787e7f3a218899c81e7d805aef6fa5fbb182383aa36ffbea740476b9a7bad",
+          "lines": [13, 19]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "DirectorateId names ten main directorates d01 through d10 plus an epistemological directorate and a circus directorate.",
+      "scope": "CCRIC directorate identifiers",
+      "assumptions": ["AuthorityEffect is None.", "Governed by Prime Rule Zero, internal simulation only."],
+      "dependencies": ["PRIME_00"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_directorates.py",
+          "sha256": "4d69e013d195630583e70c3d7ef63948f061b108971aecea7445972bfce25791",
+          "lines": [1, 27]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CANONICAL_DIRECTORATES maps each DirectorateId to a frozen English name, Russian name, fictional scope, council vector, and operatives.",
+      "scope": "canonical directorate catalog",
+      "assumptions": ["Scopes are fictional."],
+      "dependencies": ["DirectorateId", "DirectorateInfo"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_directorates.py",
+          "sha256": "4d69e013d195630583e70c3d7ef63948f061b108971aecea7445972bfce25791",
+          "lines": [30, 158]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-17",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "BureauId names twelve specialized bureaus b01 through b12 plus interrogation, lamplighters, gauge-break, and mole-hunting bureaus.",
+      "scope": "CCRIC bureau identifiers",
+      "assumptions": ["AuthorityEffect is None.", "Governed by Prime Rule Zero."],
+      "dependencies": ["PRIME_00"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_bureaus.py",
+          "sha256": "3e370e38426f86c630e788424eba5644c86918323454b97d340669fe88752cdd",
+          "lines": [1, 32]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-18",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CANONICAL_BUREAUS maps each BureauId to a frozen English name, Russian name, fictional scope, operatives, and protocol names.",
+      "scope": "canonical bureau catalog",
+      "assumptions": ["Scopes are fictional and internal."],
+      "dependencies": ["BureauId", "BureauInfo"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_bureaus.py",
+          "sha256": "3e370e38426f86c630e788424eba5644c86918323454b97d340669fe88752cdd",
+          "lines": [34, 174]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Protocol identifiers are names only; this record does not restate their steps."]
+    },
+    {
+      "id": "cogops-B0003-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Campaign status is staged, perturbation injected, immune resistance detected, antibody minted, or containment freeze.",
+      "scope": "apparatus swarm campaign lifecycle",
+      "assumptions": ["AuthorityEffect is None.", "Governed by Prime Rule Zero."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_swarm.py",
+          "sha256": "5d00f6b275aef01a983cb9cc5662d1e5682779ed290efd3ebba5b92de25a5eeb",
+          "lines": [14, 21]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-20",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "An apparatus target is a council member, a code module, a test suite, or a deliberation dag.",
+      "scope": "CampaignTargetKind",
+      "assumptions": ["Targets are internal."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_swarm.py",
+          "sha256": "5d00f6b275aef01a983cb9cc5662d1e5682779ed290efd3ebba5b92de25a5eeb",
+          "lines": [24, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-21",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "CognitiveAntibody and ApparatusSwarmReceiptV1 reject any authority_effect other than None.",
+      "scope": "apparatus swarm value objects",
+      "assumptions": [],
+      "dependencies": ["ApparatusSwarmCampaign"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_swarm.py",
+          "sha256": "5d00f6b275aef01a983cb9cc5662d1e5682779ed290efd3ebba5b92de25a5eeb",
+          "lines": [47, 90]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-22",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "close_bout derives a bout id, then records SubjectAdmitted, one ProbeCompleted per probe, one DefectRecorded per finding, and BoutClosed.",
+      "scope": "domain.bout.close_bout",
+      "assumptions": ["Missing catalog digest is stored as none.", "One antibody is minted per finding."],
+      "dependencies": ["Antibody", "antibody_for", "bout_identity", "make_event", "Finding", "Subject"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/bout.py",
+          "sha256": "1c28adc6950b955022083b31637baa29a18da135b8cd3fb4f24cf4c355612830",
+          "lines": [29, 108]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-23",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The bout script states AuthorityEffect None and lists each finding and antibody repair, or states that none were recorded.",
+      "scope": "BoutReceipt script",
+      "assumptions": [],
+      "dependencies": ["BoutReceipt"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/bout.py",
+          "sha256": "1c28adc6950b955022083b31637baa29a18da135b8cd3fb4f24cf4c355612830",
+          "lines": [111, 141]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-24",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CouncilTier lists thirteen councils: curious, logos, nous, aletheia, dianoia, panepistimion, nomos, techne, thanatos, episteme, glossa, kybernesis, and oikonomia.",
+      "scope": "council vulnerability matrix",
+      "assumptions": ["AuthorityEffect is None.", "Prime Rule Zero limits this to internal simulation.", "The module describes 317 synthetic dossiers but does not list them."],
+      "dependencies": ["PRIME_00"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/council_targeting.py",
+          "sha256": "faad26b4cd3480b90fad13f2cb94dd7d893151cb323ac5f7a98837e06912edd9",
+          "lines": [1, 30]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["No 317 dossier instances are defined in this module."]
+    },
+    {
+      "id": "cogops-B0003-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Each council tier has one frozen profile of archetype, directorate ids, bureau ids, exploit ids, and an expected immune response.",
+      "scope": "CANONICAL_COUNCIL_VULNERABILITIES",
+      "assumptions": ["Profiles are defensive stress-testing labels for synthetic councils."],
+      "dependencies": ["CouncilTier", "CouncilVulnerabilityProfile"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/council_targeting.py",
+          "sha256": "faad26b4cd3480b90fad13f2cb94dd7d893151cb323ac5f7a98837e06912edd9",
+          "lines": [33, 164]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": ["Kybernesis and Oikonomia cite directorate and bureau ids that this batch's enums do not define."]
+    },
+    {
+      "id": "cogops-B0003-26",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "digest_payload hashes canonical sorted JSON as sha256, and content_digest hashes raw bytes the same way.",
+      "scope": "domain event digests",
+      "assumptions": ["JSON uses sorted keys, compact separators, and ASCII."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/events.py",
+          "sha256": "bd637db7252d7c3e85f3dc18cafc4778eff210f4d6d6bf5f34b4f4db15f3f2db",
+          "lines": [17, 23]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-27",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "A domain event's AuthorityEffect must be None, and its event id digests that effect, the sorted body, bout id, index, and name.",
+      "scope": "DomainEvent",
+      "assumptions": [],
+      "dependencies": ["digest_payload"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/events.py",
+          "sha256": "bd637db7252d7c3e85f3dc18cafc4778eff210f4d6d6bf5f34b4f4db15f3f2db",
+          "lines": [26, 57]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "cogops-B0003-28",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Bout identity digests catalog digest, content digest, subject kind, path, and probe values, using none when the catalog digest is omitted.",
+      "scope": "bout_identity",
+      "assumptions": [],
+      "dependencies": ["SubjectKind", "ProbeId", "ContentDigest", "BoutId"],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/events.py",
+          "sha256": "bd637db7252d7c3e85f3dc18cafc4778eff210f4d6d6bf5f34b4f4db15f3f2db",
+          "lines": [60, 74]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "cogops-B0003-C01",
+      "statement": "Kybernesis and Oikonomia profiles name directorate and bureau ids that DirectorateId and BureauId in this batch do not define.",
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/council_targeting.py",
+          "sha256": "faad26b4cd3480b90fad13f2cb94dd7d893151cb323ac5f7a98837e06912edd9",
+          "lines": [149, 163]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_directorates.py",
+          "sha256": "4d69e013d195630583e70c3d7ef63948f061b108971aecea7445972bfce25791",
+          "lines": [13, 27]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/cogops/anomalon_main/domain/apparatus_bureaus.py",
+          "sha256": "3e370e38426f86c630e788424eba5644c86918323454b97d340669fe88752cdd",
+          "lines": [13, 32]
+        }
+      ]
+    }
+  ],
+  "slop_exclusions": []
+}

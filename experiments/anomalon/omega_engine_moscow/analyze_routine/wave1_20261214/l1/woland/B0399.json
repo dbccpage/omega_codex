@@ -1,0 +1,395 @@
+{
+  "batch_id": "B0399",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0399-01",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The intergates package exposes ten PFP transition diagnostics with authority None. An unknown export name raises AttributeError.",
+      "scope": "intergates package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/__init__.py",
+          "sha256": "501a1dbb0dd0c5a49b85b6e0e489695e8e103eb59aadda1d99003a786e3488e5",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/__init__.py",
+          "sha256": "501a1dbb0dd0c5a49b85b6e0e489695e8e103eb59aadda1d99003a786e3488e5",
+          "lines": [
+            42,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Candidate summaries carry four claim-hygiene headers. Terminal intergate predicates are evaluated by omega_woland::intergates, and this module holds data only.",
+      "scope": "cogwar shield headers",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/cogwar_shield.py",
+          "sha256": "12932e45a8b05a67e888d7fde871956eda25ec42a1a90339395be757d2d17bbd",
+          "lines": [
+            1,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A source-profile evaluation never falls back to legacy predicates. The native result must bind the selected contract, with authority None and can_authorize false.",
+      "scope": "intergate source profile",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/evaluator.py",
+          "sha256": "56a8e41d97b30188dbd0f441ea78558ecc26c9061c2593339bc811329c887f0e",
+          "lines": [
+            165,
+            187
+          ]
+        }
+      ],
+      "evidence": [
+        "mismatch becomes BLOCKED INTERGATE_NATIVE_PROFILE_MISMATCH"
+      ],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Curvature is detected exactly on status DIVERTED with refusal CURVATURE_OBSTRUCTION_DETECTED. Any other shape is a malformed native curvature observation.",
+      "scope": "intergate curvature",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0399-03"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/evaluator.py",
+          "sha256": "56a8e41d97b30188dbd0f441ea78558ecc26c9061c2593339bc811329c887f0e",
+          "lines": [
+            188,
+            192
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "Malformed native curvature observation"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A loaded intergate specification requires authority None, fences, and an objective. The canonical inventory must equal the implemented diagnostic ids.",
+      "scope": "intergate loader",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/intergate_loader.py",
+          "sha256": "16ea27b249b1de4e78193cd7776170ff665f3eff8cbf2558149bea47383e6a11",
+          "lines": [
+            88,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "duplicate intergate ID",
+        "Canonical PFP intergate inventory differs from implemented diagnostics"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-06",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "CurvatureObstruction records anholonomy when a transition cycle returns without residual descent or state progress. Authority effect is None.",
+      "scope": "intergate models",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/models.py",
+          "sha256": "15d711789dfbe58ae509d38be891a03fc116ffb66cc646b4c9a5914593c95363",
+          "lines": [
+            1,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Intergate payload metrics are telemetry, distinct from PFP design schemas, and are not exact cochain or correctness evidence.",
+      "scope": "intergate payload contract",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/intergates/payload_contract.py",
+          "sha256": "936ff918052be11466e454d67dbd9bf010572479c5692b9ce809d813c475d4d2",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-08",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The engine never calls its own result authorized. A record mixing pre-rename and current names is MIXED_BOUT_WIRE. This decoder reads historical bytes and does not rewrite them.",
+      "scope": "legacy bout wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/legacy_bout_wire.py",
+          "sha256": "9d462d95507bae27dbb3b2b662f06e3b863d47a99d254c353fe705e7738b3ae8",
+          "lines": [
+            1,
+            16
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/legacy_bout_wire.py",
+          "sha256": "9d462d95507bae27dbb3b2b662f06e3b863d47a99d254c353fe705e7738b3ae8",
+          "lines": [
+            44,
+            54
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "MIXED_BOUT_WIRE",
+        "FLOAT_REFUSED",
+        "DUPLICATE_RECEIPT_KEY"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-09",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A live bout-outcome.v1 is a stale native build and is refused rather than translated. A v2 outcome that still carries pre-rename names is refused.",
+      "scope": "live outcome schema",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0399-08"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/legacy_bout_wire.py",
+          "sha256": "9d462d95507bae27dbb3b2b662f06e3b863d47a99d254c353fe705e7738b3ae8",
+          "lines": [
+            115,
+            124
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "WOLAND_NATIVE_OUTCOME_STALE",
+        "WOLAND_NATIVE_OUTCOME_SCHEMA"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-10",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "CHECK_PASSED requires an ACCEPTED checker verdict bound by digest. Phi1 and gamma2 are present exactly when MEASURED, and a measured pass requires exact joint zero.",
+      "scope": "bout receipt",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/models.py",
+          "sha256": "830feaf33e992016d80b3a17a1c063aa8b444973033082a6608da488b5525475",
+          "lines": [
+            1,
+            6
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/models.py",
+          "sha256": "830feaf33e992016d80b3a17a1c063aa8b444973033082a6608da488b5525475",
+          "lines": [
+            142,
+            173
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "check_evidence is set exactly when the status is CHECK_PASSED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-11",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A bout request has authority None, from one through ten rounds, exact bool flags, and a positive integer compute budget.",
+      "scope": "bout request",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/models.py",
+          "sha256": "830feaf33e992016d80b3a17a1c063aa8b444973033082a6608da488b5525475",
+          "lines": [
+            95,
+            109
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "This Symbol Game connector accepts exact c011 certificates only, with authority None, no float tokens, and no duplicate JSON keys.",
+      "scope": "symbol game request",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/models.py",
+          "sha256": "830feaf33e992016d80b3a17a1c063aa8b444973033082a6608da488b5525475",
+          "lines": [
+            535,
+            575
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "this connector supports exact c011 certificates only"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0399-13",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Domain code decodes native replies through a supplied port and never acquires a host. An unregistered port raises NATIVE_SUPPORT_PORT_UNREGISTERED.",
+      "scope": "native support port",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/native.py",
+          "sha256": "5c8cdd9fab4c583778406e07fbcdf08f0345ad2a83263b972b4ef4cd417a655a",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/native.py",
+          "sha256": "5c8cdd9fab4c583778406e07fbcdf08f0345ad2a83263b972b4ef4cd417a655a",
+          "lines": [
+            13,
+            32
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/native.py",
+          "sha256": "5c8cdd9fab4c583778406e07fbcdf08f0345ad2a83263b972b4ef4cd417a655a",
+          "lines": [
+            47,
+            66
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

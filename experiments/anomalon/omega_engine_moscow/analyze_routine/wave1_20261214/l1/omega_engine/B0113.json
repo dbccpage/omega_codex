@@ -1,0 +1,1752 @@
+{
+  "batch_id": "B0113",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0113-01",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The scrubber must run BEFORE crate::dual_trace_memory::TraceEventV1::seal, never after.",
+      "scope": "omega_replay::secret_scrubber",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This is a BOUNDED redactor, not a proof of secrecy -- see SecretScrubber::scrub for exactly what it does and does not claim.",
+      "scope": "omega_replay::secret_scrubber",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            1,
+            13
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Literal token prefixes that introduce a provider credential.",
+      "scope": "omega_replay::secret_scrubber::KEY_PREFIXES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            17,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-04",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Each entry is a prefix plus the character class that continues the secret.",
+      "scope": "omega_replay::secret_scrubber::KEY_PREFIXES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            17,
+            22
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-05",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Environment variable names whose VALUE is a secret wherever it is spelled out as NAME=value, NAME: value, or \"NAME\": \"value\".",
+      "scope": "omega_replay::secret_scrubber::SECRET_ENV_NAMES",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            46,
+            48
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "WHAT THIS DOES NOT CLAIM: that the output is free of secrets.",
+      "scope": "omega_replay::secret_scrubber::scrub",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            91,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-07",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "This reduces the blast radius of an accidental capture; it is not a confidentiality boundary and must not be described as one.",
+      "scope": "omega_replay::secret_scrubber::scrub",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            91,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_replay::secret_scrubber::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+          "sha256": "15d6f4a08ed4320351a92c4a19748fbb80259ce7b7cd130f71ba5e77781ef638",
+          "lines": [
+            272,
+            273
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Typed subtree cache on execution records (ticket SH-09a, plan https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/shepherd_gap_reversible_scopes.md, S9a; N20).",
+      "scope": "omega_replay::subtree_cache",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            1,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Weak-coupling rule: when the edited node feeds every later node, nothing after it can be reused and the receipt says FULL_RERUN (\"full re-run, reuse 0\"), never a counterfactual.",
+      "scope": "omega_replay::subtree_cache",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            1,
+            28
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-11",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The three digests an entry is keyed by.",
+      "scope": "omega_replay::subtree_cache::CacheKey",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            59,
+            61
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-12",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Why a record could not become an entry.",
+      "scope": "omega_replay::subtree_cache::Uncacheable",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            67,
+            70
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-13",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "The key of a record, or why it has none.",
+      "scope": "omega_replay::subtree_cache::record_key",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            89,
+            90
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-14",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Two records under one key with different outputs are refused: equal keys must mean equal outputs, or the cache would pick one silently.",
+      "scope": "omega_replay::subtree_cache::insert",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            114,
+            117
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-15",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "One node of a recorded run: a record and the indices of the earlier nodes whose outputs it reads.",
+      "scope": "omega_replay::subtree_cache::RunNode",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            156,
+            159
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-16",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The proposed edit of one node: a new contract digest, a new input digest, or both.",
+      "scope": "omega_replay::subtree_cache::NodeEdit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+          "sha256": "a6107025fa981eb3d282bf762c97518866e89a34838941b6fe925968f3e6a9ea",
+          "lines": [
+            164,
+            167
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-17",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "It does not close general C4 verifier-soundness (proof_obligations.md audit item 11 / PO-C4-FLS): every other verifier family must supply its own admitted-replay adapter.",
+      "scope": "omega_replay::t3_authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            1,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-18",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "This adapter has no alternate constructor path: it builds a witness by no other means, and a non-Admitted replay (Rejected / Inconclusive) yields no witness at all.",
+      "scope": "omega_replay::t3_authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            1,
+            25
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-19",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The authority terminal for an admitted T3 primal-dual identity replay.",
+      "scope": "omega_replay::t3_authority::T3_PRIMAL_DUAL_TERMINAL",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            36,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-20",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A consumer that certifies a T3 witness MUST certify with this same terminal (else CertifiedAuthority::certify returns TerminalMismatch).",
+      "scope": "omega_replay::t3_authority::T3_PRIMAL_DUAL_TERMINAL",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            36,
+            50
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-21",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Always non-empty (matching auth023:t3-primal-dual:v2:exact:blake3:<hex>), so it never trips the constructor's empty-hash refusal.",
+      "scope": "omega_replay::t3_authority::t3_replay_hash",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            52,
+            56
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-22",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A Rejected or Inconclusive replay yields None \u2014 no DescentWitness is ever produced for a non-admitted replay.",
+      "scope": "omega_replay::t3_authority::witness_from_t3_replay",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            66,
+            81
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-23",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Satisfies the contract validator for the T3Authority symbol.",
+      "scope": "omega_replay::t3_authority::T3Authority",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            109,
+            110
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-24",
+      "kind": "negative_control",
+      "modality": "test",
+      "statement": "Same packet but alpha = 2: residual [-1,-2], m_primal = 3 \u2260 m_dual = 1, so the exact comparison fails \u21d2 the verifier REJECTS.",
+      "scope": "omega_replay::t3_authority::rejected_packet",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+          "sha256": "3fb8a802a4aabf32629a5c16bc4b12a85e31945eedf9a855f436fe1bbb709396",
+          "lines": [
+            145,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-25",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "The trace-artifact vocabulary (TraceArtifact and its marker family, plus the VoidTrace sentinel) now lives in the foundation crate omega_types.",
+      "scope": "omega_replay::trace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+          "sha256": "e06f2677729f97901e10503236a28856da422b45140077dd8a17288ca2ae9689",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-26",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "This module re-exports that vocabulary verbatim \u2014 so existing omega_replay::trace::TraceArtifact / \u2026::VoidTrace paths keep resolving \u2014 and keeps the concrete replay-side containers StepTrace and LayeredTrace, which implement the foundation trait.",
+      "scope": "omega_replay::trace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+          "sha256": "e06f2677729f97901e10503236a28856da422b45140077dd8a17288ca2ae9689",
+          "lines": [
+            1,
+            10
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-27",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Sequential trace: an ordered list of step records.",
+      "scope": "omega_replay::trace::StepTrace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+          "sha256": "e06f2677729f97901e10503236a28856da422b45140077dd8a17288ca2ae9689",
+          "lines": [
+            21,
+            23
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-28",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Layered trace: a flat collection of layer records.",
+      "scope": "omega_replay::trace::LayeredTrace",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+          "sha256": "e06f2677729f97901e10503236a28856da422b45140077dd8a17288ca2ae9689",
+          "lines": [
+            44,
+            46
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-29",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Checked length of a concatenation of two finite traces.",
+      "scope": "omega_replay::trace::TraceLength",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+          "sha256": "e06f2677729f97901e10503236a28856da422b45140077dd8a17288ca2ae9689",
+          "lines": [
+            67,
+            69
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-30",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Narrative output requires tracing, and consumed bytes stay inside the capacity.",
+      "scope": "omega_replay::trace_config::TraceBudget",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_config.rs",
+          "sha256": "0d078ebbe9f33a82f2e7cf6a2e95aa5fb882e9066ea65eadc739f25d2690b9aa",
+          "lines": [
+            51,
+            53
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-31",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Satisfies the contract validator for the TracePaths symbol.",
+      "scope": "omega_replay::trace_paths::TracePaths",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_paths.rs",
+          "sha256": "a35fa2a49b5173538fcfd95bbb24da7a0d9c9863d83957c1628b735a3fbef2d4",
+          "lines": [
+            77,
+            78
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-32",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Refuses trace path must have .json extension.",
+      "scope": "omega_replay::trace_paths::TracePathsError",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_paths.rs",
+          "sha256": "a35fa2a49b5173538fcfd95bbb24da7a0d9c9863d83957c1628b735a3fbef2d4",
+          "lines": [
+            4,
+            19
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-33",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Satisfies the contract validator for the TracePolicy symbol.",
+      "scope": "omega_replay::trace_policy::TracePolicy",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+          "sha256": "5c407163ba72d666040a0678de244e70e6ba7c20927723ea3566197036c73b32",
+          "lines": [
+            66,
+            67
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-34",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_replay::trace_policy::BoundaryRecord6bd942d2",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+          "sha256": "5c407163ba72d666040a0678de244e70e6ba7c20927723ea3566197036c73b32",
+          "lines": [
+            74,
+            77
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-35",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_replay::trace_policy::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+          "sha256": "5c407163ba72d666040a0678de244e70e6ba7c20927723ea3566197036c73b32",
+          "lines": [
+            101,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-36",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Validates and constructs a bounded admission record within capacity_bound.",
+      "scope": "omega_replay::trace_policy::try_admit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+          "sha256": "5c407163ba72d666040a0678de244e70e6ba7c20927723ea3566197036c73b32",
+          "lines": [
+            121,
+            122
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-37",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A re-emit with byte-identical content is an idempotent no-op (reported via WrittenTraceV1::idempotent); a re-emit whose bytes diverge is refused with TraceWriteError::ExistingArtifactMismatch.",
+      "scope": "omega_replay::trace_writer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+          "sha256": "e0755b789761cb6ff76fc53579b425277b1dc1d2cf4b09a2eae68750c341ce36",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-38",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The event chain is replay-verified (AppendOnlyTraceV1::replay) BEFORE any filesystem effect, so a tampered chain never reaches disk.",
+      "scope": "omega_replay::trace_writer",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+          "sha256": "e0755b789761cb6ff76fc53579b425277b1dc1d2cf4b09a2eae68750c341ce36",
+          "lines": [
+            1,
+            11
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-39",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Receipt for one emitted (or idempotently re-emitted) artifact pair.",
+      "scope": "omega_replay::trace_writer::WrittenTraceV1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+          "sha256": "e0755b789761cb6ff76fc53579b425277b1dc1d2cf4b09a2eae68750c341ce36",
+          "lines": [
+            73,
+            75
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-40",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Verify the chain, then persist trace_.json + uns_.md under <base>/.intelligence/.traces/, append-only.",
+      "scope": "omega_replay::trace_writer::write_dual_trace_v1",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+          "sha256": "e0755b789761cb6ff76fc53579b425277b1dc1d2cf4b09a2eae68750c341ce36",
+          "lines": [
+            84,
+            86
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-41",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Create-new write; on AlreadyExists, admit only byte-identical content.",
+      "scope": "omega_replay::trace_writer::write_append_only",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+          "sha256": "e0755b789761cb6ff76fc53579b425277b1dc1d2cf4b09a2eae68750c341ce36",
+          "lines": [
+            113,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-42",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Returns whether the artifact already existed (the idempotent path).",
+      "scope": "omega_replay::trace_writer::write_append_only",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+          "sha256": "e0755b789761cb6ff76fc53579b425277b1dc1d2cf4b09a2eae68750c341ce36",
+          "lines": [
+            113,
+            115
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-43",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Exact Rational Thompson Sampling & Economic Compute Allocation (U21).",
+      "scope": "omega_search::allocation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-44",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Ineligible unpriced arms (missing price is never 0).",
+      "scope": "omega_search::allocation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-45",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Generates exact rational uniform on (0, 1) as k / 2^64.",
+      "scope": "omega_search::allocation::next_uniform_rational",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            93,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-46",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Exact Beta(alpha, beta) draw using the order statistic of alpha + beta - 1 uniforms.",
+      "scope": "omega_search::allocation::sample_beta",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            101,
+            102
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-47",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Selects best arm using exact rational Thompson sampling.",
+      "scope": "omega_search::allocation::select",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            146,
+            147
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-48",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Updates arm state after call and verified evaluation.",
+      "scope": "omega_search::allocation::update",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            202,
+            203
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-49",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Bounded admission record for module-level L4 production boundary verification.",
+      "scope": "omega_search::allocation::BoundaryRecord096c358c",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            224,
+            227
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-50",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "Returns the static invariant clause violated by this refusal.",
+      "scope": "omega_search::allocation::fn",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+          "sha256": "7b950f87735783bccbc3bafb8e145f1938a890582f95c68363b032f4c24e4b58",
+          "lines": [
+            251,
+            252
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0113-51",
+      "kind": "operation",
+      "modality": "implementation",
+      "statement": "Keep at most width ids, highest score first and id ascending on ties.",
+      "scope": "omega_search::beam::select_nonincreasing",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/beam.rs",
+          "sha256": "69e0e5f2275452821d2ba921ba2797c611f43cd90fa0f10cdc17bbff55a495a0",
+          "lines": [
+            50,
+            51
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+      "lines": [
+        240,
+        240
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+      "lines": [
+        241,
+        241
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+      "lines": [
+        242,
+        242
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+      "lines": [
+        243,
+        243
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/secret_scrubber.rs",
+      "lines": [
+        418,
+        418
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/subtree_cache.rs",
+      "lines": [
+        30,
+        32
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+      "lines": [
+        33,
+        34
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+      "lines": [
+        112,
+        112
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+      "lines": [
+        113,
+        113
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+      "lines": [
+        114,
+        114
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+      "lines": [
+        115,
+        115
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/t3_authority.rs",
+      "lines": [
+        116,
+        116
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+      "lines": [
+        79,
+        79
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+      "lines": [
+        80,
+        80
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+      "lines": [
+        81,
+        81
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+      "lines": [
+        82,
+        82
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace.rs",
+      "lines": [
+        105,
+        105
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_config.rs",
+      "lines": [
+        84,
+        85
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_config.rs",
+      "lines": [
+        76,
+        76
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_config.rs",
+      "lines": [
+        77,
+        77
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_config.rs",
+      "lines": [
+        78,
+        78
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_config.rs",
+      "lines": [
+        79,
+        79
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_config.rs",
+      "lines": [
+        80,
+        80
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_paths.rs",
+      "lines": [
+        80,
+        80
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_paths.rs",
+      "lines": [
+        81,
+        81
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_paths.rs",
+      "lines": [
+        82,
+        82
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_paths.rs",
+      "lines": [
+        83,
+        83
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_paths.rs",
+      "lines": [
+        84,
+        84
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+      "lines": [
+        1,
+        4
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+      "lines": [
+        69,
+        69
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+      "lines": [
+        70,
+        70
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+      "lines": [
+        71,
+        71
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+      "lines": [
+        72,
+        72
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_policy.rs",
+      "lines": [
+        208,
+        208
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+      "lines": [
+        38,
+        47
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+      "lines": [
+        147,
+        147
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+      "lines": [
+        148,
+        148
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+      "lines": [
+        149,
+        149
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+      "lines": [
+        150,
+        150
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+      "lines": [
+        151,
+        151
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_replay/src/trace_writer.rs",
+      "lines": [
+        153,
+        162
+      ],
+      "kind": "boilerplate",
+      "note": "Detached L4 harness asserts a local Result and does not call this module."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+      "lines": [
+        36,
+        39
+      ],
+      "kind": "boilerplate",
+      "note": "Import or re-export block, not a structural claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+      "lines": [
+        219,
+        219
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+      "lines": [
+        220,
+        220
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+      "lines": [
+        221,
+        221
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+      "lines": [
+        222,
+        222
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/allocation.rs",
+      "lines": [
+        312,
+        312
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/beam.rs",
+      "lines": [
+        37,
+        37
+      ],
+      "kind": "stale_path",
+      "note": "Origin comment drops the manifest prefix and is not this worktree path."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/beam.rs",
+      "lines": [
+        38,
+        38
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/beam.rs",
+      "lines": [
+        39,
+        39
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/beam.rs",
+      "lines": [
+        40,
+        40
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_search/src/beam.rs",
+      "lines": [
+        63,
+        63
+      ],
+      "kind": "boilerplate",
+      "note": "Generated boundary trailer, not a module-specific claim."
+    }
+  ]
+}

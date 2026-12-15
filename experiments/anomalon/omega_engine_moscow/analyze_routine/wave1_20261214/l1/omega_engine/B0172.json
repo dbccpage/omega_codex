@@ -1,0 +1,209 @@
+{
+  "batch_id": "B0172",
+  "structure": "omega_engine",
+  "records": [
+    {
+      "id": "omega_engine-B0172-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "The host request cap is 1048576 bytes. Outcome verification recomputes the framed digest with the root field removed. The description authority is None and the attestation is unsigned_lab.",
+      "scope": "prime host protocol",
+      "assumptions": ["Carrier dimension cap is 4096. Dense matrix cell cap is 1048576."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/protocol.rs",
+          "sha256": "651a82e12fcedadf17f4b261bf97a3e88da6a5c55a031a7a51823f32e7ef8fbc",
+          "lines": [41, 48]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/protocol.rs",
+          "sha256": "651a82e12fcedadf17f4b261bf97a3e88da6a5c55a031a7a51823f32e7ef8fbc",
+          "lines": [434, 487]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0172-02",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "Public-run retention stores no headers. A non-UTF-8 body or a body containing a credential is withheld as a digest. Retaining or replaying admits nothing.",
+      "scope": "public run retention",
+      "assumptions": ["The signed-in user is stored only as a SHA-256 digest."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/public_runs.rs",
+          "sha256": "078969149df3d5539ec1604288a68a4f5830e21e88def6aa62eef36b6153b8fb",
+          "lines": [1, 28]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/public_runs.rs",
+          "sha256": "078969149df3d5539ec1604288a68a4f5830e21e88def6aa62eef36b6153b8fb",
+          "lines": [115, 122]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0172-03",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Workbench replay is REPLAY_STATEFUL_ROUTE. A withheld body is REPLAY_BODY_WITHHELD. Byte agreement is REPLAYED; any difference is MISMATCH. Authority stays None.",
+      "scope": "public run replay",
+      "assumptions": ["Replay covers /v1/analyze and /v1/review only."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/public_runs.rs",
+          "sha256": "078969149df3d5539ec1604288a68a4f5830e21e88def6aa62eef36b6153b8fb",
+          "lines": [400, 506]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0172-04",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A dual digest is a declaration, not a verified proof. Exact without that digest becomes Open with EXACT_WITHOUT_DUAL_WITNESS. A non-None authority is refused.",
+      "scope": "reply residual",
+      "assumptions": ["Duplicate machine-block keys are parse errors. Authority on the declaration is None."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/reply_control.rs",
+          "sha256": "304eaa442ff0c6dd31530ee85f7df2868cffcbbff5354112be6526aec2ba4e25",
+          "lines": [1, 5]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/reply_control.rs",
+          "sha256": "304eaa442ff0c6dd31530ee85f7df2868cffcbbff5354112be6526aec2ba4e25",
+          "lines": [45, 121]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0172-05",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The research digest is unkeyed: it catches a damaged checkpoint, and a caller who recomputes it can forge state. workflow_dir is trusted. Authority is None.",
+      "scope": "research host",
+      "assumptions": ["Unknown research operations are refused."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/research_host.rs",
+          "sha256": "d1ea2e91d77f64fb9834a9260385a2f80671ff5f2eea9cce1d723b3abefaba3d",
+          "lines": [1, 8]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/research_host.rs",
+          "sha256": "d1ea2e91d77f64fb9834a9260385a2f80671ff5f2eea9cce1d723b3abefaba3d",
+          "lines": [91, 103]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    },
+    {
+      "id": "omega_engine-B0172-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "An empty seed or a seed over 16384 bytes is refused. A proposal that passes the binding check is still an untrusted shape match. Authority is None.",
+      "scope": "beta run analyze",
+      "assumptions": ["The engine does not rewrite the seed from operad suggestions."],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/run.rs",
+          "sha256": "c5af0e966873c9da060a8d4ee59c3ebeaeaa8be401a3bc33408c9324aca994ba",
+          "lines": [1, 82]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": ["RECOVERED"],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": [
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/protocol.rs",
+      "lines": [1, 26],
+      "kind": "boilerplate",
+      "note": "CheckedInvariantExt panics through unreachable."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/protocol.rs",
+      "lines": [880, 972],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/protocol.rs",
+      "lines": [973, 998],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/protocol.rs",
+      "lines": [975, 975],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/reply_control.rs",
+      "lines": [123, 213],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/reply_control.rs",
+      "lines": [214, 239],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/reply_control.rs",
+      "lines": [216, 216],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/research_host.rs",
+      "lines": [105, 195],
+      "kind": "boilerplate",
+      "note": "Origin banner and hashed BoundaryRecord try_admit helper."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/research_host.rs",
+      "lines": [196, 221],
+      "kind": "boilerplate",
+      "note": "Generated L4 capacity test."
+    },
+    {
+      "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/omega_symbol_game/src/research_host.rs",
+      "lines": [198, 198],
+      "kind": "hype",
+      "note": "Mutation tally killed=6 with no source-bound campaign."
+    }
+  ]
+}

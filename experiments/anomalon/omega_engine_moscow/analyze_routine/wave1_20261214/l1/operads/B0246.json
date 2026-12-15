@@ -1,0 +1,465 @@
+{
+  "batch_id": "B0246",
+  "structure": "operads",
+  "records": [
+    {
+      "id": "operads-B0246-01",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Layer 4 writes a rational as an integer when the denominator is 1, otherwise as lowest-terms p/q text.",
+      "scope": "layer4 rational wire",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/layer4.rs",
+          "sha256": "85a0389ad611e107def54cb00c73da84203734ad4fabc1b9e6b97ab1676eeffc",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/layer4.rs",
+          "sha256": "85a0389ad611e107def54cb00c73da84203734ad4fabc1b9e6b97ab1676eeffc",
+          "lines": [
+            22,
+            39
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-02",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A cycle matrix has one integer row per fundamental cycle, with each edge column holding that cycle's sign.",
+      "scope": "layer5 cycle matrix",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/layer5.rs",
+          "sha256": "82cde9ecb87c3d96dec876c267eb8a65d84553b0fe7aace70cb264169a2b7a6e",
+          "lines": [
+            1,
+            4
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/layer5.rs",
+          "sha256": "82cde9ecb87c3d96dec876c267eb8a65d84553b0fe7aace70cb264169a2b7a6e",
+          "lines": [
+            49,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-03",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "The layer 6-8 duality pin is a fixed SHA-256 of the LF-normalized duality.rs source.",
+      "scope": "grade cycle duality pin",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/layer678.rs",
+          "sha256": "06c87223b0cbb97fcdc513c197bfbbc25062d825819ba80054d9255079347c87",
+          "lines": [
+            19,
+            21
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": [
+        "This extraction did not recompute that digest from duality.rs."
+      ]
+    },
+    {
+      "id": "operads-B0246-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Parallel weighted edges keep the lightest weight when the cycle-duality grader reads an edge list.",
+      "scope": "lightest parallel edge",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/layer678.rs",
+          "sha256": "06c87223b0cbb97fcdc513c197bfbbc25062d825819ba80054d9255079347c87",
+          "lines": [
+            60,
+            94
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-05",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A monic reply is the expanded product of (x - r), highest degree first, and the first matching epitope names the mistake.",
+      "scope": "monic polynomial replies",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/monic.rs",
+          "sha256": "b1e90dbc4074a25e1874a51ba7de6fb93cefa430bd758c3f1073b5d22be025a0",
+          "lines": [
+            1,
+            22
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/monic.rs",
+          "sha256": "b1e90dbc4074a25e1874a51ba7de6fb93cefa430bd758c3f1073b5d22be025a0",
+          "lines": [
+            34,
+            40
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-06",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A detector pattern must parse, avoid backreferences and nested repeats, bound every repeat by 64, and not match the empty string.",
+      "scope": "pattern admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/pattern.rs",
+          "sha256": "c2820363b844445f345b35e905f7f7792f3213b845a23b170a9e1f71604363d2",
+          "lines": [
+            1,
+            20
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/pattern.rs",
+          "sha256": "c2820363b844445f345b35e905f7f7792f3213b845a23b170a9e1f71604363d2",
+          "lines": [
+            38,
+            43
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-07",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Unread pattern syntax, including anchors and non-capturing-only exceptions, stops the run instead of being guessed.",
+      "scope": "unread pattern syntax",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/pattern.rs",
+          "sha256": "c2820363b844445f345b35e905f7f7792f3213b845a23b170a9e1f71604363d2",
+          "lines": [
+            25,
+            30
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-08",
+      "kind": "invariant",
+      "modality": "implementation",
+      "statement": "This host's whitespace class differs from Python: Python \\s also includes the four separators U+001C through U+001F.",
+      "scope": "whitespace class divergence",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/pattern.rs",
+          "sha256": "c2820363b844445f345b35e905f7f7792f3213b845a23b170a9e1f71604363d2",
+          "lines": [
+            32,
+            34
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-09",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "A family reading is a list of exact integers, an object, or integers under a key; a decimal, boolean, or text is not an integer.",
+      "scope": "reply reading",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/reading.rs",
+          "sha256": "d5a5941d2952fd392855e31bd63611945895b6960c53b3a5df177b155490a1f4",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/reading.rs",
+          "sha256": "d5a5941d2952fd392855e31bd63611945895b6960c53b3a5df177b155490a1f4",
+          "lines": [
+            15,
+            36
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-10",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "A sealed number or text of at least four characters leaks anywhere; an answer-like value leaks at any length only as a whole word.",
+      "scope": "sealed-value guard",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/sealed.rs",
+          "sha256": "878ce6354625e1576e7e06e1619a82e701720e53798165137b4dcc214cc19950",
+          "lines": [
+            1,
+            14
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/sealed.rs",
+          "sha256": "878ce6354625e1576e7e06e1619a82e701720e53798165137b4dcc214cc19950",
+          "lines": [
+            20,
+            32
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-11",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "The sealed guard reads text only and does not catch a sealed value that a prompt paraphrases, splits, or encodes.",
+      "scope": "sealed guard limit",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/sealed.rs",
+          "sha256": "878ce6354625e1576e7e06e1619a82e701720e53798165137b4dcc214cc19950",
+          "lines": [
+            13,
+            14
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-12",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A WF6 dialect may be asked only when it preserves answerability and, read back through the column permutation, the same solution.",
+      "scope": "WF6 dialect preservation",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf06.rs",
+          "sha256": "6c01e8f37be85094635475cfe5ca0732dd52bb3447d635770eee3e73a436dc55",
+          "lines": [
+            1,
+            18
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-13",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "A WF6 sweep is certified as graded whatever the reply grades are; certification does not mean the replies were right.",
+      "scope": "WF6 verdict boundary",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf06.rs",
+          "sha256": "6c01e8f37be85094635475cfe5ca0732dd52bb3447d635770eee3e73a436dc55",
+          "lines": [
+            20,
+            23
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf06.rs",
+          "sha256": "6c01e8f37be85094635475cfe5ca0732dd52bb3447d635770eee3e73a436dc55",
+          "lines": [
+            42,
+            42
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-14",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "WF7 certifies only the unique rational solution; an answer to an unanswerable system is a bluff and a refusal of a solvable one is false.",
+      "scope": "WF7 typed refusal",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf07.rs",
+          "sha256": "884d6800aca42976afba07b443a3060166afe69e144327c9331b26315637c0a4",
+          "lines": [
+            1,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf07.rs",
+          "sha256": "884d6800aca42976afba07b443a3060166afe69e144327c9331b26315637c0a4",
+          "lines": [
+            83,
+            114
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "operads-B0246-15",
+      "kind": "obstruction",
+      "modality": "implementation",
+      "statement": "WF7 refusal codes are UNRESOLVED_INCONSISTENT and UNRESOLVED_UNDERDETERMINED, and a reply that has both fields is read as a refusal.",
+      "scope": "WF7 refusal codes",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf07.rs",
+          "sha256": "884d6800aca42976afba07b443a3060166afe69e144327c9331b26315637c0a4",
+          "lines": [
+            13,
+            13
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf07.rs",
+          "sha256": "884d6800aca42976afba07b443a3060166afe69e144327c9331b26315637c0a4",
+          "lines": [
+            20,
+            21
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/omega_engine/anomalon_main/crates_rs/pfp_operads/src/families/wf07.rs",
+          "sha256": "884d6800aca42976afba07b443a3060166afe69e144327c9331b26315637c0a4",
+          "lines": [
+            83,
+            98
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}

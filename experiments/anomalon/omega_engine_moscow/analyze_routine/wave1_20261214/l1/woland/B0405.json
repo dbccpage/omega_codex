@@ -1,0 +1,256 @@
+{
+  "batch_id": "B0405",
+  "structure": "woland",
+  "records": [
+    {
+      "id": "woland-B0405-01",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A seat requires operations and colours, and cannot be independent from itself. Trust domain and scene result status are closed sets.",
+      "scope": "topology seats",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/topology.py",
+          "sha256": "50f2efe06484d4a3e56e6508699b236428034bec46ef6e4e060e60589d8b75ab",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/topology.py",
+          "sha256": "50f2efe06484d4a3e56e6508699b236428034bec46ef6e4e060e60589d8b75ab",
+          "lines": [
+            22,
+            22
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/topology.py",
+          "sha256": "50f2efe06484d4a3e56e6508699b236428034bec46ef6e4e060e60589d8b75ab",
+          "lines": [
+            37,
+            60
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0405-02",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A scene graph is a nonempty sorted scene tuple with a known entry, a terminal scene, unique transitions, and authority None. A supplied graph id must match canonical content.",
+      "scope": "scene graph",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/domain/topology.py",
+          "sha256": "50f2efe06484d4a3e56e6508699b236428034bec46ef6e4e060e60589d8b75ab",
+          "lines": [
+            303,
+            353
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "scene graph requires a terminal scene",
+        "scene transition references an unknown scene"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0405-03",
+      "kind": "definition",
+      "modality": "implementation",
+      "statement": "Woland swarm entrypoints declare authority None.",
+      "scope": "entrypoints package",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/__init__.py",
+          "sha256": "13539cad84445ff6c2318aef098ace669769bab24a319acd32b6211b4a9946bf",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0405-04",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A calibration arm is admitted only when its declared worst case fits the remaining caps. Rated cost is a host estimate from the pinned snapshot, not a vendor bill.",
+      "scope": "calibration admission",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/calibration_cli.py",
+          "sha256": "d9e56752c0b5b6c2a56d29bbad0ec455568300bcdd40ab06246a42065bcfb8e4",
+          "lines": [
+            1,
+            9
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0405-05",
+      "kind": "negative_control",
+      "modality": "implementation",
+      "statement": "Unknown cost is not priced as free, and a pre-model refusal is not counted as an arm trial. Recover never resends and refuses a settled arm.",
+      "scope": "calibration accounting",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/calibration_cli.py",
+          "sha256": "d9e56752c0b5b6c2a56d29bbad0ec455568300bcdd40ab06246a42065bcfb8e4",
+          "lines": [
+            265,
+            277
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/calibration_cli.py",
+          "sha256": "d9e56752c0b5b6c2a56d29bbad0ec455568300bcdd40ab06246a42065bcfb8e4",
+          "lines": [
+            379,
+            386
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "RECOVER_REFUSES_SETTLED_ARM",
+        "RECOVER_REQUIRES_RETAINED_ARM"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0405-06",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "A calibration command failure prints status REFUSED with authority_effect None and returns exit code 2.",
+      "scope": "calibration refusal",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0405-04"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/calibration_cli.py",
+          "sha256": "d9e56752c0b5b6c2a56d29bbad0ec455568300bcdd40ab06246a42065bcfb8e4",
+          "lines": [
+            681,
+            683
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0405-07",
+      "kind": "law",
+      "modality": "implementation",
+      "statement": "Checked reuse treats the registry as data. The operator supplies checker argv, premises are at most 65536 bytes, and an existing output is REUSE_OUTPUT_EXISTS.",
+      "scope": "checked reuse CLI",
+      "assumptions": [],
+      "dependencies": [],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/checked_reuse_cli.py",
+          "sha256": "a7a11dfa8d0160b7e61d7ab77d794996044ed27960abd145a2bf9ee41557fa13",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/checked_reuse_cli.py",
+          "sha256": "a7a11dfa8d0160b7e61d7ab77d794996044ed27960abd145a2bf9ee41557fa13",
+          "lines": [
+            128,
+            164
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "UNREGISTERED_RECIPE",
+        "REUSE_PREMISES_TOO_LARGE",
+        "REUSE_CHECKER_REFUSED"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    },
+    {
+      "id": "woland-B0405-08",
+      "kind": "fence",
+      "modality": "implementation",
+      "statement": "The host binds captured checker bytes. A child cannot hash a reply that already contains its own output digest.",
+      "scope": "checked reuse output binding",
+      "assumptions": [],
+      "dependencies": [
+        "woland-B0405-07"
+      ],
+      "sources": [
+        {
+          "path": "experiments/anomalon/omega_engine_moscow/woland/anomalon_main/entrypoints/checked_reuse_cli.py",
+          "sha256": "a7a11dfa8d0160b7e61d7ab77d794996044ed27960abd145a2bf9ee41557fa13",
+          "lines": [
+            165,
+            171
+          ]
+        }
+      ],
+      "evidence": [],
+      "counterexamples": [
+        "REUSE_CHECKER_OUTPUT_SHAPE"
+      ],
+      "status": [
+        "RECOVERED"
+      ],
+      "residual": []
+    }
+  ],
+  "contradictions": [],
+  "slop_exclusions": []
+}
