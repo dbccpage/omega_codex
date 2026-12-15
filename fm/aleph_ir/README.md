@@ -112,9 +112,12 @@ python3 -m aleph_ir.index init --db ir.db
 python3 -m aleph_ir.index ingest --db ir.db decl.jsonl
 python3 -m aleph_ir.index query --db ir.db --limit 10
 lean --run lean/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. Module identity is the --module string, or null when --module is absent. A file basename is not a module identity. An omitted theorem body is not an extracted proof. Same-version artifacts only. The receipt's artifact_digest is FNV-1a-64 of the file bytes, or null with artifact_digest_alg "unavailable" when those bytes cannot be read. It is not SHA-256. This Lean file was not compiled by the dependency-fingerprint change.
-python -m aleph_ir.ball run --out <dir>          # bounded Ball reconstruction; Lean replay stays not-run
-python -m aleph_ir.ball verify --out <dir>       # check demo workload and derived stages
-python ballc.py run --out <dir>                  # same runner
+python ballc.py run --repo <checkout> --root fm/lean/Aleph --module-root fm/lean --out <dir>
+python ballc.py verify --archive <dir>/archive/ball.json --reference <dir>/reference.jsonl
+python ballc.py unpack --archive <dir>/archive/ball.json --out <decoded.jsonl>
+python ballc.py resume --repo <checkout> --root fm/lean/Aleph --module-root fm/lean --out <dir>
+# A run with no --jsonl and no --root exits 2. A digest-only verify exits 2.
+# Direct `lean -o` builds are labelled separately from Lake. Lean 4.33.0 only.
 ```
 
 Pilot reproduction (39 files) uses `pilot/sources.json` and the design
@@ -170,5 +173,6 @@ From `fm/aleph_ir`, equivalent module invocations use `python3 -m llr.reference_
 
 Compression accounting refuses promotion from a self-supplied payload digest
 (`replay-evidence-unbound`); authenticated replay binding is not implemented.
-Ball checks the fixed demo and derived stages; experiment metadata is only
-digest-covered, not independently replayed.
+The demo stage checker still compares a supplied fixture workload and its
+derived stages. `ballc run` requires a checkout or JSONL. Experiment
+metadata stays digest-covered.
