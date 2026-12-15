@@ -1,9 +1,0 @@
-{
-  "id": "c022_ex09_malformed_dependent",
-  "num_qubits": 5,
-  "generators": [
-    "+XXIII",
-    "+IIXXI",
-    "+XXXXI"
-  ]
-}

@@ -1,1 +1,0 @@
-{"schema_version":"oeop.workflow-comparison-request.v2","run_id":"claim-hygiene-v2-deterministic","profile":"deterministic","max_cases":50,"max_calls":120,"max_cost_microusd":25000000,"max_output_tokens":100000,"batch_size":2}

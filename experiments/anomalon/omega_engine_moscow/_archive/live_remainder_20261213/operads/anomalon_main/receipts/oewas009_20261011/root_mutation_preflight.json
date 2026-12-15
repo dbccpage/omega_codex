@@ -1,6 +1,0 @@
-{
-  "observed": "initial harness anchor matched snapshot and decision; preflight refused before any source mutation",
-  "production_files_mutated": 0,
-  "classification": "harness preflight failure, not behavioral RED",
-  "authority_effect": "None"
-}

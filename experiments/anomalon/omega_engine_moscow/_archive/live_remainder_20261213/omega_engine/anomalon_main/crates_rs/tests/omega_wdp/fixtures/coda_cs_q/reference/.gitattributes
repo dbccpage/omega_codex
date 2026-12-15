@@ -1,2 +1,0 @@
-# Preserve reviewed source bytes, including the pinned trailing blank line.
-*.py.txt -text -eol whitespace=-blank-at-eof
