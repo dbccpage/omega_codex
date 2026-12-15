@@ -9,6 +9,14 @@
 **Status:** Canonical repository changelog
 **Date:** 2026-11-15
 
+## Endpoint-resolved bridge (2026-12-15)
+
+Not a release. Deposit hashes, the PDF, and the TeX were not regenerated.
+
+- Add §5.10.4. The checked residue is the pairing identity under two annihilation hypotheses, the natural-number minimum and far-distance comparison, and the one- and two-site row bound `2g` with the arithmetic identity `2(2g)=4g`.
+- Add `lean4/EndpointVisibility.lean` and `lean4/IncidentNormBridge.lean`, checked with Lean 4.35.0. Add `lean4/LocalityBridge.lean` as an uncompiled specialization of LocalityLean. Leave the vendored library, its Apache-2.0 license, and its `NOTICE` in place.
+- Record that Lindblad contraction stays an assumption and that bosonic and infinite-volume mechanization are open.
+
 ## v6.9.26 signed cycles and reader guide (2026-11-15)
 
 - Prove the shortest changed cycle theorem and the all-time alternating-ring formula in §6.6.1. The square and hexagon split at fourth and sixth order with signed endpoint gaps of 1/8 and -1/32.

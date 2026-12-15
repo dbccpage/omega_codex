@@ -5,6 +5,20 @@
 **Legacy Paper Identity:** `Paper 000` / `Paper 001` / `000_projection_obstruction_v5_6.md` (v5.6 / v5.7 / v5.8 / v6.0)  
 **Authority:** None.
 
+## Endpoint-resolved bridge (2026-12-15)
+
+Not a release. The PDF, TeX, YAML ledger, and deposit hashes were not regenerated.
+
+| ID | Statement | Status | Evidence |
+|---|---|---|---|
+| EP-ALG | For a supplied subtraction, two maps that annihilate `N` under an integer pairing leave the pairing of the joint residual unchanged. | PROVED | `lean4/EndpointVisibility.lean`, `pairing_both_endpoints`. Lean 4.35.0, exit 0. No partial trace is constructed. |
+| EP-MIN | The four-argument natural-number minimum is at most each argument, and `max(d_u,d_w)` is at least `min(d_u,d_w)`. | PROVED | `strengthened_le`, `far_ge_near` in the same file. Not a light-cone bound. |
+| EP-ROW | A one-site row, and a two-site row with distinct endpoints, equals `κ` times the support size. The support contribution is at most twice the incident strength. An incident sum `≤ g` gives a row `≤ 2g`, and `2(2g)=4g`. | PROVED | `lean4/IncidentNormBridge.lean`. Lean 4.35.0, exit 0. The walk series is not reproved. |
+| EP-XX | On two qubits, `X⊗X` has both partial traces zero, and the joint residual preserves the integer pairing against six declared observables. | EXACTLY CHECKED | `code/tests/test_endpoint_visibility.py`, 2 tests, exit 0. Not an operator-norm certificate. |
+| EP-LOC | `norm_sub_condExp_evolve_le` specialized to `X ⊆ eᶜ`. | NOT COMPILED | `lean4/LocalityBridge.lean`. LocalityLean has no Lake pin here and depends on Mathlib and LinearAQFT. |
+| EP-LINDBLAD | Every Lindblad subfamily is assumed contractive. | ASSUMED | `LindbladFamily.contraction` in the vendored library. The one-term dephasing proof was not rechecked. |
+| EP-DEFER | Bosonic extension and infinite-volume mechanization. | OPEN | Not attempted. |
+
 ## v6.9.26 republication additions
 
 - **V6926-SIGNED-CYCLE-ONSET, §6.6.1.** For fixed magnitudes on a finite bipartite cut graph, the first possible purity splitting is at the length of the shortest simple cycle whose sign product changes. The sum of signed weighted cycles at that order can cancel. The written proof covers the graph decomposition, moment calculation, coefficient, and all-time equality when cycle products agree.

@@ -1217,7 +1217,37 @@ Theorem 5.10.A is compared with floating-point Krylov evolution (`scipy.sparse.l
    the test evaluates an exponentially weighted integral and compares it with
    the numerical expectation error at the sampled times.
 
-These sampled comparisons illustrate the bound on a finite cluster. Companion package **PO-033** (*Certified Adaptive Quantum Dynamics from Projection Residuals*, v1.0.1) analyzes conditional analytic bounds and supplies an adaptive cluster prototype. However, as documented in its release manifest, that prototype is uncertified (heuristic_uncertified / `HEURISTIC_UNCERTIFIED`): it samples ideal tangent residuals at recorded times without bounding continuous-time integration, numerical quadrature, or floating-point error, and its formal Lean 4 mechanization formalizes conditional finite-sum inequalities over an abstract discrete carrier (`Nat`/`Int`), not continuous-time density-matrix dynamics. Validated continuous-time ODE integration and conservative quadrature enclosures on honeycomb lattices or general graphs remain open work.
+These sampled comparisons illustrate the bound on a finite cluster. They are not certificates of the endpoint-resolved weight in §5.10.4.
+
+### 5.10.4 Endpoint-resolved projection residual
+
+Propagation and visibility are separate. An observable may meet one endpoint of a normal residual without acquiring the distinction that pairs against that residual.
+
+Theorem 5.10.A uses both identities $\operatorname{Tr}_u n_e(s)=0$ and $\operatorname{Tr}_w n_e(s)=0$, then only their consequence $\operatorname{Tr}_e n_e(s)=0$, to discard readouts of the form $B_{V\setminus e}\otimes I_e$. Each annihilation can be used on its own. Let $E_u$ and $E_w$ be the normalized partial traces over $\{u\}$ and $\{w\}$, re-embedded on $V$, and let $N_e=n_e\otimes\widetilde\rho_{V\setminus e}$. Then $\operatorname{Tr}(E_u(A)N_e)=0$ and $\operatorname{Tr}(E_w(A)N_e)=0$, so
+
+$$
+\operatorname{Tr}(AN_e)
+=
+\operatorname{Tr}\bigl(\bigl((A-E_w A)-E_u(A-E_w A)\bigr)N_e\bigr).
+$$
+
+`EndpointVisibility.pairing_both_endpoints` proves this for a supplied subtraction and an integer pairing, from the two annihilation hypotheses. It does not construct a partial trace. Idempotence is not a hypothesis of that identity. The integer test `code/tests/test_endpoint_visibility.py` checks $X\otimes X$, whose two partial traces are the zero matrix, against six integer observables. That test is not an operator-norm proof.
+
+Define
+
+$$
+w_e^*(\tau)=\min\bigl\{\lVert O\rVert_\infty,\, b_e(\tau),\, b_u(\tau),\, b_w(\tau)\bigr\},
+$$
+
+dropping any term whose region meets the observable support. `strengthened_le` is the same minimum for natural numbers. Substituting $w_e^*$ for $w_{O,e}$ in Theorem 5.10.A does not weaken the written estimate. The factors $b_e,b_u,b_w$ still have to be certified. `far_ge_near` says $\max\{d(X,u),d(X,w)\}$ is at least $\min\{d(X,u),d(X,w)\}$. It is not a light-cone bound.
+
+For a one-site term, and for a two-site term with distinct endpoints, the nonzero row entries sum to $\kappa|S|$ (`one_row`, `two_row`). An entry outside the support is zero (`entry_outside`). That support contribution is at most twice the incident strength (`rowOnSupport_le_two_incident`). If the incident sum at a site is at most $g$, the row sum is at most $2g$ (`rowSum_le_two_g`), and $2(2g)=4g$ (`four_g`). Using $M=2g$ in a series whose velocity is $2M$ is the intended reading of LocalityLean's `BoundedGeometry.v`. The series itself is not reproved in this package.
+
+`LocalityBridge.edge_conditional_residual` specializes `norm_sub_condExp_evolve_le` to an observable supported in the complement of an edge. That file was not compiled. LocalityLean depends on Mathlib and LinearAQFT, and this package does not pin a Lake build of the vendored tree. `verify/Challenge.lean` is not a proof authority. A Lindblad family in that library assumes contraction of every generator subfamily; the assumption remains explicit, and the library's one-term dephasing proof was not rechecked here. Bosonic and infinite-volume mechanization are deferred.
+
+LocalityLean is Apache-2.0. Its `LICENSE` and `NOTICE` stay in `fm/lean/External/LocalityLean-main`. The three bridge files do not replace that library.
+
+Companion package **PO-033** (*Certified Adaptive Quantum Dynamics from Projection Residuals*, v1.0.1) analyzes conditional analytic bounds and supplies an adaptive cluster prototype. However, as documented in its release manifest, that prototype is uncertified (heuristic_uncertified / `HEURISTIC_UNCERTIFIED`): it samples ideal tangent residuals at recorded times without bounding continuous-time integration, numerical quadrature, or floating-point error, and its formal Lean 4 mechanization formalizes conditional finite-sum inequalities over an abstract discrete carrier (`Nat`/`Int`), not continuous-time density-matrix dynamics. Validated continuous-time ODE integration and conservative quadrature enclosures on honeycomb lattices or general graphs remain open work.
 
 ### 5.10.3 Cut-Edge Pythagorean Cluster Rate Law
 
