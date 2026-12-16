@@ -174,7 +174,7 @@ Only the third. The first supplies no reading. The second establishes a blank in
 
 </details>
 
-- **Related references:** [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`../grammar/README.md`](../grammar/README.md) (separating absent input, empty word, `<>`, and `{}`)
+- **Related references:** [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/README.md) (separating absent input, empty word, `<>`, and `{}`)
 
 ---
 

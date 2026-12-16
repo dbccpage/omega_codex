@@ -131,4 +131,4 @@ The [November 12 presentation and evaluation review](180_research/2026_11_12_con
 - [What the eight-volume source audit establishes](institutional_knowledge_transfer/audit/lggr/paper.md)
 - [Joint review of the Darkening and transfer claim families](TEMP/REVIEW.md)
 
-The [proposal fidelity archive](../../008_proposal_fidelity_protocol/README.md) separates a manager's summary from each participant's account; it does not revise these manuscripts.
+The [proposal fidelity archive](../ANA-050-PFP/README.md) separates a manager's summary from each participant's account; it does not revise these manuscripts.

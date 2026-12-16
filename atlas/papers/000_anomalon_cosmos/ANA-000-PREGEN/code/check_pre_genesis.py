@@ -29,8 +29,11 @@ def _find_repo_root(start: Path) -> Path:
 HERE = Path(__file__).resolve().parent
 PREGEN_ROOT = HERE.parent
 REPO = _find_repo_root(HERE)
-EBNF_PATH = PREGEN_ROOT / "grammar" / "pre_genesis.ebnf"
-CASES_PATH = PREGEN_ROOT / "grammar" / "pre_genesis_conformance_cases.json"
+_PREGEN_GRAMMAR = (
+    PREGEN_ROOT.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-000-PREGEN"
+)
+EBNF_PATH = _PREGEN_GRAMMAR / "pre_genesis.ebnf"
+CASES_PATH = _PREGEN_GRAMMAR / "pre_genesis_conformance_cases.json"
 GRAMMAR_DIR = REPO / "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/code/grammar"
 if str(GRAMMAR_DIR) not in sys.path:
     sys.path.insert(0, str(GRAMMAR_DIR))

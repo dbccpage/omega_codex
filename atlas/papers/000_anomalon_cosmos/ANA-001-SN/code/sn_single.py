@@ -1233,6 +1233,10 @@ def validate_contract(contract: dict, schema: dict) -> list[str]:
 def _resolve_local_dir(name: str) -> Path:
     """Resolve a sibling asset directory under ANA-001-SN or its education/ subtree."""
     parent = Path(__file__).resolve().parents[1]
+    if name == "grammar":
+        moved = parent.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-001-SN"
+        if moved.is_dir():
+            return moved
     direct = parent / name
     if direct.is_dir():
         return direct
@@ -1558,10 +1562,18 @@ def check_sn_main(argv: Sequence[str] | None = None) -> int:
     except FileNotFoundError:
         grammar_dir = args.grammar_dir or (here.parent / "grammar")
 
-    ebnf_path = args.ebnf or (here.parent / "grammar" / "sn.ebnf")
+    ebnf_path = args.ebnf or (
+        here.parent.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-001-SN" / "sn.ebnf"
+    )
     if not ebnf_path.is_file() and (grammar_dir / "sn.ebnf").is_file():
         ebnf_path = grammar_dir / "sn.ebnf"
-    cases_path = args.cases or (here.parent / "grammar" / "sn_conformance_cases.json")
+    cases_path = args.cases or (
+        here.parent.parent
+        / "ANA-051-PFP-SYMGAME"
+        / "grammar"
+        / "ANA-001-SN"
+        / "sn_conformance_cases.json"
+    )
     if not cases_path.is_file() and (grammar_dir / "sn_conformance_cases.json").is_file():
         cases_path = grammar_dir / "sn_conformance_cases.json"
 

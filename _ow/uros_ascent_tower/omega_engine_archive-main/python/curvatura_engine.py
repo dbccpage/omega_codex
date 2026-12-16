@@ -1,2 +1,0 @@
-"import jax\nimport jax.numpy as jnp\nfrom jax import grad, hessian\nimport numpy as np\nimport random\nfrom typing import Callable, Tuple, Optional, List\n\ndef estimate_curvature_hessian(f: Callable, x: jnp.ndarray) -> jnp.ndarray:\n    return hessian(f)
-<truncated 6892 bytes>

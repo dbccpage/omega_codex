@@ -63,7 +63,13 @@ def mssn_grammar() -> Grammar:
 
 
 def test_mssn_conformance_cases_roundtrip(mssn_grammar: Grammar):
-    cases_path = CODE_DIR.parent / "grammar" / "mssn_conformance_cases.json"
+    cases_path = (
+    CODE_DIR.parent.parent
+    / "ANA-051-PFP-SYMGAME"
+    / "grammar"
+    / "ANA-002-MSSN"
+    / "mssn_conformance_cases.json"
+)
     cases = json.loads(cases_path.read_text(encoding="utf-8"))
 
     # Every public start has a codec representation, including raw inscriptions.

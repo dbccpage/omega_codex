@@ -88,4 +88,4 @@ Across [`dag/derivation_dag.json`](../../../dag/derivation_dag.json), the reposi
 - **Next test needed:** Run the `000_aleph_to_computation` manuscript/register/support/custody checks, canonical DAG v1/v2 validators, and taxonomy crosswalk checks whenever package paths or `doc_refs` change.
 
 
-The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) is the reading home for the PFP deposit; the computation records named above stay here.
+The [proposal fidelity archive](../000_anomalon_cosmos/ANA-050-PFP/README.md) is the reading home for the PFP deposit; the computation records named above stay here.

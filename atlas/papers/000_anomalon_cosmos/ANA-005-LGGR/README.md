@@ -60,4 +60,4 @@ The confirmed crates are [local_green_global_red_lggr](../../../../src/omega_eng
 
 [lggr_controls.py](LGGR_ALEPH/lggr_controls.py) remains the compact regression suite. [LGGR_VERIFICATION_RECEIPT.md](LGGR_ALEPH/LGGR_VERIFICATION_RECEIPT.md) is historical evidence. Neither was re-run for this rewrite. `Muse001LggrCore.lean`, `Muse002Correspondence.lean`, and `Muse003Criterion.lean` stay historical reconstructions. They are not canonical owners.
 
-The [proposal fidelity archive](../../008_proposal_fidelity_protocol/README.md) cites local-green checks from the PFP deposit. It does not revise these volumes.
+The [proposal fidelity archive](../ANA-050-PFP/README.md) cites local-green checks from the PFP deposit. It does not revise these volumes.

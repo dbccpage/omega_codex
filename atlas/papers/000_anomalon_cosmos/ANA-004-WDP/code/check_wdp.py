@@ -12,8 +12,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 STRAND_DIR = HERE.parent
-WDP_EBNF_PATH = STRAND_DIR / "grammar" / "wdp.ebnf"
-CASES_PATH = STRAND_DIR / "grammar" / "wdp_conformance_cases.json"
+_WDP_GRAMMAR = (
+    STRAND_DIR.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-004-WDP"
+)
+WDP_EBNF_PATH = _WDP_GRAMMAR / "wdp.ebnf"
+CASES_PATH = _WDP_GRAMMAR / "wdp_conformance_cases.json"
 
 GRAMMAR_DIR = next(
     (

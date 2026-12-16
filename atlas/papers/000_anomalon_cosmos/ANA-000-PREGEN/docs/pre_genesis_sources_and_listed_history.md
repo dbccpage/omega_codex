@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Scope:** Composed archival reference integrating [`pre_genesis_primary_sources.md`](pre_genesis_primary_sources.md) (the verbatim design and analysis, with the short source index) and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`pre_genesis_teaching.md`](pre_genesis_teaching.md), [`../grammar/README.md`](../grammar/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md). Section 5 condenses the four external audio discussions. The verbatim transcript files have been removed; this section is the remaining record.
+**Scope:** Composed archival reference integrating [`pre_genesis_primary_sources.md`](pre_genesis_primary_sources.md) (the verbatim design and analysis, with the short source index) and the constructive listed-history note previously at `education/docs/listed_history_summary_note.md`, aligned with [`../paper.md`](../paper.md), [`pre_genesis_teaching.md`](pre_genesis_teaching.md), [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/README.md), and [`../rewriting/rewriting_strategies_pregen_wire.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN/rewriting_strategies_pregen_wire.md). Section 5 condenses the four external audio discussions. The verbatim transcript files have been removed; this section is the remaining record.
 
 ---
 
