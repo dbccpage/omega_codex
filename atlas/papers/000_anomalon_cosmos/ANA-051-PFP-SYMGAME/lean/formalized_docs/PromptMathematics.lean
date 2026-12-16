@@ -2098,8 +2098,24 @@ structure CPTPMap (dimIn dimOut : Nat) where
   tracePreserving : ∀ (j k : Fin dimIn),
     (List.finRange krausCount).foldl (fun acc m =>
       acc + (List.finRange dimOut).foldl (fun acc' i =>
-        acc' + ((GaussianRat.conj (kraus m i j)) * kraus m i k).re) 0) 0 =
-      (if j = k then 1 else 0)
+        acc' + GaussianRat.conj (kraus m i j) * kraus m i k) (⟨0, 0⟩ : GaussianRat))
+      (⟨0, 0⟩ : GaussianRat) = ⟨if j = k then 1 else 0, 0⟩
+
+/-- The columns 1 and i have zero real overlap but nonzero imaginary overlap. -/
+theorem imaginary_overlap_rejected (channel : CPTPMap 2 1)
+    (one : channel.krausCount = 1)
+    (cols : ∀ m, channel.kraus m 0 0 = ⟨1, 0⟩ ∧ channel.kraus m 0 1 = ⟨0, 1⟩) :
+    False := by
+  obtain ⟨n, K, h⟩ := channel
+  change n = 1 at one
+  subst n
+  have eq := h 0 1
+  change (⟨0, 0⟩ : GaussianRat) + ((⟨0, 0⟩ : GaussianRat) +
+    GaussianRat.conj (K 0 0 0) * K 0 0 1) = ⟨0, 0⟩ at eq
+  have hc : K 0 0 0 = ⟨1, 0⟩ ∧ K 0 0 1 = ⟨0, 1⟩ := cols 0
+  rw [hc.1, hc.2] at eq
+  exact (by decide +kernel : (⟨0, 0⟩ : GaussianRat) + ((⟨0, 0⟩ : GaussianRat) +
+    GaussianRat.conj ⟨1, 0⟩ * ⟨0, 1⟩) ≠ ⟨0, 0⟩) eq
 
 /-- Discrete unitary evolution via Cayley transform step. -/
 structure CayleyStep (dim : Nat) where
@@ -2109,10 +2125,30 @@ structure CayleyStep (dim : Nat) where
 /-- CHSH contextuality certificate over finite measurement settings. -/
 structure CHSHCertificate where
   correlations : Fin 2 → Fin 2 → Rat
-  bellExpression : Rat :=
-    correlations 0 0 + correlations 0 1 + correlations 1 0 - correlations 1 1
-  classicalBoundSatisfied : bellExpression.abs ≤ 2
-  quantumBoundSatisfied : bellExpression * bellExpression ≤ 8
+  bounded : ∀ i j, (correlations i j).abs ≤ 1
+
+namespace CHSHCertificate
+
+def bellExpression (c : CHSHCertificate) : Rat :=
+  c.correlations 0 0 + c.correlations 0 1 + c.correlations 1 0 - c.correlations 1 1
+
+def classicalBoundSatisfied (c : CHSHCertificate) : Prop := c.bellExpression.abs ≤ 2
+
+/-- A numerical bound alone supplies no quantum realization. -/
+def quantumBoundSatisfied (c : CHSHCertificate) : Prop :=
+  c.bellExpression * c.bellExpression ≤ 8
+
+theorem bounds_separate :
+    ∃ c : CHSHCertificate, c.bellExpression = 5 / 2 ∧
+      ¬ c.classicalBoundSatisfied ∧ c.quantumBoundSatisfied := by
+  let c : CHSHCertificate :=
+    ⟨fun i j => if i = 1 ∧ j = 1 then -5 / 8 else 5 / 8,
+     by intro i j; split <;> decide +kernel⟩
+  refine ⟨c, ?_⟩
+  unfold classicalBoundSatisfied quantumBoundSatisfied
+  decide +kernel
+
+end CHSHCertificate
 
 /-- Fragile attack and negative control suite. -/
 inductive AttackMode
