@@ -180,3 +180,66 @@ metadata stays digest-covered.
 ## Related research experiment
 
 [ONE / Aleph / two rules](../../experiments/one_and_aleph/RESEARCH_CONTRACT.md) uses the existing obstruction/refinement and component-boundary lanes to compare observation, constructive repair, and extension admission. Its finite scoped-comparison candidates are not a replacement IR schema or a verified implementation feature. Production Rust and the current verification contracts are unchanged.
+
+## Corpus intake and reversible constant patterns
+
+Use Python 3.11+ from `fm/aleph_ir`. Allocate one dedicated inventory DB per
+source root. Switching filters or roots in an existing DB can mark omitted
+paths deleted. Use the package directory containing Mathlib.lean and Mathlib/
+as the module root. Keep dependency checkouts outside the scanned tree or
+stage just the desired sources. Discovery holds one dependency graph in
+memory and streams SQLite rows. The batch limit applies after discovery.
+
+```sh
+python -m aleph_ir.inventory /sources/project --lean-only --package Project --db project.db
+python -m aleph_ir.inventory /sources/mathlib --lean-only --package Mathlib --db mathlib.db
+```
+
+For typed intake, use trusted, matching compiler artifacts. For each module
+supply the fully qualified name and capture one JSONL file and its stderr
+receipt. Stage both outside the input directory until Lean succeeds.
+Use unique paths per module. Include proofs only when needed.
+
+```sh
+lean --run lean/ExportIR.lean --module Mathlib.Data.Nat.Basic /build/Mathlib/Data/Nat/Basic.olean > Basic.jsonl 2> Basic.receipt
+# After success, place both files under /exports/Mathlib.
+python -m aleph_ir.corpus --db snapshot.db --shards /exports/Mathlib --package Mathlib --compiler 4.33.0
+python -m aleph_ir.corpus --db snapshot.db --shards /exports/Project --package Project --compiler 4.33.0
+python -m aleph_ir.corpus --db snapshot.db --limit 20
+python -m aleph_ir.corpus --db snapshot.db --inspect 51
+```
+
+Use a fresh snapshot DB per corpus revision, with a unique package label per
+root. Each module commits its index rows and resume marker together. Replays
+hash the input and skip matching shards. Changed exports require a fresh DB.
+The snapshot is additive. Removing files from the export directory does not
+retract them. Receipt checks cover module, artifact path, compiler label,
+truncation and row count. A supplied receipt cannot authenticate the artifact
+or establish source closure. Keep the source inventory and build evidence.
+
+The miner works on active distinct elaborated types. It numbers constant
+names in first-use order, preserving repeated-name relationships, arguments,
+de Bruijn indices, binder kinds, literals, projections and universe data.
+The ordered name table is the residual under the
+[loss ledger](../../omega_engine_normal_forms/loss_ledgers.md) convention.
+Every accepted type round-trips before scoring. Inspect the two example IDs
+to see which names differ. Candidate groups grant no equivalence or proof
+reuse. Unsupported trees contribute to the refusal count.
+
+Scores compare compact UTF-8 JSON lines for distinct [universe count, type]
+pairs against one [shared pattern, ordered residual tables] line per group.
+They exclude database overhead, declaration metadata, proofs and references.
+The measure tests type payload compression only. SQLite groups patterns on
+disk. Allow scratch space proportional to distinct type payloads.
+
+### Scale checks
+
+A synthetic forest of 200 packages with 1,000 files each (module j imports
+floor(j/2) for j > 0) gave 200,000 processed, 199,800 edge visits and
+200,000 skipped on replay. Mathlib v4.33.0 with its umbrella file gave
+8,312 sources, 34,079 resolved and 330 external edges, nine complete closure
+certificates. These are source scans. Typed pilot on Lean 4.33.0
+Init.Data.Nat.Basic yielded 337 declarations, 309 distinct types, zero
+refusals. Nat.add_lt_add_right, Nat.sub_le_sub_right and Nat.add_le_add_right
+share a pattern saving 1,626 bytes under this encoding. Full corpus typed
+throughput and proof-body costs remain unmeasured.

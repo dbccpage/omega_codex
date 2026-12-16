@@ -863,7 +863,7 @@ class Inventory:
         are not inputs to ``dep-fp/v1``.
         """
         rows = self.conn.execute(
-            "SELECT path, sha256, imports_json FROM discovery").fetchall()
+            "SELECT path, sha256, imports_json FROM discovery")
         nodes = {}
         for path, sha, imports_json in rows:
             edges = []
@@ -1294,6 +1294,16 @@ class Inventory:
         return decision
 
 
+class LeanInventory(Inventory):
+    """Dedicated source-only inventory. Keep separate databases per root."""
+
+    @staticmethod
+    def _walk(root):
+        for path in Inventory._walk(root):
+            if path.endswith(".lean"):
+                yield path
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="aleph_ir.inventory")
     ap.add_argument("root"); ap.add_argument("--db", required=True)
@@ -1304,8 +1314,9 @@ def main(argv=None) -> int:
                          "Default: the scan root. package is not a prefix.")
     ap.add_argument("--pinned-toolchain", default="")
     ap.add_argument("--checked-toolchain", default="")
+    ap.add_argument("--lean-only", action="store_true", help="Use a dedicated DB per Lean source root")
     a = ap.parse_args(argv)
-    inv = Inventory(a.db)
+    inv = (LeanInventory if a.lean_only else Inventory)(a.db)
     stats = inv.scan(a.root, repo_revision=a.revision, package=a.package,
                      pinned_toolchain=a.pinned_toolchain,
                      checked_toolchain=a.checked_toolchain,
