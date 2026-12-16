@@ -232,7 +232,7 @@ Rules, from source:
 - `~/workspace/aleph_review_20261215/staged/fm/lean/Aleph/Discovery/`
   (`DiagonalFlip.lean`, `CodaPrimitiveAxiomatics.lean`, review md;
   2026-12-15) — staged against an older main (`d97c6593` era / PR #1418 under
-  `_ow/arlo/…`); its intended `Discovery/` home no longer exists upstream, so
+  [`_ow/arlo/…`](https://github.com/dbccpage/omega_codex/tree/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/arlo/aleph-math-pullin-review-20261215)); its intended `Discovery/` home no longer exists upstream, so
   any landing needs a numbered address + crosswalk/README update.
 - `~/workspace/lggr_aleph/` (2026-12-11) — LGGR mining/assembly, stale vs pin.
 - `~/workspace/sciences_aleph/{raw,sources}` — sibling-slice Sciences fetch

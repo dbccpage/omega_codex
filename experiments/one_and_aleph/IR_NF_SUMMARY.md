@@ -4,7 +4,7 @@
 
 The smallest useful candidate below Lean, lift, and forget is a **scoped comparison**. Specify which occurrences can be joined, what a context can observe, and which operations it can perform. From those terms we can compute an input IR and two normal forms. The examples force the distinction between recovering an answer and constructing its test. Whether scoped comparison itself follows from one witnessed distinction remains open.
 
-[ONE responses](ONE_RESPONSES.md) · [Gemini responses and theorem digest](GEMINI_RESPONSES.md) · [Existing target specification](../../_ow/one/targets/aleph_ir_nf_end_targets.md)
+[ONE responses](ONE_RESPONSES.md) · [Gemini responses and theorem digest](GEMINI_RESPONSES.md) · [Archived target specification](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/one/targets/aleph_ir_nf_end_targets.md)
 
 ## What prompted the work
 
@@ -53,4 +53,4 @@ The proposed common operation is directed consequence on a scoped presentation. 
 - **Other operations and symmetries.** With subtraction the overflow argument fails. For subrings of ℤⁿ, HNF lattice saturation gives the distinct decision procedure described in [Gemini 04](GEMINI_RESPONSES.md#gemini-04). A complete invariant can exist without an equivariant representative. In the frustrated binary four-cycle orbit no labelling is fixed by all graph symmetries, while cycle parity still identifies the orbit.
 - **Open.** Can shared occurrence and directed comparison be obtained from a witnessed distinction while retaining scope and permission, or do those terms already carry independent information? Use the shared-versus-split parity wire and the 010 construction failure as the two tests. The finite results leave the reconstruction of arbitrary Lean mathematics and finite quantum mechanics open.
 
-**Evidence.** The [Round 5 checker](../../_ow/one/one_round_05_checks.py), [recorded JSON](../../_ow/one/one_round_05_checks.json), and [paper checks for ALEPH-C14](../../atlas/papers/000_anomalon_cosmos/ANA-668-ALEPH/code/) are the executable references. Original sources are pinned in both response volumes. Reported model executions are historical claims, and this consolidation introduces no new Lean proof.
+**Evidence.** The [archived Round 5 checker](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/one/one_round_05_checks.py), [recorded JSON](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/one/one_round_05_checks.json), and [paper checks for ALEPH-C14](../../atlas/papers/000_anomalon_cosmos/ANA-668-ALEPH/code/) are the executable references. Original sources are pinned in both response volumes. Reported model executions are historical claims, and this consolidation introduces no new Lean proof.
