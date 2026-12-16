@@ -38,3 +38,7 @@ Exit 0. Seven library tests and one integration test passed. The crate has no de
 2. **What it does not support.** A reading of One as a number, a singleton, a totality, a substance, a state, an object, or a unity of parts. A derivation of `Aleph.Mark` from the saying. The carried Lift. Forget. statements as consequences of the saying, or as host checks.
 3. **Narrowest defensible claim.** On these terms the saying is not an encoding, and the checked host statements do not produce one.
 4. **Not done.** The Lean table and the Rust table are not checked against each other. Aleph itself was not rebuilt.
+
+## Related experiment
+
+The [consolidated ONE / Aleph / two-rule experiment](../../../../experiments/one_and_aleph/README.md) investigates post-admission repair and normal forms. Its supplied-domain constructions do not add a consequence to the saying or change this paper's claim ledger.
