@@ -1,0 +1,2192 @@
+[
+  {
+    "term_id": "IK-TERM-292353AF1A267E",
+    "term": "Permitted sender observation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0001"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FAF1E369E61E8D",
+    "term": "Complete prior at receiver",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0001"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-21971E4D501DCD",
+    "term": "Fixed-width one-way channel",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0001"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C27243022AC863",
+    "term": "Shared codebook",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0001"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-64DDCF8301B589",
+    "term": "Three sender symbols",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0002"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-94B32E3B813E07",
+    "term": "Three two-answer receiver contexts",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0002"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9348B9679709EC",
+    "term": "Fixed common codebook",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0002"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B3105FAF94795D",
+    "term": "Specified loss and tolerance",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0003"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3150F60283BAD2",
+    "term": "Worst-case success on every row",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0003"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B4B4B55DEF614C",
+    "term": "Finite allowed outputs",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0003"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9873FE56A0DB53",
+    "term": "Two opposing profiles",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0004"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-31A311E2A3DF0C",
+    "term": "Identical prior",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0004"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0B761DF4AA5624",
+    "term": "Permitted observation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0004"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-38D926B9B31E6F",
+    "term": "Complete accessible report",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0005"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3FD6C01547DD98",
+    "term": "Declared attribution target",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0005"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1986BF341DF63F",
+    "term": "Fixed finite comparison carrier",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0006"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A0394D12AC1E43",
+    "term": "Declared questions",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0006"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-77E6E76F3A4363",
+    "term": "Specified participation window",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0010",
+      "IK-CLM-0011",
+      "IK-CLM-0012",
+      "IK-CLM-0013",
+      "IK-CLM-0014"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-BD371B3BAB2014",
+    "term": "Fixed meaning of sharing",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0010",
+      "IK-CLM-0011",
+      "IK-CLM-0012",
+      "IK-CLM-0013",
+      "IK-CLM-0014"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-31889F284D6552",
+    "term": "Declared action or attribution target",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0010",
+      "IK-CLM-0011",
+      "IK-CLM-0012",
+      "IK-CLM-0013",
+      "IK-CLM-0014"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E15FA38FAD2BB4",
+    "term": "Choose three Boolean verdicts and disclose only the local dashboard.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0101"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-546479A09CF55E",
+    "term": "Supply the finite defect packet and one identified absolute verdict under a common interpretation.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0102"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-65BE2E60509A9D",
+    "term": "Choose the equality relation being encoded and a single Boolean field as the entire report.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0103"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-6450EEF4F60A18",
+    "term": "Both traces belong to the task domain. The response depends only on the carrier.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0104"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F69CFAB497E60B",
+    "term": "Choose sampling units, independent outcomes, held-out split, loss and feature-freeze time.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0105"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-D906353C4BF0FD",
+    "term": "Choose a representation containing the global verdict and provide the two closure flags.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0106"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-950F8D73F3B19E",
+    "term": "Fix the two local observations. The readout is constant on the joint observation class.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0107"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-109FE144A760D1",
+    "term": "Local verdicts factor through separate carrier maps.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0108"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-55211E944A2950",
+    "term": "One of the two traces is locally green.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0108"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-62C5F34D7AECA5",
+    "term": "Supply the three readiness flags under declared interpretations.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0109"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-25AFF04A64D4E5",
+    "term": "Supply a setoid, quotient function and factorization equation.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0110"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A7B07E414EFD0C",
+    "term": "Choose the six roles and a semantics for each field in the proposed system.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0111"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-AE5797A4840FEB",
+    "term": "Choose complete state list, stage projections, decidable answer equality and off-image default.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0112"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-78C33E05F811BC",
+    "term": "Supply the common carrier, top element and finite ordered transition maps.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0113"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-17CB3F04117F15",
+    "term": "Specify completed validity and the comparison map from original states.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0114"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-056A9ED8E64B0F",
+    "term": "Choose finite interfaces, seminormed fibers and the contractive measurement maps defining the scores.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0115"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0F1CEE004D5C4F",
+    "term": "Supply realizable set S and a separating raw norm on S.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0116"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8BC25F9F889E66",
+    "term": "Include 0 in S for equality to a singleton.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0116"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-57A2BA24787FCE",
+    "term": "Allow unbounded real scalings of this specific hidden nonzero defect.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0117"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-CB5D6F4A9DDD3B",
+    "term": "Use a finite-valued bound.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0117"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-77F3375F92D21E",
+    "term": "Choose equal edge defects induced by one site vector and complementary coordinate measurements.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0118"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FC57DD6AFE0421",
+    "term": "Choose a deterministic postprocessor whose entire input is the observation.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0119"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E38084B655F75E",
+    "term": "Choose finite dimensions, a rational matrix and exact rational arithmetic.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0120"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3B719D6ADD8FD0",
+    "term": "Evaluate both displaced points for every sign vector under one known matrix.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0121"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-429780E031FE0A",
+    "term": "Use exact rational arithmetic and a nonzero step.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0121"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-592F99E6D0DA67",
+    "term": "Choose the total available report p and the required answer q on a named domain.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0122"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FA6CD7F9CFE3D6",
+    "term": "Choose the whole report, a deterministic decoder and decidable answer equality.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0123"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9B92EF0477A251",
+    "term": "Retain unsigned step magnitudes and choose the endpoint displacement question.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0124"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8439EE486FF22F",
+    "term": "Use worst-case absolute error, integer targets and predictions, and supply an integer midpoint witness.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0125"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-128A424AEF780E",
+    "term": "Use a common report on three histories with targets 0, 1 and 4.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0126"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FE3F9E12941BEB",
+    "term": "Supply the three integer premises.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0127"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E7D9B0387CBD99",
+    "term": "Construct a feasible normalized extension and a feasible packing for the interpreted contextual-fraction bound.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0127"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1758B8A0881866",
+    "term": "Supply the four constants.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0128"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-AB37CAF399198B",
+    "term": "Connect them to optimal programs for the two behaviors for the empirical-model interpretation.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0128"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3027A46759A000",
+    "term": "Hold the report and question maps fixed as the trace list extends.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0129"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-859BC215584B25",
+    "term": "Fix the initial reference, ordered integer history and every-prefix budget.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0130"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-632D7619C047CC",
+    "term": "Supply evaluator factorization eg=(e1&&e2) and both local passes.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0131"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-89A93F0CD0EB29",
+    "term": "Choose one common report, divergent global verdicts, and both local-pass indicators false.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0132"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-39542FA29BF093",
+    "term": "Use recorded evaluator labels as inputs.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0133"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-75CF8B67066909",
+    "term": "Distinguish original-requirement access from transfer through an architect's message.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0133"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-AF06DA43A01B14",
+    "term": "Use the recorded examples, edge orientation, budget, reports and queries.",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0134"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-6F4D58336C85BA",
+    "term": "Listed cases and deterministic sender observation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0201"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-26F082273F6E1B",
+    "term": "Receiver prior and declared target profile",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0201"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F71715F15DCA3F",
+    "term": "Decidable equality on priors and target profiles",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0201"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-DC81F13A908C7E",
+    "term": "Fixed length binary messages and shared design table",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0201"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-ED2869B8D9A2AF",
+    "term": "One message without side channels",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0201"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C3F0DBC92FFDF6",
+    "term": "List of cases",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0202"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-475EEFA2233F4B",
+    "term": "Decidable report equality",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0202",
+      "IK-CLM-0204"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-64B97784652607",
+    "term": "Output fallback for total decoder",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0202"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-D051371DA4488E",
+    "term": "Carrier and relation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0203"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-87A8281F94175C",
+    "term": "Local witness and irreflexivity for the inequality conclusion",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0203"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-AC7DD95467C87A",
+    "term": "Chosen report and readout",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0204"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-43B788071FB21C",
+    "term": "Finite indexed records",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0204"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B5DB327F887C4F",
+    "term": "Readout a:Fin n→Int",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0205"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-375F98FEF25F28",
+    "term": "Memory m:Fin n→Fin k and a decoder",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0205"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9BFA4312A4F9E1",
+    "term": "Selected same-report records with distinct readouts",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0205"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C923AC1BBEF430",
+    "term": "Encoder can inspect the full record and the design table",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0206"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0866A2F122C10E",
+    "term": "Receiver has the same table and summary",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0206"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-AA90A69C3D1EDE",
+    "term": "Reusable fixed-length binary side record",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0206"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F929F53EFCEEDF",
+    "term": "Exact worst-case answers",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0206"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-CC9D6E1F169FF8",
+    "term": "Declared list and task",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0207"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0063622FA8E4A0",
+    "term": "Deterministic encoding and exact total decoder",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0207"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8A358A4598D36F",
+    "term": "Decidable code/profile equality",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0207"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-5719C11E81A5DC",
+    "term": "Source type and task",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0208"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1EE387C4050526",
+    "term": "Equality of C defines the quotient relation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0208"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F33CEA44735EFF",
+    "term": "Chosen indexed question family",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0209"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-5D351D74E4604F",
+    "term": "Equality of output profiles",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0209"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F8D02F326CF7A0",
+    "term": "Supplied summary C",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0209"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E064C2912407C8",
+    "term": "Listed cases and probes",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0210"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0A35AB6986C3EB",
+    "term": "Deterministic total observation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0210"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8BD4718CCC1F5C",
+    "term": "Supplied fallback answer",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0210"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8479E747D050A1",
+    "term": "Decidable equality for query, report, answer and probe output types",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0210"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F7FB6FEB92C04B",
+    "term": "Three cases",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0211"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-52AA775947822E",
+    "term": "Two specified indicators",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0211"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-10F908EAB85861",
+    "term": "Ban simultaneous selection",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0211"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FDF455D927D858",
+    "term": "Supplied set U",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0212"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A576C7CE782A61",
+    "term": "Binary deterministic observations",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0212"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A3F79140B0F985",
+    "term": "Permitted plan",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0212"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3A87369CC9D0E9",
+    "term": "Four listed Boolean pairs",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0213"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-D4D0D47FF71ACF",
+    "term": "Three named deterministic unit-cost probes",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0213"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F0FA780417AF06",
+    "term": "Exact recovery of the pair",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0213"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-62C399772A31E9",
+    "term": "Decidable equality on α and both target types",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0214"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2C4E9A2CB3AF7E",
+    "term": "Decidable benchmark membership",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0214"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E54A071E810639",
+    "term": "All Option α-valued reports",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0214"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0FFB18AB863BE0",
+    "term": "External-pair subsumption",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0215"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1909E9020AAE0F",
+    "term": "Anchor warrant for each listed report, or predecessor warrant plus kernel refinement",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0215"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A04397EA5EF84D",
+    "term": "Decidable external target equality",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0215"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-39CD3122CA6443",
+    "term": "Instruction semantics and snapshot input",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0216"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7E8F7EC772B7D9",
+    "term": "Adopt the returned card",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0216"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-970F69A53350EE",
+    "term": "Charge one per tap/delete until termination",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0216"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-BB4E228C364524",
+    "term": "Three Boolean variables",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0217"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-14A6CC72AB6DB5",
+    "term": "Three equality/inequality constraints",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0217"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-64C0E7CA294AF8",
+    "term": "Shared variable identities",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0217"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E09D694BB4894A",
+    "term": "One joint deterministic assignment to six bits",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0218"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7DE79D4FBA0949",
+    "term": "Four specified parity targets",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0218"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F3073800163A39",
+    "term": "Finite cases and report indices",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0219"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C418EE05E9B573",
+    "term": "Entire ordered report profile available to a decoder",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0219"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1091EC62C0CB35",
+    "term": "Fixed integer readout",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0219"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-5B7A74691C0DD3",
+    "term": "Deterministic post-map with no additional input",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0220"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FC1FEC5BA67263",
+    "term": "Fixed target and cases",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0220"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B6D39328CBC061",
+    "term": "Deterministic single transmission based on sender observation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0221"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9C7B5390B165D4",
+    "term": "Equal prior",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0221"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-4BCC326CD23BA4",
+    "term": "Decidable comparison of messages and targets",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0221"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C528E63C1A6A14",
+    "term": "Maps C and q",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0222"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A3A0A1D458D0B1",
+    "term": "Exact equality",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0222"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9C83613B14A78B",
+    "term": "A witnessed occupied image value",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0222"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-49E297D90BD8B2",
+    "term": "Three prescribed reports and graders",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0223"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FC6FAA732F0B4F",
+    "term": "Fixed external task",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0223"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-DF2AF606F938C4",
+    "term": "Assigned per-stage score",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0223"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B9A6D55FC0C10A",
+    "term": "Binary deterministic probes",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0224"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1E1C19BB6C072E",
+    "term": "Permitted query family",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0224"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-648197366CAA70",
+    "term": "Pointwise agreement",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0224"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3DD43355D980DB",
+    "term": "Fixed reference task",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0225"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F7771DBEF80495",
+    "term": "Given stored values and grant",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0225"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-6BB6020A7965C0",
+    "term": "Specified corrector",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0225"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7D101ADB724D8A",
+    "term": "Finite setting and outcome types",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0226"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-4AA1CAA386C0C5",
+    "term": "Normalized nonnegative weights",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0226"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-351C0D8B676BB5",
+    "term": "Given response table and matching marginals",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0226"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-22E55E8CD2B0F9",
+    "term": "Finite case list and maps for sender observation, later report and task",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0227"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7306A81D237681",
+    "term": "Deterministic summary of sender observation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0227"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-BDFDF66D1EF1AF",
+    "term": "Decision procedures for equality of targets for coloring and of code and later report for lookup",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0227"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-D5B1D2D7C7159E",
+    "term": "Four assigned binary pairs",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0301"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-CC04B3F5487FCE",
+    "term": "No message can reach the recipient",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0301"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2C58BF270EBF2F",
+    "term": "Declared four-question family",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0301"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-71CC16AF4CB661",
+    "term": "Perfect addressed lookup",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0302"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9608B9BD508F61",
+    "term": "Shared two-bit address code",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0302"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-126D16B5A49A8A",
+    "term": "Four arbitrary independent entries",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0302"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1E73D1D246FADD",
+    "term": "Correct retained prior a",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0303"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-6066ADB62FA14E",
+    "term": "Fixed question slot",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0303"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-00834C7A7F3BB5",
+    "term": "Granted source truth and event identity",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0303"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2807B3323CE380",
+    "term": "Dictionary lookup with abstention on absent keys",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0304"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7A35A149E6564C",
+    "term": "Four fixed training keys",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0304"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FB7B089C3F819C",
+    "term": "Literal versus held-out task readout",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0304"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A3B5A093DA270C",
+    "term": "Sixteen-row public rule family",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0305"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-34ABE147D0F78B",
+    "term": "Generic table-consensus interpreter",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0305"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-5D2D527C8D10F0",
+    "term": "Four scheduled binary lesson slots",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0305"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-5846354B3BCDF8",
+    "term": "Onward use after disconnection",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0305"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-03F9738C705E1D",
+    "term": "Full-answer sender",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0306"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-11F16B11B20483",
+    "term": "Receiver retains a",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0306"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3E4D557760C3E1",
+    "term": "Deterministic fixed bits",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0306"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-64CFAD6B54D50C",
+    "term": "Worst-case Hamming loss for approximate copying",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0306"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FBD11BFD87D21F",
+    "term": "Chosen value and effort numbers",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0307"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-964CC863A8642C",
+    "term": "Local reconsideration rule",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0307"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B21C8364C0B7CC",
+    "term": "One external notebook bit",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0307"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3BDF2F54518A3C",
+    "term": "No interpersonal messages",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0307"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-4D07616398D339",
+    "term": "Individual competence measured as later correct action",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0308"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B6E59A44DBE6E3",
+    "term": "Sharing measured as current interpersonal transmission",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0308"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-82B2D4F88DC51E",
+    "term": "Fixed recipient interpretation",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0308"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-1E997FF49AACF3",
+    "term": "Correct local result",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0309"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-68339FD966BAB9",
+    "term": "Explicit documented bridge flag",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0309"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-6951B86EA76EAE",
+    "term": "External outcome varied independently where the bridge is absent",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0309"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7693786342E480",
+    "term": "Witness retains the correct bit",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0310"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2AD118880574B5",
+    "term": "Desk access gate",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0310"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0ED577FE8FF794",
+    "term": "Reference dictionary",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0310"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-FE9BE7AE3638F8",
+    "term": "Explicit write mandate",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0310"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-BC277C316B735B",
+    "term": "Fixed AND task",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0311"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-889270487C41F6",
+    "term": "Granted source-origin operand events",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0311"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3043E849E51DDB",
+    "term": "Paid request bit after first operand is one",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0311"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C8CEDCA84FC1FD",
+    "term": "Completion-based certificate",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0311"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-722351114A5978",
+    "term": "Same four cases and truthful two-bit grants",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0312"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A7F18665418488",
+    "term": "Public legal topology and schedule",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0312"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8FB3618B7B7428",
+    "term": "Declared total or per-member resources",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0312"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-4B2277061A982D",
+    "term": "Actual member-local readout",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0312"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-48C7D738B1B1EE",
+    "term": "Two authorized teaching ports",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0313"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-EDA19EB40D8752",
+    "term": "Fresh two-cell learner",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0313"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C41AD8ED196EDB",
+    "term": "Held-out XOR application",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0313"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-80EDEAB7E9F147",
+    "term": "Shared learner table and scheduled prompts",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0313"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-29BFDBB34B9E3A",
+    "term": "Two private receipt ports",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0314"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-EEAE110EBE19E7",
+    "term": "Origin and honest transport granted",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0314"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C31E5D20A974B1",
+    "term": "Authorized parity action",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0314"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-77F43B8AC5F8F6",
+    "term": "Members have no actuator read-back",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0314"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-40F57B1A60E853",
+    "term": "Truthful source grants",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0315"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-3D7DECB5958849",
+    "term": "Fixed vote and tie rule",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0315"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E6D0241EBB6C24",
+    "term": "Individual report/transcription control",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0315"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A5508B51870D0C",
+    "term": "Authorized desk access",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0315"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-24F3E46B1EE247",
+    "term": "Specified local frames",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0316"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-61B79080C1A209",
+    "term": "Case alignment",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0316"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-13946DB653D8E2",
+    "term": "Supplied invertible dictionary",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0316"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E3A56781E9031D",
+    "term": "Explicit question family",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0316"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0857D76031856B",
+    "term": "Finite report image",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0401"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-703D9DBF60C651",
+    "term": "Report-grounded dominance in both arguments",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0401"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-94EB76CFAA8124",
+    "term": "Strict trajectory",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0401"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-DE60B1A1703500",
+    "term": "Four-case test table",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0402"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-09C75EBC533251",
+    "term": "All three probes permitted",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0402"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9C4C6BA270288D",
+    "term": "Path versus fixed-union cost",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0402"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-92D31D807A6BDF",
+    "term": "Full-data encoder",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0403"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F1FD93CBA7DDDA",
+    "term": "Fixed width",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0403"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-12897A50815B88",
+    "term": "Shared per-fibre codebook",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0403"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9B62A65C8B6D30",
+    "term": "Finite settings and outcomes",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0404"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C880F4297669D9",
+    "term": "Positive normalized responses",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0404"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-01A71C02636C55",
+    "term": "Setting-independent mixing law",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0404"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-99640A416E91C3",
+    "term": "Specified attribution interface",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0405"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E8275F9616BC21",
+    "term": "Independent link to experience owed",
+    "standing": "owed",
+    "holds_on": [
+      "IK-CLM-0405"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E4F9FDA4F30784",
+    "term": "Predeclared task",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0406"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7648368E78FAEA",
+    "term": "Matched receiver and access budgets",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0406"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-CF257413F09FF0",
+    "term": "Held-out correction attempts",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0406"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-60ACC1D1F5D95F",
+    "term": "Fine transition and coarse readout",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0407"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A154F3ADAA3640",
+    "term": "Single coarse update",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0407"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E168A5A6721B0F",
+    "term": "Aligned cases",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0408"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-D721BA0CC7D2FB",
+    "term": "Two supplied presentations",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0408"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-6A0193E19FB0A4",
+    "term": "Inhabited output for classical total decoder",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0408"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E16035A5F17292",
+    "term": "Two Boolean reading conventions",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0409"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-965617295A94C6",
+    "term": "Shared raw inscription",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0409"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2292CAB43F5E8F",
+    "term": "Equal total inputs",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0410"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-36945EB16DBFEC",
+    "term": "Conflicting task answers",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0410"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8613DDEEFBED99",
+    "term": "Postprocessing uses only the report",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0410"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-BD3E2572F97247",
+    "term": "Specified rehearsed and transfer cases",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0411"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-B7E2B3768765B9",
+    "term": "Fixed scoring rule",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0411"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8945D24E87ED71",
+    "term": "Copied report",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0412"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-12538BF9BDD116",
+    "term": "Declared external target",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0412"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-71F1EB6B26C696",
+    "term": "Legal access to an independent probe",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0412"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-77C2AD39A71B30",
+    "term": "Goal and admissible actions",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0413"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-CFD57C3AD91572",
+    "term": "Matched budget",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0413"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-69F5DA6C25D0CB",
+    "term": "Held-out trials",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0413"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-19F7789EA98B2E",
+    "term": "Specified packets and context masks",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0414"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-184551CBED1E43",
+    "term": "Public rule interpreting observations",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0414"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0688E8062EF034",
+    "term": "Typed packet",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0415"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-EFA4BDB75530F6",
+    "term": "Applicable standard and evidence",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0415"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C5E1F3F1D291A7",
+    "term": "Scoped mandate",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0415"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-0BA2E21D02BB1C",
+    "term": "Four roles",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0416"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7A04E1FB865244",
+    "term": "Matched budgets",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0416"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-927442268F1BD1",
+    "term": "Held-out outcomes",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0416"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2D0217E798ABF7",
+    "term": "Supplied questions and reports",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0417"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C7E958C405137E",
+    "term": "Attained inputs",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0417"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-87C7AC2EE7954C",
+    "term": "Fixed answer meanings",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0417"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2A1EC9F579A766",
+    "term": "All durable local state including metadata fits the fixed alphabet",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0501"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-308AD454E5F712",
+    "term": "Case-independent schedule, timing, sender, register roles and stopping",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0501"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-47168FF35157E2",
+    "term": "Four joint Boolean settings with no initial case-bearing input outside the two source grants",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0501"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-D4F0ED9782A3A1",
+    "term": "Unicast delivers to one recipient; unit-cost broadcast copies to all other members",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0501"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-06D32BC20858C1",
+    "term": "Offline per-question abstention with every answered cell guaranteed",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0501"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9F56DA25158EC5",
+    "term": "Eight wire bits including two source grants, 24 delivered copies, 36 lookups and 24 serial rounds",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0501"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-C58743097A7A47",
+    "term": "Two outbound bits, four received copies, five evaluations and two durable bits per member",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0502"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-DF62CE46420E91",
+    "term": "Two external oracle sends included in aggregate charges",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0502"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F5BF7DEF2D10D1",
+    "term": "External learner with two received copies, two cells and three answer evaluations",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0502"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-8B65FDF88DB8F1",
+    "term": "Global maxima 2n wire bits, 4n copies, 5n lookups, 4n scheduled public slots",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0502"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2EEB96E1E018E5",
+    "term": "Original deterministic schedules and separate direct ports for the two-teacher objective",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0502"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-18E0AC58ED1586",
+    "term": "No case-bearing timing, labels or free pool",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0502"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-07CD811D510206",
+    "term": "Chain with n=10, two truthful grants at 0 and 9, no extra source access",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0503"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-F11B89559635D9",
+    "term": "Only member 0 can send to the external pupil",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0503"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9A836A8A538D3C",
+    "term": "Known, case-independent slot and speaker labels; wire count includes grants and all lesson transmissions",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0503"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-E98FADEEA0D78A",
+    "term": "Pupil initially has no case-dependent information and retains two bits",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0503"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A86A39FA5040C3",
+    "term": "Offline questions a, b, a XOR b and all-case correct decisions",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0503"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-EBE80F4ACF5AB5",
+    "term": "Shared correct affine hypothesis family and prompt meanings for the affine trials",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0504"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-7C38D0F04D94FC",
+    "term": "Cooperative learner answers only on unanimous consistent hypotheses",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0504"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-41EB9221100FEE",
+    "term": "Fixed public prompt order and prior host conventions",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0504"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-A1ABF1495C6326",
+    "term": "Oracle disconnected before held-out applications and before preparation of the onward lesson",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0504"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-9E4427978A1F08",
+    "term": "Four binary labels, no prompt-selection side channel",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0504"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-6922E04A77F7B1",
+    "term": "Six declared contexts/letter incidences with correct answer lookup",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0505"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-703639C7D3B221",
+    "term": "One symbol in each fixed paid directional slot for the interactive protocol",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0505"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-2A7F2E457A62C8",
+    "term": "Common codebooks, no timing, length or speaker-identity side channel",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0505"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-D4C192D05143B4",
+    "term": "Receiver has its context and sender initially has only its letter",
+    "standing": "chosen",
+    "holds_on": [
+      "IK-CLM-0505"
+    ]
+  },
+  {
+    "term_id": "IK-TERM-REQUIRED-COLORS",
+    "term": "Every confusable pair with different profiles receives different message labels.",
+    "standing": "forced",
+    "holds_on": [
+      "IK-CLM-0002"
+    ],
+    "forced_by": "IK-CLM-0201"
+  }
+]

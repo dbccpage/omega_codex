@@ -1,0 +1,37 @@
+{
+  "schema": "ast08-falsifiers-replay/1",
+  "finite_checks_generator_scope_bug": {
+    "returned_true_on_iter": true,
+    "expected_tuple_false": false
+  },
+  "finite_checks_unequal_len_factors_bug": {
+    "returned_true_on_1_vs_2": true
+  },
+  "ast01_retry_blocked": {
+    "advance_after_denied": "ValueError: no handoff",
+    "second_review_on_denied": "ValueError: closed or unbound ticket"
+  },
+  "ast01_cut3_dest_leaks_lane": {
+    "cut3_dest_L": [
+      "fast",
+      "fast",
+      "fast"
+    ],
+    "cut3_dest_M": [
+      "regular",
+      "regular",
+      "regular"
+    ]
+  },
+  "ast01_poisoned_store_false_append_on_R": {
+    "true_qB_on_R": 0,
+    "appended_bit": 1,
+    "note": "append"
+  },
+  "ast01_credit0_defeats_grant_only_diagnosis": {
+    "public_identical": true,
+    "grant_credit0_note": "budget",
+    "nogrant_credit0_note": "budget",
+    "both_books_unchanged": true
+  }
+}

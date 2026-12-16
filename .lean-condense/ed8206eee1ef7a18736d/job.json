@@ -1,0 +1,10 @@
+{
+  "target": "atlas/papers/000_anomalon_cosmos/ANA-051-PFP-SYMGAME/lean/formalized_docs/SymbolGame.lean",
+  "target_sha": "eb4f1675e759955b418a97c95c9e242e31f69264447a78095590546891df72a6",
+  "sources": {
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutions/New folder/InvolutionLaws.lean": "bd7a066d6825f664742bee9fd8c4248c55fedddff03af73c19e97238bae28f4c",
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutions/New folder/NonAuthority.lean": "995e41fb2dfd4ecbe08417a8264505a34b8d6b28914368d737e355c094400c3e",
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutions/New folder/OddCycleObstruction.lean": "ecb27ef446280e15a2288d545f16e04ac9e2eaa91e859944459402bf34616d3f"
+  },
+  "references": {}
+}

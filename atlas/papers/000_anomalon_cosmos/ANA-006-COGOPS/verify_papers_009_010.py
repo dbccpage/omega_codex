@@ -12,8 +12,8 @@ ARCHIVE = Path(__file__).resolve().parent
 REPO = ARCHIVE.parents[2]
 SOURCE_REVISION = "75e7487a7929ebeb6981f15624eef2b860ad0978"
 LEGACY_PACKAGE = "dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions"
-PAPERS = {"009": "100_compressed_assertions_and_epistemic_integrity",
-          "010": "110_situated_inquiry_coupling_feedback_and_retained_distinctions"}
+PAPERS = {"009": "008_compressed_assertions_and_epistemic_integrity",
+          "010": "009_situated_inquiry_coupling_feedback_and_retained_distinctions"}
 
 
 def sha(path):

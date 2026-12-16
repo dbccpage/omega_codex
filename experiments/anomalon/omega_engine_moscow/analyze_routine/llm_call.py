@@ -11,7 +11,8 @@ Rules:
 - Only cost_class "free" runs by default. "subscription" and "metered" need --allow-paid.
 - max_tokens uses the model's published maximum when the catalog lists one, otherwise 32768. Reasoning models can spend the
   whole cap on hidden reasoning and return empty content; the script reports that instead of hiding it.
-- Ranking below is a preference order (free first, Fugu on top when its quota is open). It is NOT a benchmark.
+- Ranking below is a preference order (free first). It is NOT a benchmark.
+- Use fugu-max-v1.0 before fugu-ultra-v2.0. Ultra is only for discrete intractable problems.
 AuthorityEffect: None.
 """
 
@@ -27,26 +28,28 @@ from pathlib import Path
 
 # (rank, registry id, provider, model id sent to provider, cost_class, note)
 REGISTRY = [
-    (1, "fugu-ultra-v2.0", "fugu", "fugu-ultra-v2.0", "subscription", "needs FUGU_BASE_URL; weekly quota often exhausted"),
-    (2, "fugu-max-v1.0", "fugu", "fugu-max-v1.0", "subscription", "needs FUGU_BASE_URL; weekly quota often exhausted"),
-    (3, "meta/muse-ember-1.1:free", "openrouter", "meta/muse-ember-1.1:free", "free", "free this week; max out 524288"),
-    (4, "nvidia/nemotron-3-ultra-550b-a55b:free", "openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free", "free", "reasoning model"),
-    (5, "nvidia/nemotron-3.5-super-vl:free", "openrouter", "nvidia/nemotron-3.5-super-vl:free", "free", "reasoning model"),
-    (6, "recursive/flint-v1.1:free", "openrouter", "recursive/flint-v1.1:free", "free", "smoke-tested"),
-    (7, "nvidia-direct/nemotron-3-ultra", "nvidia", "nvidia/nemotron-3-ultra-550b-a55b", "free", "NVIDIA_BASE_URL + NVIDIA_API_KEY"),
-    (8, "qwen/qwen4-35b-a3b", "openrouter", "qwen/qwen4-35b-a3b", "metered", "very cheap; max out 65536"),
-    (9, "amazon/ergo-1.0:tee", "openrouter", "amazon/ergo-1.0:tee", "metered", "max out 131072"),
-    (10, "deepseek/deepseek-v4-flash-0731", "openrouter", "deepseek/deepseek-v4-flash-0731", "metered", "cheap; reasoning can use entire cap"),
-    (10, "deepseek/deepseek-v4.1-flash-1214", "openrouter", "deepseek/deepseek-v4.1-flash-1214", "metered", "published max_completion_tokens required"),
-    (11, "z-ai/glm-5.4", "openrouter", "z-ai/glm-5.4", "metered", "cheap"),
-    (12, "meta/muse-ember", "openrouter", "meta/muse-ember", "metered", "paid sibling of the free one"),
-    (13, "command-a-plus-05-2026", "cohere", "command-a-plus-05-2026", "metered", "Cohere compat endpoint"),
-    (14, "command-a-reasoning-08-2025", "cohere", "command-a-reasoning-08-2025", "metered", ""),
-    (15, "openai/gpt-oss-120b", "groq", "openai/gpt-oss-120b", "metered", "Groq"),
-    (16, "qwen/qwen3.8-27b", "groq", "qwen/qwen3.8-27b", "metered", "Groq"),
-    (17, "z-ai/glm-5.3-flash", "nvidia", "z-ai/glm-5.3-flash", "metered", "NVIDIA catalog"),
-    (18, "google/gemini-3.8-flash", "openrouter", "google/gemini-3.8-flash", "metered", "Gemini last by request"),
-    (19, "particle-ai/particle-1:free", "openrouter", "particle-ai/particle-1:free", "free", "HTTP 404 when last tried"),
+    (1, "meta/muse-ember-1.1:free", "openrouter", "meta/muse-ember-1.1:free", "free", ""),
+    (2, "particle-ai/particle-1:free", "openrouter", "particle-ai/particle-1:free", "free", ""),
+    (3, "recursive/flint-v1.1:free", "openrouter", "recursive/flint-v1.1:free", "free", ""),
+    (4, "nvidia/nemotron-3.5-super-vl:free", "openrouter", "nvidia/nemotron-3.5-super-vl:free", "free", ""),
+    (5, "nvidia/nemotron-3-ultra-550b-a55b:free", "openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free", "free", ""),
+    (6, "z-ai/glm-5.3:free", "openrouter", "z-ai/glm-5.3:free", "free", ""),
+    (7, "google/gemma-4-26b-a4b-it:free", "openrouter", "google/gemma-4-26b-a4b-it:free", "free", ""),
+    (8, "nvidia/nemotron-3.5-super-vl", "nvidia", "nvidia/nemotron-3.5-super-vl:free", "free", "NVIDIA direct"),
+    (9, "nvidia/nemotron-3-ultra-550b-a55b", "nvidia", "nvidia/nemotron-3-ultra-550b-a55b:free", "free", "NVIDIA direct"),
+    (10, "z-ai/glm-5.3-flash", "nvidia", "z-ai/glm-5.3-flash", "free", "NVIDIA direct"),
+    (11, "gemini-4-hydrogen", "gemini", "gemini-4-hydrogen", "free", ""),
+    (12, "gemini-3.8-flash", "gemini", "gemini-3.8-flash", "free", ""),
+    (20, "deepseek/deepseek-v4.1-flash-1214", "openrouter", "deepseek/deepseek-v4.1-flash-1214", "metered", ""),
+    (21, "deepseek/deepseek-v4.1-flash-1017", "openrouter", "deepseek/deepseek-v4.1-flash-1017", "metered", ""),
+    (22, "tencent/hy4-flash", "openrouter", "tencent/hy4-flash", "metered", ""),
+    (23, "command-a-plus-05-2026", "cohere", "command-a-plus-05-2026", "metered", ""),
+    (24, "command-a-reasoning-08-2025", "cohere", "command-a-reasoning-08-2025", "metered", ""),
+    (25, "north-mini-code-1.0", "cohere", "north-mini-code-1.0", "metered", ""),
+    (26, "openai/gpt-oss-120b", "groq", "openai/gpt-oss-120b", "metered", ""),
+    (27, "qwen/qwen3.8-27b", "groq", "qwen/qwen3.8-27b", "metered", ""),
+    (30, "fugu-max-v1.0", "fugu", "fugu-max-v1.0", "subscription", "use before Ultra; weekly quota may be exhausted"),
+    (31, "fugu-ultra-v2.0", "fugu", "fugu-ultra-v2.0", "subscription", "discrete intractable problems only; weekly quota may be exhausted"),
 ]
 
 BASES = {
@@ -55,6 +58,7 @@ BASES = {
     "cohere": ("https://api.cohere.ai/compatibility/v1", "COHERE_API_KEY"),
     "nvidia": ("@NVIDIA_BASE_URL", "NVIDIA_API_KEY"),
     "fugu": ("@FUGU_BASE_URL", "FUGU_API_KEY"),
+    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "GEMINI_API_KEY"),
 }
 
 FIND_ROOT = Path(__file__).resolve()

@@ -1,0 +1,68 @@
+{
+  "python_version": "Python 3.14.2",
+  "command": "python finite_checks.py",
+  "working_directory": "C:\\Users\\a343o\\Downloads\\institutional_dark_age_experiment\\00_sources\\bundle_replay",
+  "exit_code": 0,
+  "orig_sha256": "5be86630feca8b4957c36f02f163d5b719f150f6a7f9d9ec836ee246cf8b5a02",
+  "replayed_sha256": "ab418812e2f7813400a6a83f00547741a62aa2dede67cab7d49e4375c7ac9d6a",
+  "byte_identical": false,
+  "json_structurally_equal": true,
+  "replayed_receipt": {
+    "evidence_type": "CHECKED_EXACT_FINITE_PYTHON",
+    "carrier_three": {
+      "H": [
+        0,
+        1,
+        2
+      ],
+      "q_A": [
+        1,
+        0,
+        0
+      ],
+      "q_B": [
+        0,
+        1,
+        0
+      ],
+      "r1": [
+        0,
+        1,
+        2
+      ],
+      "r2": [
+        1,
+        0,
+        0
+      ],
+      "r3": [
+        0,
+        0,
+        0
+      ]
+    },
+    "recoverable_question_counts": [
+      2,
+      1,
+      0
+    ],
+    "genuine_composition": true,
+    "highbit_parity_composition_false": true,
+    "counterexample_pair_to_factorization": [
+      0,
+      1
+    ],
+    "searched_partition_carrier_sizes": {
+      "1": false,
+      "2": false,
+      "3": true
+    },
+    "minimality_scope": "fixed two distinct nonconstant binary target questions; deterministic report postcomposition; three successive retained maps",
+    "self_selected_singleton_masks_split": true,
+    "public_initial_identity_preserves_targets_if_cumulative": true,
+    "qB_probe_resolves_r2_split": true,
+    "qA_probe_redundant_for_qB": true,
+    "qA_and_qB_conjunction_unrealizable_in_H": true,
+    "limits": "No proof of historical decline, no model of actual knowledge, no runtime institutional correction verification."
+  }
+}

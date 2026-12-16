@@ -59,3 +59,15 @@ pwsh -NoProfile -File ../omega-reunion-replay/experiments/gerunds_reunion_astra/
 The `DER-16570` and `DER-16571` document references and the [encounter replay guide](../dag/derivations/integration/encounter_and_replay/README.md) now point to [Relocated protocol and physical terms](chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md) and [Relocated finite fixtures](chalmers/sources/gerunds_reunion_astra/code/python/test_encounter_targets.py). [Original protocol and physical terms](https://github.com/dbccpage/omega_codex/blob/c609ca44f29446275d8de494fe06940773584c3d/experiments/gerunds_reunion_astra/docs/tally_and_experience.md)
 
 Started 2026-11-17 at Jeremy's request.
+
+## New experiment work areas
+
+- [LEVIN-001 planarian adaptation](000_levin_witnesses_constraint_guided_repair_planarian_barium_adaptation/levin-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md) is a source proposal. Nothing landed.
+- [LEVIN-002 tree search](001_levin_witnesses_constraint_guided_repair_tree_search_reachability_and_control/levin-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md) is a research draft. Nothing landed.
+- [Proof and knowledge obligations MVP](002_proof_knowledge_obligations_mvp/README.md) is a copied source. Nothing landed.
+- [Contextual presentation invariance](003_orpni_contextual_presentations_invariance_institutions/README.md) is an ORPNI-002 source copy. Nothing landed.
+- [Observer-relative non-identifiability](004_observer_relative_presentation_nonidentifiability/README.md) is an ORPNI-001 source copy. Nothing landed.
+- [Cognition evidence curriculum](005_cognition_evidence_curriculum/README.md) combines six source pages into `paper.md` with a claim ledger. Manuscript consolidation only.
+- [COGOPS research sorting shelf](006_cogops_research_sorting/README.md) holds the relocated 170–210 and TEMP source trees.
+- [Institutional Darkening](007_institutional_darkening/README.md) is relocated from the COGOPS package. Nothing landed.
+- [Institutional Knowledge Transfer](008_institutional_knowledge_transfer/README.md) is relocated from the COGOPS package. Nothing landed.

@@ -138597,7 +138597,7 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/AST03_AST06_FOLLOWUP.md"
+          "experiments/007_institutional_darkening/AST03_AST06_FOLLOWUP.md"
         ]
       }
     },
@@ -138631,8 +138631,8 @@
           "code/rust/cognitive_warfare/bin/replay_ast06.rs"
         ],
         "doc_refs": [
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/AST03_AST06_FOLLOWUP.md",
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/receipts/ast06_strong_comparison.json"
+          "experiments/007_institutional_darkening/AST03_AST06_FOLLOWUP.md",
+          "experiments/007_institutional_darkening/receipts/ast06_strong_comparison.json"
         ]
       }
     },
@@ -138663,8 +138663,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/AST03_AST06_FOLLOWUP.md",
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/SourceAudit.lean"
+          "experiments/007_institutional_darkening/AST03_AST06_FOLLOWUP.md",
+          "experiments/007_institutional_darkening/lean4/SourceAudit.lean"
         ]
       }
     },
@@ -138692,7 +138692,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/AST03_AST06_FOLLOWUP.md"
+          "experiments/007_institutional_darkening/AST03_AST06_FOLLOWUP.md"
         ]
       }
     },
@@ -138895,8 +138895,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/239_when_a_joint_ban_leaves_every_panel_split/CAND-03_constrained_observer_completion_hierarchy.md",
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/paper_claim_ledger.md"
+          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/029_when_a_joint_ban_leaves_every_panel_split/CAND-03_constrained_observer_completion_hierarchy.md",
+          "experiments/007_institutional_darkening/paper_claim_ledger.md"
         ]
       }
     },
@@ -138926,8 +138926,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/242_when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/paper_claim_ledger.md"
+          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/032_when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
+          "experiments/007_institutional_darkening/paper_claim_ledger.md"
         ]
       },
       "related_results": [
@@ -141988,7 +141988,7 @@
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
           "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs"
@@ -142014,7 +142014,7 @@
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
           "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs"
@@ -143314,7 +143314,7 @@
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
           "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
-          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+          "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_ready_followup_evidence.rs"
