@@ -248,6 +248,7 @@ import Aleph.«0.2.4.15.0.LatencyEndpoints»
 import Aleph.«0.2.4.16.0.ReportFibers»
 import Aleph.«0.2.4.17.0.SharedReportRanking»
 import Aleph.«0.2.4.18.0.WholeFiberAcceptance»
+import Aleph.«0.2.4.18.1.EmbeddedImprovement»
 import Aleph.«0.2.4.19.0.BoundedLoss»
 import Aleph.«0.3.5.5.0.SourceInquiryBoundary»
 import Aleph.«0.3.5.6.0.SourceInstitution»
