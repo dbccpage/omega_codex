@@ -5,22 +5,22 @@ import Aleph.«0.0.0.0.3.Obstruction»
 
 AuthorityEffect: None. GenesisEffect: None.
 
-Integrates the `experiments/rsabreak` Lean formalizations, finite descent /
+Integrates the `experiments/009_encryption` Lean formalizations, finite descent /
 enumeration checks, and the choice-free finite-stage core of
-`experiments/rsabreak/isp-hilbert-spaces` into `AnomalonCosmos.TheLibraryOfBabel`:
+`experiments/009_encryption/isp-hilbert-spaces` into `AnomalonCosmos.TheLibraryOfBabel`:
 
-* `experiments/rsabreak/lean4/ContainerlessFactoringKernel.lean` (`RSB-07`–`RSB-10`):
+* `experiments/009_encryption/lean4/ContainerlessFactoringKernel.lean` (`RSB-07`–`RSB-10`):
   Gaussian integers `GI` (`Z[i]`), OpenAI `279-01` Lemma 3.2 exact overlap,
   Eq. (28) amplification & negative control, Lemma 5.1 dyadic completion,
   `ZeroSumFree` obstruction (`DER-44992`), OpenAI `142-01` composite ring-lifting
   & Prop. 2.3 orientation parity, and OpenAI `378-01` Remark 4.4 / Lemma 5.1–5.2
   mod-4 lift + mod-8 truncation negative control.
-* `experiments/rsabreak/paper_claim_ledger.md` & `paper.md` & Python checks
+* `experiments/009_encryption/paper_claim_ledger.md` & `paper.md` & Python checks
   (`torus_readout.py`, `containerless_frontier_checks.py`): `RSB-01` erasure
   collision, `RSB-02` 1,024-graph 5-vertex 2-colourability census (`376` / `648`),
   `RSB-05` bit-length factor collision `(35, 39)`, and `RSB-06` 256-record `2 × 2`
   torus readout & coboundary invariance.
-* `experiments/rsabreak/isp-hilbert-spaces/Minimal/{Slots,Tower}.lean`
+* `experiments/009_encryption/isp-hilbert-spaces/Minimal/{Slots,Tower}.lean`
   (companion source on Lean `v4.34.1` + `Mathlib`): choice-free finite-stage
   algebraic core (`SlotVec`, `DiscreteIspTower`, `up`, `Vs`, `Vs_up`,
   `sum_normSq_Vs_le`, cleared-integer `isp_splitting_telescope`, and
@@ -823,7 +823,7 @@ def torusCoboundary (v : Nat) : Nat :=
   edge b0 b1 0 ||| edge b1 b0 1 ||| edge b2 b3 2 ||| edge b3 b2 3 |||
   edge b0 b2 4 ||| edge b1 b3 5 ||| edge b2 b0 6 ||| edge b3 b1 7
 
-/-- `RSB-06` exact enumeration matching `experiments/rsabreak/code/tests/torus_readout.py`:
+/-- `RSB-06` exact enumeration matching `experiments/009_encryption/code/tests/torus_readout.py`:
 `32` zero-syndrome records over `256` configurations, `8` distinct vertex coboundaries,
 and `8` records in each of the `4` loop-parity classes. -/
 theorem rsb06_torus_counts :
