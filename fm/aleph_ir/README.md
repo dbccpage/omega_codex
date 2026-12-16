@@ -176,3 +176,7 @@ Compression accounting refuses promotion from a self-supplied payload digest
 The demo stage checker still compares a supplied fixture workload and its
 derived stages. `ballc run` requires a checkout or JSONL. Experiment
 metadata stays digest-covered.
+
+## Related research experiment
+
+[ONE / Aleph / two rules](../../experiments/one_and_aleph/RESEARCH_CONTRACT.md) uses the existing obstruction/refinement and component-boundary lanes to compare observation, constructive repair, and extension admission. Its finite scoped-comparison candidates are not a replacement IR schema or a verified implementation feature. Production Rust and the current verification contracts are unchanged.

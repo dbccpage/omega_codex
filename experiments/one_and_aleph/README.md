@@ -1,9 +1,12 @@
 # ONE and Aleph
 
-This directory is the home for further ONE and Aleph research.
+This directory is the single experiment for ONE, Aleph, Aleph IR/NF, and the question of why the Omega Engine has two productive rules. It absorbs the former `experiments/why_only_two_rules` experiment; the old path is a navigation stub, not a second research home.
 
 - [IR_NF_SUMMARY.md](IR_NF_SUMMARY.md) summarizes the instigating prompts, the scoped input IR, and the observational and constructive normal forms.
 - [ONE_RESPONSES.md](ONE_RESPONSES.md) and [GEMINI_RESPONSES.md](GEMINI_RESPONSES.md) preserve the earlier prompt and response volumes.
+
+- [WHY_ONLY_TWO_RULES.md](WHY_ONLY_TWO_RULES.md) preserves the conditional research note and its counterexamples.
+- [RESEARCH_CONTRACT.md](RESEARCH_CONTRACT.md) joins the two lines of investigation, identifies existing mathematical and implementation owners, and defines the next finite acceptance tests.
 
 ## Model-round archive
 

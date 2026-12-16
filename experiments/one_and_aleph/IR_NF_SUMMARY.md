@@ -1,6 +1,6 @@
 # One and Aleph IR
 
-[Research index](README.md) · [Max–DeepSeek model rounds](max-deepseek/)
+[Research index](README.md) · [Two-rule note](WHY_ONLY_TWO_RULES.md) · [Joint research contract](RESEARCH_CONTRACT.md) · [Max–DeepSeek model rounds](max-deepseek/)
 
 The smallest useful candidate below Lean, lift, and forget is a **scoped comparison**. Specify which occurrences can be joined, what a context can observe, and which operations it can perform. From those terms we can compute an input IR and two normal forms. The examples force the distinction between recovering an answer and constructing its test. Whether scoped comparison itself follows from one witnessed distinction remains open.
 
