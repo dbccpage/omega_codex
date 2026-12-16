@@ -87,6 +87,9 @@ defaultFacets = ["extraDep"]
 [[lean_lib]]
 name = "SpineReplays"
 roots = [
+  "Aleph.«1.1.0.0.28.FiniteHermitianization»",
+  "Aleph.Sciences.Relativity.HappyMincut",
+  "Aleph.Sciences.Relativity.PatchInterval",
   "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»",
   "DaggerObserverPairing",
   "FiniteStateEffectReadout",
@@ -122,6 +125,18 @@ defaultFacets = ["extraDep"]
 [[lean_lib]]
 name = "SpineReferenceModules"
 roots = [
+  "Aleph.«0.6.3.0.1.ActivationScore»",
+  "Aleph.Sciences.Relativity.BoxReggeAction",
+  "Aleph.Sciences.Relativity.BoxSubdivision",
+  "Aleph.Sciences.Quantum.CptpChannelsStinespring",
+  "Aleph.Sciences.Quantum.DerivationDagQMClosure",
+  "Aleph.Sciences.Quantum.EntropyDefs",
+  "Aleph.Sciences.Relativity.FiniteQFTAndGravity",
+  "Aleph.Sciences.Quantum.FiniteQM",
+  "Aleph.«0.6.3.0.0.LocalCalculus»",
+  "Aleph.«1.2.0.0.13.ObservationIdentity»",
+  "Aleph.Sciences.Quantum.QuantumReadouts",
+  "Aleph.«1.2.0.0.41.ReportDescent»",
   "AdmissionReplay",
   "AffineBoundaryTolls",
   "AffineClippedIntervals",
@@ -614,8 +629,9 @@ roots = [
 [[lean_lib]]
 name = "CheckpointMathSources"
 roots = [
-  "WitnessedDifference.DyadicPresentation",
-  "WitnessedDifference.DyadicSchedules",
+  "Aleph.«1.1.0.0.13.DyadicPresentation»",
+  "Aleph.«1.1.0.0.14.DyadicSchedules»",
+  "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»",
 ]
 
 [[lean_lib]]
