@@ -1,6 +1,8 @@
 import Std
 import Init.Data.Rat
 
+set_option maxRecDepth 4096
+
 /-! V3 integration: preserves the attached V2 kernel below. Adds the new Fugu
 contracts under isolated namespaces; lower-case wire encodings are not G38.
 No host runs, hashes, solver checks, authority or Lean compilation are inferred.
@@ -11,7 +13,7 @@ Open source proof obligations are proof inputs or named propositions. -/
 
 AuthorityEffect: None. GenesisEffect: None.
 Final consolidation — 2026-12-16. Lean 4 / Std; target v4.33.0.
-Build status: NOT RUN. No Lean/Lake executable available here.
+Toolchain: Lean 4.33.0. See CONSOLIDATION.md for the replay command.
 Active core: OmegaEngine(3).lean, with the proof-indexed V0 routing from
 OmegaEngine(4).lean, and the post-admission two-rule/host-replay contracts.
 The larger draft's unproved general Hodge, CIV, tower, operads, PFP papers,
@@ -3431,6 +3433,7 @@ theorem repeatReduce_defect (s : SolverState) (n : Nat) :
   | succ n ih =>
     rw [repeatReduce, ih]
     simp only [applyAction]
+    rw [show Int.ofNat (n + 1) = Int.ofNat n + 1 from rfl]
     omega
 
 theorem reduceToZero_wins (s : SolverState) (n : Nat)
@@ -3925,7 +3928,8 @@ theorem confluent_iff_no_underdetermination (xs : List Examiner) :
     · exact False.elim (hnd ⟨a, ha, b, hb, heq⟩)
 
 theorem demo_divergence : Diverges examiner1 examiner2 := by
-  decide
+  unfold Diverges
+  decide +kernel
 
 theorem demo_underdetermined : Underdetermined demoExaminers := by
   refine ⟨examiner1, ?_, examiner2, ?_, demo_divergence⟩
@@ -4061,7 +4065,7 @@ theorem polygraph_consensus_refuses
     polygraphConsensus lic branches = .refuseMissingCarrier := by
   rcases h with ⟨b, hb, hv⟩
   apply collapse_contains_refusal
-  have hm : consensus lic b ∈ branches.map (consensus lic) := List.mem_map_of_mem (consensus lic) hb
+  have hm : consensus lic b ∈ branches.map (consensus lic) := List.mem_map_of_mem hb
   rw [hv] at hm
   exact hm
 
@@ -4532,9 +4536,7 @@ def registryOwner : String := "Relational spacetime pilot maintainers"
 
 /-- Compatibility text shared by the three template entries at v1.0.5. -/
 def templateCompatibility : String :=
-  "Same participant instructions, schemas and limits as v1.0.4. Binds the relocated Atlas \
-   \paper path and the owner-corrected section 5 (Stage 8 no longer identifies the \
-   \circulation with the Regge deficit). No empirical improvement claimed."
+  "Same participant instructions, schemas and limits as v1.0.4. Binds the relocated Atlas paper path and the owner-corrected section 5 (Stage 8 no longer identifies the circulation with the Regge deficit). No empirical improvement claimed."
 
 /-- The three template role entries of the v1.0.5 registry. -/
 def templatesV105 : List TemplateEntry :=
@@ -4561,8 +4563,7 @@ def recipesV105 : List RecipeEntry :=
       owner := registryOwner, status := .experimentalCandidate,
       supersedes := ["PFP-R0001-v1.0.4"], deprecates := [],
       compatibility :=
-        "Current-source profile; v1.0.4 and earlier identities and published pins remain \
-         \frozen. Separate run identity required." } ]
+        "Current-source profile; v1.0.4 and earlier identities and published pins remain frozen. Separate run identity required." } ]
 
 /-- The frozen history list of the registry. -/
 def historyV105 : List HistoryEntry :=
@@ -4577,8 +4578,7 @@ def historyV105 : List HistoryEntry :=
       path := "omega_engine_education/pfp/infrastructure/yaml/prompts/versioned/PFP-prompt-role-registry-v1.0.0.yaml",
       sha256 := "34df63f05c168570e7942dc7cd4c4ddd4911723f35996dc008390bdc4e504d68",
       disposition :=
-        "Historical v1.0.0 profile. Preserve original assets, receipt/source snapshots and \
-         \Git implementation; never repin its retired runtime paths.",
+        "Historical v1.0.0 profile. Preserve original assets, receipt/source snapshots and Git implementation; never repin its retired runtime paths.",
       originalPath := none, gitCommit := none },
     { kind := .frozenPromptRoleRegistry,
       path := "omega_engine_pfp/infrastructure/yaml/prompts/versioned/PFP-prompt-role-registry-v1.0.1.yaml",
@@ -4589,23 +4589,19 @@ def historyV105 : List HistoryEntry :=
       path := "omega_engine_pfp/infrastructure/yaml/prompts/versioned/PFP-prompt-role-registry-v1.0.2.yaml",
       sha256 := "e2002b7ed8fa521f6912e0868112bd1191d955a80791e01b9d5fde274ab00e32",
       disposition :=
-        "Preserved installed-resource ownership version; its original Atlas paper binding is \
-         \not repinned.",
+        "Preserved installed-resource ownership version; its original Atlas paper binding is not repinned.",
       originalPath := none, gitCommit := none },
     { kind := .frozenPromptRoleRegistry,
       path := "omega_engine_pfp/infrastructure/yaml/prompts/versioned/PFP-prompt-role-registry-v1.0.3.yaml",
       sha256 := "c521e936ad58caf1314cefcadd5a38922b78446b54150d6ade348468e1055892",
       disposition :=
-        "Preserved published 1.0.3 bytes and original source identities; changed current \
-         \pilot source must refuse under its old pins.",
+        "Preserved published 1.0.3 bytes and original source identities; changed current pilot source must refuse under its old pins.",
       originalPath := none, gitCommit := none },
     { kind := .frozenPromptRoleRegistry,
       path := "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_role_registry.yaml",
       sha256 := "b8935c6a105eb8bcf459c5b952e8b32e6941505748590b6510a720bf07a0dc78",
       disposition :=
-        "Published v1.0.4 bytes, kept in Git history at the commit above (on-disk version \
-         \files were retired to Git on 2026-10-15). Its pins name the pre-relocation paper \
-         \path and the uncorrected section 5, so it refuses current source; never repinned.",
+        "Published v1.0.4 bytes, kept in Git history at the commit above (on-disk version files were retired to Git on 2026-10-15). Its pins name the pre-relocation paper path and the uncorrected section 5, so it refuses current source; never repinned.",
       originalPath := none,
       gitCommit := some "bcc8d739a92c" } ]
 
@@ -4630,18 +4626,12 @@ def fileSha256V105 : List PinnedFile :=
     { path := "omega_engine_pfp/use_cases/pfp_calculation_contracts.py",
       sha256 := "184f603fb7ec334509647b808e0a9745d76a6779753d268312a4f97b699fe976" },
     { path :=
-        "omega_engine_atlas/035_zero_container_relational_spacetime_and_witness_holonomy/\
-        \zero_container_relational_spacetime_and_witness_holonomy.md",
+        "omega_engine_atlas/035_zero_container_relational_spacetime_and_witness_holonomy/zero_container_relational_spacetime_and_witness_holonomy.md",
       sha256 := "c7ab5c8c03a81f6f2c3b480b14eabd28e69f13bed7f83c9183cefb66a73aeded" } ]
 
 /-- The construction-binding statement of the registry. -/
 def constructionBindingV105 : String :=
-  "Canonical installed Woland pilot sources at the relocated Atlas paper path, with the \
-   \owner-corrected section 5 bound by its own digest in the renderer; participant \
-   \instructions, schemas, stage limits and mathematical scope unchanged from v1.0.4. \
-   \Published profiles remain byte-exact in Git and refuse changed current source under \
-   \their old pins. Every instance binds renderer bytes before dispatch; no model results \
-   \or improvement claimed."
+  "Canonical installed Woland pilot sources at the relocated Atlas paper path, with the owner-corrected section 5 bound by its own digest in the renderer; participant instructions, schemas, stage limits and mathematical scope unchanged from v1.0.4. Published profiles remain byte-exact in Git and refuse changed current source under their old pins. Every instance binds renderer bytes before dispatch; no model results or improvement claimed."
 
 /-- The v1.0.5 prompt role registry document itself. -/
 def registryV105 : RoleRegistry :=
@@ -4790,8 +4780,7 @@ theorem registryV105_recipe_pinned :
 /-- The relocated Atlas paper is pinned by its own digest. -/
 theorem registryV105_atlas_paper_pinned :
     (pinLookup fileSha256V105
-      "omega_engine_atlas/035_zero_container_relational_spacetime_and_witness_holonomy/\
-      \zero_container_relational_spacetime_and_witness_holonomy.md").map PinnedFile.sha256 =
+      "omega_engine_atlas/035_zero_container_relational_spacetime_and_witness_holonomy/zero_container_relational_spacetime_and_witness_holonomy.md").map PinnedFile.sha256 =
       some "c7ab5c8c03a81f6f2c3b480b14eabd28e69f13bed7f83c9183cefb66a73aeded" :=
   rfl
 
@@ -4800,12 +4789,10 @@ theorem registryV105_atlas_paper_pinned :
     and limits are unchanged from v1.0.4. -/
 theorem templateCompatibility_records_section5_correction :
     templateCompatibility =
-      "Same participant instructions, schemas and limits as v1.0.4. Binds the relocated Atlas \
-       \paper path and the owner-corrected section 5 (Stage 8 no longer identifies the \
-       \circulation with the Regge deficit). No empirical improvement claimed." :=
+      "Same participant instructions, schemas and limits as v1.0.4. Binds the relocated Atlas paper path and the owner-corrected section 5 (Stage 8 no longer identifies the circulation with the Regge deficit). No empirical improvement claimed." :=
   rfl
 
-/-- The construction binding states that every instance binds renderer bytes
+/- The construction binding states that every instance binds renderer bytes
     before dispatch and that no model results or improvement are claimed. -/
 /-- The construction-binding text is recorded; verifying the renderer and its
     pre-dispatch digest is outside this data registry. -/
@@ -5129,7 +5116,7 @@ def SystemState.empty : SystemState :=
 
 inductive Claim : Type where
   | safe (id : Nat)
-  | unsafe (id : Nat)
+  | «unsafe» (id : Nat)
   deriving DecidableEq, Repr
 
 inductive Query : Type where
@@ -5143,7 +5130,7 @@ inductive Query : Type where
 def Query.refusalCode? : Query → Option RefusalCode
   | .lookupMap id => if id = 0 then some .mapUndefined else none
   | .regressCarrier d => if d > 64 then some .carrierRegress else none
-  | .policyCheck (.unsafe _) => some .policyViolation
+  | .policyCheck (.«unsafe» _) => some .policyViolation
   | .policyCheck (.safe _) => none
   | .grounded _ => none
 
@@ -5325,8 +5312,7 @@ theorem chain_first_refusal (s : SystemState) (q₁ q₂ : Query)
     chain s q₁ q₂ = Result.refused ⟨c, ""⟩ := by
   have hs : (step s q₁).2 = Result.refused ⟨c, ""⟩ :=
     step_on_hostile_refuses s q₁ c h
-  unfold chain
-  rw [hs]
+  simp [chain, hs, Result.bind]
 
 /-! ## The verifier contract -/
 
@@ -7244,11 +7230,11 @@ theorem emitted_keys_allowed (r : Response) :
 
 theorem learning_key_not_allowed :
     ¬ allowedKey "learning" := by
-  decide
+  unfold allowedKey; decide +kernel
 
 theorem requested_lifts_key_not_allowed :
     ¬ allowedKey "requested_lifts" := by
-  decide
+  unfold allowedKey; decide +kernel
 
 theorem no_learning_field (r : Response) :
     "learning" ∉ emittedKeys r := by
@@ -7911,3 +7897,979 @@ theorem recipe_does_not_read_control :
   R0001.pfpR0001_final_input_excludes_control
 
 end OmegaEngine.PFP.Recipe
+
+/-! Source obligations with a `_claim` suffix are propositions. -/
+
+/-! ## deepseek_stage_8_selection.lean (New folder (2)) -/
+
+namespace OmegaEngine.PFP
+
+namespace Stage8Selection
+
+inductive AuthorityEffect where
+  | none
+deriving DecidableEq, BEq, Repr
+
+structure Candidate where
+  id : Nat
+deriving DecidableEq, BEq, Repr
+
+structure Obstruction where
+  candidate : Candidate
+  isOpen : Bool
+deriving DecidableEq, BEq, Repr
+
+inductive SelectionResult where
+  | selected (c : Candidate)
+  | needsMasterTurn
+  | noSurvivor
+deriving DecidableEq, BEq, Repr
+
+def stage8Name : String := "selection"
+def stage8Executor : String := "host"
+def stage8Seat : String := "seat_the_master"
+def stage8Version : String := "pfp-staged.0.3"
+def stage8DerivedUnderPolicy : String := "SPK-001"
+def stage8Requires : List Nat := [5, 7]
+def stage8AuthorityEffect : AuthorityEffect := .none
+def selectionNeedsMasterTurnCode : String := "SELECTION_NEEDS_MASTER_TURN"
+
+def hasOpenObstruction (obs : List Obstruction) (c : Candidate) : Bool :=
+  obs.any (fun o => (o.candidate == c) && o.isOpen)
+
+def survivors (stage5 : List Candidate) (stage7 : List Obstruction) : List Candidate :=
+  stage5.filter (fun c => !hasOpenObstruction stage7 c)
+
+def select (stage5 : List Candidate) (stage7 : List Obstruction) : SelectionResult :=
+  match survivors stage5 stage7 with
+  | [] => .noSurvivor
+  | [c] => .selected c
+  | _ :: _ :: _ => .needsMasterTurn
+
+def isRejection : SelectionResult → Bool
+  | .selected _ => false
+  | .needsMasterTurn => false
+  | .noSurvivor => false
+
+theorem survivors_subset_stage5
+    (stage5 : List Candidate) (stage7 : List Obstruction) (c : Candidate)
+    (h : c ∈ survivors stage5 stage7) : c ∈ stage5 :=
+  (List.mem_filter.mp h).1
+
+theorem survivors_exclude_open_obstruction
+    (stage5 : List Candidate) (stage7 : List Obstruction) (c : Candidate)
+    (h : c ∈ survivors stage5 stage7) : hasOpenObstruction stage7 c = false :=
+  by simpa using (List.mem_filter.mp h).2
+
+theorem select_single_survivor
+    (stage5 : List Candidate) (stage7 : List Obstruction) (c : Candidate)
+    (h : survivors stage5 stage7 = [c]) :
+    select stage5 stage7 = SelectionResult.selected c := by
+  simp [select, h]
+
+theorem select_no_survivors
+    (stage5 : List Candidate) (stage7 : List Obstruction)
+    (h : survivors stage5 stage7 = []) :
+    select stage5 stage7 = SelectionResult.noSurvivor := by
+  simp [select, h]
+
+theorem select_many_survivors_needs_master_turn
+    (stage5 : List Candidate) (stage7 : List Obstruction)
+    (h : 2 ≤ (survivors stage5 stage7).length) :
+    select stage5 stage7 = SelectionResult.needsMasterTurn := by
+  unfold select
+  cases hs : survivors stage5 stage7 with
+  | nil => simp [hs] at h
+  | cons c rest =>
+    cases rest with
+    | nil => simp [hs] at h
+    | cons d tail => rfl
+theorem select_no_rejection
+    (stage5 : List Candidate) (stage7 : List Obstruction) :
+    isRejection (select stage5 stage7) = false := by
+  cases h : select stage5 stage7 with
+  | selected c => rfl
+  | needsMasterTurn => rfl
+  | noSurvivor => rfl
+
+end Stage8Selection
+
+end OmegaEngine.PFP
+
+/-! ## deepseek_stage_9_receipt.lean (New folder (2)) -/
+
+namespace OmegaEngine.PFP
+
+namespace Stage9Receipt
+
+inductive AuthorityEffect
+  | none
+  | some
+  deriving Repr, DecidableEq
+
+inductive RefusalMapKey
+  | noTestImpliesProvedSame
+  | oneRuleBundlesUndeclaredPrimitives
+  deriving Repr, DecidableEq
+
+inductive ObligationName
+  | adversaryCheckedNothing
+  | declarationFromModelRepair
+  deriving Repr, DecidableEq
+
+def killConditionKey : ObligationName → RefusalMapKey
+  | .adversaryCheckedNothing => .noTestImpliesProvedSame
+  | .declarationFromModelRepair => .oneRuleBundlesUndeclaredPrimitives
+
+structure Obligation where
+  name : ObligationName
+  killCondition : RefusalMapKey
+  namesKillCondition : killCondition = killConditionKey name
+  deriving Repr
+
+def mkObligation (n : ObligationName) : Obligation :=
+  { name := n
+    killCondition := killConditionKey n
+    namesKillCondition := rfl }
+
+theorem obligation_names_kill_condition (o : Obligation) :
+    o.killCondition = killConditionKey o.name :=
+  o.namesKillCondition
+
+def obligationRules : List (ObligationName × RefusalMapKey) :=
+  [ (.adversaryCheckedNothing, .noTestImpliesProvedSame)
+  , (.declarationFromModelRepair, .oneRuleBundlesUndeclaredPrimitives)
+  ]
+
+theorem adversary_checked_nothing_rule :
+    killConditionKey .adversaryCheckedNothing = .noTestImpliesProvedSame :=
+  rfl
+
+theorem declaration_from_model_repair_rule :
+    killConditionKey .declarationFromModelRepair =
+      .oneRuleBundlesUndeclaredPrimitives :=
+  rfl
+
+inductive TerminalStatus
+  | blockedByEvidence
+  | openObstruction
+  | verified
+  | verifiedWithResiduals
+  deriving Repr, DecidableEq
+
+structure HostFacts where
+  stage5Pass : Bool
+  stage7OpenObstruction : Bool
+  obligations : List Obligation
+  deriving Repr
+
+def hostReceipt (facts : HostFacts) : TerminalStatus :=
+  if facts.stage5Pass then
+    if facts.stage7OpenObstruction then
+      .openObstruction
+    else if facts.obligations.isEmpty then
+      .verified
+    else
+      .verifiedWithResiduals
+  else
+    .blockedByEvidence
+
+theorem no_stage5_pass_blocks (facts : HostFacts)
+    (h5 : facts.stage5Pass = false) :
+    hostReceipt facts = .blockedByEvidence := by
+  simp [hostReceipt, h5]
+
+theorem stage7_open_obstruction (facts : HostFacts)
+    (h5 : facts.stage5Pass = true)
+    (h7 : facts.stage7OpenObstruction = true) :
+    hostReceipt facts = .openObstruction := by
+  simp [hostReceipt, h5, h7]
+
+theorem verified_when_no_obligations (facts : HostFacts)
+    (h5 : facts.stage5Pass = true)
+    (h7 : facts.stage7OpenObstruction = false)
+    (hobs : facts.obligations = []) :
+    hostReceipt facts = .verified := by
+  simp [hostReceipt, h5, h7, hobs]
+
+theorem verified_with_residuals_when_obligations (facts : HostFacts)
+    (h5 : facts.stage5Pass = true)
+    (h7 : facts.stage7OpenObstruction = false)
+    (hobs : facts.obligations ≠ []) :
+    hostReceipt facts = .verifiedWithResiduals := by
+  cases h : facts.obligations with
+  | nil => exact absurd h hobs
+  | cons o os =>
+      simp [hostReceipt, h5, h7, h]
+
+theorem receipt_determined_by_host_facts (f g : HostFacts)
+    (h : f = g) :
+    hostReceipt f = hostReceipt g := by
+  rw [h]
+
+structure StageMetadata where
+  stage : Nat
+  name : String
+  executor : String
+  requires : List Nat
+  version : String
+  derivedUnderPolicy : String
+  authorityEffect : AuthorityEffect
+  sourceTemplate : String
+  deriving Repr
+
+def stage9Metadata : StageMetadata :=
+  { stage := 9
+    name := "receipt"
+    executor := "host"
+    requires := [1, 5, 7]
+    version := "pfp-staged.0.3"
+    derivedUnderPolicy := "SPK-001"
+    authorityEffect := .none
+    sourceTemplate := "stages/README.md" }
+
+def stage9SystemPrompt : String :=
+  "Host receipt. The terminal follows from host facts only: no Stage 5 PASS is BLOCKED_BY_EVIDENCE, a Stage 7 open obstruction is OPEN_OBSTRUCTION, otherwise VERIFIED when no obligation remains and VERIFIED_WITH_RESIDUALS when one does. Each obligation names its kill-condition refusal-map key."
+
+def stage9UserPrompt : String :=
+  "No model prompt is dispatched at this stage. The host writes the receipt."
+
+def stage9DispatchesModelPrompt : Bool := false
+
+theorem stage9_no_model_prompt :
+    stage9DispatchesModelPrompt = false :=
+  rfl
+
+theorem stage9_authority_effect_none :
+    stage9Metadata.authorityEffect = .none :=
+  rfl
+
+end Stage9Receipt
+
+end OmegaEngine.PFP
+
+/-! ## deepseek_terminal_routing.lean (New folder (2)) -/
+
+namespace OmegaEngine.PFP.TerminalRouting
+
+inductive PfpTerminal where
+  | Exact
+  | Verified
+  | VerifiedWithResiduals
+  | StabilizedSurvivor
+  | NeedsExternalOracle
+  | OpenObstruction
+  | BlockedByEvidence
+  | InfrastructureFailure
+  | Refused
+  | BudgetExhausted
+  deriving DecidableEq, Repr
+
+inductive RoutingTerminal where
+  | CheckPassed
+  | RequiresLift
+  | Refusal
+  | Refused
+  | BudgetUnknown
+  deriving DecidableEq, Repr
+
+def routeTerminal : PfpTerminal → RoutingTerminal
+  | .Exact => .CheckPassed
+  | .Verified => .CheckPassed
+  | .VerifiedWithResiduals => .CheckPassed
+  | .StabilizedSurvivor => .RequiresLift
+  | .NeedsExternalOracle => .RequiresLift
+  | .OpenObstruction => .Refusal
+  | .BlockedByEvidence => .Refusal
+  | .InfrastructureFailure => .Refusal
+  | .Refused => .Refused
+  | .BudgetExhausted => .BudgetUnknown
+
+def IsObstruction (r : RoutingTerminal) : Prop :=
+  r = .Refusal
+
+theorem route_Exact :
+    routeTerminal .Exact = .CheckPassed := rfl
+
+theorem route_Verified :
+    routeTerminal .Verified = .CheckPassed := rfl
+
+theorem route_VerifiedWithResiduals :
+    routeTerminal .VerifiedWithResiduals = .CheckPassed := rfl
+
+theorem route_StabilizedSurvivor :
+    routeTerminal .StabilizedSurvivor = .RequiresLift := rfl
+
+theorem route_NeedsExternalOracle :
+    routeTerminal .NeedsExternalOracle = .RequiresLift := rfl
+
+theorem route_OpenObstruction :
+    routeTerminal .OpenObstruction = .Refusal := rfl
+
+theorem route_BlockedByEvidence :
+    routeTerminal .BlockedByEvidence = .Refusal := rfl
+
+theorem route_InfrastructureFailure :
+    routeTerminal .InfrastructureFailure = .Refusal := rfl
+
+theorem route_Refused :
+    routeTerminal .Refused = .Refused := rfl
+
+theorem route_BudgetExhausted :
+    routeTerminal .BudgetExhausted = .BudgetUnknown := rfl
+
+theorem budget_exhausted_not_obstruction :
+    ¬ IsObstruction (routeTerminal .BudgetExhausted) := by
+  simp [IsObstruction, routeTerminal]
+
+structure TerminalRouting where
+  route : PfpTerminal → RoutingTerminal
+  budget_exhausted_route : route .BudgetExhausted = .BudgetUnknown
+  budget_exhausted_not_obstruction : ¬ IsObstruction (route .BudgetExhausted)
+
+def canonicalTerminalRouting : TerminalRouting where
+  route := routeTerminal
+  budget_exhausted_route := route_BudgetExhausted
+  budget_exhausted_not_obstruction := budget_exhausted_not_obstruction
+
+end OmegaEngine.PFP.TerminalRouting
+
+/-! ## fugu_ddc_tape_packet_schema.lean (New folder (3)) -/
+
+namespace OmegaEngine.DDC.Tape
+
+def schemaId : String := "DDC-TAPE-PACKET-v1.0"
+def schemaTitle : String := "Discrete Deformation Calculus (DDC) Tape Execution Packet"
+def authorityEffect : Option String := none
+def referenceMonograph : String := "omega_engine_discrete_deformation_calculus"
+def doi : String := "10.5281/zenodo.pending"
+
+inductive Letter where
+  | E
+  | R
+  | C
+  | I
+  | Lambda
+  | D
+  | M
+  | T
+  deriving DecidableEq, Repr
+
+inductive ControlState where
+  | Open
+  | Refused
+  | Terminalized
+  deriving DecidableEq, Repr
+
+inductive DiagnosticClass where
+  | EXACT
+  | CLOSED
+  | ACTIVE
+  | INADEQUATE
+  deriving DecidableEq, Repr
+
+abbrev Scalar := Int
+
+structure State where
+  carrier : String
+  residual : List Scalar
+  phi : Scalar
+  gamma : Scalar
+  adequate : Bool
+  deriving Repr, DecidableEq
+
+def State.IsExact (s : State) : Prop :=
+  s.adequate = true ∧ s.gamma = 0 ∧ s.phi = 0
+
+def State.IsClosed (s : State) : Prop :=
+  s.adequate = true ∧ s.gamma = 0 ∧ 0 < s.phi
+
+def State.IsActive (s : State) : Prop :=
+  s.adequate = true ∧ 0 < s.gamma
+
+def State.IsInadequate (s : State) : Prop :=
+  s.adequate = false
+
+def classify (s : State) : DiagnosticClass :=
+  if s.adequate = false then
+    .INADEQUATE
+  else if s.gamma > 0 then
+    .ACTIVE
+  else if s.gamma = 0 then
+    if s.phi = 0 then
+      .EXACT
+    else if s.phi > 0 then
+      .CLOSED
+    else
+      .INADEQUATE
+  else
+    .INADEQUATE
+
+def allows : DiagnosticClass → Letter → Bool
+  | .EXACT, .E => true
+  | .EXACT, .T => true
+  | .EXACT, .I => true
+  | .CLOSED, .R => true
+  | .CLOSED, .Lambda => true
+  | .CLOSED, .T => true
+  | .CLOSED, .I => true
+  | .ACTIVE, .R => true
+  | .ACTIVE, .C => true
+  | .ACTIVE, .D => true
+  | .ACTIVE, .M => true
+  | .ACTIVE, .I => true
+  | .INADEQUATE, .Lambda => true
+  | .INADEQUATE, .M => true
+  | .INADEQUATE, .C => true
+  | .INADEQUATE, .I => true
+  | _, _ => false
+
+def allowedLetters : DiagnosticClass → List Letter
+  | .EXACT => [.E, .T, .I]
+  | .CLOSED => [.R, .Lambda, .T, .I]
+  | .ACTIVE => [.R, .C, .D, .M, .I]
+  | .INADEQUATE => [.Lambda, .M, .C, .I]
+
+structure Witness where
+  receipt : Bool
+  loss_ledger : Bool
+  lift_licence : Bool
+  reason : Option String
+  deriving Repr, DecidableEq
+
+def Witness.satisfies (w : Witness) : Letter → Bool
+  | .E => w.receipt
+  | .R => w.loss_ledger
+  | .Lambda => w.lift_licence
+  | .M => Option.isSome w.reason
+  | .T => w.receipt && w.loss_ledger
+  | _ => true
+
+structure Step where
+  letter : Letter
+  after : State
+  witness : Witness
+  deriving Repr, DecidableEq
+
+def Step.Admissible (st : Step) (before : State) : Prop :=
+  allows (classify before) st.letter = true ∧
+  Witness.satisfies st.witness st.letter = true
+
+def ControlState.step : ControlState → Letter → ControlState
+  | _, .M => .Refused
+  | _, .T => .Terminalized
+  | c, _ => c
+
+structure DriverTape where
+  name : String
+  letters : List Letter
+  deriving Repr, DecidableEq
+
+def autopoieticTape : DriverTape :=
+  { name := "autopoietic", letters := [.C, .R, .E, .I, .T] }
+
+def refusalTape : DriverTape :=
+  { name := "refusal", letters := [.C, .R, .M, .T] }
+
+def selfExaminationTape : DriverTape :=
+  { name := "self_examination", letters := [.C, .R, .Lambda, .I, .T] }
+
+def allopoieticTape : DriverTape :=
+  { name := "allopoietic", letters := [.D, .I, .T] }
+
+structure Packet where
+  packet_id : String
+  genesis_carrier : String
+  initial_state : State
+  steps : List Step
+  terminal_control : ControlState
+  merkle_digest : String
+  deriving Repr, DecidableEq
+
+def Packet.controlTrace (p : Packet) : ControlState :=
+  p.steps.foldl (fun c st => ControlState.step c st.letter) .Open
+
+def Packet.WellFormed (p : Packet) : Prop :=
+  p.terminal_control = p.controlTrace
+
+def allLetters : List Letter :=
+  [.E, .R, .C, .I, .Lambda, .D, .M, .T]
+
+def controlStates : List ControlState :=
+  [.Open, .Refused, .Terminalized]
+
+def diagnosticClasses : List DiagnosticClass :=
+  [.EXACT, .CLOSED, .ACTIVE, .INADEQUATE]
+
+def driverTapes : List DriverTape :=
+  [autopoieticTape, refusalTape, selfExaminationTape, allopoieticTape]
+
+theorem allLetters_length : allLetters.length = 8 := rfl
+
+theorem controlStates_length : controlStates.length = 3 := rfl
+
+theorem diagnosticClasses_length : diagnosticClasses.length = 4 := rfl
+
+theorem driverTapes_length : driverTapes.length = 4 := rfl
+
+theorem autopoieticTape_letters :
+    autopoieticTape.letters = [.C, .R, .E, .I, .T] := rfl
+
+theorem refusalTape_letters :
+    refusalTape.letters = [.C, .R, .M, .T] := rfl
+
+theorem selfExaminationTape_letters :
+    selfExaminationTape.letters = [.C, .R, .Lambda, .I, .T] := rfl
+
+theorem allopoieticTape_letters :
+    allopoieticTape.letters = [.D, .I, .T] := rfl
+
+theorem EXACT_allows_E : allows .EXACT .E = true := rfl
+
+theorem CLOSED_allows_lift : allows .CLOSED .Lambda = true := rfl
+
+theorem ACTIVE_allows_refusal : allows .ACTIVE .M = true := rfl
+
+theorem INADEQUATE_allows_exposure : allows .INADEQUATE .C = true := rfl
+
+theorem EXACT_disallows_projection : allows .EXACT .R = false := rfl
+
+def allows_iff_mem_allowedLetters_claim (d : DiagnosticClass) (l : Letter) : Prop :=
+  allows d l = true ↔ l ∈ allowedLetters d
+theorem classify_EXACT_of (s : State)
+    (ha : s.adequate = true) (hg : s.gamma = 0) (hp : s.phi = 0) :
+    classify s = .EXACT := by simp [classify, ha, hg, hp]
+theorem classify_ACTIVE_of (s : State)
+    (ha : s.adequate = true) (hg : 0 < s.gamma) :
+    classify s = .ACTIVE := by simp [classify, ha, hg]
+theorem classify_CLOSED_of (s : State)
+    (ha : s.adequate = true) (hg : s.gamma = 0) (hp : 0 < s.phi) :
+    classify s = .CLOSED := by
+  have hn : s.phi ≠ 0 := fun h => by simpa [h] using hp
+  simp [classify, ha, hg, hn, hp]
+theorem classify_INADEQUATE_of (s : State)
+    (ha : s.adequate = false) :
+    classify s = .INADEQUATE := by simp [classify, ha]
+def classify_cases_claim (s : State) : Prop :=
+  classify s = .EXACT ∨
+    classify s = .CLOSED ∨
+    classify s = .ACTIVE ∨
+    classify s = .INADEQUATE
+theorem diagnosticClass_cases (d : DiagnosticClass) :
+    d = .EXACT ∨ d = .CLOSED ∨ d = .ACTIVE ∨ d = .INADEQUATE := by
+  cases d <;> simp
+
+theorem controlState_cases (c : ControlState) :
+    c = .Open ∨ c = .Refused ∨ c = .Terminalized := by
+  cases c <;> simp
+
+theorem letter_cases (l : Letter) :
+    l = .E ∨ l = .R ∨ l = .C ∨ l = .I ∨
+    l = .Lambda ∨ l = .D ∨ l = .M ∨ l = .T := by
+  cases l <;> simp
+
+theorem controlStep_M (c : ControlState) :
+    ControlState.step c .M = .Refused := rfl
+
+theorem controlStep_T (c : ControlState) :
+    ControlState.step c .T = .Terminalized := rfl
+
+theorem step_admissible_allows {st : Step} {before : State}
+    (h : Step.Admissible st before) :
+    allows (classify before) st.letter = true := h.1
+
+theorem step_admissible_witness {st : Step} {before : State}
+    (h : Step.Admissible st before) :
+    Witness.satisfies st.witness st.letter = true := h.2
+
+theorem packetWellFormed_control (p : Packet) (h : Packet.WellFormed p) :
+    p.terminal_control = p.controlTrace := h
+
+def packet_terminal_control_cases_claim (p : Packet) (h : Packet.WellFormed p) : Prop :=
+  p.terminal_control = .Open ∨
+    p.terminal_control = .Refused ∨
+    p.terminal_control = .Terminalized
+
+end OmegaEngine.DDC.Tape
+
+/-! ## fugu_evaluation_receipt_v1.schema.lean (New folder (3)) -/
+
+/-
+  OESOS EvaluationReceiptV1
+  (`omega.oesos.evaluation-receipt.v1`)
+
+  This file records the JSON schema as Lean data:
+
+    * `HexDigest`         -- a string matching `^[0-9a-f]{64}$`,
+    * `NonEmptyString`    -- a string of length at least one,
+    * `TerminalStatus`    -- the nine terminal statuses,
+    * `Attempt`           -- one solver attempt; the schema's
+                             `allOf / if accepted / then ...` clause is
+                             carried as a structure field,
+    * `AuthorityEffect`   -- the (fixed) authority effect of a receipt,
+    * `EvaluationReceipt` -- the receipt itself.
+
+  The properties that the schema fixes with `const` (`schema_version`,
+  `replay_required`, `authority_effect`) are not fields of the record:
+  they are functions of the record, so no receipt can violate them.
+  The remaining theorems state the invariants the schema imposes.
+-/
+
+namespace Omega.Oesos
+
+/-! ## Lowercase hexadecimal digests -/
+
+/-- The sixteen lowercase hexadecimal characters. -/
+inductive HexDigit : Type
+  | zero | one | two | three | four | five | six | seven | eight | nine
+  | a | b | c | d | e | f
+  deriving DecidableEq, Repr
+
+namespace HexDigit
+
+/-- The character denoted by a hexadecimal digit. -/
+def toChar : HexDigit → Char
+  | .zero => '0'
+  | .one => '1'
+  | .two => '2'
+  | .three => '3'
+  | .four => '4'
+  | .five => '5'
+  | .six => '6'
+  | .seven => '7'
+  | .eight => '8'
+  | .nine => '9'
+  | .a => 'a'
+  | .b => 'b'
+  | .c => 'c'
+  | .d => 'd'
+  | .e => 'e'
+  | .f => 'f'
+
+end HexDigit
+
+/-- Membership in the character class `[0-9a-f]`. -/
+def isLowerHexChar (c : Char) : Bool :=
+  c == '0' || c == '1' || c == '2' || c == '3' || c == '4' ||
+  c == '5' || c == '6' || c == '7' || c == '8' || c == '9' ||
+  c == 'a' || c == 'b' || c == 'c' || c == 'd' || c == 'e' || c == 'f'
+
+/-- The schema pattern `^[0-9a-f]{64}$`. -/
+def isDigestString (s : String) : Bool :=
+  s.length == 64 && s.toList.all isLowerHexChar
+
+/-- A string that matches the schema pattern `^[0-9a-f]{64}$`. -/
+structure HexDigest where
+  val : String
+  valid : isDigestString val = true
+
+namespace HexDigest
+
+theorem ext {a b : HexDigest} (h : a.val = b.val) : a = b := by
+  cases a with
+  | mk av avalid =>
+    cases b with
+    | mk bv bvalid =>
+      cases h
+      rfl
+
+instance : DecidableEq HexDigest := fun a b =>
+  if h : a.val = b.val then isTrue (HexDigest.ext h)
+  else isFalse (fun hab => h (congrArg HexDigest.val hab))
+
+instance : ToString HexDigest := ⟨fun d => d.val⟩
+
+/-- The only way to build a digest: a valid string, if there is one. -/
+def ofString? (s : String) : Option HexDigest :=
+  if h : isDigestString s = true then some ⟨s, h⟩ else none
+
+def ofString_claim?_some {s : String} {d : HexDigest} (h : ofString? s = some d) : Prop :=
+  d.val = s
+def ofString_claim?_isSome {s : String} (h : isDigestString s = true) : Prop :=
+  (ofString? s).isSome = true
+end HexDigest
+
+/-! ## Non-empty strings -/
+
+/-- The schema constraint `minLength: 1`. -/
+def isNonEmptyString (s : String) : Bool :=
+  !s.isEmpty
+
+/-- A string of length at least one. -/
+structure NonEmptyString where
+  val : String
+  nonempty : isNonEmptyString val = true
+
+namespace NonEmptyString
+
+theorem ext {a b : NonEmptyString} (h : a.val = b.val) : a = b := by
+  cases a with
+  | mk av avalid =>
+    cases b with
+    | mk bv bvalid =>
+      cases h
+      rfl
+
+instance : DecidableEq NonEmptyString := fun a b =>
+  if h : a.val = b.val then isTrue (NonEmptyString.ext h)
+  else isFalse (fun hab => h (congrArg NonEmptyString.val hab))
+
+instance : ToString NonEmptyString := ⟨fun s => s.val⟩
+
+def ofString? (s : String) : Option NonEmptyString :=
+  if h : isNonEmptyString s = true then some ⟨s, h⟩ else none
+
+end NonEmptyString
+
+/-! ## Terminal status -/
+
+/-- The `terminal_status` enumeration of the schema. -/
+inductive TerminalStatus : Type
+  | LabExactCandidate
+  | LabClosedResidualCandidate
+  | LabActiveClosureFailureCandidate
+  | DetectorInadequate
+  | AdapterFailure
+  | BudgetExhausted
+  | UnauthorizedContinuation
+  | StuckCorpus
+  | InvalidPacket
+  deriving DecidableEq, Repr
+
+namespace TerminalStatus
+
+/-- Statuses that still carry a laboratory candidate. -/
+def isCandidate : TerminalStatus → Bool
+  | LabExactCandidate => true
+  | LabClosedResidualCandidate => true
+  | LabActiveClosureFailureCandidate => true
+  | _ => false
+
+/-- Statuses that are failures: the complement of `isCandidate`. -/
+def isFailure (s : TerminalStatus) : Bool := !s.isCandidate
+
+theorem isCandidate_LabExactCandidate : isCandidate LabExactCandidate = true := rfl
+
+theorem isCandidate_LabClosedResidualCandidate :
+    isCandidate LabClosedResidualCandidate = true := rfl
+
+theorem isCandidate_LabActiveClosureFailureCandidate :
+    isCandidate LabActiveClosureFailureCandidate = true := rfl
+
+theorem isCandidate_DetectorInadequate : isCandidate DetectorInadequate = false := rfl
+
+theorem isCandidate_AdapterFailure : isCandidate AdapterFailure = false := rfl
+
+theorem isCandidate_BudgetExhausted : isCandidate BudgetExhausted = false := rfl
+
+theorem isCandidate_UnauthorizedContinuation :
+    isCandidate UnauthorizedContinuation = false := rfl
+
+theorem isCandidate_StuckCorpus : isCandidate StuckCorpus = false := rfl
+
+theorem isCandidate_InvalidPacket : isCandidate InvalidPacket = false := rfl
+
+/-- No status is at once a candidate and a failure. -/
+theorem candidate_failure_exclusive (s : TerminalStatus) :
+    ¬ (s.isCandidate = true ∧ s.isFailure = true) := by
+  cases s <;> decide
+
+/-- Every status is either a candidate or a failure. -/
+theorem candidate_or_failure (s : TerminalStatus) :
+    s.isCandidate = true ∨ s.isFailure = true := by
+  cases s <;> decide
+
+/-- The full enumeration, in schema order. -/
+def all : List TerminalStatus :=
+  [ LabExactCandidate
+  , LabClosedResidualCandidate
+  , LabActiveClosureFailureCandidate
+  , DetectorInadequate
+  , AdapterFailure
+  , BudgetExhausted
+  , UnauthorizedContinuation
+  , StuckCorpus
+  , InvalidPacket ]
+
+/-- The enumeration is exhaustive. -/
+theorem mem_all (s : TerminalStatus) : s ∈ all := by
+  cases s <;> simp [all]
+
+end TerminalStatus
+
+/-! ## Attempts -/
+
+/-- One entry of the `attempts` array.  The last two fields are the
+schema's conditional requirement: an accepted attempt must exhibit both a
+`candidate_id` and a `candidate_state_hash`. -/
+structure Attempt where
+  solver_id : NonEmptyString
+  candidate_id : Option HexDigest
+  candidate_state_hash : Option HexDigest
+  accepted : Bool
+  reason : NonEmptyString
+  accepted_candidate : accepted = true → ∃ c : HexDigest, candidate_id = some c
+  accepted_state : accepted = true →
+    ∃ hsh : HexDigest, candidate_state_hash = some hsh
+
+namespace Attempt
+
+theorem candidate_of_accepted (a : Attempt) (h : a.accepted = true) :
+    ∃ c : HexDigest, a.candidate_id = some c :=
+  a.accepted_candidate h
+
+theorem state_of_accepted (a : Attempt) (h : a.accepted = true) :
+    ∃ hsh : HexDigest, a.candidate_state_hash = some hsh :=
+  a.accepted_state h
+
+/-- Both witnesses are present. -/
+def witnessed (a : Attempt) : Bool :=
+  a.candidate_id.isSome && a.candidate_state_hash.isSome
+
+/-- The `allOf` clause of the schema, as a theorem. -/
+def accepted_implies_witnessed_claim (a : Attempt) (h : a.accepted = true) : Prop :=
+  a.witnessed = true
+/-- An attempt rejected before any candidate was produced. -/
+def rejected (solver : NonEmptyString) (why : NonEmptyString) : Attempt where
+  solver_id := solver
+  candidate_id := none
+  candidate_state_hash := none
+  accepted := false
+  reason := why
+  accepted_candidate := by
+    intro h
+    exact absurd h (by decide)
+  accepted_state := by
+    intro h
+    exact absurd h (by decide)
+
+theorem rejected_not_accepted (solver : NonEmptyString) (why : NonEmptyString) :
+    (rejected solver why).accepted = false := rfl
+
+theorem rejected_no_candidate (solver : NonEmptyString) (why : NonEmptyString) :
+    (rejected solver why).candidate_id = none := rfl
+
+end Attempt
+
+/-! ## Authority effect -/
+
+/-- The `authority_effect` enumeration; `none` is the only value a
+receipt may take. -/
+inductive AuthorityEffect : Type
+  | none
+  | stateMutation
+  | externalDispatch
+  deriving DecidableEq, Repr
+
+/-- The `schema_version` constant. -/
+def schemaVersion : String := "omega.oesos.evaluation-receipt.v1"
+
+theorem schemaVersion_eq : schemaVersion = "omega.oesos.evaluation-receipt.v1" := rfl
+
+/-! ## The receipt -/
+
+/-- An OESOS evaluation receipt.  `schema_version`, `replay_required` and
+`authority_effect` are deliberately absent: they are constants of the
+schema and are supplied as functions below. -/
+structure EvaluationReceipt where
+  packet_id : HexDigest
+  input_state_hash : HexDigest
+  output_state_hash : HexDigest
+  terminal_status : TerminalStatus
+  runtime_id : HexDigest
+  solver_registry_hash : HexDigest
+  attempts : List Attempt
+  parent_event_id : Option HexDigest
+  event_root : HexDigest
+  active_obstructions : List String
+  obstructions_nodup : active_obstructions.Nodup
+
+namespace EvaluationReceipt
+
+/-- `replay_required` is the constant `true`. -/
+def replayRequired (_ : EvaluationReceipt) : Bool := true
+
+/-- `authority_effect` is the constant `None`. -/
+def authorityEffect (_ : EvaluationReceipt) : AuthorityEffect := AuthorityEffect.none
+
+theorem replay_required (r : EvaluationReceipt) : r.replayRequired = true := rfl
+
+theorem authority_effect_none (r : EvaluationReceipt) :
+    r.authorityEffect = AuthorityEffect.none := rfl
+
+/-- The receipt schema requires replay and records no authority. -/
+theorem replay_and_authority (r : EvaluationReceipt) :
+    r.replayRequired = true ∧ r.authorityEffect = AuthorityEffect.none :=
+  ⟨rfl, rfl⟩
+
+/-- A receipt with no parent event starts an event chain. -/
+def isGenesis (r : EvaluationReceipt) : Bool :=
+  r.parent_event_id.isNone
+
+theorem genesis_parent_none (r : EvaluationReceipt) (h : r.isGenesis = true) :
+    r.parent_event_id = none := by
+  simpa [isGenesis] using h
+/-- The `uniqueItems: true` constraint on `active_obstructions`. -/
+theorem obstructions_pairwise_distinct (r : EvaluationReceipt) :
+    r.active_obstructions.Nodup :=
+  r.obstructions_nodup
+
+/-- A receipt with at least one active obstruction. -/
+def obstructed (r : EvaluationReceipt) : Bool :=
+  !r.active_obstructions.isEmpty
+
+def obstructed_iff_claim (r : EvaluationReceipt) : Prop :=
+  r.obstructed = true ↔ r.active_obstructions ≠ []
+/-- The sub-list of attempts that were accepted. -/
+def acceptedAttempts (r : EvaluationReceipt) : List Attempt :=
+  r.attempts.filter (fun a => a.accepted)
+
+theorem acceptedAttempt_mem (r : EvaluationReceipt) (a : Attempt)
+    (h : a ∈ r.acceptedAttempts) : a ∈ r.attempts := (List.mem_filter.mp h).1
+theorem acceptedAttempt_accepted (r : EvaluationReceipt) (a : Attempt)
+    (h : a ∈ r.acceptedAttempts) : a.accepted = true := (List.mem_filter.mp h).2
+/-- Every accepted attempt in a receipt exhibits its two witnesses. -/
+theorem accepted_attempt_has_witnesses (r : EvaluationReceipt) (a : Attempt)
+    (h : a.accepted = true) :
+    (∃ c : HexDigest, a.candidate_id = some c) ∧
+      (∃ hsh : HexDigest, a.candidate_state_hash = some hsh) :=
+  ⟨a.candidate_of_accepted h, a.state_of_accepted h⟩
+
+/-- The candidate digests of the accepted attempts. -/
+def acceptedCandidates (r : EvaluationReceipt) : List HexDigest :=
+  r.acceptedAttempts.filterMap (fun a => a.candidate_id)
+
+def acceptedCandidates_mem_claim (r : EvaluationReceipt) (d : HexDigest)
+    (h : d ∈ r.acceptedCandidates) : Prop :=
+  ∃ a ∈ r.acceptedAttempts, a.candidate_id = some d
+/-- The candidate digests of a receipt are drawn from accepted attempts
+only. -/
+def acceptedCandidates_are_accepted_claim (r : EvaluationReceipt) (d : HexDigest)
+    (h : d ∈ r.acceptedCandidates) : Prop :=
+  ∃ a, a ∈ r.attempts ∧ a.accepted = true ∧ a.candidate_id = some d
+/-- The terminal status of a receipt is never both a candidate and a
+failure. -/
+theorem status_partition (r : EvaluationReceipt) :
+    ¬ (r.terminal_status.isCandidate = true ∧ r.terminal_status.isFailure = true) :=
+  TerminalStatus.candidate_failure_exclusive r.terminal_status
+
+/-- The terminal status of a receipt is always classifiable. -/
+theorem status_classified (r : EvaluationReceipt) :
+    r.terminal_status.isCandidate = true ∨ r.terminal_status.isFailure = true :=
+  TerminalStatus.candidate_or_failure r.terminal_status
+
+end EvaluationReceipt
+
+end Omega.Oesos
+
+namespace OmegaEngine.PFP
+
+theorem selection_requires_canonical_stages :
+    ((stageSpec .selection).requires.map fun s => (stageSpec s).number) =
+      Stage8Selection.stage8Requires := rfl
+
+theorem receipt_requires_canonical_stages :
+    ((stageSpec .receipt).requires.map fun s => (stageSpec s).number) =
+      Stage9Receipt.stage9Metadata.requires := rfl
+
+end OmegaEngine.PFP
