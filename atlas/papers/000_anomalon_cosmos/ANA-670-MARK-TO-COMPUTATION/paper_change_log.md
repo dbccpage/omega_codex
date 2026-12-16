@@ -6,19 +6,19 @@ Created [paper.md](paper.md), [paper_claim_ledger.md](paper_claim_ledger.md), an
 
 Recorded the graph census on this checkout: schema `computation-research-0.1`, status `SOURCE_REVIEW_IN_PROGRESS`, 32 nodes all bucket `OWED`, authority `None`, 73 edges (`59` `requires_review_of`, `14` `provides_comparison`), 22 terms, and the stored review totals `2529 / 1808 / 4 / 717`. Fifteen terms are `SUPPLIED_OR_TO_BE_CONSTRUCTED`. Seven are `SUPPLIED_FOR_THIS_COMPARISON`.
 
-No node was discharged. No card under [dag/derivations](../dag/derivations) was edited. Claim strings inside [dag/computation_dag.json](../dag/computation_dag.json) were left unchanged. The companion ledgers under `from_u0_to_computation/` and `witnessed_difference_erasure/` were not revised. `OWE-51` remains open there.
+No node was discharged. No card under [dag/derivations](../../007_computation_and_information/000_aleph_to_computation/dag/derivations) was edited. Claim strings inside [dag/computation_dag.json](../../007_computation_and_information/000_aleph_to_computation/dag/computation_dag.json) were left unchanged. The companion ledgers under `from_u0_to_computation/` and `witnessed_difference_erasure/` were not revised. `OWE-51` remains open there.
 
-The package [README](../README.md) now links this trio.
+The package [README](../../007_computation_and_information/000_aleph_to_computation/README.md) now links this trio.
 
 ## v0.1.1 - 2026-11-28
 
-Added [comp_merge_epic_plan.md](comp_merge_epic_plan.md) beside [comp_merge.jsonl](../comp_merge.jsonl). The plan schedules one monograph in this `paper.md`. It does not write that monograph and does not discharge a node. The index text now points at the plan.
+Added [comp_merge_epic_plan.md](../../007_computation_and_information/000_aleph_to_computation/papers/comp_merge_epic_plan.md) beside [comp_merge.jsonl](../../007_computation_and_information/000_aleph_to_computation/comp_merge.jsonl). The plan schedules one monograph in this `paper.md`. It does not write that monograph and does not discharge a node. The index text now points at the plan.
 
 ## v0.2 - 2026-12-01
 
 Added chapters 1 and 2 to [paper.md](paper.md). `CMP-G06` records the live manuscript, the two historical companions, and the file register. `CMP-G07` records that the definition draft is not accepted, that the four-slot castle stays withdrawn, and that questions 2 through 5 stay closed. `CMP-G01` through `CMP-G05` now stand beside the index sentences they already recorded.
 
-[code/check_live_manuscript.py](../code/check_live_manuscript.py) checks the live ledger against the root manuscript. Regenerating the register added the two new checker files and dropped the stale row for `experiments/z_jhc/README.md`. That path is not in this tree. No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None.
+[code/check_live_manuscript.py](../../007_computation_and_information/000_aleph_to_computation/code/check_live_manuscript.py) checks the live ledger against the root manuscript. Regenerating the register added the two new checker files and dropped the stale row for `experiments/z_jhc/README.md`. That path is not in this tree. No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None.
 
 ## v0.3 - 2026-12-01
 
@@ -89,3 +89,7 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. `CMP-023`, `CMP
 Added [chapter 17](paper.md#17-from-report-collisions-to-universal-computation) and ledger row `CMP-G23`. The chapter connects exact recovery from a report to universal interpretation, zero-error tags, Shannon entropy and Life. The review against Wolfram's current formulations compares machines computing the same entire partial function, gives exact Rule 90 costs at neighboring generations, and tests an aggregate observable for a bounded, persistent reader. It states the terms that Wolfram's fixed-size comparisons and physical limit claims would require. The graph's 32 node obligations stay open. AuthorityEffect None.
 
 The review of PR #1425 priced the observer's forecast on a finite block as well as at the limit. Both continuations obey the same dynamics. The section now states the separate obligation for a shared physical law and checks what happens to a uniform route count when two routes are identified.
+
+## Relocation — 2026-12-15
+
+Moved the live paper, claim ledger, and change log to `ANA-670-MARK-TO-COMPUTATION`. Updated relative links to the computation research DAG and historical companions. The 32 computation nodes remain open.

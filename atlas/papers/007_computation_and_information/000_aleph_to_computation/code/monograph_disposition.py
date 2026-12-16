@@ -21,7 +21,7 @@ REGISTER = COMP + "monograph_disposition.jsonl"
 SUPPORT_MAP = COMP + "monograph_support.jsonl"
 SUPPORT_CODE = COMP + "code/monograph_support.py"
 PAPERS = COMP + "papers/"
-LIVE = PAPERS + "paper.md"
+LIVE = "atlas/papers/000_anomalon_cosmos/ANA-670-MARK-TO-COMPUTATION/paper.md"
 HISTORICAL = (
     PAPERS + "from_u0_to_computation_paper.md",
     PAPERS + "witnessed_difference_erasure_paper.md",
@@ -149,7 +149,7 @@ def _witness_python(path: str) -> bool:
 
 def git_ls_files(repo: Path = REPO) -> list[str]:
     out = subprocess.check_output(
-        ["git", "ls-files", COMP.rstrip("/"), "experiments/z_jhc"],
+        ["git", "ls-files", COMP.rstrip("/"), "atlas/papers/000_anomalon_cosmos/ANA-670-MARK-TO-COMPUTATION", "experiments/z_jhc"],
         cwd=repo,
         text=True,
     )
