@@ -1,4 +1,4 @@
-import BoxReggeAction
+import Aleph.Sciences.Relativity.BoxReggeAction
 import Aleph.«0.0.0.0.3.Obstruction»
 
 /-!

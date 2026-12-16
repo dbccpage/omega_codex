@@ -1,4 +1,4 @@
-import HappyMincut
+import Aleph.Sciences.Relativity.HappyMincut
 import Reasoning.ReportDescent
 import Reasoning.ReportClosure
 import Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»

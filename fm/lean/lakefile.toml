@@ -1020,10 +1020,6 @@ name = "AlephQubitMatrixSource"
 srcDir = "Sciences/Physics/Quantum"
 roots = ["FiniteQM"]
 
-[[lean_lib]]
-name = "AlephReggeSource"
-srcDir = "Sciences/Physics/Relativity"
-roots = ["BoxReggeAction", "BoxSubdivision", "HappyMincut"]
 
 [[lean_lib]]
 name = "EmbeddedLimitsSource"
@@ -1065,9 +1061,3 @@ roots = [
   "Gauge.GaugeAuthorForcingCore", "Gauge.RaveraDfmFiniteToContinuum",
 ]
 
-[[lean_lib]]
-name = "SciencesRelativityShims"
-srcDir = "Sciences/Physics/Relativity"
-roots = [
-  "FiniteQFTAndGravity", "PatchInterval", "ReggeWdwCore", "VarietyGraphLean",
-]

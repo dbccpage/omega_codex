@@ -1,7 +1,7 @@
 import Reasoning.ReportDescent
 import Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»
 import WitnessedDifference.CurvatureRefinement
-import BoxSubdivision
+import Aleph.Sciences.Relativity.BoxSubdivision
 import Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»
 import Aleph.«1.1.0.0.7.ChalmersCoreBridge»
 
