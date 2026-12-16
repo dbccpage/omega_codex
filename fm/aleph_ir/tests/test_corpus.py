@@ -1,0 +1,76 @@
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+from aleph_ir import corpus, index, ir
+from aleph_ir.inventory import LeanInventory
+
+
+def constant(name):
+    return ["c", [None, name], []]
+
+
+class CorpusTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.conn = index.connect(":memory:")
+        self.addCleanup(self.conn.close)
+        index.init_db(self.conn)
+
+    def test_reversible_aliases(self):
+        a, b = constant("A"), constant("B")
+        repeated = ["@", a, a]
+        pattern, names = corpus.factor(repeated)
+        self.assertEqual(corpus.restore(pattern, names), repeated)
+        self.assertEqual(pattern, corpus.factor(["@", b, b])[0])
+        self.assertNotEqual(pattern, corpus.factor(["@", a, b])[0])
+        for left, right in [(["v", 0], ["v", 1]), (["nat", 1], ["nat", 2]),
+                            (a, ["c", [None, "A"], [["0"]]])]:
+            self.assertNotEqual(corpus.factor(left)[0], corpus.factor(right)[0])
+
+    def test_snapshot(self):
+        path = self.root / "A.jsonl"
+        record = ir.DeclRecord("A", "x", "def", type_tree=constant("N"), source_file="A.olean")
+        path.write_text(json.dumps(record.to_json()))
+        receipt = dict(kind="export_receipt", schema="aleph_ir.export_receipt/v1",
+                       requested_artifact="A.olean", module_identity="A",
+                       module_identity_complete=True, compiler_identity="4.33.0",
+                       truncation=False, process_outcome="emitted", records_emitted=2)
+
+        def run():
+            path.with_suffix(".receipt").write_text(json.dumps(receipt))
+            return corpus.ingest(self.conn, self.root, "P", "4.33.0")
+
+        with self.assertRaises(ValueError):
+            run()
+        for table in ("corpus_shard", "declaration", "expr_node"):
+            self.assertEqual(self.conn.execute(f"SELECT count(*) FROM {table}").fetchone()[0], 0)
+        receipt["records_emitted"] = 1
+        self.assertEqual(run()["inserted"], 1)
+        self.assertEqual(run()["skipped"], 1)
+        path.write_text(path.read_text() + "\n")
+        with self.assertRaises(ValueError):
+            run()
+
+    def test_exact_baseline_and_currency(self):
+        records = []
+        for name in ("one", "two", "two"):
+            tree = constant(name * 30)
+            records.append(ir.DeclRecord(name, str(len(records)), "def",
+                                         type_tree=["@", tree, tree]))
+        index.ingest_records(self.conn, records)
+        report = corpus.mine(self.conn)
+        self.assertEqual(report["distinct_types"], 2)
+        self.assertEqual(report["candidates"][0]["types"], 2)
+        index.invalidate_module(self.conn, "one")
+        self.assertEqual(corpus.mine(self.conn)["candidates"], [])
+
+    def test_lean_only(self):
+        (self.root / "A.lean").write_text("def a := 1")
+        (self.root / "A.olean").write_bytes(b"binary")
+        inventory = LeanInventory(":memory:")
+        self.addCleanup(inventory.close)
+        self.assertEqual(inventory.scan(str(self.root))["seen"], 1)
