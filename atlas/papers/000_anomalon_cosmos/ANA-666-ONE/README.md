@@ -41,4 +41,4 @@ Exit 0. Seven library tests and one integration test passed. The crate has no de
 
 ## Related experiment
 
-The [consolidated ONE / Aleph / two-rule experiment](../../../../experiments/one_and_aleph/README.md) investigates post-admission repair and normal forms. Its supplied-domain constructions do not add a consequence to the saying or change this paper's claim ledger.
+The [consolidated ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/README.md) investigates post-admission repair and normal forms. Its supplied-domain constructions do not add a consequence to the saying or change this paper's claim ledger.

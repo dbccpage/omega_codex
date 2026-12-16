@@ -1,9 +1,0 @@
-returncode=1
-started=2026-12-15T20:14:16Z
-ended=2026-12-15T20:39:16Z
-STDOUT
-
-STDERR
-ALL FAILED
-  deepseek/deepseek-v4-flash-0731: empty content (finish=error, usage={'prompt_tokens': 7439, 'completion_tokens': 332700, 'total_tokens': 340139, 'cost': 0, 'is_byok': False, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'cost_details': 
-

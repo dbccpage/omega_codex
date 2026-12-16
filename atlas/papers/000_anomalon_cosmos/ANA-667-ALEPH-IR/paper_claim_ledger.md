@@ -18,4 +18,4 @@
 
 ## Related research (no claim promotion)
 
-The [joint ONE / Aleph / two-rule experiment](../../../../experiments/one_and_aleph/RESEARCH_CONTRACT.md) reuses AIR-C01 as its continuation gate. This adds no resolver coverage, Lean receipt, or IR equivalence claim.
+The [joint ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses AIR-C01 as its continuation gate. This adds no resolver coverage, Lean receipt, or IR equivalence claim.

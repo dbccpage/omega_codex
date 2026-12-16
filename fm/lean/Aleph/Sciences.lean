@@ -1,9 +1,13 @@
 /-
 Annex aggregate for the Sciences recomposition into Aleph (Slice C,
-AuthorityEffect: None; canonical owner after PR #1428 single-owner migration). Imports exactly the 58 Mathlib-free
-closure modules staged under Aleph/Sciences/. Origin pin:
+AuthorityEffect: None; canonical owner after PR #1428 single-owner migration). Imports exactly the 62 Mathlib-free
+closure modules staged under Aleph/Sciences/ (58 from PR #1428 plus the
+4 core-only Relativity ports CosmologicalCouplingReplay,
+FieldEquationConstraintReplay, GravityProxyVsReggeSum,
+LossLedgerAssociativity at pin abc966fa44fc3cbb13e1eb610407f4512f3e7779). Origin pin:
 dbccpage/omega_codex 5eb6fab6adefea30ec142e2a336baf157911a226
-(fm/lean/Sciences). Sciences/Physics originals are compatibility shims forwarding here.
+(fm/lean/Sciences). No forwarding shims (no-shims rule): Sciences originals are
+deletion-owed, importers rewired to Aleph.Sciences.* (MIGRATION_LEDGER.md).
 See Sciences/README.md, Sciences/SINGLE_OWNER_MIGRATION.md, RECOMPOSE_RECEIPT.md.
 -/
 import Aleph.Sciences.Quantum.AmplitudeBridge
@@ -64,3 +68,7 @@ import Aleph.Sciences.Relativity.HappyMincut
 import Aleph.Sciences.Relativity.PatchInterval
 import Aleph.Sciences.Relativity.ReggeWdwCore
 import Aleph.Sciences.Relativity.VarietyGraphLean
+import Aleph.Sciences.Relativity.CosmologicalCouplingReplay
+import Aleph.Sciences.Relativity.FieldEquationConstraintReplay
+import Aleph.Sciences.Relativity.GravityProxyVsReggeSum
+import Aleph.Sciences.Relativity.LossLedgerAssociativity
