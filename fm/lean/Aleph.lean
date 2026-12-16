@@ -64,6 +64,7 @@ import Aleph.«0.2.3.1.3.FiberDescent»
 import Aleph.«0.2.3.1.4.SixPredicates»
 import Aleph.«0.2.3.1.5.FutureFaithfulCompression»
 import Aleph.«0.2.3.1.6.Diagnostics»
+import Aleph.«0.2.3.1.7.ObserverRelativeNonidentifiability»
 import Aleph.«0.2.3.2.0.InstrumentReports»
 import Aleph.«0.2.3.3.0.RestrictionTransport»
 import Aleph.«0.3.0.0.0.SeparatingLessons»
