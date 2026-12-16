@@ -39,7 +39,13 @@ REPO_ROOT = next(
 )
 CODE_DIR = MODULE_ROOT / "code"
 LEAN4_DIR = MODULE_ROOT / "lean4"
-CASES_PATH = MODULE_ROOT / "grammar" / "wdp_conformance_cases.json"
+CASES_PATH = (
+    MODULE_ROOT.parent
+    / "ANA-051-PFP-SYMGAME"
+    / "grammar"
+    / "ANA-004-WDP"
+    / "wdp_conformance_cases.json"
+)
 
 sys.path.insert(0, str(CODE_DIR))
 

@@ -1,3 +1,0 @@
-MONKEY_LOCAL_ONLY
-fail
-route_id=MONKEY

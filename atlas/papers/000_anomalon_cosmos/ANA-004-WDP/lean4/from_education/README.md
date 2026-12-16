@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None. GenesisEffect: None.
 
-Mechanized Lean 4 inductive definitions, wire serializers, and deterministic parser for the Witnessed Difference Programme (WDP) grammar declared in [`../grammar/wdp.ebnf`](../grammar/wdp.ebnf).
+Mechanized Lean 4 inductive definitions, wire serializers, and deterministic parser for the Witnessed Difference Programme (WDP) grammar declared in [`../grammar/wdp.ebnf`](../../../ANA-051-PFP-SYMGAME/grammar/ANA-004-WDP/wdp.ebnf).
 
 ## 1. Module Structure
 

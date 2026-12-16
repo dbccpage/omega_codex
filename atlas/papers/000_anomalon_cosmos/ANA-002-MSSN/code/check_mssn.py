@@ -23,8 +23,11 @@ def _find_repo_root(start: Path) -> Path:
 
 HERE = Path(__file__).resolve().parent
 REPO = _find_repo_root(HERE)
-MSSN_EBNF_PATH = HERE.parent / "grammar" / "mssn.ebnf"
-CASES_PATH = HERE.parent / "grammar" / "mssn_conformance_cases.json"
+_MSSN_GRAMMAR = (
+    HERE.parent.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-002-MSSN"
+)
+MSSN_EBNF_PATH = _MSSN_GRAMMAR / "mssn.ebnf"
+CASES_PATH = _MSSN_GRAMMAR / "mssn_conformance_cases.json"
 
 GRAMMAR_DIR = REPO / "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/code/grammar"
 sys.path.insert(0, str(GRAMMAR_DIR))

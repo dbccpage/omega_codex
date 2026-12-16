@@ -27,8 +27,9 @@ REPO_ROOT = next(
     ),
     Path(__file__).resolve().parents[5],
 )
-WDP_EBNF_PATH = MODULE_ROOT / "grammar" / "wdp.ebnf"
-CASES_PATH = MODULE_ROOT / "grammar" / "wdp_conformance_cases.json"
+_WDP_GRAMMAR = MODULE_ROOT.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-004-WDP"
+WDP_EBNF_PATH = _WDP_GRAMMAR / "wdp.ebnf"
+CASES_PATH = _WDP_GRAMMAR / "wdp_conformance_cases.json"
 GRAMMAR_DIR = next(
     (
         p
