@@ -21,7 +21,7 @@ Markdown links, backtick paths, `sources.yaml` repository paths, and `evidence/S
 - `kits/one-equator-three-axes/proofs/T1-center-proof.zip` — the `proofs/` directory has no tracked files, so the link was not retargeted.
 - `code/crates/omega-comparison/`, `code/docs/omega-comparison-provenance.md`, `code/docs/local-witness.md`, and `implementation/lean4/reference/README.md` — no tracked file of that name.
 - Prompt notes `research/quantitative-gap/prompts/` still say `../paper.md` and `../kits/one-equator-three-axes/README.md`. Those relatives were already one directory off before the move.
-- The restructuring plan under `_ow/arlo/` keeps the pre-move paths on purpose.
+- The [restructuring plan](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/arlo/006-mub-restructuring-20261215/006_mub_larger_restructuring_plan.md) under the former `_ow/arlo/` directory keeps the pre-move paths on purpose.
 
 ## Counts at `85990a0f04`
 

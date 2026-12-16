@@ -1,0 +1,6 @@
+status: complete
+final_fugu-max-v1.0: finals/fugu-max-v1.0.md
+final_deepseek_deepseek-v4-flash-0731: finals/deepseek_deepseek-v4-flash-0731.md
+ledger: ledger/accumulated.md
+trace: trace/narrative.md
+authority_effect: none

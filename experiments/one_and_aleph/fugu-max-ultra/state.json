@@ -1,0 +1,33 @@
+{
+  "authority_effect": null,
+  "status": "running",
+  "rounds_target": 50,
+  "completed_rounds": 1,
+  "brief_sha256": "9c624679ccf661d62a6c042fa470582598b5ecee1e0cc7128ee91c9a1d79325f",
+  "models": [
+    "fugu-max-v1.0",
+    "fugu-ultra-v2.0"
+  ],
+  "max_tokens_arg": 128000,
+  "timeout_s": 3500.0,
+  "protocol": "Round 1 independent, max then ultra. Rounds 2 through 49 alternate the first speaker: even max, odd ultra. The second speaker sees the first speaker's same-round response. Round 50 independent finals. No model substitution.",
+  "started": "2026-12-15T18:59:20Z",
+  "failed_round": 2,
+  "failed_model": "fugu-ultra-v2.0",
+  "failed_at": "2026-12-15T19:45:52Z",
+  "transport_retry": {
+    "round": 2,
+    "model": "fugu-ultra-v2.0",
+    "preserved": "responses/r02-fugu-ultra-v2.0.attempt1.FAILED.txt",
+    "reason": "IncompleteRead(16662 bytes read, 20051 more expected)",
+    "same_model": true
+  },
+  "published_max_completion_tokens": 128000,
+  "token_ceiling_change": {
+    "at": "2026-12-15T19:51:00Z",
+    "from": 32768,
+    "to": 128000,
+    "source": "OpenRouter top_provider.max_completion_tokens for sakana/fugu-ultra-v2 and sakana/fugu-max",
+    "interrupted": "round 2 fugu-ultra-v2.0 try=1 at the 32768 ceiling"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "round": 31,
+  "try": 1,
+  "finish": "stop",
+  "chars": 18927,
+  "usage": "{\"prompt_tokens\": 146172, \"completion_tokens\": 34486, \"total_tokens\": 180658, \"cost\": 0.03295116, \"is_byok\": false, \"prompt_tokens_details\": {\"cached_tokens\": 0, \"cache_write_tokens\": 0, \"audio_tokens\": 0, \"video_tokens\": 0}, \"cost_details\": {\"upstream_inference_cost\": 0.03295116, \"upstream_inferenc",
+  "ok_line": "OK deepseek/deepseek-v4-flash-0731 finish=stop chars=18927 usage={\"prompt_tokens\": 146172, \"completion_tokens\": 34486, \"total_tokens\": 180658, \"cost\": 0.03295116, \"is_byok\": false, \"prompt_tokens_details\": {\"cached_tokens\": 0, \"cache_write_tokens\": 0, \"audio_tokens\": 0, \"video_tokens\": 0}, \"cost_details\": {\"upstream_inference_cost\": 0.03295116, \"upstream_inferenc",
+  "started": "2026-12-15T23:09:30Z",
+  "ended": "2026-12-15T23:12:33Z",
+  "prompt_sha256": "b627202187a1ccb8ae6a4cf22c79228c78d6ddd078ceb34c57fb425b8b119439",
+  "response_sha256": "accf138c5ba54c437fa8326a052b9805ac8adf85ddd004493710ac9154f13e15"
+}

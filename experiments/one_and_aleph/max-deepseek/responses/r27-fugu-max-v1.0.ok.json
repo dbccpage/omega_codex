@@ -1,0 +1,26 @@
+{
+  "model": "fugu-max-v1.0",
+  "round": 27,
+  "try": 1,
+  "finish": "stop",
+  "chars": 16681,
+  "usage": {
+    "prompt_tokens": 119880,
+    "completion_tokens": 25445,
+    "total_tokens": 145325,
+    "completion_tokens_details": {
+      "reasoning_tokens": 20340,
+      "orchestration_output_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "orchestration_input_tokens": 0,
+      "orchestration_input_cached_tokens": 0
+    }
+  },
+  "ok_line": "OK fugu-max-v1.0 finish=stop chars=16681 usage={\"prompt_tokens\": 119880, \"completion_tokens\": 25445, \"total_tokens\": 145325, \"completion_tokens_details\": {\"reasoning_tokens\": 20340, \"orchestration_output_tokens\": 0}, \"prompt_tokens_details\": {\"cached_tokens\": 0, \"orchestration_input_tokens\": 0, \"orchestration_input_cached_tokens\": 0}}",
+  "started": "2026-12-15T22:53:27Z",
+  "ended": "2026-12-15T22:56:06Z",
+  "prompt_sha256": "33be8b75c585d0b8e1b3c57b677391d117228a2e2c623e6c57adc172b5399b87",
+  "response_sha256": "76907ab1189dea8a09d1ec16aab56db640b02d36df5b721681bbc42fe35bb5f8"
+}
