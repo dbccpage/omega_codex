@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteHermitianization
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
 
 /-!
 # Myrheim–Meyer ordering fraction, tie-aware dimension readout, Hasse cover, and Möbius recursion (Milestone 6.5)

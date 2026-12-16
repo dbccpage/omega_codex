@@ -1,7 +1,7 @@
 import Algorithms.SubexponentialSAT.LeanCompat
 import Algorithms.SubexponentialSAT.SqrtLog.LayoutTriplePreparationProgram
 import Algorithms.SubexponentialSAT.SqrtLog.LayoutCoefficientRecurrenceFormula
-import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarTotal
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarStep
 import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramMagnitude
 import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionProgramTotal
 

@@ -1,8 +1,8 @@
-import Reasoning.ReportDescent
+import Aleph.«1.2.0.0.41.ReportDescent»
 import Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»
 import WitnessedDifference.NonabelianCurvatureShadow
 import Aleph.«1.1.0.0.28.FiniteHermitianization»
-import HappyMincut
+import Aleph.Sciences.Relativity.HappyMincut
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/FiniteCorrespondenceGate.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.

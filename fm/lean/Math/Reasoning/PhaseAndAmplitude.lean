@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteHermitianization
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
 
 namespace Reasoning.PhaseAndAmplitude
 open WitnessedDifference.FiniteHermitianization

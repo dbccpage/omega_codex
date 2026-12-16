@@ -1,4 +1,4 @@
-import WitnessedDifference.ActivationScore
+import Aleph.«0.6.3.0.1.ActivationScore»
 
 /-! F2 for curves defined only on the closed unit interval. The scalar host is
 still a supplied decidably linearly ordered field, not a constructed real host.

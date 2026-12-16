@@ -1,4 +1,4 @@
-import DerivationDagQMClosure
+import Aleph.Sciences.Quantum.DerivationDagQMClosure
 import WitnessedDifference.BornNormalizationLaws
 import Tfqm.GleasonCyclotomicObstruction
 import Tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge

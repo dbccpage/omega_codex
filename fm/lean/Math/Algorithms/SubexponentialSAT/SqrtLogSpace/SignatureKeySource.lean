@@ -1,6 +1,6 @@
 import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatureProgram
 import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSignatureLocality
-import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadOrder
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramHeadOrder
 
 /-!
 # Actual full signature keys and the source head labels

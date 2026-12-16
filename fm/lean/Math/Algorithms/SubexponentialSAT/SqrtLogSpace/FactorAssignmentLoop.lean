@@ -1,6 +1,6 @@
 import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentProgram
 import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNativeSemantics
-import Algorithms.SubexponentialSAT.SqrtLogSpace.MomentsAssemblyFoldRel
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyFoldRel
 import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
 import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 

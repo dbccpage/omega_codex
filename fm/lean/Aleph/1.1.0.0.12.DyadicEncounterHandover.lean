@@ -1,7 +1,7 @@
 import Reasoning.EncounterTestimony
-import Reasoning.ReportDescent
+import Aleph.«1.2.0.0.41.ReportDescent»
 import Aleph.«1.1.0.0.148.ResidueRefinement»
-import NoSignallingCore
+import Aleph.Sciences.Quantum.NoSignallingCore
 import Aleph.«1.1.0.0.7.ChalmersCoreBridge»
 
 /-!

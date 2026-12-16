@@ -1,5 +1,5 @@
 import WitnessedDifference.WitnessedIdentityGroupoid
-import Reasoning.ReportDescent
+import Aleph.«1.2.0.0.41.ReportDescent»
 
 /-!
 # ReadoutPathDescent: heterogeneous carrier-crossing transport, quotient descent, and finite orbit-report descent (DER-14301, OWE-29)

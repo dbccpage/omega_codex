@@ -1,4 +1,4 @@
-import DerivationDagQMClosure
+import Aleph.Sciences.Quantum.DerivationDagQMClosure
 
 /- Exact common-denominator form of the finite rational CHSH bound.
    Origin: FQ-BELL-CLASSICAL-JOINT-EXTENSION. AuthorityEffect: None. -/

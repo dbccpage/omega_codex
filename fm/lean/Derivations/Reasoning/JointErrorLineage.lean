@@ -1,5 +1,5 @@
 import Aleph.«1.1.0.0.28.FiniteHermitianization»
-import Reasoning.ObservationIdentity
+import Aleph.«1.2.0.0.13.ObservationIdentity»
 
 /-!
 # Exact-rational joint error independence, shared-upstream negative control, and custody lineage verification (`OWE-11001`)

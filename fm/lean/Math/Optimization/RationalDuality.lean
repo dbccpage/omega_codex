@@ -1,5 +1,5 @@
 import WitnessedDifference.PathSum
-import WitnessedDifference.LocalCalculus
+import Aleph.«0.6.3.0.0.LocalCalculus»
 import WitnessedDifference.ConstructiveRationalHost
 
 /-! C14's missing rational carrier extension. Finite sums, scalar absolute-value

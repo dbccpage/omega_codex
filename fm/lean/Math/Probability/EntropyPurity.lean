@@ -1,6 +1,6 @@
 
 
-import EntropyDefs
+import Aleph.Sciences.Quantum.EntropyDefs
 import EntropyReduction
 
 namespace FiniteQm.C750.B01

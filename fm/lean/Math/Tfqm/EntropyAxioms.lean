@@ -1,6 +1,6 @@
 
 
-import EntropyDefs
+import Aleph.Sciences.Quantum.EntropyDefs
 import EntropyPurity
 
 namespace FiniteQm.C750.B01.AxiomCensus

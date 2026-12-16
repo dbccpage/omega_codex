@@ -1,6 +1,6 @@
 import RepresentationTheory.Theta.Geometric.Complex.FamilyPresentation
 import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFamilyCharts
-import RepresentationTheory.Theta.Geometric.Period.PointsIntrinsicFamilyMatrices
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFamilyPeriodMatrices
 
 /-! # Family Period Charts -/
 

@@ -1,4 +1,4 @@
-import BoxReggeAction
+import Aleph.Sciences.Relativity.BoxReggeAction
 import Aleph.«1.2.0.0.44.RulerTransport»
 
 /-!

@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import FiniteQFTAndGravity
+import Aleph.Sciences.Relativity.FiniteQFTAndGravity
 
 /-!
 # TFQ-0199: Do Not Treat the GR Holonomy Scaffold or the 2D Regge Sum as the 4D Gravity Shadow

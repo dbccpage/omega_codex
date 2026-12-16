@@ -1,4 +1,4 @@
-import DerivationDagQMClosure
+import Aleph.Sciences.Quantum.DerivationDagQMClosure
 import Aleph.«0.4.1.0.0.IntegerCochains»
 import Aleph.«0.4.1.1.0.CirculationBounds»
 

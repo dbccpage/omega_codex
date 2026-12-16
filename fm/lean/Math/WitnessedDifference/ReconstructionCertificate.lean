@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteHermitianization
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
 
 /-!
 DER-9163: soundness of a finite rational reconstruction certificate.

@@ -1,4 +1,4 @@
-import Reasoning.WalkHolonomy
+import Probability.WalkHolonomy
 
 /-!
 # What holonomy does not force: closure under shared reports (Milestone 10.3)
