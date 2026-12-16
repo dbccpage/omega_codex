@@ -1,60 +1,78 @@
-# Omega Codex
+# Relativity absorb stage — pin abc966fa, AuthorityEffect: None
 
-Genesis to Cosmos studies: one home for the developing account of marks, questions, judgment, witnessing, difference, and persistence.
+Staged package, preserving repo paths under `fm/lean/`. **Not pushed.**
+No forwarding shims anywhere (no-shims rule): importers rewired to
+canonical owners, Sciences originals ledgered as deletion-owed in
+`MIGRATION_LEDGER.md`. Owner recovery and per-file verdicts in
+`CROSSWALK.md`.
 
-## New here?
+## Contents
 
-[U1 Genesis](atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/README.md) brings together the historical lessons and the reconstruction. Its [beginner wiki](atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/start_here/README.md) teaches each idea through a toy you can hold, then gives the project's exact statement, its status and its limits. It needs no mathematics beyond school arithmetic.
+- `fm/lean/Aleph/Sciences/Relativity/` — 4 core-only ports
+  (CosmologicalCouplingReplay 12 thms, FieldEquationConstraintReplay 10,
+  LossLedgerAssociativity 10, GravityProxyVsReggeSum 10; 42/42 theorems,
+  0 fenced).
+- `fm/lean/Aleph/Sciences.lean` — aggregate +4 imports (58→62).
+- `fm/lean/Aleph/AlephExternal/` — 5 Mathlib-bound ℝ/ℂ files, verbatim
+  statements, build-fenced (see ledger).
+- 6 consumer rewires + `fm/lean/lakefile.toml` shim-lib removal.
+- `controls/controls.py` — exact-rational controls.
 
-## Setup and review
+## Receipts
 
-[CONTRIBUTING.md](CONTRIBUTING.md) gives the local Lean and Rust commands and our user–Codex–friend review loop. We preserve existing files, agree one bounded reconstruction slice before implementing it, and review its result before moving on. The approved mirror and quotient slices and the deferred proposals are recorded there; each completed slice returns to discussion before further reconstruction.
+Standalone builds (assembled closure in /tmp, module path
+`Aleph.Sciences.Relativity.*`, annex FiniteQFTAndGravity built first for
+GravityProxyVsReggeSum; `lean -R . -o <mod>.olean <mod>.lean`,
+LEAN_PATH set to the assembled root):
 
-## Current research map
+- Lean 4.33.0 (`~/.elan/toolchains/leanprover--lean4---v4.33.0`):
+  all 4 ported modules PASS, no errors/warnings.
+- Lean 4.35.0 (`~/.elan/toolchains/leanprover--lean4---v4.35.0`):
+  all 4 ported modules PASS, no errors/warnings.
+- Joint co-import: annex 7 + ported 4 in one file, both toolchains —
+  see audit counts below. This is an assembled closure, not the exact
+  repo tree; `lake build Aleph` on the exact tree was not run (no
+  checkout) and remains owed at landing.
+- Axiom audit: `#print axioms` for all 42 ported theorems, both
+  toolchains — counts below. No `sorryAx` anywhere.
+- Import boundary: `grep -rn "import Mathlib"` over staged
+  `Aleph/Sciences/` + `Aleph/Sciences.lean` is clean (exit 1).
+  Token grep: no `sorry`/`admit`/`axiom`/`native_decide`/`Float` in
+  ported code (doc prose and the `naiveFloatAdmitted` Bool field only).
+- Statement preservation: script diff of declaration headers original
+  vs ported identical modulo ℚ→Rat; added declarations are private
+  helpers only (`sqPosOfNeZero`, `sqNonnegCore`, `chooseCore`).
+  AlephExternal bodies byte-identical to originals except banner and,
+  for GaugeBlackHoleRegularityObstructions, the two qualified imports.
+- Aggregate/lakefile/consumer diffs verified line-exact against pin
+  bodies (aggregate +4 import lines + header; lakefile −2 shim libs;
+  consumers 1 line each).
 
-The **[Finite to Continuum monograph](experiments/ana_000_to_continuum/paper.md)** starts with two marks on a sheet, derives what survives finite refinement, and tests when all the readings have one actual state. Its [claim ledger](experiments/ana_000_to_continuum/paper_claim_ledger.md) connects each proof and countermodel to its source.
+- Joint co-import + axiom audit (annex 7 built first, then one file
+  importing annex 7 + ported 4 with `#print axioms` ×42): PASS both
+  toolchains, identical results — 42/42 theorems audited exactly once:
+  7 axiom-free, 2 on [propext, Quot.sound], 33 on
+  [propext, Classical.choice, Quot.sound], 0 sorryAx. (Classical.choice
+  enters via core `grind`/`Rat` lemmas, not via any added axiom.)
 
-The [research map and adversarial review](dag/derivations/01_pregenesis/foundation_notes/research_map.md) collects the current repository inventory, the idea DAG rooted at `<>`, legacy source links, and proposed paths. It distinguishes checked results from additional admissions and open witnessing obligations. The map now includes the checked quotient bridge and its information-loss limits. The proposed two-position C2 torsor bridge remains deferred.
+## Controls (evidence class stated)
 
-## Zero-equivalence and specified preservation
+`controls/controls.py`: 32 exact-`Fraction` checks reimplementing the
+ported definitions independently (cosmological action replay, DeWitt
+kinetic modes, chooseCore vs `math.comb` for n<14, simplex/Euler counts,
+ulp absorption associativity witness + dyadic coincidence, Cayley-Menger
+areas, sub-cutoff fence, defect bound, quaternion norm, GR 2× Newton).
+Evidence class: arithmetic sanity check / executable construction
+witness — not kernel-checked, not finite-exhaustive over the theorem
+domains. Result: 32/32 pass; `--mutant` (expected action 8→9) fails
+exactly `cosmo.act`, exit 1, so the control can fail.
 
-The [zero-equivalence report](dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md) records the new 62-theorem Lean slice. E is the largest identification relation preserving its declared zero-status; exact values and named readouts have separate descent conditions. Four finite cases, an isolated-edge counterexample, relabeling invariance, and a continuation comparison expose the limits of this characterization. Its [dependency receipt](dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json) permits only `propext` and `Quot.sound`. The next discussion will adversarially review the coarsest-identification theorem and the four-case classification.
+## Fences
 
-## Approved mirror investigation
-
-The [mirror non-identification slice](dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md) now constructs two models with identical accessible presentation relations and different referent assignments. It proves that an observation-only decoder cannot answer both identity targets correctly, and characterizes when a supplied additional observation suffices. Its 19 Lean theorems and finite code example keep the availability of that extra observation explicit. The result is ready for our next review; it does not authorize a further reconstruction slice.
-
-## Start here
-
-Our current focus is **whether difference can be primary while the identities of its participants remain secondary**.
-
-The [symmetric primitive difference investigation](dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md) now proves that a symmetric two-position relation has a nonconstant, swap-invariant binary distinction while lacking an invariant unary side-labeling into a trivially acted-on Boolean output. Its unique counterpart operation does not privilege either participant. The generic equivalence between irreflexivity and universal relational soundness is checked directly.
-
-The [Lean module](fm/lean/PrimitiveDifference.lean) contains 26 checked theorems and uses Lean core only. A separately admitted transition records a refusal bit; the static relation does not force that behavior. Whether structural obstruction itself deserves the name witnessing remains open.
-
-The earlier [discussion of questions and judgment](dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md) preserves the candidate with two admitted items and one unary question, followed by the user's challenge that a performed judgment may already assume witnessing. Its formal separability result does not by itself establish an executing or registering subsystem.
-
-## Normal-form contracts
-
-The simplex normal-form contracts and diagrams live in [`omega_engine_normal_forms/`](omega_engine_normal_forms/README.md). The tree comes from `simplex-normal-forms` commit `17a9adfd`. Contract file bytes match that commit. The Rust port that reads them is [`code/rust/src/checks/normal_forms`](code/rust/src/checks/normal_forms); the source Python is kept as an archive copy in [`atlas/papers/080_simplex_normal_forms_source/code/python/`](atlas/papers/080_simplex_normal_forms_source/code/python). AuthorityEffect is None.
-
-## Existing evidence
-
-[Atlas](atlas/atlas.md) · [Claim ledger](atlas/atlas_claim_ledger.md) · [Change log and paper inventory](atlas/atlas_change_log.md).
-
-The [Atlas seed audit claim](atlas/atlas_claim_ledger.md#der-20) describes DER-20 and links to the exact 25-prompt protocol, nine independent conversation histories, model answers, raw requests and responses, source-development transcript, and a response-by-response audit. The run used GPT-6.1 Sol through OpenRouter. Its results concern that finite run and its explicit constructions; no global minimum or physical-universe claim follows.
-
-The [DER-20 migration record](dag/derivations/01_pregenesis/der_20_seed_audit/migration.md) describes source custody, the frozen archive, and the offline verification command.
-
-The [PR 1 review response](dag/derivations/01_pregenesis/der_20_seed_audit/pr1_review_response.md) records the verification repairs and the limit of the first-publication provenance anchor.
-
-## Research discipline
-
-- Record what is supplied, what is admitted, and what follows under those admissions.
-- Keep constructions, witnessed acts, and philosophical existence claims distinct.
-- Specify the task, allowed alternatives, and comparison rule before claiming a minimum.
-- Count capabilities and assumptions even when an encoding combines them into fewer fields.
-- State which change a distinction must survive before claiming persistence.
-- Develop new Genesis study material here. Treat the earlier PFP location and the 19L57G1 implementation as provenance and references; claims about their current code require a fresh source check.
-
-This repository begins with the study record. It does not yet implement or verify a Genesis-to-Cosmos theory.
+- 5 AlephExternal files NOT built (fm/lean has no Mathlib require;
+  AlephExternal unrooted). Rooting proposal + drift risk in
+  MIGRATION_LEDGER.md.
+- Deletions owed (16 Sciences originals + PatchInterval shell candidate
+  + atlas duplicates decision + stale lakefile roots): ledger.
+- Full Aleph-closure duplicate census and exact-tree aggregate build
+  owed; sampled namesakes are leads only (CROSSWALK.md).
