@@ -1,0 +1,247 @@
+{
+    "call_id":  "AST-01",
+    "prompt_file":  "AST-01_prompt.md",
+    "prompt_sha256":  "c590b0535a34ee2e29530ddd1c00254393d393a965730cc8a952469ffd37bc7e",
+    "prompt_chars":  327070,
+    "estimated_tokens_approx":  86072,
+    "included_files":  [
+                           {
+                               "source":  "bundle",
+                               "path":  "README.md",
+                               "sha256":  "b51f2fee43c53fb76732efbf03d24cecfb28f57f6e188153ea4423c73a776258",
+                               "chars":  857
+                           },
+                           {
+                               "source":  "bundle",
+                               "path":  "institutional_dark_age_review.md",
+                               "sha256":  "cd99a59a71f8ef4d2524835c9f271a3d9be150b9e62e5fefa9d5c6acf8f6c779",
+                               "chars":  39285
+                           },
+                           {
+                               "source":  "bundle",
+                               "path":  "finite_checks.py",
+                               "sha256":  "abe9391c01bc3d2557185354bbeb5cae6c2aa655f1087943ae7939f6c815544c",
+                               "chars":  5075
+                           },
+                           {
+                               "source":  "bundle",
+                               "path":  "finite_checks_receipt.json",
+                               "sha256":  "5be86630feca8b4957c36f02f163d5b719f150f6a7f9d9ec836ee246cf8b5a02",
+                               "chars":  1154
+                           },
+                           {
+                               "source":  "bundle",
+                               "path":  "sources/dark_age(1).md",
+                               "sha256":  "1d4c7a82e64dd3ffd5e8a9fd9ddea71d8e8bc07e1832090ea6d9ab6bfed5ff4a",
+                               "chars":  22738
+                           },
+                           {
+                               "source":  "bundle",
+                               "path":  "sources/dark_age_discussion.md",
+                               "sha256":  "2609424cf335a5d1a9d806524cbb78acac84e9e9b491e2f48cf09a8eb4d7ec69",
+                               "chars":  26454
+                           },
+                           {
+                               "source":  "bundle",
+                               "path":  "sources/dark_age_grok_answers_001(1).md",
+                               "sha256":  "417358f4166e33036a350b3f4353b2b74a79ed13094c04b84bc4c0ac78e1221a",
+                               "chars":  46500
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "AGENTS.md",
+                               "sha256":  "bbefa1f19b067e3c61658305e325c082cc55805d1bf99825af31335fb8411099",
+                               "chars":  3661
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "lean-toolchain",
+                               "sha256":  "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+                               "chars":  25
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "atlas/archive/RENAME_MAP.md",
+                               "sha256":  "067a2be368c81a394a9a16160f905755cfa0faee2784a6b2acb8f4381a130e0b",
+                               "chars":  16130
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "atlas/archive/100_cognitive_warfare/papers_009_011.md",
+                               "sha256":  "8fb4c10d16319806a13080ece688e84681d58427ddbfb1ffb1cfb43d5bc5d76d",
+                               "chars":  7813
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "atlas/archive/100_cognitive_warfare/papers_013_014.md",
+                               "sha256":  "731f3d4c76aca18bd4da9c2563179597905f63410765a59f16aefca21aa02c63",
+                               "chars":  1159
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/README.md",
+                               "sha256":  "4fca095ef992785b46790d9f9f8c5d33f7ad9622e59a255a22ddd49f9c0f88c8",
+                               "chars":  6937
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+                               "sha256":  "609e4d834bb100d72106af42ef9e6509c25f07bc86d0076a2bf0757712bea947",
+                               "chars":  938
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/cw_migration/der_10525_papers009to014.md",
+                               "sha256":  "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+                               "chars":  1316
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/cw_migration/der_10556_guarded_query.md",
+                               "sha256":  "f2a514bc76fff4c76263eeb9a230d181bcb23f9f499fac9035a66e4e445b78e4",
+                               "chars":  791
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/cw_migration/der_10559_report_fibers.md",
+                               "sha256":  "6ed714520f71779c3e6b4270b3b78d02c0356ade53382ac5aa09e08025cfec44",
+                               "chars":  854
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/12_reasoning/der_13000_claim_terms.md",
+                               "sha256":  "3770360eb7735c1a201cd196c7bfa4503c8fc31455fd187284225eb22058d3f6",
+                               "chars":  4366
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/12_reasoning/der_13001_observation_identity.md",
+                               "sha256":  "cb2cacce41da529736c38000dd3d8213dcb6d9f7714910558f72b899342c7cf1",
+                               "chars":  3368
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/12_reasoning/der_13002_report_descent.md",
+                               "sha256":  "4d8245611dbbab7602c25cc60e653053c5b712be4cf65882a2437f5b005c4bbe",
+                               "chars":  3754
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/12_reasoning/der_13004_report_closure.md",
+                               "sha256":  "3ffb135edebd202578fa01649d6af4f9821a87c332b88db626ecdca27ac24caa",
+                               "chars":  2745
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+                               "sha256":  "ef70eabd93291702877388473d911e4eaaad6ecdf669a8e03bb25d355ea58b20",
+                               "chars":  4455
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/Math/CognitiveWarfare/Source/InstitutionsCore.lean",
+                               "sha256":  "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+                               "chars":  3756
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/CognitiveWarfare/Source/Institution.lean",
+                               "sha256":  "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
+                               "chars":  1984
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean",
+                               "sha256":  "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+                               "chars":  15606
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/CognitiveWarfare/Source/InquiryBoundary.lean",
+                               "sha256":  "a228781e46e8c528be7bd8dcfead06fea5476fb049c1b51061ed9944e29c624b",
+                               "chars":  4306
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean",
+                               "sha256":  "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
+                               "chars":  2728
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
+                               "sha256":  "4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1",
+                               "chars":  7434
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/CognitiveWarfare/Papers009to014.lean",
+                               "sha256":  "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+                               "chars":  23329
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/Reasoning/ClaimTerms.lean",
+                               "sha256":  "1dd0f077557fa4b83ebbf0fee86999f205a03435adc59269f3a7f6cbb9e7cf4f",
+                               "chars":  9625
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/ObservationIdentity.lean",
+                               "sha256":  "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+                               "chars":  7144
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/ReportDescent.lean",
+                               "sha256":  "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+                               "chars":  9341
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/Math/Reasoning/ReportClosure.lean",
+                               "sha256":  "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+                               "chars":  10091
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "fm/lean/SummarySufficiency.lean",
+                               "sha256":  "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+                               "chars":  7099
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean",
+                               "sha256":  "7299bd41e1ad52275c11385d0b8415593186761c102c2331d324fcc179972a9a",
+                               "chars":  6299
+                           },
+                           {
+                               "source":  "omega_codex@40baab7b",
+                               "path":  "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean",
+                               "sha256":  "8b48c62d371aafe332ab5efe0502dac9e0c2ca37e95c150d950e8a7474f6ea8f",
+                               "chars":  4561
+                           }
+                       ],
+    "omitted_files":  [
+                          {
+                              "source":  "bundle",
+                              "path":  "source_record_verbatim.md",
+                              "reason":  "Reading companion concatenating sources/dark_age(1).md, sources/dark_age_discussion.md, and sources/dark_age_grok_answers_001(1).md, all three of which are supplied verbatim above."
+                          },
+                          {
+                              "source":  "bundle",
+                              "path":  "astra_questions.md",
+                              "reason":  "The Shared Contract, target prompt (AST-01 or AST-02), and Reviewer/Adversary format are embedded directly in the task section above; AST-03..AST-08 prompts are excluded from individual substantive calls."
+                          },
+                          {
+                              "source":  "omega_codex@40baab7b",
+                              "path":  "atlas/archive/100_cognitive_warfare/100_.../lean/WarrantAndDeception.lean \u0026 110_.../lean/SituatedInquiry.lean",
+                              "reason":  "Core definitions/theorems already delivered verbatim in fm/lean/CognitiveWarfare/Papers009to014.lean (and snapshots preserved in 00_sources/omega_codex_snapshots/ for Round 2 audit)."
+                          },
+                          {
+                              "source":  "omega_codex@40baab7b",
+                              "path":  "code/cognitive_warfare/src/papers_009_011/*.rs",
+                              "reason":  "Rust ports summarized via canonical path \u0026 DAG derivations; full Rust snapshots preserved in 00_sources/omega_codex_snapshots/ for Round 2 independent verification."
+                          }
+                      ]
+}

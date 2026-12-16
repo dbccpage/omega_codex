@@ -22,7 +22,7 @@
 `Aleph.lean` (aggregate, 27,532 B), `Aleph/`, `Derivations/`, `External/`,
 `Math/`, `NormalForms/`, `ProofChecks/`, `Sciences/`, `verification/`,
 `_licenses/`, `lakefile.toml` (34,109 B), `lake-manifest.json`,
-`lean-toolchain`, `SourceTaxonomy.md`, `SourceTaxonomy.tsv` (3.2 MB),
+`lean-toolchain`,
 `.gitattributes`. No `AnomalonCosmos/` directory at this pin (see §4 fence).
 
 ### `fm/lean/Aleph/` — flat, numbered reading addresses

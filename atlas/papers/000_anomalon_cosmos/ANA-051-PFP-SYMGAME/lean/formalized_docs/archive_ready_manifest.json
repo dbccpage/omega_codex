@@ -1,0 +1,293 @@
+{
+  "canonical_destination": "atlas/papers/000_anomalon_cosmos/ANA-051-PFP-SYMGAME/lean/formalized_docs",
+  "source_units": {
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutions": {
+      "source_count": 48,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 30,
+        "OPEN": 5,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 13
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/002_pfp_signed_presentations_and_search_frontier": {
+      "source_count": 34,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 34,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 0
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/003_pfp_host_admitted_failure_detectors": {
+      "source_count": 57,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 46,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 11
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/004_pfp_native_verification_and_evidence_custody": {
+      "source_count": 89,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 7,
+        "PARTIAL": 49,
+        "OPEN": 9,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 24
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/005_pfp_practitioners_field_manual": {
+      "source_count": 61,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 6,
+        "PARTIAL": 43,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 12
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/006_pfp_epistemic_immune_system_and_cemetery_dag_mining": {
+      "source_count": 43,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 7,
+        "PARTIAL": 25,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 11
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/007_pfp_executable_lessons_and_evidence_boundaries": {
+      "source_count": 57,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 7,
+        "PARTIAL": 29,
+        "OPEN": 6,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 15
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/008_pfp_mssn_tower_challenges_and_retraction_benchmarks": {
+      "source_count": 74,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 6,
+        "PARTIAL": 31,
+        "OPEN": 13,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 24
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/009_pfp_adversarial_dialectics_and_terminal_reality_gates": {
+      "source_count": 66,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 7,
+        "PARTIAL": 34,
+        "OPEN": 7,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 18
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/010_pfp_holonomy_checks_and_model_pilots": {
+      "source_count": 83,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 7,
+        "PARTIAL": 34,
+        "OPEN": 4,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 38
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/011_recreated_demos_and_proposal_fidelity_evidence": {
+      "source_count": 2575,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 1,
+        "PARTIAL": 330,
+        "OPEN": 178,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 2066
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/012_pfp_the_minimum_theorem": {
+      "source_count": 3,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 3,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 0
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/013_pfp_task_bound_claims_and_hallucination_control": {
+      "source_count": 29,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 1,
+        "PARTIAL": 18,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 10
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/014_pfp_recursive_reentry_and_evidence_scope": {
+      "source_count": 10,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 6,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 4
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/015_pfp_local_to_global_agent_composition": {
+      "source_count": 13,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 1,
+        "PARTIAL": 7,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 5
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/016_pfp_future_faithful_compression_and_cost": {
+      "source_count": 10,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 6,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 4
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/017_pfp_proposal_channels_and_internal_interventions": {
+      "source_count": 10,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 6,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 4
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/018_pfp_operadic_composition_and_bounded_ddc_repair": {
+      "source_count": 13,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 1,
+        "PARTIAL": 8,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 4
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/019_pfp_evidence_bound_harness_evolution": {
+      "source_count": 9,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 6,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 3
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/020_pfp_frontier_research": {
+      "source_count": 21,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 15,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 6
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/021_pfp_workflow_dag_process_and_mathematics": {
+      "source_count": 4,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 4,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 0
+      },
+      "archive_ready": false
+    },
+    "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/operads": {
+      "source_count": 8,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 6,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 2
+      },
+      "archive_ready": false
+    },
+    "supporting_root_files": {
+      "source_count": 2,
+      "statuses": {
+        "INTEGRATED": 0,
+        "REDUNDANT": 0,
+        "PARTIAL": 2,
+        "OPEN": 0,
+        "REFUTED": 0,
+        "NONMATHEMATICAL": 0
+      },
+      "archive_ready": false
+    }
+  },
+  "archive_ready": false,
+  "lean_compilation": {
+    "Lawvere.lean": "passed",
+    "OmegaEngine.lean": "failed; existing syntax/type errors",
+    "PromptMathematics.lean": "failed; unknown module prefix Mathlib",
+    "SymbolGame.lean": "failed; existing syntax/type/schema errors"
+  },
+  "unresolved": [
+    "Canonical OmegaEngine.lean and SymbolGame.lean fail existing Lean compilation",
+    "PromptMathematics.lean has no local Mathlib dependency",
+    "Source-level claim coverage remains open for PARTIAL and OPEN ledger entries"
+  ]
+}

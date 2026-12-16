@@ -1,0 +1,188 @@
+[
+  {
+    "claim_id": "IK-CLM-0010",
+    "paper": "Sharing and knowing",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Attribution.md",
+        "line": 5
+      }
+    ],
+    "source_statement": "Interpersonal transmission during the test is necessary",
+    "formal_statement": "Every individually competent recipient must receive a message from another actor during the test.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "status": "REFUTED",
+    "claimed_source_status": "finite counterexample",
+    "audited_standing": "refuted under the stated scope",
+    "evidence_kind": "finite counterexample",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Silent retained competence is a counterexample."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "counterexample_ids": [
+      "IK-CEX-SILENT"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0011",
+    "paper": "Sharing and knowing",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Attribution.md",
+        "line": 6
+      }
+    ],
+    "source_statement": "Interpersonal transmission is sufficient",
+    "formal_statement": "Every delivered message suffices for aligned, novel application of its task rule.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "status": "REFUTED",
+    "claimed_source_status": "finite counterexample",
+    "audited_standing": "refuted under the stated scope",
+    "evidence_kind": "finite counterexample",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Correct copying leaves a table-only learner unable to answer a novel question."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "counterexample_ids": [
+      "IK-CEX-COPY"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0012",
+    "paper": "Sharing and knowing",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Attribution.md",
+        "line": 7
+      }
+    ],
+    "source_statement": "Knowing requires an activity",
+    "formal_statement": "All acts of knowing, including ones with no later use observable at this interface, require an activity that could affect later action.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "status": "UNRESOLVED",
+    "claimed_source_status": "scoped reasoning",
+    "audited_standing": "unresolved under the stated scope",
+    "evidence_kind": "scoped reasoning",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Usable task-relative discrimination has an operational test; the unrestricted reading has no supplied criterion."
+    ],
+    "gap_notes": [
+      "A criterion for latent activity outside the performance test must be independently specified."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0013",
+    "paper": "Sharing and knowing",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Attribution.md",
+        "line": 8
+      }
+    ],
+    "source_statement": "An interface attribution is warranted",
+    "formal_statement": "For every deterministic guaranteed-correct attribution, equal complete evidence implies equal attributed values on the declared cases.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "scoped reasoning",
+    "audited_standing": "proved under the stated scope",
+    "evidence_kind": "scoped reasoning",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Necessity by substitution. Individual experience is a different target."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0014",
+    "paper": "Sharing and knowing",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Attribution.md",
+        "line": 9
+      }
+    ],
+    "source_statement": "A permitted collective operation",
+    "formal_statement": "There is a four-case, two-member, distributed decision procedure correct on every case while neither member has a total decision decoder on their own observations.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Specified participation window",
+      "Fixed meaning of sharing",
+      "Declared action or attribution target"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "explicit operational test",
+    "audited_standing": "checked under the stated scope",
+    "evidence_kind": "explicit operational test",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "On these terms the physically implementable series operation acts; giving either participant output feedback changes the claim."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "participant_counts": [
+      2
+    ]
+  }
+]

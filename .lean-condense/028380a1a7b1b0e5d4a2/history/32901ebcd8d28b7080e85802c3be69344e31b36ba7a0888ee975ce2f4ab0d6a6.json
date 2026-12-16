@@ -1,0 +1,26 @@
+{
+  "job": {
+    "target": "atlas/papers/000_anomalon_cosmos/ANA-051-PFP-SYMGAME/lean/formalized_docs/Lawvere.lean",
+    "target_sha": "6a14108331b34088e4d0b54d0195b031bc5c594ff7cfd8e2674df0fe3dc92295",
+    "sources": {
+      "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutions/New folder/OddCycleObstruction.lean": "ecb27ef446280e15a2288d545f16e04ac9e2eaa91e859944459402bf34616d3f"
+    },
+    "references": {}
+  },
+  "proposal": {
+    "mode": "unchanged",
+    "code": "",
+    "sources": [
+      {
+        "path": "atlas/papers/000_anomalon_cosmos/ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutions/New folder/OddCycleObstruction.lean",
+        "status": "deferred",
+        "evidence": "Formalizes a discrete 1D gauge sign obstruction on the 3-cycle C3 (from ANA-050-PFP), which is mathematically and domain-wise distinct from Lawvere's diagonal fixed-point theorem, finite product categories, and the G38 symbolic verification kernel in Lawvere.lean (ANA-051-PFP-SYMGAME). It has no semantic counterpart in the Lawvere master and cannot be safely integrated merely because it compiles."
+      }
+    ]
+  },
+  "candidate_sha": "6a14108331b34088e4d0b54d0195b031bc5c594ff7cfd8e2674df0fe3dc92295",
+  "status": "compiled_candidate",
+  "semantic_coverage": "unverified",
+  "archive_ready": false,
+  "applied": false
+}
