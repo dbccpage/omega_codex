@@ -1,3 +1,4 @@
+import Mathlib
 import Std
 import Init.Data.Rat
 
@@ -1930,3 +1931,138 @@ theorem canonicalExample_has_task_span :
   exact canonicalExample_wellFormed.2.2.1
 
 end SymbolGame.PromptWire.Cochain
+
+
+/-! ## Source: ANA-050-PFP `001_pfp_discrete_cochain_retraction_and_toy_involutions`
+Formal Involution Laws, Non-Authority Invariant, and Odd-Cycle Sign Obstruction.
+AuthorityEffect: None. -/
+
+namespace SymbolGame001
+
+/-! ### Involution Laws for Fermion Sign Cancellation -/
+
+/-- A discrete sign value in {-1, +1}. -/
+inductive Sign : Type
+  | neg : Sign
+  | pos : Sign
+  deriving DecidableEq, Repr
+
+def Sign.toInt : Sign → Int
+  | Sign.neg => -1
+  | Sign.pos => 1
+
+def Sign.negate : Sign → Sign
+  | Sign.neg => Sign.pos
+  | Sign.pos => Sign.neg
+
+/-- A finite signed configuration in the carrier manifold. -/
+structure SignedConfig where
+  id : Nat
+  sign : Sign
+  weight : Nat
+  deriving DecidableEq, Repr
+
+/-- 
+  The 4 Involution Laws defining an ExactCancellation witness:
+    1. involution_law: xi (xi x) = x
+    2. fixed_point_free: xi x != x
+    3. sign_reversing: (xi x).sign = x.sign.negate
+    4. weight_preserving: (xi x).weight = x.weight
+-/
+structure InvolutionWitness (α : Type) [DecidableEq α] (sign : α → Sign) (weight : α → Nat) where
+  xi : α → α
+  involution_law : ∀ x, xi (xi x) = x
+  fixed_point_free : ∀ x, xi x ≠ x
+  sign_reversing : ∀ x, sign (xi x) = (sign x).negate
+  weight_preserving : ∀ x, weight (xi x) = weight x
+
+/-- 
+  Pairwise Cancellation Lemma:
+  In any paired orbit {x, xi(x)}, the signed sum of weights cancels to zero.
+-/
+theorem pair_cancellation (x : SignedConfig) (w : InvolutionWitness SignedConfig (fun c => c.sign) (fun c => c.weight)) :
+    (x.sign.toInt * (x.weight : Int)) + ((w.xi x).sign.toInt * ((w.xi x).weight : Int)) = 0 := by
+  have h_sign := w.sign_reversing x
+  have h_weight := w.weight_preserving x
+  cases h : x.sign with
+  | neg =>
+    have hs : (w.xi x).sign = Sign.pos := by
+      rw [h_sign, h]
+      rfl
+    have hs_val : (w.xi x).sign.toInt = 1 := by rw [hs]; rfl
+    have h_neg : Sign.neg.toInt = -1 := rfl
+    rw [h_neg, hs_val, h_weight]
+    omega
+  | pos =>
+    have hs : (w.xi x).sign = Sign.neg := by
+      rw [h_sign, h]
+      rfl
+    have hs_val : (w.xi x).sign.toInt = -1 := by rw [hs]; rfl
+    have h_pos : Sign.pos.toInt = 1 := rfl
+    rw [h_pos, hs_val, h_weight]
+    omega
+
+/-! ### Non-Authority Invariant -/
+
+/-- 
+  Strict Authority Effect Enum.
+  Only the value `none` is admissible under the Proposal Fidelity Protocol.
+-/
+inductive AuthorityEffect : Type
+  | none : AuthorityEffect
+  deriving DecidableEq, Repr
+
+/-- 
+  A Packet Envelope admitted in the Symbol Game.
+-/
+structure PacketEnvelope where
+  taskId : String
+  authority : AuthorityEffect
+  isAdmitted : Bool
+  deriving DecidableEq, Repr
+
+/-- 
+  Theorem: Non-Authority Invariant.
+  Any validly admitted packet has strictly AuthorityEffect.none.
+  Local packet verification never mints live execution authority.
+-/
+theorem non_authority_invariant (p : PacketEnvelope) (_h : p.isAdmitted = true) :
+    p.authority = AuthorityEffect.none := by
+  cases p.authority
+  rfl
+
+/-! ### Odd-Cycle Sign Obstruction on C3 -/
+
+/-- Discrete gauge sign on a vertex. -/
+inductive GaugeSign : Type
+  | neg : GaugeSign
+  | pos : GaugeSign
+  deriving DecidableEq, Repr
+
+def GaugeSign.toInt : GaugeSign → Int
+  | GaugeSign.neg => -1
+  | GaugeSign.pos => 1
+
+/-- Gauge transformation on an edge (u, v): eta(u) * eta(v). -/
+def edgeGaugeProduct (s_u s_v : GaugeSign) : Int :=
+  s_u.toInt * s_v.toInt
+
+/-- 
+  Theorem: On a 3-cycle C3, no gauge assignment can flip the sign of all 3 edges simultaneously.
+  Any alternating sign gauge requires product of edge signs to be (-1)^3 = -1,
+  but (eta_0 * eta_1) * (eta_1 * eta_2) * (eta_2 * eta_0) = (eta_0)^2 * (eta_1)^2 * (eta_2)^2 = +1.
+-/
+theorem odd_cycle_c3_sign_obstruction
+    (eta0 eta1 eta2 : GaugeSign) :
+    ¬ (edgeGaugeProduct eta0 eta1 = -1 ∧ 
+       edgeGaugeProduct eta1 eta2 = -1 ∧ 
+       edgeGaugeProduct eta2 eta0 = -1) := by
+  intro h
+  rcases h with ⟨h01, h12, h20⟩
+  have h_prod : (edgeGaugeProduct eta0 eta1) * (edgeGaugeProduct eta1 eta2) * (edgeGaugeProduct eta2 eta0) = -1 := by
+    rw [h01, h12, h20]
+    rfl
+  dsimp [edgeGaugeProduct] at h_prod
+  cases eta0 <;> cases eta1 <;> cases eta2 <;> revert h_prod <;> decide
+
+end SymbolGame001

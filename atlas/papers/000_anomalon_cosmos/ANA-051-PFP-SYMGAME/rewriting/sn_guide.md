@@ -100,7 +100,7 @@ After supplying an explicit realization $`\rho(S(n))`$, $`P_j(\rho(S(n)))`$ is t
 
 ## 4. Wire Profiles & Conformance Testing
 
-The flat grammar `sn.ebnf` uses **50 distinct characters**: the 26 lowercase letters and 10 digits of $`\Sigma_{36}`$, the seven punctuation marks `<`, `>`, `[`, `]`, `,`, `-` and `_`, and the seven capitals `N`, `O`, `D`, `E`, `S`, `C`, `T` that occur only in the literal `NON_DESCENT`. The lift and retraction prefixes `u_` and `r_` use the ordinary letters `u` and `r` with an ordinary underscore.
+The flat `sn_presentation` profile in `pfp.ebnf` uses **50 distinct characters**: the 26 lowercase letters and 10 digits of $`\Sigma_{36}`$, the seven punctuation marks `<`, `>`, `[`, `]`, `,`, `-` and `_`, and the seven capitals `N`, `O`, `D`, `E`, `S`, `C`, `T` that occur only in the literal `NON_DESCENT`. The lift and retraction prefixes `u_` and `r_` use the ordinary letters `u` and `r` with an ordinary underscore.
 
 1. **Version 1 Flat Profile (`sn-wire-v1`):**
    - Ground: `<>`
@@ -129,5 +129,5 @@ py -3.12 -m pytest education/002_sn/code/tests/test_sn_audit.py
 ```
 
 The recursive profile is implemented by `sn_audit.py`; it is not a production
-in `sn.ebnf`. `sn_codec.py` normalizes stage numerals such as `u_006<a>` to
+in `pfp.ebnf`. `sn_codec.py` normalizes stage numerals such as `u_006<a>` to
 `u_6<a>`; use the audit codec when exact source spelling must be retained.

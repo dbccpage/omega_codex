@@ -281,7 +281,7 @@ Rewriting over $\Gamma_{38}$ operates across five distinct abstraction strata, f
 |                                                                                                         |
 |  STRATUM 1: LEXICAL STRING REWRITING OVER MONOID                                                        |
 |  * Objects: Words in Sigma_36*, Raw Boundary Delimited Streams                                          |
-|  * Reductions: Semi-Thue string rewriting rules: w_1 => w_2 (Production 22 in mssn.ebnf)                 |
+|  * Reductions: Semi-Thue string rewriting rules: w_1 => w_2 (Production 22 in pfp.ebnf)                 |
 |  * Evaluator: Evaluator::SubstrateParser, Evaluator::BinaryParser                                       |
 |                                                                                                         |
 +---------------------------------------------------------------------------------------------------------+
