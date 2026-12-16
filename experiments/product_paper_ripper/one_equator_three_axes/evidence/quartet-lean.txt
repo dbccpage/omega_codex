@@ -1,4 +1,0 @@
-'Mub6.Quaternionic.within_basis_gram' does not depend on any axioms
-'Mub6.Quaternionic.between_basis_norm' does not depend on any axioms
-'Mub6.Quaternionic.positive_lengths' does not depend on any axioms
-'Mub6.Quaternionic.repeated_axis_control' depends on axioms: [propext]
