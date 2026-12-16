@@ -9,7 +9,7 @@ Usage:
 Rules:
 - Keys come from the repo .env (never printed). Stdlib only, no repo writes except --out.
 - Only cost_class "free" runs by default. "subscription" and "metered" need --allow-paid.
-- max_tokens defaults to the model's published maximum (OpenRouter /models). Reasoning models can spend the
+- max_tokens uses the model's published maximum when the catalog lists one, otherwise 32768. Reasoning models can spend the
   whole cap on hidden reasoning and return empty content; the script reports that instead of hiding it.
 - Ranking below is a preference order (free first, Fugu on top when its quota is open). It is NOT a benchmark.
 AuthorityEffect: None.
@@ -37,6 +37,7 @@ REGISTRY = [
     (8, "qwen/qwen4-35b-a3b", "openrouter", "qwen/qwen4-35b-a3b", "metered", "very cheap; max out 65536"),
     (9, "amazon/ergo-1.0:tee", "openrouter", "amazon/ergo-1.0:tee", "metered", "max out 131072"),
     (10, "deepseek/deepseek-v4-flash-0731", "openrouter", "deepseek/deepseek-v4-flash-0731", "metered", "cheap; reasoning can use entire cap"),
+    (10, "deepseek/deepseek-v4.1-flash-1214", "openrouter", "deepseek/deepseek-v4.1-flash-1214", "metered", "published max_completion_tokens required"),
     (11, "z-ai/glm-5.4", "openrouter", "z-ai/glm-5.4", "metered", "cheap"),
     (12, "meta/muse-ember", "openrouter", "meta/muse-ember", "metered", "paid sibling of the free one"),
     (13, "command-a-plus-05-2026", "cohere", "command-a-plus-05-2026", "metered", "Cohere compat endpoint"),
@@ -77,15 +78,36 @@ def load_env(path: Path) -> dict[str, str]:
     return env
 
 
-def openrouter_max_out(model: str, ctx: ssl.SSLContext) -> int:
+FALLBACK_MAX_TOKENS = 32768
+
+
+def published_max_out(provider: str, model: str, base: str, key: str, ctx: ssl.SSLContext) -> int:
+    """Use the provider's published maximum. Fall back to 32768 when it is absent."""
+    req = urllib.request.Request(
+        base.rstrip("/") + "/models",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+    )
     try:
-        data = json.loads(urllib.request.urlopen("https://openrouter.ai/api/v1/models", timeout=60, context=ctx).read())
-        for m in data["data"]:
-            if m["id"] == model:
-                return int((m.get("top_provider") or {}).get("max_completion_tokens") or 32768)
+        data = json.loads(urllib.request.urlopen(req, timeout=60, context=ctx).read())
     except Exception:
-        pass
-    return 32768
+        return FALLBACK_MAX_TOKENS
+    items = data["data"] if isinstance(data, dict) and "data" in data else data
+    if not isinstance(items, list):
+        return FALLBACK_MAX_TOKENS
+    for m in items:
+        mid = m.get("id") or m.get("name") or ""
+        if mid != model:
+            continue
+        top = m.get("top_provider") or {}
+        raw = (
+            top.get("max_completion_tokens")
+            or m.get("max_completion_tokens")
+            or m.get("max_output_tokens")
+        )
+        if not raw:
+            return FALLBACK_MAX_TOKENS
+        return int(raw)
+    return FALLBACK_MAX_TOKENS
 
 
 def call(entry: tuple, prompt: str, system: str, max_tokens: int, effort: str, env: dict[str, str], timeout: float) -> tuple[str, dict, str]:
@@ -99,8 +121,12 @@ def call(entry: tuple, prompt: str, system: str, max_tokens: int, effort: str, e
     if not key:
         raise RuntimeError(f"{rid}: {keyname} is not set in .env")
     ctx = ssl.create_default_context()
-    if max_tokens <= 0:
-        max_tokens = openrouter_max_out(model, ctx) if provider == "openrouter" else 32768
+    published = published_max_out(provider, model, base, key, ctx)
+    if max_tokens not in (0, published):
+        raise RuntimeError(
+            f"{rid}: refusing max_tokens={max_tokens}; the published maximum is {published}"
+        )
+    max_tokens = published
     messages = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
     payload: dict = {"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens}
     if effort and provider == "openrouter":
@@ -133,7 +159,7 @@ def main() -> int:
     ap.add_argument("--prompt-file", default="")
     ap.add_argument("--system-file", default="")
     ap.add_argument("--out", default="")
-    ap.add_argument("--max-tokens", type=int, default=0, help="0 = model maximum")
+    ap.add_argument("--max-tokens", type=int, default=0, help="must be 0 or the provider's published maximum; 0 selects that maximum")
     ap.add_argument("--reasoning-effort", default="", choices=["", "low", "medium", "high"])
     ap.add_argument("--allow-paid", action="store_true", help="permit subscription/metered models")
     ap.add_argument("--timeout", type=float, default=3500.0)

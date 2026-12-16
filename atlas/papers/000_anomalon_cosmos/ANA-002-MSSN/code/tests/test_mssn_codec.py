@@ -66,8 +66,7 @@ def test_mssn_conformance_cases_roundtrip(mssn_grammar: Grammar):
     cases_path = (
     CODE_DIR.parent.parent
     / "ANA-051-PFP-SYMGAME"
-    / "grammar"
-    / "ANA-002-MSSN"
+    / "rewriting"
     / "mssn_conformance_cases.json"
 )
     cases = json.loads(cases_path.read_text(encoding="utf-8"))

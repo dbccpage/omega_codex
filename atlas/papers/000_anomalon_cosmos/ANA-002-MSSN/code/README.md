@@ -4,7 +4,7 @@
 
 | File | Purpose |
 | :--- | :--- |
-| [`check_mssn.py`](check_mssn.py) | Replays [`../grammar/mssn_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/grammar/ANA-002-MSSN/mssn_conformance_cases.json) against [`../grammar/mssn.ebnf`](../../ANA-051-PFP-SYMGAME/grammar/ANA-002-MSSN/mssn.ebnf) across its 22 public starts; exit 0 on PASS. `verify-strand 010` runs it. |
+| [`check_mssn.py`](check_mssn.py) | Replays [`../grammar/mssn_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/rewriting/mssn_conformance_cases.json) against [`../grammar/mssn.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/mssn.ebnf) across its 22 public starts; exit 0 on PASS. `verify-strand 010` runs it. |
 | [`mssn_codec.py`](mssn_codec.py) | Parse all 22 grammar starts and serialize checked ASTs; `verify-strand 010` round-trips a word through it. |
 | [`mssn_extended_codec.py`](mssn_extended_codec.py) | Explicit old-alphabet inclusion and a noninjective substitution retraction, with ideal information-rate calculations. |
 | [`tests/test_mssn_codec.py`](tests/test_mssn_codec.py) | Codec and conformance tests. |
