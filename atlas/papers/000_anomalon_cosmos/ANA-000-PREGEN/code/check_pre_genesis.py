@@ -30,7 +30,7 @@ HERE = Path(__file__).resolve().parent
 PREGEN_ROOT = HERE.parent
 REPO = _find_repo_root(HERE)
 _PREGEN_GRAMMAR = (
-    PREGEN_ROOT.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-000-PREGEN"
+    PREGEN_ROOT.parent / "ANA-051-PFP-SYMGAME" / "rewriting"
 )
 EBNF_PATH = _PREGEN_GRAMMAR / "pre_genesis.ebnf"
 CASES_PATH = _PREGEN_GRAMMAR / "pre_genesis_conformance_cases.json"

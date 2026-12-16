@@ -2922,7 +2922,7 @@ The 38-glyph inventory is a chosen presentation alphabet:
 \Gamma_{38}=\{a,\ldots,z,0,\ldots,9,<,>\}.
 \]
 
-The [grammar](../../ANA-051-PFP-SYMGAME/grammar/ANA-002-MSSN/mssn.ebnf) declares how its marks may be combined.
+The [grammar](../../ANA-051-PFP-SYMGAME/rewriting/mssn.ebnf) declares how its marks may be combined.
 The alphabet index counts available glyphs; a Genesis stage records admitted
 structure; an MSS row names a proposed capability. These indices are independent.
 The active mathematical account is [Omega Codex Eschaton](../../../atlas/papers/000_genesis/paper.md).

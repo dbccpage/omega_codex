@@ -42,8 +42,7 @@ LEAN4_DIR = MODULE_ROOT / "lean4"
 CASES_PATH = (
     MODULE_ROOT.parent
     / "ANA-051-PFP-SYMGAME"
-    / "grammar"
-    / "ANA-004-WDP"
+    / "rewriting"
     / "wdp_conformance_cases.json"
 )
 

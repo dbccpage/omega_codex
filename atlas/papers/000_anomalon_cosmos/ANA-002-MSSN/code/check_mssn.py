@@ -24,7 +24,7 @@ def _find_repo_root(start: Path) -> Path:
 HERE = Path(__file__).resolve().parent
 REPO = _find_repo_root(HERE)
 _MSSN_GRAMMAR = (
-    HERE.parent.parent / "ANA-051-PFP-SYMGAME" / "grammar" / "ANA-002-MSSN"
+    HERE.parent.parent / "ANA-051-PFP-SYMGAME" / "rewriting"
 )
 MSSN_EBNF_PATH = _MSSN_GRAMMAR / "mssn.ebnf"
 CASES_PATH = _MSSN_GRAMMAR / "mssn_conformance_cases.json"

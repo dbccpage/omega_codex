@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Condensed audio discussions [`01`](../docs/pre_genesis_sources_and_listed_history.md#52-track-01--structure-from-an-external-obstruction), [`02`](../docs/pre_genesis_sources_and_listed_history.md#53-track-02--self-assembly-against-a-metatheoretic-cost-account), [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost), and [`04`](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address); [`../grammar/pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/pre_genesis.ebnf); [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/pre_genesis_conformance_cases.json); [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/README.md); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
+**Sources Integrated:** Condensed audio discussions [`01`](../docs/pre_genesis_sources_and_listed_history.md#52-track-01--structure-from-an-external-obstruction), [`02`](../docs/pre_genesis_sources_and_listed_history.md#53-track-02--self-assembly-against-a-metatheoretic-cost-account), [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost), and [`04`](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address); [`../grammar/pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis.ebnf); [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis_conformance_cases.json); [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
 
 ---
 
@@ -53,7 +53,7 @@ Transcript 04 poses a sharpest containerless question: if the object language ha
 
 ## 4. The `pre_genesis.ebnf` Notation
 
-[`../grammar/pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/pre_genesis.ebnf) is **later host notation** for the inscriptions and lists of inscriptions that appeared in the Pre-Genesis LLM trial transcripts ([`../docs/pre_genesis_primary_sources.md`](../docs/pre_genesis_primary_sources.md)). It was **not** a grammar tested by the original model trials, and parsing a string under it supplies no carrier, transition, or observation predicate.
+[`../grammar/pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis.ebnf) is **later host notation** for the inscriptions and lists of inscriptions that appeared in the Pre-Genesis LLM trial transcripts ([`../docs/pre_genesis_primary_sources.md`](../docs/pre_genesis_primary_sources.md)). It was **not** a grammar tested by the original model trials, and parsing a string under it supplies no carrier, transition, or observation predicate.
 
 It conforms strictly to the EBNF subset of [`check_grammars.py`](../../ANA-003-GEN/code/grammar/check_grammars.py):
 
@@ -67,7 +67,7 @@ The inscription alphabet is four symbols:
 
 $$\Sigma_{\text{pre}} = \{ <, >, a, b \}$$
 
-consisting of two boundary delimiters (`<`, `>`) and two opaque payload glyphs (`a`, `b`). In the recorded LLM trial transcripts, `<b>` never occurs, and `b` occurs only inside `<ab>` ([`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/README.md)). The regime list notation additionally uses braces and commas: `{`, `}`, `,`.
+consisting of two boundary delimiters (`<`, `>`) and two opaque payload glyphs (`a`, `b`). In the recorded LLM trial transcripts, `<b>` never occurs, and `b` occurs only inside `<ab>` ([`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md)). The regime list notation additionally uses braces and commas: `{`, `}`, `,`.
 
 ### 4.2 All Six Productions
 
@@ -93,7 +93,7 @@ payload_glyph = "a" | "b" ;
 
 ### 4.3 Four States Kept Apart
 
-Both [`pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/pre_genesis.ebnf) and [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/README.md) keep the same four syntactic states apart. The non-string ground carrier is not one of them. Parsing does not produce it. `Unit`, `Empty`, byte recognition, relational witnessing, and Boolean report completeness, as separated in [`../paper.md`](../paper.md), are not these four states.
+Both [`pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis.ebnf) and [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md) keep the same four syntactic states apart. The non-string ground carrier is not one of them. Parsing does not produce it. `Unit`, `Empty`, byte recognition, relational witnessing, and Boolean report completeness, as separated in [`../paper.md`](../paper.md), are not these four states.
 
 | State | Status in `pre_genesis.ebnf` | Why the Separation Matters |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ Both [`pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/pre_g
 
 ### 4.5 All 30 Conformance Cases (`PG_001`–`PG_030`)
 
-Every case in [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/grammar/ANA-000-PREGEN/pre_genesis_conformance_cases.json) is replayed by [`../code/check_pre_genesis.py`](../code/check_pre_genesis.py) and tested by [`../code/test/test_pre_genesis_grammar.py`](../code/test/test_pre_genesis_grammar.py):
+Every case in [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis_conformance_cases.json) is replayed by [`../code/check_pre_genesis.py`](../code/check_pre_genesis.py) and tested by [`../code/test/test_pre_genesis_grammar.py`](../code/test/test_pre_genesis_grammar.py):
 
 | Case IDs | Start | Inputs | Expected | Rule Demonstrated |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Every case in [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PF
 
 ### 4.6 Boundary with `genesis.ebnf` and `sn.ebnf`
 
-The Pre-Genesis grammar contains **no event productions**. The `Sigma36` alphabet extensions, the directed cut `<a->b>`, and event productions beginning with `supply("<>")` enter only in [`genesis.ebnf`](../../ANA-003-GEN/docs/primitives__grammar__genesis.ebnf) and [`sn.ebnf`](../../ANA-051-PFP-SYMGAME/grammar/ANA-001-SN/sn.ebnf). Wire-level rewriting strategies over $\Sigma_{\text{pre}}$ (`PG1`–`PG8`) are a host protocol, documented in [`../rewriting/rewriting_strategies_pregen_wire.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN/rewriting_strategies_pregen_wire.md). They are not endogenous laws, and nested certificate packets are not words of this grammar.
+The Pre-Genesis grammar contains **no event productions**. The `Sigma36` alphabet extensions, the directed cut `<a->b>`, and event productions beginning with `supply("<>")` enter only in [`genesis.ebnf`](../../ANA-003-GEN/docs/primitives__grammar__genesis.ebnf) and [`sn.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/sn.ebnf). Wire-level rewriting strategies over $\Sigma_{\text{pre}}$ (`PG1`–`PG8`) are a host protocol, documented in [`../rewriting/rewriting_strategies_pregen_wire.md`](../../ANA-051-PFP-SYMGAME/rewriting/rewriting_strategies_pregen_wire.md). They are not endogenous laws, and nested certificate packets are not words of this grammar.
 
 ### 4.7 List-semantics and certificate controls (`PG_031`–`PG_040`)
 
