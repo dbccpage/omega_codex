@@ -1,0 +1,36 @@
+'Aleph.Discovery.ObserverRelativeNonidentifiability.sampled_presentations_do_not_certify_constancy' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.witness_not_distinguishes_self' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.trivialWitness_distinguishes_nothing' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.transcript_M0' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.transcript_M1' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.transcript_agree' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.forward_changes_M0' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.forward_changes_M1' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.reverse_constant_M0' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.reverse_changes_M1' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.reverse_answer_disagree' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.schema_shape_instantiation' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.no_decoder_from_transcript' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.no_decoder_over_uncoupled_class' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.forward_change_settles_neither_reverse' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.reverse_change_does_not_entail_forward_change' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.reported_distinction_witnessed' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.identifiable_iff' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.not_identifiable_of_two_values' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.not_witness_identifiable_of_distinguishable' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.witness_identifiable_of_identifiable' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.residual_empty_of_empty_class' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_class_not_identifiable' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.singleton_class_identifiable' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.transcript_residual_not_identifiable' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.witness_identifiable_not_exact' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.M1_coupled' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.M0_not_coupled' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.coupled_transcript_identifiable' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_extension_completes_of_identifiable' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.constant_cost_every_completion_minimum' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_after_no_completion' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.total_relation_trivializes' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.one_bit_receipt_separates_pair' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.constant_receipt_fails' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.one_bit_cannot_separate_three' depends on axioms: [propext]

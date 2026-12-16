@@ -1,60 +1,106 @@
-# Omega Codex
+# Staging receipt — ObserverRelativeNonidentifiability (slice 2)
 
-Genesis to Cosmos studies: one home for the developing account of marks, questions, judgment, witnessing, difference, and persistence.
+AuthorityEffect: None. **Nothing pushed.** Main pin
+`d54ac5a1afea9b48b35f5f01d1b70d388d4c21af`; toolchain
+`leanprover/lean4:v4.33.0` (repo pin), also checked under v4.35.0.
 
-## New here?
+## Staged tree (mirrors repo paths)
 
-[U1 Genesis](atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/README.md) brings together the historical lessons and the reconstruction. Its [beginner wiki](atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/start_here/README.md) teaches each idea through a toy you can hold, then gives the project's exact statement, its status and its limits. It needs no mathematics beyond school arithmetic.
+- `fm/lean/Aleph/0.2.3.1.7.ObserverRelativeNonidentifiability.lean` —
+  new module, 638 lines, namespace
+  `Aleph.Discovery.ObserverRelativeNonidentifiability`, **no imports**
+  (core/Init only), no `sorry`/`admit`/`axiom`/`native_decide`/`Float`,
+  `set_option autoImplicit false`. Address `0.2.3.1.7` is a proposal.
+- `fm/lean/Aleph.lean` — verbatim copy of fetched aggregate
+  (`../raw/Aleph.lean.txt`, 578 lines) plus exactly one line after
+  `0.2.3.1.6.Diagnostics` (line 67):
+  `import Aleph.«0.2.3.1.7.ObserverRelativeNonidentifiability»`.
+  Verified: `diff` against fetched aggregate = that single added line.
+  Aggregate itself not compiled (exact-tree build fenced; 480 owner
+  modules not staged locally).
+- `fm/lean/docs/observer-relative-nonidentifiability/check_observer_nonident.py`
+  — exact controls (location is a proposal; no Aleph controls convention
+  recovered in slice 1, so staged in the sibling `docs/` folder).
+- `fm/lean/docs/observer-relative-nonidentifiability/AXIOM_AUDIT.txt` —
+  `#print axioms` output, 4.33.0 (byte-identical under 4.35.0).
+- `CROSSWALK.md` (this folder, not a repo path) — 14 claims,
+  relationship vs verification status separate, counterexample search.
+- `README.md` — this receipt (not a repo path).
 
-## Setup and review
+## Theorems (36)
 
-[CONTRIBUTING.md](CONTRIBUTING.md) gives the local Lean and Rust commands and our user–Codex–friend review loop. We preserve existing files, agree one bounded reconstruction slice before implementing it, and review its result before moving on. The approved mirror and quotient slices and the deferred proposals are recorded there; each completed slice returns to discussion before further reconstruction.
+C2: `sampled_presentations_do_not_certify_constancy`.
+C4: `witness_not_distinguishes_self`, `trivialWitness_distinguishes_nothing`,
+`reported_distinction_witnessed`.
+C5/C14: `transcript_M0`, `transcript_M1`, `transcript_agree`,
+`forward_changes_M0`, `forward_changes_M1`, `reverse_constant_M0`,
+`reverse_changes_M1`, `reverse_answer_disagree`,
+`schema_shape_instantiation`, `no_decoder_from_transcript`,
+`no_decoder_over_uncoupled_class`.
+C3: `forward_change_settles_neither_reverse`,
+`reverse_change_does_not_entail_forward_change`.
+C7: `identifiable_iff`, `not_identifiable_of_two_values`,
+`not_witness_identifiable_of_distinguishable`,
+`witness_identifiable_of_identifiable`, `residual_empty_of_empty_class`,
+`empty_class_not_identifiable`, `singleton_class_identifiable`,
+`transcript_residual_not_identifiable`, `witness_identifiable_not_exact`.
+Coupling boundary: `M1_coupled`, `M0_not_coupled`,
+`coupled_transcript_identifiable`.
+C9 (definition + degenerates, sharp theorem OPEN):
+`empty_extension_completes_of_identifiable`,
+`constant_cost_every_completion_minimum`, `empty_after_no_completion`,
+`total_relation_trivializes`.
+C10: `one_bit_receipt_separates_pair`, `constant_receipt_fails`,
+`one_bit_cannot_separate_three`.
 
-## Current research map
+Definitions/structures: `DirectedPresentation`, `sampledForward`,
+`WitnessProcedure`, `neWitness`, `trivialWitness`, `ForwardValue`,
+`ReverseValue`, `FiniteModel`, `transcript`, `reverseAnswer`,
+`reverseChanges`, `forwardChanges`, `M0`, `M1`, `Residual`,
+`Identifiable`, `WitnessIdentifiable`, `Coupled`, `CompletionProblem`,
+`Completes`, `IsMinimumCompletion`, `CompletesUpTo`.
 
-The **[Finite to Continuum monograph](experiments/ana_000_to_continuum/paper.md)** starts with two marks on a sheet, derives what survives finite refinement, and tests when all the readings have one actual state. Its [claim ledger](experiments/ana_000_to_continuum/paper_claim_ledger.md) connects each proof and countermodel to its source.
+## Receipts (commands run from `stage/`)
 
-The [research map and adversarial review](dag/derivations/01_pregenesis/foundation_notes/research_map.md) collects the current repository inventory, the idea DAG rooted at `<>`, legacy source links, and proposed paths. It distinguishes checked results from additional admissions and open witnessing obligations. The map now includes the checked quotient bridge and its information-loss limits. The proposed two-position C2 torsor bridge remains deferred.
+```
+~/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean \
+  fm/lean/Aleph/0.2.3.1.7.ObserverRelativeNonidentifiability.lean   # exit 0
+~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean \
+  fm/lean/Aleph/0.2.3.1.7.ObserverRelativeNonidentifiability.lean   # exit 0
+diff <4.33.0 axiom output> <4.35.0 axiom output>                    # identical
+python3 fm/lean/docs/observer-relative-nonidentifiability/check_observer_nonident.py
+# PASS 65642 exact checks; uncoupled=NOT-IDENTIFIABLE coupled=IDENTIFIABLE residual=[0, 1]
+diff ../raw/Aleph.lean.txt fm/lean/Aleph.lean   # exactly one added import line
+```
 
-## Zero-equivalence and specified preservation
+- Axiom census reconciled: 36 theorems in source = 36 `#print axioms`
+  lines = 36 unique = 36 output lines. Profile: **28 axiom-free,
+  8 `[propext]`** (`schema_shape_instantiation`,
+  `no_decoder_from_transcript`, `empty_class_not_identifiable`,
+  `singleton_class_identifiable`, `coupled_transcript_identifiable`,
+  `empty_after_no_completion`, `constant_receipt_fails`,
+  `one_bit_cannot_separate_three`), 0 `sorryAx`, no `Classical.choice`,
+  no `Quot.sound`.
+- Import boundary: module has zero import lines, so no forbidden root
+  (`Mathlib`, `Batteries`, `Aesop`, …) and no unresolved `Aleph.*` import
+  can occur; grep clean. The one aggregate import added resolves to the
+  staged file by construction.
+- Controls scope: exhaustive over 16 finite `Bool→Bool` models, all
+  2^16 admissible subsets (C7 criterion), all decoders/receipts for pair
+  and three-value cases, C9 degenerates. Able to fail: mutant with
+  `M1` reverse flattened exits 1 at reverse-disagreement assertion.
+  Positive detection: coupled subclass flips verdict to IDENTIFIABLE.
+  Controls verify finite scope only; general-type theorems are
+  kernel-checked, not Python-checked.
 
-The [zero-equivalence report](dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md) records the new 62-theorem Lean slice. E is the largest identification relation preserving its declared zero-status; exact values and named readouts have separate descent conditions. Four finite cases, an isolated-edge counterexample, relabeling invariance, and a continuation comparison expose the limits of this characterization. Its [dependency receipt](dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json) permits only `propext` and `Quot.sound`. The next discussion will adversarially review the coarsest-identification theorem and the four-case classification.
+## Fences / not done
 
-## Approved mirror investigation
-
-The [mirror non-identification slice](dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md) now constructs two models with identical accessible presentation relations and different referent assignments. It proves that an observation-only decoder cannot answer both identity targets correctly, and characterizes when a supplied additional observation suffices. Its 19 Lean theorems and finite code example keep the availability of that extra observation explicit. The result is ready for our next review; it does not authorize a further reconstruction slice.
-
-## Start here
-
-Our current focus is **whether difference can be primary while the identities of its participants remain secondary**.
-
-The [symmetric primitive difference investigation](dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md) now proves that a symmetric two-position relation has a nonconstant, swap-invariant binary distinction while lacking an invariant unary side-labeling into a trivially acted-on Boolean output. Its unique counterpart operation does not privilege either participant. The generic equivalence between irreflexivity and universal relational soundness is checked directly.
-
-The [Lean module](fm/lean/PrimitiveDifference.lean) contains 26 checked theorems and uses Lean core only. A separately admitted transition records a refusal bit; the static relation does not force that behavior. Whether structural obstruction itself deserves the name witnessing remains open.
-
-The earlier [discussion of questions and judgment](dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md) preserves the candidate with two admitted items and one unary question, followed by the user's challenge that a performed judgment may already assume witnessing. Its formal separability result does not by itself establish an executing or registering subsystem.
-
-## Normal-form contracts
-
-The simplex normal-form contracts and diagrams live in [`omega_engine_normal_forms/`](omega_engine_normal_forms/README.md). The tree comes from `simplex-normal-forms` commit `17a9adfd`. Contract file bytes match that commit. The Rust port that reads them is [`code/rust/src/checks/normal_forms`](code/rust/src/checks/normal_forms); the source Python is kept as an archive copy in [`atlas/papers/080_simplex_normal_forms_source/code/python/`](atlas/papers/080_simplex_normal_forms_source/code/python). AuthorityEffect is None.
-
-## Existing evidence
-
-[Atlas](atlas/atlas.md) · [Claim ledger](atlas/atlas_claim_ledger.md) · [Change log and paper inventory](atlas/atlas_change_log.md).
-
-The [Atlas seed audit claim](atlas/atlas_claim_ledger.md#der-20) describes DER-20 and links to the exact 25-prompt protocol, nine independent conversation histories, model answers, raw requests and responses, source-development transcript, and a response-by-response audit. The run used GPT-6.1 Sol through OpenRouter. Its results concern that finite run and its explicit constructions; no global minimum or physical-universe claim follows.
-
-The [DER-20 migration record](dag/derivations/01_pregenesis/der_20_seed_audit/migration.md) describes source custody, the frozen archive, and the offline verification command.
-
-The [PR 1 review response](dag/derivations/01_pregenesis/der_20_seed_audit/pr1_review_response.md) records the verification repairs and the limit of the first-publication provenance anchor.
-
-## Research discipline
-
-- Record what is supplied, what is admitted, and what follows under those admissions.
-- Keep constructions, witnessed acts, and philosophical existence claims distinct.
-- Specify the task, allowed alternatives, and comparison rule before claiming a minimum.
-- Count capabilities and assumptions even when an encoding combines them into fewer fields.
-- State which change a distinction must survive before claiming persistence.
-- Develop new Genesis study material here. Treat the earlier PFP location and the 19L57G1 implementation as provenance and references; claims about their current code require a fresh source check.
-
-This repository begins with the study record. It does not yet implement or verify a Genesis-to-Cosmos theory.
+- Joint co-import with owner modules not run: owners' dependencies
+  (`FiniteDecoder`, `PrimitiveDifference`, `Reports`, `Refinement`,
+  `Observation`, `ReportFiberDescent`, `InstitutionRecovery`, …) were not
+  fetched in slice 1, so owners are not locally compilable here.
+  Instantiation is standalone; relationship to owners is statement-level.
+- Exact-tree `lake build Aleph` not run; aggregate staged, not compiled.
+- C9 sharp minimum theorem OPEN (missing Terms in CROSSWALK/module §7);
+  C8 irreducibility OPEN; C1/C11/C12-product/C13 not formalized.
+- Address and controls location are proposals for Jeremy.
