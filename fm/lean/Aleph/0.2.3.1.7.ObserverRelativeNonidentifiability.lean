@@ -1,3 +1,5 @@
+import Aleph.«0.0.0.0.3.Obstruction»
+
 /-!
 # Aleph.Discovery.ObserverRelativeNonidentifiability
 
@@ -26,9 +28,21 @@ separately from verification status in the staging crosswalk):
   proves the finite directed instantiation and packages its hypotheses in
   exactly the CapabilityAdequacy shape (`schema_shape_instantiation`:
   observe := transcript, profile := reverseAnswer, models := [M0, M1]).
-  It imports no owner: each owner pulls dependencies not staged with this
-  slice, so joint co-import is fenced in the staging receipt, and the
-  instantiation is verified standalone, core-only.
+  The no-decoder conclusions are specializations of the canonical owner
+  `Aleph.Obstruction.O_blocks_factors`, imported here
+  (`Aleph.«0.0.0.0.3.Obstruction»`): `no_decoder_over_uncoupled_class` is
+  that theorem at pi := transcript, need := reverseAnswer, pair `M0`/`M1`;
+  `no_decoder_from_transcript` and `constant_receipt_fails` are the same
+  specialization over the subtype of models in `[M0, M1]` (report
+  `fun m => transcript m.1`, resp. `fun m => (transcript m.1, bit)`).
+  The owner's dependency closure (`0.0.0.0.0.Mark` ← `0.0.0.0.1.Relation`
+  ← `0.0.0.0.2.Reports` ← `0.0.0.0.3.Obstruction`) was fetched and
+  compiled locally under both toolchains for this repair; the remaining
+  owners (CapabilityAdequacy, MirrorNonIdentification, ObserverBridge,
+  FiberDescent, ObserverCompletion) are still not imported — their
+  dependencies are not staged with this slice, so co-import with them
+  remains fenced in the staging crosswalk, and their relationship to this
+  module is statement-level only.
 - `Aleph.Discovery.FiberDescent.one_bit_side_insufficient`
   (`0.2.3.1.3.FiberDescent`) already refutes naive one-bit universality:
   no single `Bool` side record repairs the constant report on `Fin 3`
@@ -37,13 +51,26 @@ separately from verification status in the staging crosswalk):
 - Panel-covering completion is owned by
   `CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved`
   (`0.2.4.11.0.ObserverCompletion`). Minimum-cost completion (C9) is not
-  owned and is not proved here: only its definition shape and degenerate
-  controls are formalized. Missing Terms for a sharp theorem: a cost
-  function with an attainment principle (finite extension family, or
-  `Nat`-valued cost with a nonempty completing set), the permitted
-  witness-extension family, and a reverse-view witness relation that is
-  an equivalence and separates the queried values. Without those, C9 is
-  OPEN; see the degenerate controls in §7.
+  owned. What is proved here (§7): the definition shape with the original
+  admissible class and a restriction field (extensions cannot introduce
+  new models, so a completing residual introduces no new answer values
+  and empty original evidence admits no completion); conditional minimum
+  existence — if some extension completes, a minimum-cost completing
+  extension exists for `Nat` cost, by well-ordering
+  (`exists_minimum_completion_of_exists_completing`, classical axioms
+  audited below); and non-uniqueness of the minimum in general
+  (`minimum_completion_not_unique`: constant cost, two distinct minima on
+  the `M0`/`M1` pair). Still OPEN for a sharp C9: existence of a
+  completing extension in a permitted family (not implied by anything
+  here), a cost that separates extensions (without it "the smallest
+  witness" is not unique, as just shown), and a reverse-view witness
+  relation that is an equivalence and separates the queried values for
+  the quotient reading. The former `empty_extension_completes_of_identifiable`
+  was removed in this repair: as stated it was the identity
+  `Identifiable (admissibleAfter w₀) → Completes w₀`; its substantive
+  replacement is `completing_extension_restricts_of_not_identifiable`
+  (a completing extension of a non-identifiable query must actually
+  exclude some originally admissible model).
 
 Residue formalized here:
 
@@ -63,12 +90,22 @@ Residue formalized here:
    class, with the exact criterion: identifiable (singleton residual)
    iff the admissible class is nonempty and the answer is constant on
    it. Empty class: residual empty, not identifiable, although agreement
-   is vacuous. Two distinguishable residual values block both exact and
+   is vacuous. Witness agreement (`WitnessAgrees`: no two residual values
+   distinguished) is therefore kept separate from witness-relative
+   identifiability (`WitnessIdentifiable`: nonempty admissible class and
+   agreement), so inconsistent evidence is not witness-identifiable
+   either (`inconsistent_evidence_not_witness_identifiable`). Two
+   distinguishable residual values block both exact and
    witness-relative identifiability; an incomplete witness can make a
-   two-value residual witness-identifiable without exact identifiability.
-5. (C10) Fixed-pair one-bit receipt sufficiency and constant-receipt
+   nonempty two-value residual witness-identifiable without exact
+   identifiability.
+5. (C9, conditional) Completion problems carry the original admissible
+   class and a restriction field; conditional minimum existence for
+   `Nat` cost and a two-minima non-uniqueness countermodel. Existence of
+   a completing extension and uniqueness of a minimum are not claimed.
+6. (C10) Fixed-pair one-bit receipt sufficiency and constant-receipt
    failure; three distinct reverse values defeat any one-bit receipt.
-6. Boundary: adding a coupling law (reverse view a function of the
+7. Boundary: adding a coupling law (reverse view a function of the
    forward presentation) restores identifiability on the same transcript.
    The absence of coupling in C5 is load-bearing.
 
@@ -228,8 +265,11 @@ the owned general schema
 (observe := transcript, profile := reverseAnswer, models := [M0, M1],
 same observation, different profile). Relationship recorded here;
 verification of the conclusion for this instantiation is
-`no_decoder_from_transcript` below, proved standalone because the owner
-module's dependencies are not staged with this slice. -/
+`no_decoder_from_transcript` below, a specialization of the canonical
+owner `Aleph.Obstruction.O_blocks_factors` (imported); the
+CapabilityAdequacy module itself is not imported (its dependencies are
+not staged with this slice), so that relationship remains
+statement-level. -/
 theorem schema_shape_instantiation :
     M0 ∈ [M0, M1] ∧ M1 ∈ [M0, M1]
       ∧ transcript M0 = transcript M1
@@ -237,27 +277,33 @@ theorem schema_shape_instantiation :
   ⟨by simp, by simp, rfl, by decide⟩
 
 /-- C5/C14, exact finite form: no decoder from A's transcript recovers
-B's reverse answer on the declared pair. -/
+B's reverse answer on the declared pair. Specialization of the canonical
+owner `Aleph.Obstruction.O_blocks_factors` over the subtype of models in
+`[M0, M1]` (report `fun m => transcript m.1`, demand
+`fun m => reverseAnswer m.1`, obstructing pair `M0`/`M1`); the general
+schema is the owner's, only the pair data is supplied here. -/
 theorem no_decoder_from_transcript :
     ¬ ∃ decode : ForwardValue × ForwardValue → ReverseValue,
       ∀ m ∈ [M0, M1], decode (transcript m) = reverseAnswer m := by
   rintro ⟨decode, h⟩
-  have h0 := h M0 (by simp)
-  have h1 := h M1 (by simp)
-  rw [transcript_agree] at h0
-  exact reverse_answer_disagree (h0.symm.trans h1)
+  exact Aleph.Obstruction.O_blocks_factors
+    (fun m : {m : FiniteModel // m ∈ [M0, M1]} => transcript m.1)
+    (fun m : {m : FiniteModel // m ∈ [M0, M1]} => reverseAnswer m.1)
+    (a := ⟨M0, by simp⟩) (b := ⟨M1, by simp⟩)
+    ⟨transcript_agree, reverse_answer_disagree⟩
+    ⟨decode, fun m => h m.1 m.2⟩
 
 /-- Stronger form over the whole uncoupled finite model class: no decoder
 from the transcript recovers the reverse answer for every finite model.
-The pair `M0`/`M1` already blocks it. -/
+The pair `M0`/`M1` already blocks it. This is exactly the canonical
+owner `Aleph.Obstruction.O_blocks_factors` at pi := transcript,
+need := reverseAnswer: `Factors transcript reverseAnswer` is
+definitionally the decoder existence negated here. -/
 theorem no_decoder_over_uncoupled_class :
     ¬ ∃ decode : ForwardValue × ForwardValue → ReverseValue,
-      ∀ m : FiniteModel, decode (transcript m) = reverseAnswer m := by
-  rintro ⟨decode, h⟩
-  have h0 := h M0
-  have h1 := h M1
-  rw [transcript_agree] at h0
-  exact reverse_answer_disagree (h0.symm.trans h1)
+      ∀ m : FiniteModel, decode (transcript m) = reverseAnswer m :=
+  Aleph.Obstruction.O_blocks_factors transcript reverseAnswer
+    (a := M0) (b := M1) ⟨transcript_agree, reverse_answer_disagree⟩
 
 /-! ## 4. Forward change vs reverse change (C3) -/
 
@@ -308,13 +354,23 @@ def Identifiable {M Y : Type} (admissible : M → Prop) (answer : M → Y) :
     Prop :=
   ∃ y, ∀ z, Residual admissible answer z ↔ z = y
 
-/-- Witness-relative identifiability: no two residual values are
-distinguished by the supplied witness procedure. Weaker than exact
-identifiability when the witness is incomplete. -/
-def WitnessIdentifiable {M Y : Type} (w : WitnessProcedure Y)
+/-- Witness agreement: no two residual values are distinguished by the
+supplied witness procedure. This is agreement only: on an empty
+admissible class (inconsistent evidence) it holds vacuously, so by
+itself it is not identifiability of anything. -/
+def WitnessAgrees {M Y : Type} (w : WitnessProcedure Y)
     (admissible : M → Prop) (answer : M → Y) : Prop :=
   ∀ y z, Residual admissible answer y → Residual admissible answer z →
     ¬ w.distinguishes y z
+
+/-- Witness-relative identifiability: the admissible class is nonempty
+and the residual values agree at the witness's resolution. The
+nonemptiness conjunct separates identifiability from vacuous agreement
+on inconsistent evidence, matching `Identifiable` / `identifiable_iff`.
+Weaker than exact identifiability when the witness is incomplete. -/
+def WitnessIdentifiable {M Y : Type} (w : WitnessProcedure Y)
+    (admissible : M → Prop) (answer : M → Y) : Prop :=
+  (∃ m, admissible m) ∧ WitnessAgrees w admissible answer
 
 /-- C7 criterion, exact form: identifiable iff the admissible class is
 nonempty and the answer is constant on it. The nonemptiness conjunct is
@@ -355,14 +411,16 @@ theorem not_witness_identifiable_of_distinguishable {M Y : Type}
     {y z : Y} (hy : Residual admissible answer y)
     (hz : Residual admissible answer z) (hyz : w.distinguishes y z) :
     ¬ WitnessIdentifiable w admissible answer :=
-  fun h => h y z hy hz hyz
+  fun h => h.2 y z hy hz hyz
 
 /-- Exact identifiability implies witness-relative identifiability for
-every witness procedure, by irreflexivity. -/
+every witness procedure: nonemptiness comes from the singleton residual
+(`identifiable_iff`), agreement from irreflexivity. -/
 theorem witness_identifiable_of_identifiable {M Y : Type}
     (w : WitnessProcedure Y) {admissible : M → Prop} {answer : M → Y}
     (h : Identifiable admissible answer) :
     WitnessIdentifiable w admissible answer := by
+  refine ⟨((identifiable_iff admissible answer).mp h).1, ?_⟩
   obtain ⟨y, hy⟩ := h
   intro a b ha hb hdist
   have ha' : a = y := (hy a).mp ha
@@ -388,6 +446,41 @@ theorem empty_class_not_identifiable {M Y : Type}
   rw [identifiable_iff]
   rintro ⟨⟨m, hm⟩, _⟩
   exact hempty m hm
+
+/-- Edge case, empty admissible class: witness agreement holds, but only
+vacuously — there are no residual values to distinguish. Agreement is
+not identifiability. -/
+theorem empty_class_witness_agrees {M Y : Type} (w : WitnessProcedure Y)
+    {admissible : M → Prop} {answer : M → Y}
+    (hempty : ∀ m, ¬ admissible m) :
+    WitnessAgrees w admissible answer :=
+  fun y _ hy _ _ => residual_empty_of_empty_class hempty y hy
+
+/-- Edge case: an empty admissible class is not witness-identifiable for
+any witness procedure, despite vacuous agreement. Inconsistent evidence
+identifies nothing, at any resolution. -/
+theorem empty_class_not_witness_identifiable {M Y : Type}
+    (w : WitnessProcedure Y) {admissible : M → Prop} {answer : M → Y}
+    (hempty : ∀ m, ¬ admissible m) :
+    ¬ WitnessIdentifiable w admissible answer :=
+  fun h => match h.1 with
+    | ⟨m, hm⟩ => hempty m hm
+
+/-- Inconsistent evidence, stated as one distinct verdict: the residual
+is empty, witness agreement holds vacuously, and yet the query is
+neither exactly nor witness-relatively identifiable. The three
+components must not be conflated. -/
+theorem inconsistent_evidence_not_witness_identifiable {M Y : Type}
+    (w : WitnessProcedure Y) {admissible : M → Prop} {answer : M → Y}
+    (hempty : ∀ m, ¬ admissible m) :
+    (∀ y, ¬ Residual admissible answer y)
+      ∧ WitnessAgrees w admissible answer
+      ∧ ¬ WitnessIdentifiable w admissible answer
+      ∧ ¬ Identifiable admissible answer :=
+  ⟨residual_empty_of_empty_class hempty,
+    empty_class_witness_agrees w hempty,
+    empty_class_not_witness_identifiable w hempty,
+    empty_class_not_identifiable hempty⟩
 
 /-- Edge case, singleton admissible class: identifiable. -/
 theorem singleton_class_identifiable {M Y : Type} (m₀ : M)
@@ -421,9 +514,10 @@ theorem transcript_residual_not_identifiable :
     (by show ReverseValue.u ≠ ReverseValue.v; decide)
 
 /-- Boundary: witness-relative identifiability does not imply exact
-identifiability. The same two-value residual is identifiable relative to
-the trivial (incomplete) witness. The witness relation is a load-bearing
-Term in C7/C9 quotient readings. -/
+identifiability. The same nonempty two-value residual is identifiable
+relative to the trivial (incomplete) witness: nonemptiness is supplied
+by `M0`, agreement by the witness distinguishing nothing. The witness
+relation is a load-bearing Term in C7/C9 quotient readings. -/
 theorem witness_identifiable_not_exact :
     WitnessIdentifiable (trivialWitness ReverseValue)
         (fun m : FiniteModel => transcript m = (.visible, .hidden))
@@ -431,7 +525,8 @@ theorem witness_identifiable_not_exact :
       ∧ ¬ Identifiable
           (fun m : FiniteModel => transcript m = (.visible, .hidden))
           reverseAnswer :=
-  ⟨fun _ _ _ _ h => h, transcript_residual_not_identifiable.2.2.1⟩
+  ⟨⟨⟨M0, transcript_M0⟩, fun _ _ _ _ h => h⟩,
+    transcript_residual_not_identifiable.2.2.1⟩
 
 /-! ## 6. Coupling boundary: adding the missing law restores identifiability -/
 
@@ -470,18 +565,27 @@ theorem coupled_transcript_identifiable :
     show a.reverse true = b.reverse true
     rw [hca true, hcb true, hfa, hfb]
 
-/-! ## 7. Completion: definition shape and degenerate controls (C9, OPEN) -/
+/-! ## 7. Completion: restriction, conditional minimum, degenerates (C9)
 
-/-- Completion problem shape. All three Terms are explicit fields because
-the source fixes none of them: the witness-extension family `W`, its
-`cost`, and how each extension restricts the admissible class
-(`admissibleAfter`). A sharp minimum theorem additionally needs an
-attainment principle and a separating equivalence for the quotient
-reading; neither is supplied here, so no minimum theorem is claimed. -/
+Conditional minimum existence for `Nat` cost is proved below; existence
+of a completing extension, uniqueness of a minimum, and the quotient
+reading remain open / refuted as stated in the header. -/
+
+/-- Completion problem shape. All Terms are explicit fields because the
+source fixes none of them: the original admissible class `admissible`,
+the witness-extension family `W`, its `cost`, how each extension
+restricts the admissible class (`admissibleAfter`), and the restriction
+law `restricts`: every model admissible after an extension was already
+admissible before it. Extensions therefore cannot introduce new models
+(or, by `residual_after_subset`, new answer values); without the
+`admissible`/`restricts` fields an "extension" could complete a query
+by fiat, replacing the model class instead of restricting it. -/
 structure CompletionProblem (M Y W : Type) where
+  admissible : M → Prop
   answer : M → Y
   cost : W → Nat
   admissibleAfter : W → M → Prop
+  restricts : ∀ w m, admissibleAfter w m → admissible m
 
 /-- An extension completes the query when the residual after it is a
 singleton. Note this already excludes the empty residual: inconsistent
@@ -494,14 +598,126 @@ def IsMinimumCompletion {M Y W : Type} (P : CompletionProblem M Y W)
     (w : W) : Prop :=
   Completes P w ∧ ∀ w', Completes P w' → P.cost w ≤ P.cost w'
 
-/-- Degenerate control: if the query is already identifiable and the empty
-extension restricts nothing, the empty extension completes. Minimum-cost
-questions are trivial exactly when there is nothing to complete. -/
-theorem empty_extension_completes_of_identifiable {M Y W : Type}
-    (P : CompletionProblem M Y W) (w₀ : W)
-    (h : Identifiable (P.admissibleAfter w₀) P.answer) :
-    Completes P w₀ :=
-  h
+/-- Restriction, at residual level: every answer value realizable after
+an extension was already realizable before it. No extension introduces
+a new answer value; in particular a completing extension's singleton
+residual is a value the original evidence already allowed
+(`completing_no_new_answer_values`). -/
+theorem residual_after_subset {M Y W : Type} (P : CompletionProblem M Y W)
+    (w : W) (y : Y) :
+    Residual (P.admissibleAfter w) P.answer y →
+      Residual P.admissible P.answer y :=
+  fun ⟨m, hm, hmy⟩ => ⟨m, P.restricts w m hm, hmy⟩
+
+/-- A completing extension introduces no new answer values: its unique
+residual value already lies in the original residual. Completion
+selects among originally possible answers; it does not create one. -/
+theorem completing_no_new_answer_values {M Y W : Type}
+    (P : CompletionProblem M Y W) {w : W} (_hw : Completes P w) (y : Y)
+    (hy : Residual (P.admissibleAfter w) P.answer y) :
+    Residual P.admissible P.answer y :=
+  residual_after_subset P w y hy
+
+/-- Empty original evidence admits no completion: if the original
+admissible class is empty, the restriction law makes every
+after-extension class empty, and an empty residual is not a singleton.
+Inconsistent evidence cannot be completed by restriction, at any cost.
+This is the completion form of `inconsistent_evidence_not_witness_identifiable`'s
+verdict, now derived from the original class rather than assumed of
+each extension separately (cf. `empty_after_no_completion`). -/
+theorem empty_original_no_completion {M Y W : Type}
+    (P : CompletionProblem M Y W)
+    (hempty : ∀ m, ¬ P.admissible m) (w : W) :
+    ¬ Completes P w :=
+  empty_class_not_identifiable
+    (fun m hm => hempty m (P.restricts w m hm))
+
+/-- Substantive replacement for the removed identity theorem
+`empty_extension_completes_of_identifiable` (which merely unfolded
+`Completes`): if the query is not already identifiable on the original
+class, any completing extension must actually exclude at least one
+originally admissible model. A no-restriction extension cannot complete
+a non-identifiable query; completion, when it happens, is earned by
+restriction, not by relabeling. -/
+theorem completing_extension_restricts_of_not_identifiable {M Y W : Type}
+    (P : CompletionProblem M Y W) {w : W} (hw : Completes P w)
+    (hnot : ¬ Identifiable P.admissible P.answer) :
+    ∃ m, P.admissible m ∧ ¬ P.admissibleAfter w m := by
+  apply Classical.byContradiction
+  intro hnone
+  apply hnot
+  have hw' := (identifiable_iff (P.admissibleAfter w) P.answer).mp hw
+  rw [identifiable_iff]
+  refine ⟨?_, fun a b ha hb => ?_⟩
+  · obtain ⟨m, hm⟩ := hw'.1
+    exact ⟨m, P.restricts w m hm⟩
+  · have ha' : P.admissibleAfter w a :=
+      Classical.byContradiction fun hna => hnone ⟨a, ha, hna⟩
+    have hb' : P.admissibleAfter w b :=
+      Classical.byContradiction fun hnb => hnone ⟨b, hb, hnb⟩
+    exact hw'.2 a b ha' hb'
+
+/-- Conditional minimum existence (C9, attainment half): for `Nat` cost,
+if some extension completes, then a minimum-cost completing extension
+exists, by well-ordering of `Nat` (strong recursion on an attained
+completing cost, with a classical case split on whether a cheaper
+completing extension exists; axioms audited below). This does not
+show a completing extension exists in any permitted family, and it does
+not show the minimum is unique (`minimum_completion_not_unique`). -/
+theorem exists_minimum_completion_of_exists_completing {M Y W : Type}
+    (P : CompletionProblem M Y W)
+    (h : ∃ w, Completes P w) :
+    ∃ w, IsMinimumCompletion P w := by
+  classical
+  obtain ⟨w₀, hw₀⟩ := h
+  have key : ∀ n, ∀ w, Completes P w → P.cost w = n →
+      ∃ u, IsMinimumCompletion P u := fun n =>
+    Nat.strongRecOn n (fun n ih w hw hcost => by
+      by_cases hex : ∃ w', Completes P w' ∧ P.cost w' < P.cost w
+      · obtain ⟨w', hw', hlt⟩ := hex
+        exact ih (P.cost w') (hcost ▸ hlt) w' hw' rfl
+      · refine ⟨w, hw, fun w' hw' => ?_⟩
+        apply Nat.le_of_not_gt
+        intro hgt
+        exact hex ⟨w', hw', hgt⟩)
+  exact key (P.cost w₀) w₀ hw₀ rfl
+
+/-- Concrete completion problem on the `M0`/`M1` transcript class: the
+two extensions (`false`/`true`) restrict to `M0`-only / `M1`-only, both
+at constant cost `0`. Both complete, so this also witnesses that the
+hypothesis of `exists_minimum_completion_of_exists_completing` is
+realizable on the C5 class — by restriction to a singleton, not by
+introducing models (`restricts` holds by construction). -/
+def pairCompletionProblem : CompletionProblem FiniteModel ReverseValue Bool where
+  admissible m := transcript m = (.visible, .hidden)
+  answer := reverseAnswer
+  cost _ := 0
+  admissibleAfter b m :=
+    transcript m = (.visible, .hidden) ∧ m = if b then M1 else M0
+  restricts _ _ hm := hm.1
+
+theorem pairCompletionProblem_completes (b : Bool) :
+    Completes pairCompletionProblem b := by
+  rw [Completes, identifiable_iff]
+  constructor
+  · cases b
+    · exact ⟨M0, transcript_M0, rfl⟩
+    · exact ⟨M1, transcript_M1, rfl⟩
+  · rintro a c ⟨-, rfl⟩ ⟨-, rfl⟩
+    rfl
+
+/-- Non-uniqueness of the minimum (C9, uniqueness half, refuted in
+general): on `pairCompletionProblem` the two distinct extensions are
+both minimum-cost completions. Conditional existence
+(`exists_minimum_completion_of_exists_completing`) therefore cannot be
+strengthened to "the smallest witness" without a further Term: a cost
+that separates completing extensions. -/
+theorem minimum_completion_not_unique :
+    ∃ (P : CompletionProblem FiniteModel ReverseValue Bool) (w w' : Bool),
+      w ≠ w' ∧ IsMinimumCompletion P w ∧ IsMinimumCompletion P w' :=
+  ⟨pairCompletionProblem, false, true, by decide,
+    ⟨pairCompletionProblem_completes false, fun _ _ => Nat.le_refl 0⟩,
+    ⟨pairCompletionProblem_completes true, fun _ _ => Nat.le_refl 0⟩⟩
 
 /-- Degenerate control: constant cost makes every completing extension a
 minimum. "The smallest witness" is meaningless until cost separates
@@ -557,15 +773,20 @@ theorem one_bit_receipt_separates_pair :
     by decide⟩
 
 /-- A constant receipt does not separate the pair: the receipt must
-actually discriminate (cf. `MirrorNonIdentification.constant_extra_fails`). -/
+actually discriminate (cf. `MirrorNonIdentification.constant_extra_fails`).
+Same owner specialization as `no_decoder_from_transcript`, with report
+`fun m => (transcript m.1, bit)` over the `[M0, M1]` subtype. -/
 theorem constant_receipt_fails (bit : Bool) :
     ¬ ∃ decode : (ForwardValue × ForwardValue) × Bool → ReverseValue,
       ∀ m ∈ [M0, M1], decode (transcript m, bit) = reverseAnswer m := by
   rintro ⟨decode, h⟩
-  have h0 := h M0 (by simp)
-  have h1 := h M1 (by simp)
-  rw [transcript_agree] at h0
-  exact reverse_answer_disagree (h0.symm.trans h1)
+  exact Aleph.Obstruction.O_blocks_factors
+    (fun m : {m : FiniteModel // m ∈ [M0, M1]} => (transcript m.1, bit))
+    (fun m : {m : FiniteModel // m ∈ [M0, M1]} => reverseAnswer m.1)
+    (a := ⟨M0, by simp⟩) (b := ⟨M1, by simp⟩)
+    ⟨by show (transcript M0, bit) = (transcript M1, bit); rw [transcript_agree],
+      reverse_answer_disagree⟩
+    ⟨decode, fun m => h m.1 m.2⟩
 
 /-- Boundary: three distinct reverse values defeat every one-bit receipt.
 No `Bool`-valued side record, however chosen, lets a decoder recover a
@@ -621,13 +842,22 @@ Census reconciled in the staging receipt. -/
 #print axioms witness_identifiable_of_identifiable
 #print axioms residual_empty_of_empty_class
 #print axioms empty_class_not_identifiable
+#print axioms empty_class_witness_agrees
+#print axioms empty_class_not_witness_identifiable
+#print axioms inconsistent_evidence_not_witness_identifiable
 #print axioms singleton_class_identifiable
 #print axioms transcript_residual_not_identifiable
 #print axioms witness_identifiable_not_exact
 #print axioms M1_coupled
 #print axioms M0_not_coupled
 #print axioms coupled_transcript_identifiable
-#print axioms empty_extension_completes_of_identifiable
+#print axioms residual_after_subset
+#print axioms completing_no_new_answer_values
+#print axioms empty_original_no_completion
+#print axioms completing_extension_restricts_of_not_identifiable
+#print axioms exists_minimum_completion_of_exists_completing
+#print axioms pairCompletionProblem_completes
+#print axioms minimum_completion_not_unique
 #print axioms constant_cost_every_completion_minimum
 #print axioms empty_after_no_completion
 #print axioms total_relation_trivializes

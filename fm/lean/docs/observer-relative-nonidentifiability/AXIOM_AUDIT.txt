@@ -21,13 +21,26 @@
 'Aleph.Discovery.ObserverRelativeNonidentifiability.witness_identifiable_of_identifiable' does not depend on any axioms
 'Aleph.Discovery.ObserverRelativeNonidentifiability.residual_empty_of_empty_class' does not depend on any axioms
 'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_class_not_identifiable' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_class_witness_agrees' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_class_not_witness_identifiable' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.inconsistent_evidence_not_witness_identifiable' depends on axioms: [propext]
 'Aleph.Discovery.ObserverRelativeNonidentifiability.singleton_class_identifiable' depends on axioms: [propext]
 'Aleph.Discovery.ObserverRelativeNonidentifiability.transcript_residual_not_identifiable' does not depend on any axioms
 'Aleph.Discovery.ObserverRelativeNonidentifiability.witness_identifiable_not_exact' does not depend on any axioms
 'Aleph.Discovery.ObserverRelativeNonidentifiability.M1_coupled' does not depend on any axioms
 'Aleph.Discovery.ObserverRelativeNonidentifiability.M0_not_coupled' does not depend on any axioms
 'Aleph.Discovery.ObserverRelativeNonidentifiability.coupled_transcript_identifiable' depends on axioms: [propext]
-'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_extension_completes_of_identifiable' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.residual_after_subset' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.completing_no_new_answer_values' does not depend on any axioms
+'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_original_no_completion' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.completing_extension_restricts_of_not_identifiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.exists_minimum_completion_of_exists_completing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.pairCompletionProblem_completes' depends on axioms: [propext]
+'Aleph.Discovery.ObserverRelativeNonidentifiability.minimum_completion_not_unique' depends on axioms: [propext]
 'Aleph.Discovery.ObserverRelativeNonidentifiability.constant_cost_every_completion_minimum' does not depend on any axioms
 'Aleph.Discovery.ObserverRelativeNonidentifiability.empty_after_no_completion' depends on axioms: [propext]
 'Aleph.Discovery.ObserverRelativeNonidentifiability.total_relation_trivializes' does not depend on any axioms

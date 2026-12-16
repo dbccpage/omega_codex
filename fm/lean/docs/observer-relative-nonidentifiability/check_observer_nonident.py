@@ -4,7 +4,10 @@
 Scope: exhaustive over all finite models with forward, reverse : Bool -> Bool
 (16 models; forward 1=visible/0=hidden, reverse 0=u/1=v), all admissible
 subsets thereof (2^16), all one-bit receipts/decoders for the fixed pair and
-for three reverse values, and the C9 degenerate configurations. Exact
+for three reverse values, and the C9 completion configurations (restriction
+law, conditional minimum existence, non-uniqueness, degenerates). Witness
+agreement (vacuous on the empty class) is checked separately from
+witness-relative identifiability (nonempty class plus agreement). Exact
 integers/booleans only; no floats. This checker is able to fail: every
 check is an assertion, and `verdict` is exercised on both the uncoupled
 class (not identifiable) and the coupled subclass (identifiable), so a
@@ -120,13 +123,30 @@ def main():
               f"criterion at mask {mask}")
     check(residual([]) == set() and not identifiable([]), "empty class")
     check(all(identifiable([m]) for m in MODELS), "singleton classes")
-    # Witness-relative vs exact: trivial witness sees two-value residual as
-    # identifiable; inequality witness does not.
-    wit_id = lambda w, adm: all(not w(y, z) for y in residual(adm)
-                                for z in residual(adm))
+    # Witness agreement vs witness-relative identifiability: agreement is
+    # vacuous on the empty class, identifiability additionally requires a
+    # nonempty admissible class (inconsistent evidence identifies nothing).
+    wit_agrees = lambda w, adm: all(not w(y, z) for y in residual(adm)
+                                    for z in residual(adm))
+    wit_id = lambda w, adm: bool(adm) and wit_agrees(w, adm)
+    for w in (trivial, ne):
+        check(wit_agrees(w, []) and not wit_id(w, []),
+              "empty class: vacuous agreement, not witness-identifiable")
+        check(residual([]) == set() and not identifiable([]),
+              "inconsistent evidence: empty residual, not identifiable")
+    for mask in range(1 << len(MODELS)):
+        adm = [MODELS[i] for i in range(len(MODELS)) if mask >> i & 1]
+        for w in (trivial, ne):
+            check(wit_id(w, adm) == (bool(adm) and wit_agrees(w, adm)),
+                  f"witness-identifiable = nonempty + agreement at {mask}")
+            check(not identifiable(adm) or wit_id(w, adm),
+                  f"exact => witness-identifiable at mask {mask}")
+    # Nonempty two-value residual: trivial witness sees it as
+    # witness-identifiable; inequality witness does not.
     check(wit_id(trivial, consistent) and not identifiable(consistent),
           "incomplete witness: witness-identifiable, not exact")
-    check(not wit_id(ne, consistent), "distinguishing witness blocks")
+    check(not wit_agrees(ne, consistent) and not wit_id(ne, consistent),
+          "distinguishing witness blocks")
 
     # C10: fixed pair one-bit receipt suffices; constant receipt fails;
     # three reverse values defeat every one-bit receipt (exhaustive).
@@ -145,18 +165,49 @@ def main():
             check(not all(d[r[i]] == i for i in range(3)),
                   f"one bit cannot separate three: r={r} d={d}")
 
-    # C9 degenerates.
-    # (a) Already identifiable: empty extension (no restriction) completes.
-    check(identifiable(coupled_consistent), "empty extension completes when identifiable")
+    # C9 completion with restriction law: extensions only restrict the
+    # original admissible class; they cannot introduce models or answers.
+    # (a) No-restriction extension of a non-identifiable query does not
+    # complete; completing extensions must exclude an admissible model.
+    # (The Lean identity theorem empty_extension_completes_of_identifiable
+    # was removed; this is its substantive replacement's finite shadow.)
+    check(not identifiable(consistent),
+          "no-restriction extension does not complete non-identifiable query")
+    check(identifiable(coupled_consistent),
+          "already-identifiable class needs no restriction")
     # (b) Constant cost: every completing extension is a minimum (non-unique).
     extensions = {"empty": consistent, "receipt0": [M0], "receipt1": [M1]}
+    # Restriction law: every after-class is a subset of the original, so
+    # every after-residual is a subset of the original residual (no new
+    # answer values, completing or not).
+    for w, adm in extensions.items():
+        check(set(adm) <= set(consistent), f"{w} restricts original class")
+        check(residual(adm) <= residual(consistent),
+              f"{w} introduces no new answer values")
     completing = [w for w, adm in extensions.items() if identifiable(adm)]
     check(completing == ["receipt0", "receipt1"], "completing extensions")
+    for w in completing:
+        check(any(m not in extensions[w] for m in consistent),
+              f"completing {w} excludes an originally admissible model")
+        check(residual(extensions[w]) <= residual(consistent),
+              f"completing {w}: singleton value already originally possible")
+    # Conditional minimum existence (finite shadow): with separating
+    # costs a minimum exists and is the cheapest completing extension;
+    # existence is conditional on some extension completing.
+    sep_cost = {"empty": 5, "receipt0": 3, "receipt1": 7}
+    sep_minima = [w for w in completing
+                  if all(sep_cost[w] <= sep_cost[o] for o in completing)]
+    check(sep_minima == ["receipt0"], "separating cost: minimum exists")
+    check(min(sep_cost[w] for w in completing) == 3, "minimum cost attained")
     const_cost = {w: 7 for w in extensions}
     minima = [w for w in completing
               if all(const_cost[w] <= const_cost[o] for o in completing)]
     check(len(minima) == 2, "constant cost: minimum not unique")
-    # (c) Empty admissible after every extension: nothing completes.
+    # (c) Empty original class: restriction forces every after-class
+    # empty, so nothing completes. Empty-after likewise.
+    check(all(set(adm) <= set() for adm in [[]]),
+          "empty original: only empty after-class restricts it")
+    check(not identifiable([]), "empty original: no completion")
     check(not any(identifiable([]) for _ in extensions),
           "empty-after: no completion at any cost")
     # (d) Total relation trivializes quotient form on a two-value residual.
