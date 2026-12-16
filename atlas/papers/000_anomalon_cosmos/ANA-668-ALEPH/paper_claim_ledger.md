@@ -22,4 +22,4 @@
 
 ## Related research (no claim promotion)
 
-The [joint ONE / Aleph / two-rule experiment](../../../../experiments/one_and_aleph/RESEARCH_CONTRACT.md) reuses C03–C05 and C14 to distinguish information loss, recovery, and constructive repair. The existence and licensing of a successful extension remain open; no new theorem or check receipt is entered here.
+The [joint ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses C03–C05 and C14 to distinguish information loss, recovery, and constructive repair. The existence and licensing of a successful extension remain open; no new theorem or check receipt is entered here.
