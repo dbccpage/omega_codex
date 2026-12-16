@@ -1,5 +1,5 @@
 import PromptStructure
-import DynamicsDichotomy
+import Aleph.Sciences.Quantum.DynamicsDichotomy
 import RationalSector
 import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Tactic.NormNum.IsSquare

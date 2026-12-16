@@ -1,4 +1,4 @@
-import Reasoning.WalkHolonomy
+import Probability.WalkHolonomy
 import Aleph.«1.2.0.0.24.FamilyClosureNaturality»
 
 /-!

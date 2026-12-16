@@ -1,4 +1,4 @@
-import RepresentationTheory.Theta.Geometric.Period.VarietyMarkedAbelianPeriods
+import ArithmeticGeometry.Descent.CMVariety.MarkedAbelianPeriods
 import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodProjection
 
 /-! # Marking Complex Transport -/

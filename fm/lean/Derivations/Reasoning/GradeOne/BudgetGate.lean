@@ -1,4 +1,4 @@
-import DerivationDagQMClosure
+import Aleph.Sciences.Quantum.DerivationDagQMClosure
 
 open QuantumMechanics.DerivationDagQMClosure
 

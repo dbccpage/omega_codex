@@ -1,4 +1,4 @@
-import GleasonRationalPlane
+import Aleph.Sciences.Quantum.GleasonRationalPlane
 import BornRedundancy
 import InterferenceNonDescent
 import Mathlib.Tactic.Ring

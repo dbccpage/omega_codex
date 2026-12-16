@@ -1,5 +1,5 @@
-import RepresentationTheory.Theta.Geometric.ReferenceComplexPicardConstruction
-import RepresentationTheory.Theta.Geometric.FamilyReferenceStructureBound
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ComplexPicardConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.StructureBound
 import RepresentationTheory.Theta.Geometric.Dual.PicardData
 import RepresentationTheory.Theta.Geometric.Relative.ParameterSeparation
 import RepresentationTheory.Theta.Geometric.AbelianIntegrality

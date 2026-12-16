@@ -8,7 +8,7 @@ import BoostComposition
 import QuantumCorrelation
 import ContextualityObstruction
 import CommutingObservables
-import GroupParameter
+import Aleph.Sciences.Quantum.GroupParameter
 
 namespace CausalPriceList
 

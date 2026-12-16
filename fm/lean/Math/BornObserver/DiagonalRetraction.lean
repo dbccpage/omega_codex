@@ -1,4 +1,4 @@
-import WitnessedDifference.ShadowPhaseBlindDescent
+import Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»
 
 /-!
 # Diagonal retraction on a stated carrier (Milestone 4, slice 1; DER-12400)

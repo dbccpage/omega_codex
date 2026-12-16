@@ -1,6 +1,6 @@
 import RepresentationTheory.Theta.Geometric.FrameTangentComparison
 import RepresentationTheory.Theta.Geometric.Intrinsic.FrameRationalEquiv
-import RepresentationTheory.Theta.Geometric.Period.VarietyMarkedAbelianPeriods
+import ArithmeticGeometry.Descent.CMVariety.MarkedAbelianPeriods
 
 /-! # Frame Marking Transport -/
 

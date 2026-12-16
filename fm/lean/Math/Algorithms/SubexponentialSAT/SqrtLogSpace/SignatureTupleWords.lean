@@ -1,6 +1,6 @@
 import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadRepresentativeSemantics
 import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatures
-import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadOrder
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramHeadOrder
 
 /-! Exact physical words for the emitted numeric head representatives. These
 are proof-level coordinate maps; the executable cursor retains only its bounded

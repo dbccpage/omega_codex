@@ -1,6 +1,6 @@
 import WitnessedDifference.RationalLorentzBoost
 import WitnessedDifference.ConstructiveRationalHost
-import WitnessedDifference.LocalCalculus
+import Aleph.«0.6.3.0.0.LocalCalculus»
 
 namespace Reasoning.ExactRationalReplays
 open WitnessedDifference FiniteHermitianization RationalLorentzBoost

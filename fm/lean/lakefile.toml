@@ -87,24 +87,19 @@ defaultFacets = ["extraDep"]
 [[lean_lib]]
 name = "SpineReplays"
 roots = [
+  "Aleph.«1.1.0.0.28.FiniteHermitianization»",
+  "Aleph.Sciences.Relativity.HappyMincut",
+  "Aleph.Sciences.Relativity.PatchInterval",
   "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»",
   "DaggerObserverPairing",
-  "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
-  "HappyMincut",
   "MatrixAdapter",
-  "PatchInterval",
   "RawFractionArithmetic",
   "Aleph.«1.2.0.0.40.RegimeAndColon»",
   "ThreeIsNotARationalNorm",
   "TriangleFactor",
   "WeightSplitting",
 ]
-
-[[lean_lib]]
-name = "QuantumPhysics"
-srcDir = "Sciences/Physics/Quantum"
-roots = ["AmplitudeBridge", "ComponentQuantum", "GleasonRationalPlane", "NoSignallingCore"]
 
 [[lean_lib]]
 name = "GleasonSpheres"
@@ -124,13 +119,24 @@ roots = ["GleasonContinuumDevelopment", "GleasonContinuumShadow"]
 [[lean_lib]]
 name = "SpineReferences"
 roots = []
-needs = ["SpineReferenceModules", "+GleasonRationalPlane", "GleasonSpheres", "GleasonContinuum"]
+needs = ["SpineReferenceModules", "+Aleph.Sciences.Quantum.GleasonRationalPlane", "GleasonSpheres", "GleasonContinuum"]
 defaultFacets = ["extraDep"]
 
 [[lean_lib]]
 name = "SpineReferenceModules"
 roots = [
-  "ActivationScore",
+  "Aleph.«0.6.3.0.1.ActivationScore»",
+  "Aleph.Sciences.Relativity.BoxReggeAction",
+  "Aleph.Sciences.Relativity.BoxSubdivision",
+  "Aleph.Sciences.Quantum.CptpChannelsStinespring",
+  "Aleph.Sciences.Quantum.DerivationDagQMClosure",
+  "Aleph.Sciences.Quantum.EntropyDefs",
+  "Aleph.Sciences.Relativity.FiniteQFTAndGravity",
+  "Aleph.Sciences.Quantum.FiniteQM",
+  "Aleph.«0.6.3.0.0.LocalCalculus»",
+  "Aleph.«1.2.0.0.13.ObservationIdentity»",
+  "Aleph.Sciences.Quantum.QuantumReadouts",
+  "Aleph.«1.2.0.0.41.ReportDescent»",
   "AdmissionReplay",
   "AffineBoundaryTolls",
   "AffineClippedIntervals",
@@ -172,8 +178,6 @@ roots = [
   "BornReadoutCharacterization",
   "BoundaryBumping",
   "BoundaryReceipt",
-  "BoxReggeAction",
-  "BoxSubdivision",
   "Aleph.«0.4.4.0.9.Bridge»",
   "CHSHNormAdmission",
   "CarrierDependentInterpretation",
@@ -239,11 +243,9 @@ roots = [
   "CountingCost",
   "CountingFailure",
   "CoupledRelationalProjectors",
-  "CptpChannelsStinespring",
   "CurvatureRefinement",
   "CutoffStaircase",
   "Definitions",
-  "DerivationDagQMClosure",
   "DiscreteSchrodingerRefinement",
   "DomainPathAdmissibility",
   "DomainPhysicalOccupation",
@@ -265,7 +267,6 @@ roots = [
   "EncounterClocks",
   "EncounterTestimony",
   "Aleph.«0.4.4.0.41.EndogenousFidelityGenerator»",
-  "EntropyDefs",
   "Aleph.«0.4.4.0.42.Erasure»",
   "ExternalWitness",
   "FactorDomains",
@@ -281,8 +282,6 @@ roots = [
   "FiniteFiberMaps",
   "FiniteGravityObstructions",
   "FiniteProcessComposition",
-  "FiniteQFTAndGravity",
-  "FiniteQM",
   "FinitelySuslinian",
   "FirstThings",
   "FundamentalCalculus",
@@ -321,7 +320,6 @@ roots = [
   "LipschitzMappedArclength",
   "LipschitzMappedCost",
   "LocalArgumentBranch",
-  "LocalCalculus",
   "LocalCompatibility",
   "LocalComplexWitness",
   "LocalDensityIntegrability",
@@ -353,7 +351,6 @@ roots = [
   "NonabelianCurvatureShadow",
   "Nonseparation",
   "Aleph.«0.2.4.0.6.Observation»",
-  "ObservationIdentity",
   "Aleph.«0.2.3.0.0.ObserverBridge»",
   "OccurrenceChartGluing",
   "OccurrenceCoverage",
@@ -422,7 +419,6 @@ roots = [
   "QuadraticPathHolonomy",
   "QuadraticPathSum",
   "QuantumFork",
-  "QuantumReadouts",
   "QuaternionNormSymmetry",
   "Aleph.«0.4.4.0.104.QuotientRetention»",
   "QuotientTopology",
@@ -447,7 +443,6 @@ roots = [
   "RelatedFamily2Groupoid",
   "ReportClosure",
   "Aleph.«0.2.4.0.16.ReportCollision»",
-  "ReportDescent",
   "Aleph.«0.4.4.0.114.Represented»",
   "ResidualClosedIntervals",
   "Aleph.«0.4.4.0.115.ResidualClosure»",
@@ -520,7 +515,6 @@ roots = [
   "ValidTimelikeJunction",
   "VisitCardinality",
   "VisitCounts",
-  "WalkHolonomy",
   "WeakDerivatives",
   "WholeSpace",
   "WitnessedIdentityGroupoid",
@@ -633,17 +627,11 @@ roots = [
 ]
 
 [[lean_lib]]
-name = "CheckpointMathInputs"
-srcDir = "Compatibility"
-roots = ["WitnessedDifference.F2.DyadicSchedules"]
-needs = ["CheckpointMathSources"]
-
-[[lean_lib]]
 name = "CheckpointMathSources"
 roots = [
-  "WitnessedDifference.DyadicPresentation",
-  "WitnessedDifference.DyadicSchedules",
-  "WitnessedDifference.ShadowPhaseBlindDescent",
+  "Aleph.«1.1.0.0.13.DyadicPresentation»",
+  "Aleph.«1.1.0.0.14.DyadicSchedules»",
+  "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»",
 ]
 
 [[lean_lib]]
@@ -782,9 +770,6 @@ roots = [
   "GradeTwo.AgentTwo",
   "GradeTwo.JsonReplay",
   "Reasoning.ClaimTerms",
-  "Reasoning.ObservationIdentity",
-  "Reasoning.ReportDescent",
-  "Reasoning.WalkHolonomy",
   "Reasoning.RegimeControls",
 ]
 
@@ -824,8 +809,6 @@ roots = [
   "Logic.HornSoundnessTransfer",
   "OmegaCodex.Recovery",
   "OmegaCodex.Bridge",
-  "WitnessedDifference.ActivationScore",
-  "WitnessedDifference.SingleCrossing",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
   "WitnessedDifference.F2WitnessTrichotomy",
@@ -836,11 +819,8 @@ roots = [
   "WitnessedDifference.F2.IntervalDomain",
   "WitnessedDifference.F2.MinimumPolynomial",
   "WitnessedDifference.FiberMinimaxAcceptor",
-  "WitnessedDifference.FiniteHermitianization",
-  "WitnessedDifference.LocalCalculus",
   "WitnessedDifference.PathAction",
   "WitnessedDifference.PathSum",
-  "WitnessedDifference.ShadowPhaseBlindDescent",
   "Imported.CoordinateWiseAdditivity.PrimitiveDifference",
   "WitnessedDifference.PointingFloor",
   "WitnessedDifference.LocatedCellPrices",
@@ -867,18 +847,6 @@ roots = ["WitnessedDifference.Core"]
 name = "AlephWolandOperads"
 srcDir = "."
 roots = ["Aleph.Woland.Operads"]
-[[lean_lib]]
-name = "MajoranaQuantum"
-srcDir = "Sciences/Physics/Quantum"
-roots = [
-  "Majorana.Core",
-  "Majorana.GinAndKitaev",
-  "Majorana.ReadoutControls",
-  "Majorana.ReadoutObstructions",
-  "Majorana.TorusDistance",
-  "Majorana.ExactWitnesses",
-  "Majorana.QcLimitsSchedules",
-]
 
 
 
@@ -931,11 +899,6 @@ roots = ["ProjectionObstruction.DualWitness.DiscreteLinearSystem", "ProjectionOb
 [[lean_lib]]
 name = "LpCochains"
 srcDir = "Math/Imported/L1ObstructionFramework"
-
-[[lean_lib]]
-name = "AlephCochainConsumerSources"
-srcDir = "Sciences/Physics/Quantum"
-roots = ["DerivationDagQMClosure"]
 
 # Replay the four boundary laws in their shared original Lean 4.33 source edition.
 
@@ -1016,12 +979,6 @@ srcDir = "."
 roots = ["Aleph.«0.4.4.0.147.Path»", "Aleph.«0.4.4.0.148.Passage»"]
 
 [[lean_lib]]
-name = "AlephQubitMatrixSource"
-srcDir = "Sciences/Physics/Quantum"
-roots = ["FiniteQM"]
-
-
-[[lean_lib]]
 name = "EmbeddedLimitsSource"
 srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4"
 roots = ["EmbeddedLimits"]
@@ -1035,29 +992,3 @@ roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "Ge
 name = "AnomalonRelationEvidence"
 srcDir = "ProofChecks"
 roots = ["Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants"]
-
-# PR #1428 single-owner migration: bare-name shims for modules that no
-# existing library already roots at this srcDir. The other 16 bare names
-# stay on QuantumPhysics, MajoranaQuantum, AlephCochainConsumerSources,
-# AlephQubitMatrixSource, and AlephReggeSource. Those owners are registered
-# after the stale SpineReferenceModules/SpineReplays srcDir="." roots, and
-# Lake selects the last library that owns a module name, so an import still
-# resolves to the shim file. Listing the 16 again would register one module
-# in two libraries.
-
-[[lean_lib]]
-name = "SciencesQuantumShims"
-srcDir = "Sciences/Physics/Quantum"
-roots = [
-  "BuildabilitySetS", "CabelloVertexData", "ChiralSuperconductorCore", "ContextualityThresholds",
-  "ContinuousTimeLocalityLimit", "ContinuumLiftBoundary", "CptpChannelsStinespring", "DiscreteDynamicsStone",
-  "DynamicsDichotomy", "EmbeddingRelativity", "EntropyDefs", "FermionGinCore",
-  "FiniteOperationalClosureContract", "GroupParameter", "HeisenbergRepresentationUniqueness", "HigherDimConductorBounds",
-  "L1ResidualSectorWeights", "LatticeGaugeManybodyBenchmark", "OperationalAxiomSelection", "PrimToQmSelection",
-  "QuantumReadouts", "RefinementSubsystemTower", "TensorCommutingCorrelationFrontier", "TerminalPriceList",
-  "TowerTopologicalCompletion", "WeylCcrResidual", "WorldCovariantWignerYanase", "WorldRebitHiddenDirection",
-  "FermionSign.BfLinkedFluxBraiding", "FermionSign.FermionSignCore", "FermionSign.FermionSignOrbits", "FermionSign.FermionSignThetaTermComplexWeight",
-  "FermionSign.KitaevSectorBlock", "FermionSign.LaughlinRootAmbiguity", "FermionSign.MeronCharacter", "FermionSign.MeronClusterInvolution",
-  "Gauge.GaugeAuthorForcingCore", "Gauge.RaveraDfmFiniteToContinuum",
-]
-

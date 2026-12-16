@@ -1,4 +1,4 @@
-import GaugeAuthorForcingCore
+import Aleph.Sciences.Quantum.Gauge.GaugeAuthorForcingCore
 import Mathlib.Probability.Distributions.Gaussian.Real
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Tactic.NormNum

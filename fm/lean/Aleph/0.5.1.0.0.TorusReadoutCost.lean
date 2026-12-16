@@ -1,4 +1,4 @@
-import Majorana.ReadoutObstructions
+import Aleph.Sciences.Quantum.Majorana.ReadoutObstructions
 import Aleph.«0.2.3.2.0.InstrumentReports»
 
 /-!

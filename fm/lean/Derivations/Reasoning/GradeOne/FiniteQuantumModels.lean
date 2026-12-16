@@ -1,4 +1,4 @@
-import DerivationDagQMClosure
+import Aleph.Sciences.Quantum.DerivationDagQMClosure
 
 namespace Reasoning.GradeOne.FiniteQuantumModels
 

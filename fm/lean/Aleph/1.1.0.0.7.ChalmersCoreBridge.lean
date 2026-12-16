@@ -1,4 +1,4 @@
-import Reasoning.ReportDescent
+import Aleph.«1.2.0.0.41.ReportDescent»
 import Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»
 import Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»
 

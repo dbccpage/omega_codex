@@ -2,7 +2,7 @@ import PrimitiveDifference
 import HilbertWalkGleasonFin
 import HilbertWalkGleasonExtrasDropOne
 import FinitePresentedCarrier
-import DiscreteDynamicsStone
+import Aleph.Sciences.Quantum.DiscreteDynamicsStone
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

@@ -1,9 +1,9 @@
-import FermionSignCore
+import Aleph.Sciences.Quantum.FermionSign.FermionSignCore
 import Aleph.«1.0.0.0.7.GenesisFspBridge»
-import FermionGinCore
+import Aleph.Sciences.Quantum.FermionGinCore
 import HaltingQuotient
-import MeronClusterInvolution
-import MeronCharacter
+import Aleph.Sciences.Quantum.FermionSign.MeronClusterInvolution
+import Aleph.Sciences.Quantum.FermionSign.MeronCharacter
 import NormalFormLaws
 import BqnfSignPacket
 import FrustratedSpectrumObstruction
@@ -13,14 +13,14 @@ import ChiralAnomalyInflow
 import FqhLaughlinBraiding
 import FibonacciAnyonBraiding
 import IsingMajoranaBraiding
-import BfLinkedFluxBraiding
+import Aleph.Sciences.Quantum.FermionSign.BfLinkedFluxBraiding
 import NonAbelianBfBraiding
 import Higher2GroupBraiding
 import Cobordism5dAnomaly
 import InstantonDyonGas
 import FoliatedFracton2Gauge
-import ChiralSuperconductorCore
-import Majorana.GinAndKitaev
+import Aleph.Sciences.Quantum.ChiralSuperconductorCore
+import Aleph.Sciences.Quantum.Majorana.GinAndKitaev
 import Aleph.Sciences.Relativity.ReggeWdwCore
 
 namespace FermionSignAll

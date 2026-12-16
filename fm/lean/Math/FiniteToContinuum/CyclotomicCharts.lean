@@ -1,6 +1,6 @@
 import Init.Grind
 import OmegaCodex.Presentation
-import WitnessedDifference.FiniteHermitianization
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
 import WitnessedDifference.UniversalImageDescent
 import WitnessedDifference.FaithfulRepresentation
 

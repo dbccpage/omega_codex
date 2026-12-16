@@ -1,7 +1,7 @@
 import Reasoning.ClaimTerms
-import Reasoning.ObservationIdentity
-import Reasoning.ReportDescent
-import Reasoning.WalkHolonomy
+import Aleph.«1.2.0.0.13.ObservationIdentity»
+import Aleph.«1.2.0.0.41.ReportDescent»
+import Probability.WalkHolonomy
 import Reasoning.ReportClosure
 import WitnessedDifference.RecordDetermination
 

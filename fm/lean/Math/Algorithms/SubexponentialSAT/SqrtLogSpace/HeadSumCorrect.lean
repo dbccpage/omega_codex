@@ -1,6 +1,6 @@
 import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumAssembly
 import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedSpace
-import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadOrder
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramHeadOrder
 import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureKeySource
 
 /-! Semantic correctness of the concrete head accumulator. Native dictionary

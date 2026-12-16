@@ -1,5 +1,5 @@
 import WitnessedDifference.ClassicalCorner
-import ComponentQuantum
+import Aleph.Sciences.Quantum.ComponentQuantum
 
 /-!
 # Drop-one dynamics and field imports: real countermodels on finite carriers

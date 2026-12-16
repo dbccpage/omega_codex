@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteHermitianization
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
 
 /-!
 Exact comparison propagation, over the constructive rational quotient `Q` of

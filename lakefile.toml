@@ -1751,9 +1751,6 @@ name = "AnomalonCosmosReasoning"
 srcDir = "fm/lean/Derivations"
 roots = [
   "Reasoning.ClaimTerms",
-  "Reasoning.ObservationIdentity",
-  "Reasoning.ReportDescent",
-  "Reasoning.WalkHolonomy",
   "Reasoning.RegimeControls",
 ]
 
@@ -1781,7 +1778,6 @@ roots = [
   "Algebra.LocalGlobalObstruction",
   "Logic.HornSoundnessTransfer",
   "OmegaCodex.Recovery",
-  "WitnessedDifference.ActivationScore",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
   "WitnessedDifference.F2WitnessTrichotomy",
@@ -1792,11 +1788,8 @@ roots = [
   "WitnessedDifference.F2.IntervalDomain",
   "WitnessedDifference.F2.MinimumPolynomial",
   "WitnessedDifference.FiberMinimaxAcceptor",
-  "WitnessedDifference.FiniteHermitianization",
-  "WitnessedDifference.LocalCalculus",
   "WitnessedDifference.PathAction",
   "WitnessedDifference.PathSum",
-  "WitnessedDifference.ShadowPhaseBlindDescent",
   "WitnessedDifference.PointingFloor",
   "WitnessedDifference.LocatedCellPrices",
   "WitnessedDifference.PointingExtraction",
@@ -1834,8 +1827,8 @@ roots = ["Aleph"]
 
 [[lean_lib]]
 name = "AnomalonRelationQuantumInputs"
-srcDir = "fm/lean/Sciences/Physics/Quantum"
-roots = ["AmplitudeBridge", "ComponentQuantum"]
+srcDir = "fm/lean"
+roots = ["Aleph.Sciences.Quantum.AmplitudeBridge","Aleph.Sciences.Quantum.ComponentQuantum"]
 
 [[lean_lib]]
 name = "AnomalonBoundaryLaws"
@@ -1886,8 +1879,8 @@ srcDir = "fm/lean/Math/Imported/L1ObstructionFramework"
 
 [[lean_lib]]
 name = "AlephCochainConsumerSources"
-srcDir = "fm/lean/Sciences/Physics/Quantum"
-roots = ["DerivationDagQMClosure"]
+srcDir = "fm/lean"
+roots = ["Aleph.Sciences.Quantum.DerivationDagQMClosure"]
 
 [[lean_lib]]
 name = "UnaryGrammarOwner"
@@ -1901,18 +1894,18 @@ roots = ["Aleph.«0.4.4.0.147.Path»", "Aleph.«0.4.4.0.148.Passage»"]
 
 [[lean_lib]]
 name = "AlephQubitMatrixSource"
-srcDir = "fm/lean/Sciences/Physics/Quantum"
-roots = ["FiniteQM"]
+srcDir = "fm/lean"
+roots = ["Aleph.Sciences.Quantum.FiniteQM"]
 
 [[lean_lib]]
 name = "AlephReggeSource"
-srcDir = "fm/lean/Sciences/Physics/Relativity"
-roots = ["BoxReggeAction"]
+srcDir = "fm/lean"
+roots = ["Aleph.Sciences.Relativity.BoxReggeAction"]
 
 [[lean_lib]]
 name = "AlephTorusSource"
-srcDir = "fm/lean/Sciences/Physics/Quantum"
-roots = ["Majorana.ReadoutObstructions"]
+srcDir = "fm/lean"
+roots = ["Aleph.Sciences.Quantum.Majorana.ReadoutObstructions"]
 
 
 [[lean_lib]]

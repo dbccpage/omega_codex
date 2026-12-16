@@ -1,6 +1,6 @@
 import WitnessedDifference.DecoderMinimax
 import WitnessedDifference.ConstructiveRationalHost
-import WitnessedDifference.LocalCalculus
+import Aleph.«0.6.3.0.0.LocalCalculus»
 
 /-! Source transport for C21/C22/C37. Reuse the integer finite-fiber theorem;
 the missing rational representation and integer rounding are explicit. -/
