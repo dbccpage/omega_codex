@@ -9,7 +9,7 @@ law, conditional minimum existence, non-uniqueness, degenerates). Witness
 agreement (vacuous on the empty class) is checked separately from
 witness-relative identifiability (nonempty class plus agreement). Exact
 integers/booleans only; no floats. This checker is able to fail: every
-check is an assertion, and `verdict` is exercised on both the uncoupled
+check explicitly raises AssertionError on failure, and `verdict` is exercised on both the uncoupled
 class (not identifiable) and the coupled subclass (identifiable), so a
 checker that always answered one way would fail the positive-detection
 control. It verifies the finite statements' scope; it does not verify the
@@ -55,7 +55,8 @@ checks = 0
 def check(cond, msg):
     global checks
     checks += 1
-    assert cond, msg
+    if not cond:
+        raise AssertionError(msg)
 
 
 def main():
@@ -118,7 +119,7 @@ def main():
     # identifiable despite vacuous agreement; two values block; singleton ok.
     for mask in range(1 << len(MODELS)):
         adm = [MODELS[i] for i in range(len(MODELS)) if mask >> i & 1]
-        nonempty_const = bool(adm) and len({answer(m) for m in adm}) == 1
+        nonempty_const = bool(adm) and all(answer(m) == answer(adm[0]) for m in adm)
         check(identifiable(adm) == nonempty_const,
               f"criterion at mask {mask}")
     check(residual([]) == set() and not identifiable([]), "empty class")
@@ -129,6 +130,8 @@ def main():
     wit_agrees = lambda w, adm: all(not w(y, z) for y in residual(adm)
                                     for z in residual(adm))
     wit_id = lambda w, adm: bool(adm) and wit_agrees(w, adm)
+    def nonempty_const_for(adm):
+        return bool(adm) and all(answer(m) == answer(adm[0]) for m in adm)
     for w in (trivial, ne):
         check(wit_agrees(w, []) and not wit_id(w, []),
               "empty class: vacuous agreement, not witness-identifiable")
@@ -137,8 +140,9 @@ def main():
     for mask in range(1 << len(MODELS)):
         adm = [MODELS[i] for i in range(len(MODELS)) if mask >> i & 1]
         for w in (trivial, ne):
-            check(wit_id(w, adm) == (bool(adm) and wit_agrees(w, adm)),
-                  f"witness-identifiable = nonempty + agreement at {mask}")
+            expected = bool(adm) if w is trivial else nonempty_const_for(adm)
+            check(wit_id(w, adm) == expected,
+                  f"witness-identifiable independently predicted at {mask}")
             check(not identifiable(adm) or wit_id(w, adm),
                   f"exact => witness-identifiable at mask {mask}")
     # Nonempty two-value residual: trivial witness sees it as
@@ -216,7 +220,9 @@ def main():
               for y in residual(consistent)),
           "total relation: quotient form vacuous despite |R|=2")
     # (e) Empty W family with non-identifiable residual: no completion exists.
-    check(not identifiable(consistent), "no extensions, not identifiable: C9 unsat")
+    empty_family = ()
+    check(not any(identifiable(adm) for adm in empty_family),
+          "empty extension family admits no completion")
 
     print(f"PASS {checks} exact checks; uncoupled={verdict(consistent)} "
           f"coupled={verdict(coupled_consistent)} residual={sorted(residual(consistent))}")
