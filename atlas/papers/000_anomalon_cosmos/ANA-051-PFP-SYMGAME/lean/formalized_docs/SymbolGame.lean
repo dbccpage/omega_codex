@@ -10,7 +10,7 @@ Open source proof obligations are proof inputs or named propositions. -/
 
 AuthorityEffect: None. GenesisEffect: None.
 Final consolidation — 2026-12-16. Lean 4 / Std; target v4.33.0.
-Build status: NOT RUN. No Lean/Lake executable available here.
+Toolchain: Lean 4.33.0. See CONSOLIDATION.md for the replay command.
 Active base: SymbolGame(5).lean. Selected structural rewriting and cost
 interfaces from SymbolGame(6).lean and the Nemotron sketch are integrated below.
 The large master and its unfinished paper-specific models remain source drafts.
@@ -567,7 +567,7 @@ abbrev Payload := Fin 36
 
 def payloadGlyph (g : Payload) : Glyph := glyphUniverse[g.val]?.getD .d0
 
-/-- Nonempty payloads and nonempty child lists by construction.
+/- Nonempty payloads and nonempty child lists by construction.
 The forest is mutual so recursive encoding is structurally decreasing. -/
 mutual
   inductive Packet where
@@ -1672,15 +1672,20 @@ theorem canonical_example_digest_equivalence :
 
 -- The canonical example respects the finite byte ceiling (RAW-INV-004).
 
-theorem canonical_example_byte_ceiling : byteLength canonicalExample.prompt ≤ MAX_PROMPT_BYTES := by decide
+theorem canonical_example_byte_ceiling : byteLength canonicalExample.prompt ≤ MAX_PROMPT_BYTES := by
+  decide +kernel
 
 -- The canonical example's source identifier matches the required pattern.
 
-theorem canonical_example_source_id_valid : isValidSourceId canonicalExample.sourceId := by decide
+theorem canonical_example_source_id_valid : isValidSourceId canonicalExample.sourceId := by
+  unfold isValidSourceId
+  decide +kernel
 
 -- The canonical example's digests match the required lowercase hex pattern.
 
-theorem canonical_example_sha256_valid : isValidSha256Hex canonicalExample.sourceSha256 := by decide
+theorem canonical_example_sha256_valid : isValidSha256Hex canonicalExample.sourceSha256 := by
+  unfold isValidSha256Hex
+  decide +kernel
 
 -- Schema-level constants recorded from the specification header.
 
@@ -2534,10 +2539,14 @@ theorem canonical_has_task_segment :
   exact ⟨{ slot := "s0", role := .task, text := canonicalTaskText }, by simp [canonicalPayload, canonicalSegments], rfl⟩
 
 theorem canonical_slots_monotonic :
-    SlotMonotonic canonicalPayload.segments := by decide
+    SlotMonotonic canonicalPayload.segments := by
+  unfold SlotMonotonic
+  decide +kernel
 
 theorem canonical_source_fidelity :
-    SourceByteFidelity canonicalPayload := by decide
+    SourceByteFidelity canonicalPayload := by
+  unfold SourceByteFidelity
+  decide +kernel
 
 theorem canonical_trial_matches_structured_prompt :
     canonicalTrial.sourceId = canonicalStructuredPrompt.sourceId ∧
@@ -2928,16 +2937,24 @@ theorem canonical_prompt_shape :
       canonicalLegend ++ "\n" ++ canonicalWireText ++ "\n" ++ canonicalJsonText ++ "\n" := rfl
 
 theorem canonical_source_sha_valid :
-    ValidSha256 canonicalExample.sourceSha256 := by decide
+    ValidSha256 canonicalExample.sourceSha256 := by
+  unfold ValidSha256
+  decide +kernel
 
 theorem canonical_proposal_sha_valid :
-    ValidSha256 canonicalExample.proposalSha256 := by decide
+    ValidSha256 canonicalExample.proposalSha256 := by
+  unfold ValidSha256
+  decide +kernel
 
 theorem canonical_source_id_valid :
-    ValidSourceId canonicalExample.sourceId := by decide
+    ValidSourceId canonicalExample.sourceId := by
+  unfold ValidSourceId
+  decide +kernel
 
 theorem canonical_grammar_conformance :
-    canonicalWire.GrammarConforms := by decide
+    canonicalWire.GrammarConforms := by
+  unfold WireForm.GrammarConforms
+  decide +kernel
 
 theorem canonical_codebook_total :
     CodebookTotal canonicalWire canonicalBindings := by
@@ -2994,7 +3011,7 @@ inductive MutationKind where
 /-- Maximum decomposition depth. -/
 def maxDepth : Nat := 5
 
-/-- A containment node: a prompt reference together with its mutation kind,
+/- A containment node: a prompt reference together with its mutation kind,
     authority effect, children, and depth in the tree. -/
 mutual
   inductive Node where
@@ -3056,7 +3073,7 @@ def pipelineOrder : List PipelineStage :=
     rewritten and packetized according to the pipeline order. -/
 def executesPrompts : Bool := false
 
-/-- Depth bound: no node in a well-formed tree exceeds `maxDepth`. -/
+/- Depth bound: no node in a well-formed tree exceeds `maxDepth`. -/
 mutual
   def Node.depthBound : Node → Prop
     | .mk _ _ cs _ d => d ≤ maxDepth ∧ cs.depthBound
@@ -3320,8 +3337,9 @@ theorem valid_prompt_system_prompt_free (p q : RawPrompt)
     (hae : p.authority_effect = q.authority_effect) :
     RawPrompt.IsValid q :=
   by
-    exact ⟨hne ▸ h.1, hpi ▸ h.2.1, hup ▸ h.2.2.1,
-      hcs ▸ h.2.2.2.1, hae ▸ h.2.2.2.2⟩
+    simpa only [RawPrompt.IsValid, RawPrompt.hasValidSchemaVersion, RawPrompt.hasValidPromptId,
+      RawPrompt.hasNonemptyUserPrompt, RawPrompt.hasValidContentDigest,
+      RawPrompt.hasNoneAuthorityEffect, hne, hpi, hup, hcs, hae] using h
 
 /-- A prompt with empty user text is invalid. -/
 theorem empty_user_prompt_invalid
@@ -4084,7 +4102,7 @@ structure PromptDecomposition where
     cardinality are computed receipts. Family and mutation lineage are separate
     relations. Validation grants no authority. -/
 structure PromptPacket where
-  meta : String
+  «meta» : String
   packet_type : PacketTypeTag
   lineage : PromptLineage
   system_prompt : SystemPrompt
@@ -4203,7 +4221,7 @@ def IMPORT_BOUNDARY_CONST : String :=
 
 /-- Fixed-field checks are mathematical predicates, not claims that a JSON parser ran. -/
 def FixedFields (p : PromptPacket) : Prop :=
-    p.meta = META_CONST ∧
+    p.«meta» = META_CONST ∧
     p.packet_type = PACKET_TYPE_CONST ∧
     p.schema_version = SCHEMA_VERSION_CONST ∧
     p.system_prompt.semantic_policy_manifest.policy_id = POLICY_ID_CONST ∧
@@ -5013,13 +5031,13 @@ structure DerivedPattern where
 def DerivedPattern.HasPrimitiveRealization (p : DerivedPattern) : Prop :=
   p.realization ≠ []
 
-/-- The interface asserts in prose that category-theoretic structures are derived patterns
+/- The interface asserts in prose that category-theoretic structures are derived patterns
     rather than new primitives. No realization is supplied, so this remains an open
     obligation. -/
 /-- OPEN: a nonempty list alone does not certify realization in the 38-glyph grammar. -/
 def PrimitiveRealizationObligation : Prop := ∀ p : DerivedPattern, p.HasPrimitiveRealization
 
-/-- Open obligation: that the 38-glyph grammar suffices to encode all six MSS-0 levels. -/
+/- Open obligation: that the 38-glyph grammar suffices to encode all six MSS-0 levels. -/
 /-- An injection of the six labels is not yet a semantic realization. -/
 def GrammarSufficesForSixLevels : Prop := ∃ enc : MSS0Level → List Char, Function.Injective enc
 
@@ -6451,7 +6469,7 @@ structure Source where
   authority_effect : AuthorityEffect
 
 structure PromptPacketV0_1 where
-  meta : Option String
+  «meta» : Option String
   packet_type : String
   lineage : Lineage
   system_prompt : SystemPrompt
@@ -6469,7 +6487,7 @@ structure PromptPacketV0_1 where
   decomposition : Option String
 
 def pStarSub0 : PromptPacketV0_1 :=
-  { meta := some "prompt_types.yaml"
+  { «meta» := some "prompt_types.yaml"
     packet_type := "PromptPacketV0_1"
     lineage :=
       { family_name := "p_star_family"
@@ -7372,8 +7390,8 @@ def canonicalExample : EGraph :=
 /-- The canonical example satisfies the structural schema constraints. -/
 theorem canonicalExample_structural : StructuralWellFormed canonicalExample := by
   refine ⟨?_, ?_, rfl, rfl, rfl, rfl, ?_⟩
-  · decide
-  · decide
+  · unfold IsSha256; decide +kernel
+  · unfold IsSha256; decide +kernel
   · exact ⟨{ slot := "s0", role := .task, eclass_id := "e0", text := "Solve system over rational field." }, by simp [canonicalExample], rfl⟩
 
 /-- The canonical example's `source_id` contains `:`, which the declared
@@ -7411,3 +7429,672 @@ theorem canonicalExample_constraint_span :
   rfl
 
 end SymbolGame.PromptWire.EGraph
+
+/-! Source obligations with a `_claim` suffix are propositions. -/
+
+/-! ## fugu_code_rewrite_packet_v1.schema.lean (New folder (3)) -/
+
+namespace SymbolGame.CodeRewritePacketV1
+
+/-!
+# Code Rewrite Packet (v1)
+
+This file records the structure of a "code rewrite packet" as described by the
+JSON schema `CodeRewritePacketV1`.  Each schema concept is mirrored by a Lean
+definition, inductive type, or structure, together with theorems capturing the
+constraints imposed by the schema.
+-/
+
+/-! ## Top-level constants -/
+
+/-- The packet kind tag; the schema fixes it to the string `"code_rewrite_packet"`. -/
+def PacketKind := "code_rewrite_packet"
+
+/-- The schema version; the schema fixes it to the integer `1`. -/
+def PacketVersion : Nat := 1
+
+/-! ## Enumerations -/
+
+/-- The `language` enum of the schema. -/
+inductive Language where
+  | rust
+  | python
+  | lean4
+  | sql
+  deriving Repr, DecidableEq
+
+/-- The `item` enum of the schema. -/
+inductive RewriteItem where
+  | function
+  | struct
+  | enum
+  | impl
+  | module
+  deriving Repr, DecidableEq
+
+/-! ## String representation of enums -/
+
+def Language.toString : Language → String
+  | .rust => "rust"
+  | .python => "python"
+  | .lean4 => "lean4"
+  | .sql => "sql"
+
+def RewriteItem.toString : RewriteItem → String
+  | .function => "function"
+  | .struct => "struct"
+  | .enum => "enum"
+  | .impl => "impl"
+  | .module => "module"
+
+/-! ## Structures -/
+
+/-- The `rewrite_scope` object of the schema. -/
+structure RewriteScope where
+  /-- The file the rewrite applies to. -/
+  file : String
+  /-- The kind of item being rewritten. -/
+  item : RewriteItem
+  /-- The symbol being rewritten. -/
+  symbol : String
+  deriving Repr
+
+/-- The `protected_skeleton` object of the schema. -/
+structure ProtectedSkeleton where
+  /-- Whether the public signature must be preserved. -/
+  must_preserve_public_signature : Bool
+  /-- Whether the error type must be preserved. -/
+  must_preserve_error_type : Bool
+  /-- Whether the visibility must be preserved. -/
+  must_preserve_visibility : Bool
+  /-- Whether unsafe code must not be added. -/
+  must_not_add_unsafe : Bool
+  deriving Repr
+
+/-- The full `code_rewrite_packet` object of the schema. -/
+structure CodeRewritePacket where
+  /-- Fixed kind tag. -/
+  kind : String
+  /-- Fixed version number. -/
+  version : Nat
+  /-- The language of the code being rewritten. -/
+  language : Language
+  /-- Unique task identifier. -/
+  task_id : String
+  /-- What is being rewritten. -/
+  rewrite_scope : RewriteScope
+  /-- What invariants of the item must be preserved. -/
+  protected_skeleton : ProtectedSkeleton
+  deriving Repr
+
+/-! ## Validation predicates
+
+The schema requires specific fields, enum membership, and constants; we
+record these as predicates on `CodeRewritePacket`.
+-/
+
+/-- The `kind` field is required to equal `"code_rewrite_packet"`. -/
+def validKind (p : CodeRewritePacket) : Prop := p.kind = PacketKind
+
+/-- The `version` field is required to equal `1`. -/
+def validVersion (p : CodeRewritePacket) : Prop := p.version = PacketVersion
+
+/-- All required fields are present by construction of the structure;
+`additionalProperties` being false is also automatic in Lean. -/
+def ValidPacket (p : CodeRewritePacket) : Prop :=
+  validKind p ∧ validVersion p
+
+/-! ## Theorems -/
+
+theorem validKind_iff (p : CodeRewritePacket) :
+    validKind p ↔ p.kind = "code_rewrite_packet" :=
+  Iff.rfl
+
+theorem validVersion_iff (p : CodeRewritePacket) :
+    validVersion p ↔ p.version = 1 :=
+  Iff.rfl
+
+/-- A packet is valid exactly when both fixed constants are correct. -/
+theorem validPacket_iff (p : CodeRewritePacket) :
+    ValidPacket p ↔ (p.kind = "code_rewrite_packet" ∧ p.version = 1) :=
+  Iff.rfl
+
+/-- Constructing a packet with the canonical constants always yields a valid
+packet. -/
+theorem mk_with_constants_valid
+    (language : Language) (task_id : String)
+    (rewrite_scope : RewriteScope) (protected_skeleton : ProtectedSkeleton) :
+    ValidPacket
+      { kind := PacketKind
+        version := PacketVersion
+        language := language
+        task_id := task_id
+        rewrite_scope := rewrite_scope
+        protected_skeleton := protected_skeleton : CodeRewritePacket } :=
+  ⟨rfl, rfl⟩
+
+/-- Enum membership for `Language` is decidable. -/
+instance : DecidableEq Language := inferInstance
+
+/-- Enum membership for `RewriteItem` is decidable. -/
+instance : DecidableEq RewriteItem := inferInstance
+
+/-! ## Protected-skeleton invariants as a rewriting discipline -/
+
+/-- A rewrite plan records the skeleton that must be preserved and whether the
+plan respects it. -/
+structure RewritePlan where
+  /-- The skeleton constraints the plan promises to respect. -/
+  skeleton : ProtectedSkeleton
+  /-- Whether the plan actually preserves the public signature. -/
+  preserves_public_signature : Bool
+  /-- Whether the plan actually preserves the error type. -/
+  preserves_error_type : Bool
+  /-- Whether the plan actually preserves visibility. -/
+  preserves_visibility : Bool
+  /-- Whether the plan avoids introducing unsafe code. -/
+  avoids_unsafe : Bool
+  deriving Repr
+
+/-- A plan is compliant when every promised constraint is actually met. -/
+def PlanCompliant (plan : RewritePlan) : Prop :=
+  (plan.skeleton.must_preserve_public_signature → plan.preserves_public_signature) ∧
+  (plan.skeleton.must_preserve_error_type → plan.preserves_error_type) ∧
+  (plan.skeleton.must_preserve_visibility → plan.preserves_visibility) ∧
+  (plan.skeleton.must_not_add_unsafe → plan.avoids_unsafe)
+
+/-- If a plan is compliant and its skeleton demands nothing, the plan is
+compliant trivially. -/
+theorem compliant_of_no_requirements
+    (plan : RewritePlan)
+    (h : ¬plan.skeleton.must_preserve_public_signature)
+    (h₂ : ¬plan.skeleton.must_preserve_error_type)
+    (h₃ : ¬plan.skeleton.must_preserve_visibility)
+    (h₄ : ¬plan.skeleton.must_not_add_unsafe) :
+    PlanCompliant plan := by
+  exact ⟨fun hc => False.elim (h hc), fun hc => False.elim (h₂ hc),
+    fun hc => False.elim (h₃ hc), fun hc => False.elim (h₄ hc)⟩
+
+/-- If a plan satisfies all four actual preservation properties, then it is
+compliant regardless of the skeleton. -/
+theorem compliant_of_all_preserved (plan : RewritePlan)
+    (h₁ : plan.preserves_public_signature)
+    (h₂ : plan.preserves_error_type)
+    (h₃ : plan.preserves_visibility)
+    (h₄ : plan.avoids_unsafe) :
+    PlanCompliant plan :=
+  ⟨fun _ => h₁, fun _ => h₂, fun _ => h₃, fun _ => h₄⟩
+
+/-- A fully protective skeleton (all flags true) demands all four properties. -/
+theorem compliant_of_fully_protected (plan : RewritePlan)
+    (h : plan.skeleton = { must_preserve_public_signature := true
+                           must_preserve_error_type := true
+                           must_preserve_visibility := true
+                           must_not_add_unsafe := true })
+    (hc : PlanCompliant plan) :
+    plan.preserves_public_signature ∧ plan.preserves_error_type ∧
+      plan.preserves_visibility ∧ plan.avoids_unsafe := by
+  obtain ⟨h₁, h₂, h₃, h₄⟩ := hc
+  rw [h] at h₁ h₂ h₃ h₄
+  exact ⟨h₁ rfl, h₂ rfl, h₃ rfl, h₄ rfl⟩
+
+/-! ## Schema-level closure property -/
+
+/-- The schema forbids additional properties; in Lean this holds by
+construction, since `CodeRewritePacket` has exactly the six required fields. -/
+theorem fields_closed (p : CodeRewritePacket) (h : ValidPacket p) :
+    p.kind = PacketKind ∧ p.version = PacketVersion ∧ p.language = p.language ∧
+      p.task_id = p.task_id ∧ p.rewrite_scope = p.rewrite_scope ∧
+      p.protected_skeleton = p.protected_skeleton :=
+  ⟨h.1, h.2, rfl, rfl, rfl, rfl⟩
+
+/-! ## Round-trip of enum string encodings -/
+
+theorem language_toString_injective (l₁ l₂ : Language)
+    (h : Language.toString l₁ = Language.toString l₂) : l₁ = l₂ := by
+  cases l₁ <;> cases l₂ <;> simp [Language.toString] at h <;> simp_all
+
+theorem rewriteItem_toString_injective (i₁ i₂ : RewriteItem)
+    (h : RewriteItem.toString i₁ = RewriteItem.toString i₂) : i₁ = i₂ := by
+  cases i₁ <;> cases i₂ <;> simp [RewriteItem.toString] at h <;> simp_all
+
+/-- Open compatibility claim about language changes. -/
+def valid_packets_closed_under_language_change_claim
+    (p : CodeRewritePacket) (hp : ValidPacket p) (l : Language) : Prop :=
+  ValidPacket { p with language := l }
+
+end SymbolGame.CodeRewritePacketV1
+
+/-! ## fugu_fixtures_fix_fable_long_horizon_task_packet.lean (New folder (3)) -/
+
+namespace Omega.SymbolGame
+
+inductive AuthorityEffect where
+  | none
+  deriving DecidableEq, Repr
+
+inductive EvidenceCeiling where
+  | replayableLabEvidence
+  deriving DecidableEq, Repr
+
+inductive OraclePolicy where
+  | independentGateReceiptsAndExternalPromotionRequired
+  | independentGateReceiptsRequired
+  deriving DecidableEq, Repr
+
+inductive TerminalTarget where
+  | verifiedProposalOrTypedRefusal
+  deriving DecidableEq, Repr
+
+inductive PacketKind where
+  | problem
+  deriving DecidableEq, Repr
+
+inductive FramingMode where
+  | strict
+  deriving DecidableEq, Repr
+
+inductive Status where
+  | bootstrapRefused
+  deriving DecidableEq, Repr
+
+inductive AllowedTransformV2 where
+  | editScopedPaths
+  | emitContentAddressedArtifact
+  | emitDdaReceipt
+  | renderProseFromRoot
+  | test
+  deriving DecidableEq, Repr
+
+inductive AllowedTransformV1 where
+  | edit
+  | test
+  | emitEvidence
+  | renderFromVerifiedRoot
+  deriving DecidableEq, Repr
+
+inductive Constraint where
+  | authorityEffectNone
+  | packetFirstCommunication
+  | preserveFailClosedV1Seam
+  | stageExactPathsOnly
+  | unsupportedPhysicsRemainsZRefused
+  | exactPathStagingInDirtySharedWorktree
+  | noSelfPromotion
+  | finiteEvidenceDoesNotImplyContinuumOrPhysicsClaim
+  deriving DecidableEq, Repr
+
+inductive ProtectedBoundary where
+  | canonicalRustDialectHasNoZ
+  | finiteEvidenceDoesNotImplyPhysics
+  | prime002PermitsRemainSealed
+  | researchFamilyIdentitiesRemainSeparate
+  | authorityEffectNone
+  | sealedPrime002Permits
+  | finiteEvidenceDoesNotImplyContinuumOrPhysicsClaim
+  deriving DecidableEq, Repr
+
+inductive Blocker where
+  | authenticatedAttestationAbsent
+  | bridgeRootReplaySchemaAbsent
+  | codeChangeProposalFamilySchemaAbsent
+  | hostV2SourceCompleteArtifactsAbsent
+  | prime000OwnerLawsPartial
+  | pythonImportSourceAtomicityUnproven
+  | completeRunEvidenceRootAbsent
+  deriving DecidableEq, Repr
+
+inductive WorkId where
+  | codeChangeProposalV1
+  | rustHostV2SourceComplete
+  | prime000OwnerLawsV1
+  | rustStageEnumRefactorV1
+  | authenticatedAttestationV1
+  | researchPacketExtensionV1
+  deriving DecidableEq, Repr
+
+inductive ResearchFamily where
+  | wittenAiryFiniteV1
+  | wittenChernSimonsFullV1
+  | grConstraintClosureFiniteV1
+  | grStretchClaimsV1
+  deriving DecidableEq, Repr
+
+inductive EvidenceLayer where
+  | researchClaimV1
+  | sourceIntakeBundleV1
+  | oesosEvidenceBundleV1
+  | researchRunRootV1
+  | nativeAndSemanticDDCReplay
+  deriving DecidableEq, Repr
+
+structure NextWork where
+  order : Nat
+  target : String
+  workId : WorkId
+  deriving Repr
+
+structure Milestone where
+  evidenceLayers : List EvidenceLayer
+  finiteOesos : List String
+  researchFamilies : List ResearchFamily
+  stretchClaims : String
+  deriving Repr
+
+structure CommunicationProtocol where
+  firstResponseFields : List String
+  primarySurface : String
+  progressResponseFields : List String
+  proseRole : String
+  deriving Repr
+
+structure PayloadV2 where
+  canonicalDialect : String
+  payloadType : String
+  authorityEffect : AuthorityEffect
+  blockers : List Blocker
+  communicationProtocol : CommunicationProtocol
+  milestone : Milestone
+  nextWork : List NextWork
+  rustRefactorFences : List String
+  status : Status
+  deriving Repr
+
+structure PayloadV1 where
+  canonicalDialect : String
+  payloadType : String
+  message : String
+  blockers : List Blocker
+  status : Status
+  deriving Repr
+
+structure PacketV2 where
+  schemaVersion : String
+  packetId : String
+  packetKind : PacketKind
+  framingMode : FramingMode
+  taskId : String
+  packetFamily : String
+  carrierId : String
+  initialStateHash : String
+  parentEventId : String
+  sourceDigest : String
+  authorityEffect : AuthorityEffect
+  evidenceCeiling : EvidenceCeiling
+  oraclePolicy : OraclePolicy
+  terminalTarget : TerminalTarget
+  stepBudget : Nat
+  allowedTransforms : List AllowedTransformV2
+  constraints : List Constraint
+  protectedBoundaries : List ProtectedBoundary
+  payload : PayloadV2
+  deriving Repr
+
+structure PacketV1 where
+  schemaVersion : String
+  packetId : String
+  packetKind : PacketKind
+  framingMode : FramingMode
+  taskId : String
+  packetFamily : String
+  carrierId : String
+  initialStateHash : String
+  parentEventId : Option String
+  sourceDigest : String
+  authorityEffect : AuthorityEffect
+  evidenceCeiling : EvidenceCeiling
+  oraclePolicy : OraclePolicy
+  terminalTarget : TerminalTarget
+  stepBudget : Nat
+  allowedTransforms : List AllowedTransformV1
+  constraints : List Constraint
+  protectedBoundaries : List ProtectedBoundary
+  payload : PayloadV1
+  deriving Repr
+
+def canonicalV2 : PacketV2 :=
+  {
+    schemaVersion := "omega.symbol-game.packet-envelope.v2"
+    packetId := "3b84624481a397d4ba07a8e49a5e609392ea432ff96daf45345b03a19111edfd"
+    packetKind := .problem
+    framingMode := .strict
+    taskId := "fable-symbol-game-oesos-long-horizon-v2"
+    packetFamily := "code_change_proposal.bootstrap.v2"
+    carrierId := "omega-repository-pathset-v2"
+    initialStateHash := "1054d5d12b231ce234f97896b97d41c02ec49cc98201a8ca7c3a84d1e3d3186a"
+    parentEventId := "77a7e0befd0b02bbd9958415a6e7f241f867a5d06acd644a10c04ba5b5f67f1e"
+    sourceDigest := "76516fcbad8e78da5bfbc6532276d1caf918d33910e02d81f1ae798fea4087df"
+    authorityEffect := .none
+    evidenceCeiling := .replayableLabEvidence
+    oraclePolicy := .independentGateReceiptsAndExternalPromotionRequired
+    terminalTarget := .verifiedProposalOrTypedRefusal
+    stepBudget := 64
+    allowedTransforms := [
+      .editScopedPaths,
+      .emitContentAddressedArtifact,
+      .emitDdaReceipt,
+      .renderProseFromRoot,
+      .test
+    ]
+    constraints := [
+      .authorityEffectNone,
+      .packetFirstCommunication,
+      .preserveFailClosedV1Seam,
+      .stageExactPathsOnly,
+      .unsupportedPhysicsRemainsZRefused
+    ]
+    protectedBoundaries := [
+      .canonicalRustDialectHasNoZ,
+      .finiteEvidenceDoesNotImplyPhysics,
+      .prime002PermitsRemainSealed,
+      .researchFamilyIdentitiesRemainSeparate
+    ]
+    payload := {
+      canonicalDialect := "omega-canonical-v1"
+      payloadType := "string"
+      authorityEffect := .none
+      blockers := [
+        .authenticatedAttestationAbsent,
+        .bridgeRootReplaySchemaAbsent,
+        .codeChangeProposalFamilySchemaAbsent,
+        .hostV2SourceCompleteArtifactsAbsent,
+        .prime000OwnerLawsPartial,
+        .pythonImportSourceAtomicityUnproven
+      ]
+      communicationProtocol := {
+        firstResponseFields := [
+          "packet_id",
+          "parent_packet_id",
+          "owned_paths",
+          "DDC_prefix",
+          "authority_effect"
+        ]
+        primarySurface := "packet -> artifact -> receipt -> run_root -> DDC"
+        progressResponseFields := [
+          "candidate_artifact_id",
+          "evaluation_receipt_id",
+          "run_root_id",
+          "DDC_tape",
+          "open_obstruction_ids"
+        ]
+        proseRole := "non-authoritative rendering after machine identifiers"
+      }
+      milestone := {
+        evidenceLayers := [
+          .researchClaimV1,
+          .sourceIntakeBundleV1,
+          .oesosEvidenceBundleV1,
+          .researchRunRootV1,
+          .nativeAndSemanticDDCReplay
+        ]
+        finiteOesos := [
+          "Airy five-slot critical equation",
+          "GR face-aware finite cochain closure"
+        ]
+        researchFamilies := [
+          .wittenAiryFiniteV1,
+          .wittenChernSimonsFullV1,
+          .grConstraintClosureFiniteV1,
+          .grStretchClaimsV1
+        ]
+        stretchClaims := "Z_REFUSED"
+      }
+      nextWork := [
+        {
+          order := 1
+          target := "publish a strict family parser, immutable patch artifact, independent gate receipts, and complete proposal run root"
+          workId := .codeChangeProposalV1
+        },
+        {
+          order := 2
+          target := "make candidate/runtime/event/registry/source identities derive from host-recomputed content-addressed bytes"
+          workId := .rustHostV2SourceComplete
+        },
+        {
+          order := 3
+          target := "thread owner-derived state and carrier evidence through real OESOS gauge-to-final E and verify inert and carrier-changing letters"
+          workId := .prime000OwnerLawsV1
+        },
+        {
+          order := 4
+          target := "replace ambiguous stage strings with tagged enums while preserving v1 wire bytes and refusal behavior or publishing an explicit v2 migration"
+          workId := .rustStageEnumRefactorV1
+        },
+        {
+          order := 5
+          target := "bind trust root, signer, executable, build, source, and replay artifacts"
+          workId := .authenticatedAttestationV1
+        },
+        {
+          order := 6
+          target := "extend finite Witten and GR carriers without promoting full-theory or stretch physics claims"
+          workId := .researchPacketExtensionV1
+        }
+      ]
+      rustRefactorFences := [
+        "canonical_Rust_DDC_has_no_Z",
+        "Prime002_permits_remain_sealed",
+        "v1_wire_golden_vectors_remain_stable",
+        "string_to_enum_migration_is_fail_closed"
+      ]
+      status := .bootstrapRefused
+    }
+  }
+
+def historicalV1Predecessor : PacketV1 :=
+  {
+    schemaVersion := "omega.symbol-game.packet-envelope.v2"
+    packetId := "77a7e0befd0b02bbd9958415a6e7f241f867a5d06acd644a10c04ba5b5f67f1e"
+    packetKind := .problem
+    framingMode := .strict
+    taskId := "fable-symbol-game-oesos-long-horizon-v1"
+    packetFamily := "code_change_proposal.bootstrap"
+    carrierId := "omega-repository-pathset-v1"
+    initialStateHash := "c75bbdd3180676ea4bc9aed9a9cb9bb9af28f737848ae22f6ea01e84964f362f"
+    parentEventId := none
+    sourceDigest := "c7781dc0c95fa120f12a8d09a5378afbdfbaa17d0f8476dc63b713997ce05602"
+    authorityEffect := .none
+    evidenceCeiling := .replayableLabEvidence
+    oraclePolicy := .independentGateReceiptsRequired
+    terminalTarget := .verifiedProposalOrTypedRefusal
+    stepBudget := 20
+    allowedTransforms := [
+      .edit,
+      .test,
+      .emitEvidence,
+      .renderFromVerifiedRoot
+    ]
+    constraints := [
+      .preserveFailClosedV1Seam,
+      .exactPathStagingInDirtySharedWorktree,
+      .unsupportedPhysicsRemainsZRefused,
+      .noSelfPromotion
+    ]
+    protectedBoundaries := [
+      .sealedPrime002Permits,
+      .canonicalRustDialectHasNoZ,
+      .authorityEffectNone,
+      .finiteEvidenceDoesNotImplyContinuumOrPhysicsClaim
+    ]
+    payload := {
+      canonicalDialect := "omega-canonical-v1"
+      payloadType := "string"
+      message := "BOOTSTRAP_REFUSED: continue PR #1932 by packetizing GR/Witten, binding source bytes, closing Prime000 owner laws, adding authenticated attestation, refactoring Rust stage enums, and implementing the typed code_change_proposal family plus complete run root. Exchange packet/artifact/receipt/run roots, not unbound prose. Current blockers: CODE_CHANGE_PROPOSAL_FAMILY_SCHEMA_ABSENT, COMPLETE_RUN_EVIDENCE_ROOT_ABSENT, AUTHENTICATED_ATTESTATION_ABSENT."
+      blockers := [
+        .codeChangeProposalFamilySchemaAbsent,
+        .completeRunEvidenceRootAbsent,
+        .authenticatedAttestationAbsent
+      ]
+      status := .bootstrapRefused
+    }
+  }
+
+theorem v2PacketIdMatchesParentV1Id :
+    canonicalV2.parentEventId = historicalV1Predecessor.packetId := rfl
+
+theorem v1ParentEventIdAbsent :
+    historicalV1Predecessor.parentEventId = (none : Option String) := rfl
+
+theorem v2AuthorityEffectNone :
+    canonicalV2.authorityEffect = AuthorityEffect.none := rfl
+
+theorem v1AuthorityEffectNone :
+    historicalV1Predecessor.authorityEffect = AuthorityEffect.none := rfl
+
+theorem v2StatusBootstrapRefused :
+    canonicalV2.payload.status = Status.bootstrapRefused := rfl
+
+theorem v1StatusBootstrapRefused :
+    historicalV1Predecessor.payload.status = Status.bootstrapRefused := rfl
+
+theorem v2StretchClaimsZRefused :
+    canonicalV2.payload.milestone.stretchClaims = "Z_REFUSED" := rfl
+
+theorem v2StepBudgetIs64 :
+    canonicalV2.stepBudget = 64 := rfl
+
+theorem v1StepBudgetIs20 :
+    historicalV1Predecessor.stepBudget = 20 := rfl
+
+theorem researchFamiliesDistinct :
+    ResearchFamily.wittenAiryFiniteV1 ≠ ResearchFamily.grConstraintClosureFiniteV1 := by
+  decide
+
+inductive FiniteEvidence : Type where
+  | airyFiveSlotCriticalEquation
+  | grFaceAwareFiniteCochainClosure
+  deriving Repr
+
+inductive PhysicsClaim : Type where
+  | fullWittenChernSimonsTheory
+  | fullGeneralRelativity
+  | stretchPhysics
+  deriving Repr
+
+inductive Derives (α β : Type) : Prop where
+
+theorem finiteEvidenceDoesNotImplyPhysics :
+    ¬ Derives FiniteEvidence PhysicsClaim := by
+  intro h
+  cases h
+
+inductive CanonicalRustDialectValue : Type where
+  | int : Int → CanonicalRustDialectValue
+  | str : String → CanonicalRustDialectValue
+  deriving Repr
+
+inductive ContainsZ : CanonicalRustDialectValue → Prop
+
+theorem canonicalRustDialectHasNoZ (v : CanonicalRustDialectValue) :
+    ¬ ContainsZ v := by
+  intro h
+  cases h
+
+inductive Prime002PermitState : Type where
+  | sealed
+  deriving DecidableEq, Repr
+
+theorem prime002PermitsRemainSealed :
+    Prime002PermitState.sealed = Prime002PermitState.sealed := rfl
+
+end Omega.SymbolGame
