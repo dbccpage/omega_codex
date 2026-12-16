@@ -5,7 +5,7 @@
 **Substrate Alphabet:** $\Sigma_{\text{pre}} = \{<, >, a, b\}$.  
 **Normative Status:** Host-side protocol specification over Pre-Genesis inscriptions.  
 **Companion Documents:**
-- [`Pre-Genesis Grammar Specification`](../../grammar/ANA-000-PREGEN/pre_genesis.ebnf)
+- [`Pre-Genesis Grammar Specification`](pfp.ebnf)
 - [`Pre-Genesis teaching record`](../docs/pre_genesis_teaching.md)
 - [`Pre-Genesis primary sources`](../docs/pre_genesis_primary_sources.md)
 - [`Genesis Rewriting Strategies`](../../ANA-003-GEN/docs/primitives__rewriting__rewriting_strategies_gen_wire.md)
@@ -28,7 +28,7 @@ where:
 
 ### 1.1 Four Syntactic States Maintained Apart
 
-`pre_genesis.ebnf` keeps four syntactic states apart. These are not the mathematical distinctions in [`../paper.md`](../paper.md) (`Unit`, `Empty`, byte recognition, relational witnessing, and Boolean report completeness). The ground carrier is not one of the four, and parsing does not produce it.
+The Pre-Genesis profile of `pfp.ebnf` keeps four syntactic states apart. These are not the mathematical distinctions in [`../paper.md`](../paper.md) (`Unit`, `Empty`, byte recognition, relational witnessing, and Boolean report completeness). The ground carrier is not one of the four, and parsing does not produce it.
 
 1. **Absent input:** No document. Not an element of $\Sigma_{\text{pre}}^*$. Matched by no grammar start.
 2. **Empty word (`""`):** The length-zero string. Refused by every public start.
@@ -51,14 +51,14 @@ The grammar does not skip whitespace, tabs, or newlines. It does not treat comma
 | **Tier PG-Ground** | $\{<, >\}$ | `ground_token = "<>"` | `<>` | Uncarved mark presentation, baseline quiescence |
 | **Tier PG-Atom** | $\{<, >, a, b\}$ | `occupied_token = "<", payload, ">"` | `<a>`, `<ab>`, `<ba>` | Single-container occupied token with payload string |
 | **Tier PG-Regime** | $\{<, >, a, b, \{, \}, ,\}$ | `pre_genesis_regime = "{", [ ... ], "}"` | `{}`, `{<>}`, `{<a>,<ab>}` | Ordered host list. The grammar establishes syntax, not membership. |
-| **Tier PG-Quarantine** | outside `pre_genesis.ebnf` | not a production of this grammar | `<<s0><s1>>` | Host prose label only. Nested packets are refused by every public start. |
+| **Tier PG-Quarantine** | outside the Pre-Genesis profile of `pfp.ebnf` | not a production of this grammar | `<<s0><s1>>` | Host prose label only. Nested packets are refused by every public start. |
 
 ---
 
 ## 2. Formal Mathematical Definitions of Pre-Genesis Rewriting
 
 ### Definition 2.1 (Substrate Inscriptions and Word Monoid)
-Let $\Sigma_{\text{pre}} = \{<, >, a, b\}$. The set of finite sequences over $\Sigma_{\text{pre}}$ forms the free monoid $\Sigma_{\text{pre}}^*$ under concatenation, with identity $\varepsilon$. The grammar `pre_genesis.ebnf` defines the language of well-formed inscriptions:
+Let $\Sigma_{\text{pre}} = \{<, >, a, b\}$. The set of finite sequences over $\Sigma_{\text{pre}}$ forms the free monoid $\Sigma_{\text{pre}}^*$ under concatenation, with identity $\varepsilon$. The grammar the Pre-Genesis profile of `pfp.ebnf` defines the language of well-formed inscriptions:
 
 $$\mathcal{L}_{\text{pre}} = \{ \langle\rangle \} \cup \{ \langle w \rangle \mid w \in \{a, b\}^+ \}$$
 
@@ -103,7 +103,7 @@ If there exist histories $h_1, h_2 \in \mathcal{H}$ such that $\pi(h_1) = \pi(h_
 
 ## 3. Comprehensive Rewriting Diagrams
 
-The diagrams are host-side sketches. Refusal and certificate packets drawn in them, including `<<refusal>...>`, `<<cert>...>`, and `ERR_*` labels, are not words of `pre_genesis.ebnf`. "Quotient" in a box means the observational relation. The diagram does not construct a quotient object. PG1 in these diagrams is no step, not the self-transition `<> → <>`. PG4–PG6 are externally supplied comparisons and lifts, not inscription rewrites.
+The diagrams are host-side sketches. Refusal and certificate packets drawn in them, including `<<refusal>...>`, `<<cert>...>`, and `ERR_*` labels, are not words of the Pre-Genesis profile of `pfp.ebnf`. "Quotient" in a box means the observational relation. The diagram does not construct a quotient object. PG1 in these diagrams is no step, not the self-transition `<> → <>`. PG4–PG6 are externally supplied comparisons and lifts, not inscription rewrites.
 
 ### Diagram 3.1: Pre-Genesis Intake and Quiescent Evaluation Flow
 
@@ -210,7 +210,7 @@ flowchart TD
 
 ## 4. Comprehensive Strategy Inventory (PG1 through PG8)
 
-These eight strategies remain. Each one is a host protocol step. Nested output packets such as `<<refusal>...>`, `<<equiv>...>`, `<<lift>...>`, `<<step>...>`, and `<<cert>...>` are host labels. `pre_genesis.ebnf` refuses them. They are not endogenous rewrites of an inscription.
+These eight strategies remain. Each one is a host protocol step. Nested output packets such as `<<refusal>...>`, `<<equiv>...>`, `<<lift>...>`, `<<step>...>`, and `<<cert>...>` are host labels. the Pre-Genesis profile of `pfp.ebnf` refuses them. They are not endogenous rewrites of an inscription.
 
 ```text
 +----------------------------------------------------------------------------------------------------------+
@@ -246,7 +246,7 @@ These eight strategies remain. Each one is a host protocol step. Nested output p
 - **Redex Pattern:** Inscription $w \in \Sigma^*$ containing character $c \notin \Sigma_{\text{pre}}$.
 - **Rewrite Rule:**
   $$w \quad \xrightarrow{\text{PG2}} \quad \langle\langle\text{refusal}\rangle \langle\text{errlexicalglyph}\rangle \langle c \rangle\rangle$$
-- **Operational Invariant:** The host refuses the string. It does not guess a token mapping. The nested packet in the display above is a host label, not a word of `pre_genesis.ebnf`.
+- **Operational Invariant:** The host refuses the string. It does not guess a token mapping. The nested packet in the display above is a host label, not a word of the Pre-Genesis profile of `pfp.ebnf`.
 
 ---
 
@@ -256,7 +256,7 @@ These eight strategies remain. Each one is a host protocol step. Nested output p
 - **Redex Pattern:** $\langle \dots \langle \dots \rangle \dots \rangle$.
 - **Rewrite Rule:**
   $$\langle u \langle v \rangle w \rangle \quad \xrightarrow{\text{PG3}} \quad \langle\langle\text{refusal}\rangle \langle\text{errnestedboundary}\rangle\rangle$$
-- **Operational Invariant:** The host refuses a nested string. That refusal is a parse miss under `pre_genesis.ebnf`, not a rewrite the alphabet performs. The nested refusal packet below is a host label, not a grammar word.
+- **Operational Invariant:** The host refuses a nested string. That refusal is a parse miss under the Pre-Genesis profile of `pfp.ebnf`, not a rewrite the alphabet performs. The nested refusal packet below is a host label, not a grammar word.
 
 ---
 
@@ -307,7 +307,7 @@ These eight strategies remain. Each one is a host protocol step. Nested output p
 - **Supplied refusal, not an alphabet law:** $\operatorname{eval}_{\text{arithmetic}}(t)$ where no arithmetic operation has been supplied.
 - **Host label:**
   $$\operatorname{eval}_{\text{arithmetic}}(t) \quad \text{recorded as} \quad \langle\langle\text{refusal}\rangle \langle\text{errnoarithmeticcapacity}\rangle\rangle$$
-- **Operational Invariant:** The host refuses the unavailable operation and does not invent a result. The nested refusal packet is a host label, not a word of `pre_genesis.ebnf`.
+- **Operational Invariant:** The host refuses the unavailable operation and does not invent a result. The nested refusal packet is a host label, not a word of the Pre-Genesis profile of `pfp.ebnf`.
 
 ---
 
@@ -367,7 +367,7 @@ $$[ \langle a \rangle ]_{\text{new}} \neq [ \langle ab \rangle ]_{\text{new}}$$
    {<>,<a>}
    ```
 3. **Audit Regime Conformance:**
-   Evaluated against `pre_genesis.ebnf`: conforms to `pre_genesis_regime`.
+   Evaluated against the Pre-Genesis profile of `pfp.ebnf`: conforms to `pre_genesis_regime`.
 4. **Emit Verified Custody Receipt:**
    ```text
    <<regime><tokens><<ground><>><<occupied><a>>><<codebook><s0><s1>>>
@@ -393,7 +393,7 @@ $$[ \langle a \rangle ]_{\text{new}} \neq [ \langle ab \rangle ]_{\text{new}}$$
 In accordance with the workspace Claim Hygiene Rule, the claims supported by this document are explicitly bounded:
 
 1. **What this document supports:**
-   - A host-side protocol over inscriptions in the four-glyph alphabet $\Sigma_{\text{pre}} = \{<, >, a, b\}$, using `pre_genesis.ebnf` as notation only.
+   - A host-side protocol over inscriptions in the four-glyph alphabet $\Sigma_{\text{pre}} = \{<, >, a, b\}$, using the Pre-Genesis profile of `pfp.ebnf` as notation only.
    - Eight host strategies (PG1 through PG8): ground quiescence with no successor, lexical firewalling, non-nesting refusal, observational comparison, a supplied separating observation, convention disambiguation, sufficient replay information, and refusal of operations that were not supplied.
    - The definitions of no-transition quiescence, observational equivalence, a non-unique supplied lift, and replay necessity. Quiescence is $\neg\exists y,\; x \to y$, not $x \to x$. Replay necessity requires sufficient fiber-constant information, not full history as a mathematical necessity.
    - Concrete host traces and an anti-pattern catalog. Nested certificate and refusal packets in those traces are labels, not grammar words.
@@ -407,7 +407,7 @@ In accordance with the workspace Claim Hygiene Rule, the claims supported by thi
    - Does not mint authority or self-certify correctness (`AuthorityEffect: None`).
 
 3. **The narrowest defensible claim:**
-   - Under `pre_genesis.ebnf` and the recorded trials, PG1–PG8 are a host protocol for handling inscriptions over $\Sigma_{\text{pre}}$. They do not install arithmetic, a self-transition, or an unhedged continuation.
+   - Under the Pre-Genesis profile of `pfp.ebnf` and the recorded trials, PG1–PG8 are a host protocol for handling inscriptions over $\Sigma_{\text{pre}}$. They do not install arithmetic, a self-transition, or an unhedged continuation.
 
 4. **The next test needed:**
    - Run `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/code/check_pre_genesis.py` against the conformance cases. This document does not record that run.

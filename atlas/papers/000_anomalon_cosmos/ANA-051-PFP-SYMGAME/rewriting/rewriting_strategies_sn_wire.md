@@ -2,7 +2,7 @@
 
 AuthorityEffect: None. This is a declared extension specification.
 
-The [flat grammar](../../grammar/ANA-001-SN/sn.ebnf) parses ground, supplied mark, pair,
+The [flat grammar](pfp.ebnf) parses ground, supplied mark, pair,
 cut, lift, retraction and refusal syntax. It does not define a rewrite system.
 In particular, its lift body cannot contain another complete presentation.
 The recursive `sn-wire-v2` profile in [sn_audit.py](../code/sn_audit.py) handles
@@ -74,7 +74,7 @@ r_1<x->y>
 
 1. **What this document supports:**
    - Formalizes the typed retraction down-map reduction rules for S(n) presentations.
-   - Grounded directly in `sn.ebnf` and verified by `sn_audit.py`.
+   - Grounded directly in `pfp.ebnf` and verified by `sn_audit.py`.
    - Links the theoretical retraction law to empirical test dialect `rewrite_09` in `pilot_0000000`.
 
 2. **What this document does not support:**
@@ -82,7 +82,7 @@ r_1<x->y>
    - Does not mint authority or self-certify correctness (`AuthorityEffect: None`).
 
 3. **Narrowest defensible claim:**
-   - Under the declared assumptions of `sn.ebnf` and the old-image law, retraction down-maps define typed partial inverses that deterministically propagate refusal outside the admitted pre-image.
+   - Under the declared assumptions of `pfp.ebnf` and the old-image law, retraction down-maps define typed partial inverses that deterministically propagate refusal outside the admitted pre-image.
 
 4. **Next test needed:**
    - Execute formal Lake elaboration of the retraction down-map in `education/002_sn/lean4/` to ensure zero axiom injection.

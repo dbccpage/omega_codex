@@ -4,7 +4,7 @@
 
 **AuthorityEffect:** None.
 
-`pre_genesis.ebnf` is later host notation for the recorded inscriptions and lists of them.
+The Pre-Genesis profile in `pfp.ebnf` is later host notation for the recorded inscriptions and lists of them.
 It was not a grammar tested by the original trials. It is written in the EBNF subset of
 [`check_grammars.py`](../../ANA-003-GEN/code/grammar/check_grammars.py):
 `=`, `;`, `,`, `|`, `{ }`, `[ ]`, `( )`, `(* *)` comments and double-quoted
@@ -18,7 +18,7 @@ uses `{`, `}` and `,`. The delimiters and payload glyphs occur in
 the trial transcripts indexed in [`../docs/pre_genesis_primary_sources.md`](../docs/pre_genesis_primary_sources.md); `<b>` never occurs in them, and `b` occurs only inside `<ab>`.
 The Sigma36 glyphs, the directed cut `<a->b>` and the admission events belong
 to [`genesis.ebnf`](../../ANA-003-GEN/docs/primitives__grammar__genesis.ebnf) and
-[`sn.ebnf`](../ANA-001-SN/sn.ebnf).
+[`pfp.ebnf`](pfp.ebnf).
 
 ## Four states kept apart
 
@@ -57,7 +57,7 @@ absence of transitions must be a premise of a declared transition system.
 
 **AuthorityEffect:** None.
 
-`mssn.ebnf` is written in the EBNF subset of
+`pfp.ebnf` is written in the EBNF subset of
 [`check_grammars.py`](../../../atlas/papers/000_genesis/code/grammar/check_grammars.py):
 `=`, `;`, `,`, `|`, `{ }`, `[ ]`, `( )`, `(* *)` comments and double-quoted
 terminals; lowercase rule names; exact full-length matching with no whitespace
@@ -103,6 +103,8 @@ Prompt rewriting sits strictly between **Prompts** (`../prompts/`) and **Packeti
 ---
 
 ## 2. Directory Inventory
+
+[Rewriting.lean](Rewriting.lean) combines the strategy contracts from revision 17b6c66384. Select the start named by each conformance case in [pfp.ebnf](pfp.ebnf). Host checks, hashes, and local joins require separate witnesses.
 
 | Item | Type | Purpose & Scope |
 |---|---|---|
