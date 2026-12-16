@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-16 — Flat experiment layout
+
+- Moved all five SVG plates and three documents to the experiment root; removed four empty-directory placeholders. No mathematical claims promoted. See the [retention review](README.md#one--aleph--continuum-q-retention-review).
+- The central crosswalk retains its historical source path and revision, not a current file locator.
+
 ## 2026-12-15 — Relocation repair
 
 - `check_monograph.py` now takes the repository root as the parent of `experiments/`.
@@ -16,7 +21,7 @@
 ## 2026-12-08 — Standard Paper Package Structure Alignment
 
 - Preserved the existing authored [`paper.md`](paper.md) (Parts I–VI monograph, *What can two marks on a page determine?*) and [`paper_claim_ledger.md`](paper_claim_ledger.md) (`P01`–`P38`, inline Lean 4.33.0 replays, DAG records, and 22 witness bindings) untouched.
-- Added standard package directories [`code/`](code/.gitkeep), [`code/tests/`](code/tests/.gitkeep), [`lean4/`](lean4/.gitkeep), and [`docs/`](docs/.gitkeep) with `.gitkeep` placeholders while leaving existing root scripts ([`check_monograph.py`](check_monograph.py), [`test_monograph.py`](test_monograph.py), [`meron_source_response.py`](meron_source_response.py), [`meron_wilsonian_bridge.py`](meron_wilsonian_bridge.py)) and [`circle_haar.lean`](circle_haar.lean) in place to avoid breaking existing relative paths.
+- Added standard package directories [`code/`](https://github.com/dbccpage/omega_codex/blob/63c6241779e5ea6fc88753941f42a98f6f31be05/experiments/ana_000_to_continuum/code/.gitkeep), [`code/tests/`](https://github.com/dbccpage/omega_codex/blob/63c6241779e5ea6fc88753941f42a98f6f31be05/experiments/ana_000_to_continuum/code/tests/.gitkeep), [`lean4/`](https://github.com/dbccpage/omega_codex/blob/63c6241779e5ea6fc88753941f42a98f6f31be05/experiments/ana_000_to_continuum/lean4/.gitkeep), and [`docs/`](https://github.com/dbccpage/omega_codex/blob/63c6241779e5ea6fc88753941f42a98f6f31be05/experiments/ana_000_to_continuum/docs/.gitkeep) with `.gitkeep` placeholders while leaving existing root scripts ([`check_monograph.py`](check_monograph.py), [`test_monograph.py`](test_monograph.py), [`meron_source_response.py`](meron_source_response.py), [`meron_wilsonian_bridge.py`](meron_wilsonian_bridge.py)) and [`circle_haar.lean`](circle_haar.lean) in place to avoid breaking existing relative paths.
 - Created this `paper_change_log.md` to record package provenance and future edits.
 
 ## Prior Recorded History (from [`README.md`](README.md))

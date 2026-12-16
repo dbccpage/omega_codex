@@ -25,4 +25,4 @@ Refinement does not force a residual to zero. A pointwise limit of action values
 
 `circle_haar.lean` is not repaired by redirecting an import. Finite character cancellation and agreement with a continuous Haar measure are different obligations. The internal construction named by `OWE-48` stays open. No fresh Lean build of that file is claimed here.
 
-The plates in `_images/` illustrate these distinctions. They do not add a theory of completion.
+The five SVG plates in this folder illustrate these distinctions. They do not add a theory of completion.
