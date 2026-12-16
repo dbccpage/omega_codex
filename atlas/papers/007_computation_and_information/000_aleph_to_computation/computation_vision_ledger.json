@@ -468,12 +468,12 @@
         "lean4/Computation/AuthorizationMachines.lean",
         "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/computation_proofs.md",
         "atlas/papers/007_computation_and_information/000_aleph_to_computation/COMPUTATION_EVIDENCE_INDEX.md",
-        "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/paper.md"
+        "atlas/papers/000_anomalon_cosmos/ANA-670-MARK-TO-COMPUTATION/paper.md"
       ],
       "id": "p28",
       "kind": "obstructed",
       "lean_hint": "",
-      "lean_reason": "On terms HOST, RULES, and VERIFIER_INPUT, AuthorizationBoundary.lean proves that a total report-only authorizer (FactorsThrough) requires validity constant on report fibers (Adequate via total_authorization_requires_adequacy), and split_fiber_blocks_total_authorization shows one split fiber blocks every such authorizer. No sorry or new axiom is used. AuthorizationMachines.lean only evaluates two supplied policies on one syntactic halt (syntactic_halt_does_not_select_terminal_policy and syntactic_halt_does_not_select_direct_machine_policy). Both module headers keep this layer a structural obstruction and say no Rice or halting theorem is stated; the GlobalLift halting transport is not carried. computation_proofs.md sections 3.3–3.4 and the evidence index record the same fiber and policy fixtures, while atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/paper.md leaves AuthorityEffect None. The claim therefore stays obstructed rather than a Rice or halting theorem.",
+      "lean_reason": "On terms HOST, RULES, and VERIFIER_INPUT, AuthorizationBoundary.lean proves that a total report-only authorizer (FactorsThrough) requires validity constant on report fibers (Adequate via total_authorization_requires_adequacy), and split_fiber_blocks_total_authorization shows one split fiber blocks every such authorizer. No sorry or new axiom is used. AuthorizationMachines.lean only evaluates two supplied policies on one syntactic halt (syntactic_halt_does_not_select_terminal_policy and syntactic_halt_does_not_select_direct_machine_policy). Both module headers keep this layer a structural obstruction and say no Rice or halting theorem is stated; the GlobalLift halting transport is not carried. computation_proofs.md sections 3.3–3.4 and the evidence index record the same fiber and policy fixtures, while atlas/papers/000_anomalon_cosmos/ANA-670-MARK-TO-COMPUTATION/paper.md leaves AuthorityEffect None. The claim therefore stays obstructed rather than a Rice or halting theorem.",
       "quoted": "A single validity-splitting report fiber blocks every report-only total authorizer. theorem split_fiber_blocks_total_authorization ... (split : ∃ left right, report left = report right ∧ valid left ≠ valid right) : ¬ (∃ authorize : Report → Bool, FactorsThrough report valid authorize)",
       "station": "beyond-quantum",
       "terms": [
@@ -487,7 +487,7 @@
       "claim": "On the declared unary cost model certModel, the counted certificate language Accepts is in P, the language HasShortWitness of instances with an accepted witness inside the cubic bit bound is in NP under concatenation, and encoded verifier acceptance implies Reach.",
       "evidence": [
         "lean4/Computation/CertificateVerifier.lean",
-        "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/paper.md",
+        "atlas/papers/000_anomalon_cosmos/ANA-670-MARK-TO-COMPUTATION/paper.md",
         "atlas/papers/007_computation_and_information/000_aleph_to_computation/README.md",
         "atlas/papers/007_computation_and_information/000_aleph_to_computation/COMPUTATION_EVIDENCE_INDEX.md"
       ],

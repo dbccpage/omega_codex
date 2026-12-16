@@ -12,8 +12,8 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[5]
-PAPER = "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/paper.md"
-LEDGER = "atlas/papers/007_computation_and_information/000_aleph_to_computation/papers/paper_claim_ledger.md"
+PAPER = "atlas/papers/000_anomalon_cosmos/ANA-670-MARK-TO-COMPUTATION/paper.md"
+LEDGER = "atlas/papers/000_anomalon_cosmos/ANA-670-MARK-TO-COMPUTATION/paper_claim_ledger.md"
 ID_RE = re.compile(r"CMP-G\d+|CMP-\d+")
 LINK_RE = re.compile(r"\[[^]]*\]\(([^)]+)\)")
 OPEN_NODES = tuple(f"CMP-{index:03d}" for index in range(32))

@@ -10,6 +10,8 @@ Reusable mathematics for ANA-000 through ANA-003 is `fm/lean/Aleph`. The papers 
 
 CODA, ANA-100 through ANA-110, develops consequences on separately supplied terms. It does not own a second cosmos beside `fm/lean/Aleph`. The CODA reading map in the alignment register is not a proof dependency. ANA-666 One does not supply those terms.
 
+The [ANA-670 Mark to Computation manuscript](ANA-670-MARK-TO-COMPUTATION/README.md) sits here; its 32-node computation DAG and source evidence remain in `007_computation_and_information/000_aleph_to_computation`.
+
 The `ANA-001` arithmetic appendix (§7) studies what a signed prime sum can detect about the zeros of zeta and where the independent cancellation argument stops: [Signed prime sums at modulus one](ANA-001-SN/docs/signed_sum_audit.md).
 
 ---
