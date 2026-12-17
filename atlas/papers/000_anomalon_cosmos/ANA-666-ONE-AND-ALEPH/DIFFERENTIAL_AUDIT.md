@@ -139,3 +139,34 @@ Still open: fresh pinned combined build and SG-AIR 4.33.0 replay;
 `docs/MUSE_IR_005_oracle.py` custody (in tree vs changelog "stays out of
 the commit") — owner decision; PFP016Audit/NF-audit rehoming; embedded
 gemini/fugu/alpha_ir Lean remains DEFER until extracted and compiled.
+
+## Final integration (2026-12-17)
+
+Supersedes the "still open" build items above. The three DifferentialAudit
+modules (FutureKernel 2,190 lines/101 theorems, RepairBoundaries
+1,639/114, NormalFormCountermodels 1,104/79) import the package owners
+(`One.Core`, `One.Aleph`, `One.Future`, `One.LocalCuts`); parallel
+`Refines`/`FiberConstant`/`Factors`/`Reach`/`UTerm`/`AuthorityEffect`
+definitions deleted. Remaining local copies are the fm/lean Pfp and
+ObservationalAdequacy shapes, not importable from this package (zero
+dependencies in `lakefile.toml`) — aliasing owed if fm/lean becomes a
+dependency. `lean4/One.lean` now imports all three modules plus 17 axiom
+principals. Receipt on a local mirror (package sources as fetched from
+main; not repo CI): `lake build One` exit 0, 16 jobs, 11 linter warnings
+all in FutureKernel, no errors; `lake env lean -DwarningAsError=true
+One.lean` exit 0; `--run` replay passes; 132 `#print axioms` principals
+only {propext, Classical.choice, Quot.sound}, no sorryAx. Before wiring,
+`lake build One` built 13 jobs and produced no DifferentialAudit oleans —
+the aggregate import was the missing piece. SG-AIR-01/02 pinned 4.33.0
+replay discharged by this build (axiom-free); SG-AIR-03 remains
+4.35.0-only. DA-12 rehomed in RepairBoundaries. Python: finite-model
+tests 8/8 run directly (no pytest in environment);
+`docs/observation_construction.py` does not parse as committed (tests
+concatenated, mid-file `__future__`), extracted 6/6 — split owed, ALEPH-C14
+evidence downgraded until then. `pr-fast` stale paths
+(`anomalon.omega_engine…pr_fast_gate`, `omega_engine/crates_rs`) confirmed
+in the workflow text in the local mirror; absence on current main not
+re-verified this pass; pre-existing, unrelated. Still open: repo CI
+replay, SG-AIR-03, RREF full-contract uniqueness, fm aliasing,
+observation split, FutureKernel lints, MUSE_IR_005 custody, NF-audit
+rehoming (DA-11), embedded gemini/fugu/alpha_ir DEFER.

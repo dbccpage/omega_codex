@@ -30,6 +30,15 @@ Parallel owners eliminated or transported:
   stable refinement inside a fixed kernel — a different family,
   meet-closed; the separating family here is not join-closed.
   `no_largest`/`repair_breaks_step` are the sibling module's.
+  Correction of the existing claim, no new name: `sepA`/`sepB` are
+  maximal separating *equivalences*, not congruences — `sepB` is not
+  a congruence for `f3` and not stable under it (§H2). Observational
+  separation, algebraic congruence/stability, conditional uniqueness
+  and existence are four separate obligations (§H2); certificate,
+  algorithm and checker are three more (§D1b): a certificate for one
+  input is not an algorithm, certificates for all inputs give an
+  algorithm only by uniform selection (`Classical.choice`), and
+  checker rejection is not non-existence of a certificate.
 * RREF: six separations among well-formedness, certificate,
   row-equivalence, uniqueness, algorithm, verification (§D1b), with
   the canonical contract stated once (`RREFContract`) and the
@@ -795,14 +804,17 @@ theorem orientation_lost_by_symmetrization :
 
 /-! ## H. Fugu adversarial: maximal vs greatest, minimality, termination -/
 
-/-- Two maximal congruences separating 0 from 1 (identity operation, so
-congruence = equivalence), incomparable, with NO greatest separating
-congruence: any equivalence containing both merges 0 and 1 via 2.
-This refutes "the coarsest refinement separating d" as a greatest
-element; only maximal elements exist, and they are not unique.
-Contrast: the greatest stable refinement contained in a fixed kernel
-exists because that family is meet/intersection closed; the separating
-family is not join closed. -/
+/-- Two maximal separating equivalences for `t0`/`t1`, incomparable,
+with NO greatest separating equivalence: any equivalence containing
+both merges `t0` and `t1` via `t2`. These are equivalences, not
+congruences for `f3` below (`naive_maximal_not_congruence`,
+`observational_maximal_not_algebraic`); calling them congruences
+without an operation, or for `f3`, is false. This refutes "the
+coarsest refinement separating d" as a greatest element; only maximal
+elements exist, and they are not unique. Contrast: the greatest
+stable refinement contained in a fixed kernel exists because that
+family is meet/intersection closed; the separating family is not
+join closed. -/
 def sepA (x y : Tri) : Prop := (x = Tri.t1 ↔ y = Tri.t1)
 def sepB (x y : Tri) : Prop := (x = Tri.t0 ↔ y = Tri.t0)
 
@@ -946,6 +958,10 @@ theorem maximal_vs_greatest_contract :
       ∀ x y, R x y → Aleph.Dynamics.Future step q x y) :=
   ⟨sepA_isMaximal, sepB_isMaximal, sep_no_greatest_element,
    fun step q R => Aleph.Dynamics.largest step q R⟩
+-- The stability hypothesis in the owner's `largest` is load-bearing
+-- and fails for the maximal separating equivalence `sepB` under `f3`
+-- (`observational_maximal_not_algebraic`, §H2): maximality in the
+-- separating family does not supply it.
 
 /-- Fugu Prompt 2 minimality is false: THREE elements suffice for
 naive repair destroying a quotient operation. E = universal (a
@@ -993,6 +1009,118 @@ theorem flip_no_measure :
   have h2 := hm true
   simp at h1 h2
   omega
+
+
+/-! ## H2. Observational vs algebraic; conditional uniqueness vs existence
+
+No new normal-form name is introduced here; the existing claims are
+corrected and separated. A separating equivalence is an observational
+object (which points a readout may still tell apart). A congruence for
+an operation, and stability under a step in the owner's
+`Aleph.Dynamics.largest`, are algebraic/dynamical conditions. Maximal
+observational separation buys neither. Likewise conditional uniqueness
+(uniqueness of a result *if* the stated hypotheses are supplied, as in
+the GBQNF/DHNF routing/uniqueness theorems in their ANA-051 owner) is
+not existence, and existence is not uniqueness. -/
+
+/-- Observational maximality is not algebraicity: `sepB` is a maximal
+separating equivalence (observational), is not a congruence for `f3`
+(algebraic), and is not stable under the `f3` step, so the hypothesis
+of the owner's `Aleph.Dynamics.largest` fails for it. The pair it
+identifies, `t1 ~ t2`, is separated by one `f3` continuation, so it is
+not future-equivalent either. -/
+theorem observational_maximal_not_algebraic :
+    SepMaximal sepB ∧
+    ¬ (∀ x y, sepB x y → sepB (f3 x) (f3 y)) ∧
+    ¬ Aleph.Dynamics.Future (fun (x : Tri) (_ : Unit) => f3 x)
+        (fun x => decide (x = Tri.t0)) Tri.t1 Tri.t2 := by
+  refine ⟨sepB_isMaximal, ?_, ?_⟩
+  · intro hcong
+    have h12 : sepB Tri.t1 Tri.t2 := by simp [sepB]
+    have := hcong Tri.t1 Tri.t2 h12
+    simp [sepB, f3] at this
+  · intro hfut
+    have h := hfut [()]
+    simp [Aleph.Dynamics.run, f3] at h
+
+/-- Conditional uniqueness is not existence, and existence is not
+uniqueness. The flip rewrite has conditional uniqueness of normal
+forms vacuously (any two would be equal) and no normal form at all.
+RREF shape, conversely, has results in abundance with no uniqueness
+from shape + well-formedness + dimensions alone. -/
+theorem conditional_uniqueness_not_existence :
+    (∀ a b : Bool, (!a) = a → (!b) = b → a = b) ∧
+    (¬ ∃ a : Bool, (!a) = a) ∧
+    (RREFShape [[1, 0]] ∧ RREFShape [[0, 1]] ∧
+      WellFormed [[1, 0]] 2 ∧ WellFormed [[0, 1]] 2 ∧
+      ([[1, 0]] : Mat) ≠ [[0, 1]]) := by
+  refine ⟨fun a _ ha _ => by cases a <;> simp at ha,
+    fun ⟨a, ha⟩ => by cases a <;> simp at ha,
+    rref_sep_uniqueness⟩
+
+/-- RREF uniqueness is exactly conditional: *if* the row-space
+invariant (row-equivalent RREF-shaped matrices are equal) is supplied,
+then any two certificates for one source have the same result, by
+symmetry/transitivity of row-equivalence. The invariant is a
+hypothesis here, not a field of `RREFCert` (`cert_iff_contract`
+enumerates the fields) and not proved in this module; without it,
+uniqueness is open here, neither proved nor refuted. -/
+theorem rref_conditional_uniqueness {source : Mat} {width : Nat}
+    (invariant : ∀ M N : Mat, RowEquivalent M N →
+      RREFShape M → RREFShape N → M = N)
+    (c₁ c₂ : RREFCert source width) :
+    c₁.result = c₂.result :=
+  invariant c₁.result c₂.result
+    (rowEquivalent_trans (rowEquivalent_symm c₁.derivation)
+      c₂.derivation)
+    c₁.shape c₂.shape
+
+/-- Checker rejection is not non-existence of a certificate, and one
+certificate is not an algorithm: `verifyRREF [[2]] 1 = false`, yet
+`[[2]]` has a certificate (scale by `1/2`), while the identity
+algorithm is still not correct. Failure-to-find/rejection and
+certified absence are different statements, as in the sibling
+module's exhaustion separation. -/
+theorem verify_rejection_not_no_cert :
+    verifyRREF [[2]] 1 = false ∧
+    Nonempty (RREFCert [[2]] 1) ∧
+    ¬ AlgorithmCorrect (fun M => M) 1 := by
+  refine ⟨rref_sep_verification.2.2.1, ?_,
+    rref_naive_algorithm_not_correct⟩
+  have hscale : scaleRow [[2]] 0 (1 / 2 : ExactQ) = [[1]] := by
+    decide +kernel
+  have hshape : RREFShape [[1]] :=
+    rref_sep_rowEquiv_not_shape.1
+  exact ⟨⟨[[1]],
+    rowEquivalent_step (hscale ▸ RowStep.scale _ 0 (1 / 2)
+      (by decide +kernel)),
+    hshape,
+    fun row hrow => by simp at hrow; subst hrow; rfl,
+    fun row hrow => by simp at hrow; subst hrow; rfl⟩⟩
+
+/-- The owner's word normal form, observational vs algebraic:
+`One.Dual.Words.norm` exists for every word unconditionally, and
+`allModels` says equality of normal forms is exactly agreement in
+every lift/forget model (the algebraic/free reading). Agreement in
+one model is weaker: `succ`/`pred` on `Nat` identifies `[down]` with
+`[]` at `0`, although their normal forms differ. Uniqueness of the
+normal form is conditional on the model class, not on one
+observation. -/
+theorem word_norm_observational_vs_algebraic :
+    (∀ w : List One.Dual.Words.Op, ∃ p : One.Dual.Words.NF,
+      p = One.Dual.Words.norm w) ∧
+    (∀ u v : List One.Dual.Words.Op,
+      One.Dual.Words.norm u = One.Dual.Words.norm v ↔
+        ∀ (Y : Type) (l f : Y → Y), (∀ x, f (l x) = x) →
+          ∀ x, One.Dual.Words.eval l f u x =
+            One.Dual.Words.eval l f v x) ∧
+    One.Dual.Words.eval Nat.succ Nat.pred [One.Dual.Words.Op.down] 0 =
+      One.Dual.Words.eval Nat.succ Nat.pred [] 0 ∧
+    One.Dual.Words.norm [One.Dual.Words.Op.down] ≠
+      One.Dual.Words.norm [] :=
+  ⟨fun w => ⟨One.Dual.Words.norm w, rfl⟩,
+   fun u v => One.Dual.Words.allModels u v,
+   rfl, by decide⟩
 
 /-! ## Physics boundaries: Bell / PR / Tsirelson / flat path -/
 
@@ -1102,3 +1230,8 @@ end One.DifferentialAudit
 #print axioms One.DifferentialAudit.pr_chsh_four
 #print axioms One.DifferentialAudit.pr_no_signalling
 #print axioms One.DifferentialAudit.flat_twin_discrepancy
+#print axioms One.DifferentialAudit.observational_maximal_not_algebraic
+#print axioms One.DifferentialAudit.conditional_uniqueness_not_existence
+#print axioms One.DifferentialAudit.rref_conditional_uniqueness
+#print axioms One.DifferentialAudit.verify_rejection_not_no_cert
+#print axioms One.DifferentialAudit.word_norm_observational_vs_algebraic

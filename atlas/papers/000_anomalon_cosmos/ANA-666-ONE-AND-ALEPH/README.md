@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their three distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, and AlephIR layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
+The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their three distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, AlephIR, and DifferentialAudit layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
 
 ## Carried external statements
 
@@ -23,14 +23,17 @@ lake build One
 lake env lean -DwarningAsError=true One.lean
 ```
 
-Historical receipt only: both commands exited 0 on the earlier tree. That
-claim does **not** cover the current combined tree — the combined Lean
-4.33.0 build is unverified pending a fresh pinned replay, as the claim
-ledger and change log record. (This resolves the former contradiction
-between this README and the ledger in favour of the ledger.) The historical
-`#print axioms` census used only Lean's standard `propext`,
-`Classical.choice`, and `Quot.sound`; no `sorryAx` or custom axioms were
-reported then.
+Receipt (2026-12-17, local mirror of this package with the
+DifferentialAudit modules integrated into `One.lean`; not a repo CI run):
+`lake build One` exit 0 (16 jobs; 11 linter warnings in
+`One/DifferentialAudit/FutureKernel.lean`, no errors) and
+`lake env lean -DwarningAsError=true One.lean` exit 0. The 132
+`#print axioms` principals in `One.lean` depend only on subsets of
+`propext`, `Classical.choice`, and `Quot.sound`; no `sorryAx`. The earlier
+exit-0 claim remains a historical receipt for the earlier tree. Repo CI
+replay is separate; the `pr-fast` failure from stale
+`anomalon.omega_engine…pr_fast_gate` / `omega_engine/crates_rs` paths is
+pre-existing and unrelated to this package.
 
 Python finite checks, from the `code` directory:
 
@@ -38,7 +41,7 @@ Python finite checks, from the `code` directory:
 py -3.12 -m pytest tests\finite_models\test_aleph_finite_models.py -q --basetemp=scratch\pytest_tmp
 ```
 
-The suite checks the twelve encoding exposure counts, Cosmos and history witnesses, and selected table, partition, and extension vectors recorded by `Aleph.Finite.replay`. It does not execute the full `n = 8` extension replay.
+Verified 2026-12-17 by running the 8 test functions directly (pytest was not installed in the checking environment): 8/8 pass. Note `docs/observation_construction.py` does not parse as committed (tests concatenated into the module); extracted, its 6 tests pass — splitting it is owed. The suite checks the twelve encoding exposure counts, Cosmos and history witnesses, and selected table, partition, and extension vectors recorded by `Aleph.Finite.replay`. It does not execute the full `n = 8` extension replay.
 
 ## Python mirror scope
 
@@ -61,4 +64,4 @@ The suite checks the twelve encoding exposure counts, Cosmos and history witness
 
 ## Symbol Game interface
 
-The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). The new declarations were checked using the locally available Lean 4.35.0 only; the package toolchain pin is 4.33.0 (`lean4/lean-toolchain`), and a pinned 4.33.0 replay remains open. Do not cite SG-AIR-01..03 as 4.33.0 evidence.
+The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) remains Lean 4.35.0-only; do not cite it as 4.33.0 evidence.

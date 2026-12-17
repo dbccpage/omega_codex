@@ -14,20 +14,24 @@ documented distinction:
 
 * Reachability closure: owner `Aleph.Chains.Path` (generic reflexive-
   transitive closure). `RewriteReach`/`RefusedReach` are abbrevs of it.
-  `Aleph.Models.WordModel.RewriteReach` is NOT generic: its carrier is fixed to
+  `Aleph.Models.WordModel.Reach` is NOT generic: its carrier is fixed to
   `WordModel.Stage = List Glyph`, so it cannot own reachability on `St`;
   that is a distinction, not a duplicate. The fm/lean owner
-  `WitnessedDifference.CarryingMapObstruction.RewriteReach`/`Step3`/`Carries`
+  `WitnessedDifference.CarryingMapObstruction.Reach`/`Step3`/`Carries`
   (fm/lean/Aleph/1.1.0.0.5.CarryingMapObstruction.lean, fetched
   2026-12-17) is the no-removal system on named states `(T, A, a, b)`;
   it lives in a different Lake project and is not importable here, so
   `RefusedStep` below is the two-relation, unnamed, term-count substrate
   analogue and the transport is statement-level (see REPORT.md).
-* RewriteStep: `RewriteStep`/`RefusedStep` are substrate-specific.
-  `Aleph.Erasure.RewriteStep` is a machine step (goal/move/retention fields)
-  and `Aleph.Capacity.EvolutionStep` is a stage-lift step; neither is a
-  rewrite step on atom states. Renamed so no parallel `RewriteStep` owner
-  remains.
+* Step: `RewriteStep`/`RefusedStep` are substrate-specific.
+  `Aleph.Erasure.Search.Step` is a machine step (goal/move/retention
+  fields) and `Aleph.Capacity.EvolutionStep` is a stage-lift step;
+  neither is a rewrite step on atom states. Renamed so no parallel
+  `Step` owner remains. Existing-One restriction check: `One.Fence.Refused`
+  is an enumeration of refused primitives (container, name, identity, …)
+  with `exposed`/`minExposure` accounting; it is not a step restriction
+  and does not own `RefusedStep`, which is a restriction of this
+  substrate's `RewriteStep` only (`fence_refused_not_step_restriction`).
 * Lift/Forget: owners `One.Dual.Words` (word algebra, `Term`, `unary`,
   `noPair`, `sound`) and `Aleph.Capacity.LawfulLift` (embed/retract/
   forget with `retract_iff`, `forget_rep`). The staged
@@ -48,14 +52,27 @@ documented distinction:
   `antiSaturation_not_unbounded`); `no_universal_genesis` below is the
   substrate statement and is conjoined with the owner's.
 
-Content: (F) unrestricted reachability collapse
-`RewriteReach G H ↔ (0 < G.n → 0 < H.n)` on well-formed states, WF and
-legal-state preservation, identification correctness, distinction
-persistence under refusal, carrying-map composition, distinct
-endpoints, removal destruction, the weakest (maximal) restriction
-restoring persistence, atom survival vs witnessed irreflexive
-difference, no universal Genesis; (G) repair/lift/refusal/exhaustion
-boundaries as staged, re-owned.
+Content: (F) unrestricted reachability collapse with exact hypotheses
+(`unrestricted_reach_iff_target_wf`: target WF is necessary, source WF
+is not; each of the four rewrite constructors is necessary for some
+reachability pair, §F.7b), WF and legal-state preservation,
+identification correctness, distinction persistence under refusal,
+carrying-map composition, distinct endpoints, removal destruction, the
+weakest (maximal) restriction restoring persistence, atom survival vs
+witnessed irreflexive difference vs protected atoms (§F.9b), no
+universal Genesis; (G) repair/lift/refusal/exhaustion boundaries as
+staged, re-owned, with failure-to-find separated from certified
+exhaustion and the owner's `EvolutionStep.stuck` identified as the
+certified form.
+
+What the collapse does and does not establish about One: it is a theorem
+about this substrate — two relations, unnamed terms `0..n-1`, no
+report/demand, no protected names, removal and identification admitted
+without refusal. It establishes that obstruction persistence is not a
+consequence of rewriting alone; persistence is bought by the refusal
+restriction. It does NOT refute `One.Kernel.O` persistence under
+postprocessing, does not produce a decoder, and mints no authority
+(`collapse_not_one_refutation`).
 
 Lean 4.33.0, core only (`One.Core`/`One.Aleph` import `Init` +
 `Std.Data.HashMap` from the toolchain). No sorry/admit/new axioms/
@@ -313,13 +330,10 @@ theorem refusedStep_rewriteStep {G H : St} (h : RefusedStep G H) :
 
 theorem refusedReach_rewriteReach {G H : St} (h : RefusedReach G H) :
     RewriteReach G H :=
-  rewriteReach_least (fun G H => RewriteReach G H) RewriteReach.refl
-    (fun _ _ _ h₁ h₂ => h₁.trans h₂)
-    (fun _ _ st => RewriteReach.step (RewriteReach.refl _) st)
-    (Aleph.Chains.least RefusedStep (fun G H => RewriteReach G H)
-      RewriteReach.refl (fun _ _ _ h₁ h₂ => h₁.trans h₂)
-      (fun _ _ st => RewriteReach.step (RewriteReach.refl _)
-        (refusedStep_rewriteStep st)) h)
+  Aleph.Chains.least RefusedStep (fun G H => RewriteReach G H)
+    RewriteReach.refl (fun _ _ _ h₁ h₂ => h₁.trans h₂)
+    (fun _ _ st => RewriteReach.step (RewriteReach.refl _)
+      (refusedStep_rewriteStep st)) h
 
 /-- Carrying map: every asserted atom survives, relabelled by `q`. -/
 def Carries (q : Nat → Nat) (G H : St) : Prop :=
@@ -860,6 +874,210 @@ theorem any_atom_removable {G : St} {a : Atom} (h : a ∈ G.A) :
   have := remove_length h
   omega
 
+
+/-! ## F.7b Exact hypotheses of the collapse
+
+The criterion `unrestricted_reach_iff` assumes both states well-formed.
+Exactly one of those hypotheses is load-bearing: the target's. The
+source's atoms are removed first, well-formed or not. And each of the
+four rewrite constructors is necessary: deleting any one of them (as a
+step shape) makes some pair that the full system reaches unreachable,
+by a monotone invariant proved through the owner's `Aleph.Chains.least`.
+The shapes below are predicates on steps, not parallel step inductives:
+a restriction of `RewriteStep` avoiding one constructor is contained in
+the corresponding shape. -/
+
+/-- Exact criterion: target well-formedness alone suffices; source
+well-formedness is not assumed and not needed. -/
+theorem unrestricted_reach_iff_target_wf {G H : St} (hH : H.WF) :
+    RewriteReach G H ↔ (0 < G.n → 0 < H.n) := by
+  constructor
+  · intro h hpos
+    exact nonempty_never_reaches_empty h hpos
+  · intro h
+    obtain ⟨gn, gA⟩ := G
+    obtain ⟨hn, hA⟩ := H
+    refine ((reach_remove_all gn gA).trans ?_).trans
+      (reach_add_atoms hn hA hH)
+    by_cases hgn : gn = 0
+    · subst hgn
+      have h1 := reach_add_terms 0 hn
+      simp only [Nat.zero_add] at h1
+      exact h1
+    · exact reach_adjust (Nat.pos_of_ne_zero hgn)
+        (h (Nat.pos_of_ne_zero hgn))
+
+/-- Target well-formedness is necessary: from a well-formed source every
+reached state is well-formed (`reach_wf`), so the non-well-formed
+nonempty target `⟨1, [r 0 5]⟩` is unreachable although the numerical
+criterion `(0 < 1 → 0 < 1)` holds. Without `hH` the iff is false. -/
+theorem target_wf_necessary :
+    ¬ (⟨1, [⟨Rel.r, 0, 5⟩]⟩ : St).WF ∧
+    (0 < (⟨1, []⟩ : St).n → 0 < (⟨1, [⟨Rel.r, 0, 5⟩]⟩ : St).n) ∧
+    ¬ RewriteReach ⟨1, []⟩ ⟨1, [⟨Rel.r, 0, 5⟩]⟩ := by
+  refine ⟨?_, fun h => h, fun hreach => ?_⟩
+  · intro hWF
+    have hlt := (hWF ⟨Rel.r, 0, 5⟩ List.mem_cons_self).2
+    exact absurd hlt (by decide)
+  · have hWF := reach_wf (G := (⟨1, []⟩ : St))
+      (fun a ha => (List.not_mem_nil ha).elim) hreach
+    have hlt := (hWF ⟨Rel.r, 0, 5⟩ List.mem_cons_self).2
+    exact absurd hlt (by decide)
+
+/-- Step shapes with one constructor deleted. -/
+def NoRemoveStep (G H : St) : Prop :=
+  H = ⟨G.n + 1, G.A⟩ ∨
+  (∃ a, a.x < G.n ∧ a.y < G.n ∧ H = ⟨G.n, a :: G.A⟩) ∨
+  (∃ x y, x < G.n ∧ y < G.n ∧ x < y ∧ H = G.identify x y)
+
+def NoIdentifyStep (G H : St) : Prop :=
+  H = ⟨G.n + 1, G.A⟩ ∨
+  (∃ a, a.x < G.n ∧ a.y < G.n ∧ H = ⟨G.n, a :: G.A⟩) ∨
+  (∃ a, a ∈ G.A ∧ H = G.remove a)
+
+def NoAddTermStep (G H : St) : Prop :=
+  (∃ a, a.x < G.n ∧ a.y < G.n ∧ H = ⟨G.n, a :: G.A⟩) ∨
+  (∃ a, a ∈ G.A ∧ H = G.remove a) ∨
+  (∃ x y, x < G.n ∧ y < G.n ∧ x < y ∧ H = G.identify x y)
+
+def NoAddAtomStep (G H : St) : Prop :=
+  H = ⟨G.n + 1, G.A⟩ ∨
+  (∃ a, a ∈ G.A ∧ H = G.remove a) ∨
+  (∃ x y, x < G.n ∧ y < G.n ∧ x < y ∧ H = G.identify x y)
+
+/-- Refusal is contained in the no-removal shape: the refusal
+restriction deletes removal (and more: loop-adding and
+endpoint-identification, §F.8). -/
+theorem refusedStep_noRemove {G H : St} (h : RefusedStep G H) :
+    NoRemoveStep G H := by
+  cases h with
+  | addTerm => exact Or.inl rfl
+  | add a hx hy _ => exact Or.inr (Or.inl ⟨a, hx, hy, rfl⟩)
+  | identify x y hx hy hxy _ _ =>
+      exact Or.inr (Or.inr ⟨x, y, hx, hy, hxy, rfl⟩)
+
+/-- Without removal, atom count never decreases. -/
+theorem noRemove_count_mono {G H : St}
+    (h : Aleph.Chains.Path NoRemoveStep G H) :
+    G.A.length ≤ H.A.length :=
+  Aleph.Chains.least NoRemoveStep (fun G H => G.A.length ≤ H.A.length)
+    (fun _ => Nat.le_refl _) (fun _ _ _ => Nat.le_trans)
+    (by
+      intro G H hstep
+      rcases hstep with rfl | ⟨a, -, -, rfl⟩ | ⟨x, y, -, -, -, rfl⟩
+      · exact Nat.le_refl _
+      · simp
+      · simp [St.identify]) h
+
+/-- Without identification, term count never decreases. -/
+theorem noIdentify_n_mono {G H : St}
+    (h : Aleph.Chains.Path NoIdentifyStep G H) : G.n ≤ H.n :=
+  Aleph.Chains.least NoIdentifyStep (fun G H => G.n ≤ H.n)
+    (fun _ => Nat.le_refl _) (fun _ _ _ => Nat.le_trans)
+    (by
+      intro G H hstep
+      rcases hstep with rfl | ⟨a, -, -, rfl⟩ | ⟨a, -, rfl⟩
+      · show G.n ≤ G.n + 1; omega
+      · exact Nat.le_refl _
+      · exact Nat.le_refl _) h
+
+/-- Without add-term, term count never increases. -/
+theorem noAddTerm_n_antitone {G H : St}
+    (h : Aleph.Chains.Path NoAddTermStep G H) : H.n ≤ G.n :=
+  Aleph.Chains.least NoAddTermStep (fun G H => H.n ≤ G.n)
+    (fun _ => Nat.le_refl _) (fun _ _ _ h₁ h₂ => Nat.le_trans h₂ h₁)
+    (by
+      intro G H hstep
+      rcases hstep with ⟨a, -, -, rfl⟩ | ⟨a, -, rfl⟩ |
+        ⟨x, y, -, -, -, rfl⟩
+      · exact Nat.le_refl _
+      · exact Nat.le_refl _
+      · show G.n - 1 ≤ G.n; omega) h
+
+/-- Without add-atom, atom count never increases. -/
+theorem noAddAtom_count_antitone {G H : St}
+    (h : Aleph.Chains.Path NoAddAtomStep G H) :
+    H.A.length ≤ G.A.length :=
+  Aleph.Chains.least NoAddAtomStep
+    (fun G H => H.A.length ≤ G.A.length)
+    (fun _ => Nat.le_refl _) (fun _ _ _ h₁ h₂ => Nat.le_trans h₂ h₁)
+    (by
+      intro G H hstep
+      rcases hstep with rfl | ⟨a, ha, rfl⟩ | ⟨x, y, -, -, -, rfl⟩
+      · exact Nat.le_refl _
+      · have := remove_length ha; omega
+      · simp [St.identify]) h
+
+/-- Each constructor is necessary for the collapse: for each deleted
+constructor there is a pair reached by the full system (by the exact
+criterion) and unreachable without it (by the invariant). Removal:
+`obstructed → ⟨1, []⟩`. Identification: `⟨2, []⟩ → ⟨1, []⟩`.
+Add-term: `⟨1, []⟩ → ⟨2, []⟩`. Add-atom: `⟨1, []⟩ → ⟨1, [r 0 0]⟩`.
+No constructor is redundant, and the collapse is not a theorem about
+any proper sub-system obtained by deleting one. -/
+theorem rewrite_constructors_each_necessary :
+    (RewriteReach obstructed ⟨1, []⟩ ∧
+      ¬ Aleph.Chains.Path NoRemoveStep obstructed ⟨1, []⟩) ∧
+    (RewriteReach ⟨2, []⟩ ⟨1, []⟩ ∧
+      ¬ Aleph.Chains.Path NoIdentifyStep ⟨2, []⟩ ⟨1, []⟩) ∧
+    (RewriteReach ⟨1, []⟩ ⟨2, []⟩ ∧
+      ¬ Aleph.Chains.Path NoAddTermStep ⟨1, []⟩ ⟨2, []⟩) ∧
+    (RewriteReach ⟨1, []⟩ ⟨1, [⟨Rel.r, 0, 0⟩]⟩ ∧
+      ¬ Aleph.Chains.Path NoAddAtomStep ⟨1, []⟩ ⟨1, [⟨Rel.r, 0, 0⟩]⟩) := by
+  have wf_empty : ∀ n, (⟨n, []⟩ : St).WF :=
+    fun _ a ha => (List.not_mem_nil ha).elim
+  refine ⟨⟨obstruction_lost_with_removal.1, fun h => ?_⟩,
+    ⟨(unrestricted_reach_iff_target_wf (wf_empty 1)).mpr (fun _ => by decide),
+      fun h => absurd (noIdentify_n_mono h) (by decide)⟩,
+    ⟨(unrestricted_reach_iff_target_wf (wf_empty 2)).mpr (fun _ => by decide),
+      fun h => absurd (noAddTerm_n_antitone h) (by decide)⟩,
+    ⟨(unrestricted_reach_iff_target_wf ?_).mpr (fun _ => by decide),
+      fun h => by have := noAddAtom_count_antitone h; simp at this⟩⟩
+  · have := noRemove_count_mono h
+    simp [obstructed] at this
+  · intro a ha
+    have : a = ⟨Rel.r, 0, 0⟩ := by simpa using ha
+    subst this
+    decide
+
+/-- What the collapse does not establish about One. The substrate atom
+is removable and the obstruction state reaches an atom-free legal
+state; simultaneously, at the owner, a `One.Kernel.O` obstruction
+persists under every postprocessing of the report
+(`One.Kernel.postprocess_preserves_O`) and blocks every decoder
+(`One.Kernel.O_blocks_factors`). Rewriting collapse and kernel
+persistence are compatible because they are about different terms:
+admitted removal/identification of asserted atoms vs a fixed
+report/demand pair. Neither substitutes for the other, and no
+authority is minted. -/
+theorem collapse_not_one_refutation :
+    RewriteReach obstructed ⟨1, []⟩ ∧
+    (∀ {X R Q T : Type} {π : X → R} {ν : X → Q} {a b : X},
+      One.Kernel.O π ν a b → ∀ g : R → T,
+        One.Kernel.O (fun x => g (π x)) ν a b ∧
+        ¬ One.Kernel.Factors π ν) ∧
+    One.AuthorityEffect.none ≠ One.AuthorityEffect.claimed :=
+  ⟨obstruction_lost_with_removal.1,
+   fun o g => ⟨One.Kernel.postprocess_preserves_O o g,
+     One.Kernel.O_blocks_factors o⟩,
+   by decide⟩
+
+/-- Existing-One restriction check, formal side: `One.Fence.Refused`
+enumerates refused primitives with exposure accounting
+(`exposed .numeralOne = [.number, .name]`, `minExposure ≤ …`); it
+imposes no restriction on `RewriteStep`. The step restriction that
+restores persistence here is `RefusedStep`, a substrate restriction,
+and it excludes removal of the obstructed atom. -/
+theorem fence_refused_not_step_restriction :
+    One.Fence.exposed One.Fence.Encoding.numeralOne =
+      [One.Fence.Refused.number, One.Fence.Refused.name] ∧
+    One.Fence.minExposure ≤
+      (One.Fence.exposed One.Fence.Encoding.numeralOne).length ∧
+    ¬ RefusedStep obstructed (obstructed.remove ⟨Rel.r, 0, 1⟩) := by
+  refine ⟨rfl, One.Fence.exposure_at_least _, fun h => ?_⟩
+  have hlen := refusedStep_count_le h
+  simp [obstructed, St.remove, del] at hlen
+
 /-! ## F.8 The weakest restriction restoring persistence
 
 A restriction is a subrelation of `RewriteStep`. The two persistence
@@ -1065,6 +1283,107 @@ theorem liftForget_loss :
   One.Dual.Words.loss Nat.succ Nat.pred (fun _ => rfl) 0
     (fun x h => Nat.succ_ne_zero x h)
 
+
+/-! ## F.9b Atom vs witnessed vs protected; identification/removal/refusal
+
+Four notions that the collapse and persistence theorems keep apart:
+
+* an *asserted atom* `a ∈ G.A` — substrate data, removable;
+* a *witnessed difference* `One.Kernel.Witnessed` — an irreflexive
+  relation holding of two points; survives removal of any atom;
+* a *protected atom* — an asserted apart atom under a restriction that
+  carries it with distinct endpoints (`Protects` below); protection is
+  a property of the restriction, not of the atom alone;
+* the three operations on atoms: *identification* (merges endpoints,
+  creates a loop from an apart atom), *removal* (deletes the atom,
+  preserves legality), *refusal* (the restriction excluding both for
+  asserted apart atoms, and excluding loop-adding). -/
+
+/-- A restriction `R` protects the atoms in `P` if every asserted apart
+atom in `P` is carried, with distinct endpoints, along every `R`-path.
+Protection is relative to `R`: the same atom is protected under refusal
+and unprotected unrestricted (next theorems). -/
+def Protects (R : St → St → Prop) (P : List Atom) : Prop :=
+  ∀ G H, R G H → ∀ a ∈ P, a ∈ G.A → a.x ≠ a.y →
+    ∃ q, mapAtom q a ∈ H.A ∧ q a.x ≠ q a.y
+
+/-- Refusal protects every atom list: protection under `RefusedReach`
+needs no per-atom declaration, because the side conditions already
+exclude removal and endpoint-identification for all asserted atoms. -/
+theorem refusedReach_protects (P : List Atom) :
+    Protects RefusedReach P := by
+  intro G H h a _ ha hne
+  obtain ⟨q, hq, hap⟩ := refusedReach_carries_apart h
+  exact ⟨q, hq a ha, hap a ha hne⟩
+
+/-- The unrestricted system protects no asserted apart atom: from any
+well-formed nonempty state asserting one, the atom-free legal state
+`⟨1, []⟩` is reached, where no image of the atom is asserted. -/
+theorem rewriteReach_protects_no_atom {G : St} {a : Atom}
+    (_hG : G.WF) (_hpos : 0 < G.n) (ha : a ∈ G.A) (hne : a.x ≠ a.y) :
+    ¬ Protects RewriteReach [a] := by
+  intro hprot
+  have hreach : RewriteReach G ⟨1, []⟩ :=
+    (unrestricted_reach_iff_target_wf
+      (fun b hb => (List.not_mem_nil hb).elim)).mpr (fun _ => by decide)
+  obtain ⟨q, hq, -⟩ := hprot G ⟨1, []⟩ hreach a List.mem_cons_self ha hne
+  cases hq
+
+/-- Refusal blocks each destructive operation on the obstructed atom
+separately: removal (count would decrease) and identification of its
+endpoints (legality would be destroyed). Unrestricted, both steps
+exist. Identification and removal are different destructions:
+identification keeps an atom, as a loop; removal keeps legality and
+deletes the atom. -/
+theorem refusal_blocks_removal_and_identification :
+    RewriteStep obstructed (obstructed.remove ⟨Rel.r, 0, 1⟩) ∧
+    RewriteStep obstructed (obstructed.identify 0 1) ∧
+    ¬ RefusedStep obstructed (obstructed.remove ⟨Rel.r, 0, 1⟩) ∧
+    ¬ RefusedStep obstructed (obstructed.identify 0 1) ∧
+    (obstructed.identify 0 1).A = [⟨Rel.r, 0, 0⟩] ∧
+    ¬ (obstructed.identify 0 1).Legal ∧
+    (obstructed.remove ⟨Rel.r, 0, 1⟩).Legal ∧
+    ⟨Rel.r, 0, 1⟩ ∉ (obstructed.remove ⟨Rel.r, 0, 1⟩).A := by
+  refine ⟨RewriteStep.remove _ _ List.mem_cons_self,
+    RewriteStep.identify _ 0 1 (by decide) (by decide) (by decide),
+    fence_refused_not_step_restriction.2.2, fun h => ?_, rfl, ?_,
+    step_remove_preserves_legal obstruction_lost_with_removal.2.2,
+    by simp [obstructed, St.remove, del]⟩
+  · have hL := refusedStep_legal h obstruction_lost_with_removal.2.2
+    exact hL ⟨Rel.r, 0, 0⟩ List.mem_cons_self rfl
+  · intro hL
+    exact hL ⟨Rel.r, 0, 0⟩ List.mem_cons_self rfl
+
+/-- The four notions, separated in one bundle. (1) Asserted apart atom
+gives a witnessed difference and is protected under refusal.
+(2) Witnessed difference with no atom at all, and removal of the atom
+does not remove the difference. (3) Asserted loop atom: an atom, but
+no apartness and no witnessed difference from it, and adding it is
+refused — asserted does not imply witnessed or protected.
+(4) The same apart atom is unprotected unrestricted. -/
+theorem atom_witnessed_protected_separations :
+    (⟨Rel.r, 0, 1⟩ ∈ obstructed.A ∧
+      Nonempty (One.Kernel.Witnessed Nat) ∧
+      Protects RefusedReach [⟨Rel.r, 0, 1⟩]) ∧
+    (Nonempty (One.Kernel.Witnessed Nat) ∧
+      (⟨1, []⟩ : St).A = [] ∧ (0 : Nat) ≠ 1) ∧
+    (⟨Rel.r, 0, 0⟩ ∈ (⟨1, [⟨Rel.r, 0, 0⟩]⟩ : St).A ∧
+      ¬ assertedApart ⟨1, [⟨Rel.r, 0, 0⟩]⟩ 0 0 ∧
+      ¬ RefusedStep ⟨1, []⟩ ⟨1, [⟨Rel.r, 0, 0⟩]⟩) ∧
+    ¬ Protects RewriteReach [⟨Rel.r, 0, 1⟩] := by
+  refine ⟨⟨List.mem_cons_self,
+      legal_atom_gives_witnessed obstruction_lost_with_removal.2.2
+        List.mem_cons_self,
+      refusedReach_protects _⟩,
+    ⟨witnessed_not_atom_survival.1, rfl, by decide⟩,
+    ⟨List.mem_cons_self, fun h => h.2 rfl,
+      legal_clause_necessary.2.2⟩,
+    rewriteReach_protects_no_atom (G := obstructed) (a := ⟨Rel.r, 0, 1⟩)
+      (by intro b hb
+          have : b = ⟨Rel.r, 0, 1⟩ := by simpa [obstructed] using hb
+          subst this; decide)
+      (by decide) List.mem_cons_self (by decide)⟩
+
 /-! ## G.1 Carrier, demand, obstruction, repair axes -/
 
 /-- Obstruction for a FIXED report is the owner's `One.Kernel.O`
@@ -1074,9 +1393,9 @@ abbrev Obstruction {C R Q : Type} (π : C → R) (ν : C → Q) (a b : C) : Prop
 
 theorem obstruction_blocks_same_report {C R Q : Type} {π : C → R} {ν : C → Q}
     {a b : C} (o : Obstruction π ν a b) :
-    ¬ ∃ d : R → Q, ∀ x, ν x = d (π x) := by
-  rintro ⟨d, hd⟩
-  exact o.2 ((hd a).trans (by rw [o.1]; exact (hd b).symm))
+    ¬ ∃ d : R → Q, ∀ x, ν x = d (π x) :=
+  fun ⟨d, hd⟩ => One.Kernel.O_blocks_factors o
+    ⟨d, fun x => (hd x).symm⟩
 
 /-- Admitted constructor algebra: decoder predicate + report continuation.
     Carrier `C` and demand `ν` are fixed by the types; a repair witness
@@ -1270,6 +1589,75 @@ theorem repair_oracle_decides_all
       rw [h] at this
       cases this
 
+
+/-! ## G.2b Failure-to-find vs certified exhaustion, at the owners
+
+Failure-to-find comes in four shapes above — zero budget (`pending`),
+list exhaustion (`noneInList`), typed refusal, absent supplied witness
+(`grow` falling through) — and none of them is certified exhaustion.
+Certified exhaustion is a proof over all admitted candidates:
+`RepairExhausted` here, and at the capacity owner the `stuck`
+constructor of `Aleph.Capacity.EvolutionStep`, whose field is exactly
+such a universal proof over admissible lifts. A single resolving
+admissible lift refutes the stuck form, just as a single repair witness
+refutes `RepairExhausted`. -/
+
+/-- All four failure-to-find shapes coexist with an existing repair;
+none implies certified exhaustion. -/
+theorem failure_to_find_not_exhaustion :
+    search 0 [true] = .pending ∧
+    search 1 [false] = .noneInList ∧
+    Nonempty (TypedRefusal (fun _ : Bool => false) (fun b : Bool => b)
+      false true) ∧
+    (∃ r : TypedRefusal (fun _ : Bool => false) (fun b : Bool => b)
+        false true,
+      grow (⟨none, 7⟩ : Cell fullBoolAlgebra (fun b : Bool => b))
+          obstructionBool = Sum.inr r) ∧
+    Nonempty (RepairWitness fullBoolAlgebra (fun b : Bool => b)) ∧
+    ¬ RepairExhausted fullBoolAlgebra (fun b : Bool => b) :=
+  ⟨rfl, rfl, refusal_not_exhaustion.1,
+   ⟨⟨obstructionBool, 7, .none⟩, rfl⟩,
+   fullBool_repair, repair_not_exhausted fullBoolWitness⟩
+
+/-- The owner's certified-exhaustion form: `EvolutionStep.stuck` is
+constructible exactly from a proof over all admissible lifts that none
+resolves the need (`Aleph.Capacity.Resolves` is the owner's
+`One.Kernel.FiberConstant` of the stage representation). No search
+outcome, budget state or refusal constructs it. -/
+theorem stuck_is_certified_exhaustion {X Y : Type}
+    {S : Aleph.Capacity.Stage.{0, 0} X} {need : X → Y}
+    {C : Aleph.Capacity.ExtensionClass X Y S need}
+    (h : ∀ (S' : Aleph.Capacity.Stage.{0, 0} X)
+      (lift : Aleph.Capacity.LawfulLift S S'),
+      C.Admissible S' lift → ¬ Aleph.Capacity.Resolves need S') :
+    Nonempty (Aleph.Capacity.EvolutionStep S need C) :=
+  ⟨Aleph.Capacity.EvolutionStep.stuck h⟩
+
+/-- And it is refuted by one resolving admissible lift, as
+`RepairExhausted` is refuted by one repair witness: certified
+exhaustion is a universal claim with existential refutation, in both
+owners. -/
+theorem resolving_lift_refutes_stuck {X Y : Type}
+    {S : Aleph.Capacity.Stage.{0, 0} X} {need : X → Y}
+    {C : Aleph.Capacity.ExtensionClass X Y S need}
+    {S' : Aleph.Capacity.Stage.{0, 0} X}
+    {lift : Aleph.Capacity.LawfulLift S S'}
+    (hadm : C.Admissible S' lift)
+    (hres : Aleph.Capacity.Resolves need S') :
+    ¬ ∀ (S'' : Aleph.Capacity.Stage.{0, 0} X)
+      (lift' : Aleph.Capacity.LawfulLift S S''),
+      C.Admissible S'' lift' → ¬ Aleph.Capacity.Resolves need S'' :=
+  fun h => h S' lift hadm hres
+
+/-- A resolving stage has no kernel obstruction for its representation
+against the need, by the owner's `no_O_iff_fiberConstant` through
+`Resolves`: resolution is retention, not merely a successful search. -/
+theorem resolves_no_obstruction {X Y : Type} {need : X → Y}
+    {S' : Aleph.Capacity.Stage.{0, 0} X}
+    (hres : Aleph.Capacity.Resolves need S') :
+    ∀ a b, ¬ One.Kernel.O S'.rep need a b :=
+  (One.Kernel.no_O_iff_fiberConstant S'.rep need).mpr hres
+
 /-! ## G.3 Lawful lift + retraction; retraction ≠ commutation
 
 The lift owner is `Aleph.Capacity.LawfulLift` (embed/retract/forget,
@@ -1383,6 +1771,25 @@ theorem lift_off_image_free :
       (fun p : Bool × Bool => if p.2 then !p.1 else p.1) (false, true) :=
   ⟨fun _ => rfl, fun _ => rfl, by decide⟩
 
+/-- The Bool lift at the owner, with its priced terms read off the
+`LawfulLift` fields: one added glyph by `countLaw`, glyph embedding
+injective, retraction exact on the image by `retract_iff`, forget
+round-trips representations by `forget_rep`. The added glyph is why
+`zeroCost_surj` does not apply and the embed is not surjective. -/
+theorem boolLift_owner_terms :
+    boolStage'.glyphCount = boolStage.glyphCount + boolLift.addedGlyphs ∧
+    boolLift.addedGlyphs = 1 ∧
+    Function.Injective boolLift.glyphEmbed ∧
+    (∀ e' e, boolLift.retract e' = some e ↔ boolLift.embed e = e') ∧
+    (∀ b, boolLift.forget (boolStage'.rep b) = boolStage.rep b) ∧
+    ¬ Function.Surjective boolLift.embed :=
+  ⟨boolLift.countLaw, rfl, boolLift.glyphEmbed_inj, boolLift.retract_iff,
+   boolLift.forget_rep,
+   fun hsurj => by
+     obtain ⟨b, hb⟩ := hsurj (false, true)
+     have := congrArg Prod.snd hb
+     cases this⟩
+
 /-! ## G.4 Gate, receipt, agreement: where soundness actually lives -/
 
 /-- `HostReplay.Pipeline` shape: decode, check, and a SOUNDNESS FIELD.
@@ -1439,15 +1846,17 @@ theorem receipt_never_authority :
   intro h
   exact h ⟨true, .none⟩ rfl
 
-/-- Kernel agreement is the owner's definitional agreement:
-`One.Kernel.Retains` and `One.Kernel.Refines` are abbrevs of
-`One.Kernel.FiberConstant` in `One.Core`, so the agreement is `Iff.rfl`
-at the owner, not between three parallel definitions here. It
-transfers nothing about labels, costs or refusal. -/
-theorem kernel_agreement {X R Q : Type} (p : X → R) (q : X → Q) :
-    (One.Kernel.Retains p q ↔ One.Kernel.Refines p q) ∧
-    (One.Kernel.Retains p q ↔ One.Kernel.FiberConstant p q) :=
-  ⟨Iff.rfl, Iff.rfl⟩
+/-- Kernel retention, used at the owner rather than restated:
+`One.Kernel.Retains`/`Refines` are abbrevs of `One.Kernel.FiberConstant`
+in `One.Core` (agreement there is definitional and is not reproved
+here as a wrapper). The content used is the owner's
+`no_O_iff_fiberConstant`: a retaining report has no obstruction pair,
+and conversely. This transfers nothing about labels, costs or refusal
+(next theorem). -/
+theorem kernel_retains_no_obstruction {X R Q : Type} (p : X → R)
+    (q : X → Q) :
+    One.Kernel.Retains p q ↔ ∀ a b, ¬ One.Kernel.O p q a b :=
+  (One.Kernel.no_O_iff_fiberConstant p q).symm
 
 /-- Same kernel, different label and different refusal behaviour:
     agreement of kernels does not identify the tables. -/
@@ -1627,13 +2036,27 @@ theorem no_natural_representative (r : Bool → Bool)
 #print axioms gate_malformed_no_accept
 #print axioms gate_word_replay
 #print axioms receipt_never_authority
-#print axioms kernel_agreement
+#print axioms kernel_retains_no_obstruction
 #print axioms kernel_agreement_loses_label_and_refusal
 #print axioms partialFuture_total_iff
 #print axioms partialFuture_none_ne_some
 #print axioms repair_breaks_step
 #print axioms no_largest
 #print axioms no_natural_representative
+#print axioms unrestricted_reach_iff_target_wf
+#print axioms target_wf_necessary
+#print axioms rewrite_constructors_each_necessary
+#print axioms collapse_not_one_refutation
+#print axioms fence_refused_not_step_restriction
+#print axioms refusedReach_protects
+#print axioms rewriteReach_protects_no_atom
+#print axioms refusal_blocks_removal_and_identification
+#print axioms atom_witnessed_protected_separations
+#print axioms failure_to_find_not_exhaustion
+#print axioms stuck_is_certified_exhaustion
+#print axioms resolving_lift_refutes_stuck
+#print axioms resolves_no_obstruction
+#print axioms boolLift_owner_terms
 
 
 end One.DifferentialAudit
