@@ -402,38 +402,18 @@ theorem strict_refinement_increases_classes {m : Nat} {α β : Type}
   rw [hlen_f, ← hfg_eq_g]
   exact hlt
 
-private theorem exists_of_not_forall_list {γ : Type} (P : γ → Prop) [DecidablePred P] :
-    ∀ L : List γ, (¬ ∀ x ∈ L, P x) → ∃ x ∈ L, ¬ P x
-  | [], h => False.elim (h fun _ hx => by cases hx)
-  | x :: xs, h => by
-    by_cases hx : P x
-    · have hxs : ¬ ∀ y ∈ xs, P y := fun hy =>
-        h fun z hz => (List.mem_cons.mp hz).elim (fun e => e ▸ hx) (hy z)
-      obtain ⟨w, hw, hnw⟩ := exists_of_not_forall_list P xs hxs
-      exact ⟨w, List.mem_cons_of_mem x hw, hnw⟩
-    · exact ⟨x, List.mem_cons_self, hx⟩
-
-private theorem strict_step_witness {m : Nat} {R : Type} [DecidableEq R]
-    (pi : Fin m → R) (T : Fin m → Fin m) (n : Nat)
-    (hstab : ¬ ∀ a b : Fin m, piN pi T n a = piN pi T n b →
-        piN pi T (n + 1) a = piN pi T (n + 1) b) :
-    ∃ a b : Fin m, piN pi T n a = piN pi T n b ∧
-      piN pi T (n + 1) a ≠ piN pi T (n + 1) b := by
-  let pairs := (List.finRange m).flatMap fun a => (List.finRange m).map fun b => (a, b)
-  have hnot : ¬ ∀ p ∈ pairs,
-      piN pi T n p.1 = piN pi T n p.2 → piN pi T (n + 1) p.1 = piN pi T (n + 1) p.2 := by
-    intro hall
-    apply hstab
-    intro a b hab
-    have hm : (a, b) ∈ pairs :=
-      List.mem_flatMap.mpr ⟨a, List.mem_finRange a, List.mem_map.mpr ⟨b, List.mem_finRange b, rfl⟩⟩
-    exact hall (a, b) hm hab
-  obtain ⟨⟨a, b⟩, _, hnab⟩ := exists_of_not_forall_list
-    (fun p : Fin m × Fin m => piN pi T n p.1 = piN pi T n p.2 → piN pi T (n + 1) p.1 = piN pi T (n + 1) p.2)
-    pairs hnot
-  by_cases hab : piN pi T n a = piN pi T n b
-  · exact ⟨a, b, hab, fun hne => hnab (fun _ => hne)⟩
-  · exact False.elim (hnab (fun h => False.elim (hab h)))
+/-- The types of successive signatures may change. Only kernel refinement,
+finite inputs and decidable signature equality are needed for this bound. -/
+theorem finite_refinement_bound {m : Nat} {C : Nat → Type} [∀ i, DecidableEq (C i)]
+    (r : ∀ i, Fin m → C i) (back : ∀ i x y, r (i+1) x = r (i+1) y → r i x = r i y) :
+    ∃ j, j ≤ m - classCount (r 0) ∧ ∀ x y, r j x = r j y → r (j+1) x = r (j+1) y := by
+  apply TransformationDescent.bounded_rank_stabilizes (fun i => classCount (r i)) m
+    (fun i => ∀ x y, r i x = r i y → r (i+1) x = r (i+1) y)
+    (fun i => classCount_le_card _)
+  intro i h
+  apply strict_refinement_increases_classes _ _ (back i)
+  exact Decidable.byContradiction fun no => h fun x y e =>
+    Decidable.byContradiction fun ne => no ⟨x,y,e,ne⟩
 
 /-- Constructive finite-carrier stabilization bound: on `Fin m`, `piN` stabilizes
 at some depth `k ≤ m - classCount pi` (`c_0 = classCount (piN pi T 0)`). -/
@@ -441,13 +421,8 @@ theorem finite_stabilization_bound {m : Nat} {R : Type} [DecidableEq R]
     (pi : Fin m → R) (T : Fin m → Fin m) :
     ∃ k, k ≤ m - classCount (piN pi T 0) ∧
       ∀ a b : Fin m, piN pi T k a = piN pi T k b →
-        piN pi T (k + 1) a = piN pi T (k + 1) b := by
-  apply TransformationDescent.bounded_rank_stabilizes (fun n => classCount (piN pi T n)) m
-    (fun n => ∀ a b, piN pi T n a = piN pi T n b → piN pi T (n + 1) a = piN pi T (n + 1) b)
-  · intro n
-    exact classCount_le_card (piN pi T n)
-  · intro n h
-    exact strict_refinement_increases_classes _ _ (piN_monotone pi T n) (strict_step_witness pi T n h)
+        piN pi T (k + 1) a = piN pi T (k + 1) b :=
+  finite_refinement_bound (C := fun _ => List R) (piN pi T) (piN_monotone pi T)
 
 /-- At a stabilized depth `n`, `ker(piN n)` coincides with infinite-horizon future equivalence. -/
 theorem stabilized_eq_future_equivalence {X R : Type} (pi : X → R) (T : X → X) (n : Nat)
