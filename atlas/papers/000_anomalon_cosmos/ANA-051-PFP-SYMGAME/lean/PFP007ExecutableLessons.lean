@@ -6,7 +6,7 @@ import Aleph.«0.8.6.0.0.ProposalFidelityCore»
 Source: `ANA-050-PFP/007_pfp_executable_lessons_and_evidence_boundaries/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: ac2859bc930a3c0a7097d1d6114653e3768c083f
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 G007-02,03,12: exact normalized triangle and the sign mutant that survives the cycle check. Scaling is explicit and preserves all coordinates, not just the period.
 

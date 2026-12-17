@@ -7,7 +7,7 @@ import Aleph.«1.1.0.0.10.DetectorAdmissionLemmas»
 Source: `ANA-050-PFP/006_pfp_epistemic_immune_system_and_cemetery_dag_mining/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: fb142b867a8f691c94466da29e221bbfc83efae0
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 P6-01–05,16,20–22: distinguish count/head anchor, self-consistency and authenticity; use canonical custody proofs. P6-11 and P6-25: exact threshold and unit-size cumulative rewrite model. P6-13 scope transfer uses canonical rejection theorem.
 
@@ -73,6 +73,7 @@ theorem rewriteWork_double (n : Nat) : 2 * rewriteWork n = n * (n + 1) := by
   induction n with
   | zero => rfl
   | succ n ih =>
+    rw [Nat.mul_add n n 1, Nat.mul_one] at ih
     simp only [rewriteWork, Nat.mul_add, Nat.add_mul, Nat.mul_one, Nat.one_mul]
     omega
 

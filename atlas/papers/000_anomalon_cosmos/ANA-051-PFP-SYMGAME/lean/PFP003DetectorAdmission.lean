@@ -7,7 +7,7 @@ import Aleph.«0.8.6.0.1.ReentryScopeFuel»
 Source: `ANA-050-PFP/003_pfp_host_admitted_failure_detectors/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: a7383c31a93cb373bcb31f2f879a3be719e27719
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 P3-01,05–06: typed transaction rollback and fuel accounting. Appendix A exact two-signal / Hill threshold / screen-execute results are referenced from their stronger canonical module (P3-20–22,28–29).
 

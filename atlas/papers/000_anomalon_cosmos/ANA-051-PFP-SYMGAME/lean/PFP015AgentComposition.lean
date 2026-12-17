@@ -6,7 +6,7 @@ import Aleph.«0.8.6.1.0.OperadicInterface»
 Source: `ANA-050-PFP/015_pfp_local_to_global_agent_composition/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 8a04c3163707ba2a1e4ce9bea5c64195eaaca5b4
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 Paper 015 §§1–5: exact existence and covered uniqueness, full-cover uniqueness, permitted local rows and global correspondence via original owner. Preserve the distinction between jointly selected rows and pairwise satisfiable relations. §7 typed composition is separate from gluing.
 

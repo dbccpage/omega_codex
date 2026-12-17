@@ -6,7 +6,7 @@ import Aleph.«0.8.6.0.2.DetectorCustody»
 Source: `ANA-050-PFP/013_pfp_task_bound_claims_and_hallucination_control/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 1f2368f5a5a66ba0b526f99d574eb83f4baf39d2
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 PFP023-01–04: retain all checked claim indices plus actual task/witness/checker binding through existing owners; use exact two-solution source countermodel. Additional proved implications are allowed, not assumed impossible.
 

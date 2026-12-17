@@ -5,7 +5,7 @@ import Aleph.«0.4.1.13.4.FiniteObstruction»
 Source: `ANA-050-PFP/005_pfp_practitioners_field_manual/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: e28c9eb473a58c999476c370ab193886886ddb92
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 G005-01–03 weighted triangle and claim replacement. Minimality is already certified by Aleph tri_isPhi_three rather than redefined with a single-edge score. G005-06,12,17–18: abstract atomic score/rollback contract.
 

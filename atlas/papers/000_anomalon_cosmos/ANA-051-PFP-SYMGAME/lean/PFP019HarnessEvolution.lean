@@ -7,7 +7,7 @@ import Aleph.«0.2.3.1.5.FutureFaithfulCompression»
 Source: `ANA-050-PFP/019_pfp_evidence_bound_harness_evolution/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 76858077aa7ed4ad0903a29f7f7347262cb0a5c9
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 §§3–7: exact frozen campaign key, fresh confirmation separate from held-out, no family regression guard and shared budget allocation. Uses existing formal scope/budget operators. Source mechanisms remain attributed to their actual owners.
 

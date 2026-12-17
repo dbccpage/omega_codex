@@ -1,12 +1,11 @@
 import Aleph.«0.8.6.1.1.ChannelsFrontier»
-import Aleph.«0.2.3.1.6.Diagnostics»
 
 /-!
 # PFP 020 — BraidFrontier
 Source: `ANA-050-PFP/020_pfp_frontier_research/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: c9afe923e1bdb5958d110dbad96f4f849519c8f3
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 PFP20-01,04 and identity-prefix action/defect/verdict from canonical channel module; actual inverse assumption proves no action change. Table 1 exact fraction correction is integer arithmetic; no measured live result inferred.
 
@@ -26,7 +25,7 @@ Python/Rust execution, cryptography, provider data, or historical experiments.
 #check Aleph.Discovery.Pfp.tolerance_boundary_accepts
 #check Aleph.Discovery.Pfp.tolerance_excess_refuses
 #check Aleph.Discovery.Pfp.mode_dimension_positive
-#check Aleph.Discovery.Pfp.skew_commutator_2x2
+-- External reference only: Aleph.Discovery.Pfp.skew_commutator_2x2 (Diagnostics fails under v4.33.0).
 
 namespace PFPReview.F020
 

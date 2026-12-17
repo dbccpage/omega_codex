@@ -7,7 +7,7 @@ import Aleph.«0.8.6.1.0.OperadicInterface»
 Source: `ANA-050-PFP/017_pfp_proposal_channels_and_internal_interventions/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 426c497c546354834fb4d0d331f40a484fa06388
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 Paper 017: T1 pointwise soundness and T2 scaled-integer primal/dual cycle bound+attainment via canonical owners; §§3–5 T3 two-sided NullTree guard absorption, P4 whole-token prefix soundness, T5 deterministic retry, T6 complete/partial kernel parameterization and residual, T7 independent chord coordinate correction, T8 arity, T9 conditional tree integration + exact syndrome, T10 scalar syndrome relation, T11 migration, T12 exact witness-label closure. These are source-derived finite statements with explicit hypothesis boundaries.
 

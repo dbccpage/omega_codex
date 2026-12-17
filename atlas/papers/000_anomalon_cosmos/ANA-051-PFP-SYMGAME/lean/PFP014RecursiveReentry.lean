@@ -6,7 +6,7 @@ import Aleph.«0.8.6.0.0.ProposalFidelityCore»
 Source: `ANA-050-PFP/014_pfp_recursive_reentry_and_evidence_scope/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: bc3a4e5ee255073c5a1f64b4a14a8f701ba09da5
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 Paper 014 §§1–4: stronger existing dependent-level decoding, coverage and recovery plus explicit typed edge composition. Shared fuel and changed-assumption scope remain separate. Antibody transfer uses the source countermodel in canonical owner.
 

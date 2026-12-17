@@ -6,7 +6,7 @@ import Aleph.«0.8.6.0.0.ProposalFidelityCore»
 Source: `ANA-050-PFP/012_pfp_the_minimum_theorem/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: fb87b53cd3edee832f94744fab09c211c871a39d
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 CLAIM-PFP-009–011: exact factorization on the attained report image: canonical theorem with supplied representative; source three-object example and new-query obstruction. Heterogeneous partial pipeline preserves the actual protected query values. Host acceptance remains conditional on bound sound checker and separate authority.
 

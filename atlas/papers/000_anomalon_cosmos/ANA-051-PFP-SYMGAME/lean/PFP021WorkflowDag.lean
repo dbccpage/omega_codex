@@ -7,7 +7,7 @@ import Aleph.«0.8.6.0.1.ReentryScopeFuel»
 Source: `ANA-050-PFP/021_pfp_workflow_dag_process_and_mathematics/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 65cdd9e8c4d4f39937a94b900ac71cfb103c3f59
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 Source common structure: arbitrary nonempty dependency cycles ruled out by a rank (rank supplied); WF1/WF2 actual typed check and slot coverage; WF3–5 and later compositions rely on independent exact gate, budget and frozen evidence, not narration. Use existing trace and scope theorems.
 

@@ -7,7 +7,7 @@ import Aleph.«0.8.6.1.1.ChannelsFrontier»
 Source: `ANA-050-PFP/010_pfp_holonomy_checks_and_model_pilots/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 5876ea5b330212a458736e996e0d3661c5645fe3
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 PFP10-05–06,12,15: preserve nonabelian product and gauge conjugation; do not replace by additive holonomy. PFP10-13 all-identity skip is only a sound optimization, not a complete flatness test.
 

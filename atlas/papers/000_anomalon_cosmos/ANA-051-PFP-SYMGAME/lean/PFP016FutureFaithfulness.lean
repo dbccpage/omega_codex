@@ -5,7 +5,7 @@ import Aleph.«0.2.3.1.5.FutureFaithfulCompression»
 Source: `ANA-050-PFP/016_pfp_future_faithful_compression_and_cost/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: deb2a95a13f2f4288ae52f2b81fa59ff83607a79
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 Exact quotient type, rational enabled costs, descending and reflecting operations, protected words, coarsest stable profile and refinement are already stronger in canonical owner. New disabled-cost regression prevents the mistaken strengthening in PR 1494. Section 3 numeric split ceiling is explicitly conditioned.
 

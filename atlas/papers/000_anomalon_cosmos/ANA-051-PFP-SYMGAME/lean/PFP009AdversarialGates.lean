@@ -8,7 +8,7 @@ import Aleph.«0.8.6.0.2.DetectorCustody»
 Source: `ANA-050-PFP/009_pfp_adversarial_dialectics_and_terminal_reality_gates/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 66d42310c9ee9977a5c47f0b7d74fe89dc818b94
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 Appendix F1/F2/F3/F4: cochain replacement vs potential movement, keyword blindness and bound receipt. Native decision authority is still a separate source contract. Preserve legitimate false controls, not just success cases.
 

@@ -6,7 +6,7 @@ import Aleph.«0.8.6.0.2.DetectorCustody»
 Source: `ANA-050-PFP/018_pfp_operadic_composition_and_bounded_ddc_repair/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 23da2cb9666f7033baa3d7f46fc0f1856fecfd91
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 §§2–5 preserve ordered typed ports, exact subcolour, trace C/R/E/I/M/T, request identity, before/after disposition including controls and check identity. Canonical OperadicInterface owns the complete guarded interface, not just equality of arbitrary IDs.
 

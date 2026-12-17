@@ -7,7 +7,7 @@ import Aleph.«0.8.6.0.3.AuthorityFirewall»
 Source: `ANA-050-PFP/011_recreated_demos_and_proposal_fidelity_evidence/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 1a52ab8b8261e54768fa1863e62352dc8ef17f39
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 Archive paper: preserve separate source/task/checker/execution identities and corrections without erasing old claims. Exact counts represent declared tasks only.
 

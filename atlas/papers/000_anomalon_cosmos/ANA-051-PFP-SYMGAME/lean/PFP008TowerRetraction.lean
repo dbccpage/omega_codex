@@ -6,7 +6,7 @@ import Aleph.«1.1.0.0.141.ProposalAdmissionBridge»
 Source: `ANA-050-PFP/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: 5eb924f3e351a974a9e2b8830f38c2e048cb808d
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 PFP008-01–04: old-context retraction, refusal retaining the actual new packet, semantic countermodel and disjoint opcode blocks. PFP008-06: source flow-counterexample and canonical dual-certificate separation.
 
@@ -35,7 +35,6 @@ inductive New where
   | diff
   | atom (word : String)
   | application (op : Nat) (args : List New)
-deriving DecidableEq
 
 def liftOld : Old → New
   | .diff => .diff

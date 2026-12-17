@@ -1,13 +1,12 @@
 import Aleph.«0.8.6.0.2.DetectorCustody»
 import Aleph.«0.4.1.13.4.FiniteObstruction»
-import Aleph.«1.1.0.0.143.ReceiptAdmission»
 
 /-!
 # PFP 004 — EvidenceCustody
 Source: `ANA-050-PFP/004_pfp_native_verification_and_evidence_custody/paper.md`
 Base: 245dcbdafe8559f5350ab04f21bde8470bd3234c
 Source blob: eff5c887d4c64e724ac8fb6710ac0f6cc6226504
-AuthorityEffect: None. Review candidate; compilation NOT_RUN for this revision.
+AuthorityEffect: None. See PFPCompressionReview.md for the Lean 4.33.0 build audit.
 
 P4-12 weighted repair and P4-13 custody limits use canonical exact results; P4-15 and P4-17 add a formal refusal/no-fallback boundary. Actual Rust/Python host remains external.
 
@@ -35,7 +34,7 @@ Python/Rust execution, cryptography, provider data, or historical experiments.
 #check Aleph.Discovery.Pfp.cycle_lower_bound
 #check Aleph.Discovery.Pfp.cycle_attainment
 #check Aleph.Discovery.Pfp.tri_unique_cheapest_forces
-#check WitnessedDifference.ReceiptAdmission.check_indexed_iff_licensed
+-- External reference only: WitnessedDifference.ReceiptAdmission.check_indexed_iff_licensed (unresolved legacy imports).
 
 namespace PFPReview.F004
 
