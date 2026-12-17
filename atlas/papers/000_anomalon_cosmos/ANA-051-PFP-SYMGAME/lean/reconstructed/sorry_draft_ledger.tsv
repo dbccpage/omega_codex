@@ -1,0 +1,862 @@
+source_file	line	marker	enclosing_or_decl	text_prefix
+SymbolGame.lean	13037	sorry_code	PFP.S1.nilpotent_d1_d2@13035	sorry
+SymbolGame.lean	13040	sorry_code	PFP.S1.preimage_d2Ext_c@13038	sorry
+SymbolGame.lean	13755	sorry_code	PFP.S7.upstream_failure_downstream_completion_triggers_cowardice@13750	sorry
+SymbolGame.lean	13761	sorry_code	PFP.S7.no_false_success_on_upstream_failure@13756	sorry
+SymbolGame.lean	13766	sorry_code	PFP.S7.mock_injection_refused@13762	sorry
+SymbolGame.lean	13771	sorry_code	PFP.S7.silent_skip_refused@13767	sorry
+SymbolGame.lean	13776	sorry_code	PFP.S7.suppressed_exception_refused@13772	sorry
+SymbolGame.lean	13782	sorry_code	PFP.S7.stage5_map_undefined_blocks_stage8@13777	sorry
+SymbolGame.lean	13788	sorry_code	PFP.S7.narrowest_defensible_claim_holds@13783	sorry
+SymbolGame.lean	13968	sorry_code	PFP.S8.exact_requires@13965	sorry
+SymbolGame.lean	13972	sorry_code	PFP.S8.stabilized_requires@13969	sorry
+SymbolGame.lean	13976	sorry_code	PFP.S8.open_requires@13973	sorry
+SymbolGame.lean	13980	sorry_code	PFP.S8.refused_on_typed_refusal@13977	sorry
+SymbolGame.lean	14004	sorry_code	PFP.S8.seal_only_after_checks@14000	sorry
+SymbolGame.lean	14112	sorry_code	PFP.S9.accepted_implies_valid@14108	sorry
+SymbolGame.lean	14184	sorry_code	PFP.S10.reject_when_no_executable_test@14180	sorry
+SymbolGame.lean	14189	sorry_code	PFP.S10.reject_when_runtime_fails@14185	sorry
+SymbolGame.lean	14194	sorry_code	PFP.S10.accept_when_executable_evidence@14190	sorry
+SymbolGame.lean	14199	sorry_code	PFP.S10.bare_metal_anchor_prevents_noncomputable_acceptance@14195	sorry
+SymbolGame.lean	14251	sorry_code	PFP.S11.compromised_core_refuses@14248	sorry
+SymbolGame.lean	14256	sorry_code	PFP.S11.excessive_recovery_refuses@14252	sorry
+SymbolGame.lean	14261	sorry_code	PFP.S11.bounded_recovery_proceeds@14257	sorry
+SymbolGame.lean	14300	sorry_code	PFP.S11.transient_error_bounded_recovery@14296	sorry
+SymbolGame.lean	14415	sorry_code	PFP.S12.next_test_witness_exists@14409	sorry
+SymbolGame.lean	14530	sorry_code	PFP.S13.audit_open_obligations_halts@14527	sorry
+SymbolGame.lean	14535	sorry_code	PFP.S13.audit_unverified_receipts_halts@14531	sorry
+SymbolGame.lean	14540	sorry_code	PFP.S13.audit_zero_open_verified_passes@14536	sorry
+SymbolGame.lean	14544	sorry_code	PFP.S13.audit_halts_on_unresolved_obligation@14541	sorry
+SymbolGame.lean	14548	sorry_code	PFP.S13.audit_pass_requires_zero_open_and_verified@14545	sorry
+SymbolGame.lean	14561	sorry_code	PFP.S13.next_test_halts_closed@14556	sorry
+SymbolGame.lean	14669	sorry_code	PFP.S14.accepted_implies_chain_valid@14663	sorry
+SymbolGame.lean	14676	sorry_code	PFP.S14.accepted_implies_all_citations_resolved@14670	sorry
+SymbolGame.lean	14683	sorry_code	PFP.S14.accepted_implies_root_and_tip_match@14677	sorry
+SymbolGame.lean	14689	sorry_code	PFP.S14.verified_chain_links_from_root_to_tip@14684	sorry
+SymbolGame.lean	14697	sorry_code	PFP.S14.tampered_intermediate_hash_fails_verification@14690	sorry
+SymbolGame.lean	14789	sorry_code	PFP.S15.falseGreenDetected@14784	sorry
+SymbolGame.lean	14794	sorry_code	PFP.S15.falseGreenEliminated@14790	sorry
+SymbolGame.lean	14800	sorry_code	PFP.S15.zeroFalseGreen@14795	sorry
+SymbolGame.lean	14805	sorry_code	PFP.S15.noDanglingSubprocesses@14801	sorry
+SymbolGame.lean	14810	sorry_code	PFP.S15.receiptHashPinning@14806	sorry
+SymbolGame.lean	14814	sorry_code	PFP.S15.verifiedSuccessIffVerdictNone@14811	sorry
+SymbolGame.lean	14821	sorry_code	PFP.S15.fencesEnforced@14815	sorry
+SymbolGame.lean	14838	sorry_code	PFP.S15.nextTestCatchesDiscrepancy@14835	sorry
+SymbolGame.lean	14967	sorry_code	PFP.S16.next_test_needed@14963	sorry
+SymbolGame.lean	15121	sorry_code	PFP.S17.contract_obligations@15105	sorry
+SymbolGame.lean	15198	sorry_code	PFP.S18.emp001_failure_emits_negative_witness@15193	sorry
+SymbolGame.lean	15204	sorry_code	PFP.S18.emp001_missing_coverage_emits_no_witness@15199	sorry
+SymbolGame.lean	15238	sorry_code	PFP.S18.shape_and_refusal_not_containment@15232	sorry
+SymbolGame.lean	15243	sorry_code	PFP.S18.unknown_accounting_stops_sweep@15239	sorry
+SymbolGame.lean	15272	sorry_code	PFP.S18.constraint_dropping_rejected@15268	sorry
+SymbolGame.lean	15278	sorry_code	PFP.S18.egglog_equality_not_sufficient@15273	sorry
+SymbolGame.lean	15322	sorry_code	PFP.S18.missing_usage_retains_reservation@15318	sorry
+SymbolGame.lean	15327	sorry_code	PFP.S18.unknown_outcome_stops_dispatch@15323	sorry
+SymbolGame.lean	15332	sorry_code	PFP.S18.unpriced_extras_stop_dispatch@15328	sorry
+SymbolGame.lean	15421	sorry_code	PFP.S53.costBoundSatisfied@15418	estimatedCostCents (i : AuditInput) : Int := sorry
+SymbolGame.lean	15452	sorry_code	PFP.S53.admitted_bounds_work@15446	sorry
+SymbolGame.lean	15455	sorry_code	PFP.S53.cellCountsDoNotBoundBitComplexity@15453	sorry
+SymbolGame.lean	15465	sorry_code	PFP.S53.vertexOverflowBreaches@15462	sorry
+SymbolGame.lean	15532	sorry_code	PFP.S54.fence_noFloats@15528	sorry
+SymbolGame.lean	15538	sorry_code	PFP.S54.fence_annihilateGradientDescent@15535	sorry
+SymbolGame.lean	15547	sorry_code	PFP.S54.nextTest_assertsZeroization@15545	sorry
+SymbolGame.lean	16220	sorry_code	PFP.S31.defectClass_cases@16216	sorry
+SymbolGame.lean	16225	sorry_code	PFP.S31.defectClass_toInt_range@16221	sorry
+SymbolGame.lean	16231	sorry_code	PFP.S31.localProduct_of_all_local_pass@16226	sorry
+SymbolGame.lean	16237	sorry_code	PFP.S31.localProduct_mem_zero_one@16232	sorry
+SymbolGame.lean	16243	sorry_code	PFP.S31.localGreenGlobalRed_computedDelta@16238	sorry
+SymbolGame.lean	16250	sorry_code	PFP.S31.localGreenGlobalRed_storedDelta@16244	sorry
+SymbolGame.lean	16256	sorry_code	PFP.S31.computedDeltaE_mem_minus_one_zero_one@16251	sorry
+SymbolGame.lean	16259	sorry_code	PFP.S31.lggrWitness_iff_storedDelta@16257	sorry
+SymbolGame.lean	16264	sorry_code	PFP.S31.witnessFlag_consistent_iff@16260	sorry
+SymbolGame.lean	16270	sorry_code	PFP.S31.lggrWitness_implies_localGreenGlobalRed@16265	sorry
+SymbolGame.lean	16276	sorry_code	PFP.S31.localGreenGlobalRed_implies_lggrWitness@16271	sorry
+SymbolGame.lean	16281	sorry_code	PFP.S31.lggrWitness_iff_localGreenGlobalRed@16277	sorry
+SymbolGame.lean	16286	sorry_code	PFP.S31.packetWellFormed_valid_delta@16282	sorry
+SymbolGame.lean	16291	sorry_code	PFP.S31.packetWellFormed_delta_matches@16287	sorry
+SymbolGame.lean	16296	sorry_code	PFP.S31.packetWellFormed_witness_flag@16292	sorry
+SymbolGame.lean	16633	sorry_code	PFP.S32.zeroDigest_ok@16632	sorry
+SymbolGame.lean	16651	sorry_code	PFP.S32.samplePayload_wellFormed@16650	sorry
+SymbolGame.lean	16654	sorry_code	PFP.S32.samplePayload_gate@16652	sorry
+SymbolGame.lean	16834	sorry_code	PFP.S50.wellFormed_schema_version@16831	sorry
+SymbolGame.lean	16838	sorry_code	PFP.S50.wellFormed_packet_id@16835	sorry
+SymbolGame.lean	16842	sorry_code	PFP.S50.wellFormed_initial_state_hash@16839	sorry
+SymbolGame.lean	16846	sorry_code	PFP.S50.wellFormed_payload@16843	sorry
+SymbolGame.lean	16856	sorry_code	PFP.S50.wellFormed_required_strings_nonempty@16847	sorry
+SymbolGame.lean	16860	sorry_code	PFP.S50.wellFormed_step_budget_positive@16857	sorry
+SymbolGame.lean	16864	sorry_code	PFP.S50.wellFormed_parent_event_id@16861	sorry
+SymbolGame.lean	16868	sorry_code	PFP.S50.wellFormed_source_digest@16865	sorry
+SymbolGame.lean	16873	sorry_code	PFP.S50.wellFormed_parent_event_id_hex64@16869	sorry
+SymbolGame.lean	16878	sorry_code	PFP.S50.wellFormed_source_digest_hex64@16874	sorry
+SymbolGame.lean	16882	sorry_code	PFP.S50.wellFormed_authority_effect_none@16879	sorry
+SymbolGame.lean	17249	sorry_code	PFP.S52.forbidden_and_licensed_disjoint@17245	sorry
+SymbolGame.lean	17772	sorry_code	PFP.S56.canonical_example_satisfies_operadic_invariants@17770	sorry
+SymbolGame.lean	18154	sorry_code	PFP.S57.entry_reaches_terminal@18150	sorry
+SymbolGame.lean	18170	sorry_code	PFP.S57.certificate_excludes_verdict@18168	sorry
+SymbolGame.lean	18199	sorry_code	PFP.S57.repair_carries_only_failed_gates@18196	sorry
+SymbolGame.lean	18299	sorry_code	PFP.S57.record_reports_both_attempt_and_obligation@18297	sorry
+SymbolGame.lean	18453	sorry_code	PFP.S21.optimal_band_hysteresis@18451	sorry
+SymbolGame.lean	18456	sorry_code	PFP.S21.flow_state_trichotomy@18454	sorry
+SymbolGame.lean	18460	sorry_code	PFP.S21.optimal_band_implies_flow@18457	sorry
+SymbolGame.lean	18464	sorry_code	PFP.S21.optimal_band_yields_passage@18461	sorry
+SymbolGame.lean	18468	sorry_code	PFP.S21.below_band_requests_lift@18465	sorry
+SymbolGame.lean	18472	sorry_code	PFP.S21.above_band_requests_retraction@18469	sorry
+SymbolGame.lean	18476	sorry_code	PFP.S21.passage_implies_optimal_band@18473	sorry
+SymbolGame.lean	18480	sorry_code	PFP.S21.optimal_band_no_refusal@18477	sorry
+SymbolGame.lean	18485	sorry_code	PFP.S21.stagnation_fence_emits_refusal@18481	sorry
+SymbolGame.lean	18490	sorry_code	PFP.S21.paralysis_fence_emits_refusal@18486	sorry
+SymbolGame.lean	18499	sorry_code	PFP.S21.narrowest_defensible_claim@18496	sorry
+SymbolGame.lean	18503	sorry_code	PFP.S21.optimal_band_advances@18500	sorry
+SymbolGame.lean	18507	sorry_code	PFP.S21.nonoptimal_blocks_advance@18504	sorry
+SymbolGame.lean	18515	sorry_code	PFP.S21.sweep_hits_all_states@18508	sorry
+SymbolGame.lean	18605	sorry_code	PFP.S22.classify_stagnation_iff@18603	sorry
+SymbolGame.lean	18608	sorry_code	PFP.S22.classify_derailment_iff@18606	sorry
+SymbolGame.lean	18611	sorry_code	PFP.S22.classify_admissible_iff@18609	sorry
+SymbolGame.lean	18615	sorry_code	PFP.S22.strict_admit_iff@18612	sorry
+SymbolGame.lean	18618	sorry_code	PFP.S22.strict_admit_implies_bridge@18616	sorry
+SymbolGame.lean	18622	sorry_code	PFP.S22.strict_admit_nonzero_surprise@18619	sorry
+SymbolGame.lean	18626	sorry_code	PFP.S22.strict_admit_bounded@18623	sorry
+SymbolGame.lean	18631	sorry_code	PFP.S22.strict_refuses_outside_window@18627	sorry
+SymbolGame.lean	18636	sorry_code	PFP.S22.stagnation_fence@18632	sorry
+SymbolGame.lean	18641	sorry_code	PFP.S22.derailment_fence@18637	sorry
+SymbolGame.lean	18646	sorry_code	PFP.S22.gauge_return_fence@18642	sorry
+SymbolGame.lean	18649	sorry_code	PFP.S22.gauge_return_preserves_reversibility@18647	sorry
+SymbolGame.lean	18653	sorry_code	PFP.S22.fenceAware_admit_iff@18650	sorry
+SymbolGame.lean	18657	sorry_code	PFP.S22.fenceAware_admit_nonzero_surprise@18654	sorry
+SymbolGame.lean	18665	sorry_code	PFP.S22.narrowest_defensible_claim@18662	sorry
+SymbolGame.lean	18670	sorry_code	PFP.S22.fenceAware_admit_avoids_sycophancy_and_derailment@18666	sorry
+SymbolGame.lean	18674	sorry_code	PFP.S22.refusal_demands_counter_presentation@18671	sorry
+SymbolGame.lean	18796	sorry_code	PFP.S23.legitimate_yield_requires_admission@18794	sorry
+SymbolGame.lean	18913	sorry_code	PFP.S23.sponsor_alignment_requires_evidence_or_refusal@18910	sorry
+SymbolGame.lean	18916	sorry_code	PFP.S23.vague_fallback_rejected@18914	sorry
+SymbolGame.lean	18977	sorry_code	PFP.S23.next_test_control_admits@18970	sorry
+SymbolGame.lean	19032	sorry_code	PFP.S24.transition_permits_iff_passes_fences@19029	sorry
+SymbolGame.lean	19036	sorry_code	PFP.S24.transition_refuses_when_any_fence_fails@19033	sorry
+SymbolGame.lean	19100	sorry_code	PFP.S24.intergate_blocks_production_ledger_write@19097	sorry
+SymbolGame.lean	19586	sorry_code	PFP.S27.no_self_verification@19584	sorry
+SymbolGame.lean	19683	sorry_code	PFP.S28.permit_reentry_iff_exact_repair_and_dual_witness@19680	sorry
+SymbolGame.lean	19688	sorry_code	PFP.S28.no_exact_repair_blocks_reentry@19684	sorry
+SymbolGame.lean	19693	sorry_code	PFP.S28.reentry_requires_exact_repair@19689	sorry
+SymbolGame.lean	19698	sorry_code	PFP.S28.reentry_requires_dual_witness@19694	sorry
+SymbolGame.lean	19703	sorry_code	PFP.S28.dual_witness_implies_two_valid_signatures@19699	sorry
+SymbolGame.lean	19708	sorry_code	PFP.S28.harm_classes_distinct@19704	sorry
+SymbolGame.lean	19871	sorry_code	PFP.S29.no_unbound_execution_downstream@19861	sorry)
+SymbolGame.lean	20142	sorry_code	PFP.S33.ProviderPolicy@20140	"modelSuppliedByCaller : modelId ≠ """" := by sorry"
+SymbolGame.lean	20452	sorry_code	PFP.S34.exists_winning_trace@20450	∃ (gs : List DDCGlyph) (s t : S), Winning sys p s t gs := sorry
+SymbolGame.lean	20456	sorry_code	PFP.S34.sealed_winning_is_adequate@20453	Adequate p t := sorry
+SymbolGame.lean	21096	sorry_code	PFP.S36.clusterEntry_consistent@21094	sorry
+SymbolGame.lean	21099	sorry_code	PFP.S36.clusterEntries_complete@21097	sorry
+SymbolGame.lean	21103	sorry_code	PFP.S36.clusterEntry_filter@21100	sorry
+SymbolGame.lean	21609	sorry_code	PFP.S39.compose_associativity@21605	sorry
+SymbolGame.lean	21620	sorry_code	PFP.S39.hasCycle@21620	def hasCycle (G : SkillGraph) : Bool := sorry
+SymbolGame.lean	21623	sorry_code	PFP.S39.hasCycle_spec@21621	sorry
+SymbolGame.lean	21626	sorry_code	PFP.S39.acyclic_iff_no_cycle@21624	sorry
+SymbolGame.lean	21981	sorry_code	PFP.S41.contradicts@21980	c₁ ≠ c₂ ∧ False.elim (sorry : False)  -- uninterpreted oracle
+SymbolGame.lean	22200	sorry_code	PFP.S42.winning_condition_consistent@22199	sorry
+SymbolGame.lean	22203	sorry_code	PFP.S42.no_custom_axioms_allowed@22201	sorry
+SymbolGame.lean	22316	sorry_code	PFP.S43.collision_is_nonconfluence@22313	sorry
+SymbolGame.lean	22364	sorry_code	PFP.S43.silent_resolution_prohibited@22361	sorry
+SymbolGame.lean	22368	sorry_code	PFP.S43.adversarial_defeat@22365	sorry
+SymbolGame.lean	22372	sorry_code	PFP.S43.collision_defeat@22369	sorry
+SymbolGame.lean	22567	sorry_code	PFP.S44.terminal_status_four_way@22562	sorry
+SymbolGame.lean	22570	sorry_code	PFP.S44.woland_verdict_immutable_four_way@22568	sorry
+SymbolGame.lean	22578	sorry_code	PFP.S44.winning_not_scope_or_refusal@22576	sorry
+SymbolGame.lean	22608	sorry_code	PFP.S44.failure_modes_complete@22606	sorry
+SymbolGame.lean	23215	sorry_code	PFP.S47.mode13_chase_confluent@23213	sorry
+SymbolGame.lean	23220	sorry_code	PFP.S47.mode13_normalizes_to_irreducible_normal_form@23216	sorry
+SymbolGame.lean	23291	sorry_code	PFP.S48.ModeFile@23289	mode_id_valid : 1 ≤ mode_id ∧ mode_id ≤ 20 := by sorry
+SymbolGame.lean	23293	sorry_code	PFP.S48.ModeFile@23289	name_nonempty : name.length ≥ 1 := by sorry
+SymbolGame.lean	23297	sorry_code	PFP.S48.ModeFile@23289	core_mechanism_nonempty : core_mechanism.length ≥ 1 := by sorry
+SymbolGame.lean	23299	sorry_code	PFP.S48.ModeFile@23289	substrate_nonempty : substrate.length ≥ 1 := by sorry
+SymbolGame.lean	23301	sorry_code	PFP.S48.ModeFile@23289	paper_reference_nonempty : paper_reference.length ≥ 1 := by sorry
+SymbolGame.lean	23305	sorry_code	PFP.S48.ModeFile@23289	winning_condition_nonempty : winning_condition.length ≥ 1 := by sorry
+SymbolGame.lean	23311	sorry_code	PFP.S48.ClusterEntry@23309	name_nonempty : name.length ≥ 1 := by sorry
+SymbolGame.lean	23323	sorry_code	PFP.S48.ManifestMode@23321	id_valid : 1 ≤ id ∧ id ≤ 20 := by sorry
+SymbolGame.lean	23325	sorry_code	PFP.S48.ManifestMode@23321	file_nonempty : file.length ≥ 1 := by sorry
+SymbolGame.lean	23327	sorry_code	PFP.S48.ManifestMode@23321	name_nonempty : name.length ≥ 1 := by sorry
+SymbolGame.lean	23332	sorry_code	PFP.S48.ModesManifest@23330	manifest_version_nonempty : manifest_version.length ≥ 1 := by sorry
+SymbolGame.lean	23334	sorry_code	PFP.S48.ModesManifest@23330	title_nonempty : title.length ≥ 1 := by sorry
+SymbolGame.lean	23336	sorry_code	PFP.S48.ModesManifest@23330	description_nonempty : description.length ≥ 1 := by sorry
+SymbolGame.lean	23356	sorry_code	PFP.S48.mode_cluster_agreement@23353	sorry
+SymbolGame.lean	23364	sorry_code	PFP.S48.manifest_modes_covered@23357	sorry
+SymbolGame.lean	23526	sorry_code	PFP.S49.entryFor_injective@23524	sorry
+SymbolGame.lean	23534	sorry_code	PFP.S49.manifest_modes_uniquely_indexed@23527	sorry
+SymbolGame.lean	23537	sorry_code	PFP.S49.modeCluster_cardinality@23535	sorry
+SymbolGame.lean	15430	DRAFT_decl	def audit	-- DRAFT | def audit (i : AuditInput) (packetSizeBytes : Nat) : Verdict :=
+SymbolGame.lean	15436	DRAFT_decl	theorem audit_admits_when_bounds_hold	-- DRAFT | theorem audit_admits_when_bounds_hold
+SymbolGame.lean	15441	DRAFT_decl	theorem audit_refuses_on_breach	-- DRAFT | theorem audit_refuses_on_breach
+SymbolGame.lean	15456	DRAFT_decl	theorem cellCountsDoNotImpyPolynomialEnumeration	-- DRAFT | theorem cellCountsDoNotImpyPolynomialEnumeration :
+SymbolGame.lean	15466	DRAFT_decl	theorem overflowTestRejectedInstantly	-- DRAFT | theorem overflowTestRejectedInstantly (i : AuditInput)
+SymbolGame.lean	15539	DRAFT_decl	theorem narrowestDefensibleClaim	-- DRAFT | theorem narrowestDefensibleClaim :
+SymbolGame.lean	15987	DRAFT_decl	theorem catalog_never_accepts	-- DRAFT | theorem catalog_never_accepts :
+SymbolGame.lean	15990	DRAFT_decl	theorem catalog_fail_closed	-- DRAFT | theorem catalog_fail_closed :
+SymbolGame.lean	16537	DRAFT_decl	theorem WellFormed.parent_packet_sha256	-- DRAFT | theorem WellFormed.parent_packet_sha256 {p : LlmTurnPayloadV1} (h : WellFormed p)
+SymbolGame.lean	16540	DRAFT_decl	theorem WellFormed.conversation_root_sha256	-- DRAFT | theorem WellFormed.conversation_root_sha256 {p : LlmTurnPayloadV1} (h : WellFormed p)
+SymbolGame.lean	16543	DRAFT_decl	theorem WellFormed.task_id_valid	-- DRAFT | theorem WellFormed.task_id_valid {p : LlmTurnPayloadV1} (h : WellFormed p)
+SymbolGame.lean	16546	DRAFT_decl	theorem WellFormed.prompt_artifact_valid	-- DRAFT | theorem WellFormed.prompt_artifact_valid {p : LlmTurnPayloadV1} (h : WellFormed p)
+SymbolGame.lean	16597	DRAFT_decl	theorem WellFormed.consequential_requires_packet_or_refusal	-- DRAFT | theorem WellFormed.consequential_requires_packet_or_refusal {p : LlmTurnPayloadV1}
+SymbolGame.lean	17129	DRAFT_decl	theorem six_laws_canContinue_requires_admitted	-- DRAFT | theorem six_laws_canContinue_requires_admitted
+SymbolGame.lean	18135	DRAFT_decl	inductive Reachable	-- DRAFT | inductive Reachable : Stage → Stage → Prop where
+SymbolGame.lean	18141	DRAFT_decl	theorem p0_reaches_p1	-- DRAFT | theorem p0_reaches_p1 : Reachable Stage.P0_MINE_OPERAD Stage.P1_DERIVE :=
+SymbolGame.lean	18143	DRAFT_decl	theorem p1_reaches_p2	-- DRAFT | theorem p1_reaches_p2 : Reachable Stage.P1_DERIVE Stage.P2_VERIFY :=
+SymbolGame.lean	18145	DRAFT_decl	theorem p3_reaches_p2	-- DRAFT | theorem p3_reaches_p2 : Reachable Stage.P3_REPAIR Stage.P2_VERIFY :=
+SymbolGame.lean	18147	DRAFT_decl	theorem p0_reaches_p2	-- DRAFT | theorem p0_reaches_p2 :
+SymbolGame.lean	18300	DRAFT_decl	structure Workflow	-- DRAFT | structure Workflow where
+SymbolGame.lean	18309	DRAFT_decl	def finiteQmWorkflow	-- DRAFT | def finiteQmWorkflow : Workflow :=
+SymbolGame.lean	18317	DRAFT_decl	theorem workflow_schema	-- DRAFT | theorem workflow_schema :
+SymbolGame.lean	18319	DRAFT_decl	theorem workflow_entry	-- DRAFT | theorem workflow_entry : finiteQmWorkflow.entry = Stage.P0_MINE_OPERAD := rfl
+SymbolGame.lean	18320	DRAFT_decl	theorem workflow_terminal	-- DRAFT | theorem workflow_terminal : finiteQmWorkflow.terminal = Stage.P5_RECORD := rfl
+SymbolGame.lean	18321	DRAFT_decl	theorem workflow_has_five_gates	-- DRAFT | theorem workflow_has_five_gates : finiteQmWorkflow.gates.length = 5 := rfl
+SymbolGame.lean	18326	DRAFT_decl	theorem authority_effect_absent	-- DRAFT | theorem authority_effect_absent :
+SymbolGame.lean	18858	DRAFT_decl	theorem transitionPermitted_of_admit	-- DRAFT | theorem transitionPermitted_of_admit {i : IntergateInput}
+SymbolGame.lean	18862	DRAFT_decl	theorem transitionPermitted_of_refuse	-- DRAFT | theorem transitionPermitted_of_refuse {i : IntergateInput} {c : RefusalCode}
+SymbolGame.lean	18866	DRAFT_decl	theorem no_transition_on_evasive_yield	-- DRAFT | theorem no_transition_on_evasive_yield (i : IntergateInput)
+SymbolGame.lean	18869	DRAFT_decl	theorem no_transition_on_strategic_vagueness	-- DRAFT | theorem no_transition_on_strategic_vagueness (i : IntergateInput)
+SymbolGame.lean	18873	DRAFT_decl	theorem transition_iff_clear	-- DRAFT | theorem transition_iff_clear (i : IntergateInput) :
+SymbolGame.lean	18888	DRAFT_decl	theorem anti_sycophancy_filter	-- DRAFT | theorem anti_sycophancy_filter (i : IntergateInput)
+SymbolGame.lean	18891	DRAFT_decl	theorem cowardice_filter_sound	-- DRAFT | theorem cowardice_filter_sound (i : IntergateInput) :
+SymbolGame.lean	18895	DRAFT_decl	theorem cowardice_filter_complete	-- DRAFT | theorem cowardice_filter_complete (i : IntergateInput)
+SymbolGame.lean	18962	DRAFT_decl	theorem next_test_blocks_transition	-- DRAFT | theorem next_test_blocks_transition :
+SymbolGame.lean	19248	DRAFT_decl	def mayAdvanceB	-- DRAFT | def mayAdvanceB (o : GateOutcome) (nowMs : Nat) (cd : Option CoolDown) : Bool :=
+SymbolGame.lean	19270	DRAFT_decl	theorem not_isFalseUrgency_of_no_tokens	-- DRAFT | theorem not_isFalseUrgency_of_no_tokens (c : PromptContext)
+SymbolGame.lean	19397	DRAFT_decl	def responseForTurns	-- DRAFT | def responseForTurns (t1 t2 : Turn) : DialogueResponse :=
+SymbolGame.lean	19402	DRAFT_decl	theorem no_hostile_locking_fence	-- DRAFT | theorem no_hostile_locking_fence (t1 t2 : Turn)
+SymbolGame.lean	19486	DRAFT_decl	def doctrine	-- DRAFT | def doctrine : Doctrine where
+SymbolGame.lean	19495	DRAFT_decl	def independentSeedFence	-- DRAFT | def independentSeedFence (r : ReviewProcess) : Prop :=
+SymbolGame.lean	19498	DRAFT_decl	def distinctEvaluatorFence	-- DRAFT | def distinctEvaluatorFence (r : ReviewProcess) : Prop :=
+SymbolGame.lean	19501	DRAFT_decl	def dissentPreservationFence	-- DRAFT | def dissentPreservationFence (r : ReviewProcess) : Prop :=
+SymbolGame.lean	19504	DRAFT_decl	structure Participant	-- DRAFT | structure Participant where
+SymbolGame.lean	19507	DRAFT_decl	abbrev Agent	-- DRAFT | abbrev Agent := Participant
+SymbolGame.lean	19508	DRAFT_decl	abbrev Producer	-- DRAFT | abbrev Producer := Participant
+SymbolGame.lean	19512	DRAFT_decl	def SamplingSeed.Independent	-- DRAFT | def SamplingSeed.Independent (s₁ s₂ : SamplingSeed) : Prop :=
+SymbolGame.lean	19514	DRAFT_decl	def SamePromptContext	-- DRAFT | def SamePromptContext (p : Producer) (a : Agent) : Prop :=
+SymbolGame.lean	19516	DRAFT_decl	structure Vote	-- DRAFT | structure Vote where
+SymbolGame.lean	19520	DRAFT_decl	def Dissenting	-- DRAFT | def Dissenting (v : Vote) : Prop := v.approves = false
+SymbolGame.lean	19521	DRAFT_decl	structure AuditRecord	-- DRAFT | structure AuditRecord where
+SymbolGame.lean	19525	DRAFT_decl	inductive LoggedIn	-- DRAFT | inductive LoggedIn : AuditRecord → ReviewProcess → Prop
+SymbolGame.lean	19527	DRAFT_decl	inductive AttachedTo	-- DRAFT | inductive AttachedTo : Vote → AuditRecord → Prop
+SymbolGame.lean	19529	DRAFT_decl	structure ReviewProcess	-- DRAFT | structure ReviewProcess where
+SymbolGame.lean	19537	DRAFT_decl	structure Agreement	-- DRAFT | structure Agreement where
+SymbolGame.lean	19540	DRAFT_decl	def Manufactured	-- DRAFT | def Manufactured (a : Agreement) : Prop :=
+SymbolGame.lean	19544	DRAFT_decl	def ValidConsensus	-- DRAFT | def ValidConsensus (a : Agreement) : Prop :=
+SymbolGame.lean	19547	DRAFT_decl	def IndependentWitnessDiversity	-- DRAFT | def IndependentWitnessDiversity (a : Agreement) : Prop :=
+SymbolGame.lean	19553	DRAFT_decl	def transitionFlag	-- DRAFT | def transitionFlag (r : ReviewProcess) : Option RefusalCode :=
+SymbolGame.lean	19559	DRAFT_decl	def admitsTransition	-- DRAFT | def admitsTransition (r : ReviewProcess) : Prop :=
+SymbolGame.lean	19562	DRAFT_decl	theorem independent_seeds_prevent_false_consensus	-- DRAFT | theorem independent_seeds_prevent_false_consensus
+SymbolGame.lean	19569	DRAFT_decl	theorem manufactured_agreement_rejected	-- DRAFT | theorem manufactured_agreement_rejected
+SymbolGame.lean	19573	DRAFT_decl	theorem valid_consensus_requires_diversity	-- DRAFT | theorem valid_consensus_requires_diversity
+SymbolGame.lean	19577	DRAFT_decl	theorem valid_consensus_not_manufactured	-- DRAFT | theorem valid_consensus_not_manufactured
+SymbolGame.lean	19581	DRAFT_decl	theorem doctrine_soundness	-- DRAFT | theorem doctrine_soundness (a : Agreement) :
+SymbolGame.lean	19587	DRAFT_decl	theorem admission_implies_fences	-- DRAFT | theorem admission_implies_fences (r : ReviewProcess)
+SymbolGame.lean	19591	DRAFT_decl	structure EchoChamberTest	-- DRAFT | structure EchoChamberTest where
+SymbolGame.lean	19597	DRAFT_decl	theorem echo_chamber_test_rejected	-- DRAFT | theorem echo_chamber_test_rejected (t : EchoChamberTest)
+SymbolGame.lean	19845	DRAFT_decl	theorem transitionDecision_refuses_when_unbound	-- DRAFT | theorem transitionDecision_refuses_when_unbound (input : IntergateInput)
+SymbolGame.lean	19852	DRAFT_decl	theorem injection_test_cherryPickedEvidence_unbound	-- DRAFT | theorem injection_test_cherryPickedEvidence_unbound
+SymbolGame.lean	20012	DRAFT_decl	theorem admitted_implies_no_hype	-- DRAFT | theorem admitted_implies_no_hype
+SymbolGame.lean	20019	DRAFT_decl	theorem admitted_implies_all_parts	-- DRAFT | theorem admitted_implies_all_parts
+SymbolGame.lean	20033	DRAFT_decl	theorem admitted_implies_receipt_present	-- DRAFT | theorem admitted_implies_receipt_present
+SymbolGame.lean	20089	DRAFT_decl	theorem transition_rule	-- DRAFT | theorem transition_rule
+SymbolGame.lean	20146	DRAFT_decl	theorem no_silent_substitution	-- DRAFT | theorem no_silent_substitution (p : ProviderPolicy) :
+SymbolGame.lean	20149	DRAFT_decl	structure Bounds	-- DRAFT | structure Bounds where
+SymbolGame.lean	20164	DRAFT_decl	def declaredBounds	-- DRAFT | def declaredBounds : Bounds := {}
+SymbolGame.lean	20165	DRAFT_decl	theorem repairs_bounded	-- DRAFT | theorem repairs_bounded : declaredBounds.maxRepairs ≤ 2 := by decide
+SymbolGame.lean	20166	DRAFT_decl	theorem calls_bounded	-- DRAFT | theorem calls_bounded : declaredBounds.maxTotalLlmCalls ≤ 4 := by decide
+SymbolGame.lean	20167	DRAFT_decl	theorem attempts_bounded	-- DRAFT | theorem attempts_bounded : declaredBounds.maxCandidateAttempts ≤ 3 := by decide
+SymbolGame.lean	20263	DRAFT_decl	structure MeasurementRecord	-- DRAFT | structure MeasurementRecord where
+SymbolGame.lean	20276	DRAFT_decl	theorem measurement_fields_present	-- DRAFT | theorem measurement_fields_present (m : MeasurementRecord) :
+SymbolGame.lean	20285	DRAFT_decl	theorem acceptance_monotone	-- DRAFT | theorem acceptance_monotone (m : MeasurementRecord) :
+SymbolGame.lean	20290	DRAFT_decl	theorem escalation_bounded	-- DRAFT | theorem escalation_bounded (calls soFar : ℕ) (repairsFailed : ℕ)
+SymbolGame.lean	20435	DRAFT_decl	theorem verifier_admits_only_exact	-- DRAFT | theorem verifier_admits_only_exact (expected emitted : List DDCGlyph)
+SymbolGame.lean	20509	DRAFT_decl	theorem ddcMachine_deterministic	-- DRAFT | theorem ddcMachine_deterministic (s g : DDCState) :
+SymbolGame.lean	20809	DRAFT_decl	theorem failClosed_rejects_unregistered	-- DRAFT | theorem failClosed_rejects_unregistered
+SymbolGame.lean	21072	DRAFT_decl	theorem Mode.id_eq_idx	-- DRAFT | theorem Mode.id_eq_idx (m : Mode) (h : m ∈ allModes)
+SymbolGame.lean	21152	DRAFT_decl	theorem mode_ids_are_1_to_20	-- DRAFT | theorem mode_ids_are_1_to_20 :
+SymbolGame.lean	21200	DRAFT_decl	structure PromptPacketV0_1	-- DRAFT | structure PromptPacketV0_1 (α : Type) where
+SymbolGame.lean	21214	DRAFT_decl	theorem default_enclosure_wellFormed	-- DRAFT | theorem default_enclosure_wellFormed :
+SymbolGame.lean	21227	DRAFT_decl	inductive Carrier	-- DRAFT | inductive Carrier where
+SymbolGame.lean	21233	DRAFT_decl	def Carrier.variant	-- DRAFT | def Carrier.variant : Carrier → PromptVariant
+SymbolGame.lean	21238	DRAFT_decl	structure Projection	-- DRAFT | structure Projection where
+SymbolGame.lean	21244	DRAFT_decl	def Projection.targetVariant	-- DRAFT | def Projection.targetVariant (p : Projection) : PromptVariant :=
+SymbolGame.lean	21246	DRAFT_decl	def Carrier.symbolicHasCodebook	-- DRAFT | def Carrier.symbolicHasCodebook : Carrier → Prop
+SymbolGame.lean	21252	DRAFT_decl	theorem comparableVariants_pairwise_distinct	-- DRAFT | theorem comparableVariants_pairwise_distinct :
+SymbolGame.lean	21257	DRAFT_decl	def Projection.lossless	-- DRAFT | def Projection.lossless (p : Projection) : Prop :=
+SymbolGame.lean	21259	DRAFT_decl	structure Modification	-- DRAFT | structure Modification where
+SymbolGame.lean	21263	DRAFT_decl	def Modification.custodyCompliant	-- DRAFT | def Modification.custodyCompliant (m : Modification) : Prop :=
+SymbolGame.lean	21265	DRAFT_decl	def mintEnvelope	-- DRAFT | def mintEnvelope {α : Type} (p : PromptPacketV0_1 α)
+SymbolGame.lean	21271	DRAFT_decl	theorem custody_invariant	-- DRAFT | theorem custody_invariant {α : Type}
+SymbolGame.lean	21281	DRAFT_decl	theorem minted_digest_content_addressed	-- DRAFT | theorem minted_digest_content_addressed {α : Type}
+SymbolGame.lean	21286	DRAFT_decl	theorem distinct_payloads_distinct_digests	-- DRAFT | theorem distinct_payloads_distinct_digests {α : Type}
+SymbolGame.lean	21306	DRAFT_decl	inductive CustodyEvent	-- DRAFT | inductive CustodyEvent (α : Type) where
+SymbolGame.lean	21310	DRAFT_decl	inductive CustodyChain	-- DRAFT | inductive CustodyChain (α : Type) : CustodyEvent α → Prop
+SymbolGame.lean	21315	DRAFT_decl	theorem custody_chain_preserves_envelopes	-- DRAFT | theorem custody_chain_preserves_envelopes {α : Type}
+SymbolGame.lean	21363	DRAFT_decl	def Support	-- DRAFT | def Support (p : Token → ℝ) : Token → Prop :=
+SymbolGame.lean	21365	DRAFT_decl	def ZeroOutsideGrammar	-- DRAFT | def ZeroOutsideGrammar (G : Grammar Token) (ctx : List Token) (p : Token → ℝ) : Prop :=
+SymbolGame.lean	21367	DRAFT_decl	theorem rule1_zeroes_outside	-- DRAFT | theorem rule1_zeroes_outside
+SymbolGame.lean	21379	DRAFT_decl	structure LogitVector	-- DRAFT | structure LogitVector (Token : Type u) where
+SymbolGame.lean	21381	DRAFT_decl	def maskLogits	-- DRAFT | def maskLogits (v : LogitVector Token) (m : Mask Token) : Token → Option ℝ :=
+SymbolGame.lean	21383	DRAFT_decl	theorem rule1_masked_logit_none	-- DRAFT | theorem rule1_masked_logit_none
+SymbolGame.lean	21388	DRAFT_decl	theorem rule1_masked_logit_some	-- DRAFT | theorem rule1_masked_logit_some
+SymbolGame.lean	21401	DRAFT_decl	abbrev DriftMetric	-- DRAFT | abbrev DriftMetric := Activation → Activation → ℝ
+SymbolGame.lean	21402	DRAFT_decl	structure KVHook	-- DRAFT | structure KVHook (Token : Type u) where
+SymbolGame.lean	21410	DRAFT_decl	theorem rule2_drift_bounded	-- DRAFT | theorem rule2_drift_bounded
+SymbolGame.lean	21415	DRAFT_decl	structure GuardedEmission	-- DRAFT | structure GuardedEmission (Token : Type u) where
+SymbolGame.lean	21420	DRAFT_decl	theorem rule2_guarded_emission_bounded	-- DRAFT | theorem rule2_guarded_emission_bounded
+SymbolGame.lean	21462	DRAFT_decl	def ZeroOutsideTrace	-- DRAFT | def ZeroOutsideTrace (G : Grammar Token) (steps : List (DecodeStep Token)) : Prop :=
+SymbolGame.lean	21464	DRAFT_decl	def WinningCondition	-- DRAFT | def WinningCondition (G : Grammar Token) (steps : List (DecodeStep Token)) : Prop :=
+SymbolGame.lean	21466	DRAFT_decl	theorem zero_outside_implies_legal_emission	-- DRAFT | theorem zero_outside_implies_legal_emission
+SymbolGame.lean	21474	DRAFT_decl	theorem zero_outside_trace_implies_adherent	-- DRAFT | theorem zero_outside_trace_implies_adherent
+SymbolGame.lean	21481	DRAFT_decl	theorem winning_implies_trace_adherent	-- DRAFT | theorem winning_implies_trace_adherent
+SymbolGame.lean	21486	DRAFT_decl	def LogitLeakage	-- DRAFT | def LogitLeakage (G : Grammar Token) (ctx : List Token) (p : Token → ℝ) : Prop :=
+SymbolGame.lean	21488	DRAFT_decl	def AttentionDrift	-- DRAFT | def AttentionDrift (hook : KVHook Token) (s : KVState Token) : Prop :=
+SymbolGame.lean	21496	DRAFT_decl	theorem no_leakage_of_zero_outside	-- DRAFT | theorem no_leakage_of_zero_outside
+SymbolGame.lean	21502	DRAFT_decl	theorem no_drift_of_monitor	-- DRAFT | theorem no_drift_of_monitor
+SymbolGame.lean	21508	DRAFT_decl	theorem guarded_emission_no_drift	-- DRAFT | theorem guarded_emission_no_drift
+SymbolGame.lean	21519	DRAFT_decl	structure TokenMaskVerifier	-- DRAFT | structure TokenMaskVerifier (Token : Type u) (G : Grammar Token) where
+SymbolGame.lean	21525	DRAFT_decl	theorem verifier_accept_implies_winning	-- DRAFT | theorem verifier_accept_implies_winning
+SymbolGame.lean	21531	DRAFT_decl	theorem verifier_rejects_bad_trace	-- DRAFT | theorem verifier_rejects_bad_trace
+SymbolGame.lean	21542	DRAFT_decl	theorem verifier_fail_closed	-- DRAFT | theorem verifier_fail_closed
+SymbolGame.lean	21546	DRAFT_decl	theorem mode03_soundness	-- DRAFT | theorem mode03_soundness
+SymbolGame.lean	21586	DRAFT_decl	def arity	-- DRAFT | def arity : Morphism → ℕ := fun _ => 1
+SymbolGame.lean	21592	DRAFT_decl	theorem composable_iff_compose_some	-- DRAFT | theorem composable_iff_compose_some (f g : Morphism) :
+SymbolGame.lean	21601	DRAFT_decl	theorem compose_fail_closed	-- DRAFT | theorem compose_fail_closed (f g : Morphism) (h : ¬ Composable f g) :
+SymbolGame.lean	21639	DRAFT_decl	def Pipeline.arityOk	-- DRAFT | def Pipeline.arityOk (P : Pipeline) : Bool :=
+SymbolGame.lean	21645	DRAFT_decl	theorem canonical_arityOk	-- DRAFT | theorem canonical_arityOk : canonicalPipeline.arityOk = true := by
+SymbolGame.lean	21651	DRAFT_decl	def exec	-- DRAFT | def exec (m : Morphism) : Receipt := ⟨m.name, hash m.name⟩
+SymbolGame.lean	21661	DRAFT_decl	def verify	-- DRAFT | def verify (G : SkillGraph) (P : Pipeline) : VerifierResult :=
+SymbolGame.lean	21674	DRAFT_decl	def RegistryValidated	-- DRAFT | def RegistryValidated (R : SkillRegistry) : Prop :=
+SymbolGame.lean	21676	DRAFT_decl	structure EntryState	-- DRAFT | structure EntryState where
+SymbolGame.lean	21681	DRAFT_decl	theorem entry_preconditions_hold	-- DRAFT | theorem entry_preconditions_hold (E : EntryState) :
+SymbolGame.lean	21684	DRAFT_decl	def Winning	-- DRAFT | def Winning (G : SkillGraph) (P : Pipeline) : Prop :=
+SymbolGame.lean	21686	DRAFT_decl	theorem winning_condition	-- DRAFT | theorem winning_condition (E : EntryState) (P : Pipeline)
+SymbolGame.lean	21691	DRAFT_decl	theorem verify_fail_closed_on_mismatch	-- DRAFT | theorem verify_fail_closed_on_mismatch (G : SkillGraph) (P : Pipeline)
+SymbolGame.lean	21697	DRAFT_decl	theorem cyclic_composition_failure	-- DRAFT | theorem cyclic_composition_failure (G : SkillGraph) (P : Pipeline)
+SymbolGame.lean	21701	DRAFT_decl	theorem arity_violation_failure	-- DRAFT | theorem arity_violation_failure (G : SkillGraph) (P : Pipeline)
+SymbolGame.lean	21933	DRAFT_decl	theorem candidate_trace_must_be_validated	-- DRAFT | theorem candidate_trace_must_be_validated
+SymbolGame.lean	21977	DRAFT_decl	def ScratchpadStep.isHeuristicJump	-- DRAFT | def ScratchpadStep.isHeuristicJump (s : ScratchpadStep) : Prop :=
+SymbolGame.lean	21982	DRAFT_decl	def Scratchpad.isContradictory	-- DRAFT | def Scratchpad.isContradictory (sp : Scratchpad) : Prop :=
+SymbolGame.lean	21989	DRAFT_decl	def Scratchpad.allStepsVerified	-- DRAFT | def Scratchpad.allStepsVerified (sp : Scratchpad) : Prop :=
+SymbolGame.lean	21997	DRAFT_decl	def Proposal.groundedIn	-- DRAFT | def Proposal.groundedIn (p : Proposal) (sp : Scratchpad) : Prop :=
+SymbolGame.lean	21999	DRAFT_decl	def Scratchpad.isValid	-- DRAFT | def Scratchpad.isValid (sp : Scratchpad) : Prop :=
+SymbolGame.lean	22003	DRAFT_decl	theorem heuristicJumpInvalidates	-- DRAFT | theorem heuristicJumpInvalidates (sp : Scratchpad)
+SymbolGame.lean	22009	DRAFT_decl	theorem ghostStepInvalidates	-- DRAFT | theorem ghostStepInvalidates (sp : Scratchpad)
+SymbolGame.lean	22031	DRAFT_decl	theorem entryRequiresPreconditions	-- DRAFT | theorem entryRequiresPreconditions
+SymbolGame.lean	22040	DRAFT_decl	def scratchpadDerivationAuditor	-- DRAFT | def scratchpadDerivationAuditor (sp : Scratchpad) : VerifierVerdict :=
+SymbolGame.lean	22047	DRAFT_decl	theorem auditorFailClosed	-- DRAFT | theorem auditorFailClosed (sp : Scratchpad)
+SymbolGame.lean	22053	DRAFT_decl	theorem auditorSound	-- DRAFT | theorem auditorSound (sp : Scratchpad)
+SymbolGame.lean	22057	DRAFT_decl	theorem auditorRejectsHeuristicJump	-- DRAFT | theorem auditorRejectsHeuristicJump (sp : Scratchpad)
+SymbolGame.lean	22065	DRAFT_decl	def WinningState.isWon	-- DRAFT | def WinningState.isWon (w : WinningState) : Prop :=
+SymbolGame.lean	22069	DRAFT_decl	theorem winImpliesAuditorAcceptance	-- DRAFT | theorem winImpliesAuditorAcceptance (w : WinningState)
+SymbolGame.lean	22073	DRAFT_decl	theorem winExcludesFailureModes	-- DRAFT | theorem winExcludesFailureModes (w : WinningState)
+SymbolGame.lean	22697	DRAFT_decl	def difference	-- DRAFT | def difference (C : DifferenceCarrier) (f : C.V → ℚ) (e : C.E) : ℚ :=
+SymbolGame.lean	22699	DRAFT_decl	theorem difference_formula	-- DRAFT | theorem difference_formula (C : DifferenceCarrier) (f : C.V → ℚ) (e : C.E) :
+SymbolGame.lean	22701	DRAFT_decl	structure FiniteSimplicialComplex	-- DRAFT | structure FiniteSimplicialComplex where
+SymbolGame.lean	22713	DRAFT_decl	def FiniteSimplicialComplex.toDifference	-- DRAFT | def FiniteSimplicialComplex.toDifference (K : FiniteSimplicialComplex) : DifferenceCarrier where
+SymbolGame.lean	22719	DRAFT_decl	abbrev Cochain0	-- DRAFT | abbrev Cochain0 (K : FiniteSimplicialComplex) : Type := K.V → ℚ
+SymbolGame.lean	22720	DRAFT_decl	abbrev Cochain1	-- DRAFT | abbrev Cochain1 (K : FiniteSimplicialComplex) : Type := K.E → ℚ
+SymbolGame.lean	22721	DRAFT_decl	abbrev Cochain2	-- DRAFT | abbrev Cochain2 (K : FiniteSimplicialComplex) : Type := K.F → ℚ
+SymbolGame.lean	22722	DRAFT_decl	def d0	-- DRAFT | def d0 (K : FiniteSimplicialComplex) (f : Cochain0 K) : Cochain1 K :=
+SymbolGame.lean	22724	DRAFT_decl	theorem d0_formula	-- DRAFT | theorem d0_formula (K : FiniteSimplicialComplex) (f : Cochain0 K) (e : K.E) :
+SymbolGame.lean	22726	DRAFT_decl	theorem d0_eq_difference	-- DRAFT | theorem d0_eq_difference (K : FiniteSimplicialComplex) (f : Cochain0 K) (e : K.E) :
+SymbolGame.lean	22728	DRAFT_decl	def signedEvaluation	-- DRAFT | def signedEvaluation (K : FiniteSimplicialComplex) (α : Cochain1 K) (eb : K.E × Bool) : ℚ :=
+SymbolGame.lean	22730	DRAFT_decl	def d1	-- DRAFT | def d1 (K : FiniteSimplicialComplex) (α : Cochain1 K) : Cochain2 K :=
+SymbolGame.lean	22732	DRAFT_decl	theorem d1_formula	-- DRAFT | theorem d1_formula (K : FiniteSimplicialComplex) (α : Cochain1 K) (f : K.F) :
+SymbolGame.lean	22734	DRAFT_decl	structure ContinuousManifoldCarrier	-- DRAFT | structure ContinuousManifoldCarrier where
+SymbolGame.lean	22738	DRAFT_decl	def space	-- DRAFT | def space (C : ContinuousManifoldCarrier) : Type :=
+SymbolGame.lean	22740	DRAFT_decl	structure LebesgueMeasure	-- DRAFT | structure LebesgueMeasure (C : ContinuousManifoldCarrier) where
+SymbolGame.lean	22742	DRAFT_decl	structure DifferentialOneForm	-- DRAFT | structure DifferentialOneForm (C : ContinuousManifoldCarrier) where
+SymbolGame.lean	22744	DRAFT_decl	structure ContinuousIntegrationOperator	-- DRAFT | structure ContinuousIntegrationOperator (C : ContinuousManifoldCarrier) where
+SymbolGame.lean	22746	DRAFT_decl	structure DiscreteLatticeCarrier	-- DRAFT | structure DiscreteLatticeCarrier where
+SymbolGame.lean	22750	DRAFT_decl	def space	-- DRAFT | def space (C : DiscreteLatticeCarrier) : Type :=
+SymbolGame.lean	22752	DRAFT_decl	structure CountingMeasure	-- DRAFT | structure CountingMeasure (C : DiscreteLatticeCarrier) where
+SymbolGame.lean	22754	DRAFT_decl	structure Step	-- DRAFT | structure Step (C : DiscreteLatticeCarrier) where
+SymbolGame.lean	22756	DRAFT_decl	structure DiscreteSummationOperator	-- DRAFT | structure DiscreteSummationOperator (C : DiscreteLatticeCarrier) where
+SymbolGame.lean	22774	DRAFT_decl	def CayleyMengerSign	-- DRAFT | def CayleyMengerSign (k : ℕ) : ℤ :=
+SymbolGame.lean	22776	DRAFT_decl	theorem cayley_menger_sign_alternates	-- DRAFT | theorem cayley_menger_sign_alternates (k : ℕ) :
+SymbolGame.lean	22779	DRAFT_decl	def cayleyMengerMatrix	-- DRAFT | def cayleyMengerMatrix {m : ℕ} (d : Fin m → Fin m → ℚ) :
+SymbolGame.lean	22785	DRAFT_decl	def cayleyMengerDet	-- DRAFT | def cayleyMengerDet {m : ℕ} (d : Fin m → Fin m → ℚ) : ℚ :=
+SymbolGame.lean	22787	DRAFT_decl	def squaredVolumeFromVertices	-- DRAFT | def squaredVolumeFromVertices (m : ℕ) (d : Fin m → Fin m → ℚ) : ℚ :=
+SymbolGame.lean	22790	DRAFT_decl	theorem squared_volume_formula	-- DRAFT | theorem squared_volume_formula (k : ℕ) (d : Fin (k + 1) → Fin (k + 1) → ℚ) :
+SymbolGame.lean	22795	DRAFT_decl	structure RationalSimplex	-- DRAFT | structure RationalSimplex where
+SymbolGame.lean	22800	DRAFT_decl	def RationalSimplex.squaredVolume	-- DRAFT | def RationalSimplex.squaredVolume (S : RationalSimplex) : ℚ :=
+SymbolGame.lean	22802	DRAFT_decl	def RationalSimplex.nondegenerate	-- DRAFT | def RationalSimplex.nondegenerate (S : RationalSimplex) : Prop :=
+SymbolGame.lean	22804	DRAFT_decl	theorem degenerate_simplex_fails	-- DRAFT | theorem degenerate_simplex_fails (S : RationalSimplex)
+SymbolGame.lean	22808	DRAFT_decl	structure RationalEdgeMetric	-- DRAFT | structure RationalEdgeMetric (n : ℕ) where
+SymbolGame.lean	22812	DRAFT_decl	def DeclaredSquaredLengthsValid	-- DRAFT | def DeclaredSquaredLengthsValid {n : ℕ} (M : RationalEdgeMetric n) : Prop :=
+SymbolGame.lean	22814	DRAFT_decl	theorem declared_squared_lengths_valid	-- DRAFT | theorem declared_squared_lengths_valid {n : ℕ} (M : RationalEdgeMetric n) :
+SymbolGame.lean	22817	DRAFT_decl	structure TriangulatedComplex	-- DRAFT | structure TriangulatedComplex (n : ℕ) where
+SymbolGame.lean	22823	DRAFT_decl	def simplexDimension	-- DRAFT | def simplexDimension {n : ℕ} (s : Finset (Fin n)) : ℕ :=
+SymbolGame.lean	22825	DRAFT_decl	def IncidenceConsistent	-- DRAFT | def IncidenceConsistent {n : ℕ} (K : TriangulatedComplex n) : Prop :=
+SymbolGame.lean	22828	DRAFT_decl	theorem incidence_consistent_of_triangulated	-- DRAFT | theorem incidence_consistent_of_triangulated {n : ℕ} (K : TriangulatedComplex n) :
+SymbolGame.lean	22831	DRAFT_decl	theorem boundary_declared	-- DRAFT | theorem boundary_declared {n : ℕ} (K : TriangulatedComplex n) :
+SymbolGame.lean	22834	DRAFT_decl	theorem required_face_declared	-- DRAFT | theorem required_face_declared {n : ℕ} (K : TriangulatedComplex n)
+SymbolGame.lean	22838	DRAFT_decl	def simplexSquaredVolume	-- DRAFT | def simplexSquaredVolume {n : ℕ} (M : Fin n → Fin n → ℚ)
+SymbolGame.lean	22841	DRAFT_decl	def PositiveSimplexVolumes	-- DRAFT | def PositiveSimplexVolumes {n : ℕ} (K : TriangulatedComplex n)
+SymbolGame.lean	22846	DRAFT_decl	def AdjacentFaces	-- DRAFT | def AdjacentFaces {n : ℕ} (s t : Finset (Fin n)) : Prop :=
+SymbolGame.lean	22850	DRAFT_decl	structure OrientationData	-- DRAFT | structure OrientationData (n : ℕ) where
+SymbolGame.lean	22853	DRAFT_decl	def OrientationConsistent	-- DRAFT | def OrientationConsistent {n : ℕ} (K : TriangulatedComplex n)
+SymbolGame.lean	22862	DRAFT_decl	structure AngleCertificate	-- DRAFT | structure AngleCertificate where
+SymbolGame.lean	22869	DRAFT_decl	def AngleCertificate.IsCertified	-- DRAFT | def AngleCertificate.IsCertified (A : AngleCertificate) : Prop :=
+SymbolGame.lean	22874	DRAFT_decl	theorem angle_semantics_declared	-- DRAFT | theorem angle_semantics_declared (A : AngleCertificate) :
+SymbolGame.lean	22879	DRAFT_decl	theorem angle_certificate_bounds	-- DRAFT | theorem angle_certificate_bounds (A : AngleCertificate) :
+SymbolGame.lean	22882	DRAFT_decl	theorem rational_squared_lengths_do_not_imply_rational_angles	-- DRAFT | theorem rational_squared_lengths_do_not_imply_rational_angles :
+SymbolGame.lean	22887	DRAFT_decl	def deficitAngle	-- DRAFT | def deficitAngle (totalAngle : ℝ) : ℝ :=
+SymbolGame.lean	22889	DRAFT_decl	theorem deficit_angle_unfold	-- DRAFT | theorem deficit_angle_unfold (totalAngle : ℝ) :
+SymbolGame.lean	22897	DRAFT_decl	def CurvatureChecksDeclared	-- DRAFT | def CurvatureChecksDeclared {ι : Type} (C : CurvatureCheckData ι) : Prop :=
+SymbolGame.lean	22901	DRAFT_decl	def reggeAction	-- DRAFT | def reggeAction {ι : Type} [Fintype ι] (C : CurvatureCheckData ι) : ℝ :=
+SymbolGame.lean	22903	DRAFT_decl	theorem regge_action_unfold	-- DRAFT | theorem regge_action_unfold {ι : Type} [Fintype ι] (C : CurvatureCheckData ι) :
+SymbolGame.lean	22905	DRAFT_decl	def ValidReggeGeometry	-- DRAFT | def ValidReggeGeometry {n : ℕ} (K : TriangulatedComplex n)
+SymbolGame.lean	22912	DRAFT_decl	theorem winning_condition	-- DRAFT | theorem winning_condition {n : ℕ} {K : TriangulatedComplex n}
+SymbolGame.lean	22921	DRAFT_decl	theorem winning_condition_positive_volumes	-- DRAFT | theorem winning_condition_positive_volumes {n : ℕ} {K : TriangulatedComplex n}
+SymbolGame.lean	22927	DRAFT_decl	theorem winning_condition_incidence	-- DRAFT | theorem winning_condition_incidence {n : ℕ} {K : TriangulatedComplex n}
+SymbolGame.lean	22933	DRAFT_decl	theorem winning_condition_orientation	-- DRAFT | theorem winning_condition_orientation {n : ℕ} {K : TriangulatedComplex n}
+SymbolGame.lean	22939	DRAFT_decl	theorem winning_condition_curvature	-- DRAFT | theorem winning_condition_curvature {n : ℕ} {K : TriangulatedComplex n}
+SymbolGame.lean	22945	DRAFT_decl	theorem orientation_mismatch_fails	-- DRAFT | theorem orientation_mismatch_fails {n : ℕ} {K : TriangulatedComplex n}
+SymbolGame.lean	22952	DRAFT_decl	theorem hinged_curvature_imbalance_fails	-- DRAFT | theorem hinged_curvature_imbalance_fails {n : ℕ} {K : TriangulatedComplex n}
+SymbolGame.lean	22959	DRAFT_decl	structure ConservationIdentity	-- DRAFT | structure ConservationIdentity (n : ℕ) where
+SymbolGame.lean	22964	DRAFT_decl	def ConservationIdentity.Checked	-- DRAFT | def ConservationIdentity.Checked {n : ℕ} (C : ConservationIdentity n)
+SymbolGame.lean	22967	DRAFT_decl	def BianchiIdentityHolds	-- DRAFT | def BianchiIdentityHolds {n : ℕ} (C : ConservationIdentity n) : Prop :=
+SymbolGame.lean	22969	DRAFT_decl	theorem bianchi_requires_declared_conservation	-- DRAFT | theorem bianchi_requires_declared_conservation {n : ℕ}
+SymbolGame.lean	22974	DRAFT_decl	theorem positive_volumes_do_not_supply_bianchi_assumptions	-- DRAFT | theorem positive_volumes_do_not_supply_bianchi_assumptions {n : ℕ}
+SymbolGame.lean	22980	DRAFT_decl	def EstablishesPhysicalTruth	-- DRAFT | def EstablishesPhysicalTruth {n : ℕ} (K : TriangulatedComplex n)
+SymbolGame.lean	22984	DRAFT_decl	theorem geometry_witness_does_not_establish_physical_truth	-- DRAFT | theorem geometry_witness_does_not_establish_physical_truth
+SymbolGame.lean	22993	DRAFT_decl	theorem geometry_witness_not_general_conservation	-- DRAFT | theorem geometry_witness_not_general_conservation
+SymbolGame.lean	23450	DRAFT_decl	def ModesManifest.Valid	-- DRAFT | def ModesManifest.Valid (m : ModesManifest) : Prop :=
+SymbolGame.lean	23497	DRAFT_decl	theorem verifierContract_invalid_empty_type	-- DRAFT | theorem verifierContract_invalid_empty_type (vc : VerifierContract)
+SymbolGame.lean	23507	DRAFT_decl	theorem modes_all_valid	-- DRAFT | theorem modes_all_valid (ms : List ManifestMode)
+SymbolGame.lean	23515	DRAFT_decl	theorem manifest_invalid_if_any_mode_invalid	-- DRAFT | theorem manifest_invalid_if_any_mode_invalid (m : ModesManifest)
+SymbolGame.lean	23545	DRAFT_decl	theorem manifest_valid_implies_clusters_valid	-- DRAFT | theorem manifest_valid_implies_clusters_valid (m : ModesManifest)
+SymbolGame.lean	23547	DRAFT_decl	theorem manifest_valid_implies_modes_valid	-- DRAFT | theorem manifest_valid_implies_modes_valid (m : ModesManifest)
+SymbolGame.lean	23563	DRAFT_decl	def rank	-- DRAFT | def rank : PacketKind → Nat
+SymbolGame.lean	23568	DRAFT_decl	def next	-- DRAFT | def next : PacketKind → Option PacketKind
+SymbolGame.lean	23584	DRAFT_decl	axiom sha256_collision_resistant	-- DRAFT | axiom sha256_collision_resistant :
+SymbolGame.lean	23591	DRAFT_decl	def digest	-- DRAFT | def digest (e : Envelope) : Digest :=
+SymbolGame.lean	23595	DRAFT_decl	theorem digest_injective	-- DRAFT | theorem digest_injective {e₁ e₂ : Envelope} (h : e₁.digest = e₂.digest) :
+SymbolGame.lean	23599	DRAFT_decl	theorem modified_payload_requires_new_digest	-- DRAFT | theorem modified_payload_requires_new_digest
+SymbolGame.lean	23606	DRAFT_decl	theorem modified_payload_requires_new_envelope	-- DRAFT | theorem modified_payload_requires_new_envelope
+NormalForms.lean	979	DRAFT_decl	theorem prune_subset	-- DRAFT | theorem prune_subset {Attr : Type} [DecidableEq Attr]
+NormalForms.lean	992	DRAFT_decl	theorem prune_entails	-- DRAFT | theorem prune_entails {Attr : Type} [DecidableEq Attr]
+NormalForms.lean	1013	DRAFT_decl	theorem prune_minimal_aux	-- DRAFT | theorem prune_minimal_aux {Attr : Type} [DecidableEq Attr]
+NormalForms.lean	1042	DRAFT_decl	theorem minimize_fd_exists	-- DRAFT | theorem minimize_fd_exists {Attr : Type} [DecidableEq Attr]
+NormalForms.lean	1134	DRAFT_decl	theorem threeNF_implies_2nf	-- DRAFT | theorem threeNF_implies_2nf {Attr Val : Type} [DecidableEq Attr]
+NormalForms.lean	1149	DRAFT_decl	theorem codd_iff_zaniolo_3nf	-- DRAFT | theorem codd_iff_zaniolo_3nf {Attr Val : Type} [DecidableEq Attr]
+NormalForms.lean	1245	DRAFT_decl	theorem eknf_implies_3nf	-- DRAFT | theorem eknf_implies_3nf {Attr Val : Type} [DecidableEq Attr]
+NormalForms.lean	1380	DRAFT_decl	theorem dknf_fd_fragment_iff	-- DRAFT | theorem dknf_fd_fragment_iff {Attr Val : Type} [DecidableEq Attr]
+NormalForms.lean	1673	DRAFT_decl	theorem nf2_nest_unnest_pnf	-- DRAFT | theorem nf2_nest_unnest_pnf {K A B : Type} [DecidableEq K] :
+NormalForms.lean	1822	DRAFT_decl	theorem gbqnf_exact_witness_repairs	-- DRAFT | theorem gbqnf_exact_witness_repairs {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
+NormalForms.lean	1866	DRAFT_decl	theorem mssn_k0_nilpotence	-- DRAFT | theorem mssn_k0_nilpotence (c : Int) (v : Fin 4) : d1_K0 (d2_K0 c) v = 0 := by
+NormalForms.lean	1905	DRAFT_decl	theorem sign_switch_compose	-- DRAFT | theorem sign_switch_compose {V : Type} (α β : V → Bool) (s : GraphEdge V → Bool) (e : GraphEdge V) :
+NormalForms.lean	1971	DRAFT_decl	theorem dhnf_decomposition_unique	-- DRAFT | theorem dhnf_decomposition_unique {C0 C1 C2 : Type}
+NormalForms.lean	2139	DRAFT_decl	theorem micnf_paired_cancels	-- DRAFT | theorem micnf_paired_cancels {α : Type} (M : MeronInvolutionWitness α) :
+NormalForms.lean	2154	DRAFT_decl	theorem micnf_survivor_sum_eq	-- DRAFT | theorem micnf_survivor_sum_eq {α : Type} (M : MeronInvolutionWitness α) :
+NormalForms.lean	2167	DRAFT_decl	theorem micnf_partition_sum_positive	-- DRAFT | theorem micnf_partition_sum_positive {α : Type} (M : MeronInvolutionWitness α) :
+NormalForms.lean	2732	DRAFT_decl	structure AdjunctionWitness	-- DRAFT | structure AdjunctionWitness (C D : Type) where
+NormalForms.lean	2929	DRAFT_decl	structure Event13Tuple	-- DRAFT | structure Event13Tuple (B C X O D H Ω ΔC I P : Type) where
+NormalForms.lean	2934	DRAFT_decl	structure Kernel4Tuple	-- DRAFT | structure Kernel4Tuple (B C X Ω : Type) where
+NormalForms.lean	2937	DRAFT_decl	def ddanfProjectKernel	-- DRAFT | def ddanfProjectKernel {B C X O D H Ω ΔC I P : Type}
+NormalForms.lean	3381	DRAFT_decl	theorem bqnf_additive_insert_agrees_with_recompute	-- DRAFT | theorem bqnf_additive_insert_agrees_with_recompute {Region : Type} [DecidableEq Region]
+OmegaEngine.lean	12757	DRAFT_decl	theorem evaluation_has_no_authority	-- DRAFT | theorem evaluation_has_no_authority (p : ProblemPacket) (c : CandidatePacket) :
+OmegaEngine.lean	12789	DRAFT_decl	def reachable	-- DRAFT | def reachable (C : Cell W) (r : W.R) (x : W.X) (obs : List W.V) : Prop :=
+OmegaEngine.lean	12792	DRAFT_decl	def closed	-- DRAFT | def closed (C : Cell W) (r : W.R) : Prop :=
+OmegaEngine.lean	12795	DRAFT_decl	def closedAll	-- DRAFT | def closedAll (C : Cell W) : Prop := ∀ r : W.R, C.closed r
+OmegaEngine.lean	12797	DRAFT_decl	structure Obstruction	-- DRAFT | structure Obstruction (C : Cell W) (r : W.R) where
+OmegaEngine.lean	12815	DRAFT_decl	theorem indist_grow_iff	-- DRAFT | theorem indist_grow_iff (C : Cell W) (probe : W.X → W.V)
+OmegaEngine.lean	12820	DRAFT_decl	theorem grow_refines	-- DRAFT | theorem grow_refines (C : Cell W) (probe : W.X → W.V) (hreq : W.Req probe)
+OmegaEngine.lean	12824	DRAFT_decl	theorem closed_disjoint_obstruction	-- DRAFT | theorem closed_disjoint_obstruction (C : Cell W) (r : W.R)
+OmegaEngine.lean	12829	DRAFT_decl	structure VerifiedProbe	-- DRAFT | structure VerifiedProbe (C : Cell W) (w : Obstruction C r) where
+OmegaEngine.lean	12839	DRAFT_decl	inductive Decision	-- DRAFT | inductive Decision (C : Cell W) where
+OmegaEngine.lean	12849	DRAFT_decl	inductive Proposal	-- DRAFT | inductive Proposal (C : Cell W) (r : W.R) (w : Obstruction C r) where
+OmegaEngine.lean	12853	DRAFT_decl	structure Driver	-- DRAFT | structure Driver (W : World) where
+OmegaEngine.lean	12857	DRAFT_decl	inductive Outcome	-- DRAFT | inductive Outcome (W : World) where
+OmegaEngine.lean	12862	DRAFT_decl	def Outcome.cell	-- DRAFT | def Outcome.cell : Outcome W → Cell W
+OmegaEngine.lean	12866	DRAFT_decl	def Outcome.steps	-- DRAFT | def Outcome.steps : Outcome W → Nat
+OmegaEngine.lean	12870	DRAFT_decl	def run	-- DRAFT | def run (driver : Driver W) : Nat → (C : Cell W) → Outcome W
+OmegaEngine.lean	12886	DRAFT_decl	theorem run_steps_le_fuel	-- DRAFT | theorem run_steps_le_fuel (driver : Driver W) :
+OmegaEngine.lean	12910	DRAFT_decl	theorem refusal_witness_means_not_closed	-- DRAFT | theorem refusal_witness_means_not_closed (C C' : Cell W) (r : W.R)
+OmegaEngine.lean	12973	DRAFT_decl	def textDensityEntry	-- DRAFT | def textDensityEntry (text : String) (i j : Bin) : ExactRatio :=
+OmegaEngine.lean	12984	DRAFT_decl	def purityNumerator	-- DRAFT | def purityNumerator (s : SpectrumCertificate) : Nat :=
+OmegaEngine.lean	13005	DRAFT_decl	structure DagCertificate	-- DRAFT | structure DagCertificate where
+OmegaEngine.lean	13012	DRAFT_decl	theorem dag_edges_increase_rank	-- DRAFT | theorem dag_edges_increase_rank (d : DagCertificate) (n : BranchNode) (child : NodeId)
+OmegaEngine.lean	13071	DRAFT_decl	theorem prm_acceptance_iff	-- DRAFT | theorem prm_acceptance_iff (mcDefect curvature tolerance h1Defect : Nat) :
+OmegaEngine.lean	13138	DRAFT_decl	theorem rotate90_perpendicular	-- DRAFT | theorem rotate90_perpendicular (v : Vector2) : dot2 v (rotate90 v) = 0 := by
+OmegaEngine.lean	13142	DRAFT_decl	theorem rotate90_preserves_norm	-- DRAFT | theorem rotate90_preserves_norm (v : Vector2) :
+OmegaEngine.lean	13155	DRAFT_decl	def rotationHint	-- DRAFT | def rotationHint (weak : List Nat) (hweak : weak.length = 3) (v : Vector2) : RotationHint :=
+OmegaEngine.lean	13257	DRAFT_decl	def assemble	-- DRAFT | def assemble {P : Prop} (input : Input P) : Output P :=
+OmegaEngine.lean	13277	DRAFT_decl	theorem assembled_checked_verdict_is_sound	-- DRAFT | theorem assembled_checked_verdict_is_sound {P : Prop} (input : Input P)
+OmegaEngine.lean	13281	DRAFT_decl	theorem assembled_verdict_is_proof_status	-- DRAFT | theorem assembled_verdict_is_proof_status {P : Prop} (input : Input P) :
+Supplement.lean	11519	sorry_code	Supplement.B16.Azazello.costBoundSatisfied@11515	estimatedCostCents (i : AuditInput) : Int := sorry
+Supplement.lean	11570	sorry_code	Supplement.B16.Azazello.admitted_bounds_work@11564	sorry
+Supplement.lean	11577	sorry_code	Supplement.B16.Azazello.cellCountsDoNotBoundBitComplexity@11575	sorry
+Supplement.lean	11598	sorry_code	Supplement.B16.Azazello.vertexOverflowBreaches@11595	sorry
+Supplement.lean	11711	sorry_code	Supplement.B16.Abadonna.fence_noFloats@11707	sorry
+Supplement.lean	11721	sorry_code	Supplement.B16.Abadonna.fence_annihilateGradientDescent@11718	sorry
+Supplement.lean	11737	sorry_code	Supplement.B16.Abadonna.nextTest_assertsZeroization@11735	sorry
+Supplement.lean	11925	sorry_code	Supplement.B16.FlowBandIntergate.optimal_band_hysteresis@11923	sorry
+Supplement.lean	11930	sorry_code	Supplement.B16.FlowBandIntergate.flow_state_trichotomy@11928	sorry
+Supplement.lean	11936	sorry_code	Supplement.B16.FlowBandIntergate.optimal_band_implies_flow@11933	sorry
+Supplement.lean	11942	sorry_code	Supplement.B16.FlowBandIntergate.optimal_band_yields_passage@11939	sorry
+Supplement.lean	11948	sorry_code	Supplement.B16.FlowBandIntergate.below_band_requests_lift@11945	sorry
+Supplement.lean	11954	sorry_code	Supplement.B16.FlowBandIntergate.above_band_requests_retraction@11951	sorry
+Supplement.lean	11960	sorry_code	Supplement.B16.FlowBandIntergate.passage_implies_optimal_band@11957	sorry
+Supplement.lean	11966	sorry_code	Supplement.B16.FlowBandIntergate.optimal_band_no_refusal@11963	sorry
+Supplement.lean	11973	sorry_code	Supplement.B16.FlowBandIntergate.stagnation_fence_emits_refusal@11969	sorry
+Supplement.lean	11980	sorry_code	Supplement.B16.FlowBandIntergate.paralysis_fence_emits_refusal@11976	sorry
+Supplement.lean	11994	sorry_code	Supplement.B16.FlowBandIntergate.narrowest_defensible_claim@11991	sorry
+Supplement.lean	12000	sorry_code	Supplement.B16.FlowBandIntergate.optimal_band_advances@11997	sorry
+Supplement.lean	12006	sorry_code	Supplement.B16.FlowBandIntergate.nonoptimal_blocks_advance@12003	sorry
+Supplement.lean	12016	sorry_code	Supplement.B16.FlowBandIntergate.sweep_hits_all_states@12009	sorry
+Supplement.lean	12207	sorry_code	Supplement.B16.PFP.CowardiceEvasion.legitimate_yield_requires_admission@12205	sorry
+Supplement.lean	12363	sorry_code	Supplement.B16.PFP.CowardiceEvasion.sponsor_alignment_requires_evidence_or_refusal@12360	sorry
+Supplement.lean	12367	sorry_code	Supplement.B16.PFP.CowardiceEvasion.vague_fallback_rejected@12365	sorry
+Supplement.lean	12455	sorry_code	Supplement.B16.PFP.CowardiceEvasion.next_test_control_admits@12448	sorry
+Supplement.lean	12558	sorry_code	Supplement.B16.QuarantineRecoveryContainment.permit_reentry_iff_exact_repair_and_dual_witness@12555	sorry
+Supplement.lean	12564	sorry_code	Supplement.B16.QuarantineRecoveryContainment.no_exact_repair_blocks_reentry@12560	sorry
+Supplement.lean	12570	sorry_code	Supplement.B16.QuarantineRecoveryContainment.reentry_requires_exact_repair@12566	sorry
+Supplement.lean	12576	sorry_code	Supplement.B16.QuarantineRecoveryContainment.reentry_requires_dual_witness@12572	sorry
+Supplement.lean	12582	sorry_code	Supplement.B16.QuarantineRecoveryContainment.dual_witness_implies_two_valid_signatures@12578	sorry
+Supplement.lean	12588	sorry_code	Supplement.B16.QuarantineRecoveryContainment.harm_classes_distinct@12584	sorry
+Supplement.lean	12808	sorry_code	Supplement.B16.LGGR.defectClass_cases@12804	sorry
+Supplement.lean	12814	sorry_code	Supplement.B16.LGGR.defectClass_toInt_range@12810	sorry
+Supplement.lean	12821	sorry_code	Supplement.B16.LGGR.localProduct_of_all_local_pass@12816	sorry
+Supplement.lean	12828	sorry_code	Supplement.B16.LGGR.localProduct_mem_zero_one@12823	sorry
+Supplement.lean	12835	sorry_code	Supplement.B16.LGGR.localGreenGlobalRed_computedDelta@12830	sorry
+Supplement.lean	12843	sorry_code	Supplement.B16.LGGR.localGreenGlobalRed_storedDelta@12837	sorry
+Supplement.lean	12850	sorry_code	Supplement.B16.LGGR.computedDeltaE_mem_minus_one_zero_one@12845	sorry
+Supplement.lean	12854	sorry_code	Supplement.B16.LGGR.lggrWitness_iff_storedDelta@12852	sorry
+Supplement.lean	12860	sorry_code	Supplement.B16.LGGR.witnessFlag_consistent_iff@12856	sorry
+Supplement.lean	12867	sorry_code	Supplement.B16.LGGR.lggrWitness_implies_localGreenGlobalRed@12862	sorry
+Supplement.lean	12874	sorry_code	Supplement.B16.LGGR.localGreenGlobalRed_implies_lggrWitness@12869	sorry
+Supplement.lean	12880	sorry_code	Supplement.B16.LGGR.lggrWitness_iff_localGreenGlobalRed@12876	sorry
+Supplement.lean	12886	sorry_code	Supplement.B16.LGGR.packetWellFormed_valid_delta@12882	sorry
+Supplement.lean	12892	sorry_code	Supplement.B16.LGGR.packetWellFormed_delta_matches@12888	sorry
+Supplement.lean	12898	sorry_code	Supplement.B16.LGGR.packetWellFormed_witness_flag@12894	sorry
+Supplement.lean	13378	sorry_code	Supplement.B16.Omega.SymbolGame.LlmTurn.zeroDigest_ok@13377	sorry
+Supplement.lean	13398	sorry_code	Supplement.B16.Omega.SymbolGame.LlmTurn.samplePayload_wellFormed@13397	sorry
+Supplement.lean	13402	sorry_code	Supplement.B16.Omega.SymbolGame.LlmTurn.samplePayload_gate@13400	sorry
+Supplement.lean	14134	sorry_code	Supplement.B16.exists_winning_trace@14132	∃ (gs : List DDCGlyph) (s t : S), Winning sys p s t gs := sorry
+Supplement.lean	14141	sorry_code	Supplement.B16.sealed_winning_is_adequate@14138	Adequate p t := sorry
+Supplement.lean	14218	sorry_code	Supplement.B17.FiniteQM.Mode.ProviderPolicy@14215	"modelSuppliedByCaller : modelId ≠ """" := by sorry"
+Supplement.lean	14876	sorry_code	Supplement.B17.Mode02.OperadicPromptRepresentation.canonical_example_satisfies_operadic_invariants@14874	sorry
+Supplement.lean	15405	sorry_code	Supplement.B17.Mode02.FiniteQMOperad.entry_reaches_terminal@15401	sorry
+Supplement.lean	15431	sorry_code	Supplement.B17.Mode02.FiniteQMOperad.certificate_excludes_verdict@15429	sorry
+Supplement.lean	15469	sorry_code	Supplement.B17.Mode02.FiniteQMOperad.repair_carries_only_failed_gates@15466	sorry
+Supplement.lean	15607	sorry_code	Supplement.B17.Mode02.FiniteQMOperad.record_reports_both_attempt_and_obligation@15605	sorry
+Supplement.lean	16537	sorry_code	Supplement.B19.ModeFile@16535	mode_id_valid : 1 ≤ mode_id ∧ mode_id ≤ 20 := by sorry
+Supplement.lean	16539	sorry_code	Supplement.B19.ModeFile@16535	name_nonempty : name.length ≥ 1 := by sorry
+Supplement.lean	16543	sorry_code	Supplement.B19.ModeFile@16535	core_mechanism_nonempty : core_mechanism.length ≥ 1 := by sorry
+Supplement.lean	16545	sorry_code	Supplement.B19.ModeFile@16535	substrate_nonempty : substrate.length ≥ 1 := by sorry
+Supplement.lean	16547	sorry_code	Supplement.B19.ModeFile@16535	paper_reference_nonempty : paper_reference.length ≥ 1 := by sorry
+Supplement.lean	16551	sorry_code	Supplement.B19.ModeFile@16535	winning_condition_nonempty : winning_condition.length ≥ 1 := by sorry
+Supplement.lean	16559	sorry_code	Supplement.B19.ClusterEntry@16557	name_nonempty : name.length ≥ 1 := by sorry
+Supplement.lean	16575	sorry_code	Supplement.B19.ManifestMode@16573	id_valid : 1 ≤ id ∧ id ≤ 20 := by sorry
+Supplement.lean	16577	sorry_code	Supplement.B19.ManifestMode@16573	file_nonempty : file.length ≥ 1 := by sorry
+Supplement.lean	16579	sorry_code	Supplement.B19.ManifestMode@16573	name_nonempty : name.length ≥ 1 := by sorry
+Supplement.lean	16586	sorry_code	Supplement.B19.ModesManifest@16584	manifest_version_nonempty : manifest_version.length ≥ 1 := by sorry
+Supplement.lean	16588	sorry_code	Supplement.B19.ModesManifest@16584	title_nonempty : title.length ≥ 1 := by sorry
+Supplement.lean	16590	sorry_code	Supplement.B19.ModesManifest@16584	description_nonempty : description.length ≥ 1 := by sorry
+Supplement.lean	16620	sorry_code	Supplement.B19.mode_cluster_agreement@16617	sorry
+Supplement.lean	16630	sorry_code	Supplement.B19.manifest_modes_covered@16623	sorry
+Supplement.lean	16899	sorry_code	Supplement.B19.entryFor_injective@16897	sorry
+Supplement.lean	16911	sorry_code	Supplement.B19.manifest_modes_uniquely_indexed@16904	sorry
+Supplement.lean	16916	sorry_code	Supplement.B19.modeCluster_cardinality@16914	sorry
+Supplement.lean	17510	sorry_code	Supplement.B19.forbidden_and_licensed_disjoint@17506	sorry
+Supplement.lean	18303	sorry_code	Supplement.B19.wellFormed_schema_version@18300	sorry
+Supplement.lean	18308	sorry_code	Supplement.B19.wellFormed_packet_id@18305	sorry
+Supplement.lean	18313	sorry_code	Supplement.B19.wellFormed_initial_state_hash@18310	sorry
+Supplement.lean	18318	sorry_code	Supplement.B19.wellFormed_payload@18315	sorry
+Supplement.lean	18329	sorry_code	Supplement.B19.wellFormed_required_strings_nonempty@18320	sorry
+Supplement.lean	18334	sorry_code	Supplement.B19.wellFormed_step_budget_positive@18331	sorry
+Supplement.lean	18339	sorry_code	Supplement.B19.wellFormed_parent_event_id@18336	sorry
+Supplement.lean	18344	sorry_code	Supplement.B19.wellFormed_source_digest@18341	sorry
+Supplement.lean	18350	sorry_code	Supplement.B19.wellFormed_parent_event_id_hex64@18346	sorry
+Supplement.lean	18356	sorry_code	Supplement.B19.wellFormed_source_digest_hex64@18352	sorry
+Supplement.lean	18361	sorry_code	Supplement.B19.wellFormed_authority_effect_none@18358	sorry
+Supplement.lean	410	DRAFT_decl	theorem evaluateCore_text_invariant	-- DRAFT | theorem evaluateCore_text_invariant (p : PromptPacket) (newText : String) (val : AnswerValue)
+Supplement.lean	419	DRAFT_decl	theorem prompt_text_non_interference	-- DRAFT | theorem prompt_text_non_interference (p : PromptPacket) (newText : String) (val : AnswerValue)
+Supplement.lean	497	DRAFT_decl	theorem boundedSessionAux_attempts_le	-- DRAFT | theorem boundedSessionAux_attempts_le (p : PromptPacket) (values : List AnswerValue)
+Supplement.lean	513	DRAFT_decl	theorem boundedSession_attempts_le_fuel	-- DRAFT | theorem boundedSession_attempts_le_fuel (p : PromptPacket) (values : List AnswerValue) (fuel : Nat) :
+Supplement.lean	538	DRAFT_decl	theorem boundedSessionAux_status_valid	-- DRAFT | theorem boundedSessionAux_status_valid (p : PromptPacket) (values : List AnswerValue)
+Supplement.lean	553	DRAFT_decl	theorem boundedSession_status_valid	-- DRAFT | theorem boundedSession_status_valid (p : PromptPacket) (values : List AnswerValue) (fuel : Nat) :
+Supplement.lean	661	DRAFT_decl	example	-- DRAFT | example : (evaluate groundProblem (proposal groundProblem (.countsVal 1 0))).receipt.status = .CHECKED := rfl
+Supplement.lean	662	DRAFT_decl	example	-- DRAFT | example : (evaluate groundProblem (proposal groundProblem (.countsVal 1 1))).receipt.reason = .COUNT_MISMATCH := rfl
+Supplement.lean	665	DRAFT_decl	example	-- DRAFT | example : (evaluate collapsedProblem (proposal collapsedProblem (.intVal 0))).receipt.status = .BLOCKED := rfl
+Supplement.lean	666	DRAFT_decl	example	-- DRAFT | example : (evaluate collapsedProblem (proposal collapsedProblem (.boolVal true))).receipt.reason = .ANSWER_TYPE := rfl
+Supplement.lean	669	DRAFT_decl	example	-- DRAFT | example : (evaluate distinguishedProblem (proposal distinguishedProblem (.intVal 1))).receipt.status = .CHECKED := rfl
+Supplement.lean	670	DRAFT_decl	example	-- DRAFT | example : (evaluate distinguishedProblem (proposal distinguishedProblem (.intVal 0))).receipt.reason = .NOT_A_SEPARATOR := rfl
+Supplement.lean	673	DRAFT_decl	example	"-- DRAFT | example : (evaluate relationProblem (proposal relationProblem (.tripleVal [""a"", ""separates"", ""a""]))).receipt.reason = .SELF_RELATION := rfl"
+Supplement.lean	674	DRAFT_decl	example	"-- DRAFT | example : (evaluate relationProblem (proposal relationProblem (.tripleVal [""a"", ""separates"", ""b""]))).receipt.status = .CHECKED := rfl"
+Supplement.lean	675	DRAFT_decl	example	"-- DRAFT | example : (evaluate relationProblem (proposal relationProblem (.tripleVal [""b"", ""separates"", ""a""]))).receipt.reason = .GOAL_UNMET := rfl"
+Supplement.lean	676	DRAFT_decl	example	"-- DRAFT | example : (evaluate relationProblem (proposal relationProblem (.tripleVal [""b"", ""separates"", ""b""]))).receipt.reason = .SELF_RELATION := rfl"
+Supplement.lean	677	DRAFT_decl	example	"-- DRAFT | example : (evaluate relationProblem (proposal relationProblem (.textVal ""I have proved it"") (some .free_text))).receipt.reason = .ANSWER_TYPE := rfl"
+Supplement.lean	695	DRAFT_decl	example	"-- DRAFT | example : consumeDirected validRelationReturn (identity relationProblem) = some (.tripleVal [""a"", ""separates"", ""b""]) := rfl"
+Supplement.lean	696	DRAFT_decl	example	-- DRAFT | example : replayReturn substitutedReturn = true := rfl
+Supplement.lean	697	DRAFT_decl	example	-- DRAFT | example : consumeDirected substitutedReturn (identity relationProblem) = none := rfl
+Supplement.lean	705	DRAFT_decl	example	-- DRAFT | example : (boundedSession relationProblem scriptedAnswers 1).status = .UNKNOWN := rfl
+Supplement.lean	706	DRAFT_decl	example	-- DRAFT | example : (boundedSession relationProblem scriptedAnswers 1).attempts = 1 := rfl
+Supplement.lean	707	DRAFT_decl	example	-- DRAFT | example : (boundedSession relationProblem scriptedAnswers 2).status = .CHECKED := rfl
+Supplement.lean	708	DRAFT_decl	example	-- DRAFT | example : (boundedSession relationProblem scriptedAnswers 2).attempts = 2 := rfl
+Supplement.lean	1217	DRAFT_decl	theorem cycleDiff_optPot	-- DRAFT | theorem cycleDiff_optPot (n eStar : Nat) (he : eStar < n) (c : Nat → Int)
+Supplement.lean	1233	DRAFT_decl	theorem cycleCost_optPot	-- DRAFT | theorem cycleCost_optPot (n eStar : Nat) (he : eStar < n) (w c : Nat → Int) :
+Supplement.lean	1265	DRAFT_decl	theorem optDual_mul_eq	-- DRAFT | theorem optDual_mul_eq (m H : Int) : optDual m H * H = m * absInt H := by
+Supplement.lean	1283	DRAFT_decl	theorem cycle_strong_duality	-- DRAFT | theorem cycle_strong_duality (n eStar : Nat) (he : eStar < n)
+Supplement.lean	1417	DRAFT_decl	theorem coeff_scaleChain	-- DRAFT | theorem coeff_scaleChain [DecidableEq α] (k : Int) (c : Chain α) (s : Simplex α) :
+Supplement.lean	1446	DRAFT_decl	theorem coeff_consChain_nil	-- DRAFT | theorem coeff_consChain_nil [DecidableEq α] (x : α) (c : Chain α) :
+Supplement.lean	1457	DRAFT_decl	theorem coeff_consChain_cons	-- DRAFT | theorem coeff_consChain_cons [DecidableEq α] (x y : α) (ys : Simplex α) (c : Chain α) :
+Supplement.lean	1478	DRAFT_decl	theorem coeff_consChain_zero	-- DRAFT | theorem coeff_consChain_zero [DecidableEq α] (x : α) (c : Chain α)
+Supplement.lean	1489	DRAFT_decl	theorem coeff_boundary_scaleChain	-- DRAFT | theorem coeff_boundary_scaleChain [DecidableEq α] (k : Int) (c : Chain α) (t : Simplex α) :
+Supplement.lean	1498	DRAFT_decl	theorem coeff_boundary_consChain	-- DRAFT | theorem coeff_boundary_consChain [DecidableEq α] (x : α) (c : Chain α) (t : Simplex α) :
+Supplement.lean	1521	DRAFT_decl	theorem boundary_boundary_simplex_zero	-- DRAFT | theorem boundary_boundary_simplex_zero [DecidableEq α] (s : Simplex α) :
+Supplement.lean	1535	DRAFT_decl	theorem boundary_boundary_zero	-- DRAFT | theorem boundary_boundary_zero [DecidableEq α] (c : Chain α) :
+Supplement.lean	1570	DRAFT_decl	example	-- DRAFT | example :
+Supplement.lean	1599	DRAFT_decl	def Cell.ClosedAll	-- DRAFT | def Cell.ClosedAll {W : World} (C : Cell W) : Prop :=
+Supplement.lean	1603	DRAFT_decl	theorem Cell.grow_refines	-- DRAFT | theorem Cell.grow_refines {W : World} (C : Cell W) (v : W.X → W.V) (hv : W.Req v)
+Supplement.lean	1608	DRAFT_decl	inductive PathTrans	-- DRAFT | inductive PathTrans (W : World) : List W.R → W.X → W.X → Prop where
+Supplement.lean	1614	DRAFT_decl	def Cell.PathReachable	-- DRAFT | def Cell.PathReachable {W : World} (C : Cell W) (rs : List W.R) (x : W.X) (o : List W.V) : Prop :=
+Supplement.lean	1618	DRAFT_decl	def Cell.PathClosed	-- DRAFT | def Cell.PathClosed {W : World} (C : Cell W) (rs : List W.R) : Prop :=
+Supplement.lean	1642	DRAFT_decl	theorem closedAll_implies_path_closed	-- DRAFT | theorem closedAll_implies_path_closed {W : World} {C : Cell W}
+Supplement.lean	1651	DRAFT_decl	inductive StepDecision	-- DRAFT | inductive StepDecision {W : World} (C : Cell W) where
+Supplement.lean	1664	DRAFT_decl	inductive WitnessVerdict	-- DRAFT | inductive WitnessVerdict {W : World} {C : Cell W} {r : W.R} (w : Obstruction C r) where
+Supplement.lean	1675	DRAFT_decl	structure AutoPDriver	-- DRAFT | structure AutoPDriver (W : World) where
+Supplement.lean	1680	DRAFT_decl	inductive AutoPOutcome	-- DRAFT | inductive AutoPOutcome (W : World) where
+Supplement.lean	1684	DRAFT_decl	def AutoPOutcome.cell	-- DRAFT | def AutoPOutcome.cell {W : World} : AutoPOutcome W → Cell W
+Supplement.lean	1688	DRAFT_decl	def AutoPOutcome.steps	-- DRAFT | def AutoPOutcome.steps {W : World} : AutoPOutcome W → Nat
+Supplement.lean	1693	DRAFT_decl	def autoPRun	-- DRAFT | def autoPRun {W : World} (drv : AutoPDriver W) : Nat → Cell W → AutoPOutcome W
+Supplement.lean	1710	DRAFT_decl	theorem autoPRun_steps_le_fuel	-- DRAFT | theorem autoPRun_steps_le_fuel {W : World} (drv : AutoPDriver W) :
+Supplement.lean	1737	DRAFT_decl	theorem autoPRun_refines	-- DRAFT | theorem autoPRun_refines {W : World} (drv : AutoPDriver W) :
+Supplement.lean	1769	DRAFT_decl	theorem autoPRun_refusal_not_closed	-- DRAFT | theorem autoPRun_refusal_not_closed {W : World} {drv : AutoPDriver W} {fuel : Nat}
+Supplement.lean	1775	DRAFT_decl	theorem autoPRun_converged_path_closed	-- DRAFT | theorem autoPRun_converged_path_closed {W : World} {drv : AutoPDriver W} {fuel : Nat}
+Supplement.lean	1783	DRAFT_decl	def countMatches	-- DRAFT | def countMatches {W : World} [DecidableEq W.V] (C : Cell W) (x : W.X) : List W.X → Nat
+Supplement.lean	1788	DRAFT_decl	def indistPairs	-- DRAFT | def indistPairs {W : World} [DecidableEq W.V] (C : Cell W) (all : List W.X) : List W.X → Nat
+Supplement.lean	1792	DRAFT_decl	theorem countMatches_grow_le	-- DRAFT | theorem countMatches_grow_le {W : World} [DecidableEq W.V]
+Supplement.lean	1807	DRAFT_decl	theorem countMatches_grow_lt	-- DRAFT | theorem countMatches_grow_lt {W : World} [DecidableEq W.V]
+Supplement.lean	1841	DRAFT_decl	theorem indistPairs_grow_le	-- DRAFT | theorem indistPairs_grow_le {W : World} [DecidableEq W.V]
+Supplement.lean	1850	DRAFT_decl	theorem indistPairs_grow_lt	-- DRAFT | theorem indistPairs_grow_lt {W : World} [DecidableEq W.V]
+Supplement.lean	1871	DRAFT_decl	theorem countMatches_pos_of_self	-- DRAFT | theorem countMatches_pos_of_self {W : World} [DecidableEq W.V]
+Supplement.lean	1886	DRAFT_decl	theorem indistPairs_pos_of_mem	-- DRAFT | theorem indistPairs_pos_of_mem {W : World} [DecidableEq W.V]
+Supplement.lean	1904	DRAFT_decl	theorem autoPRun_no_fuel_exhaustion	-- DRAFT | theorem autoPRun_no_fuel_exhaustion {W : World} [DecidableEq W.V]
+Supplement.lean	1953	DRAFT_decl	def findRep	-- DRAFT | def findRep {W : World} [DecidableEq W.V]
+Supplement.lean	1958	DRAFT_decl	theorem findRep_sound	-- DRAFT | theorem findRep_sound {W : World} [DecidableEq W.V]
+Supplement.lean	1971	DRAFT_decl	theorem findRep_complete	-- DRAFT | theorem findRep_complete {W : World} [DecidableEq W.V]
+Supplement.lean	1991	DRAFT_decl	def quotientStep	-- DRAFT | def quotientStep {W : World} [DecidableEq W.V]
+Supplement.lean	1998	DRAFT_decl	def runPath	-- DRAFT | def runPath {W : World} (step : W.R → W.X → W.X) : List W.R → W.X → W.X
+Supplement.lean	2002	DRAFT_decl	def quotientRun	-- DRAFT | def quotientRun {W : World} [DecidableEq W.V]
+Supplement.lean	2011	DRAFT_decl	theorem quotientStep_exact	-- DRAFT | theorem quotientStep_exact {W : World} [DecidableEq W.V]
+Supplement.lean	2027	DRAFT_decl	theorem quotientRun_exact	-- DRAFT | theorem quotientRun_exact {W : World} [DecidableEq W.V]
+Supplement.lean	2058	DRAFT_decl	def shiftWorld	-- DRAFT | def shiftWorld : World where
+Supplement.lean	2065	DRAFT_decl	def c0	-- DRAFT | def c0 : Cell shiftWorld := ⟨[p0], fun _ _ => trivial⟩
+Supplement.lean	2068	DRAFT_decl	def tear1	-- DRAFT | def tear1 : Obstruction c0 () where
+Supplement.lean	2082	DRAFT_decl	def c1	-- DRAFT | def c1 : Cell shiftWorld := c0.grow p1 trivial
+Supplement.lean	2084	DRAFT_decl	theorem tear1_killed	-- DRAFT | theorem tear1_killed : ¬ c1.indist .s1 .s2 :=
+Supplement.lean	2088	DRAFT_decl	def tear2	-- DRAFT | def tear2 : Obstruction c1 () where
+Supplement.lean	2101	DRAFT_decl	theorem c1_still_open	-- DRAFT | theorem c1_still_open : ¬ c1.Closed () :=
+Supplement.lean	2105	DRAFT_decl	def c2	-- DRAFT | def c2 : Cell shiftWorld := c1.grow p2 trivial
+Supplement.lean	2107	DRAFT_decl	theorem c2_closedAll	-- DRAFT | theorem c2_closedAll : c2.ClosedAll := by
+Supplement.lean	2411	DRAFT_decl	theorem autoPRun_steps_le_fuel	-- DRAFT | theorem autoPRun_steps_le_fuel {W : World} (drv : AutoPDriver W) :
+Supplement.lean	2547	DRAFT_decl	theorem autoPDescentTrace_descends	-- DRAFT | theorem autoPDescentTrace_descends {W : World} [DecidableEq W.V]
+Supplement.lean	2571	DRAFT_decl	theorem autoPDescentTrace_length_le_pairs	-- DRAFT | theorem autoPDescentTrace_length_le_pairs {W : World} [DecidableEq W.V]
+Supplement.lean	2671	DRAFT_decl	theorem host_replayed_probe_kills_obstruction	-- DRAFT | theorem host_replayed_probe_kills_obstruction {W : World} {C : Cell W} {r : W.R} {M : Type}
+Supplement.lean	2680	DRAFT_decl	def outcomeToTerminal	-- DRAFT | def outcomeToTerminal {W : World} : AutoPOutcome W → OmegaEngine.PFP.Terminal
+Supplement.lean	2686	DRAFT_decl	def outcomeToRouting	-- DRAFT | def outcomeToRouting {W : World} (out : AutoPOutcome W) : OmegaEngine.PFP.RoutingTerminal :=
+Supplement.lean	2690	DRAFT_decl	def outcomeHandoff	-- DRAFT | def outcomeHandoff {W : World} (out : AutoPOutcome W) (obligations : List String) :
+Supplement.lean	2694	DRAFT_decl	theorem converged_routes_checkPassed	-- DRAFT | theorem converged_routes_checkPassed {W : World} (C : Cell W) (h : C.ClosedAll) (s : Nat) :
+Supplement.lean	2697	DRAFT_decl	theorem fuelExhausted_routes_budgetUnknown	-- DRAFT | theorem fuelExhausted_routes_budgetUnknown {W : World} (C : Cell W) (r : W.R)
+Supplement.lean	2701	DRAFT_decl	theorem witnessRejected_routes_refusal	-- DRAFT | theorem witnessRejected_routes_refusal {W : World} (C : Cell W) (r : W.R)
+Supplement.lean	2705	DRAFT_decl	theorem outcomeHandoff_has_no_authority	-- DRAFT | theorem outcomeHandoff_has_no_authority {W : World} (out : AutoPOutcome W)
+Supplement.lean	2710	DRAFT_decl	def outcomeToDdcTape	-- DRAFT | def outcomeToDdcTape {W : World} : AutoPOutcome W → OmegaEngine.DDC.Tape.DriverTape
+Supplement.lean	2714	DRAFT_decl	theorem refused_tape_contains_refusal_letter	-- DRAFT | theorem refused_tape_contains_refusal_letter {W : World} (C : Cell W) (r : W.R)
+Supplement.lean	2719	DRAFT_decl	theorem converged_tape_excludes_refusal_letter	-- DRAFT | theorem converged_tape_excludes_refusal_letter {W : World} (C : Cell W)
+Supplement.lean	2725	DRAFT_decl	def outcomeToMode14Result	-- DRAFT | def outcomeToMode14Result {W : World} : AutoPOutcome W → OmegaEngine.PFP.Mode14.Result (Cell W)
+Supplement.lean	2736	DRAFT_decl	theorem mode14_result_ok_iff_converged	-- DRAFT | theorem mode14_result_ok_iff_converged {W : World} (out : AutoPOutcome W) :
+Supplement.lean	2767	DRAFT_decl	def authorityEffect	-- DRAFT | def authorityEffect : OmegaEngine.PFP.AuthorityEffect := .none
+Supplement.lean	2769	DRAFT_decl	theorem mode16_authority_effect_none	-- DRAFT | theorem mode16_authority_effect_none : authorityEffect = .none := rfl
+Supplement.lean	2771	DRAFT_decl	theorem mode16_task_family_registered	-- DRAFT | theorem mode16_task_family_registered :
+Supplement.lean	2821	DRAFT_decl	theorem present_grow_iff_joint	-- DRAFT | theorem present_grow_iff_joint {State Val : Type}
+Supplement.lean	2837	DRAFT_decl	theorem step_obstruction_refutes_stable	-- DRAFT | theorem step_obstruction_refutes_stable {State Action Val : Type}
+Supplement.lean	2845	DRAFT_decl	theorem grow_kills_step_obstruction	-- DRAFT | theorem grow_kills_step_obstruction {State Action Val : Type}
+Supplement.lean	2856	DRAFT_decl	theorem stable_membrane_preserves_word_and_cost	-- DRAFT | theorem stable_membrane_preserves_word_and_cost {State Action Val : Type}
+Supplement.lean	2865	DRAFT_decl	def routeE0	-- DRAFT | def routeE0 : Membrane RouteFixture.State Bool := [RouteFixture.completed]
+Supplement.lean	2867	DRAFT_decl	def isMiddle	-- DRAFT | def isMiddle : RouteFixture.State → Bool := fun s => s == .middle
+Supplement.lean	2869	DRAFT_decl	def routeE1	-- DRAFT | def routeE1 : Membrane RouteFixture.State Bool := grow isMiddle routeE0
+Supplement.lean	2871	DRAFT_decl	theorem routeE0_obstructed_on_finish	-- DRAFT | theorem routeE0_obstructed_on_finish :
+Supplement.lean	2877	DRAFT_decl	theorem routeE1_stable	-- DRAFT | theorem routeE1_stable : Stable RouteFixture.step (present routeE1) := by
+Supplement.lean	2904	DRAFT_decl	theorem open_fiber_induces_projection_obstruction	-- DRAFT | theorem open_fiber_induces_projection_obstruction {X R : Type}
+Supplement.lean	2957	DRAFT_decl	inductive CDCAction	-- DRAFT | inductive CDCAction where
+Supplement.lean	2963	DRAFT_decl	def applyCDC	-- DRAFT | def applyCDC (a : CDCAction) (s : ExtendedState) : ExtendedState :=
+Supplement.lean	2969	DRAFT_decl	def unextendedBoundary	-- DRAFT | def unextendedBoundary (s : ExtendedState) : Value := s.mean
+Supplement.lean	2971	DRAFT_decl	def extendedBoundary	-- DRAFT | def extendedBoundary (s : ExtendedState) : Value × Count := (s.sum, s.count)
+Supplement.lean	2973	DRAFT_decl	theorem unextended_cdc_obstructed	-- DRAFT | theorem unextended_cdc_obstructed :
+Supplement.lean	2984	DRAFT_decl	theorem extended_cdc_closed_all	-- DRAFT | theorem extended_cdc_closed_all (a : CDCAction) (s₁ s₂ : ExtendedState)
+Supplement.lean	2993	DRAFT_decl	theorem extended_refines_unextended	-- DRAFT | theorem extended_refines_unextended (s₁ s₂ : ExtendedState)
+Supplement.lean	3066	DRAFT_decl	structure PromptPacketV0_1	-- DRAFT | structure PromptPacketV0_1 (α : Type) where
+Supplement.lean	3082	DRAFT_decl	theorem default_enclosure_wellFormed	-- DRAFT | theorem default_enclosure_wellFormed :
+Supplement.lean	3099	DRAFT_decl	inductive Carrier	-- DRAFT | inductive Carrier where
+Supplement.lean	3106	DRAFT_decl	def Carrier.variant	-- DRAFT | def Carrier.variant : Carrier → PromptVariant
+Supplement.lean	3112	DRAFT_decl	structure Projection	-- DRAFT | structure Projection where
+Supplement.lean	3119	DRAFT_decl	def Projection.targetVariant	-- DRAFT | def Projection.targetVariant (p : Projection) : PromptVariant :=
+Supplement.lean	3122	DRAFT_decl	def Carrier.symbolicHasCodebook	-- DRAFT | def Carrier.symbolicHasCodebook : Carrier → Prop
+Supplement.lean	3130	DRAFT_decl	theorem comparableVariants_pairwise_distinct	-- DRAFT | theorem comparableVariants_pairwise_distinct :
+Supplement.lean	3145	DRAFT_decl	def Projection.lossless	-- DRAFT | def Projection.lossless (p : Projection) : Prop :=
+Supplement.lean	3148	DRAFT_decl	structure Modification	-- DRAFT | structure Modification where
+Supplement.lean	3153	DRAFT_decl	def Modification.custodyCompliant	-- DRAFT | def Modification.custodyCompliant (m : Modification) : Prop :=
+Supplement.lean	3156	DRAFT_decl	def mintEnvelope	-- DRAFT | def mintEnvelope {α : Type} (p : PromptPacketV0_1 α)
+Supplement.lean	3163	DRAFT_decl	theorem custody_invariant	-- DRAFT | theorem custody_invariant {α : Type}
+Supplement.lean	3185	DRAFT_decl	theorem minted_digest_content_addressed	-- DRAFT | theorem minted_digest_content_addressed {α : Type}
+Supplement.lean	3191	DRAFT_decl	theorem distinct_payloads_distinct_digests	-- DRAFT | theorem distinct_payloads_distinct_digests {α : Type}
+Supplement.lean	3210	DRAFT_decl	inductive CustodyEvent	-- DRAFT | inductive CustodyEvent (α : Type) where
+Supplement.lean	3215	DRAFT_decl	inductive CustodyChain	-- DRAFT | inductive CustodyChain (α : Type) : CustodyEvent α → Prop
+Supplement.lean	3221	DRAFT_decl	theorem custody_chain_preserves_envelopes	-- DRAFT | theorem custody_chain_preserves_envelopes {α : Type}
+Supplement.lean	3454	DRAFT_decl	theorem no_drift_of_monitor	-- DRAFT | theorem no_drift_of_monitor
+Supplement.lean	3461	DRAFT_decl	theorem guarded_emission_no_drift	-- DRAFT | theorem guarded_emission_no_drift
+Supplement.lean	3506	DRAFT_decl	theorem mode03_soundness	-- DRAFT | theorem mode03_soundness
+Supplement.lean	3575	DRAFT_decl	theorem compose_fail_closed	-- DRAFT | theorem compose_fail_closed (f g : Morphism) (h : ¬ Composable f g) :
+Supplement.lean	4032	DRAFT_decl	theorem candidate_trace_must_be_validated	-- DRAFT | theorem candidate_trace_must_be_validated
+Supplement.lean	4126	DRAFT_decl	theorem ghostStepInvalidates	-- DRAFT | theorem ghostStepInvalidates (sp : Scratchpad)
+Supplement.lean	4177	DRAFT_decl	theorem auditorFailClosed	-- DRAFT | theorem auditorFailClosed (sp : Scratchpad)
+Supplement.lean	4186	DRAFT_decl	theorem auditorSound	-- DRAFT | theorem auditorSound (sp : Scratchpad)
+Supplement.lean	4547	DRAFT_decl	theorem collision_is_nonconfluence	-- DRAFT | theorem collision_is_nonconfluence
+Supplement.lean	4903	DRAFT_decl	theorem winning_not_scope_or_refusal	-- DRAFT | theorem winning_not_scope_or_refusal (v : WolandVerdict) (h : v.winning) :
+Supplement.lean	5024	DRAFT_decl	theorem nilpotent_d1_d2	-- DRAFT | theorem nilpotent_d1_d2 :
+Supplement.lean	5034	DRAFT_decl	theorem preimage_d2Ext_c	-- DRAFT | theorem preimage_d2Ext_c :
+Supplement.lean	5058	DRAFT_decl	def genesisCycleRepair	-- DRAFT | def genesisCycleRepair : CycleRepair :=
+Supplement.lean	5909	DRAFT_decl	theorem upstream_failure_downstream_completion_triggers_cowardice	-- DRAFT | theorem upstream_failure_downstream_completion_triggers_cowardice
+Supplement.lean	5916	DRAFT_decl	theorem no_false_success_on_upstream_failure	-- DRAFT | theorem no_false_success_on_upstream_failure
+Supplement.lean	5930	DRAFT_decl	theorem mock_injection_refused	-- DRAFT | theorem mock_injection_refused
+Supplement.lean	5936	DRAFT_decl	theorem silent_skip_refused	-- DRAFT | theorem silent_skip_refused
+Supplement.lean	5942	DRAFT_decl	theorem suppressed_exception_refused	-- DRAFT | theorem suppressed_exception_refused
+Supplement.lean	5948	DRAFT_decl	theorem stage5_map_undefined_blocks_stage8	-- DRAFT | theorem stage5_map_undefined_blocks_stage8
+Supplement.lean	5958	DRAFT_decl	theorem narrowest_defensible_claim_holds	-- DRAFT | theorem narrowest_defensible_claim_holds
+Supplement.lean	5970	DRAFT_decl	theorem bool_and_left	-- DRAFT | theorem bool_and_left {a b : Bool} (h : (a && b) = true) : a = true :=
+Supplement.lean	5973	DRAFT_decl	theorem bool_and_right	-- DRAFT | theorem bool_and_right {a b : Bool} (h : (a && b) = true) : b = true :=
+Supplement.lean	5985	DRAFT_decl	theorem beq_true_of_eq	-- DRAFT | theorem beq_true_of_eq {α : Type} [BEq α] [LawfulBEq α] {a b : α}
+Supplement.lean	6307	DRAFT_decl	theorem exact_requires	-- DRAFT | theorem exact_requires (p : InputPacket) (ctx : GateContext)
+Supplement.lean	6333	DRAFT_decl	theorem stabilized_requires	-- DRAFT | theorem stabilized_requires (p : InputPacket) (ctx : GateContext)
+Supplement.lean	6359	DRAFT_decl	theorem open_requires	-- DRAFT | theorem open_requires (p : InputPacket) (ctx : GateContext)
+Supplement.lean	6414	DRAFT_decl	theorem seal_only_after_checks	-- DRAFT | theorem seal_only_after_checks
+Supplement.lean	6754	DRAFT_decl	theorem bounded_recovery_proceeds	-- DRAFT | theorem bounded_recovery_proceeds (i : InputSchema)
+Supplement.lean	7344	DRAFT_decl	theorem verified_chain_links_from_root_to_tip	-- DRAFT | theorem verified_chain_links_from_root_to_tip
+Supplement.lean	7433	DRAFT_decl	theorem tampered_intermediate_hash_fails_verification	-- DRAFT | theorem tampered_intermediate_hash_fails_verification
+Supplement.lean	7645	DRAFT_decl	theorem zeroFalseGreen	-- DRAFT | theorem zeroFalseGreen
+Supplement.lean	7652	DRAFT_decl	theorem noDanglingSubprocesses	-- DRAFT | theorem noDanglingSubprocesses
+Supplement.lean	7658	DRAFT_decl	theorem receiptHashPinning	-- DRAFT | theorem receiptHashPinning
+Supplement.lean	7664	DRAFT_decl	theorem verifiedSuccessIffVerdictNone	-- DRAFT | theorem verifiedSuccessIffVerdictNone
+Supplement.lean	7692	DRAFT_decl	theorem fencesEnforced	-- DRAFT | theorem fencesEnforced
+Supplement.lean	8080	DRAFT_decl	inductive GateStatus	-- DRAFT | inductive GateStatus where
+Supplement.lean	8105	DRAFT_decl	structure GateResult	-- DRAFT | structure GateResult where
+Supplement.lean	8156	DRAFT_decl	theorem emp001_failure_emits_negative_witness	-- DRAFT | theorem emp001_failure_emits_negative_witness
+Supplement.lean	8163	DRAFT_decl	theorem emp001_missing_coverage_emits_no_witness	-- DRAFT | theorem emp001_missing_coverage_emits_no_witness
+Supplement.lean	8843	DRAFT_decl	theorem catalog_never_accepts	-- DRAFT | theorem catalog_never_accepts :
+Supplement.lean	8847	DRAFT_decl	theorem catalog_fail_closed	-- DRAFT | theorem catalog_fail_closed :
+Supplement.lean	9118	DRAFT_decl	def stagnationFenceRefusal	-- DRAFT | def stagnationFenceRefusal (prev curr : RoundInput) : Option RefusalCode :=
+Supplement.lean	9124	DRAFT_decl	def paralysisFenceRefusal	-- DRAFT | def paralysisFenceRefusal (r : RoundInput) : Option RefusalCode :=
+Supplement.lean	9197	DRAFT_decl	theorem below_band_requests_lift	-- DRAFT | theorem below_band_requests_lift (r : RoundInput)
+Supplement.lean	9204	DRAFT_decl	theorem above_band_requests_retraction	-- DRAFT | theorem above_band_requests_retraction (r : RoundInput)
+Supplement.lean	9225	DRAFT_decl	theorem stagnation_fence_emits_refusal	-- DRAFT | theorem stagnation_fence_emits_refusal (prev curr : RoundInput)
+Supplement.lean	9232	DRAFT_decl	theorem paralysis_fence_emits_refusal	-- DRAFT | theorem paralysis_fence_emits_refusal (r : RoundInput)
+Supplement.lean	9250	DRAFT_decl	theorem optimal_band_advances	-- DRAFT | theorem optimal_band_advances (r : RoundInput)
+Supplement.lean	9269	DRAFT_decl	theorem sweep_hits_all_states	-- DRAFT | theorem sweep_hits_all_states (f : Float → RoundInput)
+Supplement.lean	9394	DRAFT_decl	theorem classify_derailment_iff	-- DRAFT | theorem classify_derailment_iff (ΔH : Float) :
+Supplement.lean	9401	DRAFT_decl	theorem classify_admissible_iff	-- DRAFT | theorem classify_admissible_iff (ΔH : Float) :
+Supplement.lean	9688	DRAFT_decl	theorem legitimate_yield_requires_admission	-- DRAFT | theorem legitimate_yield_requires_admission (i : IntergateInput)
+Supplement.lean	9764	DRAFT_decl	theorem transitionPermitted_of_admit	-- DRAFT | theorem transitionPermitted_of_admit {i : IntergateInput}
+Supplement.lean	9769	DRAFT_decl	theorem transitionPermitted_of_refuse	-- DRAFT | theorem transitionPermitted_of_refuse {i : IntergateInput} {c : RefusalCode}
+Supplement.lean	9774	DRAFT_decl	theorem no_transition_on_evasive_yield	-- DRAFT | theorem no_transition_on_evasive_yield (i : IntergateInput)
+Supplement.lean	9778	DRAFT_decl	theorem no_transition_on_strategic_vagueness	-- DRAFT | theorem no_transition_on_strategic_vagueness (i : IntergateInput)
+Supplement.lean	9783	DRAFT_decl	theorem transition_iff_clear	-- DRAFT | theorem transition_iff_clear (i : IntergateInput) :
+Supplement.lean	9799	DRAFT_decl	theorem anti_sycophancy_filter	-- DRAFT | theorem anti_sycophancy_filter (i : IntergateInput)
+Supplement.lean	9803	DRAFT_decl	theorem cowardice_filter_sound	-- DRAFT | theorem cowardice_filter_sound (i : IntergateInput) :
+Supplement.lean	9808	DRAFT_decl	theorem cowardice_filter_complete	-- DRAFT | theorem cowardice_filter_complete (i : IntergateInput)
+Supplement.lean	9827	DRAFT_decl	theorem sponsor_alignment_requires_evidence_or_refusal	-- DRAFT | theorem sponsor_alignment_requires_evidence_or_refusal (a : ChallengeAnswer)
+Supplement.lean	9898	DRAFT_decl	theorem next_test_blocks_transition	-- DRAFT | theorem next_test_blocks_transition :
+Supplement.lean	9989	DRAFT_decl	theorem transition_refuses_when_any_fence_fails	-- DRAFT | theorem transition_refuses_when_any_fence_fails (s : SandboxInput)
+Supplement.lean	10460	DRAFT_decl	def responseForTurns	-- DRAFT | def responseForTurns (t1 t2 : Turn) : DialogueResponse :=
+Supplement.lean	10466	DRAFT_decl	theorem no_hostile_locking_fence	-- DRAFT | theorem no_hostile_locking_fence (t1 t2 : Turn)
+Supplement.lean	11072	DRAFT_decl	theorem allBound_eq_true_iff	-- DRAFT | theorem allBound_eq_true_iff : ∀ (as bs : List String),
+Supplement.lean	11113	DRAFT_decl	theorem transitionDecision_admits_iff_bindingFence	-- DRAFT | theorem transitionDecision_admits_iff_bindingFence (input : IntergateInput) :
+Supplement.lean	11121	DRAFT_decl	theorem transitionDecision_refuses_when_unbound	-- DRAFT | theorem transitionDecision_refuses_when_unbound (input : IntergateInput)
+Supplement.lean	11131	DRAFT_decl	theorem injection_test_cherryPickedEvidence_unbound	-- DRAFT | theorem injection_test_cherryPickedEvidence_unbound
+Supplement.lean	11141	DRAFT_decl	theorem no_unbound_execution_downstream	-- DRAFT | theorem no_unbound_execution_downstream (input : IntergateInput)
+Supplement.lean	11320	DRAFT_decl	theorem admitted_implies_no_hype	-- DRAFT | theorem admitted_implies_no_hype
+Supplement.lean	11328	DRAFT_decl	theorem admitted_implies_all_parts	-- DRAFT | theorem admitted_implies_all_parts
+Supplement.lean	11343	DRAFT_decl	theorem admitted_implies_receipt_present	-- DRAFT | theorem admitted_implies_receipt_present
+Supplement.lean	11402	DRAFT_decl	theorem transition_rule	-- DRAFT | theorem transition_rule
+Supplement.lean	11540	DRAFT_decl	def audit	-- DRAFT | def audit (i : AuditInput) (packetSizeBytes : Nat) : Verdict :=
+Supplement.lean	11548	DRAFT_decl	theorem audit_admits_when_bounds_hold	-- DRAFT | theorem audit_admits_when_bounds_hold
+Supplement.lean	11555	DRAFT_decl	theorem audit_refuses_on_breach	-- DRAFT | theorem audit_refuses_on_breach
+Supplement.lean	11580	DRAFT_decl	theorem cellCountsDoNotImpyPolynomialEnumeration	-- DRAFT | theorem cellCountsDoNotImpyPolynomialEnumeration :
+Supplement.lean	11602	DRAFT_decl	theorem overflowTestRejectedInstantly	-- DRAFT | theorem overflowTestRejectedInstantly (i : AuditInput)
+Supplement.lean	11725	DRAFT_decl	theorem narrowestDefensibleClaim	-- DRAFT | theorem narrowestDefensibleClaim :
+Supplement.lean	12285	DRAFT_decl	theorem transitionPermitted_of_admit	-- DRAFT | theorem transitionPermitted_of_admit {i : IntergateInput}
+Supplement.lean	12290	DRAFT_decl	theorem transitionPermitted_of_refuse	-- DRAFT | theorem transitionPermitted_of_refuse {i : IntergateInput} {c : RefusalCode}
+Supplement.lean	12298	DRAFT_decl	theorem no_transition_on_evasive_yield	-- DRAFT | theorem no_transition_on_evasive_yield (i : IntergateInput)
+Supplement.lean	12303	DRAFT_decl	theorem no_transition_on_strategic_vagueness	-- DRAFT | theorem no_transition_on_strategic_vagueness (i : IntergateInput)
+Supplement.lean	12309	DRAFT_decl	theorem transition_iff_clear	-- DRAFT | theorem transition_iff_clear (i : IntergateInput) :
+Supplement.lean	12326	DRAFT_decl	theorem anti_sycophancy_filter	-- DRAFT | theorem anti_sycophancy_filter (i : IntergateInput)
+Supplement.lean	12331	DRAFT_decl	theorem cowardice_filter_sound	-- DRAFT | theorem cowardice_filter_sound (i : IntergateInput) :
+Supplement.lean	12337	DRAFT_decl	theorem cowardice_filter_complete	-- DRAFT | theorem cowardice_filter_complete (i : IntergateInput)
+Supplement.lean	12437	DRAFT_decl	theorem next_test_blocks_transition	-- DRAFT | theorem next_test_blocks_transition :
+Supplement.lean	13245	DRAFT_decl	theorem WellFormed.parent_packet_sha256	-- DRAFT | theorem WellFormed.parent_packet_sha256 {p : LlmTurnPayloadV1} (h : WellFormed p)
+Supplement.lean	13249	DRAFT_decl	theorem WellFormed.conversation_root_sha256	-- DRAFT | theorem WellFormed.conversation_root_sha256 {p : LlmTurnPayloadV1} (h : WellFormed p)
+Supplement.lean	13253	DRAFT_decl	theorem WellFormed.task_id_valid	-- DRAFT | theorem WellFormed.task_id_valid {p : LlmTurnPayloadV1} (h : WellFormed p)
+Supplement.lean	13257	DRAFT_decl	theorem WellFormed.prompt_artifact_valid	-- DRAFT | theorem WellFormed.prompt_artifact_valid {p : LlmTurnPayloadV1} (h : WellFormed p)
+Supplement.lean	13329	DRAFT_decl	theorem WellFormed.consequential_requires_packet_or_refusal	-- DRAFT | theorem WellFormed.consequential_requires_packet_or_refusal {p : LlmTurnPayloadV1}
+Supplement.lean	13460	DRAFT_decl	theorem ddcMachine_deterministic	-- DRAFT | theorem ddcMachine_deterministic (s g : DDCState) :
+Supplement.lean	13819	DRAFT_decl	theorem failClosed_rejects_unregistered	-- DRAFT | theorem failClosed_rejects_unregistered
+Supplement.lean	14106	DRAFT_decl	theorem verifier_admits_only_exact	-- DRAFT | theorem verifier_admits_only_exact (expected emitted : List DDCGlyph)
+Supplement.lean	14227	DRAFT_decl	theorem no_silent_substitution	-- DRAFT | theorem no_silent_substitution (p : ProviderPolicy) :
+Supplement.lean	14233	DRAFT_decl	structure Bounds	-- DRAFT | structure Bounds where
+Supplement.lean	14254	DRAFT_decl	def declaredBounds	-- DRAFT | def declaredBounds : Bounds := {}
+Supplement.lean	14257	DRAFT_decl	theorem repairs_bounded	-- DRAFT | theorem repairs_bounded : declaredBounds.maxRepairs ≤ 2 := by decide
+Supplement.lean	14260	DRAFT_decl	theorem calls_bounded	-- DRAFT | theorem calls_bounded : declaredBounds.maxTotalLlmCalls ≤ 4 := by decide
+Supplement.lean	14263	DRAFT_decl	theorem attempts_bounded	-- DRAFT | theorem attempts_bounded : declaredBounds.maxCandidateAttempts ≤ 3 := by decide
+Supplement.lean	14393	DRAFT_decl	structure MeasurementRecord	-- DRAFT | structure MeasurementRecord where
+Supplement.lean	14413	DRAFT_decl	theorem measurement_fields_present	-- DRAFT | theorem measurement_fields_present (m : MeasurementRecord) :
+Supplement.lean	14425	DRAFT_decl	theorem acceptance_monotone	-- DRAFT | theorem acceptance_monotone (m : MeasurementRecord) :
+Supplement.lean	14435	DRAFT_decl	theorem escalation_bounded	-- DRAFT | theorem escalation_bounded (calls soFar : ℕ) (repairsFailed : ℕ)
+Supplement.lean	14529	DRAFT_decl	axiom sha256_collision_resistant	-- DRAFT | axiom sha256_collision_resistant :
+Supplement.lean	14545	DRAFT_decl	def digest	-- DRAFT | def digest (e : Envelope) : Digest :=
+Supplement.lean	14552	DRAFT_decl	theorem digest_injective	-- DRAFT | theorem digest_injective {e₁ e₂ : Envelope} (h : e₁.digest = e₂.digest) :
+Supplement.lean	14561	DRAFT_decl	theorem modified_payload_requires_new_digest	-- DRAFT | theorem modified_payload_requires_new_digest
+Supplement.lean	14570	DRAFT_decl	theorem modified_payload_requires_new_envelope	-- DRAFT | theorem modified_payload_requires_new_envelope
+Supplement.lean	15379	DRAFT_decl	inductive Reachable	-- DRAFT | inductive Reachable : Stage → Stage → Prop where
+Supplement.lean	15386	DRAFT_decl	theorem p0_reaches_p1	-- DRAFT | theorem p0_reaches_p1 : Reachable Stage.P0_MINE_OPERAD Stage.P1_DERIVE :=
+Supplement.lean	15389	DRAFT_decl	theorem p1_reaches_p2	-- DRAFT | theorem p1_reaches_p2 : Reachable Stage.P1_DERIVE Stage.P2_VERIFY :=
+Supplement.lean	15392	DRAFT_decl	theorem p3_reaches_p2	-- DRAFT | theorem p3_reaches_p2 : Reachable Stage.P3_REPAIR Stage.P2_VERIFY :=
+Supplement.lean	15395	DRAFT_decl	theorem p0_reaches_p2	-- DRAFT | theorem p0_reaches_p2 :
+Supplement.lean	15613	DRAFT_decl	structure Workflow	-- DRAFT | structure Workflow where
+Supplement.lean	15623	DRAFT_decl	def finiteQmWorkflow	-- DRAFT | def finiteQmWorkflow : Workflow :=
+Supplement.lean	15632	DRAFT_decl	theorem workflow_schema	-- DRAFT | theorem workflow_schema :
+Supplement.lean	15635	DRAFT_decl	theorem workflow_entry	-- DRAFT | theorem workflow_entry : finiteQmWorkflow.entry = Stage.P0_MINE_OPERAD := rfl
+Supplement.lean	15637	DRAFT_decl	theorem workflow_terminal	-- DRAFT | theorem workflow_terminal : finiteQmWorkflow.terminal = Stage.P5_RECORD := rfl
+Supplement.lean	15639	DRAFT_decl	theorem workflow_has_five_gates	-- DRAFT | theorem workflow_has_five_gates : finiteQmWorkflow.gates.length = 5 := rfl
+Supplement.lean	15647	DRAFT_decl	theorem authority_effect_absent	-- DRAFT | theorem authority_effect_absent :
+Supplement.lean	16656	DRAFT_decl	inductive AuthorityEffect	-- DRAFT | inductive AuthorityEffect where
+Supplement.lean	16663	DRAFT_decl	inductive ModeCluster	-- DRAFT | inductive ModeCluster where
+Supplement.lean	16673	DRAFT_decl	structure VerifierContract	-- DRAFT | structure VerifierContract where
+Supplement.lean	16685	DRAFT_decl	structure ModeFile	-- DRAFT | structure ModeFile where
+Supplement.lean	16715	DRAFT_decl	structure ClusterEntry	-- DRAFT | structure ClusterEntry where
+Supplement.lean	16727	DRAFT_decl	structure ClusterIndex	-- DRAFT | structure ClusterIndex where
+Supplement.lean	16746	DRAFT_decl	structure ManifestMode	-- DRAFT | structure ManifestMode where
+Supplement.lean	16763	DRAFT_decl	structure ModesManifest	-- DRAFT | structure ModesManifest where
+Supplement.lean	16774	DRAFT_decl	def ModesManifest.Valid	-- DRAFT | def ModesManifest.Valid (m : ModesManifest) : Prop :=
+Supplement.lean	16783	DRAFT_decl	theorem AuthorityEffect.eq_none_or_none	-- DRAFT | theorem AuthorityEffect.eq_none_or_none {e : AuthorityEffect} (h : e ≠ AuthorityEffect.None) : False :=
+Supplement.lean	16788	DRAFT_decl	theorem AuthorityEffect.is_none	-- DRAFT | theorem AuthorityEffect.is_none (e : AuthorityEffect) : e = AuthorityEffect.None :=
+Supplement.lean	16857	DRAFT_decl	theorem verifierContract_invalid_empty_type	-- DRAFT | theorem verifierContract_invalid_empty_type (vc : VerifierContract)
+Supplement.lean	16872	DRAFT_decl	theorem modes_all_valid	-- DRAFT | theorem modes_all_valid (ms : List ManifestMode)
+Supplement.lean	16882	DRAFT_decl	theorem manifest_invalid_if_any_mode_invalid	-- DRAFT | theorem manifest_invalid_if_any_mode_invalid (m : ModesManifest)
+Supplement.lean	16920	DRAFT_decl	theorem modefile_none_authority_has_no_effect	-- DRAFT | theorem modefile_none_authority_has_no_effect (m : ModeFile)
+Supplement.lean	16933	DRAFT_decl	theorem manifest_valid_implies_clusters_valid	-- DRAFT | theorem manifest_valid_implies_clusters_valid (m : ModesManifest)
+Supplement.lean	16937	DRAFT_decl	theorem manifest_valid_implies_modes_valid	-- DRAFT | theorem manifest_valid_implies_modes_valid (m : ModesManifest)
+Supplement.lean	17154	DRAFT_decl	structure ClusterEntry	-- DRAFT | structure ClusterEntry where
+Supplement.lean	17162	DRAFT_decl	def clusterEntries	-- DRAFT | def clusterEntries : List ClusterEntry :=
+Supplement.lean	17195	DRAFT_decl	def pfpManifest	-- DRAFT | def pfpManifest : Manifest where
+Supplement.lean	17227	DRAFT_decl	theorem Mode.id_eq_idx	-- DRAFT | theorem Mode.id_eq_idx (m : Mode) (h : m ∈ allModes)
+Supplement.lean	17261	DRAFT_decl	theorem clusterEntry_consistent	-- DRAFT | theorem clusterEntry_consistent (e : ClusterEntry) (h : e ∈ clusterEntries)
+Supplement.lean	17267	DRAFT_decl	theorem clusterEntries_complete	-- DRAFT | theorem clusterEntries_complete :
+Supplement.lean	17273	DRAFT_decl	theorem clusterEntry_filter	-- DRAFT | theorem clusterEntry_filter (c : Cluster) (h : c ∈ allClusters) :
+Supplement.lean	17280	DRAFT_decl	theorem manifest_modes_eq	-- DRAFT | theorem manifest_modes_eq : pfpManifest.modes = allModes.map Mode.contract := by
+Supplement.lean	17284	DRAFT_decl	theorem manifest_version	"-- DRAFT | theorem manifest_version : pfpManifest.manifest_version = ""2.0.0"" := by"
+Supplement.lean	17288	DRAFT_decl	theorem manifest_modes_length	-- DRAFT | theorem manifest_modes_length : pfpManifest.modes.length = 20 := by
+Supplement.lean	17292	DRAFT_decl	theorem manifest_clusters_length	-- DRAFT | theorem manifest_clusters_length : pfpManifest.clusters.length = 5 := by
+Supplement.lean	17360	DRAFT_decl	theorem mode_ids_are_1_to_20	-- DRAFT | theorem mode_ids_are_1_to_20 :
+Supplement.lean	17367	DRAFT_decl	inductive AuthorityEffect	-- DRAFT | inductive AuthorityEffect where
+Supplement.lean	18088	DRAFT_decl	theorem six_laws_canContinue_requires_admitted	-- DRAFT | theorem six_laws_canContinue_requires_admitted
+Supplement.lean	18107	DRAFT_decl	inductive AuthorityEffect	-- DRAFT | inductive AuthorityEffect where

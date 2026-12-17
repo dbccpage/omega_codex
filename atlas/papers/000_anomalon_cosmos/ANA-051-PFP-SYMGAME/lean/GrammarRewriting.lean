@@ -1,81 +1,137 @@
-/-!
-# ANA-051 core spine, slice 2, module 2: GrammarRewriting
-Lean core only; NO imports (standalone, to ease integration; it does not import `SymbolGame`). Namespace `Ana051`.
-Mined source declarations: `SymbolGame.Grammar.Expr/production/Matches`,
-`PFP.Rewriting.SemiThue/Path/Path.append/Join/newman/
-boundaryRepair/Section/cancel/descend/composite/outside/nonDescent_iff/
-section_injective/Gate/Signals/fires/Clear/missingRefuses/Refusal/sealResult/
-pass`, `SymbolGame.Packets.diagonalRetraction` (example section). Adaptations noted inline. AuthorityEffect: None. -/
-namespace Ana051
-/-! ## Grammar expressions and productions
-Source: `SymbolGame.Grammar.Expr` (eps/lit/ref/seq/alt/many) and its
-`Matches` inductive. Adaptation: `production` (a lookup function in the
-source) becomes an explicit association list carried by a `Grammar`, so the grammar is data that can be inspected, not a fixed global. -/
-inductive Expr where
-  | eps | lit (text : String) | ref (name : String)
-  | seq (left right : Expr) | alt (left right : Expr) | many (body : Expr)
-  deriving DecidableEq, Repr
-structure Grammar where
-  productions : List (String × Expr)
-def Grammar.lookup (g : Grammar) (name : String) : Option Expr := (g.productions.find? (fun p => p.1 == name)).map Prod.snd
-/-- Declarative matching; repetition must make progress (`x ≠ []`), as in the
-source `Matches.more`. This is the specification, not a recognizer. -/
-inductive Matches (g : Grammar) : Expr → List Char → Prop where
-  | eps : Matches g .eps []
-  | lit (s : String) : Matches g (.lit s) s.toList
-  | ref {name e input} : g.lookup name = some e → Matches g e input → Matches g (.ref name) input
-  | seq {a b x y} : Matches g a x → Matches g b y → Matches g (.seq a b) (x ++ y)
-  | left {a b x} : Matches g a x → Matches g (.alt a b) x
-  | right {a b x} : Matches g b x → Matches g (.alt a b) x
-  | zero {e} : Matches g (.many e) []
-  | more {e x y} : x ≠ [] → Matches g e x → Matches g (.many e) y → Matches g (.many e) (x ++ y)
-/-- Source productions `"word"`/`"direction"`/`"glyph"`, shrunk to a fixture. -/
-def fixtureGrammar : Grammar where
-  productions := [("glyph", .alt (.lit "a") (.lit "b")), ("word", .seq (.ref "glyph") (.many (.ref "glyph"))),
-     ("direction", .alt (.lit ">") (.lit "<"))]
-example : Matches fixtureGrammar (.ref "word") ['a', 'b'] := by
-  refine Matches.ref (e := .seq (.ref "glyph") (.many (.ref "glyph"))) (by decide) ?_
-  refine Matches.seq (Matches.ref (e := .alt (.lit "a") (.lit "b")) (by decide) (Matches.left (Matches.lit "a"))) ?_
-  have h : (['b'] : List Char) = ['b'] ++ [] := rfl
-  rw [h]
-  exact Matches.more (by decide) (Matches.ref (e := .alt (.lit "a") (.lit "b")) (by decide) (Matches.right (Matches.lit "b"))) Matches.zero
-/-! ## Semi-Thue rewriting, paths, confluence, Newman
-Source: `PFP.Rewriting.SemiThue` (context `l ++ lhs ++ r ↦ l ++ rhs ++ r`),
-`Path` (refl/step), `Path.append`, `Join`, `newman`. Adaptation: words are
-`List α` over a generic alphabet (source: `List (Fin 36)`); a step names its rule from a declared rule list. -/
-abbrev Word (α : Type) := List α
-structure RewriteRule (α : Type) where
-  lhs : Word α
-  rhs : Word α
-  deriving DecidableEq, Repr
-def SemiThueStep {α : Type} (rules : List (RewriteRule α)) (a b : Word α) : Prop :=
-  ∃ rule ∈ rules, ∃ l r, a = l ++ rule.lhs ++ r ∧ b = l ++ rule.rhs ++ r
-theorem SemiThueStep.in_context {α : Type} {rules : List (RewriteRule α)}
-    {rule : RewriteRule α} (hmem : rule ∈ rules) (l r : Word α) :
-    SemiThueStep rules (l ++ rule.lhs ++ r) (l ++ rule.rhs ++ r) := ⟨rule, hmem, l, r, rfl, rfl⟩
-/-- Reflexive-transitive closure, source `PFP.Rewriting.Path`. -/
-inductive Path {α : Type} (R : α → α → Prop) : α → α → Prop where
+import Std
+
+namespace PFP.Rewriting
+
+-- PG1–8. Empty input, a bare glyph, one inscription and a host list differ.
+inductive Letter where | a | b
+inductive Input where
+  | empty | bare (c : Letter) | inscription (payload : List Letter)
+  | regime (entries : List (List Letter))
+
+def payload : List Char → Option (List Letter)
+  | ['>'] => some []
+  | 'a' :: cs => (payload cs).map (.a :: ·)
+  | 'b' :: cs => (payload cs).map (.b :: ·)
+  | _ => none
+
+def inscription : List Char → Option Input
+  | '<' :: cs => (payload cs).map .inscription
+  | _ => none
+
+theorem flat (cs : List Char) : inscription ('<' :: '<' :: cs) = none := rfl
+
+def Internal (_ _ : Input) : Prop := False
+
+variable {A B C : Type} {x y z : A}
+
+def Same (tests : List (A → B)) (a b : A) := ∀ f ∈ tests, f a = f b
+
+theorem quiescent : Same ([] : List (A → B)) x y := by simp [Same]
+
+theorem forcedLift (f : A → B) (fs : List (A → B)) (h : f x ≠ f y) :
+    ¬ Same (f :: fs) x y := fun e => h (e f (by simp))
+
+theorem replayNecessary (view : A → B) (task : A → C)
+    (e : view x = view y) (h : task x ≠ task y) :
+    ¬ ∃ replay : B → C, ∀ a, replay (view a) = task a := by
+  rintro ⟨r, hr⟩
+  exact h ((hr x).symm.trans ((congrArg r e).trans (hr y)))
+
+-- MSS-N. Strict atoms are nonempty. Applications have at least one child.
+abbrev Word := List (Fin 36)
+inductive Packet where
+  | void | atom (head : Fin 36) (tail : Word)
+  | app (first : Packet) (rest : List Packet)
+
+def SemiThue (lhs rhs a b : Word) :=
+  ∃ l r, a = l ++ lhs ++ r ∧ b = l ++ rhs ++ r
+
+inductive AtRule (rule : Packet → Packet → Prop) :
+    List Nat → Packet → Packet → Prop where
+  | root : rule a b → AtRule rule [] a b
+  | first : AtRule rule p a b → AtRule rule (0 :: p) (.app a xs) (.app b xs)
+  | later {l : List Packet} : AtRule rule p a b →
+      AtRule rule ((l.length + 1) :: p)
+        (.app c (l ++ a :: r)) (.app c (l ++ b :: r))
+
+-- R1–8. Bind the dialect and carrier outside strict syntax.
+inductive Dialect where | strict | headWord | directive
+inductive Role where | task | constraint | context | output | unresolved
+structure Span where
+  role : Role
+  text : String
+  occupied : text ≠ ""
+
+structure Entry where
+  index : Nat
+  start : Nat
+  span : Span
+
+def book (i offset : Nat) : List Span → List Entry
+  | [] => []
+  | s :: ss => ⟨i, offset, s⟩ :: book (i+1) (offset+s.text.utf8ByteSize) ss
+
+def decode (es : List Entry) := String.join (es.map fun e => e.span.text)
+
+theorem texts (ss : List Span) (i off : Nat) :
+    (book i off ss).map (fun e => e.span.text) = ss.map Span.text := by
+  induction ss generalizing i off with
+  | nil => rfl
+  | cons s ss ih => simp [book, ih]
+
+theorem lossless (ss : List Span) (i off : Nat) :
+    decode (book i off ss) = String.join (ss.map Span.text) :=
+  congrArg String.join (texts ss i off)
+
+def wire (tag : Role → Fin 26) (es : List Entry) : String :=
+  "<<p><v1>" ++ String.join (es.map fun e =>
+    "<<" ++ String.singleton (Char.ofNat (97 + (tag e.span.role).val)) ++
+    "><s" ++ toString e.index ++ ">>") ++ ">"
+
+structure Boundary (hash : String → String) (source : String) where
+  first : Span
+  rest : List Span
+  digest : String
+  bound : digest = hash source
+  exactText : decode (book 0 0 (first :: rest)) = source
+
+structure Codec (α : Type) where
+  encode : α → Packet
+  parse : Packet → Option α
+  roundtrip : ∀ a, parse (encode a) = some a
+
+theorem noCollision (c : Codec A) (e : c.encode x = c.encode y) : x = y :=
+  Option.some.inj ((c.roundtrip x).symm.trans ((congrArg c.parse e).trans (c.roundtrip y)))
+
+def normalizeDigits (ds : List (Fin 10)) :=
+  ds.foldl (fun n d => 10 * n + d.val) 0
+
+theorem leadingZero (ds : List (Fin 10)) :
+    normalizeDigits (0 :: ds) = normalizeDigits ds := rfl
+
+-- R9–12. Boundary reduction, decreasing steps and critical joins.
+theorem boundaryRepair (face : A → B) (boundary : B → C)
+    (sub : B → B → B) (zero : C)
+    (cancel : ∀ b f, boundary f = zero → boundary (sub b f) = boundary b)
+    (square : ∀ a, boundary (face a) = zero) (b : B) :
+    boundary (sub b (face x)) = boundary b := cancel b _ (square x)
+
+inductive Path (R : A → A → Prop) : A → A → Prop where
   | refl : Path R a a
   | step : R a b → Path R b c → Path R a c
-theorem Path.single {α : Type} {R : α → α → Prop} {a b : α} (h : R a b) :
-    Path R a b := .step h .refl
-theorem Path.append {α : Type} {R : α → α → Prop} {x y z : α} (p : Path R x y) (q : Path R y z) : Path R x z := by
+
+variable {R : A → A → Prop}
+
+theorem Path.append (p : Path R x y) (q : Path R y z) : Path R x z := by
   induction p with
   | refl => exact q
   | step h _ ih => exact .step h (ih q)
-/-- Composition of paths is `Path.append`; stated under its own name. -/
-theorem Path.trans {α : Type} {R : α → α → Prop} {x y z : α} (p : Path R x y) (q : Path R y z) : Path R x z := p.append q
-def Join {α : Type} (R : α → α → Prop) (a b : α) : Prop := ∃ c, Path R a c ∧ Path R b c
-def LocallyConfluent {α : Type} (R : α → α → Prop) : Prop := ∀ a b c, R a b → R a c → Join R b c
-def Confluent {α : Type} (R : α → α → Prop) : Prop := ∀ a b c, Path R a b → Path R a c → Join R b c
-/-- Termination as well-foundedness of the reversed step relation. -/
-def Terminating {α : Type} (R : α → α → Prop) : Prop := WellFounded (fun a b => R b a)
-theorem terminating_of_measure {α : Type} {R : α → α → Prop} (w : α → Nat) (drop : ∀ a b, R a b → w b < w a) : Terminating R :=
-  Subrelation.wf (fun h => drop _ _ h) (InvImage.wf w Nat.lt_wfRel.wf)
-/-- Newman lemma, measure form. Proof adapts source `PFP.Rewriting.newman`
-verbatim in structure; the measure hypothesis is what makes it core-only constructive. The `Terminating`-only form is not asserted here. -/
-theorem newman_of_measure {α : Type} {R : α → α → Prop} (w : α → Nat) (drop : ∀ a b, R a b → w b < w a) (localJoin : LocallyConfluent R)
-    (a b c : α) (p : Path R a b) (q : Path R a c) : Join R b c := by
+
+def Join (r : A → A → Prop) (a b : A) := ∃ c, Path r a c ∧ Path r b c
+
+theorem newman (w : A → Nat) (drop : ∀ a b, R a b → w b < w a)
+    (localJoin : ∀ a b c, R a b → R a c → Join R b c)
+    (a b c : A) (p : Path R a b) (q : Path R a c) : Join R b c := by
   cases p with
   | refl => exact ⟨_, q, .refl⟩
   | @step _ u _ hu pu =>
@@ -83,148 +139,557 @@ theorem newman_of_measure {α : Type} {R : α → α → Prop} (w : α → Nat) 
     | refl => exact ⟨_, .refl, .step hu pu⟩
     | @step _ v _ hv pv =>
       obtain ⟨d, ud, vd⟩ := localJoin _ _ _ hu hv
-      obtain ⟨e, be, de⟩ := newman_of_measure w drop localJoin u _ _ pu ud
-      obtain ⟨f, cf, ef⟩ := newman_of_measure w drop localJoin v _ _ pv (vd.append de)
+      obtain ⟨e, be, de⟩ := newman w drop localJoin u _ _ pu ud
+      obtain ⟨f, cf, ef⟩ := newman w drop localJoin v _ _ pv (vd.append de)
       exact ⟨f, be.append ef, cf⟩
 termination_by w a
 decreasing_by all_goals apply drop <;> assumption
-/-- Normal form: no outgoing step. -/
-def NormalForm {α : Type} (R : α → α → Prop) (a : α) : Prop := ∀ b, ¬ R a b
-def IsNormalFormOf {α : Type} (R : α → α → Prop) (a b : α) : Prop := Path R a b ∧ NormalForm R b
-/-- Under termination, a normal form is reachable. Step-existence decidability is an explicit hypothesis, keeping this constructive. -/
-theorem exists_normalForm {α : Type} {R : α → α → Prop} (hterm : Terminating R)
-    [∀ a, Decidable (∃ b, R a b)] (a : α) : ∃ b, IsNormalFormOf R a b := by
-  induction hterm.apply a with
-  | intro a _ ih =>
-      by_cases h : ∃ b, R a b
-      · obtain ⟨b, hb⟩ := h
-        obtain ⟨c, hc⟩ := ih b hb
-        exact ⟨c, .step hb hc.1, hc.2⟩
-      · exact ⟨a, .refl, fun b hb => h ⟨b, hb⟩⟩
-/-- Confluence makes normal forms unique. -/
-theorem normalForm_unique {α : Type} {R : α → α → Prop} (hconf : Confluent R)
-    {a b c : α} (hb : IsNormalFormOf R a b) (hc : IsNormalFormOf R a c) : b = c := by
-  obtain ⟨d, hbd, hcd⟩ := hconf a b c hb.1 hc.1
-  cases hbd with
-  | refl =>
-      cases hcd with
-      | refl => rfl
-      | step h _ => exact absurd h (hc.2 _)
-  | step h _ => exact absurd h (hb.2 _)
-/-- Executable fixture: `aa ↦ a` over `Nat` words, checked by `decide`/`rfl` on the concrete step data (kernel `decide`/`rfl` only). -/
-def collapseRule : RewriteRule Nat where lhs := [1, 1]; rhs := [1]
-example : SemiThueStep [collapseRule] [0, 1, 1, 0] [0, 1, 0] :=
-  SemiThueStep.in_context (rule := collapseRule) (rules := [collapseRule]) (by decide) [0] [0]
-example : Path (SemiThueStep [collapseRule]) [1, 1, 1] [1] :=
-  .step (SemiThueStep.in_context (rule := collapseRule) (rules := [collapseRule]) (by decide) [] [1])
-    (.single (SemiThueStep.in_context (rule := collapseRule) (rules := [collapseRule]) (by decide) [] []))
-example : NormalForm (SemiThueStep [collapseRule]) [0] := by
-  rintro b ⟨rule, hmem, l, r, ha, -⟩
-  simp at hmem
-  subst hmem
-  have hlen := congrArg List.length ha
-  simp [collapseRule] at hlen
-  omega
-/-! ## Lossless encode/decode: sections and codecs
-Source: `PFP.Rewriting.Section` (`up`/`down` with exact image law `down b = some a ↔ up a = b`), `cancel`, `composite`, `outside`,
-`nonDescent_iff`, `section_injective`. -/
+
+-- S(n). Only typed sections cancel. None represents NON_DESCENT.
 structure Section (α β : Type) where
   up : α → β
   down : β → Option α
   image : ∀ a b, down b = some a ↔ up a = b
-theorem Section.cancel {α β : Type} (s : Section α β) (x : α) :
-    s.down (s.up x) = some x := (s.image x (s.up x)).mpr rfl
-theorem Section.injective {α β : Type} (s : Section α β) {a b : α} (h : s.up a = s.up b) : a = b :=
-  Option.some.inj ((s.cancel a).symm.trans ((congrArg s.down h).trans (s.cancel b)))
-/-- Non-descent is exact: `down` refuses precisely off the image. -/
-theorem Section.nonDescent_iff {α β : Type} (s : Section α β) (b : β) :
+
+theorem cancel (s : Section A B) : s.down (s.up x) = some x :=
+  (s.image _ _).mpr rfl
+
+def descend (s : Section A B) (t : Section B C) (c : C) :=
+  (t.down c).bind s.down
+
+theorem composite (s : Section A B) (t : Section B C) :
+    descend s t (t.up (s.up x)) = some x := by simp [descend, cancel]
+
+def rewrite09 [Add A] (s : Section (A × A) B) (licensed : Bool) (b : B) :=
+  if licensed then (s.down b).map (fun p => p.1 + p.2) else none
+
+theorem outside (s : Section A B) (b : B) (h : ∀ a, s.up a ≠ b) :
+    s.down b = none := by
+  cases e : s.down b with
+  | none => rfl
+  | some a => exact False.elim (h a ((s.image a b).mp e))
+
+-- PFP. Every child inherits the generation and extends its address.
+structure Prompt where
+  generation : Nat
+  address : List String
+  body : Packet
+
+def expand (p : Prompt) (id : String) (template : Packet → Packet) : Prompt :=
+  { p with address := p.address ++ [id], body := template p.body }
+
+inductive Tree where
+  | node (p : Prompt) (children : List Tree)
+
+def cardinality : Tree → Nat
+  | .node _ cs => 1 + (cs.map cardinality).sum
+
+inductive Gate where
+  | hella | koroviev | begemot | azazello | abadonna | margarita | master
+  | bezdomny | bengalsky | annushka | stravinsky | pilate | woland
+  deriving DecidableEq
+
+structure Signals where
+  antiOp : Bool
+  armed : Bool
+  matchFound : Bool
+  danger : Bool
+
+def fires (s : Signals) := s.antiOp || (s.armed && s.matchFound && s.danger)
+
+def Clear (log : Fin 8 → Gate → Option Signals) :=
+  ∀ i g, g ≠ .stravinsky → ∃ s, log i g = some s ∧ fires s = false
+
+theorem missingRefuses {log : Fin 8 → Gate → Option Signals} (i : Fin 8)
+    (g : Gate) (req : g ≠ .stravinsky) (h : log i g = none) : ¬ Clear log := by
+  intro ok
+  obtain ⟨_, e, _⟩ := ok i g req
+  simp [h] at e
+
+structure Receipt (r : Packet → Packet → Prop) (p q : Prompt) where
+  log : Fin 8 → Gate → Option Signals
+  lineage : p.generation = q.generation
+  trace : Path r p.body q.body
+  checked : Clear log
+
+inductive Refusal where
+  | noCarrier | ambiguous | unresolved | nonDescent | gateFailure
+
+def sealResult (s : Section A B) (candidate : B) (log : Fin 8 → Gate → Option Signals)
+    [Decidable (Clear log)] : Except Refusal A :=
+  match s.down candidate with
+  | none => .error .nonDescent
+  | some a => if Clear log then .ok a else .error .gateFailure
+
+theorem pass (s : Section A B) (log : Fin 8 → Gate → Option Signals)
+    [Decidable (Clear log)] (ok : Clear log) :
+    sealResult s (s.up x) log = .ok x := by simp [sealResult, cancel, ok]
+
+end PFP.Rewriting
+
+/-! The grammar and its observation boundary.
+All productions are transcribed from rewriting/pfp.ebnf. Every recognizer
+call has an explicit start. Literal spelling (including Unicode sequences)
+is retained; parsing is not admission, denotation, or permission.
+-/
+namespace SymbolGame.Grammar
+
+inductive Expr where
+  | eps
+  | lit (text : String)
+  | ref (name : String)
+  | seq (left right : Expr)
+  | alt (left right : Expr)
+  | many (body : Expr)
+  deriving Repr
+
+def production : String → Option Expr
+  | "raw_glyphs" => some (.many (.alt (.alt (.ref "glyph") (.lit "<")) (.lit ">")))
+  | "word" => some (.seq (.ref "glyph") (.many (.ref "glyph")))
+  | "glyph_path" => some (.seq (.ref "glyph") (.many (.seq (.ref "direction") (.ref "glyph"))))
+  | "label_path" => some (.seq (.ref "word") (.many (.seq (.ref "direction") (.ref "word"))))
+  | "suffix_path" => some (.seq (.ref "suffix_vertex") (.many (.seq (.ref "direction") (.ref "suffix_vertex"))))
+  | "suffix_vertex" => some (.seq (.ref "lower_latin") (.ref "digits"))
+  | "direction" => some (.alt (.lit ">") (.lit "<"))
+  | "path_list" => some (.seq (.ref "glyph_path") (.many (.seq (.lit ";") (.ref "glyph_path"))))
+  | "suffix_list" => some (.seq (.ref "suffix_path") (.many (.seq (.lit ";") (.ref "suffix_path"))))
+  | "scalar_path" => some (.seq (.ref "scalar_vertex") (.many (.seq (.ref "direction") (.ref "scalar_vertex"))))
+  | "scalar_vertex" => some (.seq (.seq (.ref "lower_latin") (.lit ":")) (.ref "scalar"))
+  | "vector_path" => some (.seq (.ref "vector_vertex") (.many (.seq (.ref "direction") (.ref "vector_vertex"))))
+  | "vector_vertex" => some (.seq (.seq (.seq (.seq (.ref "lower_latin") (.lit "[")) (.ref "scalar")) (.many (.seq (.lit ",") (.ref "scalar")))) (.lit "]"))
+  | "scalar" => some (.seq (.seq (.alt .eps (.alt (.lit "+") (.lit "-"))) (.ref "digits")) (.alt .eps (.alt (.seq (.lit ".") (.ref "digits")) (.seq (.lit "/") (.ref "digits")))))
+  | "edge_weight_path" => some (.seq (.ref "lower_latin") (.many (.seq (.ref "weighted_link") (.ref "lower_latin"))))
+  | "weighted_link" => some (.alt (.seq (.seq (.lit ">") (.ref "scalar")) (.lit ">")) (.seq (.seq (.lit "<") (.ref "scalar")) (.lit "<")))
+  | "labelled_path" => some (.seq (.ref "lower_latin") (.many (.seq (.seq (.seq (.lit "-") (.ref "word")) (.lit ">")) (.ref "lower_latin"))))
+  | "prefix_tree" => some (.alt (.ref "glyph") (.seq (.seq (.ref "direction") (.ref "prefix_tree")) (.ref "prefix_tree")))
+  | "postfix_tree" => some (.seq (.ref "glyph") (.many (.seq (.ref "postfix_tree") (.ref "direction"))))
+  | "sequence" => some (.seq (.ref "glyph") (.many (.seq (.lit ",") (.ref "glyph"))))
+  | "nested_tree" => some (.alt (.ref "glyph") (.seq (.seq (.lit "(") (.alt .eps (.seq (.ref "nested_tree") (.many (.seq (.lit ",") (.ref "nested_tree")))))) (.lit ")")))
+  | "head_term" => some (.seq (.ref "word") (.alt .eps (.seq (.seq (.lit "(") (.alt .eps (.seq (.ref "head_term") (.many (.seq (.lit ",") (.ref "head_term")))))) (.lit ")"))))
+  | "incidence" => some (.seq (.ref "incidence_item") (.many (.seq (.lit ";") (.ref "incidence_item"))))
+  | "incidence_item" => some (.seq (.seq (.ref "glyph_group") (.lit ">")) (.ref "glyph_group"))
+  | "glyph_group" => some (.seq (.seq (.seq (.lit "[") (.ref "glyph")) (.many (.seq (.lit ",") (.ref "glyph")))) (.lit "]"))
+  | "unicode_path" => some (.seq (.ref "unicode_glyph") (.many (.seq (.ref "unicode_direction") (.ref "unicode_glyph"))))
+  | "arrow_path" => some (.seq (.ref "glyph") (.many (.seq (.ref "unicode_direction") (.ref "glyph"))))
+  | "unicode_direction" => some (.alt (.lit "→") (.lit "←"))
+  | "unicode_glyph" => some (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.lit "α") (.lit "β")) (.lit "γ")) (.lit "□")) (.lit "●")) (.lit "𓀀")) (.lit "𓂀")) (.lit "👩‍💻"))
+  | "bitstream" => some (.seq (.ref "bit") (.many (.ref "bit")))
+  | "bit" => some (.alt (.lit "0") (.lit "1"))
+  | "octets" => some (.seq (.seq (.ref "hex_digit") (.ref "hex_digit")) (.many (.seq (.ref "hex_digit") (.ref "hex_digit"))))
+  | "hex_digit" => some (.alt (.alt (.alt (.alt (.alt (.alt (.ref "digit") (.lit "a")) (.lit "b")) (.lit "c")) (.lit "d")) (.lit "e")) (.lit "f"))
+  | "rewrite_rule" => some (.seq (.seq (.many (.ref "glyph")) (.lit "=>")) (.many (.ref "glyph")))
+  | "digits" => some (.seq (.ref "digit") (.many (.ref "digit")))
+  | "glyph" => some (.alt (.ref "lower_latin") (.ref "digit"))
+  | "digit" => some (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.lit "0") (.lit "1")) (.lit "2")) (.lit "3")) (.lit "4")) (.lit "5")) (.lit "6")) (.lit "7")) (.lit "8")) (.lit "9"))
+  | "lower_latin" => some (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.alt (.lit "a") (.lit "b")) (.lit "c")) (.lit "d")) (.lit "e")) (.lit "f")) (.lit "g")) (.lit "h")) (.lit "i")) (.lit "j")) (.lit "k")) (.lit "l")) (.lit "m")) (.lit "n")) (.lit "o")) (.lit "p")) (.lit "q")) (.lit "r")) (.lit "s")) (.lit "t")) (.lit "u")) (.lit "v")) (.lit "w")) (.lit "x")) (.lit "y")) (.lit "z"))
+  | "pre_genesis_regime" => some (.seq (.seq (.lit "{") (.alt .eps (.seq (.ref "inscription") (.many (.seq (.lit ",") (.ref "inscription")))))) (.lit "}"))
+  | "inscription" => some (.alt (.ref "ground_token") (.ref "occupied_token"))
+  | "ground_token" => some (.lit "<>")
+  | "occupied_token" => some (.seq (.seq (.lit "<") (.ref "payload")) (.lit ">"))
+  | "payload" => some (.seq (.ref "payload_glyph") (.many (.ref "payload_glyph")))
+  | "payload_glyph" => some (.alt (.lit "a") (.lit "b"))
+  | "sn_presentation" => some (.alt (.alt (.alt (.alt (.alt (.ref "ground_token") (.ref "supplied_token")) (.ref "relation_token")) (.ref "section_lift")) (.ref "retraction_map")) (.ref "non_descent"))
+  | "supplied_token" => some (.seq (.seq (.lit "<") (.ref "glyph")) (.lit ">"))
+  | "relation_token" => some (.alt (.alt (.ref "retained_pair") (.ref "directed_cut")) (.ref "simplex_cut"))
+  | "retained_pair" => some (.seq (.seq (.seq (.lit "<") (.ref "glyph")) (.ref "glyph")) (.lit ">"))
+  | "directed_cut" => some (.seq (.seq (.seq (.seq (.lit "<") (.ref "glyph")) (.lit "->")) (.ref "glyph")) (.lit ">"))
+  | "simplex_cut" => some (.seq (.seq (.seq (.seq (.lit "[") (.ref "glyph")) (.lit ",")) (.ref "glyph")) (.lit "]"))
+  | "section_lift" => some (.seq (.seq (.seq (.seq (.lit "u_") (.ref "digits")) (.lit "<")) (.ref "inner_body")) (.lit ">"))
+  | "retraction_map" => some (.seq (.seq (.seq (.seq (.lit "r_") (.ref "digits")) (.lit "<")) (.ref "inner_body")) (.lit ">"))
+  | "non_descent" => some (.lit "NON_DESCENT")
+  | "inner_body" => some (.alt (.alt (.seq (.seq (.ref "glyph") (.lit "->")) (.ref "glyph")) (.seq (.seq (.ref "glyph") (.lit ",")) (.ref "glyph"))) (.ref "glyphs"))
+  | "glyphs" => some (.many (.ref "glyph"))
+  | "wdp_statement" => some (.alt (.alt (.alt (.alt (.ref "difference_item") (.ref "transport_event")) (.ref "quotient_witness")) (.ref "balance_matrix")) (.ref "refusal"))
+  | "difference_item" => some (.alt (.alt (.ref "distinct_cut") (.ref "simplex_pair")) (.ref "marked_quotient"))
+  | "distinct_cut" => some (.seq (.seq (.seq (.seq (.lit "<") (.ref "glyph")) (.lit "!=")) (.ref "glyph")) (.lit ">"))
+  | "simplex_pair" => some (.seq (.seq (.seq (.seq (.lit "<") (.ref "glyph")) (.lit ",")) (.ref "glyph")) (.lit ">"))
+  | "marked_quotient" => some (.seq (.seq (.seq (.seq (.lit "quot<") (.ref "glyph")) (.lit "/")) (.ref "word")) (.lit ">"))
+  | "transport_event" => some (.alt (.alt (.ref "d0_map") (.ref "d1_map")) (.ref "h_homotopy"))
+  | "d0_map" => some (.seq (.seq (.lit "d0(") (.ref "glyph")) (.lit ")"))
+  | "d1_map" => some (.seq (.seq (.seq (.seq (.lit "d1(") (.ref "glyph")) (.lit ",")) (.ref "glyph")) (.lit ")"))
+  | "h_homotopy" => some (.seq (.seq (.seq (.seq (.lit "H(") (.ref "glyph")) (.lit ",")) (.ref "glyph")) (.lit ")"))
+  | "quotient_witness" => some (.seq (.seq (.seq (.seq (.seq (.seq (.lit "witness<") (.lit "fiber:")) (.ref "word")) (.lit ",")) (.lit "status:")) (.ref "witness_status")) (.lit ">"))
+  | "witness_status" => some (.alt (.alt (.alt (.lit "EXACT_REPAIR") (.lit "HOMOTOPIC_ZERO")) (.lit "CLOSED_CLASS")) (.lit "OPEN_OBSTRUCTION"))
+  | "balance_matrix" => some (.seq (.seq (.seq (.seq (.seq (.seq (.lit "balance<") (.lit "sites:")) (.ref "digits")) (.lit ",")) (.lit "trace:")) (.ref "digits")) (.lit ">"))
+  | "refusal" => some (.seq (.seq (.lit "refusal<") (.ref "refusal_code")) (.lit ">"))
+  | "refusal_code" => some (.alt (.alt (.alt (.lit "ERR_FIBER_NON_CONSTANT") (.lit "ERR_MALFORMED_FILLER")) (.lit "ERR_CAPACITY_EXHAUSTED")) (.lit "ERR_DUAL_IMBALANCE"))
+  | _ => none
+
+/-- The unbounded declarative contract; repetition must make progress. -/
+inductive Matches : Expr → List Char → Prop where
+  | eps : Matches .eps []
+  | lit (s : String) : Matches (.lit s) s.toList
+  | ref {name e input} : production name = some e →
+      Matches e input → Matches (.ref name) input
+  | seq {a b x y} : Matches a x → Matches b y → Matches (.seq a b) (x ++ y)
+  | left {a b x} : Matches a x → Matches (.alt a b) x
+  | right {a b x} : Matches b x → Matches (.alt a b) x
+  | zero {e} : Matches (.many e) []
+  | more {e x y} : x ≠ [] → Matches e x → Matches (.many e) y →
+      Matches (.many e) (x ++ y)
+
+def strip : List Char → List Char → Option (List Char)
+  | [], xs => some xs
+  | c :: cs, d :: ds => if c == d then strip cs ds else none
+  | _ :: _, [] => none
+
+/-- Bounded suffix recognizer. Fuel bounds derivation depth, not syntax
+validity; the declarative relation remains the specification. -/
+def suffixes : Nat → Expr → List Char → List (List Char)
+  | 0, _, _ => []
+  | _n + 1, .eps, xs => [xs]
+  | _n + 1, .lit s, xs => (strip s.toList xs).toList
+  | n + 1, .ref name, xs =>
+      match production name with
+      | none => []
+      | some e => suffixes n e xs
+  | n + 1, .seq a b, xs =>
+      (suffixes n a xs).flatMap (suffixes n b)
+  | n + 1, .alt a b, xs => suffixes n a xs ++ suffixes n b xs
+  | n + 1, .many e, xs =>
+      xs :: ((suffixes n e xs).filter (fun ys => ys.length < xs.length)).flatMap
+        (suffixes n (.many e))
+
+def recognizes (fuel : Nat) (start text : String) : Bool :=
+  (suffixes fuel (.ref start) text.toList).any List.isEmpty
+
+theorem strip_sound {pre xs rest : List Char} (h : strip pre xs = some rest) :
+    xs = pre ++ rest := by
+  induction pre generalizing xs with
+  | nil => exact Option.some.inj h
+  | cons c cs ih =>
+    cases xs with
+    | nil => contradiction
+    | cons d ds =>
+      simp [strip] at h
+      rcases h with ⟨rfl, h⟩
+      exact congrArg (List.cons c) (ih h)
+
+/-- Every returned suffix has a derivation for the consumed prefix.
+    The converse at an arbitrary finite fuel is intentionally not claimed. -/
+theorem suffixes_sound (fuel : Nat) (expr : Expr) (input rest : List Char)
+    (h : rest ∈ suffixes fuel expr input) :
+    ∃ pre, Matches expr pre ∧ input = pre ++ rest := by
+  induction fuel generalizing expr input rest with
+  | zero => simp [suffixes] at h
+  | succ n ih =>
+    cases expr with
+    | eps =>
+      simp [suffixes] at h
+      exact ⟨[], .eps, h.symm⟩
+    | lit s =>
+      have e : strip s.toList input = some rest := by
+        simpa [suffixes] using h
+      exact ⟨s.toList, .lit s, strip_sound e⟩
+    | ref name =>
+      cases e : production name with
+      | none => simp [suffixes, e] at h
+      | some b =>
+        obtain ⟨p, hp, ep⟩ := ih b input rest (by simpa [suffixes, e] using h)
+        exact ⟨p, .ref e hp, ep⟩
+    | seq a b =>
+      obtain ⟨mid, ha, hb⟩ := List.mem_flatMap.mp (by simpa [suffixes] using h)
+      obtain ⟨p, hp, ep⟩ := ih a input mid ha
+      obtain ⟨q, hq, eq⟩ := ih b mid rest hb
+      exact ⟨p ++ q, .seq hp hq, by rw [ep, eq, List.append_assoc]⟩
+    | alt a b =>
+      rcases List.mem_append.mp (by simpa [suffixes] using h) with ha | hb
+      · obtain ⟨p, hp, ep⟩ := ih a input rest ha
+        exact ⟨p, .left hp, ep⟩
+      · obtain ⟨p, hp, ep⟩ := ih b input rest hb
+        exact ⟨p, .right hp, ep⟩
+    | many a =>
+      change rest ∈ input :: _ at h
+      rcases List.mem_cons.mp h with e | h
+      · exact ⟨[], .zero, e.symm⟩
+      · obtain ⟨mid, ha, hb⟩ := List.mem_flatMap.mp h
+        obtain ⟨ha, shorter⟩ := List.mem_filter.mp ha
+        obtain ⟨p, hp, ep⟩ := ih a input mid ha
+        obtain ⟨q, hq, eq⟩ := ih (.many a) mid rest hb
+        have nonempty : p ≠ [] := by
+          intro e
+          subst p
+          simp at ep
+          subst input
+          simp at shorter
+        exact ⟨p ++ q, .more nonempty hp hq, by rw [ep, eq, List.append_assoc]⟩
+
+structure Case where
+  id : String
+  start : String
+  text : String
+  accept : Bool
+  deriving Repr
+
+def cases : List Case := [
+  ⟨"MSSN_001", "raw_glyphs", "", true⟩,
+  ⟨"MSSN_002", "raw_glyphs", "a><b0<<", true⟩,
+  ⟨"MSSN_003", "raw_glyphs", "a>b>c>a", true⟩,
+  ⟨"MSSN_004", "raw_glyphs", "a0>b2>c1>a0", true⟩,
+  ⟨"MSSN_005", "word", "alpha", true⟩,
+  ⟨"MSSN_006", "word", "", false⟩,
+  ⟨"MSSN_007", "glyph_path", "a>b>c>a", true⟩,
+  ⟨"MSSN_008", "glyph_path", "a0>b2>c1>a0", false⟩,
+  ⟨"MSSN_009", "glyph_path", "a>b<c", true⟩,
+  ⟨"MSSN_010", "glyph_path", "a>>b", false⟩,
+  ⟨"MSSN_011", "label_path", "a0>b2>c1>a0", true⟩,
+  ⟨"MSSN_012", "label_path", "alpha>beta<gamma", true⟩,
+  ⟨"MSSN_013", "suffix_path", "a0>b2>c1>a0", true⟩,
+  ⟨"MSSN_014", "suffix_path", "a0>b12<c3", true⟩,
+  ⟨"MSSN_015", "suffix_path", "a>b", false⟩,
+  ⟨"MSSN_016", "path_list", "a>b;c<d", true⟩,
+  ⟨"MSSN_017", "path_list", "a>b,c<d", false⟩,
+  ⟨"MSSN_018", "suffix_list", "a0>b1;c2<d3", true⟩,
+  ⟨"MSSN_019", "scalar_path", "a:1.5>b:-2/3", true⟩,
+  ⟨"MSSN_020", "scalar_path", "a:1/0>b:2", true⟩,
+  ⟨"MSSN_021", "vector_path", "a[1,2]>b[3,4]", true⟩,
+  ⟨"MSSN_022", "edge_weight_path", "a>2.5>b<1<c", true⟩,
+  ⟨"MSSN_023", "edge_weight_path", "a>2<b", false⟩,
+  ⟨"MSSN_024", "labelled_path", "a-step>b-jump>c", true⟩,
+  ⟨"MSSN_025", "prefix_tree", ">ab", true⟩,
+  ⟨"MSSN_026", "prefix_tree", "><ab>cd", true⟩,
+  ⟨"MSSN_027", "postfix_tree", "ab>", true⟩,
+  ⟨"MSSN_028", "sequence", "a,b,c", true⟩,
+  ⟨"MSSN_029", "nested_tree", "(a,(b,c))", true⟩,
+  ⟨"MSSN_030", "head_term", "f(x,g(y))", true⟩,
+  ⟨"MSSN_031", "incidence", "[a,b]>[c,d]", true⟩,
+  ⟨"MSSN_032", "unicode_path", "α→β←γ", true⟩,
+  ⟨"MSSN_033", "arrow_path", "a→b←c", true⟩,
+  ⟨"MSSN_034", "bitstream", "10011010", true⟩,
+  ⟨"MSSN_035", "bitstream", "102", false⟩,
+  ⟨"MSSN_036", "octets", "deadbeef", true⟩,
+  ⟨"MSSN_037", "octets", "4", false⟩,
+  ⟨"MSSN_038", "rewrite_rule", "a=>b", true⟩,
+  ⟨"MSSN_039", "rewrite_rule", "=>a", true⟩,
+  ⟨"PG_001", "ground_token", "<>", true⟩,
+  ⟨"PG_002", "ground_token", "", false⟩,
+  ⟨"PG_003", "ground_token", "<a>", false⟩,
+  ⟨"PG_004", "ground_token", "<><>", false⟩,
+  ⟨"PG_005", "inscription", "<>", true⟩,
+  ⟨"PG_006", "inscription", "<a>", true⟩,
+  ⟨"PG_007", "inscription", "<b>", true⟩,
+  ⟨"PG_008", "inscription", "<ab>", true⟩,
+  ⟨"PG_009", "inscription", "<ba>", true⟩,
+  ⟨"PG_010", "inscription", "<aab>", true⟩,
+  ⟨"PG_011", "inscription", "", false⟩,
+  ⟨"PG_012", "inscription", "<", false⟩,
+  ⟨"PG_013", "inscription", ">", false⟩,
+  ⟨"PG_014", "inscription", "a", false⟩,
+  ⟨"PG_015", "inscription", "<c>", false⟩,
+  ⟨"PG_016", "inscription", "<<>>", false⟩,
+  ⟨"PG_017", "inscription", "<a><b>", false⟩,
+  ⟨"PG_018", "inscription", "< >", false⟩,
+  ⟨"PG_019", "inscription", "[]", false⟩,
+  ⟨"PG_020", "inscription", "<a->b>", false⟩,
+  ⟨"PG_021", "pre_genesis_regime", "{}", true⟩,
+  ⟨"PG_022", "pre_genesis_regime", "{<>}", true⟩,
+  ⟨"PG_023", "pre_genesis_regime", "{<>,<a>}", true⟩,
+  ⟨"PG_024", "pre_genesis_regime", "{<a>,<ab>,<>}", true⟩,
+  ⟨"PG_025", "pre_genesis_regime", "", false⟩,
+  ⟨"PG_026", "pre_genesis_regime", "<>", false⟩,
+  ⟨"PG_027", "pre_genesis_regime", "{<>,}", false⟩,
+  ⟨"PG_028", "pre_genesis_regime", "{", false⟩,
+  ⟨"PG_029", "pre_genesis_regime", "{ <> }", false⟩,
+  ⟨"PG_030", "pre_genesis_regime", "{supply(<>)}", false⟩,
+  ⟨"PG_031", "ground_token", "<><a><ab>", false⟩,
+  ⟨"PG_032", "inscription", "<><a><ab>", false⟩,
+  ⟨"PG_033", "pre_genesis_regime", "<><a><ab>", false⟩,
+  ⟨"PG_034", "pre_genesis_regime", "{<><a><ab>}", false⟩,
+  ⟨"PG_035", "pre_genesis_regime", "{<>,<a>,<ab>}", true⟩,
+  ⟨"PG_036", "pre_genesis_regime", "{<a>,<a>}", true⟩,
+  ⟨"PG_037", "pre_genesis_regime", "{<a>,<b>}", true⟩,
+  ⟨"PG_038", "pre_genesis_regime", "{<b>,<a>}", true⟩,
+  ⟨"PG_039", "inscription", "<<cert><t><receipt>>>", false⟩,
+  ⟨"PG_040", "pre_genesis_regime", "{<<cert><t><receipt>>>}", false⟩,
+  ⟨"SN_001", "sn_presentation", "<>", true⟩,
+  ⟨"SN_002", "sn_presentation", "<a>", true⟩,
+  ⟨"SN_003", "sn_presentation", "<ab>", true⟩,
+  ⟨"SN_004", "sn_presentation", "<a->b>", true⟩,
+  ⟨"SN_005", "sn_presentation", "[a,b]", true⟩,
+  ⟨"SN_006", "sn_presentation", "u_0<>", true⟩,
+  ⟨"SN_007", "sn_presentation", "u_1<a>", true⟩,
+  ⟨"SN_008", "sn_presentation", "u_2<ab>", true⟩,
+  ⟨"SN_009", "sn_presentation", "u_6<a->b>", true⟩,
+  ⟨"SN_010", "sn_presentation", "r_0<>", true⟩,
+  ⟨"SN_011", "sn_presentation", "r_1<a>", true⟩,
+  ⟨"SN_012", "sn_presentation", "r_6<ab>", true⟩,
+  ⟨"SN_013", "sn_presentation", "r_6<a->b>", true⟩,
+  ⟨"SN_014", "sn_presentation", "NON_DESCENT", true⟩,
+  ⟨"SN_015", "sn_presentation", "", false⟩,
+  ⟨"SN_016", "sn_presentation", "a", false⟩,
+  ⟨"SN_017", "sn_presentation", "<a,b>", false⟩,
+  ⟨"SN_018", "sn_presentation", "u_1", false⟩,
+  ⟨"SN_019", "sn_presentation", "r_<ab>", false⟩,
+  ⟨"SN_020", "ground_token", "<>", true⟩,
+  ⟨"SN_021", "ground_token", "< >", false⟩,
+  ⟨"SN_022", "ground_token", "<0>", false⟩,
+  ⟨"SN_023", "ground_token", "", false⟩,
+  ⟨"SN_024", "supplied_token", "<a>", true⟩,
+  ⟨"SN_025", "supplied_token", "<0>", true⟩,
+  ⟨"SN_026", "supplied_token", "<z>", true⟩,
+  ⟨"SN_027", "supplied_token", "<ab>", false⟩,
+  ⟨"SN_028", "supplied_token", "<>", false⟩,
+  ⟨"SN_029", "supplied_token", "<A>", false⟩,
+  ⟨"SN_030", "retained_pair", "<ab>", true⟩,
+  ⟨"SN_031", "retained_pair", "<a0>", true⟩,
+  ⟨"SN_032", "retained_pair", "<01>", true⟩,
+  ⟨"SN_033", "retained_pair", "<a>", false⟩,
+  ⟨"SN_034", "retained_pair", "<abc>", false⟩,
+  ⟨"SN_035", "directed_cut", "<a->b>", true⟩,
+  ⟨"SN_036", "directed_cut", "<0->1>", true⟩,
+  ⟨"SN_037", "directed_cut", "<x->y>", true⟩,
+  ⟨"SN_038", "directed_cut", "<a-b>", false⟩,
+  ⟨"SN_039", "directed_cut", "<a=>b>", false⟩,
+  ⟨"SN_040", "simplex_cut", "[a,b]", true⟩,
+  ⟨"SN_041", "simplex_cut", "[0,1]", true⟩,
+  ⟨"SN_042", "simplex_cut", "[a;b]", false⟩,
+  ⟨"SN_043", "simplex_cut", "[ab]", false⟩,
+  ⟨"SN_044", "relation_token", "<ab>", true⟩,
+  ⟨"SN_045", "relation_token", "<a->b>", true⟩,
+  ⟨"SN_046", "relation_token", "[a,b]", true⟩,
+  ⟨"SN_047", "relation_token", "<a>", false⟩,
+  ⟨"SN_048", "section_lift", "u_0<>", true⟩,
+  ⟨"SN_049", "section_lift", "u_1<a>", true⟩,
+  ⟨"SN_050", "section_lift", "u_2<ab>", true⟩,
+  ⟨"SN_051", "section_lift", "u_6<a->b>", true⟩,
+  ⟨"SN_052", "section_lift", "u_12<x,y>", true⟩,
+  ⟨"SN_053", "section_lift", "u_<>", false⟩,
+  ⟨"SN_054", "section_lift", "u_a<>", false⟩,
+  ⟨"SN_055", "retraction_map", "r_0<>", true⟩,
+  ⟨"SN_056", "retraction_map", "r_1<a>", true⟩,
+  ⟨"SN_057", "retraction_map", "r_6<ab>", true⟩,
+  ⟨"SN_058", "retraction_map", "r_6<a->b>", true⟩,
+  ⟨"SN_059", "retraction_map", "r_<>", false⟩,
+  ⟨"SN_060", "non_descent", "NON_DESCENT", true⟩,
+  ⟨"SN_061", "non_descent", "non_descent", false⟩,
+  ⟨"SN_062", "non_descent", "REFUSAL", false⟩,
+  ⟨"SN_063", "digits", "0", true⟩,
+  ⟨"SN_064", "digits", "123", true⟩,
+  ⟨"SN_065", "digits", "", false⟩,
+  ⟨"SN_066", "glyph", "a", true⟩,
+  ⟨"SN_067", "glyph", "9", true⟩,
+  ⟨"SN_068", "glyph", "ab", false⟩,
+  ⟨"SN_069", "sn_presentation", "u_10<a>", true⟩,
+  ⟨"SN_070", "sn_presentation", "u_11<a->b>", true⟩,
+  ⟨"SN_071", "sn_presentation", "r_12<a->b>", true⟩,
+  ⟨"SN_072", "sn_presentation", "u_13<ab>", true⟩,
+  ⟨"SN_073", "sn_presentation", "r_14<a,b>", true⟩,
+  ⟨"SN_074", "sn_presentation", "u_15<a->b>", true⟩,
+  ⟨"SN_075", "sn_presentation", "r_16<ab>", true⟩,
+  ⟨"SN_076", "sn_presentation", "u_17<a->b>", true⟩,
+  ⟨"SN_077", "sn_presentation", "u_18<a,b>", true⟩,
+  ⟨"SN_078", "sn_presentation", "r_19<a->b>", true⟩,
+  ⟨"SN_079", "sn_presentation", "u_20<a,b>", true⟩,
+  ⟨"SN_080", "sn_presentation", "u_21<a->b>", true⟩,
+  ⟨"SN_081", "section_lift", "u_18<a,b>", true⟩,
+  ⟨"SN_082", "retraction_map", "r_20<a->b>", true⟩,
+  ⟨"SN_083", "section_lift", "u_21<a,b>", true⟩,
+  ⟨"SN_084", "section_lift", "u_bad", false⟩,
+  ⟨"SN_085", "retraction_map", "r_bad", false⟩,
+  ⟨"WDP_001_MASTER_DIFF_CUT", "wdp_statement", "<a!=b>", true⟩,
+  ⟨"WDP_002_MASTER_SIMPLEX_PAIR", "wdp_statement", "<x,y>", true⟩,
+  ⟨"WDP_003_MASTER_QUOTIENT", "wdp_statement", "quot<a/fiber1>", true⟩,
+  ⟨"WDP_004_MASTER_D0_TRANSPORT", "wdp_statement", "d0(t)", true⟩,
+  ⟨"WDP_005_MASTER_D1_TRANSPORT", "wdp_statement", "d1(a,b)", true⟩,
+  ⟨"WDP_006_MASTER_HOMOTOPY", "wdp_statement", "H(a,b)", true⟩,
+  ⟨"WDP_007_MASTER_WITNESS_EXACT", "wdp_statement", "witness<fiber:w1,status:EXACT_REPAIR>", true⟩,
+  ⟨"WDP_008_MASTER_WITNESS_HOMOTOPIC", "wdp_statement", "witness<fiber:w2,status:HOMOTOPIC_ZERO>", true⟩,
+  ⟨"WDP_009_MASTER_WITNESS_CLOSED", "wdp_statement", "witness<fiber:w3,status:CLOSED_CLASS>", true⟩,
+  ⟨"WDP_010_MASTER_BALANCE_MATRIX", "wdp_statement", "balance<sites:2,trace:1>", true⟩,
+  ⟨"WDP_011_MASTER_REFUSAL_NON_CONSTANT", "wdp_statement", "refusal<ERR_FIBER_NON_CONSTANT>", true⟩,
+  ⟨"WDP_012_MASTER_REFUSAL_MALFORMED", "wdp_statement", "refusal<ERR_MALFORMED_FILLER>", true⟩,
+  ⟨"WDP_013_DIFF_CUT_ACCEPT", "distinct_cut", "<u!=v>", true⟩,
+  ⟨"WDP_014_DIFF_CUT_REJECT_NO_BANG", "distinct_cut", "<u=v>", false⟩,
+  ⟨"WDP_015_TRANSPORT_D0_ACCEPT", "d0_map", "d0(x)", true⟩,
+  ⟨"WDP_016_TRANSPORT_D0_REJECT_EMPTY", "d0_map", "d0()", false⟩,
+  ⟨"WDP_017_WITNESS_REJECT_INVALID_STATUS", "quotient_witness", "witness<fiber:w,status:INVALID_STATUS>", false⟩,
+  ⟨"WDP_018_REFUSAL_REJECT_UNKNOWN_CODE", "refusal", "refusal<UNKNOWN_ERROR>", false⟩,
+]
+
+def mismatches : List String :=
+  (cases.filter fun c =>
+    recognizes (32 * (c.text.toList.length + 1)) c.start c.text != c.accept).map Case.id
+
+#guard cases.length == 182
+#guard mismatches == []
+
+end SymbolGame.Grammar
+
+
+/-! Future-sensitive rewrite contracts (One/Aleph IR-3).
+A failed partial action is observable and absorbing. Agreement of current
+reports does not license erasing a distinction separated by a continuation.
+-/
+namespace PFP.Rewriting
+
+section Future
+variable {X Act Obs : Type}
+
+def partialStep (step : X → Act → Option X) (x : Option X) (a : Act) :
+    Option X := x.bind (fun t => step t a)
+
+def observe (q : X → Obs) (x : Option X) : Option Obs := x.map q
+
+def Future (step : X → Act → Option X) (q : X → Obs)
+    (x y : Option X) : Prop :=
+  ∀ w : List Act,
+    observe q (w.foldl (partialStep step) x) =
+    observe q (w.foldl (partialStep step) y)
+
+theorem future_stable (step : X → Act → Option X) (q : X → Obs)
+    {x y : Option X} (h : Future step q x y) (a : Act) :
+    Future step q (partialStep step x a) (partialStep step y a) :=
+  fun w => h (a :: w)
+
+theorem future_of_stable (step : X → Act → Option X) (q : X → Obs)
+    (R : Option X → Option X → Prop)
+    (out : ∀ x y, R x y → observe q x = observe q y)
+    (stable : ∀ x y, R x y → ∀ a, R (partialStep step x a) (partialStep step y a))
+    {x y : Option X} (h : R x y) : Future step q x y := by
+  intro w
+  induction w generalizing x y with
+  | nil => exact out x y h
+  | cons a w ih => exact ih (stable x y h a)
+
+theorem refusal_separates (step : X → Act → Option X) (q : X → Obs)
+    (x y z : X) (a : Act)
+    (hx : step x a = none) (hy : step y a = some z) :
+    ¬ Future step q (some x) (some y) := by
+  intro h
+  have e := h [a]
+  change observe q (step x a) = observe q (step y a) at e
+  rw [hx, hy] at e
+  cases e
+
+/-- A locally confluent rewrite still needs semantic preservation.
+    Composition follows from pointwise preservation of all future probes. -/
+theorem path_preserves_future (step : X → Act → Option X) (q : X → Obs)
+    {r : X → X → Prop}
+    (sound : ∀ a b, r a b → Future step q (some a) (some b))
+    {x y : X} (p : Path r x y) : Future step q (some x) (some y) := by
+  induction p with
+  | refl => intro w; rfl
+  | step h _ ih => intro w; exact (sound _ _ h w).trans (ih w)
+
+end Future
+
+section TypedDescent
+variable {X Y : Type}
+
+theorem section_injective (s : Section X Y) {a b : X}
+    (h : s.up a = s.up b) : a = b :=
+  Option.some.inj ((cancel s (x := a)).symm.trans
+    ((congrArg s.down h).trans (cancel s (x := b))))
+
+/-- Exact refusal is an interface law, not a synthetic default value. -/
+theorem nonDescent_iff (s : Section X Y) (b : Y) :
     s.down b = none ↔ ∀ a, s.up a ≠ b := by
   constructor
   · intro h a e
     have k := (s.image a b).mpr e
     rw [h] at k
     cases k
-  · intro h
-    cases hd : s.down b with
-    | none => rfl
-    | some a => exact False.elim ((h a) ((s.image a b).mp hd))
-/-- Sections compose (source `composite`, strengthened to a `Section`). -/
-def Section.comp {α β γ : Type} (s : Section α β) (t : Section β γ) :
-    Section α γ where
-  up := t.up ∘ s.up
-  down := fun c => (t.down c).bind s.down
-  image a c := by
-    constructor
-    · intro h
-      cases ht : t.down c with
-      | none => simp [ht] at h
-      | some b =>
-          simp [ht] at h
-          have hb : t.up b = c := (t.image b c).mp ht
-          have ha : s.up a = b := (s.image a b).mp h
-          simp [ha, hb]
-    · intro h
-      have hc : t.down c = some (s.up a) := (t.image (s.up a) c).mpr h
-      simp [hc, s.cancel]
-/-- Diagonal section (source `Packets.diagonalRetraction`, exact-image form). -/
-def diagonalSection : Section Nat (Nat × Nat) where
-  up n := (n, n)
-  down p := if p.1 = p.2 then some p.1 else none
-  image a b := by
-    constructor
-    · intro h
-      by_cases he : b.1 = b.2
-      · simp [he] at h
-        subst h
-        exact Prod.ext he.symm rfl
-      · simp [he] at h
-    · intro h
-      have h1 : a = b.1 := congrArg Prod.fst h
-      have h2 : a = b.2 := congrArg Prod.snd h
-      simp [← h1, ← h2]
-example : diagonalSection.down (3, 3) = some 3 := rfl
-example : diagonalSection.down (3, 5) = none := rfl
-/-! ## Boundary repair and gate refusal
-Source: `PFP.Rewriting.boundaryRepair`, `Gate/Signals/fires/Clear/ missingRefuses/Refusal/sealResult/pass`. -/
-theorem boundaryRepair {α β γ : Type} (face : α → β) (boundary : β → γ) (sub : β → β → β) (zero : γ)
-    (cancel : ∀ b f, boundary f = zero → boundary (sub b f) = boundary b) (square : ∀ a, boundary (face a) = zero) (x : α) (b : β) :
-    boundary (sub b (face x)) = boundary b := cancel b _ (square x)
-inductive Gate where
-  | hella | koroviev | begemot | azazello | abadonna | margarita | master
-  | bezdomny | bengalsky | annushka | stravinsky | pilate | woland
-  deriving DecidableEq, Repr
-structure Signals where
-  antiOp : Bool
-  armed : Bool
-  matchFound : Bool
-  danger : Bool
-  deriving DecidableEq, Repr
-def Signals.fires (s : Signals) : Bool := s.antiOp || (s.armed && s.matchFound && s.danger)
-def Clear (log : Fin 8 → Gate → Option Signals) : Prop := ∀ i g, g ≠ .stravinsky → ∃ s, log i g = some s ∧ s.fires = false
-theorem missingRefuses {log : Fin 8 → Gate → Option Signals} (i : Fin 8)
-    (g : Gate) (req : g ≠ .stravinsky) (h : log i g = none) : ¬ Clear log := by
-  intro ok
-  obtain ⟨_, e, _⟩ := ok i g req
-  simp [h] at e
-inductive GateRefusal where
-  | nonDescent | gateFailure
-  deriving DecidableEq, Repr
-/-- Seal a candidate: descent first, gate second; each failure is its own
-typed refusal (source `sealResult`, `Except` replaced by `Sum`). -/
-def sealResult {α β : Type} (s : Section α β) (candidate : β) (log : Fin 8 → Gate → Option Signals) [Decidable (Clear log)] :
-    Sum GateRefusal α := match s.down candidate with
-  | none => .inl .nonDescent
-  | some a => if Clear log then .inr a else .inl .gateFailure
-theorem sealResult_pass {α β : Type} (s : Section α β) (x : α) (log : Fin 8 → Gate → Option Signals) [Decidable (Clear log)]
-    (ok : Clear log) : sealResult s (s.up x) log = .inr x := by
-  simp [sealResult, s.cancel, ok]
-theorem sealResult_refuses_nonDescent {α β : Type} (s : Section α β)
-    {candidate : β} (h : ∀ a, s.up a ≠ candidate) (log : Fin 8 → Gate → Option Signals) [Decidable (Clear log)] :
-    sealResult s candidate log = .inl .nonDescent := by
-  unfold sealResult
-  rw [(s.nonDescent_iff candidate).mpr h]
-theorem sealResult_refuses_gate {α β : Type} (s : Section α β) (x : α)
-    (log : Fin 8 → Gate → Option Signals) [Decidable (Clear log)] (blocked : ¬ Clear log) :
-    sealResult s (s.up x) log = .inl .gateFailure := by
-  simp [sealResult, s.cancel, blocked]
-end Ana051
+  · exact outside s b
+
+end TypedDescent
+end PFP.Rewriting
