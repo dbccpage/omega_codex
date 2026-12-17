@@ -1,143 +1,243 @@
 # Transport IR slice (`aleph_ir/transport_ir.py`)
 
-AuthorityEffect: None. Staged only; not pushed. Written against main pin
-`93bb1b931103e483e50c385f448a72ea869d601d`. No shims: this slice adds one
-new module and one test file, rewires nothing, and reuses the existing
-`aleph_ir/component_boundary.py` (`Component`, `display`, `parent`,
-`stable`) by import — relative import with the loose-script fallback
-pattern from `evaluate.py` (PR #1500). It does not touch the PR #1500
-files (`generalize.py`, `compression.py`, `evaluate.py`, `inventory.py`).
+AuthorityEffect: None. Written against main pin
+`93bb1b931103e483e50c385f448a72ea869d601d`; repaired for PR #1503 review
+(P0-01…P2) and the D1–D5 audit defects (huge-integer magnitude,
+proposed-with-carrier routing, inadmissible-record equality,
+`Decoder.get` / result invariants, bounds before materialization). No shims: this slice adds one new module and one test file,
+rewires nothing, and reuses the existing `aleph_ir/component_boundary.py`
+(`Component`, `display`, `parent`, `stable`) by import. It does not touch
+the PR #1500 files (`generalize.py`, `compression.py`, `evaluate.py`,
+`inventory.py`), `verify.py`, or the index schema.
 
-## What it is
+## Terminology (read this first)
 
-A bounded, exact, fail-closed record layer for transport evidence,
-distilling ANA-666 `ComponentBoundary` + `One` (Kernel / Fence /
-Transport / TOEV0 / Erasure / Capacity) ideas into Python semantics.
-Semantics are reimplemented; no Lean code is copied. The module records
-and shape-checks evidence; it runs no Lean, proves no equivalence, and
-grants no authority. `TransportRecord.verified` means only "no refusals
-in the completeness taxonomy" — replay, axiom audit, and environment
-manifest fields are producer claims a checker must still discharge.
+Coordinated with PR #1500's caller-asserted vs checker-validated
+distinction:
 
-Exact integers / `Fraction` only. Floats are refused everywhere,
-including inside adapter/context/residual trees and substitution
-signatures (`float-refused`). Hashes index, never prove equivalence.
+- A `TransportRecord` with no refusals is **shape-complete**
+  (`shape_complete` / `record_complete`, status `"shape-complete"`),
+  **never "verified"**. There is no `verified` attribute and no status
+  `"verified"` from structural validation. Replay (`replay_claimed`),
+  axioms, environment kind, toolchain, adapter, residuals, and costs are
+  **caller-asserted claims**; shape checking establishes only that they
+  are present and well-formed. `replay_status` is `"caller-asserted"` or
+  `"not-claimed"`; `checked_status` is `"unresolved"` because no
+  checker-evidence type exists in this module, and
+  `promote_to_checked(...)` refuses (`checked-replay-unresolved`) for any
+  caller-supplied evidence object — a record cannot self-authorize.
+  **Future checked edges do not gain authority from shape completeness**;
+  only a checker (verify.py) discharging the claims can mint one.
+- An `ObstructionRecord` is **claimed/proposed** (`status="claimed"`,
+  `evidence_class="caller-asserted"`): asserted report/demand values,
+  witnesses possibly `MISSING`. A `CheckedObstructionRecord` is
+  **finite-checked** (`status="checked-finite"`): distinct witnesses in a
+  supplied carrier with report/demand evaluated at them.
+- Costs are **declared, not measured** (`CostAccount.status =
+  "declared-not-measured"`). A declared ratio is not verified
+  compression; zero declared costs do not establish a cost-free
+  transport. Declared costs are available for shape-incomplete records
+  too — completeness and cost declaration are separate facts, neither
+  verifies the other. Likewise `route_failed_transport` is not gated on
+  shape completeness: a shape-complete record can still fail checking,
+  and a refused record is not thereby explained; the obstruction's own
+  evidence class (proposed vs checked) is what matters.
+- Fingerprint/signature equality is **candidate** only. Hashes index,
+  they never prove equivalence.
+
+## Canonical equality and content addresses
+
+One typed canonical encoding (format v2) is used throughout kernel,
+factorization, obstruction, and decoder: every admitted type is tagged
+(`none`/`bool`/`int`/`str`/`fraction`/`list`/`tuple`/`dict`), so
+`True` vs `1`, `Fraction(1,1)` vs `1`, `Fraction(3,4)` vs
+`["fraction",3,4]`, `1` vs `"1"`, and tuple vs list are all distinct.
+The identifications are exactly: dict key order, `Fraction`
+normalization (which is the value), and **subclass-to-base value
+identification** — an `IntEnum` member is its `int` value, a `str`
+subclass (incl. `StrEnum`) is its string value, and
+`list`/`tuple` (incl. `namedtuple`)/`dict`/`Fraction` subclasses are
+their base-type values; snapshots thaw as the base types and subclass
+identity is not recorded (encode it explicitly, e.g. `["my-enum", v]`,
+if it matters). Floats, sets, bytes, non-string dict keys, lone
+surrogates (`invalid-unicode`), cyclic values (`cyclic-value`), and
+nesting past depth 100 (`excessive-nesting`) refuse with stable codes.
+
+Integer magnitude is bounded at `MAX_CANONICAL_INT_BITS = 2048` bits
+(at most 617 decimal digits, below Python's smallest configurable
+int↔str digit limit): a larger `int` — including a `Fraction`
+numerator/denominator, a cost, or a ratio denominator — refuses
+`value-too-large` instead of reaching JSON/repr as a bare `ValueError`
+at the 4300-digit conversion limit. The bound is fixed, not read from
+the interpreter, so content addressability is environment-independent.
+In a `TransportRecord` a huge field is recorded inadmissible: the
+taxonomy names the field (`invalid-adapter`, `invalid-cost:<field>`, …),
+the record is never shape-complete, and `content_key()` refuses
+`not-content-addressable`. Inadmissible records compare equal only to
+themselves (identity) — two distinct inadmissible records (cyclic vs
+float adapter, say) are never equal for sharing refusals; equality is
+content-key equality or identity, nothing else.
+
+Because preimages changed, content-address versions bumped:
+`decl-identity/v2`, `law-fp/v2`, `transport-record/v2`,
+`obstruction-record/v2` (new: `structural-law-sig/v1`,
+`checked-obstruction/v1`). V1 keys are not comparable to v2 keys; any
+stored v1 key must be recomputed, not migrated by equality.
+
+Records hold immutable canonical snapshots: mutating caller-held inputs
+after construction, or mutating any payload a record returns, cannot
+change the record, its content key, or its predicates. Malformed record
+fields are recorded and reported by the refusal taxonomy (e.g.
+`relation=[]` → `invalid-relation`, never `TypeError`); a record with an
+inadmissible field (cyclic/float adapter, …) has no content address
+(`not-content-addressable`).
 
 ## Ideas mapping
 
 | Lean idea | Python realization |
 |---|---|
-| ComponentBoundary: flatten forgets quoting/boundaries; `A.B.C` vs `A.«B.C»` collide; parent/arity/last-component each repair (Consolidation `distinctions`) | `DeclIdentity(module, name, exact_key)` over `tuple[Component, ...]`; `identity_key()` = components + quoting + module/name split + `exact_key`; `flatten()`/`display_text()` report only; `repair_datum()` = `(parent display, arity, last component)`; `display_collision` / `find_display_collisions`; `identity_from_display()` always refuses (`display-only-identity-refused`) |
-| Hashes index, never prove (estate convention; detector candidates) | `LawFingerprint`: sha256 preimage `law-fp/v1` over canonical JSON of law, relation, direction, restrictions (sorted), subject components + exact key, canonicalized substitution signature (tuples→lists, dict keys sorted). `law_candidate_match` returns only `candidate` / `no-candidate`; there is no verified status in its vocabulary |
-| Transport with explicit residuals; loss routes to a taxonomy (One.Transport `residual`, TOEV0 `Loss`/`obstruction`) | `TransportRecord` frozen dataclass: src/dst `DeclIdentity`, relation allowlist (`transport`, `equivalence`, `definitional-equality`, `logical-equivalence`, `refinement`), direction (`forward`/`backward`/`bidirectional`), adapter tree, context telescope `((name, type_tree), ...)`, obligations/discharged, residuals, `environment_kind`, toolchain, `replay_passed`, axioms, exact costs. `refusals()` / `refusal()` / `completeness()` taxonomy; `content_key()` = sha256 `transport-record/v1` over all fields, endpoint identity keys (not displays) |
-| Kernel `O pi need a b`: equal report, unequal demand; `Cert` | `ObstructionRecord` / `make_obstruction`: construction refuses `reports-differ` and `demands-equal`; carries `demand_class`, `scope`, optional witness elements and `transport_content_key` link; `route_failed_transport` routes a refused transport + O witness to an obstruction, and refuses a complete transport (`transport-not-failed`) |
-| Fence: empty carrier has no witness; Kernel empty source has neither O nor decoder | `make_obstruction(carrier=[])` → `empty-carrier`; `factors_finite([], ...)` → `empty-carrier` (no factors claim from empty); `kernel_pattern([], []) == ()` asserts nothing |
-| Kernel `kernelPattern`, `Joint` least repair (`joint_least`), `Factors` decoder-or-obstruction (`free_or_paid` finite form) | `kernel_pattern(carrier, report)` partition tuple-of-tuples, canonical order; `joint_pattern` = kernel of `(report, demand)` = meet of the two partitions (`meet_partitions` exposed and checked equal in tests); `factors_finite` returns `FactorsResult(factors, decoder | obstruction_pair + ObstructionRecord)`, exhaustive over the carrier, bound `MAX_FINITE_CARRIER = 10000` (`carrier-too-large`) |
-| Erasure `Boundary.noScalar`: no scalar faithfully encodes multi-coordinate cost; Capacity: cost relative to declared presentation, zero cost needs anti-smuggling | `CostVector(adapter, residual, certificate, generator, substitution)` with no total/scalar method; `cost_vector(transport, generator_cost, substitution_cost)` refuses incomplete transports; only scalar is the declared exact quotient `collection_ratio` → `Fraction`, `ratio_exact` → reduced `[num, den]`, refusing zero/bool/float denominators |
-| Capacity anti-smuggling at zero cost | Identity rule (decided here): `src == dst` by identity key is allowed only with `adapter_tree=None`; a non-`None` adapter on identical endpoints refuses (`identity-with-adapter`) — a loop/automorphism needs a distinct endpoint generation (different `exact_key`) or a future relation. Distinct endpoints require an adapter (`missing-adapter`) and may not claim an identity adapter (`identity-adapter-for-distinct-endpoints`) |
+| ComponentBoundary: flatten forgets quoting/boundaries; `A.B.C` vs `A.«B.C»` collide; parent/arity/last-component repair | `DeclIdentity(module, name, exact_key)`; `identity_key()` = module/name split + quoting + `exact_key`; display report-only; `repair_datum()`; `display_collision` / `find_display_collisions`; `identity_from_display()` always refuses |
+| Hashes index, never prove; identity ≠ similarity | `LawFingerprint`: declaration-specific, preimage `law-fp/v2` includes the subject's **complete** `identity_key()` (module/name boundary preserved). `StructuralLawSignature`: subject-free signature for candidate discovery. `law_candidate_match` = `candidate` iff structural signatures agree; fingerprints of different declarations differ even for candidates. No discovery engine here |
+| Transport with explicit residuals; loss routes to a taxonomy | `TransportRecord`: src/dst `DeclIdentity`, relation/direction allowlists, adapter tree, context telescope, obligations/discharged, residuals (`None` undeclared refused, `()` declared-none), caller-asserted environment/toolchain/replay/axioms/costs. `refusals()` / `completeness()`; `content_key()` = `transport-record/v2` over all fields, endpoint identity keys |
+| Kernel `O pi need a b`, `Cert` | Claimed: `ObstructionRecord` / `make_obstruction` (asserted equal reports, unequal demands, distinct present witnesses; `MISSING` sentinel distinct from `None`; supplied carrier never bypassed by missing witnesses). Checked: `make_checked_obstruction(carrier, report, demand, left, right)` evaluates maps **at the two witnesses only** — a callable raising (or an inadmissible sequence value) at a non-witness element does not refuse a valid witness pair, and nothing is claimed about report/demand elsewhere. `route_failed_transport(..., mode=None|"proposed"|"checked")` links by content key: explicit `mode` selects the route, otherwise supplying either checked map selects checked and no maps selects proposed. Proposed may carry a `carrier` as a **ghost-witness check** (witnesses present, distinct, in-carrier; claimed values still unevaluated, status stays `claimed`). Partial checked inputs never downgrade to proposed, and extraneous inputs for the selected route refuse `ambiguous-route-input` (partial checked without claimed values: `incomplete-checked-obstruction-input`; unknown mode: `invalid-route-mode`) |
+| Fence / empty source | Empty carrier has no O witness (`empty-carrier` for obstructions). Factorization there is **vacuous**, not false: `factors_finite([], …)` returns the empty finite decoder with `vacuous=True`. Lean's `empty_source_no_O_and_no_factors` is the specific `Unit → Empty` total-decoder case; a total `Factors` decoder needs a codomain inhabitant (`factors_iff_fiberConstant` assumes `[Nonempty Q]`). Refusing the vacuous finite decoder would be evidence policy, not mathematics |
+| Kernel `kernelPattern`, `Joint` least repair, `Factors` | `kernel_pattern` / `joint_pattern` / `meet_partitions` return one **canonical partition representation** (elements and blocks canonically ordered), so `kernel(Joint) == meet(kernel, kernel)` as tuples. Meet uses element-to-block indexing. `factors_finite` returns a `Decoder` keyed by canonical typed equality (lookup by original report value, incl. unhashable/`True`/`1`/`Fraction(1,1)`; `Decoder.get(missing, default)` returns the default per `Mapping`, while an inadmissible key — float/cyclic/huge — still refuses stably), independently revalidated on every carrier element, or a finite-checked obstruction. The decoder is finite/partial (observed reports only); totality is a separate claim. `FactorsResult` enforces its invariants at construction (`invalid-factors-result`): exact-bool `factors`/`vacuous`, exactly one of decoder/obstruction, consistent with the flag, `obstruction_pair` equal to the checked obstruction's distinct witnesses, `vacuous` exactly for the empty decoder — a hand-built result cannot claim both/neither |
+| Erasure `noScalar`; Capacity presentation-relative cost | `CostVector(adapter, residual, certificate, generator, substitution)` exact ints, no total/scalar. Only scalar: `declared_collection_ratio` → exact `Fraction` of the five-coordinate sum over a caller-supplied denominator that is part of the declared presentation. The ratio carries different (less) information than the vector — many vectors share one ratio. `cost_account` records presentation, denominator, shape completeness, and `declared-not-measured` status separately; `CostAccount` enforces that status at construction (`invalid-cost-status` — a hand-built account cannot claim measured/verified), plus a `CostVector` vector, nonempty presentation, exact-bool `shape_complete`, and a `None`/exact-positive in-bound denominator |
+| Capacity anti-smuggling, corrected | Identical endpoints do **not** imply an identity endomorphism: a claimed automorphism/loop on identical endpoints is representable with its adapter; do not fabricate a distinct `exact_key` for it. Distinct identities do **not** imply an identity-shaped adapter is impossible: a claimed rename/unfolding is representable. Distinct endpoints still require an adapter tree (`missing-adapter`). Shape records these claims; a checker validates them |
 
 ## Refusal taxonomy (TransportRecord)
 
-`invalid-src`, `invalid-dst`, `invalid-relation`, `invalid-direction`,
-`missing-adapter`, `identity-with-adapter`,
-`identity-adapter-for-distinct-endpoints`, `invalid-adapter`,
-`invalid-context` (malformed/duplicate telescope names),
+`invalid-src`, `invalid-dst`, `invalid-relation`, `invalid-direction`
+(any malformed/unhashable value, stably), `missing-adapter`,
+`invalid-adapter`, `invalid-context` (malformed/duplicate telescope),
 `invalid-obligations` / `duplicate-obligations`, `invalid-discharged` /
 `duplicate-discharged`, `undischarged-obligations`,
-`discharged-not-obligated`, `undeclared-residuals` (`residuals=None`;
-`residuals=()` is declared-none and hashes differently),
-`invalid-residuals`, `environment-not-full-manifest` (anything other
-than exactly `full-environment-manifest`, incl. the partial replay
-fingerprint), `missing-toolchain`, `replay-not-passed` (`replay_passed`
-must be exactly `True`, not `1`), `invalid-axioms`, `sorry-axiom`
-(`sorryAx` or `*.sorryAx`), `invalid-cost:<field>` (bool, negative,
-float, or non-int adapter/residual/certificate cost).
+`discharged-not-obligated`, `undeclared-residuals`, `invalid-residuals`,
+`environment-not-full-manifest` (anything other than exactly
+`full-environment-manifest`), `missing-toolchain`, `replay-not-claimed`
+(`replay_claimed` must be exactly `True`, not `1`), `invalid-axioms`,
+`sorry-axiom`, `invalid-cost:<field>` (bool/negative/float/non-int).
+Removed: `identity-with-adapter` and
+`identity-adapter-for-distinct-endpoints` (see Capacity row above),
+`replay-not-passed` (renamed; the claim is caller-asserted),
+`incomplete-transport` / `transport-not-failed` gates on cost/routing
+(shape completeness neither prices nor explains).
 
-Construction of `TransportRecord` is deliberately permissive so
-incomplete evidence can be recorded and refused by taxonomy rather than
-crashing a producer; `DeclIdentity`, `LawFingerprint`,
-`ObstructionRecord`, and `CostVector` refuse malformed values at
-construction (`RefusalError` with a stable `.code`).
+Construction of `TransportRecord` is permissive so incomplete evidence
+can be recorded and refused by taxonomy; `DeclIdentity`,
+`LawFingerprint`, `StructuralLawSignature`, obstruction records, and
+`CostVector` refuse malformed values at construction (`RefusalError`
+with a stable `.code`). Finite APIs refuse malformed carriers
+(`invalid-carrier`: only list/tuple/range), values, and partitions
+(`invalid-partition`) stably; a report/demand callable that raises is
+reported as `report-evaluation-failed` / `demand-evaluation-failed`
+with the original exception chained.
 
 ## Fences — what this does not establish
 
-- No equivalence, definitional equality, or law validity: fingerprint
-  equality is `candidate` only; a complete transport record is
-  shape-complete evidence, not a checked proof.
-- No Lean execution, replay, or axiom audit is performed here;
-  `replay_passed` / `axioms` / `environment_kind` / `toolchain` are
-  recorded claims. Wiring to `verify.py` (below) is what discharges them.
+- No equivalence, definitional equality, law validity, replay, axiom
+  audit, or cost measurement. Shape-complete ≠ checked ≠ verified;
+  candidate ≠ equivalent; claimed obstruction ≠ checked obstruction;
+  declared ratio ≠ verified compression; zero declared cost ≠ cost-free.
 - Identity is only as good as the producer's components + `exact_key`;
-  display strings are never upgraded to identity, and an unrecorded
-  `exact_key=None` is a distinct state, not a wildcard match.
+  display strings are never upgraded to identity; `exact_key=None` is a
+  distinct state, not a wildcard.
 - Finite checks are exhaustive only over the supplied carrier
-  (≤ 10,000 elements, canonically distinct); they say nothing about
-  elements outside it. Decoder keys for unhashable report values are
-  canonical JSON strings.
-- Costs are exact counts in a declared presentation, not a measured
-  complexity bound; the ratio is a declared quotient, not a faithful
-  scalar encoding of the cost order (`noScalar`).
+  (≤ 10,000 canonically distinct elements) and supplied maps. The finite
+  decoder is defined on observed report values only. Bounds are checked
+  before materialization: a huge `range` carrier (or report/demand
+  range) refuses by arithmetic length, and a partition whose block
+  lengths total over the bound refuses `carrier-too-large` before any
+  element is snapshotted (bound precedes element validity there).
 - Nothing is persisted: no index schema change, no rows written, no
-  `__init__.py` export added (that edit belongs to the landing change,
-  together with the wiring below).
+  `__init__.py` export added (landing-change work, below).
 
-## Next wiring steps
+## API breaks retained from the repair (vs the original PR #1503 slice)
 
-1. **Index v5** (`aleph_ir/index.py`, currently `SCHEMA_VERSION = 4`):
-   add `transport_record` and `obstruction_record` tables keyed by
-   `content_key` (unique), with src/dst declaration FKs resolved through
-   seam-aware identity (module/name components + `exact_key`, not the
-   display `module`/`name` strings alone — v5 needs component columns or
-   a canonical components JSON on `declaration`, plus a display-collision
-   audit over existing rows before backfill). Store the full canonical
-   payload, `refusals_json`, and `evidence_version`; reuse the
-   `_active_decl` stale/superseded rejection and the
-   refusal-not-migration story for v4→v5. `law_candidate.detail_json`
-   should carry the `law-fp/v1` fingerprint so candidate generation
-   dedups on it; `counterexample` rows should link
-   `obstruction_record.content_key` instead of free-form witness JSON
-   where the witness is an O pair. Checked edges should reference the
-   transport record that carries their adapter/residuals/costs, with
-   `evidence_complete` requiring `TransportRecord.verified`.
-2. **Verify** (`aleph_ir/verify.py`): producer of record fields — emit
-   `adapter_tree` from the elaborated proof term, context telescope from
-   binders, obligations from hypotheses, residuals from whatever the
-   contract could not discharge, `environment_kind` from
-   `compute_env_digest` completeness (full manifest only when the digest
-   covers the whole environment), `replay_passed` from an actual clean
-   recompile, `axioms` from `#print axioms`. A `sorryAx` or partial
-   environment must land as a refused record, not be filtered out
-   upstream. Map verify's fine classes onto the relation allowlist
-   explicitly (e.g. `full-domain-logical-equivalence` →
-   `logical-equivalence` + direction) rather than passing strings
-   through.
-3. **Detect** (`aleph_ir/detect.py`): `LawHit` → `LawFingerprint`
-   (law, relation, direction, `domain_restrictions`, subject identity
-   from the record's components + `exact_key`, `substitution_signature`
-   canonicalized); fingerprint-equal hits across declarations become
-   candidate pairs for verify, recorded as `candidate` only.
-   `detect`'s exact/definitional-equality candidate pairs should mint
-   incomplete `TransportRecord`s (adapter absent until verify supplies
-   one) so the refusal taxonomy, not ad-hoc dicts, tracks what is owed.
+These are deliberate and retained; callers of the original slice must
+adjust rather than expect compatibility:
+
+- **Keyword-only construction**: `TransportRecord`, `ObstructionRecord`,
+  `CheckedObstructionRecord`, `LawFingerprint`, and
+  `StructuralLawSignature` take keyword arguments only (the originals
+  were positional dataclasses); `make_obstruction` /
+  `route_failed_transport` options remain keyword-only, and routing
+  gained the explicit `mode` parameter. `DeclIdentity`, `CostVector`,
+  `CostAccount`, and `FactorsResult` remain positional-or-keyword
+  dataclasses.
+- **Unhashable records**: `TransportRecord` and `Decoder` are unhashable
+  (`__hash__ = None`) — equality is by content key / canonical entries,
+  and inadmissible records have no content address to hash. Key dicts
+  by `content_key()` where admissible. (`FactorsResult` hashability
+  follows its fields, so a decoder-bearing result is unhashable too.)
+- **`FactorsResult` changes**: `decoder` is a `Decoder` (a `Mapping`
+  keyed by canonical typed equality), not a plain `dict`;
+  `obstruction` is a `CheckedObstructionRecord`, not a claimed
+  `ObstructionRecord`; a `vacuous` field was added and the empty carrier
+  now factors vacuously instead of refusing; construction enforces the
+  exactly-one/flag-consistency invariants above.
+- **Witness sentinel**: missing obstruction witnesses are the `MISSING`
+  sentinel, not `None` (`None` is a present value).
+- **Terminology/status**: `verified` is gone (shape-complete /
+  caller-asserted / unresolved, above), and content-address preimages
+  are `*/v2` (v1 keys not comparable).
+
+## Integration steps (corrected; none done here)
+
+1. **Checker evidence first** (`aleph_ir/verify.py`, separate change):
+   define the explicit checker-evidence type that discharges a
+   transport record's caller-asserted replay/axiom/environment claims
+   (actual clean recompile, `#print axioms`, full-manifest digest).
+   Until it exists, checked status stays `unresolved` and no checked
+   edge may be minted from shape completeness. Map verify's fine
+   classes onto the relation allowlist explicitly rather than passing
+   strings through.
+2. **Index** (separate schema change, not done here): if transport /
+   obstruction rows are added, key them by the v2 `content_key`, store
+   `status` (`shape-complete`/`refused`, `claimed`/`checked-finite`)
+   and refusals verbatim, resolve src/dst through seam-aware identity
+   (components + `exact_key`, not display strings; audit display
+   collisions before backfill), and never store a `verified` flag
+   derived from shape. Checked edges reference checker evidence from
+   step 1, not merely the transport record. Recompute any v1 keys;
+   do not equate them with v2.
+3. **Detect** (`aleph_ir/detect.py`): `LawHit` → `StructuralLawSignature`
+   for candidate discovery and `LawFingerprint` (with complete subject
+   identity) for declaration-specific records; signature-equal hits
+   across declarations are candidate pairs for verify, recorded as
+   `candidate` only. Candidate pairs may mint shape-incomplete
+   `TransportRecord`s so the refusal taxonomy tracks what is owed.
 4. **Landing**: add `transport_ir` to `aleph_ir/__init__.py` exports,
    run the full regression (`tests/run_regression.py`) plus this test
-   file in-tree, and only then consider retiring any ad-hoc
+   file in-tree, and only then consider retiring ad-hoc
    candidate/evidence dict shapes the records replace (single owner, no
    forwarding shims).
 
 ## Tests
 
-`tests/test_transport_ir.py` (unittest): display collision
-`A.B.C` vs `A.«B.C»`, repair datum, exact-key/split identity,
-display-only refusal, fingerprint candidate-not-verified, restriction /
-dict-order invariance, seam no-candidate, missing/identity adapter,
-partial environment, `sorryAx`, undischarged/extra obligations,
-undeclared vs declared-none residuals, bool/negative/float costs,
-relation/direction/replay/toolchain refusals, O-witness near misses
-(reports differ, demands equal, empty carrier, witness not in carrier),
-route-failed-transport, kernel/joint partitions (joint = meet, least),
-factors decoder + obstruction pair, carrier bound, exact reduced ratio
-and its refusals.
+`tests/test_transport_ir.py` (unittest, 74 tests): display collision and
+repair datum, typed canonical encoding distinctions (Fraction/list,
+bool/int, int/string, nested tagged lookalikes, dict ordering,
+tuple/list), malformed-value refusals (cyclic, invalid unicode, depth),
+fingerprint module/name boundary and identity-vs-similarity,
+shape-complete-never-verified and no self-authorization, endomorphism /
+identity-shaped-adapter representability, malformed-field taxonomy
+(`relation=[]` regression), mutation immunity for all record types,
+claimed vs checked obstructions (missing sentinel, same-witness,
+evaluated maps), proposed vs checked routing, canonical partitions
+(joint = meet ordering counterexample), decoder typed collisions
+(bool/int, Fraction/int, unhashable vs JSON string), vacuous empty
+carrier, declared-cost account and ratio information loss, the D1–D5
+audit regressions (huge-int `value-too-large` across
+canonical/report/carrier/adapter/cost with the 2048-bit boundary,
+subclass-to-base identification, proposed-with-carrier ghost witnesses
+and ambiguous/partial routing, inadmissible-record inequality,
+`Decoder.get` defaults, `FactorsResult`/`CostAccount` invariant
+refusals, range/partition bounds before materialization, witness-only
+checked evaluation), and an exhaustive Boolean check: all report/demand assignments on carriers of
+sizes 1–4 (340 cases) verifying joint refines both kernels, is the
+coarsest common refinement, equals their meet exactly, and factors
+yields a valid decoder or a valid checked obstruction.
 
 Run (in-tree, once landed beside `component_boundary.py`):
 

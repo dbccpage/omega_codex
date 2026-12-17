@@ -1,15 +1,22 @@
 """Tests for aleph_ir.transport_ir.  AuthorityEffect: None.
 
 Run from the package root (the directory holding ``aleph_ir/``):
-``python3 -m unittest tests.test_transport_ir`` or
-``python3 -m unittest discover -s tests``.  Requires the existing
-``aleph_ir/component_boundary.py`` beside ``transport_ir.py``; this slice
-deliberately does not duplicate it.
+``python3 -m unittest tests.test_transport_ir -v``.  Requires the
+existing ``aleph_ir/component_boundary.py`` beside ``transport_ir.py``;
+this slice deliberately does not duplicate it.
+
+Semantics under test: shape-complete is never "verified"; replay/cost
+claims are caller-asserted/declared; claimed obstructions are distinct
+from finite-checked ones; one typed canonical equality everywhere;
+records are immutable snapshots.
 """
 from __future__ import annotations
 
+import enum
+import itertools
 import sys
 import unittest
+from collections import namedtuple
 from fractions import Fraction
 from pathlib import Path
 
@@ -17,15 +24,26 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from aleph_ir.component_boundary import Component, witness_paths  # noqa: E402
 from aleph_ir.transport_ir import (  # noqa: E402
+    MAX_CANONICAL_INT_BITS,
+    MISSING,
+    CheckedObstructionRecord,
+    CostAccount,
     CostVector,
+    Decoder,
     DeclIdentity,
+    FactorsResult,
     LawFingerprint,
     ObstructionRecord,
     RefusalError,
+    StructuralLawSignature,
     TransportRecord,
+    canonical_equal,
+    canonical_json,
     canonicalize,
     collection_ratio,
+    cost_account,
     cost_vector,
+    declared_collection_ratio,
     display_collision,
     factors_finite,
     find_display_collisions,
@@ -33,8 +51,10 @@ from aleph_ir.transport_ir import (  # noqa: E402
     joint_pattern,
     kernel_pattern,
     law_candidate_match,
+    make_checked_obstruction,
     make_obstruction,
     meet_partitions,
+    partition_refines,
     ratio_exact,
     route_failed_transport,
 )
@@ -61,7 +81,7 @@ def complete_transport(**overrides):
         residuals=(),
         environment_kind="full-environment-manifest",
         toolchain="4.35.0",
-        replay_passed=True,
+        replay_claimed=True,
         axioms=("propext", "Quot.sound"),
         adapter_cost=3,
         residual_cost=2,
@@ -101,6 +121,7 @@ class DeclIdentityTests(unittest.TestCase):
         right = ident([P("A")], [P("B"), P("C")])
         self.assertEqual(left.flatten(), right.flatten())
         self.assertNotEqual(left.identity_key(), right.identity_key())
+        self.assertNotEqual(left.identity_digest(), right.identity_digest())
 
     def test_identity_from_display_refused(self):
         with self.assertRaises(RefusalError) as caught:
@@ -122,6 +143,81 @@ class DeclIdentityTests(unittest.TestCase):
             DeclIdentity(module=("A",), name=(P("f"),), exact_key="k")
         with self.assertRaises(RefusalError):
             DeclIdentity(module=(), name=(Component("f", 1),), exact_key="k")
+        with self.assertRaises(RefusalError) as caught:
+            DeclIdentity(module=(), name=(P("\ud800"),), exact_key="k")
+        self.assertEqual(caught.exception.code, "invalid-unicode")
+
+
+class CanonicalEncodingTests(unittest.TestCase):
+    def test_typed_encoding_distinguishes_types(self):
+        distinct_pairs = [
+            (Fraction(3, 4), ["fraction", 3, 4]),
+            (True, 1),
+            (False, 0),
+            (Fraction(1, 1), 1),
+            (1, "1"),
+            ((1, 2), [1, 2]),
+            (None, "none"),
+            (None, ["none", None]),
+            (["bool", True], True),
+            ({"a": 1}, [["a", 1]]),
+            ((("missing",)), ["missing"]),
+        ]
+        for left, right in distinct_pairs:
+            self.assertNotEqual(canonical_json(left), canonical_json(right),
+                                (left, right))
+            self.assertFalse(canonical_equal(left, right), (left, right))
+
+    def test_nested_tagged_lookalikes_distinct(self):
+        self.assertNotEqual(
+            canonical_json([Fraction(3, 4)]),
+            canonical_json([["fraction", 3, 4]]))
+        self.assertNotEqual(
+            canonical_json({"x": Fraction(1, 2)}),
+            canonical_json({"x": ["fraction", 1, 2]}))
+
+    def test_dict_ordering_and_determinism(self):
+        left = {"b": (1, 2), "a": Fraction(3, 4)}
+        right = {"a": Fraction(6, 8), "b": (1, 2)}
+        self.assertEqual(canonical_json(left), canonical_json(right))
+        self.assertEqual(canonical_json(left), canonical_json(left))
+        self.assertEqual(
+            canonicalize(left),
+            ["dict", [["a", ["fraction", 3, 4]],
+                      ["b", ["tuple", [["int", 1], ["int", 2]]]]]])
+
+    def test_tuple_list_not_identified(self):
+        # No declared tuple/list equivalence in format v2.
+        self.assertNotEqual(canonical_json((1,)), canonical_json([1]))
+
+    def test_malformed_values_stable_refusals(self):
+        cyclic = []
+        cyclic.append(cyclic)
+        cases = [
+            (cyclic, "cyclic-value"),
+            ("\ud800", "invalid-unicode"),
+            ({"\ud800": 1}, "invalid-unicode"),
+            (0.5, "float-refused"),
+            ({1: "x"}, "non-string-key"),
+            ({"x"}, "uncanonicalizable"),
+            (b"bytes", "uncanonicalizable"),
+        ]
+        for value, code in cases:
+            with self.assertRaises(RefusalError) as caught:
+                canonicalize(value)
+            self.assertEqual(caught.exception.code, code, value)
+        deep = current = []
+        for _ in range(150):
+            nxt = []
+            current.append(nxt)
+            current = nxt
+        with self.assertRaises(RefusalError) as caught:
+            canonicalize(deep)
+        self.assertEqual(caught.exception.code, "excessive-nesting")
+        # Shared acyclic substructure is admitted.
+        shared = [1, 2]
+        self.assertEqual(canonical_json([shared, shared]),
+                         canonical_json([[1, 2], [1, 2]]))
 
 
 class LawFingerprintTests(unittest.TestCase):
@@ -139,22 +235,50 @@ class LawFingerprintTests(unittest.TestCase):
         left, right = self.fingerprint(), self.fingerprint()
         self.assertEqual(left.fingerprint(), right.fingerprint())
         self.assertEqual(law_candidate_match(left, right), "candidate")
-        self.assertEqual(left.match_status(right), "candidate")
         self.assertNotIn("verified", LawFingerprint.match_status_vocabulary)
+
+    def test_module_name_boundary_in_preimage(self):
+        # Regression: A.B/C vs A/B.C must not share a fingerprint.
+        left = self.fingerprint(subject=ident([P("A"), P("B")], [P("C")], "k"))
+        right = self.fingerprint(subject=ident([P("A")], [P("B"), P("C")], "k"))
+        self.assertNotEqual(left.fingerprint(), right.fingerprint())
+        self.assertFalse(left.same_declaration(right))
+        # Structural signature is subject-free: still a candidate pair.
+        self.assertEqual(law_candidate_match(left, right), "candidate")
+        self.assertEqual(left.structural_signature(),
+                         right.structural_signature())
+
+    def test_identity_is_not_similarity(self):
+        left = self.fingerprint()
+        other_decl = self.fingerprint(
+            subject=ident([P("Aleph")], [P("add_comm")], "other-key"))
+        self.assertNotEqual(left.fingerprint(), other_decl.fingerprint())
+        self.assertEqual(law_candidate_match(left, other_decl), "candidate")
+        signature = StructuralLawSignature(
+            law="comm", relation="eq", direction="eq_forward",
+            restrictions=("x-nonneg", "y-nonneg"),
+            substitution_signature={"x": 0, "y": (1, 2)})
+        self.assertEqual(signature.match_status(
+            left.structural_signature()), "candidate")
+        self.assertNotIn("verified",
+                         StructuralLawSignature.match_status_vocabulary)
 
     def test_restriction_order_and_dict_order_do_not_move_fingerprint(self):
         left = self.fingerprint()
         right = self.fingerprint(
             restrictions=("x-nonneg", "y-nonneg"),
-            substitution_signature={"y": [1, 2], "x": 0})
-        self.assertEqual(law_candidate_match(left, right), "candidate")
+            substitution_signature={"y": (1, 2), "x": 0})
+        self.assertEqual(left.fingerprint(), right.fingerprint())
+        # Tuple vs list in the signature is a real distinction now.
+        listed = self.fingerprint(
+            substitution_signature={"x": 0, "y": [1, 2]})
+        self.assertNotEqual(left.fingerprint(), listed.fingerprint())
 
-    def test_seam_difference_is_no_candidate(self):
+    def test_seam_difference_changes_fingerprint(self):
         left = self.fingerprint()
         right = self.fingerprint(
             subject=ident([], [P("Aleph"), Q("add")], "add-key"))
-        # Same display "Aleph.add", different seams: no candidate.
-        self.assertEqual(law_candidate_match(left, right), "no-candidate")
+        self.assertNotEqual(left.fingerprint(), right.fingerprint())
 
     def test_direction_and_substitution_move_fingerprint(self):
         left = self.fingerprint()
@@ -171,35 +295,72 @@ class LawFingerprintTests(unittest.TestCase):
             self.fingerprint(substitution_signature={"x": 0.5})
         self.assertEqual(caught.exception.code, "float-refused")
 
+    def test_mutation_cannot_move_fingerprint(self):
+        signature = {"x": [1, 2]}
+        fp = self.fingerprint(substitution_signature=signature)
+        before = fp.fingerprint()
+        signature["x"].append(3)
+        self.assertEqual(fp.fingerprint(), before)
+        preimage = fp.preimage()
+        preimage["substitution_signature"]["x"].append(99)
+        preimage["restrictions"].append("hacked")
+        self.assertEqual(fp.fingerprint(), before)
+        returned = fp.substitution_signature
+        returned["x"].append(7)
+        self.assertEqual(fp.fingerprint(), before)
+
 
 class TransportRecordTests(unittest.TestCase):
-    def test_complete_record_verified_and_content_key_stable(self):
+    def test_shape_complete_never_verified(self):
         record = complete_transport()
-        self.assertTrue(record.verified)
+        self.assertTrue(record.shape_complete)
+        self.assertTrue(record.record_complete)
+        self.assertFalse(hasattr(record, "verified"))
+        completeness = record.completeness()
+        self.assertEqual(completeness["status"], "shape-complete")
+        self.assertTrue(completeness["shape_complete"])
+        self.assertEqual(completeness["replay_status"], "caller-asserted")
+        self.assertEqual(completeness["checked_status"], "unresolved")
+        self.assertNotIn("verified", str(completeness))
         self.assertIsNone(record.refusal())
-        self.assertEqual(record.completeness()["status"], "verified")
         self.assertEqual(record.content_key(),
                          complete_transport().content_key())
         self.assertNotEqual(
             record.content_key(),
             complete_transport(residuals=("leftover",)).content_key())
 
-    def test_missing_adapter_refused(self):
+    def test_replay_claim_cannot_self_authorize(self):
+        record = complete_transport(replay_claimed=True)
+        self.assertEqual(record.replay_status, "caller-asserted")
+        with self.assertRaises(RefusalError) as caught:
+            record.promote_to_checked()
+        self.assertEqual(caught.exception.code, "checked-replay-unresolved")
+        with self.assertRaises(RefusalError):
+            record.promote_to_checked(checker_evidence=True)
+        with self.assertRaises(RefusalError):
+            record.promote_to_checked(checker_evidence={"replayed": True})
+
+    def test_missing_adapter_refused_for_distinct_endpoints(self):
         record = complete_transport(adapter_tree=None)
         self.assertIn("missing-adapter", record.refusals())
-        self.assertFalse(record.verified)
+        self.assertFalse(record.shape_complete)
 
-    def test_identity_transport_only_without_adapter(self):
+    def test_identical_endpoints_do_not_imply_identity(self):
         same = ident([P("M")], [P("f")], "k")
         identity = complete_transport(src=same, dst=same, adapter_tree=None)
-        self.assertTrue(identity.verified)
+        self.assertTrue(identity.shape_complete)
+        # Claimed endomorphism/automorphism on identical endpoints is
+        # representable; no fabricated distinct exact key is required.
         loop = complete_transport(src=same, dst=same)
-        self.assertIn("identity-with-adapter", loop.refusals())
+        self.assertTrue(loop.shape_complete)
+        self.assertNotEqual(identity.content_key(), loop.content_key())
 
-    def test_identity_adapter_for_distinct_endpoints_refused(self):
+    def test_identity_shaped_adapter_for_distinct_endpoints_representable(self):
+        # Distinct identities do not imply identity-shaped adapter is
+        # impossible (claimed rename/unfolding); shape records the claim.
         record = complete_transport(adapter_tree=["identity"])
-        self.assertIn("identity-adapter-for-distinct-endpoints",
-                      record.refusals())
+        self.assertTrue(record.shape_complete)
+        self.assertTrue(record.adapter_is_identity_claimed)
 
     def test_partial_environment_refused(self):
         for kind in ("partial-replay-fingerprint", None, "full", ""):
@@ -207,16 +368,17 @@ class TransportRecordTests(unittest.TestCase):
             self.assertIn("environment-not-full-manifest", record.refusals())
 
     def test_sorry_axiom_refused(self):
-        record = complete_transport(axioms=("propext", "sorryAx"))
-        self.assertIn("sorry-axiom", record.refusals())
-        record = complete_transport(axioms=("Lean.sorryAx",))
-        self.assertIn("sorry-axiom", record.refusals())
+        self.assertIn("sorry-axiom",
+                      complete_transport(axioms=("propext", "sorryAx")).refusals())
+        self.assertIn("sorry-axiom",
+                      complete_transport(axioms=("Lean.sorryAx",)).refusals())
 
     def test_undischarged_and_extra_obligations_refused(self):
-        record = complete_transport(discharged=())
-        self.assertIn("undischarged-obligations", record.refusals())
-        record = complete_transport(discharged=("obligation-1", "invented"))
-        self.assertIn("discharged-not-obligated", record.refusals())
+        self.assertIn("undischarged-obligations",
+                      complete_transport(discharged=()).refusals())
+        self.assertIn("discharged-not-obligated",
+                      complete_transport(
+                          discharged=("obligation-1", "invented")).refusals())
 
     def test_undeclared_residuals_distinct_from_declared_none(self):
         undeclared = complete_transport(residuals=None)
@@ -230,19 +392,45 @@ class TransportRecordTests(unittest.TestCase):
         for bad in (True, -1, 1.5, "3"):
             record = complete_transport(adapter_cost=bad)
             self.assertIn("invalid-cost:adapter_cost", record.refusals())
-            self.assertFalse(record.verified)
+            self.assertFalse(record.shape_complete)
 
     def test_relation_direction_replay_toolchain_refused(self):
         self.assertIn("invalid-relation",
                       complete_transport(relation="similar").refusals())
         self.assertIn("invalid-direction",
                       complete_transport(direction="sideways").refusals())
-        self.assertIn("replay-not-passed",
-                      complete_transport(replay_passed=False).refusals())
-        self.assertIn("replay-not-passed",
-                      complete_transport(replay_passed=1).refusals())
+        self.assertIn("replay-not-claimed",
+                      complete_transport(replay_claimed=False).refusals())
+        self.assertIn("replay-not-claimed",
+                      complete_transport(replay_claimed=1).refusals())
         self.assertIn("missing-toolchain",
                       complete_transport(toolchain=None).refusals())
+
+    def test_malformed_fields_stable_refusals_not_exceptions(self):
+        # Regression: relation=[] raised TypeError (unhashable).
+        self.assertIn("invalid-relation",
+                      complete_transport(relation=[]).refusals())
+        self.assertIn("invalid-direction",
+                      complete_transport(direction=[]).refusals())
+        self.assertIn("invalid-relation",
+                      complete_transport(relation={"x"}).refusals())
+        self.assertIn("invalid-src",
+                      complete_transport(src=["not", "identity"]).refusals())
+        cyclic = []
+        cyclic.append(cyclic)
+        record = complete_transport(adapter_tree=cyclic)
+        self.assertIn("invalid-adapter", record.refusals())
+        with self.assertRaises(RefusalError) as caught:
+            record.content_key()
+        self.assertEqual(caught.exception.code, "not-content-addressable")
+        self.assertIn("invalid-context",
+                      complete_transport(context=[("x", ["Nat"])]).refusals())
+        self.assertIn("invalid-axioms",
+                      complete_transport(axioms="propext").refusals())
+        self.assertIn("invalid-residuals",
+                      complete_transport(residuals="leftover").refusals())
+        self.assertIn("invalid-obligations",
+                      complete_transport(obligations=["o"]).refusals())
 
     def test_all_relations_and_directions_accepted(self):
         for relation in ("transport", "equivalence", "definitional-equality",
@@ -250,7 +438,7 @@ class TransportRecordTests(unittest.TestCase):
             for direction in ("forward", "backward", "bidirectional"):
                 record = complete_transport(relation=relation,
                                             direction=direction)
-                self.assertTrue(record.verified, (relation, direction))
+                self.assertTrue(record.shape_complete, (relation, direction))
 
     def test_bad_context_refused(self):
         duplicate = complete_transport(
@@ -259,30 +447,88 @@ class TransportRecordTests(unittest.TestCase):
         malformed = complete_transport(context=(("x",),))
         self.assertIn("invalid-context", malformed.refusals())
 
+    def test_mutation_cannot_move_record(self):
+        tree = ["app", ["const", "f"]]
+        obligations = [["o"]]
+        record = complete_transport(adapter_tree=tree,
+                                    obligations=(obligations,),
+                                    discharged=(obligations,))
+        before_key = record.content_key()
+        before_refusals = record.refusals()
+        tree[1][1] = "g"
+        obligations.append("x")
+        self.assertEqual(record.content_key(), before_key)
+        self.assertEqual(record.refusals(), before_refusals)
+        returned = record.adapter_tree
+        returned[1][1] = "hacked"
+        self.assertEqual(record.content_key(), before_key)
+        self.assertTrue(record.shape_complete)
+
 
 class ObstructionTests(unittest.TestCase):
-    def test_valid_obstruction_and_content_key(self):
+    def test_claimed_obstruction_is_not_checked(self):
         record = make_obstruction(
             report_left="A.B.C", report_right="A.B.C",
             demand_left=["A", "B", "C"], demand_right=["A", "B.C"],
             demand_class="component-boundaries", scope="witness-paths",
             left="abc", right="aQuoted", carrier=["abc", "aQuoted"])
         self.assertIsInstance(record, ObstructionRecord)
+        self.assertEqual(record.status, "claimed")
+        self.assertFalse(record.checked)
+        self.assertEqual(record.evidence_class, "caller-asserted")
         self.assertEqual(len(record.content_key()), 64)
 
-    def test_reports_differ_refused(self):
+    def test_missing_witnesses_claimed_only_with_sentinel(self):
+        record = make_obstruction(report_left="r", report_right="r",
+                                  demand_left=1, demand_right=2,
+                                  demand_class="d", scope="s")
+        self.assertIs(record.left, MISSING)
+        self.assertIs(record.right, MISSING)
+        self.assertFalse(record.checked)
+        # None is a present value, distinct from MISSING.
+        none_left = make_obstruction(report_left="r", report_right="r",
+                                     demand_left=1, demand_right=2,
+                                     demand_class="d", scope="s",
+                                     left=None, right="b")
+        self.assertIsNone(none_left.left)
+        self.assertNotEqual(record.content_key(), none_left.content_key())
+        # Carrier supplied: missing witnesses do not bypass it.
+        with self.assertRaises(RefusalError) as caught:
+            make_obstruction(report_left="r", report_right="r",
+                             demand_left=1, demand_right=2,
+                             demand_class="d", scope="s", carrier=["a", "b"])
+        self.assertEqual(caught.exception.code, "missing-witness")
+
+    def test_same_element_both_witnesses_refused(self):
+        with self.assertRaises(RefusalError) as caught:
+            make_obstruction(report_left="r", report_right="r",
+                             demand_left=1, demand_right=2,
+                             demand_class="d", scope="s",
+                             left="a", right="a", carrier=["a", "b"])
+        self.assertEqual(caught.exception.code, "witnesses-not-distinct")
+        # Canonical distinctness: True and 1 are distinct witnesses.
+        record = make_obstruction(report_left="r", report_right="r",
+                                  demand_left=1, demand_right=2,
+                                  demand_class="d", scope="s",
+                                  left=True, right=1, carrier=[True, 1])
+        self.assertEqual(record.left, True)
+
+    def test_reports_differ_and_demands_equal_refused(self):
         with self.assertRaises(RefusalError) as caught:
             make_obstruction(report_left="x", report_right="y",
                              demand_left=1, demand_right=2,
                              demand_class="d", scope="s")
         self.assertEqual(caught.exception.code, "reports-differ")
-
-    def test_demands_equal_refused(self):
         with self.assertRaises(RefusalError) as caught:
             make_obstruction(report_left="x", report_right="x",
                              demand_left=1, demand_right=1,
                              demand_class="d", scope="s")
         self.assertEqual(caught.exception.code, "demands-equal")
+        # Typed equality: Fraction(1,1) demand vs 1 demand differ.
+        record = make_obstruction(report_left="x", report_right="x",
+                                  demand_left=Fraction(1, 1), demand_right=1,
+                                  demand_class="d", scope="s")
+        self.assertEqual(record.demand_left, Fraction(1, 1))
 
     def test_empty_carrier_no_witness(self):
         with self.assertRaises(RefusalError) as caught:
@@ -290,73 +536,202 @@ class ObstructionTests(unittest.TestCase):
                              demand_left=1, demand_right=2,
                              demand_class="d", scope="s", carrier=[])
         self.assertEqual(caught.exception.code, "empty-carrier")
+        with self.assertRaises(RefusalError):
+            make_checked_obstruction([], [], [], left="a", right="b")
 
     def test_witness_not_in_carrier_refused(self):
         with self.assertRaises(RefusalError) as caught:
             make_obstruction(report_left="x", report_right="x",
                              demand_left=1, demand_right=2,
                              demand_class="d", scope="s",
-                             left="ghost", carrier=["a", "b"])
+                             left="ghost", right="a", carrier=["a", "b"])
         self.assertEqual(caught.exception.code, "witness-not-in-carrier")
 
-    def test_route_failed_transport_links_content_key(self):
+    def test_checked_obstruction_evaluates_maps(self):
+        carrier = ["a", "b", "c"]
+        checked = make_checked_obstruction(
+            carrier, [0, 0, 1], ["x", "y", "x"],
+            left="a", right="b", demand_class="label")
+        self.assertIsInstance(checked, CheckedObstructionRecord)
+        self.assertTrue(checked.checked)
+        self.assertEqual(checked.status, "checked-finite")
+        self.assertEqual(checked.report_value, 0)
+        self.assertEqual((checked.demand_left, checked.demand_right),
+                         ("x", "y"))
+        # Caller-asserted values cannot mint a checked record: evaluated
+        # reports differing / demands agreeing refuse.
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(carrier, [0, 1, 1], ["x", "y", "x"],
+                                     left="a", right="b")
+        self.assertEqual(caught.exception.code, "reports-differ")
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(carrier, [0, 0, 1], ["x", "x", "y"],
+                                     left="a", right="b")
+        self.assertEqual(caught.exception.code, "demands-equal")
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(carrier, [0, 0, 1], ["x", "y", "x"],
+                                     left="a", right="a")
+        self.assertEqual(caught.exception.code, "witnesses-not-distinct")
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(carrier, [0, 0, 1], ["x", "y", "x"])
+        self.assertEqual(caught.exception.code, "missing-witness")
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(carrier, [0, 0, 1], ["x", "y", "x"],
+                                     left="ghost", right="b")
+        self.assertEqual(caught.exception.code, "witness-not-in-carrier")
+        # Direct construction cannot self-mint checked status.
+        with self.assertRaises(RefusalError):
+            CheckedObstructionRecord(
+                _mint=None, left="a", right="b", report_value=0,
+                demand_left="x", demand_right="y", carrier=carrier,
+                demand_class="d", scope="s")
+
+    def test_obstruction_mutation_cannot_move_record(self):
+        demand = [1, [2]]
+        record = make_obstruction(
+            report_left="r", report_right="r", demand_left=demand,
+            demand_right=[9], demand_class="d", scope="s",
+            left="a", right="b", carrier=["a", "b"])
+        before = record.content_key()
+        demand[1].append(3)
+        self.assertEqual(record.content_key(), before)
+        returned = record.demand_left
+        returned[1].append(99)
+        self.assertEqual(record.content_key(), before)
+
+    def test_route_proposed_vs_checked(self):
         failed = complete_transport(residuals=None)
-        obstruction = route_failed_transport(
+        proposed = route_failed_transport(
             failed, report_left="r", report_right="r",
             demand_left=1, demand_right=2,
             demand_class="residual", scope="finite")
-        self.assertEqual(obstruction.transport_content_key,
+        self.assertEqual(proposed.status, "claimed")
+        self.assertFalse(proposed.checked)
+        self.assertEqual(proposed.transport_content_key,
                          failed.content_key())
-
-    def test_route_complete_transport_refused(self):
+        checked = route_failed_transport(
+            failed, carrier=["a", "b"], report=[0, 0], demand=[1, 2],
+            left="a", right="b", demand_class="residual", scope="finite")
+        self.assertEqual(checked.status, "checked-finite")
+        self.assertTrue(checked.checked)
+        self.assertEqual(checked.transport_content_key, failed.content_key())
+        # Shape-complete records can also be routed: shape is not success.
+        complete = complete_transport()
+        checked_complete = route_failed_transport(
+            complete, carrier=["a", "b"], report=[0, 0], demand=[1, 2],
+            left="a", right="b", demand_class="d", scope="s")
+        self.assertTrue(checked_complete.checked)
+        # Partial checked inputs refuse rather than downgrading silently.
+        # Carrier alone (no maps, no claimed values) is the proposed
+        # route missing its claimed values; explicit checked mode with
+        # carrier alone is incomplete checked input.
         with self.assertRaises(RefusalError) as caught:
             route_failed_transport(
-                complete_transport(), report_left="r", report_right="r",
-                demand_left=1, demand_right=2,
+                failed, carrier=["a", "b"], left="a", right="b",
                 demand_class="d", scope="s")
-        self.assertEqual(caught.exception.code, "transport-not-failed")
+        self.assertEqual(caught.exception.code, "missing-claimed-values")
+        with self.assertRaises(RefusalError) as caught:
+            route_failed_transport(
+                failed, mode="checked", carrier=["a", "b"],
+                left="a", right="b", demand_class="d", scope="s")
+        self.assertEqual(caught.exception.code,
+                         "incomplete-checked-obstruction-input")
 
 
 class FiniteKernelTests(unittest.TestCase):
-    def test_kernel_pattern_partition(self):
+    def test_kernel_pattern_canonical_partition(self):
         carrier = ["a", "b", "c", "d"]
         self.assertEqual(kernel_pattern(carrier, [0, 1, 0, 0]),
                          (("a", "c", "d"), ("b",)))
         self.assertEqual(kernel_pattern(carrier, lambda x: x in "ab"),
                          (("a", "b"), ("c", "d")))
         self.assertEqual(kernel_pattern([], []), ())
+        # Carrier order does not move the canonical partition.
+        self.assertEqual(kernel_pattern(["d", "c", "b", "a"], [0, 0, 1, 0]),
+                         kernel_pattern(carrier, [0, 1, 0, 0]))
+
+    def test_joint_equals_meet_exactly_ordering_counterexample(self):
+        carrier = ["a", "b", "c", "d"]
+        report = [0, 1, 0, 1]
+        demand = [0, 1, 1, 0]
+        joint = joint_pattern(carrier, report, demand)
+        meet = meet_partitions(kernel_pattern(carrier, report),
+                               kernel_pattern(carrier, demand))
+        self.assertEqual(joint, meet)
+        self.assertEqual(joint, (("a",), ("b",), ("c",), ("d",)))
 
     def test_joint_pattern_is_least_repair(self):
         carrier = ["a", "b", "c", "d"]
         report = [0, 0, 1, 1]
         demand = [0, 1, 0, 1]
         joint = joint_pattern(carrier, report, demand)
-        self.assertEqual(joint, (("a",), ("b",), ("c",), ("d",)))
-        # Least: joint refines each kernel, and equals their meet; it does
-        # not split beyond the pair (here report alone merges a/b, demand
-        # alone merges a/c, joint separates exactly those).
-        self.assertEqual(
-            joint,
-            meet_partitions(kernel_pattern(carrier, report),
-                            kernel_pattern(carrier, demand)))
+        self.assertTrue(partition_refines(
+            joint, kernel_pattern(carrier, report)))
+        self.assertTrue(partition_refines(
+            joint, kernel_pattern(carrier, demand)))
         coarser = joint_pattern(carrier, report, [0, 0, 0, 0])
         self.assertEqual(coarser, kernel_pattern(carrier, report))
 
-    def test_meet_partitions_refuses_mismatched_carriers(self):
-        with self.assertRaises(RefusalError):
-            meet_partitions((("a",), ("b",)), (("a",), ("c",)))
-        with self.assertRaises(RefusalError):
-            meet_partitions((("a", "a"),), (("a",),))
+    def test_meet_partitions_malformed_refused(self):
+        for left, right in [
+                ((("a",), ("b",)), (("a",), ("c",))),
+                ((("a", "a"),), (("a",),)),
+                ([["a"], 123], [["a"]]),
+                ("ab", [["a"], ["b"]]),
+                ([["a"], []], [["a"]]),
+                (None, [["a"]]),
+                ([["a"], ["a"]], [["a"]]),
+        ]:
+            with self.assertRaises(RefusalError) as caught:
+                meet_partitions(left, right)
+            self.assertEqual(caught.exception.code, "invalid-partition",
+                             (left, right))
 
     def test_factors_with_decoder(self):
         result = factors_finite(["a", "b", "c"], [0, 1, 0],
                                 ["even", "odd", "even"])
         self.assertTrue(result)
         self.assertTrue(result.factors)
+        self.assertFalse(result.vacuous)
         self.assertEqual(result.decoder, {0: "even", 1: "odd"})
+        self.assertEqual(result.decoder[0], "even")
         self.assertIsNone(result.obstruction_pair)
 
-    def test_factors_obstruction_pair(self):
+    def test_factors_decoder_typed_collisions(self):
+        # Regressions: bool/int, Fraction/int, unhashable vs its JSON.
+        result = factors_finite(["a", "b"], [True, 1], ["X", "Y"])
+        self.assertTrue(result.factors)
+        self.assertEqual(result.decoder[True], "X")
+        self.assertEqual(result.decoder[1], "Y")
+        self.assertEqual(len(result.decoder), 2)
+        result = factors_finite(["a", "b"], [Fraction(1, 1), 1], ["X", "Y"])
+        self.assertEqual(result.decoder[Fraction(1, 1)], "X")
+        self.assertEqual(result.decoder[1], "Y")
+        result = factors_finite(["a", "b"], [["x"], '["x"]'], ["X", "Y"])
+        self.assertEqual(result.decoder[["x"]], "X")
+        self.assertEqual(result.decoder['["x"]'], "Y")
+        result = factors_finite(["a", "b"], [(1, 2), [1, 2]], ["X", "Y"])
+        self.assertEqual(result.decoder[(1, 2)], "X")
+        self.assertEqual(result.decoder[[1, 2]], "Y")
+        # And a genuine collision under typed equality obstructs.
+        result = factors_finite(["a", "b"], [True, True], ["X", "Y"])
+        self.assertFalse(result.factors)
+
+    def test_decoder_immutable_and_undefined_refused(self):
+        decoder = Decoder([(["x"], [1]), (True, "t"), (1, "one")])
+        self.assertEqual(decoder[["x"]], [1])
+        returned = decoder[["x"]]
+        returned.append(2)
+        self.assertEqual(decoder[["x"]], [1])
+        with self.assertRaises(TypeError):
+            decoder[["y"]] = 3
+        with self.assertRaises(RefusalError) as caught:
+            decoder.decode("absent")
+        self.assertEqual(caught.exception.code, "decoder-undefined")
+        self.assertIn(True, decoder)
+        self.assertIn(1, decoder)
+
+    def test_factors_obstruction_pair_checked(self):
         result = factors_finite(["a", "b", "c"], [0, 0, 1],
                                 ["x", "y", "x"], demand_class="label")
         self.assertFalse(result)
@@ -364,49 +739,141 @@ class FiniteKernelTests(unittest.TestCase):
         self.assertEqual(result.obstruction_pair, ("a", "b"))
         self.assertEqual(result.obstruction.demand_class, "label")
         self.assertEqual(result.obstruction.left, "a")
+        self.assertTrue(result.obstruction.checked)
+        self.assertEqual(result.obstruction.status, "checked-finite")
 
-    def test_factors_empty_carrier_refused(self):
-        with self.assertRaises(RefusalError) as caught:
-            factors_finite([], [], [])
-        self.assertEqual(caught.exception.code, "empty-carrier")
+    def test_factors_empty_carrier_vacuous(self):
+        result = factors_finite([], [], [])
+        self.assertTrue(result.factors)
+        self.assertTrue(result.vacuous)
+        self.assertEqual(len(result.decoder), 0)
+        self.assertIsNone(result.obstruction)
 
-    def test_carrier_bound_and_duplicates_refused(self):
+    def test_carrier_malformed_bound_and_duplicates_refused(self):
         with self.assertRaises(RefusalError) as caught:
             kernel_pattern(list(range(10001)), [0] * 10001)
         self.assertEqual(caught.exception.code, "carrier-too-large")
         with self.assertRaises(RefusalError) as caught:
             kernel_pattern(["a", "a"], [0, 1])
         self.assertEqual(caught.exception.code, "duplicate-carrier-element")
+        # True and 1 are canonically distinct carrier elements.
+        self.assertEqual(len(kernel_pattern([True, 1], [0, 0])), 1)
+        for bad_carrier in (None, "ab", {"a": 1}, {"a", "b"}, 3):
+            with self.assertRaises(RefusalError) as caught:
+                kernel_pattern(bad_carrier, [])
+            self.assertEqual(caught.exception.code, "invalid-carrier",
+                             bad_carrier)
         with self.assertRaises(RefusalError):
             kernel_pattern(["a", "b"], [0])
-
-    def test_float_report_value_refused(self):
-        with self.assertRaises(RefusalError):
+        with self.assertRaises(RefusalError) as caught:
             kernel_pattern(["a"], [0.5])
+        self.assertEqual(caught.exception.code, "float-refused")
+        with self.assertRaises(RefusalError) as caught:
+            kernel_pattern(["a"], lambda x: 1 / 0)
+        self.assertEqual(caught.exception.code, "report-evaluation-failed")
+
+    def test_exhaustive_boolean_carriers_1_to_4(self):
+        """All Boolean report/demand assignments, carrier sizes 1..4:
+        sum 4^n = 4+16+64+256 = 340 cases.  Joint refines both kernels,
+        is the coarsest common refinement, equals their meet exactly,
+        and factors yields a valid decoder or a valid checked
+        obstruction."""
+        checked_cases = 0
+        for n in range(1, 5):
+            carrier = [f"x{i}" for i in range(n)]
+            for report in itertools.product([0, 1], repeat=n):
+                for demand in itertools.product([0, 1], repeat=n):
+                    checked_cases += 1
+                    report_kernel = kernel_pattern(carrier, list(report))
+                    demand_kernel = kernel_pattern(carrier, list(demand))
+                    joint = joint_pattern(carrier, list(report), list(demand))
+                    self.assertEqual(
+                        joint, meet_partitions(report_kernel, demand_kernel))
+                    self.assertTrue(partition_refines(joint, report_kernel))
+                    self.assertTrue(partition_refines(joint, demand_kernel))
+                    # Coarsest: any pair joint separates is separated by
+                    # report or demand; any pair neither separates, joint
+                    # keeps together.
+                    joint_block = {}
+                    for idx, block in enumerate(joint):
+                        for element in block:
+                            joint_block[element] = idx
+                    for i in range(n):
+                        for j in range(n):
+                            same_joint = (joint_block[carrier[i]]
+                                          == joint_block[carrier[j]])
+                            self.assertEqual(
+                                same_joint,
+                                report[i] == report[j]
+                                and demand[i] == demand[j])
+                    result = factors_finite(carrier, list(report),
+                                            list(demand))
+                    if result.factors:
+                        for i in range(n):
+                            self.assertEqual(
+                                result.decoder[report[i]], demand[i])
+                    else:
+                        a, b = result.obstruction_pair
+                        i, j = carrier.index(a), carrier.index(b)
+                        self.assertNotEqual(a, b)
+                        self.assertEqual(report[i], report[j])
+                        self.assertNotEqual(demand[i], demand[j])
+                        self.assertTrue(result.obstruction.checked)
+        self.assertEqual(checked_cases, 340)
 
 
 class CostTests(unittest.TestCase):
-    def test_cost_vector_stays_a_vector(self):
+    def test_cost_vector_stays_a_vector_declared(self):
         vector = cost_vector(complete_transport(), generator_cost=7,
                              substitution_cost=11)
         self.assertEqual(vector, CostVector(3, 2, 5, 7, 11))
         self.assertEqual(vector.as_tuple(), (3, 2, 5, 7, 11))
         self.assertFalse(hasattr(vector, "total"))
+        account = cost_account(complete_transport(), generator_cost=7,
+                               substitution_cost=11, denominator=8,
+                               presentation="declared-presentation-v1")
+        self.assertEqual(account.status, "declared-not-measured")
+        self.assertTrue(account.shape_complete)
+        self.assertEqual(account.denominator, 8)
+        self.assertFalse(account.zero_declared)
 
-    def test_exact_ratio_reduced(self):
+    def test_declared_costs_available_for_incomplete_record(self):
+        # Declared costs are not gated on shape completeness, and shape
+        # completeness does not verify them.
+        incomplete = complete_transport(residuals=None)
+        self.assertFalse(incomplete.shape_complete)
+        self.assertEqual(cost_vector(incomplete), CostVector(3, 2, 5, 0, 0))
+        account = cost_account(incomplete)
+        self.assertFalse(account.shape_complete)
+        self.assertEqual(account.status, "declared-not-measured")
+        self.assertEqual(declared_collection_ratio(incomplete, 10),
+                         Fraction(1, 1))
+
+    def test_exact_declared_ratio_reduced(self):
         record = complete_transport()  # 3 + 2 + 5, plus 7 + 11 = 28
         ratio = collection_ratio(record, 8, generator_cost=7,
                                  substitution_cost=11)
         self.assertEqual(ratio, Fraction(7, 2))
+        self.assertIsInstance(ratio, Fraction)
         self.assertEqual(ratio_exact(record, 8, generator_cost=7,
                                      substitution_cost=11), [7, 2])
 
-    def test_ratio_refuses_incomplete_transport(self):
-        with self.assertRaises(RefusalError) as caught:
-            collection_ratio(complete_transport(residuals=None), 8)
-        self.assertEqual(caught.exception.code, "incomplete-transport")
-        with self.assertRaises(RefusalError):
-            cost_vector(complete_transport(axioms=("sorryAx",)))
+    def test_ratio_carries_different_information_than_vector(self):
+        left = complete_transport(adapter_cost=10, residual_cost=0,
+                                  certificate_cost=0)
+        right = complete_transport(adapter_cost=0, residual_cost=0,
+                                   certificate_cost=10)
+        self.assertNotEqual(cost_vector(left), cost_vector(right))
+        self.assertEqual(collection_ratio(left, 10),
+                         collection_ratio(right, 10))
+
+    def test_zero_declared_costs_do_not_establish_cost_free(self):
+        record = complete_transport(adapter_cost=0, residual_cost=0,
+                                    certificate_cost=0)
+        account = cost_account(record)
+        self.assertTrue(account.zero_declared)
+        self.assertEqual(account.status, "declared-not-measured")
+        self.assertEqual(collection_ratio(record, 10), Fraction(0, 1))
 
     def test_ratio_refuses_zero_bool_and_float_denominator(self):
         for bad in (0, -3, True, 2.0):
@@ -414,25 +881,349 @@ class CostTests(unittest.TestCase):
                 collection_ratio(complete_transport(), bad)
             self.assertEqual(caught.exception.code, "invalid-denominator")
 
-    def test_cost_vector_refuses_bool_cost(self):
+    def test_cost_vector_refuses_bool_and_float_cost(self):
         with self.assertRaises(RefusalError):
             CostVector(adapter=True, residual=0, certificate=0,
                        generator=0, substitution=0)
         with self.assertRaises(RefusalError):
+            CostVector(adapter=1.5, residual=0, certificate=0,
+                       generator=0, substitution=0)
+        with self.assertRaises(RefusalError):
             cost_vector(complete_transport(), generator_cost=-1)
+        with self.assertRaises(RefusalError):
+            cost_vector(complete_transport(adapter_cost=1.5))
 
 
-class CanonicalizeTests(unittest.TestCase):
-    def test_canonicalize_exact_data_only(self):
-        self.assertEqual(canonicalize({"b": (1, 2), "a": Fraction(3, 4)}),
-                         {"a": ["fraction", 3, 4], "b": [1, 2]})
-        # Bool and int canonicalize to distinct JSON (true vs 1).
-        from aleph_ir.transport_ir import canonical_json
-        self.assertNotEqual(canonical_json(True), canonical_json(1))
-        with self.assertRaises(RefusalError):
-            canonicalize({1: "non-string key"})
-        with self.assertRaises(RefusalError):
-            canonicalize({"x"})
+HUGE = 10 ** 5000
+
+
+class AuditDefectRepairTests(unittest.TestCase):
+    """D1-D5 audit defects: huge ints, proposed-with-carrier routing,
+    inadmissible equality, Decoder.get / result invariants, and bounds
+    before materialization with witness-only evaluation."""
+
+    # -- D1: huge integers refuse stably, never bare ValueError --------
+    def test_huge_int_canonical_refusal_and_boundary(self):
+        for value in (HUGE, -HUGE, [HUGE], {"k": HUGE}, (HUGE,),
+                      Fraction(HUGE, 3), Fraction(3, HUGE),
+                      {HUGE: "non-string huge key"}):
+            with self.assertRaises(RefusalError) as caught:
+                canonical_json(value)
+            self.assertIn(caught.exception.code,
+                          ("value-too-large", "non-string-key"), type(value))
+        with self.assertRaises(RefusalError) as caught:
+            canonical_json(HUGE)
+        self.assertEqual(caught.exception.code, "value-too-large")
+        # Boundary: exactly MAX bits admitted, one bit more refused.
+        admitted = 2 ** MAX_CANONICAL_INT_BITS - 1
+        self.assertEqual(canonicalize(admitted), ["int", admitted])
+        self.assertTrue(canonical_json(admitted))
+        with self.assertRaises(RefusalError) as caught:
+            canonicalize(2 ** MAX_CANONICAL_INT_BITS)
+        self.assertEqual(caught.exception.code, "value-too-large")
+
+    def test_huge_int_report_carrier_adapter_cost(self):
+        with self.assertRaises(RefusalError) as caught:
+            make_obstruction(report_left=HUGE, report_right=HUGE,
+                             demand_left=1, demand_right=2,
+                             demand_class="d", scope="s")
+        self.assertEqual(caught.exception.code, "value-too-large")
+        with self.assertRaises(RefusalError) as caught:
+            make_obstruction(report_left="r", report_right="r",
+                             demand_left=Fraction(HUGE, 1), demand_right=2,
+                             demand_class="d", scope="s")
+        self.assertEqual(caught.exception.code, "value-too-large")
+        for carrier, report in (([HUGE], [0]), (["a"], [HUGE])):
+            with self.assertRaises(RefusalError) as caught:
+                kernel_pattern(carrier, report)
+            self.assertEqual(caught.exception.code, "value-too-large")
+        # Adapter: recorded inadmissible, refused by taxonomy, no key,
+        # and crucially not shape-complete.
+        record = complete_transport(adapter_tree=["app", HUGE])
+        self.assertIn("invalid-adapter", record.refusals())
+        self.assertFalse(record.shape_complete)
+        with self.assertRaises(RefusalError) as caught:
+            record.content_key()
+        self.assertEqual(caught.exception.code, "not-content-addressable")
+        # Cost: same discipline; direct cost APIs say value-too-large.
+        record = complete_transport(adapter_cost=HUGE)
+        self.assertIn("invalid-cost:adapter_cost", record.refusals())
+        self.assertFalse(record.shape_complete)
+        with self.assertRaises(RefusalError) as caught:
+            record.content_key()
+        self.assertEqual(caught.exception.code, "not-content-addressable")
+        for build in (
+                lambda: CostVector(HUGE, 0, 0, 0, 0),
+                lambda: cost_vector(record),
+                lambda: cost_vector(complete_transport(),
+                                    generator_cost=HUGE),
+                lambda: collection_ratio(complete_transport(), HUGE),
+                lambda: cost_account(complete_transport(), denominator=HUGE),
+        ):
+            with self.assertRaises(RefusalError) as caught:
+                build()
+            self.assertEqual(caught.exception.code, "value-too-large")
+
+    def test_subclass_identification_with_bases(self):
+        # Documented equivalence: subclass identity is not recorded.
+        class Colour(enum.IntEnum):
+            RED = 1
+
+        class Word(str):
+            pass
+
+        class Bag(list):
+            pass
+
+        class Table(dict):
+            pass
+
+        class Ratio(Fraction):
+            pass
+
+        point = namedtuple("Point", ["x", "y"])(1, 2)
+        self.assertTrue(canonical_equal(Colour.RED, 1))
+        self.assertTrue(canonical_equal(Word("a"), "a"))
+        self.assertTrue(canonical_equal(Bag([1]), [1]))
+        self.assertTrue(canonical_equal(point, (1, 2)))
+        self.assertTrue(canonical_equal(Table(a=1), {"a": 1}))
+        self.assertTrue(canonical_equal(Ratio(1, 2), Fraction(1, 2)))
+        # ...while base-type distinctions remain.
+        self.assertFalse(canonical_equal(Colour.RED, True))
+        self.assertFalse(canonical_equal(Bag([1]), (1,)))
+        # Snapshots thaw as base types.
+        record = make_obstruction(
+            report_left=Colour.RED, report_right=1,
+            demand_left=Bag([1]), demand_right=[2],
+            demand_class="d", scope="s")
+        self.assertIs(type(record.report_left), int)
+        self.assertIs(type(record.demand_left), list)
+
+    # -- D2: proposed-with-carrier, explicit mode, no downgrade --------
+    def test_route_proposed_with_carrier_ghost_witnesses(self):
+        failed = complete_transport(residuals=None)
+        for kwargs in ({}, {"mode": "proposed"}):
+            proposed = route_failed_transport(
+                failed, report_left="r", report_right="r",
+                demand_left=1, demand_right=2, left="a", right="b",
+                carrier=["a", "b"], demand_class="d", scope="s", **kwargs)
+            self.assertEqual(proposed.status, "claimed")
+            self.assertFalse(proposed.checked)
+            self.assertEqual(proposed.transport_content_key,
+                             failed.content_key())
+        # Ghost witnesses are checked against the carrier.
+        with self.assertRaises(RefusalError) as caught:
+            route_failed_transport(
+                failed, report_left="r", report_right="r",
+                demand_left=1, demand_right=2, left="ghost", right="b",
+                carrier=["a", "b"], demand_class="d", scope="s")
+        self.assertEqual(caught.exception.code, "witness-not-in-carrier")
+        with self.assertRaises(RefusalError) as caught:
+            route_failed_transport(
+                failed, report_left="r", report_right="r",
+                demand_left=1, demand_right=2,
+                carrier=["a", "b"], demand_class="d", scope="s")
+        self.assertEqual(caught.exception.code, "missing-witness")
+
+    def test_route_partial_checked_never_downgrades(self):
+        failed = complete_transport(residuals=None)
+        claimed = dict(report_left="r", report_right="r",
+                       demand_left=1, demand_right=2)
+        cases = [
+            # Partial checked maps + claimed values: ambiguous, not a
+            # silent proposed downgrade.
+            (dict(carrier=["a", "b"], report=[0, 0], left="a", right="b",
+                  **claimed), "ambiguous-route-input"),
+            # Full checked inputs + claimed values: ambiguous.
+            (dict(carrier=["a", "b"], report=[0, 0], demand=[1, 2],
+                  left="a", right="b", **claimed), "ambiguous-route-input"),
+            # Explicit proposed with maps / explicit checked with claimed.
+            (dict(mode="proposed", report=[0, 0], **claimed),
+             "ambiguous-route-input"),
+            (dict(mode="checked", carrier=["a", "b"], report=[0, 0],
+                  demand=[1, 2], left="a", right="b", **claimed),
+             "ambiguous-route-input"),
+            # Partial checked, no claimed values: incomplete.
+            (dict(carrier=["a", "b"], report=[0, 0], left="a", right="b"),
+             "incomplete-checked-obstruction-input"),
+            (dict(report=[0, 0], demand=[1, 2], left="a", right="b"),
+             "incomplete-checked-obstruction-input"),
+            (dict(mode="sideways", **claimed), "invalid-route-mode"),
+        ]
+        for kwargs, code in cases:
+            with self.assertRaises(RefusalError) as caught:
+                route_failed_transport(failed, demand_class="d", scope="s",
+                                       **kwargs)
+            self.assertEqual(caught.exception.code, code, kwargs)
+        # Explicit checked mode, clean inputs, still checks.
+        checked = route_failed_transport(
+            failed, mode="checked", carrier=["a", "b"], report=[0, 0],
+            demand=[1, 2], left="a", right="b",
+            demand_class="d", scope="s")
+        self.assertTrue(checked.checked)
+
+    # -- D3: inadmissible records are not equal -------------------------
+    def test_inadmissible_records_compare_equal_only_to_themselves(self):
+        cyclic = []
+        cyclic.append(cyclic)
+        cyclic_record = complete_transport(adapter_tree=cyclic)
+        cyclic_again = complete_transport(adapter_tree=cyclic)
+        float_record = complete_transport(adapter_tree=[0.5])
+        huge_record = complete_transport(adapter_cost=HUGE)
+        self.assertEqual(cyclic_record, cyclic_record)  # identity
+        self.assertNotEqual(cyclic_record, float_record)
+        self.assertNotEqual(cyclic_record, cyclic_again)
+        self.assertNotEqual(cyclic_record, huge_record)
+        self.assertNotEqual(cyclic_record, complete_transport())
+        self.assertEqual(complete_transport(), complete_transport())
+        self.assertNotEqual(complete_transport(), "not a record")
+
+    # -- D4: Decoder.get and result/account invariants ------------------
+    def test_decoder_get_returns_default_for_missing(self):
+        decoder = Decoder([(["x"], 1), (True, "t"), (1, "one")])
+        self.assertEqual(decoder.get(["x"]), 1)
+        self.assertEqual(decoder.get(True), "t")
+        self.assertIsNone(decoder.get("absent"))
+        self.assertIsNone(decoder.get(["absent"]))
+        self.assertEqual(decoder.get("absent", "fallback"), "fallback")
+        # Inadmissible keys refuse stably; malformed is not missing.
+        with self.assertRaises(RefusalError) as caught:
+            decoder.get(0.5)
+        self.assertEqual(caught.exception.code, "float-refused")
+        with self.assertRaises(RefusalError) as caught:
+            decoder.get(HUGE)
+        self.assertEqual(caught.exception.code, "value-too-large")
+
+    def test_factors_result_invariants_enforced(self):
+        factoring = factors_finite(["a", "b"], [0, 1], ["x", "y"])
+        self.assertEqual(
+            FactorsResult(factors=True, decoder=factoring.decoder),
+            factoring)
+        self.assertTrue(FactorsResult(factors=True, decoder=Decoder(),
+                                      vacuous=True).vacuous)
+        obstructed = factors_finite(["a", "b"], [0, 0], ["x", "y"])
+        self.assertEqual(
+            FactorsResult(factors=False,
+                          obstruction_pair=obstructed.obstruction_pair,
+                          obstruction=obstructed.obstruction),
+            obstructed)
+        claimed = make_obstruction(report_left="r", report_right="r",
+                                   demand_left=1, demand_right=2,
+                                   demand_class="d", scope="s",
+                                   left="a", right="b")
+        invalid = [
+            dict(factors=True, decoder=factoring.decoder,
+                 obstruction=obstructed.obstruction,
+                 obstruction_pair=obstructed.obstruction_pair),
+            dict(factors=True, obstruction=obstructed.obstruction,
+                 obstruction_pair=obstructed.obstruction_pair),
+            dict(factors=False, decoder=factoring.decoder),
+            dict(factors=True),
+            dict(factors=False),
+            dict(factors=1, decoder=factoring.decoder),
+            dict(factors=True, decoder=factoring.decoder, vacuous=True),
+            dict(factors=True, decoder=Decoder(), vacuous=False),
+            dict(factors=False, obstruction=obstructed.obstruction,
+                 obstruction_pair=("b", "a")),
+            dict(factors=False, obstruction=obstructed.obstruction,
+                 obstruction_pair=["a", "b"]),
+            dict(factors=False, obstruction=claimed,
+                 obstruction_pair=("a", "b")),
+            dict(factors=True, decoder={"not": "a decoder"}),
+        ]
+        for kwargs in invalid:
+            with self.assertRaises(RefusalError) as caught:
+                FactorsResult(**kwargs)
+            self.assertEqual(caught.exception.code,
+                             "invalid-factors-result", kwargs)
+
+    def test_cost_account_invariants_enforced(self):
+        vector = CostVector(3, 2, 5, 0, 0)
+        account = CostAccount(vector=vector)
+        self.assertEqual(account.status, "declared-not-measured")
+        for status in ("measured", "verified", "", None, 1):
+            with self.assertRaises(RefusalError) as caught:
+                CostAccount(vector=vector, status=status)
+            self.assertEqual(caught.exception.code, "invalid-cost-status")
+        invalid = [
+            (dict(vector=(3, 2, 5, 0, 0)), "invalid-cost-account"),
+            (dict(vector=vector, shape_complete=1), "invalid-cost-account"),
+            (dict(vector=vector, presentation=""), "invalid-presentation"),
+            (dict(vector=vector, denominator=0), "invalid-denominator"),
+            (dict(vector=vector, denominator=HUGE), "value-too-large"),
+        ]
+        for kwargs, code in invalid:
+            with self.assertRaises(RefusalError) as caught:
+                CostAccount(**kwargs)
+            self.assertEqual(caught.exception.code, code, kwargs)
+
+    # -- D5: bounds before materialization, witness-only evaluation ----
+    def test_carrier_range_bound_before_materialization(self):
+        for carrier in (range(10 ** 12), range(0, HUGE), range(HUGE, 0, -1),
+                        list(range(10001))):
+            with self.assertRaises(RefusalError) as caught:
+                kernel_pattern(carrier, [])
+            self.assertEqual(caught.exception.code, "carrier-too-large")
+        with self.assertRaises(RefusalError) as caught:
+            kernel_pattern(["a"], range(10 ** 12))
+        self.assertEqual(caught.exception.code, "values-length-mismatch")
+        # In-bound range carriers/values still work.
+        self.assertEqual(kernel_pattern(range(3), range(3)),
+                         ((0,), (1,), (2,)))
+
+    def test_partition_total_bound_before_snapshotting(self):
+        # Float elements would refuse float-refused if snapshotted first;
+        # the total bound must refuse first, by length alone.
+        over = [[0.5] * 10001]
+        with self.assertRaises(RefusalError) as caught:
+            meet_partitions(over, over)
+        self.assertEqual(caught.exception.code, "carrier-too-large")
+        many_blocks = [[i] for i in range(10001)]
+        with self.assertRaises(RefusalError) as caught:
+            partition_refines(many_blocks, many_blocks)
+        self.assertEqual(caught.exception.code, "carrier-too-large")
+        with self.assertRaises(RefusalError) as caught:
+            meet_partitions([[0.5]], [[0.5]])
+        self.assertEqual(caught.exception.code, "float-refused")
+
+    def test_checked_obstruction_evaluates_only_witnesses(self):
+        carrier = ["a", "b", "c"]
+        calls = []
+
+        def report(x):
+            calls.append(("report", x))
+            if x == "c":
+                raise RuntimeError("non-witness explosion")
+            return 0
+
+        def demand(x):
+            calls.append(("demand", x))
+            if x == "c":
+                raise RuntimeError("non-witness explosion")
+            return {"a": 1, "b": 2}[x]
+
+        checked = make_checked_obstruction(
+            carrier, report, demand, left="a", right="b")
+        self.assertTrue(checked.checked)
+        self.assertEqual({x for _, x in calls}, {"a", "b"})
+        # Inadmissible sequence values at non-witnesses are not read.
+        checked = make_checked_obstruction(
+            carrier, [0, 0, 0.5], [1, 2, HUGE], left="a", right="b")
+        self.assertEqual((checked.demand_left, checked.demand_right), (1, 2))
+        # Raising / inadmissible at a witness still refuses stably.
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(
+                carrier, report, lambda x: 1 / 0, left="a", right="b")
+        self.assertEqual(caught.exception.code, "demand-evaluation-failed")
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(
+                carrier, [HUGE, HUGE, 0], [1, 2, 3], left="a", right="b")
+        self.assertEqual(caught.exception.code, "value-too-large")
+        # Sequence alignment is still required.
+        with self.assertRaises(RefusalError) as caught:
+            make_checked_obstruction(
+                carrier, [0, 0], [1, 2, 3], left="a", right="b")
+        self.assertEqual(caught.exception.code, "values-length-mismatch")
 
 
 if __name__ == "__main__":
