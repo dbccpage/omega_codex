@@ -1,1 +1,0 @@
-{"current_engine":{"detail":"function() argument 'code' must be code, not str","exception":"TypeError","status":"REPRODUCTION_GAP"},"model_accuracy":null,"preserved_dossier_audits":[],"status":"DEMO_EXECUTED"}

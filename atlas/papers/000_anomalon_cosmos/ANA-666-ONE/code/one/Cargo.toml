@@ -1,8 +1,0 @@
-[package]
-name = "one_reading"
-version = "0.1.0"
-edition = "2021"
-publish = false
-description = "Host check that listed encodings of One reintroduce a refused item."
-
-[dependencies]
