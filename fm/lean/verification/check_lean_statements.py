@@ -25,7 +25,7 @@ _HOLE = re.compile(r"uses\s+[`']?sorry[`']?|sorryAx")
 TARGETS = (
     REPO / "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
     REPO / "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
-    REPO / "fm/aleph_ir/pilot/evidence/Bridge.lean",
+    REPO / "omega_engine_one_aleph_ir/pilot/evidence/Bridge.lean",
     REPO / "fm/lean/Aleph/1.1.0.0.99.LggrIDefectMoments.lean",
     REPO / "fm/lean/Aleph/1.1.0.0.107.LggrINgdExposure.lean",
 )

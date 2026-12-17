@@ -37,7 +37,7 @@ A filename inside a labeled section is the preserved wording of that source. It 
 
 ## Current contract
 
-Source of these overrides: the review of PR #1294 and of the ideas_v001 proposal. `_ow/new 11.md` was removed. The overrides govern the checks in `fm/aleph_ir/aleph_ir/distinction_contract.py`. They do not rewrite the labeled sections.
+Source of these overrides: the review of PR #1294 and of the ideas_v001 proposal. `_ow/new 11.md` was removed. The overrides govern the checks in `omega_engine_one_aleph_ir/aleph_ir/distinction_contract.py`. They do not rewrite the labeled sections.
 
 - A conflicting successor or a conflicting report is kept as an obstruction. It is not chosen by the smaller digest or the larger report id. Digest-order selection is rejected.
 - Syntax, occurrence, and judgment stay distinct. `bvar 0` under a `Nat` binder and `bvar 0` under a `Bool` binder share one syntax identity and are two judgments.
@@ -2530,7 +2530,7 @@ The text in this section is the note formerly stored under `docs/` as its own fi
 
 # MUSE-IR-005 · Let the mathematics develop Aleph
 
-Grok, work in [dbccpage/omega_codex](https://github.com/dbccpage/omega_codex), starting in [fm/aleph_ir](https://github.com/dbccpage/omega_codex/tree/main/fm/aleph_ir). Review the implementation adversarially, repair it, refactor it, and run it against as much of the actual Lean corpus as you can. Build a system that can take another 20,000 files incrementally. Deliver working code, mathematics, measured runs and replayable evidence. Continue past the review and the first successful example.
+Grok, work in [dbccpage/omega_codex](https://github.com/dbccpage/omega_codex), starting in [omega_engine_one_aleph_ir](https://github.com/dbccpage/omega_codex/tree/main/omega_engine_one_aleph_ir). Review the implementation adversarially, repair it, refactor it, and run it against as much of the actual Lean corpus as you can. Build a system that can take another 20,000 files incrementally. Deliver working code, mathematics, measured runs and replayable evidence. Continue past the review and the first successful example.
 
 My long-horizon question is whether **one rule can explain where structure comes from and why it takes the form it does**, ultimately including physical reality. You may discover that the proposed rule fails. I want the smallest failure as much as I want the strongest surviving theorem.
 
@@ -2563,9 +2563,9 @@ Read the code behind these claims. Build an owner map before adding definitions.
 
 | Existing work | What to recover or challenge |
 | --- | --- |
-| `fm/aleph_ir/{README,IMPLEMENTATION_STATUS,CLAIM_LEDGER,REMEDIATION_LOG}.md` and `tests/` | Scope of the 39-file pilot, regressions, skips, schema versions and unresolved claims. |
+| `omega_engine_one_aleph_ir/{README,IMPLEMENTATION_STATUS,CLAIM_LEDGER,REMEDIATION_LOG}.md` and `tests/` | Scope of the 39-file pilot, regressions, skips, schema versions and unresolved claims. |
 | `aleph_ir/{inventory,ir,index,schemas,detect,verify,evaluate,obstruction,refine}.py`, `lean/ExportIR.lean`, `llr/` under the project | Follow one declaration through every layer. Find lost terms, incompatible joins, false promotions, memory growth and stale evidence. Keep the independent LLR oracle. |
-| `fm/aleph_ir/distinctions/` | CP2 owns finite quotient receipts and the independent checker. CP3 owns the marked-word result. CP4 uses CP2. Reconcile overlaps with `refine.py` without collapsing rejection, self-loop, absorbing-state and refusal semantics. |
+| `omega_engine_one_aleph_ir/distinctions/` | CP2 owns finite quotient receipts and the independent checker. CP3 owns the marked-word result. CP4 uses CP2. Reconcile overlaps with `refine.py` without collapsing rejection, self-loop, absorbing-state and refusal semantics. |
 | `fm/lean/Math/OmegaCodex/{Presentation,ReadoutDescent}.lean` | Inspect `Same`, `Compression.kernel_le_behavioral`, `kernelComparison_unique`, `quotient_coarsest_of_section`, `decideSame`, and modular descent. Locate today's buildable owners and verify imports. |
 | `fm/lean/Aleph/0.0.0.0.4.Refinement.lean`, `0.2.4.0.20.ThreePointMapInvalidation.lean`, `0.2.4.0.1.ClosureContinuation.lean` | Compare a joint report, a repaired observation that breaks an old map, and restoration of that map. Respect the documented incompatible import environments. |
 | `_ow/aleph/ALEPH_DEVELOPED.md`, `_ow/AlephPilot/`, `fm/lean/Aleph/Woland/` | Recover earlier arguments, open questions and reusable results. Treat archives as historical evidence. |
@@ -2577,17 +2577,17 @@ Do not spend the campaign reimplementing a known quotient or renaming existing m
 Run the existing Python suites, pilot checks and applicable pinned Lean checks. Record commands, exact versions, failures, skips and missing inputs. Start with these commands and the remainder of the two project READMEs.
 
 ```sh
-(cd fm/aleph_ir && python3 -m unittest discover -s tests)
-(cd fm/aleph_ir && python3 tests/run_regression.py)
-python3 fm/aleph_ir/distinctions/counterexample.py
-python3 fm/aleph_ir/distinctions/cp2/test_cp2.py
-python3 -m unittest discover -s fm/aleph_ir/distinctions/cp3
-python3 fm/aleph_ir/distinctions/cp3/regression.py --heldout
-python3 -m unittest discover -s fm/aleph_ir/distinctions/cp4
-python3 fm/aleph_ir/distinctions/cp4/transfer.py
-python3 fm/aleph_ir/distinctions/cp4/attacks.py
-python3 fm/aleph_ir/distinctions/cp4/run.py
-lean fm/aleph_ir/distinctions/cp3/MarkedPartition.lean
+(cd omega_engine_one_aleph_ir && python3 -m unittest discover -s tests)
+(cd omega_engine_one_aleph_ir && python3 tests/run_regression.py)
+python3 omega_engine_one_aleph_ir/distinctions/counterexample.py
+python3 omega_engine_one_aleph_ir/distinctions/cp2/test_cp2.py
+python3 -m unittest discover -s omega_engine_one_aleph_ir/distinctions/cp3
+python3 omega_engine_one_aleph_ir/distinctions/cp3/regression.py --heldout
+python3 -m unittest discover -s omega_engine_one_aleph_ir/distinctions/cp4
+python3 omega_engine_one_aleph_ir/distinctions/cp4/transfer.py
+python3 omega_engine_one_aleph_ir/distinctions/cp4/attacks.py
+python3 omega_engine_one_aleph_ir/distinctions/cp4/run.py
+lean omega_engine_one_aleph_ir/distinctions/cp3/MarkedPartition.lean
 ```
 
 Triage each exit individually. At the reference snapshot CP2 unittest discovery ran **zero** tests. Direct execution compared 654 systems with 7,425 assertions. Make the real suite run through the normal gate. CP3 held-out P2 predicted 51 classes and found 50. Preserve the original failed prediction and its exit status. Add a separate regression that checks the exact recorded failure, the sole-unprobed-letter boundary, and the corrected result. Never bless an arbitrary nonzero exit.
@@ -2698,9 +2698,9 @@ Question: Are those four numbers hypotheses to record after a future counted sha
 
 ## B4. The name `aleph_ir` and digest-by-depth
 
-Claim: [ideas.md](aleph_ir_notes.md#source-ideas) names a Rust package `aleph_ir`, while `fm/aleph_ir` is already the Python digest package. Digest-by-depth keeps Mathlib outside the Aleph aggregate and does not replace that package with a crate that harvests Mathlib into one pipeline.
+Claim: [ideas.md](aleph_ir_notes.md#source-ideas) names a Rust package `aleph_ir`, while `omega_engine_one_aleph_ir` is already the Python digest package. Digest-by-depth keeps Mathlib outside the Aleph aggregate and does not replace that package with a crate that harvests Mathlib into one pipeline.
 
-Question: What directory and Cargo package name should any later Rust refiner use so it does not occupy `fm/aleph_ir`, and do you confirm that Mathlib remains a supplied root whose modules enter Aleph only as absorbed constructions with a source remainder, never as an `import Mathlib` on `lean_lib Aleph`?
+Question: What directory and Cargo package name should any later Rust refiner use so it does not occupy `omega_engine_one_aleph_ir`, and do you confirm that Mathlib remains a supplied root whose modules enter Aleph only as absorbed constructions with a source remainder, never as an `import Mathlib` on `lean_lib Aleph`?
 
 ## B5. One MDL formula
 
@@ -2719,7 +2719,7 @@ Question: Is the first allowed harvest that Lean 4.33.0 shard, with every `Mathl
 
 AuthorityEffect: None. This note reviews [ideas.md](aleph_ir_notes.md#source-ideas) against [ir_0.md](aleph_ir_notes.md#source-ir-0), [ir_1.md](aleph_ir_notes.md#source-ir-1), [ir_2.md](aleph_ir_notes.md#source-ir-2), [MUSE-IR-005.md](aleph_ir_notes.md#source-muse-ir-005), and the approved digest campaign. Those five notes are sections of [aleph_ir_notes.md](aleph_ir_notes.md). This review does not replace those sections. The next step is to wait for the answers in `ideas_prompts.md`. Do not start the CEGAR crate, the ablation suites, or a full Mathlib build.
 
-The digest campaign still stands. A Math declaration moves through seven depths: inventoried, dependency-resolved, typed, recognized, verified, absorbed, reused. Mathlib stays a supplied Lake root (`mathlib4` at `d13f23b723b8a846827a245b89c10fc7d3f11612`), outside the Aleph aggregate. Lean 4.33.0 (Aleph and the repo root), Lean 4.34.1 (the nested Math package), and Lean 4.35.0 (existing `fm/aleph_ir` evidence) stay distinct toolchains. [ir_0.md](aleph_ir_notes.md#source-ir-0) says to retain LLR as a verified component and to build the broader discovery engine around it. [ir_1.md](aleph_ir_notes.md#source-ir-1) refuses a claim of one globally optimal representation. [ir_2.md](aleph_ir_notes.md#source-ir-2) inventories the corpus before absorption and keeps the sealed Hadamard answer key separate until predictions are committed. [MUSE-IR-005.md](aleph_ir_notes.md#source-muse-ir-005) keeps external mathematics in place.
+The digest campaign still stands. A Math declaration moves through seven depths: inventoried, dependency-resolved, typed, recognized, verified, absorbed, reused. Mathlib stays a supplied Lake root (`mathlib4` at `d13f23b723b8a846827a245b89c10fc7d3f11612`), outside the Aleph aggregate. Lean 4.33.0 (Aleph and the repo root), Lean 4.34.1 (the nested Math package), and Lean 4.35.0 (existing `omega_engine_one_aleph_ir` evidence) stay distinct toolchains. [ir_0.md](aleph_ir_notes.md#source-ir-0) says to retain LLR as a verified component and to build the broader discovery engine around it. [ir_1.md](aleph_ir_notes.md#source-ir-1) refuses a claim of one globally optimal representation. [ir_2.md](aleph_ir_notes.md#source-ir-2) inventories the corpus before absorption and keeps the sealed Hadamard answer key separate until predictions are committed. [MUSE-IR-005.md](aleph_ir_notes.md#source-muse-ir-005) keeps external mathematics in place.
 
 ## What [ideas.md](aleph_ir_notes.md#source-ideas) proposes
 
@@ -2741,7 +2741,7 @@ Each sibling note already requires an executed check before a wider claim, and t
 
 [ir_2.md](aleph_ir_notes.md#source-ir-2) places "Repair scalability, verification and evidence defects" at stage 2, before "Inventory and progressively absorb the 180,000-plus Lean corpus." An unexecuted crate is not that repair. The same note keeps the sealed Hadamard answer key separate until predictions are committed. This review leaves that key sealed and does not use it to stand in for the missing test exit.
 
-[MUSE-IR-005.md](aleph_ir_notes.md#source-muse-ir-005) section 3 says to run the existing Python suites and pinned Lean checks, and to "Record commands, exact versions, failures, skips and missing inputs," starting from `unittest discover`, `tests/run_regression.py`, the distinction scripts, and `lean fm/aleph_ir/distinctions/cp3/MarkedPartition.lean`. The verification notice in [ideas.md](aleph_ir_notes.md#source-ideas) records a missing `cargo test`. That notice is not the section 3 baseline.
+[MUSE-IR-005.md](aleph_ir_notes.md#source-muse-ir-005) section 3 says to run the existing Python suites and pinned Lean checks, and to "Record commands, exact versions, failures, skips and missing inputs," starting from `unittest discover`, `tests/run_regression.py`, the distinction scripts, and `lean omega_engine_one_aleph_ir/distinctions/cp3/MarkedPartition.lean`. The verification notice in [ideas.md](aleph_ir_notes.md#source-ideas) records a missing `cargo test`. That notice is not the section 3 baseline.
 
 Wait until the prompt for B1 is answered. The paste stays evidence inside [ideas.md](aleph_ir_notes.md#source-ideas).
 
@@ -2782,7 +2782,7 @@ Section 4.3 states these bars for one harvested `Expr` shard of the 180,000-file
 
 The same section splits that corpus 70% / 15% / 15% by subject (algebra and order for training, ring theory and category theory held out, measure theory and differential geometry out of domain) and asks for a Lean metaprogram `ablate_env` that unfolds `GaloisConnection`, the algebraic hierarchy, and `Filter`.
 
-No such harvest exists in this review. `fm/lean/Math` on `origin/main` `c3e0477ac3a64f4fbc1470731a8cd021aca1bf06` holds 190,791 `.lean` files and zero paths under `fm/lean/Math/Mathlib`. Mathlib is the Lake pin, not a directory inside Math. The Math package pins Lean 4.34.1. Aleph pins Lean 4.33.0. Prior `fm/aleph_ir` receipts use Lean 4.35.0. A pass bar that needs one elaborated corpus and one compiler cannot be scored against three pins and an unfetched Mathlib root. The four notes already say so, in their own words.
+No such harvest exists in this review. `fm/lean/Math` on `origin/main` `c3e0477ac3a64f4fbc1470731a8cd021aca1bf06` holds 190,791 `.lean` files and zero paths under `fm/lean/Math/Mathlib`. Mathlib is the Lake pin, not a directory inside Math. The Math package pins Lean 4.34.1. Aleph pins Lean 4.33.0. Prior `omega_engine_one_aleph_ir` receipts use Lean 4.35.0. A pass bar that needs one elaborated corpus and one compiler cannot be scored against three pins and an unfetched Mathlib root. The four notes already say so, in their own words.
 
 [ir_0.md](aleph_ir_notes.md#source-ir-0) compiled 32 Aleph files and 7 Math files on Lean 4.33.0 and states: "The pilot is reproducible. The full approximately 190,000-file census remains unperformed." The bars in section 4.3 are written for that unperformed census.
 
@@ -2794,7 +2794,7 @@ No such harvest exists in this review. `fm/lean/Math` on `origin/main` `c3e0477a
 
 ### B4. A new crate named `aleph_ir` collides with the Python package and with digest-by-depth
 
-The crate layout and `Cargo.toml` in [ideas.md](aleph_ir_notes.md#source-ideas) name the package `aleph_ir`. The live digest tool is already `fm/aleph_ir`, a Python 3.12 package (`inventory`, `detect`, `verify`, `obstruction`, `refine`, `index`) plus `lean/ExportIR.lean`. On this Windows tree the directory name `aleph_ir` is the same string as that package.
+The crate layout and `Cargo.toml` in [ideas.md](aleph_ir_notes.md#source-ideas) name the package `aleph_ir`. The live digest tool is already `omega_engine_one_aleph_ir`, a Python 3.12 package (`inventory`, `detect`, `verify`, `obstruction`, `refine`, `index`) plus `lean/ExportIR.lean`. On this Windows tree the directory name `aleph_ir` is the same string as that package.
 
 Digest-by-depth keeps Mathlib outside the Aleph aggregate. Absorbed means a reusable Aleph construction plus a ledger row for the source remainder. Importing Mathlib into `lean_lib Aleph`, or replacing the Python pipeline with this crate, is outside that meaning. [ideas.md](aleph_ir_notes.md#source-ideas) section 1 instead runs one harvester over elaborated kernel expressions for the whole 180,000-file scale and then ablates Mathlib in that same pipeline. Building that crate under the name `aleph_ir` would overturn the campaign. The four notes already assign that name and that home.
 
@@ -2804,7 +2804,7 @@ Digest-by-depth keeps Mathlib outside the Aleph aggregate. Absorbed means a reus
 
 [ir_2.md](aleph_ir_notes.md#source-ir-2) stage 1 is "Adversarially review and refactor Aleph IR." The interesting example in that note is inside the existing inventory, which conflates `A.«B.C»` with `A.B.C`. The assignment starts from that implementation. It does not start by occupying the same name with a new Cargo package.
 
-[MUSE-IR-005.md](aleph_ir_notes.md#source-muse-ir-005) opens with "starting in `fm/aleph_ir`" and lists the Python modules, `lean/ExportIR.lean`, and `llr/` as the work to read before adding definitions. It says: "Do not spend the campaign reimplementing a known quotient or renaming existing mathematics." Section 4 defines Absorbed as "A reusable Aleph construction with checked instantiation and recovery of the precise claim or behavior promised" and requires "the source-specific remainder and every live dependency on the original." It also says "Keep external mathematics in place. Avoid flooding the Aleph aggregate with imports."
+[MUSE-IR-005.md](aleph_ir_notes.md#source-muse-ir-005) opens with "starting in `omega_engine_one_aleph_ir`" and lists the Python modules, `lean/ExportIR.lean`, and `llr/` as the work to read before adding definitions. It says: "Do not spend the campaign reimplementing a known quotient or renaming existing mathematics." Section 4 defines Absorbed as "A reusable Aleph construction with checked instantiation and recovery of the precise claim or behavior promised" and requires "the source-specific remainder and every live dependency on the original." It also says "Keep external mathematics in place. Avoid flooding the Aleph aggregate with imports."
 
 ### B5. The MDL objective is not one formula
 

@@ -5,7 +5,7 @@
 
 Aleph should earn a new representation by showing what a consumer could do with it that the old report made impossible. The smallest convincing result would fit on one page: a declaration supplies a demand, two inputs agree under the old report, a permitted continuation separates them, a checked repair explains both the split and the merges that survive, and a second family uses the repair. An inventory, a small quotient, and a short encoding each answer a different question.
 
-The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `fm/aleph_ir/aleph_ir/component_boundary.py`, and in the production crate `src/aleph/ir`. A source inventory of `fm/lean/Aleph` and of `bignum-main`, measured with the repaired import parser, is recorded at the end, followed by elaboration of the two size-2 pairs on Lean 4.33.0. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
+The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `omega_engine_one_aleph_ir/aleph_ir/component_boundary.py`, and in the production crate `src/aleph/ir`. A source inventory of `fm/lean/Aleph` and of `bignum-main`, measured with the repaired import parser, is recorded at the end, followed by elaboration of the two size-2 pairs on Lean 4.33.0. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
 
 ## A distinction we can explain to a reader
 
@@ -84,11 +84,11 @@ Hold out import families and their dependent leaks before training. Remove alias
 
 ## B4. Keep separate owners
 
-Reserve **`fm/aleph_refiner/`** for a possible Cargo package named **`aleph-refiner`**. This is the proposed location if execution is commissioned. Keep `fm/aleph_ir` as the Python digest and discovery owner. Start from its extractor, inventory, indexed retrieval, Lean replay, LLR and CP2 independent checker. A Rust component would consume immutable manifests and return checked finite proposals through a versioned interface. Its first justification would be a measured bottleneck and agreement with the existing checker.
+Reserve **`fm/aleph_refiner/`** for a possible Cargo package named **`aleph-refiner`**. This is the proposed location if execution is commissioned. Keep `omega_engine_one_aleph_ir` as the Python digest and discovery owner. Start from its extractor, inventory, indexed retrieval, Lean replay, LLR and CP2 independent checker. A Rust component would consume immutable manifests and return checked finite proposals through a versioned interface. Its first justification would be a measured bottleneck and agreement with the existing checker.
 
 Mathlib remains a separately supplied Lake root. An absorbed construction enters Aleph with a checked instantiation, precise recovery claim, source-specific remainder and live dependency list. Keep Mathlib outside `lean_lib Aleph`; wholesale `import Mathlib` would defeat that dependency accounting.
 
-**Commissioned homes.** The application remains `fm/aleph_ir`. Production Rust is the package `aleph-ir` at `src/aleph/ir`. The Lean check lives in this paper's `lean4/`. The earlier proposal of a separate package `fm/aleph_refiner` named `aleph-refiner` is not the location in use.
+**Commissioned homes.** The application remains `omega_engine_one_aleph_ir`. Production Rust is the package `aleph-ir` at `src/aleph/ir`. The Lean check lives in this paper's `lean4/`. The earlier proposal of a separate package `fm/aleph_refiner` named `aleph-refiner` is not the location in use.
 
 ## B5. Freeze one scoring rule and separate its proof obligation
 
@@ -145,7 +145,7 @@ The proposed **Mathlib ablation suites** are a separate future benchmark: A for 
 
 ## Source inventory at 079cb43
 
-The Lean sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. `fm/lean/Aleph` and `fm/lean/External` were clean at that revision. The parser under test is the uncommitted worktree edit of `fm/aleph_ir/aleph_ir/inventory.py`. The pinned toolchain string is `leanprover/lean4:v4.33.0`. No checked toolchain was supplied, and `compile_status` stays `not_attempted`. `classification = ok` means the file was read as Lean source. `src/aleph/ir` was not changed. The scan databases were written outside the repository.
+The Lean sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. `fm/lean/Aleph` and `fm/lean/External` were clean at that revision. The parser under test is the uncommitted worktree edit of `omega_engine_one_aleph_ir/aleph_ir/inventory.py`. The pinned toolchain string is `leanprover/lean4:v4.33.0`. No checked toolchain was supplied, and `compile_status` stays `not_attempted`. `classification = ok` means the file was read as Lean source. `src/aleph/ir` was not changed. The scan databases were written outside the repository.
 
 ### AIR-C07. Import lines and the Aleph source graph
 
@@ -176,7 +176,7 @@ countermodel: In `0.8.6.0.0.ProposalFidelityCore.lean` the prose line `import wi
 
 obstructs: A prose line that merely begins with the word `import` is still seen. `0.4.4.0.8.Breaking.lean` and `1.2.0.0.32.LocalStrategyCapacity.lean` each gain an anomaly from `import.` and `import,`. Their target lists and closure status stay as they were. Block comments are not skipped. The 218 `import all` lines are not yet edges in a rebuilt External inventory, so they do not change the pre-repair union totals. The 99 files under `Aleph/AlephExternal` were not edited, and this scan does not decide whether their module identity is `AlephExternal` or `Aleph.AlephExternal`.
 
-**Lean / Rust / Receipt Pointers** No `lake` build and no change to `src/aleph/ir`. From `fm/aleph_ir`, `py -3.12 -m unittest` on the inventory, fingerprint, contract, production, and remediation modules ran 145 tests. The inventory modules passed. Two failures are outside this parser: `test_remediation_slice_b` compares a `Path` string that uses a backslash on Windows, and a local Lean environment digest left `Init` unresolved.
+**Lean / Rust / Receipt Pointers** No `lake` build and no change to `src/aleph/ir`. From `omega_engine_one_aleph_ir`, `py -3.12 -m unittest` on the inventory, fingerprint, contract, production, and remediation modules ran 145 tests. The inventory modules passed. Two failures are outside this parser: `test_remediation_slice_b` compares a `Path` string that uses a backslash on Windows, and a local Lean environment digest left `Init` unresolved.
 
 ### AIR-C08. Smallest complete source closures
 

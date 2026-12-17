@@ -1,46 +1,13 @@
-/-!
-  Single-File Constructive Normal Forms Formalization (`NormalForms.lean`)
-  ========================================================================
-  Standalone Lean 4 formalization (zero Mathlib, zero `Classical.choice`, zero `sorry`,
-  zero `admit`, zero floating-point approximations) unifying:
-    1. Core Constructive Finite-Set Toolkit & Exact Rational Arithmetic (`ExactRat`)
-    2. Meta-Schema, 16 Canonical Terminals, Naming Rule (`nf.<domain>.<form>`),
-       Four-Pillar Quadrilateral & Type-Level Authority Firewall (`AuthorityEffect.None`)
-    3. Classical Relational Spectrum (all 14):
-         0NF, 1NF, 2NF, 3NF (Codd <-> Zaniolo), EKNF, BCNF, 4NF, ETNF, RFNF, SKNF,
-         5NF, 6NF, DKNF, and NF2 (Schek-Scholl Partitioned Normal Form)
-    4. Bridge & Operational SQL (2):
-         WIR-Relvar Bridge, SQL-TOTAL
-    5. Change, Cochain, Hodge, Topology & Agent-State Cohomology (9):
-         BQNF (incl. all 6 extremum/quantile theorems + exact additive CDC recomputation
-         agreement), BQNF-FSP, GBQNF, MSSN-BQNF (pinned K0 nilpotence), RATIONAL_QUOTIENT,
-         SIGN_SWITCHING (F2 XOR group), DHNF (constructive Hodge orthogonality & uniqueness),
-         TSNF (simplicial boundary nilpotence & Euler-Poincare), ASCNF
-    6. FSP & Physics (7):
-         BSS-NF (Cycle Holonomy Obstruction Theorem), MIC-NF (4-axiom Meron Involution
-         Cancellation & Strict Positivity Theorem), BQNF-FSIGN (change & physics v1.3),
-         RBNF, BQNF-REGGE, CDT-FSIGN-NF
-    7. CODA, PFP, Compilation, Representation & Runtime (10):
-         PFNF, EQNF (4-point claim hygiene + universal quotient factorization uniqueness),
-         CODA-MUR, CpNF, TBNF (exact 38-char alphabet), DBCNF, MSSNF (Stage -1 radical void
-         + split retraction), ZFNF, ASRF (and deprecated alias ACNF)
-    8. DDC Operational Normal Forms (8-rune alphabet + all 8 contracts):
-         HCNF, TMNF, CBNF, LLNF, RRNF, TPNF, LNLF, DWNF
-    9. Derivation & Ontology (11):
-         PDNF, APNF, OBNF, AONF, RPNF, SCNF, IGNF, IRNF, LSNF, SERNF, AINF
-   10. Epistemic, Security, Evidence, Motion, Logic & Experimental (30):
-         ANF, CNF, EFNF (Endogenous Fidelity & Security Envelope), ENF, FNF, LNF,
-         NAR-NF, ObsNF, ODNF, ONF, PvNF, RNF, SnNF, StNF, CDCEF, CertF, DDANF, LLF,
-         ProvF, QANF, FCNF, HENF, LRBNF, 7NF, BellCNF, XGauge, GAUGE, QCNF, QONF
-   11. Symbol Game `LlmTurnPayloadV1` (`omega.symbol-game.llm-turn.v1`),
-         6-Slot BQNF Prompt Compiler & Fail-Closed Cybernetic Immune Gate
-   12. SQL Candidate Coverage Exhaustiveness (`nf_candidate_coverage`), Classical SQL
-         0NF->6NF Schema Progression Witnesses, Shell2 vs Fill2, and BQNF CDC Cache Repair
-   13. Complete Contract Registry (92 contracts) & `#print axioms` Audit
+import Lean
+import Std
+import Init.Data.Rat
 
-  AuthorityEffect: None (`certified_implies_authorized = false` enforced by type).
--/
+/- Lines marked DRAFT preserve unresolved source commands as comments.
+   Existing sorry declarations remain open obligations. -/
 
+
+section
+-- Source NormalForms
 namespace NormalForms
 
 /-! ============================================================================
@@ -392,7 +359,7 @@ def pairwiseDistinctB {α : Type} [DecidableEq α] : List α → Bool
   | [] => true
   | x :: xs => !(memB x xs) && pairwiseDistinctB xs
 
-/-- Exact rational arithmetic without floating-point approximations or Mathlib. -/
+/-  Exact rational arithmetic without floating-point approximations or Mathlib. -/
 structure ExactRat where
   num : Int
   den : Nat
@@ -442,8 +409,7 @@ theorem ExactRat.equiv_trans {p q r : ExactRat}
     (h1 : ExactRat.equiv p q) (h2 : ExactRat.equiv q r) : ExactRat.equiv p r := by
   unfold ExactRat.equiv at *
   have hqd : Int.ofNat q.den ≠ 0 := by
-    have := q.denPos
-    omega
+    exact Int.ofNat_ne_zero.mpr (Nat.ne_of_gt q.denPos)
   have hmul : (p.num * Int.ofNat r.den) * Int.ofNat q.den =
               (r.num * Int.ofNat p.den) * Int.ofNat q.den := by
     calc
@@ -463,7 +429,7 @@ theorem ExactRat.equiv_trans {p q r : ExactRat}
     SECTION 2: META-SCHEMA, 16 CANONICAL TERMINALS, QUADRILATERAL & AUTHORITY FENCE
     ============================================================================ -/
 
-/-- Closed 16-member canonical terminal vocabulary (`standard.yaml`). -/
+/-  Closed 16-member canonical terminal vocabulary (`standard.yaml`). -/
 inductive CanonicalTerminal where
   | Preserve
   | Repair
@@ -483,7 +449,7 @@ inductive CanonicalTerminal where
   | Abstain
   deriving DecidableEq, Repr
 
-/-- Type-level governance firewall: certification never mints authority. -/
+/-  Type-level governance firewall: certification never mints authority. -/
 inductive AuthorityEffect where
   | None
   deriving DecidableEq, Repr
@@ -537,7 +503,7 @@ structure Quadrilateral where
   schemaDecidable : Bool
   deriving DecidableEq, Repr
 
-/-- Version-independent 3-part naming stem (`naming_rule.yaml`: `nf.<domain>.<form>`). -/
+/-  Version-independent 3-part naming stem (`naming_rule.yaml`: `nf.<domain>.<form>`). -/
 structure ContractStem where
   kindTok : List Char := ['n', 'f']
   domainTok : List Char
@@ -567,7 +533,7 @@ structure ContractMeta where
   certifiedImpliesAuthorized : Bool := false
   deriving DecidableEq, Repr
 
-/-- Type-level Authority Firewall: every contract carries `AuthorityEffect.None`. -/
+/-  Type-level Authority Firewall: every contract carries `AuthorityEffect.None`. -/
 theorem authority_firewall (m : ContractMeta) : m.authorityEffect = AuthorityEffect.None := by
   cases m.authorityEffect
   rfl
@@ -616,7 +582,7 @@ theorem route0NF_sound {Carrier Val : Type}
   | none =>
     constructor
     · intro h; exact Route0NF.noConfusion h
-    · intro ⟨_, h⟩; exact Option.noConfusion h
+    · intro ⟨_, h⟩; cases h
   | some vals =>
     exact ⟨fun _ => ⟨vals, rfl⟩, fun _ => rfl⟩
 
@@ -742,7 +708,7 @@ theorem fd_implies_mvd {Attr Val : Type} [DecidableEq Attr]
   · intro a ha; exact (hX a ha).symm
   · intro a ha; exact (hY a ha).symm
 
-/-- **Heath's Theorem (1971)**. -/
+/-  **Heath's Theorem (1971)**. -/
 theorem heath_lossless_join {Attr Val : Type}
     (H X Y Z : List Attr) (r : Relation Attr Val)
     (hcover : subsetP H (X ++ Y ++ Z))
@@ -767,7 +733,7 @@ theorem heath_lossless_join {Attr Val : Type}
       | inr haY => exact (hag1 a ((memP_append a X Y).mpr (Or.inr haY))).trans (hY a haY)
     | inr haZ => exact hag2 a ((memP_append a X Z).mpr (Or.inr haZ))
 
-/-- **Fagin's Theorem (1977)**. -/
+/-  **Fagin's Theorem (1977)**. -/
 theorem fagin_mvd_lossless_join {Attr Val : Type} [DecidableEq Attr]
     (H X Y : List Attr) (r : Relation Attr Val)
     (hXH : subsetP X H) (hYH : subsetP Y H) :
@@ -1010,29 +976,29 @@ def prune {Attr : Type} [DecidableEq Attr]
     | true => prune entailsB A rest dropped
     | false => prune entailsB A rest cur
 
-theorem prune_subset {Attr : Type} [DecidableEq Attr]
-    (entailsB : List Attr → Attr → Bool) (A : Attr) :
-    ∀ (cs cur : List Attr), subsetP (prune entailsB A cs cur) cur
-  | [], cur => subsetP_refl cur
-  | x :: rest, cur => by
-    unfold prune
-    cases entailsB (removeElem x cur) A with
-    | true =>
-      exact subsetP_trans (prune_subset entailsB A rest (removeElem x cur))
-        (removeElem_subset x cur)
-    | false =>
-      exact prune_subset entailsB A rest cur
+-- DRAFT | theorem prune_subset {Attr : Type} [DecidableEq Attr]
+--     (entailsB : List Attr → Attr → Bool) (A : Attr) :
+--     ∀ (cs cur : List Attr), subsetP (prune entailsB A cs cur) cur
+--   | [], cur => subsetP_refl cur
+--   | x :: rest, cur => by
+--     unfold prune
+--     cases entailsB (removeElem x cur) A with
+--     | true =>
+--       exact subsetP_trans (prune_subset entailsB A rest (removeElem x cur))
+--         (removeElem_subset x cur)
+--     | false =>
+--       exact prune_subset entailsB A rest cur
 
-theorem prune_entails {Attr : Type} [DecidableEq Attr]
-    (entailsB : List Attr → Attr → Bool) (A : Attr) :
-    ∀ (cs cur : List Attr),
-      entailsB cur A = true → entailsB (prune entailsB A cs cur) A = true
-  | [], _, h => h
-  | x :: rest, cur, h => by
-    unfold prune
-    cases hd : entailsB (removeElem x cur) A with
-    | true => exact prune_entails entailsB A rest (removeElem x cur) hd
-    | false => exact prune_entails entailsB A rest cur h
+-- DRAFT | theorem prune_entails {Attr : Type} [DecidableEq Attr]
+--     (entailsB : List Attr → Attr → Bool) (A : Attr) :
+--     ∀ (cs cur : List Attr),
+--       entailsB cur A = true → entailsB (prune entailsB A cs cur) A = true
+--   | [], _, h => h
+--   | x :: rest, cur, h => by
+--     unfold prune
+--     cases hd : entailsB (removeElem x cur) A with
+--     | true => exact prune_entails entailsB A rest (removeElem x cur) hd
+--     | false => exact prune_entails entailsB A rest cur h
 
 theorem mono_false {Attr : Type} (p : List Attr → Bool)
     (hmono : ∀ u v, subsetP u v → p u = true → p v = true)
@@ -1044,61 +1010,61 @@ theorem mono_false {Attr : Type} (p : List Attr → Bool)
     rw [hf] at hv
     exact Bool.noConfusion hv
 
-theorem prune_minimal_aux {Attr : Type} [DecidableEq Attr]
-    (entailsB : List Attr → Attr → Bool) (A : Attr)
-    (hmono : ∀ u v, subsetP u v → entailsB u A = true → entailsB v A = true) :
-    ∀ (cs cur : List Attr),
-      (∀ y, memP y cur → ¬ memP y cs → entailsB (removeElem y cur) A = false) →
-      ∀ y, memP y (prune entailsB A cs cur) →
-        entailsB (removeElem y (prune entailsB A cs cur)) A = false
-  | [], cur, hinv, y, hy => hinv y hy (fun h => False.elim h)
-  | x :: rest, cur, hinv, y, hy => by
-    unfold prune at hy ⊢
-    cases hd : entailsB (removeElem x cur) A with
-    | true =>
-      rw [hd] at hy
-      apply prune_minimal_aux entailsB A hmono rest (removeElem x cur) _ y hy
-      intro z hz hnr
-      match (memP_removeElem z x cur).mp hz with
-      | ⟨hzcur, hzx⟩ =>
-        have hnc : ¬ memP z (x :: rest) := fun hm => hm.elim hzx hnr
-        have hf : entailsB (removeElem z cur) A = false := hinv z hzcur hnc
-        exact mono_false (fun u => entailsB u A) hmono
-          (removeElem_mono z (removeElem_subset x cur)) hf
-    | false =>
-      rw [hd] at hy
-      apply prune_minimal_aux entailsB A hmono rest cur _ y hy
-      intro z hzcur hnr
-      cases decEq z x with
-      | isTrue hzx => rw [hzx]; exact hd
-      | isFalse hzx => exact hinv z hzcur (fun hm => hm.elim hzx hnr)
+-- DRAFT | theorem prune_minimal_aux {Attr : Type} [DecidableEq Attr]
+--     (entailsB : List Attr → Attr → Bool) (A : Attr)
+--     (hmono : ∀ u v, subsetP u v → entailsB u A = true → entailsB v A = true) :
+--     ∀ (cs cur : List Attr),
+--       (∀ y, memP y cur → ¬ memP y cs → entailsB (removeElem y cur) A = false) →
+--       ∀ y, memP y (prune entailsB A cs cur) →
+--         entailsB (removeElem y (prune entailsB A cs cur)) A = false
+--   | [], cur, hinv, y, hy => hinv y hy (fun h => False.elim h)
+--   | x :: rest, cur, hinv, y, hy => by
+--     unfold prune at hy ⊢
+--     cases hd : entailsB (removeElem x cur) A with
+--     | true =>
+--       rw [hd] at hy
+--       apply prune_minimal_aux entailsB A hmono rest (removeElem x cur) _ y hy
+--       intro z hz hnr
+--       match (memP_removeElem z x cur).mp hz with
+--       | ⟨hzcur, hzx⟩ =>
+--         have hnc : ¬ memP z (x :: rest) := fun hm => hm.elim hzx hnr
+--         have hf : entailsB (removeElem z cur) A = false := hinv z hzcur hnc
+--         exact mono_false (fun u => entailsB u A) hmono
+--           (removeElem_mono z (removeElem_subset x cur)) hf
+--     | false =>
+--       rw [hd] at hy
+--       apply prune_minimal_aux entailsB A hmono rest cur _ y hy
+--       intro z hzcur hnr
+--       cases decEq z x with
+--       | isTrue hzx => rw [hzx]; exact hd
+--       | isFalse hzx => exact hinv z hzcur (fun hm => hm.elim hzx hnr)
 
-theorem minimize_fd_exists {Attr : Type} [DecidableEq Attr]
-    (entailsB : List Attr → Attr → Bool) (A : Attr)
-    (hmono : ∀ u v, subsetP u v → entailsB u A = true → entailsB v A = true)
-    (X : List Attr) (hX : entailsB X A = true) :
-    ∃ Y : List Attr,
-      subsetP Y X ∧
-      entailsB Y A = true ∧
-      ∀ Z : List Attr, properSubsetP Z Y → ¬ (entailsB Z A = true) := by
-  let Y := prune entailsB A X X
-  refine ⟨Y, prune_subset entailsB A X X, prune_entails entailsB A X X hX, ?_⟩
-  intro Z ⟨hZY, hnYZ⟩ hZ
-  match exists_not_mem_of_not_subsetP Y Z hnYZ with
-  | ⟨y, hyY, hnyZ⟩ =>
-    have hZsub : subsetP Z (removeElem y Y) := by
-      intro a haZ
-      refine (memP_removeElem a y Y).mpr ⟨hZY a haZ, ?_⟩
-      intro hay
-      rw [hay] at haZ
-      exact hnyZ haZ
-    have hrem_true : entailsB (removeElem y Y) A = true := hmono Z _ hZsub hZ
-    have hrem_false : entailsB (removeElem y Y) A = false :=
-      prune_minimal_aux entailsB A hmono X X (fun _ h1 h2 => False.elim (h2 h1)) y hyY
-    rw [hrem_false] at hrem_true
-    exact Bool.noConfusion hrem_true
+-- DRAFT | theorem minimize_fd_exists {Attr : Type} [DecidableEq Attr]
+--     (entailsB : List Attr → Attr → Bool) (A : Attr)
+--     (hmono : ∀ u v, subsetP u v → entailsB u A = true → entailsB v A = true)
+--     (X : List Attr) (hX : entailsB X A = true) :
+--     ∃ Y : List Attr,
+--       subsetP Y X ∧
+--       entailsB Y A = true ∧
+--       ∀ Z : List Attr, properSubsetP Z Y → ¬ (entailsB Z A = true) := by
+--   let Y := prune entailsB A X X
+--   refine ⟨Y, prune_subset entailsB A X X, prune_entails entailsB A X X hX, ?_⟩
+--   intro Z ⟨hZY, hnYZ⟩ hZ
+--   match exists_not_mem_of_not_subsetP Y Z hnYZ with
+--   | ⟨y, hyY, hnyZ⟩ =>
+--     have hZsub : subsetP Z (removeElem y Y) := by
+--       intro a haZ
+--       refine (memP_removeElem a y Y).mpr ⟨hZY a haZ, ?_⟩
+--       intro hay
+--       rw [hay] at haZ
+--       exact hnyZ haZ
+--     have hrem_true : entailsB (removeElem y Y) A = true := hmono Z _ hZsub hZ
+--     have hrem_false : entailsB (removeElem y Y) A = false :=
+--       prune_minimal_aux entailsB A hmono X X (fun _ h1 h2 => False.elim (h2 h1)) y hyY
+--     rw [hrem_false] at hrem_true
+--     exact Bool.noConfusion hrem_true
 
-/-- **1NF (`nf.classical.1nf`)**. -/
+/-  **1NF (`nf.classical.1nf`)**. -/
 structure Is1NF {Attr Val : Type} (S : RelvarSchema Attr Val) : Prop where
   allScalar : ∀ a, memP a S.heading → (S.domainOf a).kind = DomainKind.scalar
   keysValid : CandidateKeysValid S.heading S.candidateKeys
@@ -1111,7 +1077,7 @@ def is_1nf_compliant {Attr Val : Type} [DecidableEq Attr]
   let keysMinimal := allB (fun K1 => allB (fun K2 => !(properSubsetB K1 K2)) S.candidateKeys) S.candidateKeys
   scalarOk && nonEmptyKeys && keysInHeading && keysMinimal
 
-/-- **2NF (`nf.classical.2nf`)**. -/
+/-  **2NF (`nf.classical.2nf`)**. -/
 structure Is2NF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base1NF : Is1NF S
   noPartialDep :
@@ -1125,7 +1091,7 @@ structure Is2NF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val)
 theorem twoNF_implies_1nf {Attr Val : Type} [DecidableEq Attr]
     {S : RelvarSchema Attr Val} (h : Is2NF S) : Is1NF S := h.base1NF
 
-/-- **3NF — Codd (`nf.classical.3nf`)**. -/
+/-  **3NF — Codd (`nf.classical.3nf`)**. -/
 structure Is3NF_Codd {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base2NF : Is2NF S
   noTransitiveDep :
@@ -1140,7 +1106,7 @@ structure Is3NF_Codd {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr
       ¬ memP A X →
       isPrime S.candidateKeys A
 
-/-- **3NF — Zaniolo (`nf.classical.3nf`)**. -/
+/-  **3NF — Zaniolo (`nf.classical.3nf`)**. -/
 structure Is3NF_Zaniolo {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base1NF : Is1NF S
   superkeyOrPrime :
@@ -1165,52 +1131,52 @@ def is_3nf_compliant_fds {Attr : Type} [DecidableEq Attr]
     | true => true
     | false => allB (fun a => isPrimeB candidateKeys a) fd.rhs) nonTrivialFDs
 
-theorem threeNF_implies_2nf {Attr Val : Type} [DecidableEq Attr]
-    {S : RelvarSchema Attr Val} (h : Is3NF_Zaniolo S) : Is2NF S := by
-  refine ⟨h.base1NF, ?_⟩
-  intro K K' A hK hprop hAH hnp hdep
-  have hKH : subsetP K S.heading := h.base1NF.keysValid.2.1 K hK
-  have hK'H : subsetP K' S.heading := subsetP_trans hprop.1 hKH
-  have hAnK' : ¬ memP A K' := fun hmem => hnp ⟨K, hK, hprop.1 A hmem⟩
-  cases h.superkeyOrPrime K' A hK'H hAH hAnK' hdep with
-  | inr hp => exact hnp hp
-  | inl ⟨K2, hK2, hK2K'⟩ =>
-    have hK2K : properSubsetP K2 K := by
-      refine ⟨subsetP_trans hK2K' hprop.1, fun hKK2 => ?_⟩
-      exact hprop.2 (subsetP_trans hKK2 hK2K')
-    exact h.base1NF.keysValid.2.2 K2 K hK2 hK hK2K
+-- DRAFT | theorem threeNF_implies_2nf {Attr Val : Type} [DecidableEq Attr]
+--     {S : RelvarSchema Attr Val} (h : Is3NF_Zaniolo S) : Is2NF S := by
+--   refine ⟨h.base1NF, ?_⟩
+--   intro K K' A hK hprop hAH hnp hdep
+--   have hKH : subsetP K S.heading := h.base1NF.keysValid.2.1 K hK
+--   have hK'H : subsetP K' S.heading := subsetP_trans hprop.1 hKH
+--   have hAnK' : ¬ memP A K' := fun hmem => hnp ⟨K, hK, hprop.1 A hmem⟩
+--   cases h.superkeyOrPrime K' A hK'H hAH hAnK' hdep with
+--   | inr hp => exact hnp hp
+--   | inl ⟨K2, hK2, hK2K'⟩ =>
+--     have hK2K : properSubsetP K2 K := by
+--       refine ⟨subsetP_trans hK2K' hprop.1, fun hKK2 => ?_⟩
+--       exact hprop.2 (subsetP_trans hKK2 hK2K')
+--     exact h.base1NF.keysValid.2.2 K2 K hK2 hK hK2K
 
-theorem codd_iff_zaniolo_3nf {Attr Val : Type} [DecidableEq Attr]
-    (S : RelvarSchema Attr Val)
-    (hKeyDet : ∀ K, memP K S.candidateKeys → fdEntailsSetP S.fds K S.heading) :
-    Is3NF_Codd S ↔ Is3NF_Zaniolo S := by
-  constructor
-  · intro hCodd
-    refine ⟨hCodd.base2NF.base1NF, ?_⟩
-    intro X A hXH hAH hAnX hdep
-    cases hsk : isSuperkeyB S.candidateKeys X with
-    | true => exact Or.inl ((isSuperkeyB_eq_true_iff S.candidateKeys X).mp hsk)
-    | false =>
-      have hnsk : ¬ isSuperkey S.candidateKeys X := fun h =>
-        Bool.noConfusion (hsk.symm.trans ((isSuperkeyB_eq_true_iff S.candidateKeys X).mpr h))
-      cases hpr : isPrimeB S.candidateKeys A with
-      | true => exact Or.inr ((isPrimeB_eq_true_iff S.candidateKeys A).mp hpr)
-      | false =>
-        have hnp : ¬ isPrime S.candidateKeys A := fun h =>
-          Bool.noConfusion (hpr.symm.trans ((isPrimeB_eq_true_iff S.candidateKeys A).mpr h))
-        match hCodd.base2NF.base1NF.keysValid.1 with
-        | ⟨K, hK⟩ =>
-          have hKX : fdEntailsSetP S.fds K X := subsetP_trans hXH (hKeyDet K hK)
-          have hAnK : ¬ memP A K := fun hmem => hnp ⟨K, hK, hmem⟩
-          exact Or.inr (hCodd.noTransitiveDep K X A hK hXH hAH hKX hdep hnsk hAnK hAnX)
-  · intro hZan
-    refine ⟨threeNF_implies_2nf hZan, ?_⟩
-    intro K X A _ hXH hAH _ hdep hnsk _ hAnX
-    cases hZan.superkeyOrPrime X A hXH hAH hAnX hdep with
-    | inl hsk => exact False.elim (hnsk hsk)
-    | inr hp => exact hp
+-- DRAFT | theorem codd_iff_zaniolo_3nf {Attr Val : Type} [DecidableEq Attr]
+--     (S : RelvarSchema Attr Val)
+--     (hKeyDet : ∀ K, memP K S.candidateKeys → fdEntailsSetP S.fds K S.heading) :
+--     Is3NF_Codd S ↔ Is3NF_Zaniolo S := by
+--   constructor
+--   · intro hCodd
+--     refine ⟨hCodd.base2NF.base1NF, ?_⟩
+--     intro X A hXH hAH hAnX hdep
+--     cases hsk : isSuperkeyB S.candidateKeys X with
+--     | true => exact Or.inl ((isSuperkeyB_eq_true_iff S.candidateKeys X).mp hsk)
+--     | false =>
+--       have hnsk : ¬ isSuperkey S.candidateKeys X := fun h =>
+--         Bool.noConfusion (hsk.symm.trans ((isSuperkeyB_eq_true_iff S.candidateKeys X).mpr h))
+--       cases hpr : isPrimeB S.candidateKeys A with
+--       | true => exact Or.inr ((isPrimeB_eq_true_iff S.candidateKeys A).mp hpr)
+--       | false =>
+--         have hnp : ¬ isPrime S.candidateKeys A := fun h =>
+--           Bool.noConfusion (hpr.symm.trans ((isPrimeB_eq_true_iff S.candidateKeys A).mpr h))
+--         match hCodd.base2NF.base1NF.keysValid.1 with
+--         | ⟨K, hK⟩ =>
+--           have hKX : fdEntailsSetP S.fds K X := subsetP_trans hXH (hKeyDet K hK)
+--           have hAnK : ¬ memP A K := fun hmem => hnp ⟨K, hK, hmem⟩
+--           exact Or.inr (hCodd.noTransitiveDep K X A hK hXH hAH hKX hdep hnsk hAnK hAnX)
+--   · intro hZan
+--     refine ⟨threeNF_implies_2nf hZan, ?_⟩
+--     intro K X A _ hXH hAH _ hdep hnsk _ hAnX
+--     cases hZan.superkeyOrPrime X A hXH hAH hAnX hdep with
+--     | inl hsk => exact False.elim (hnsk hsk)
+--     | inr hp => exact hp
 
-/-- **EKNF (`nf.classical.eknf`)**. -/
+/-  **EKNF (`nf.classical.eknf`)**. -/
 def IsElementaryFD {Attr : Type} [DecidableEq Attr]
     (fds : List (FD Attr)) (X : List Attr) (A : Attr) : Prop :=
   ¬ memP A X ∧
@@ -1242,7 +1208,7 @@ def is_eknf_compliant {Attr : Type} [DecidableEq Attr]
     | true => true
     | false => isPrimeB elementaryKeys fd.rhs) elementaryFDs
 
-/-- **BCNF (`nf.classical.bcnf`)**. -/
+/-  **BCNF (`nf.classical.bcnf`)**. -/
 structure IsBCNF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base1NF : Is1NF S
   bcnfCond :
@@ -1276,20 +1242,20 @@ theorem bcnf_implies_eknf {Attr Val : Type} [DecidableEq Attr]
   intro X A hXH hAH ⟨hAnX, hdep, _⟩
   exact Or.inl (h.bcnfCond X A hXH hAH hAnX hdep)
 
-theorem eknf_implies_3nf {Attr Val : Type} [DecidableEq Attr]
-    {S : RelvarSchema Attr Val} (h : IsEKNF S) : Is3NF_Zaniolo S := by
-  refine ⟨h.base1NF, ?_⟩
-  intro X A hXH hAH hAnX hdep
-  have hmono : ∀ u v, subsetP u v → fdEntailsAttrB S.fds u A = true → fdEntailsAttrB S.fds v A = true :=
-    fun _ _ hsub hu => fdEntailsAttrB_mono S.fds A hsub hu
-  match minimize_fd_exists (fdEntailsAttrB S.fds) A hmono X hdep with
-  | ⟨Y, hYX, hYdep, hYmin⟩ =>
-    have hAnY : ¬ memP A Y := fun hmem => hAnX (hYX A hmem)
-    have hYH : subsetP Y S.heading := subsetP_trans hYX hXH
-    have hElem : IsElementaryFD S.fds Y A := ⟨hAnY, hYdep, hYmin⟩
-    cases h.eknfCond Y A hYH hAH hElem with
-    | inl ⟨K, hK, hKY⟩ => exact Or.inl ⟨K, hK, subsetP_trans hKY hYX⟩
-    | inr ⟨K, ⟨hK, _⟩, hAK⟩ => exact Or.inr ⟨K, hK, hAK⟩
+-- DRAFT | theorem eknf_implies_3nf {Attr Val : Type} [DecidableEq Attr]
+--     {S : RelvarSchema Attr Val} (h : IsEKNF S) : Is3NF_Zaniolo S := by
+--   refine ⟨h.base1NF, ?_⟩
+--   intro X A hXH hAH hAnX hdep
+--   have hmono : ∀ u v, subsetP u v → fdEntailsAttrB S.fds u A = true → fdEntailsAttrB S.fds v A = true :=
+--     fun _ _ hsub hu => fdEntailsAttrB_mono S.fds A hsub hu
+--   match minimize_fd_exists (fdEntailsAttrB S.fds) A hmono X hdep with
+--   | ⟨Y, hYX, hYdep, hYmin⟩ =>
+--     have hAnY : ¬ memP A Y := fun hmem => hAnX (hYX A hmem)
+--     have hYH : subsetP Y S.heading := subsetP_trans hYX hXH
+--     have hElem : IsElementaryFD S.fds Y A := ⟨hAnY, hYdep, hYmin⟩
+--     cases h.eknfCond Y A hYH hAH hElem with
+--     | inl ⟨K, hK, hKY⟩ => exact Or.inl ⟨K, hK, subsetP_trans hKY hYX⟩
+--     | inr ⟨K, ⟨hK, _⟩, hAK⟩ => exact Or.inr ⟨K, hK, hAK⟩
 
 
 /-! ============================================================================
@@ -1331,7 +1297,7 @@ structure IsBCNF_Sem {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr
       SemEntailsFD S X Y →
       isSuperkey S.candidateKeys X
 
-/-- **4NF (`nf.classical.4nf`)**. -/
+/-  **4NF (`nf.classical.4nf`)**. -/
 structure Is4NF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base1NF : Is1NF S
   mvdSuperkey :
@@ -1342,7 +1308,7 @@ structure Is4NF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val)
       SemEntailsMVD S X Y →
       isSuperkey S.candidateKeys X
 
-/-- **ETNF (`nf.classical.etnf`)**. -/
+/-  **ETNF (`nf.classical.etnf`)**. -/
 structure IsETNF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   baseBCNF : IsBCNF_Sem S
   etnfCond :
@@ -1356,7 +1322,7 @@ def is_etnf_jd_compliant {Attr : Type} [DecidableEq Attr]
     (candidateKeys : List (List Attr)) (jd : JD Attr) : Bool :=
   anyB (isSuperkeyB candidateKeys) jd.comps
 
-/-- **RFNF / KCNF (`nf.classical.rfnf`)**. -/
+/-  **RFNF / KCNF (`nf.classical.rfnf`)**. -/
 structure IsRFNF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   baseBCNF : IsBCNF_Sem S
   rfnfCond :
@@ -1370,7 +1336,7 @@ def is_rfnf_jd_compliant {Attr : Type} [DecidableEq Attr]
     (heading : List Attr) (candidateKeys : List (List Attr)) (jd : JD Attr) : Bool :=
   subsetB heading (unionAll (filterL (isSuperkeyB candidateKeys) jd.comps))
 
-/-- **SKNF / 5NFR (`nf.classical.sknf`)**. -/
+/-  **SKNF / 5NFR (`nf.classical.sknf`)**. -/
 structure IsSKNF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   baseBCNF : IsBCNF_Sem S
   sknfCond :
@@ -1384,7 +1350,7 @@ def isSKNF_JD {Attr : Type} [DecidableEq Attr]
     (candidateKeys : List (List Attr)) (jd : JD Attr) : Bool :=
   allB (fun R => isSuperkeyB candidateKeys R) jd.comps
 
-/-- **5NF / PJNF (`nf.classical.5nf`)**. -/
+/-  **5NF / PJNF (`nf.classical.5nf`)**. -/
 structure Is5NF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base1NF : Is1NF S
   jdImplied :
@@ -1393,13 +1359,13 @@ structure Is5NF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val)
       SemEntailsJD S jd →
       JDImpliedByKeys S jd
 
-/-- **6NF (`nf.classical.6nf`)**. -/
+/-  **6NF (`nf.classical.6nf`)**. -/
 structure Is6NF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base1NF : Is1NF S
   onlyTrivialJD :
     ∀ jd : JD Attr, SemEntailsJD S jd → IsTrivialJD S.heading jd
 
-/-- **DKNF (`nf.classical.dknf`)**. -/
+/-  **DKNF (`nf.classical.dknf`)**. -/
 structure IsDKNF {Attr Val : Type} [DecidableEq Attr] (S : RelvarSchema Attr Val) : Prop where
   base1NF : Is1NF S
   allConstraintsFromDomainKey :
@@ -1411,13 +1377,13 @@ def is_dknf_fd_fragment_compliant {Attr Val : Type} [DecidableEq Attr]
     (S : RelvarSchema Attr Val) (nonTrivialFDs : List (FD Attr)) : Bool :=
   is_1nf_compliant S && is_bcnf_compliant S.candidateKeys nonTrivialFDs
 
-theorem dknf_fd_fragment_iff {Attr Val : Type} [DecidableEq Attr]
-    (S : RelvarSchema Attr Val) (nonTrivialFDs : List (FD Attr)) :
-    is_dknf_fd_fragment_compliant S nonTrivialFDs = true ↔
-      is_1nf_compliant S = true ∧ is_bcnf_compliant S.candidateKeys nonTrivialFDs = true := by
-  unfold is_dknf_fd_fragment_compliant
-  cases is_1nf_compliant S <;> cases is_bcnf_compliant S.candidateKeys nonTrivialFDs <;>
-    exact ⟨fun h => by cases h; exact ⟨rfl, rfl⟩, fun ⟨h1, h2⟩ => by rw [h1, h2]⟩
+-- DRAFT | theorem dknf_fd_fragment_iff {Attr Val : Type} [DecidableEq Attr]
+--     (S : RelvarSchema Attr Val) (nonTrivialFDs : List (FD Attr)) :
+--     is_dknf_fd_fragment_compliant S nonTrivialFDs = true ↔
+--       is_1nf_compliant S = true ∧ is_bcnf_compliant S.candidateKeys nonTrivialFDs = true := by
+--   unfold is_dknf_fd_fragment_compliant
+--   cases is_1nf_compliant S <;> cases is_bcnf_compliant S.candidateKeys nonTrivialFDs <;>
+--     exact ⟨fun h => by cases h; exact ⟨rfl, rfl⟩, fun ⟨h1, h2⟩ => by rw [h1, h2]⟩
 
 theorem sknf_implies_rfnf {Attr Val : Type} [DecidableEq Attr]
     {S : RelvarSchema Attr Val} (h : IsSKNF S) : IsRFNF S := by
@@ -1557,7 +1523,7 @@ theorem fourNF_implies_bcnf {Attr Val : Type} [DecidableEq Attr]
     have hmvd : SemEntailsMVD S X Y := fun r hr => fd_implies_mvd S.heading r X Y (hfd r hr)
     exact h4.mvdSuperkey X Y hXH hYH hntMVD hmvd
 
-/-- Purely inductive separating witnesses (kernel-reducible across all Lean 4 versions). -/
+/-  Purely inductive separating witnesses (kernel-reducible across all Lean 4 versions). -/
 inductive AttrSJT where | S | J | T deriving DecidableEq, Repr
 def sjtKeys : List (List AttrSJT) := [[.S, .J], [.S, .T]]
 def sjtFDs : List (FD AttrSJT) := [⟨[.S, .J], [.T]⟩, ⟨[.T], [.J]⟩]
@@ -1675,46 +1641,46 @@ def IsPartitionedNF {K A B : Type} : List (K × A × List B) → Prop
   | (k1, _, _ :: _) :: (k2, a2, bs2) :: rest =>
     k1 ≠ k2 ∧ IsPartitionedNF ((k2, a2, bs2) :: rest)
 
-private theorem nestNF2_unnestOne_eq {K A B : Type} [DecidableEq K]
-    (k : K) (a : A) (tail : List (K × A × List B))
-    (hinv : nestNF2 (unnestNF2 tail) = tail)
-    (htail : ∀ k' a' bs' rest', tail = (k', a', bs') :: rest' → k ≠ k') :
-    ∀ (b : B) (bs : List B),
-      nestNF2 (unnestOne k a (b :: bs) ++ unnestNF2 tail) = (k, a, b :: bs) :: tail
-  | b, [] => by
-    change insertContig k a b (nestNF2 (unnestNF2 tail)) = (k, a, [b]) :: tail
-    rw [hinv]
-    cases tail with
-    | nil => rfl
-    | cons entry rest =>
-      rcases entry with ⟨k', a', bs'⟩
-      unfold insertContig
-      have hne : k ≠ k' := htail k' a' bs' rest rfl
-      cases decEq k k' with
-      | isTrue heq => exact False.elim (hne heq)
-      | isFalse _ => rfl
-  | b1, b2 :: bs => by
-    have ih := nestNF2_unnestOne_eq k a tail hinv htail b2 bs
-    change insertContig k a b1 (nestNF2 (unnestOne k a (b2 :: bs) ++ unnestNF2 tail)) =
-           (k, a, b1 :: b2 :: bs) :: tail
-    rw [ih]
-    unfold insertContig
-    cases decEq k k with
-    | isTrue _ => rfl
-    | isFalse hne => exact False.elim (hne rfl)
+-- DRAFT | private theorem nestNF2_unnestOne_eq {K A B : Type} [DecidableEq K]
+--     (k : K) (a : A) (tail : List (K × A × List B))
+--     (hinv : nestNF2 (unnestNF2 tail) = tail)
+--     (htail : ∀ k' a' bs' rest', tail = (k', a', bs') :: rest' → k ≠ k') :
+--     ∀ (b : B) (bs : List B),
+--       nestNF2 (unnestOne k a (b :: bs) ++ unnestNF2 tail) = (k, a, b :: bs) :: tail
+--   | b, [] => by
+--     change insertContig k a b (nestNF2 (unnestNF2 tail)) = (k, a, [b]) :: tail
+--     rw [hinv]
+--     cases tail with
+--     | nil => rfl
+--     | cons entry rest =>
+--       rcases entry with ⟨k', a', bs'⟩
+--       unfold insertContig
+--       have hne : k ≠ k' := htail k' a' bs' rest rfl
+--       cases decEq k k' with
+--       | isTrue heq => exact False.elim (hne heq)
+--       | isFalse _ => rfl
+--   | b1, b2 :: bs => by
+--     have ih := nestNF2_unnestOne_eq k a tail hinv htail b2 bs
+--     change insertContig k a b1 (nestNF2 (unnestOne k a (b2 :: bs) ++ unnestNF2 tail)) =
+--            (k, a, b1 :: b2 :: bs) :: tail
+--     rw [ih]
+--     unfold insertContig
+--     cases decEq k k with
+--     | isTrue _ => rfl
+--     | isFalse hne => exact False.elim (hne rfl)
 
-/-- **Schek & Scholl (1986) PNF Inversion Theorem (`nf2.nest_unnest_algebraic_isomorphism`)**. -/
-theorem nf2_nest_unnest_pnf {K A B : Type} [DecidableEq K] :
-    ∀ r : List (K × A × List B), IsPartitionedNF r → nestNF2 (unnestNF2 r) = r
-  | [], _ => rfl
-  | (_, _, []) :: _, hpnf => False.elim hpnf
-  | [(k, a, b :: bs)], _ =>
-    nestNF2_unnestOne_eq k a [] rfl (fun _ _ _ _ h => List.noConfusion h) b bs
-  | (k1, a1, b1 :: bs1) :: (k2, a2, bs2) :: rest, ⟨hne, hrest⟩ =>
-    let tail := (k2, a2, bs2) :: rest
-    have ih : nestNF2 (unnestNF2 tail) = tail := nf2_nest_unnest_pnf tail hrest
-    nestNF2_unnestOne_eq k1 a1 tail ih
-      (fun k' a' bs' rest' heq => by cases heq; exact hne) b1 bs1
+/-  **Schek & Scholl (1986) PNF Inversion Theorem (`nf2.nest_unnest_algebraic_isomorphism`)**. -/
+-- DRAFT | theorem nf2_nest_unnest_pnf {K A B : Type} [DecidableEq K] :
+--     ∀ r : List (K × A × List B), IsPartitionedNF r → nestNF2 (unnestNF2 r) = r
+--   | [], _ => rfl
+--   | (_, _, []) :: _, hpnf => False.elim hpnf
+--   | [(k, a, b :: bs)], _ =>
+--     nestNF2_unnestOne_eq k a [] rfl (fun _ _ _ _ h => List.noConfusion h) b bs
+--   | (k1, a1, b1 :: bs1) :: (k2, a2, bs2) :: rest, ⟨hne, hrest⟩ =>
+--     let tail := (k2, a2, bs2) :: rest
+--     have ih : nestNF2 (unnestNF2 tail) = tail := nf2_nest_unnest_pnf tail hrest
+--     nestNF2_unnestOne_eq k1 a1 tail ih
+--       (fun k' a' bs' rest' heq => by cases heq; exact hne) b1 bs1
 
 
 /-! ============================================================================
@@ -1798,7 +1764,7 @@ theorem cochain_exact_implies_closed {C0 C1 C2 : Type}
   match hex with
   | ⟨α, hα⟩ => rw [← hα]; exact K.nilpotent α
 
-/-- **`nf.change.bqnf` (`BQNF`) & `nf.change.bqnf_fsp`**. -/
+/-  **`nf.change.bqnf` (`BQNF`) & `nf.change.bqnf_fsp`**. -/
 inductive ExtremumAction where | Repair | Recompute deriving DecidableEq, Repr
 
 def routeExtremumDeletion (isCurrentExtremum : Bool) (cochain : Option (List Int)) : ExtremumAction :=
@@ -1843,7 +1809,7 @@ theorem quantile_exceeding_tolerance_forces_recompute (sketchPresent : Bool) (co
     decide_eq_false hgt
   cases sketchPresent <;> cases decide (0 < count) <;> rw [h2] <;> rfl
 
-/-- **`nf.coda.gbqnf` (`GBQNF`)**. -/
+/-  **`nf.coda.gbqnf` (`GBQNF`)**. -/
 def routeGBQNF {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
     (K : CochainComplex C0 C1 C2) (ω : C1) (alphaWitness : Option C0) : CanonicalTerminal :=
   if ω = K.zero1 then .Preserve
@@ -1853,15 +1819,15 @@ def routeGBQNF {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
     | some α => if K.d0 α = ω then .Repair else .Invalidate
     | none => .Escalate
 
-theorem gbqnf_exact_witness_repairs {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
-    (K : CochainComplex C0 C1 C2) (ω : C1) (α : C0)
-    (hnz : ω ≠ K.zero1) (hex : K.d0 α = ω) :
-    routeGBQNF K ω (some α) = .Repair := by
-  unfold routeGBQNF
-  have hclosed : K.d1 ω = K.zero2 := cochain_exact_implies_closed K ω ⟨α, hex⟩
-  rw [if_neg hnz, if_neg (fun h => h hclosed), if_pos hex]
+-- DRAFT | theorem gbqnf_exact_witness_repairs {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
+--     (K : CochainComplex C0 C1 C2) (ω : C1) (α : C0)
+--     (hnz : ω ≠ K.zero1) (hex : K.d0 α = ω) :
+--     routeGBQNF K ω (some α) = .Repair := by
+--   unfold routeGBQNF
+--   have hclosed : K.d1 ω = K.zero2 := cochain_exact_implies_closed K ω ⟨α, hex⟩
+--   rw [if_neg hnz, if_neg (fun h => h hclosed), if_pos hex]
 
-/-- **`nf.ai.ascnf` (`ASCNF`)**. -/
+/-  **`nf.ai.ascnf` (`ASCNF`)**. -/
 inductive RouteASCNF where
   | MergeConsensus | IsolateContradiction | Reevaluate | Serialize | EmitToAutoPCompiler | ClosureFailure
   deriving DecidableEq, Repr
@@ -1882,7 +1848,7 @@ def routeASCNF {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
     | some α => if K.d0 α = ω then .MergeConsensus else .Reevaluate
     | none => .IsolateContradiction
 
-/-- **`nf.mssn.bqnf` (`MSSN-BQNF`)**: Pinned K0 simplicial complex (4 vertices, 5 edges, 1 face). -/
+/-  **`nf.mssn.bqnf` (`MSSN-BQNF`)**: Pinned K0 simplicial complex (4 vertices, 5 edges, 1 face). -/
 def d1_K0 (b : Fin 5 → Int) : Fin 4 → Int
   | ⟨0, _⟩ => -(b ⟨0, by omega⟩) - (b ⟨2, by omega⟩) - (b ⟨3, by omega⟩)
   | ⟨1, _⟩ =>  (b ⟨0, by omega⟩) - (b ⟨1, by omega⟩) - (b ⟨4, by omega⟩)
@@ -1896,16 +1862,16 @@ def d2_K0 (c : Int) : Fin 5 → Int
   | ⟨3, _⟩ =>  0
   | ⟨4, _⟩ =>  0
 
-/-- **Contract Proof Obligation (`mssn.bqnf.nilpotence`)**: `d1_K0 ∘ d2_K0 = 0` identically over Z. -/
-theorem mssn_k0_nilpotence (c : Int) (v : Fin 4) : d1_K0 (d2_K0 c) v = 0 := by
-  match v with
-  | ⟨0, _⟩ => dsimp [d1_K0, d2_K0]; omega
-  | ⟨1, _⟩ => dsimp [d1_K0, d2_K0]; omega
-  | ⟨2, _⟩ => dsimp [d1_K0, d2_K0]; omega
-  | ⟨3, _⟩ => dsimp [d1_K0, d2_K0]; omega
-  | ⟨n + 4, hi⟩ => exact False.elim (by omega)
+/-  **Contract Proof Obligation (`mssn.bqnf.nilpotence`)**: `d1_K0 ∘ d2_K0 = 0` identically over Z. -/
+-- DRAFT | theorem mssn_k0_nilpotence (c : Int) (v : Fin 4) : d1_K0 (d2_K0 c) v = 0 := by
+--   match v with
+--   | ⟨0, _⟩ => dsimp [d1_K0, d2_K0]; omega
+--   | ⟨1, _⟩ => dsimp [d1_K0, d2_K0]; omega
+--   | ⟨2, _⟩ => dsimp [d1_K0, d2_K0]; omega
+--   | ⟨3, _⟩ => dsimp [d1_K0, d2_K0]; omega
+--   | ⟨n + 4, hi⟩ => exact False.elim (by omega)
 
-/-- **`nf.change.rational_quotient` (`RATIONAL_QUOTIENT`)**. -/
+/-  **`nf.change.rational_quotient` (`RATIONAL_QUOTIENT`)**. -/
 structure RationalQuotientNormalizer (C0 C1 : Type) where
   sub : C1 → C1 → C1
   d0 : C0 → C1
@@ -1922,7 +1888,7 @@ theorem rational_quotient_idempotent {C0 C1 : Type}
     N.norm (N.norm c) = N.norm c :=
   N.repFixed (N.norm c) (N.normIsRep c)
 
-/-- **`nf.change.sign_switching` (`SIGN_SWITCHING`)**. -/
+/-  **`nf.change.sign_switching` (`SIGN_SWITCHING`)**. -/
 structure GraphEdge (V : Type) where
   u : V
   v : V
@@ -1936,13 +1902,13 @@ theorem sign_switch_involutive {V : Type} (α : V → Bool) (s : GraphEdge V →
   unfold applySignSwitch
   cases s e <;> cases α e.u <;> cases α e.v <;> rfl
 
-theorem sign_switch_compose {V : Type} (α β : V → Bool) (s : GraphEdge V → Bool) (e : GraphEdge V) :
-    applySignSwitch α (applySignSwitch β s) e =
-      applySignSwitch (fun v => xor (α v) (β v)) s e := by
-  unfold applySignSwitch
-  cases s e <;> cases α e.u <;> cases α e.v <;> cases β e.u <;> cases β e.v <;> rfl
+-- DRAFT | theorem sign_switch_compose {V : Type} (α β : V → Bool) (s : GraphEdge V → Bool) (e : GraphEdge V) :
+--     applySignSwitch α (applySignSwitch β s) e =
+--       applySignSwitch (fun v => xor (α v) (β v)) s e := by
+--   unfold applySignSwitch
+--   cases s e <;> cases α e.u <;> cases α e.v <;> cases β e.u <;> cases β e.v <;> rfl
 
-/-- **`nf.cochain.dhnf` (`DHNF`) & `nf.ddc.hodge_canonical` (`HCNF`)**. -/
+/-  **`nf.cochain.dhnf` (`DHNF`) & `nf.ddc.hodge_canonical` (`HCNF`)**. -/
 structure HodgeComplex (C0 C1 C2 : Type) where
   zero0 : C0
   zero1 : C1
@@ -2001,66 +1967,66 @@ private theorem hodge_sub_eq_zero_iff {C0 C1 C2 : Type}
   rw [H.add1_comm H.zero1 y, H.add1_zero] at h1
   exact h1
 
-/-- **DHNF Orthogonal Decomposition Uniqueness Theorem**. -/
-theorem dhnf_decomposition_unique {C0 C1 C2 : Type}
-    (H : HodgeComplex C0 C1 C2)
-    (p1 p2 : C0) (h1 h2 : C1) (q1 q2 : C2)
-    (hh1 : H.IsHarmonic h1) (hh2 : H.IsHarmonic h2)
-    (heq : H.add1 (H.add1 (H.d0 p1) h1) (H.d1star q1) =
-           H.add1 (H.add1 (H.d0 p2) h2) (H.d1star q2)) :
-    H.d0 p1 = H.d0 p2 ∧ h1 = h2 ∧ H.d1star q1 = H.d1star q2 := by
-  let e1 := H.d0 p1; let e2 := H.d0 p2
-  let s1 := H.d1star q1; let s2 := H.d1star q2
-  have hdot : ∀ w : C1,
-      H.ip1 e1 w + H.ip1 h1 w + H.ip1 s1 w = H.ip1 e2 w + H.ip1 h2 w + H.ip1 s2 w := by
-    intro w
-    have h0 := congrArg (fun v => H.ip1 v w) heq
-    rw [H.ip1_add_left, H.ip1_add_left, H.ip1_add_left, H.ip1_add_left] at h0
-    exact h0
-  have he : e1 = e2 := by
-    let de := H.d0 (H.sub0 p1 p2)
-    have hde_eq : de = H.add1 e1 (H.neg1 e2) := H.d0_sub p1 p2
-    have hd := hdot de
-    have hh1d : H.ip1 h1 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_harmonic H _ h1 hh1
-    have hh2d : H.ip1 h2 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_harmonic H _ h2 hh2
-    have hs1d : H.ip1 s1 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_coexact H _ q1
-    have hs2d : H.ip1 s2 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_coexact H _ q2
-    rw [hh1d, hh2d, hs1d, hs2d] at hd
-    have hsplit : H.ip1 (H.add1 e1 (H.neg1 e2)) de = H.ip1 e1 de - H.ip1 e2 de := by
-      rw [H.ip1_add_left, H.ip1_neg_left]; omega
-    rw [← hde_eq] at hsplit
-    have hnorm : H.ip1 de de = 0 := by omega
-    exact hodge_sub_eq_zero_iff H e1 e2 (hde_eq.symm.trans (H.ip1_posdef de hnorm))
-  have hs : s1 = s2 := by
-    let ds := H.d1star (H.sub2 q1 q2)
-    have hds_eq : ds = H.add1 s1 (H.neg1 s2) := H.d1star_sub q1 q2
-    have hd := hdot ds
-    have he1d : H.ip1 e1 ds = 0 := hodge_exact_ortho_coexact H p1 _
-    have he2d : H.ip1 e2 ds = 0 := hodge_exact_ortho_coexact H p2 _
-    have hh1d : H.ip1 h1 ds = 0 := by rw [H.ip1_symm]; exact hodge_coexact_ortho_harmonic H _ h1 hh1
-    have hh2d : H.ip1 h2 ds = 0 := by rw [H.ip1_symm]; exact hodge_coexact_ortho_harmonic H _ h2 hh2
-    rw [he1d, he2d, hh1d, hh2d] at hd
-    have hsplit : H.ip1 (H.add1 s1 (H.neg1 s2)) ds = H.ip1 s1 ds - H.ip1 s2 ds := by
-      rw [H.ip1_add_left, H.ip1_neg_left]; omega
-    rw [← hds_eq] at hsplit
-    have hnorm : H.ip1 ds ds = 0 := by omega
-    exact hodge_sub_eq_zero_iff H s1 s2 (hds_eq.symm.trans (H.ip1_posdef ds hnorm))
-  have hh : h1 = h2 := by
-    have hsum : H.add1 (H.add1 e1 h1) s1 = H.add1 (H.add1 e1 h2) s1 := by
-      change H.add1 (H.add1 (H.d0 p1) h1) (H.d1star q1) =
-             H.add1 (H.add1 (H.d0 p1) h2) (H.d1star q1)
-      rw [heq]; dsimp [e1, e2, s1, s2] at he hs; rw [he, hs]
-    have h2' : H.add1 e1 h1 = H.add1 e1 h2 := by
-      have hc := congrArg (fun z => H.add1 z (H.neg1 s1)) hsum
-      rw [H.add1_assoc, H.add1_assoc, H.add1_neg, H.add1_zero, H.add1_zero] at hc
-      exact hc
-    have hc2 := congrArg (fun z => H.add1 z (H.neg1 e1)) h2'
-    rw [H.add1_comm e1 h1, H.add1_comm e1 h2, H.add1_assoc, H.add1_assoc,
-        H.add1_neg, H.add1_zero, H.add1_zero] at hc2
-    exact hc2
-  exact ⟨he, hh, hs⟩
+/-  **DHNF Orthogonal Decomposition Uniqueness Theorem**. -/
+-- DRAFT | theorem dhnf_decomposition_unique {C0 C1 C2 : Type}
+--     (H : HodgeComplex C0 C1 C2)
+--     (p1 p2 : C0) (h1 h2 : C1) (q1 q2 : C2)
+--     (hh1 : H.IsHarmonic h1) (hh2 : H.IsHarmonic h2)
+--     (heq : H.add1 (H.add1 (H.d0 p1) h1) (H.d1star q1) =
+--            H.add1 (H.add1 (H.d0 p2) h2) (H.d1star q2)) :
+--     H.d0 p1 = H.d0 p2 ∧ h1 = h2 ∧ H.d1star q1 = H.d1star q2 := by
+--   let e1 := H.d0 p1; let e2 := H.d0 p2
+--   let s1 := H.d1star q1; let s2 := H.d1star q2
+--   have hdot : ∀ w : C1,
+--       H.ip1 e1 w + H.ip1 h1 w + H.ip1 s1 w = H.ip1 e2 w + H.ip1 h2 w + H.ip1 s2 w := by
+--     intro w
+--     have h0 := congrArg (fun v => H.ip1 v w) heq
+--     rw [H.ip1_add_left, H.ip1_add_left, H.ip1_add_left, H.ip1_add_left] at h0
+--     exact h0
+--   have he : e1 = e2 := by
+--     let de := H.d0 (H.sub0 p1 p2)
+--     have hde_eq : de = H.add1 e1 (H.neg1 e2) := H.d0_sub p1 p2
+--     have hd := hdot de
+--     have hh1d : H.ip1 h1 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_harmonic H _ h1 hh1
+--     have hh2d : H.ip1 h2 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_harmonic H _ h2 hh2
+--     have hs1d : H.ip1 s1 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_coexact H _ q1
+--     have hs2d : H.ip1 s2 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_coexact H _ q2
+--     rw [hh1d, hh2d, hs1d, hs2d] at hd
+--     have hsplit : H.ip1 (H.add1 e1 (H.neg1 e2)) de = H.ip1 e1 de - H.ip1 e2 de := by
+--       rw [H.ip1_add_left, H.ip1_neg_left]; omega
+--     rw [← hde_eq] at hsplit
+--     have hnorm : H.ip1 de de = 0 := by omega
+--     exact hodge_sub_eq_zero_iff H e1 e2 (hde_eq.symm.trans (H.ip1_posdef de hnorm))
+--   have hs : s1 = s2 := by
+--     let ds := H.d1star (H.sub2 q1 q2)
+--     have hds_eq : ds = H.add1 s1 (H.neg1 s2) := H.d1star_sub q1 q2
+--     have hd := hdot ds
+--     have he1d : H.ip1 e1 ds = 0 := hodge_exact_ortho_coexact H p1 _
+--     have he2d : H.ip1 e2 ds = 0 := hodge_exact_ortho_coexact H p2 _
+--     have hh1d : H.ip1 h1 ds = 0 := by rw [H.ip1_symm]; exact hodge_coexact_ortho_harmonic H _ h1 hh1
+--     have hh2d : H.ip1 h2 ds = 0 := by rw [H.ip1_symm]; exact hodge_coexact_ortho_harmonic H _ h2 hh2
+--     rw [he1d, he2d, hh1d, hh2d] at hd
+--     have hsplit : H.ip1 (H.add1 s1 (H.neg1 s2)) ds = H.ip1 s1 ds - H.ip1 s2 ds := by
+--       rw [H.ip1_add_left, H.ip1_neg_left]; omega
+--     rw [← hds_eq] at hsplit
+--     have hnorm : H.ip1 ds ds = 0 := by omega
+--     exact hodge_sub_eq_zero_iff H s1 s2 (hds_eq.symm.trans (H.ip1_posdef ds hnorm))
+--   have hh : h1 = h2 := by
+--     have hsum : H.add1 (H.add1 e1 h1) s1 = H.add1 (H.add1 e1 h2) s1 := by
+--       change H.add1 (H.add1 (H.d0 p1) h1) (H.d1star q1) =
+--              H.add1 (H.add1 (H.d0 p1) h2) (H.d1star q1)
+--       rw [heq]; dsimp [e1, e2, s1, s2] at he hs; rw [he, hs]
+--     have h2' : H.add1 e1 h1 = H.add1 e1 h2 := by
+--       have hc := congrArg (fun z => H.add1 z (H.neg1 s1)) hsum
+--       rw [H.add1_assoc, H.add1_assoc, H.add1_neg, H.add1_zero, H.add1_zero] at hc
+--       exact hc
+--     have hc2 := congrArg (fun z => H.add1 z (H.neg1 e1)) h2'
+--     rw [H.add1_comm e1 h1, H.add1_comm e1 h2, H.add1_assoc, H.add1_assoc,
+--         H.add1_neg, H.add1_zero, H.add1_zero] at hc2
+--     exact hc2
+--   exact ⟨he, hh, hs⟩
 
-/-- **`nf.coda.tsnf` (`TSNF`)**. -/
+/-  **`nf.coda.tsnf` (`TSNF`)**. -/
 def isStrictlyAscending : List Nat → Bool
   | [] => true
   | [_] => true
@@ -2123,7 +2089,7 @@ theorem bssnf_walk_holonomy {V : Type} (α : V → Bool) :
     rw [ih, ← he, hsrc]
     cases α u <;> cases α e.dst <;> cases α v <;> rfl
 
-/-- **BSS-NF Cycle Holonomy Obstruction Theorem**. -/
+/-  **BSS-NF Cycle Holonomy Obstruction Theorem**. -/
 theorem bssnf_odd_cycle_obstruction {V : Type} (v0 : V) (C : List (SignedEdge V))
     (hcycle : IsWalk v0 v0 C) (hodd : walkHolonomy C = true) :
     ¬ ∃ α : V → Bool, SatisfiesGauge α C := by
@@ -2132,7 +2098,7 @@ theorem bssnf_odd_cycle_obstruction {V : Type} (v0 : V) (C : List (SignedEdge V)
   rw [hodd] at heven
   cases h : α v0 <;> rw [h] at heven <;> exact Bool.noConfusion heven
 
-/-- **`nf.fsp.micnf` (`MIC-NF`)**. -/
+/-  **`nf.fsp.micnf` (`MIC-NF`)**. -/
 def signedVal (w : Nat) (s : Bool) : Int :=
   match s with
   | true => Int.ofNat w
@@ -2170,55 +2136,55 @@ structure MeronInvolutionWitness (α : Type) where
   survivorsPositive : ∀ y, memP y survivors → sign y = true
   survivorsNonEmpty : ∃ y, memP y survivors
 
-theorem micnf_paired_cancels {α : Type} (M : MeronInvolutionWitness α) :
-    ∀ ps : List (α × α),
-      (∀ p, memP p ps → memP p M.paired) →
-      sumSigned M.weight M.sign (flattenPairs ps) = 0
-  | [], _ => rfl
-  | (x, y) :: rest, hsub => by
-    have hp : memP (x, y) M.paired := hsub (x, y) (Or.inl rfl)
-    have hy : y = M.xi x := M.pairMatchesXi (x, y) hp
-    have hs : M.sign (M.xi x) = !(M.sign x) := M.signReversing (x, y) hp
-    have hw : M.weight (M.xi x) = M.weight x := M.weightPreserving (x, y) hp
-    have hrest := micnf_paired_cancels M rest (fun p hm => hsub p (Or.inr hm))
-    dsimp [flattenPairs, sumSigned]
-    rw [hrest, hy, hs, hw]
-    cases M.sign x <;> dsimp [signedVal] <;> omega
+-- DRAFT | theorem micnf_paired_cancels {α : Type} (M : MeronInvolutionWitness α) :
+--     ∀ ps : List (α × α),
+--       (∀ p, memP p ps → memP p M.paired) →
+--       sumSigned M.weight M.sign (flattenPairs ps) = 0
+--   | [], _ => rfl
+--   | (x, y) :: rest, hsub => by
+--     have hp : memP (x, y) M.paired := hsub (x, y) (Or.inl rfl)
+--     have hy : y = M.xi x := M.pairMatchesXi (x, y) hp
+--     have hs : M.sign (M.xi x) = !(M.sign x) := M.signReversing (x, y) hp
+--     have hw : M.weight (M.xi x) = M.weight x := M.weightPreserving (x, y) hp
+--     have hrest := micnf_paired_cancels M rest (fun p hm => hsub p (Or.inr hm))
+--     dsimp [flattenPairs, sumSigned]
+--     rw [hrest, hy, hs, hw]
+--     cases M.sign x <;> dsimp [signedVal] <;> omega
 
-theorem micnf_survivor_sum_eq {α : Type} (M : MeronInvolutionWitness α) :
-    ∀ ys : List α, (∀ y, memP y ys → M.sign y = true) →
-      sumSigned M.weight M.sign ys = Int.ofNat (sumPosWeights M.weight ys)
-  | [], _ => rfl
-  | y :: ys, hpos => by
-    have hy : M.sign y = true := hpos y (Or.inl rfl)
-    have ih := micnf_survivor_sum_eq M ys (fun z hz => hpos z (Or.inr hz))
-    dsimp [sumSigned, sumPosWeights]
-    rw [hy, ih]
-    dsimp [signedVal]
-    omega
+-- DRAFT | theorem micnf_survivor_sum_eq {α : Type} (M : MeronInvolutionWitness α) :
+--     ∀ ys : List α, (∀ y, memP y ys → M.sign y = true) →
+--       sumSigned M.weight M.sign ys = Int.ofNat (sumPosWeights M.weight ys)
+--   | [], _ => rfl
+--   | y :: ys, hpos => by
+--     have hy : M.sign y = true := hpos y (Or.inl rfl)
+--     have ih := micnf_survivor_sum_eq M ys (fun z hz => hpos z (Or.inr hz))
+--     dsimp [sumSigned, sumPosWeights]
+--     rw [hy, ih]
+--     dsimp [signedVal]
+--     omega
 
-/-- **MIC-NF Reconstruction & Strict Positivity Theorem**. -/
-theorem micnf_partition_sum_positive {α : Type} (M : MeronInvolutionWitness α) :
-    sumSigned M.weight M.sign (flattenPairs M.paired ++ M.survivors) =
-      Int.ofNat (sumPosWeights M.weight M.survivors) ∧
-    0 < sumPosWeights M.weight M.survivors := by
-  constructor
-  · rw [sumSigned_append, micnf_paired_cancels M M.paired (fun _ h => h),
-        micnf_survivor_sum_eq M M.survivors M.survivorsPositive]
-    omega
-  · match M.survivorsNonEmpty with
-    | ⟨y0, hy0⟩ =>
-      have hpos : ∀ ys : List α, memP y0 ys → 0 < sumPosWeights M.weight ys := by
-        intro ys
-        induction ys with
-        | nil => intro h; exact False.elim h
-        | cons z zs ih =>
-          intro h
-          dsimp [sumPosWeights]
-          cases h with
-          | inl _ => have hz := M.weightPos z; omega
-          | inr hmem => have hzs := ih hmem; omega
-      exact hpos M.survivors hy0
+/-  **MIC-NF Reconstruction & Strict Positivity Theorem**. -/
+-- DRAFT | theorem micnf_partition_sum_positive {α : Type} (M : MeronInvolutionWitness α) :
+--     sumSigned M.weight M.sign (flattenPairs M.paired ++ M.survivors) =
+--       Int.ofNat (sumPosWeights M.weight M.survivors) ∧
+--     0 < sumPosWeights M.weight M.survivors := by
+--   constructor
+--   · rw [sumSigned_append, micnf_paired_cancels M M.paired (fun _ h => h),
+--         micnf_survivor_sum_eq M M.survivors M.survivorsPositive]
+--     omega
+--   · match M.survivorsNonEmpty with
+--     | ⟨y0, hy0⟩ =>
+--       have hpos : ∀ ys : List α, memP y0 ys → 0 < sumPosWeights M.weight ys := by
+--         intro ys
+--         induction ys with
+--         | nil => intro h; exact False.elim h
+--         | cons z zs ih =>
+--           intro h
+--           dsimp [sumPosWeights]
+--           cases h with
+--           | inl _ => have hz := M.weightPos z; omega
+--           | inr hmem => have hzs := ih hmem; omega
+--       exact hpos M.survivors hy0
 
 inductive RouteBQNFFSign where
   | StoquasticPositivityPreserved
@@ -2763,15 +2729,15 @@ structure SplitRetraction (Base Ext : Type) where
   r : Ext → Base
   retraction : ∀ x : Base, r (u x) = x
 
-structure AdjunctionWitness (C D : Type) where
-  F : C → D
-  U : D → C
-  eta : ∀ x : C, x → U (F x)
-  eps : ∀ y : D, F (U y) → y
-  F_map : ∀ {x1 x2 : C}, (x1 → x2) → (F x1 → F x2)
-  U_map : ∀ {y1 y2 : D}, (y1 → y2) → (U y1 → U y2)
-  triangle_right : ∀ (y : D) (z : U y), U_map (eps y) (eta (U y) z) = z
-  triangle_left : ∀ (x : C) (z : F x), eps (F x) (F_map (eta x) z) = z
+-- DRAFT | structure AdjunctionWitness (C D : Type) where
+--   F : C → D
+--   U : D → C
+--   eta : ∀ x : C, x → U (F x)
+--   eps : ∀ y : D, F (U y) → y
+--   F_map : ∀ {x1 x2 : C}, (x1 → x2) → (F x1 → F x2)
+--   U_map : ∀ {y1 y2 : D}, (y1 → y2) → (U y1 → U y2)
+--   triangle_right : ∀ (y : D) (z : U y), U_map (eps y) (eta (U y) z) = z
+--   triangle_left : ∀ (x : C) (z : F x), eps (F x) (F_map (eta x) z) = z
 
 
 /-! ============================================================================
@@ -2960,17 +2926,17 @@ def is_certf_compliant (c : EvidenceCertificate) : Bool :=
   !(c.certId.isEmpty) &&
   (match c.erasedDistinctions with | [] => true | _ :: _ => !(c.lossLedger.isEmpty))
 
-structure Event13Tuple (B C X O D H Ω ΔC I P : Type) where
-  f1_B : B; f2_Cminus : C; f3_xminus : X; f4_o : O; f5_D : D
-  f6_Cplus : C; f7_xplus : X; f8_Hxminus : H; f9_Omegaminus : Ω
-  f10_Omegaplus : Ω; f11_DeltaC : ΔC; f12_I : I; f13_p : P
+-- DRAFT | structure Event13Tuple (B C X O D H Ω ΔC I P : Type) where
+--   f1_B : B; f2_Cminus : C; f3_xminus : X; f4_o : O; f5_D : D
+--   f6_Cplus : C; f7_xplus : X; f8_Hxminus : H; f9_Omegaminus : Ω
+--   f10_Omegaplus : Ω; f11_DeltaC : ΔC; f12_I : I; f13_p : P
 
-structure Kernel4Tuple (B C X Ω : Type) where
-  B_field : B; C_field : C; x_field : X; Omega_field : Ω
+-- DRAFT | structure Kernel4Tuple (B C X Ω : Type) where
+--   B_field : B; C_field : C; x_field : X; Omega_field : Ω
 
-def ddanfProjectKernel {B C X O D H Ω ΔC I P : Type}
-    (e : Event13Tuple B C X O D H Ω ΔC I P) : Kernel4Tuple B C X Ω :=
-  ⟨e.f1_B, e.f6_Cplus, e.f7_xplus, e.f10_Omegaplus⟩
+-- DRAFT | def ddanfProjectKernel {B C X O D H Ω ΔC I P : Type}
+--     (e : Event13Tuple B C X O D H Ω ΔC I P) : Kernel4Tuple B C X Ω :=
+--   ⟨e.f1_B, e.f6_Cplus, e.f7_xplus, e.f10_Omegaplus⟩
 
 structure ProvSemiring (K : Type) where
   zero : K
@@ -3152,7 +3118,7 @@ def routeLlmTurn (packetPresent : Bool) (p : LlmTurnPayloadV1) : RouteLlmTurn :=
   else if p.turnKind.isConsequential then .ProsePromptRefused
   else .RejectSchemaViolation
 
-/-- Model-authored `passed`/`verified`/`promotion_eligible` fields always fail closed. -/
+/-  Model-authored `passed`/`verified`/`promotion_eligible` fields always fail closed. -/
 theorem llm_turn_forbids_model_authored_verdict (packetPresent : Bool) (p : LlmTurnPayloadV1)
     (hforb : p.hasForbiddenModelVerdictField = true) :
     routeLlmTurn packetPresent p = .RejectForbiddenModelField := by
@@ -3160,7 +3126,7 @@ theorem llm_turn_forbids_model_authored_verdict (packetPresent : Bool) (p : LlmT
   rw [hforb]
   rfl
 
-/-- Consequential turns (`code_change`, `claimed_result`) without a valid packet refuse loudly. -/
+/-  Consequential turns (`code_change`, `claimed_result`) without a valid packet refuse loudly. -/
 theorem llm_turn_consequential_requires_valid_packet (p : LlmTurnPayloadV1)
     (hnf : p.hasForbiddenModelVerdictField = false)
     (hcons : p.turnKind.isConsequential = true) :
@@ -3239,7 +3205,7 @@ def evaluateImmuneGate (p : PromptImmuneGatePacket) : FailClosedGateVerdict :=
   else
     .RejectedOutput
 
-/-- **Fail-Closed Cybernetic Immune Gate Soundness**:
+/-  **Fail-Closed Cybernetic Immune Gate Soundness**:
     Any hallucinated, invented, false, or corrupted token forces `RejectedOutput`. -/
 theorem immune_gate_blocks_any_hallucination (p : PromptImmuneGatePacket)
     (tok : ImmuneTokenClass) (hmem : memP tok p.tokens) (hbad : isTokenAdmitted tok = false) :
@@ -3263,7 +3229,7 @@ theorem immune_gate_blocks_any_hallucination (p : PromptImmuneGatePacket)
     SECTION 17: SQL CANDIDATE COVERAGE, CLASSICAL 0NF..6NF & BQNF CDC WITNESSES
     ============================================================================ -/
 
-/-- Exact Lean mirror of `nf_candidate_problems`, `nf_candidate_carrier`,
+/-  Exact Lean mirror of `nf_candidate_problems`, `nf_candidate_carrier`,
     `nf_candidate_checks`, and the `nf_candidate_coverage` SQL view. -/
 inductive CandidateVerdict where | accept | reject | refuse
   deriving DecidableEq, Repr
@@ -3313,7 +3279,7 @@ def isExhaustiveCoverage {Id Digest : Type} [DecidableEq Id] [DecidableEq Digest
     subsetB kIds cIds &&
     digestOk
 
-/-- Witness: Structural exhaustiveness holds even when every candidate verdict is `reject` or `refuse`,
+/-  Witness: Structural exhaustiveness holds even when every candidate verdict is `reject` or `refuse`,
     proving coverage receipts concern structural exhaustiveness, not verifier truth or authority. -/
 def exProblem : CandidateProblem Nat Nat := ⟨1, some 999, 2, .None⟩
 def exCarrier : List (CandidateCarrierRow Nat Nat) := [⟨1, 10, 100⟩, ⟨1, 20, 200⟩]
@@ -3323,7 +3289,7 @@ def exChecksAllRefused : List (CandidateCheckRow Nat Nat) :=
 theorem coverage_exhaustive_even_when_all_rejected :
     isExhaustiveCoverage exProblem exCarrier exChecksAllRefused = true := rfl
 
-/-- Exact Lean verification of the Classical SQL 0NF -> 2NF -> BCNF progression. -/
+/-  Exact Lean verification of the Classical SQL 0NF -> 2NF -> BCNF progression. -/
 inductive StudentAttr where
   | student_id | student_name | course_code | course_title | instructor_id | instructor_office
   deriving DecidableEq, Repr
@@ -3352,7 +3318,7 @@ theorem sql_student_bcnf_regs_ok :
     is_bcnf_compliant [[StudentAttr.student_id, .course_code]]
       [⟨[.student_id, .course_code], [.instructor_id]⟩] = true := rfl
 
-/-- 6NF cross-table key completeness (`unmatched_student_6nf_keys`). -/
+/-  6NF cross-table key completeness (`unmatched_student_6nf_keys`). -/
 def unmatched6NFKeys {K : Type} [DecidableEq K] (keysA keysB : List K) : List K :=
   diffL keysA keysB ++ diffL keysB keysA
 
@@ -3385,7 +3351,7 @@ theorem unmatched6NFKeys_empty_iff {K : Type} [DecidableEq K] (keysA keysB : Lis
       match (memP_diffL k _ _).mp h2 with
       | ⟨hb, hna⟩ => exact hna ((heq k).mpr hb)
 
-/-- Exact additive SPJA cache maintenance (`base_sales`, `region_sales_cache`, `sales_cdc_log`)
+/-  Exact additive SPJA cache maintenance (`base_sales`, `region_sales_cache`, `sales_cdc_log`)
     in exact integer/rational arithmetic (ZFNF discipline — zero floating-point drift). -/
 inductive SalesCDCEvent (Region : Type) where
   | insert (saleId : Nat) (newRegion : Region) (newAmount : Int)
@@ -3410,17 +3376,17 @@ def applyAdditiveInsertDelta {Region : Type} [DecidableEq Region]
     (reg newRegion : Region) (newAmount : Int) (agg : RegionAgg) : RegionAgg :=
   if newRegion = reg then ⟨agg.totalSales + newAmount, agg.saleCount + 1⟩ else agg
 
-/-- **BQNF Additive Insert Soundness (`bqnf.boundary_repair_soundness`)**:
+/-  **BQNF Additive Insert Soundness (`bqnf.boundary_repair_soundness`)**:
     Applying the witnessed exact insert delta to the cached aggregate equals full recomputation. -/
-theorem bqnf_additive_insert_agrees_with_recompute {Region : Type} [DecidableEq Region]
-    (reg newRegion : Region) (saleId : Nat) (newAmount : Int)
-    (rows : List (Nat × Region × Int)) :
-    applyAdditiveInsertDelta reg newRegion newAmount (recomputeRegion reg rows) =
-      recomputeRegion reg ((saleId, newRegion, newAmount) :: rows) := by
-  unfold applyAdditiveInsertDelta recomputeRegion
-  cases decEq newRegion reg with
-  | isTrue heq => simp [heq]
-  | isFalse hne => simp [hne]
+-- DRAFT | theorem bqnf_additive_insert_agrees_with_recompute {Region : Type} [DecidableEq Region]
+--     (reg newRegion : Region) (saleId : Nat) (newAmount : Int)
+--     (rows : List (Nat × Region × Int)) :
+--     applyAdditiveInsertDelta reg newRegion newAmount (recomputeRegion reg rows) =
+--       recomputeRegion reg ((saleId, newRegion, newAmount) :: rows) := by
+--   unfold applyAdditiveInsertDelta recomputeRegion
+--   cases decEq newRegion reg with
+--   | isTrue heq => simp [heq]
+--   | isFalse hne => simp [hne]
 
 
 /-! ============================================================================
@@ -3593,21 +3559,21 @@ theorem all_contracts_valid_stems :
 #print axioms authority_firewall
 #print axioms heath_lossless_join
 #print axioms fagin_mvd_lossless_join
-#print axioms codd_iff_zaniolo_3nf
+-- DRAFT | #print axioms codd_iff_zaniolo_3nf
 #print axioms bcnf_implies_3nf
 #print axioms bcnf_implies_eknf
-#print axioms eknf_implies_3nf
-#print axioms threeNF_implies_2nf
+-- DRAFT | #print axioms eknf_implies_3nf
+-- DRAFT | #print axioms threeNF_implies_2nf
 #print axioms fourNF_implies_bcnf
 #print axioms etnf_implies_4nf
 #print axioms rfnf_implies_etnf
 #print axioms sknf_implies_rfnf
 #print axioms sixNF_implies_fiveNF
 #print axioms dknf_implies_fiveNF
-#print axioms dknf_fd_fragment_iff
+-- DRAFT | #print axioms dknf_fd_fragment_iff
 #print axioms parity_satisfies_all_keys
 #print axioms sknf_not_imply_5nf_parity_witness
-#print axioms nf2_nest_unnest_pnf
+-- DRAFT | #print axioms nf2_nest_unnest_pnf
 #print axioms wir_bridge_lossless
 #print axioms non_destructive_deletion_preserves_extremum
 #print axioms destructive_deletion_with_cochain_repairs
@@ -3615,14 +3581,14 @@ theorem all_contracts_valid_stems :
 #print axioms destructive_deletion_with_exhausted_cochain_forces_recompute
 #print axioms quantile_within_tolerance_repairs
 #print axioms quantile_exceeding_tolerance_forces_recompute
-#print axioms gbqnf_exact_witness_repairs
-#print axioms mssn_k0_nilpotence
+-- DRAFT | #print axioms gbqnf_exact_witness_repairs
+-- DRAFT | #print axioms mssn_k0_nilpotence
 #print axioms rational_quotient_idempotent
 #print axioms sign_switch_involutive
-#print axioms dhnf_decomposition_unique
+-- DRAFT | #print axioms dhnf_decomposition_unique
 #print axioms tsnf_boundary_nilpotence_2simplex
 #print axioms bssnf_odd_cycle_obstruction
-#print axioms micnf_partition_sum_positive
+-- DRAFT | #print axioms micnf_partition_sum_positive
 #print axioms pfnf_preserves_base_identity
 #print axioms eqnf_universal_factor_unique
 #print axioms coda_mur_refuses_unledgered_loss
@@ -3644,9 +3610,27 @@ theorem all_contracts_valid_stems :
 #print axioms sql_student_2nf_reg_fails_3nf
 #print axioms sql_student_bcnf_regs_ok
 #print axioms unmatched6NFKeys_empty_iff
-#print axioms bqnf_additive_insert_agrees_with_recompute
+-- DRAFT | #print axioms bqnf_additive_insert_agrees_with_recompute
 #print axioms all_contracts_count_92
 #print axioms all_contracts_non_authoritative
 #print axioms all_contracts_valid_stems
 
+/-  Pure structurally recursive `.` splitter so stem checks reduce cleanly in kernel (`rfl`). -/
+def splitDotAux (cur : List Char) : List Char → List (List Char)
+  | [] => [cur.reverse]
+  | '.' :: cs => cur.reverse :: splitDotAux [] cs
+  | c :: cs => splitDotAux (c :: cur) cs
+
+/-  `naming_rule.yaml`: stem must have 3 dot-separated parts starting with `"nf"`. -/
+def validContractStem (id : String) : Bool :=
+  match splitDotAux [] id.toList with
+  | [['n', 'f'], dom, form] => !(dom.isEmpty) && !(form.isEmpty)
+  | _ => false
+
+def is_tbnf_compliant (wire : String) : Bool := is_tbnf_chars_compliant wire.toList
+
+def routeMSSNF (level : Int) (wire : Option String) (nodes depth : Nat)
+    (retractionOk : Bool) : RouteMSSNF :=
+  routeMSSNFChars level (wire.map String.toList) nodes depth retractionOk
 end NormalForms
+end

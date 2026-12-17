@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 publish = false
 license = "MIT OR Apache-2.0"
-description = "Production Rust for the fm/aleph_ir component-boundary check."
+description = "Production Rust for the omega_engine_one_aleph_ir component-boundary check."
 
 [lib]
 name = "aleph_ir"

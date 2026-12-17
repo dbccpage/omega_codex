@@ -150,7 +150,7 @@ def main():
     candidate = read_candidate(args.candidate) if args.candidate else None
     cp2 = None
     if args.repo:
-        base = args.repo / "fm/aleph_ir/distinctions/cp2"
+        base = args.repo / "omega_engine_one_aleph_ir/distinctions/cp2"
         cp2 = (runpy.run_path(str(base / "quotient.py"))["solve"],
                runpy.run_path(str(base / "checker.py"))["check_receipt"])
     print(" n states  initial   stable   with_xy  wrong_pairs")

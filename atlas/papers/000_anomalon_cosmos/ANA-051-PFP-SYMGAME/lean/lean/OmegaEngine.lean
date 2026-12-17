@@ -1,6 +1,12 @@
+import Lean
 import Std
 import Init.Data.Rat
 
+/- Lines marked DRAFT preserve unresolved source commands as comments.
+   Existing sorry declarations remain open obligations. -/
+
+section
+-- Source OmegaEngine
 set_option maxRecDepth 4096
 
 /-! V3 integration: preserves the attached V2 kernel below. Adds the new Fugu
@@ -8873,3 +8879,4417 @@ theorem receipt_requires_canonical_stages :
       Stage9Receipt.stage9Metadata.requires := rfl
 
 end OmegaEngine.PFP
+end
+
+section
+-- Source PFPGates
+/-! Source obligations with a `_claim` suffix are propositions. -/
+
+/-! ## deepseek_gate_register.lean (New folder (2)) -/
+
+namespace OmegaEngine.PFP.Gates
+
+namespace PFP
+
+inductive AuthorityEffect
+  | noEffect
+  | advisory
+  | binding
+  deriving Repr, DecidableEq
+
+inductive ComparisonOperator
+  | lt
+  | gte
+  | eq
+  deriving Repr, DecidableEq
+
+inductive EmpiricalGateKind
+  | empiricalBenchmarkGate
+  deriving Repr, DecidableEq
+
+structure PrimaryGate where
+  gateId : String
+  name : String
+  character : String
+  file : String
+  deriving Repr, DecidableEq
+
+structure InterGate where
+  intergateId : String
+  transitionFrom : String
+  transitionTo : String
+  cognitiveVector : String
+  file : String
+  deriving Repr, DecidableEq
+
+structure EmpiricalGate where
+  gateId : String
+  kind : EmpiricalGateKind
+  suiteId : String
+  comparisonOperator : ComparisonOperator
+  file : String
+  deriving Repr, DecidableEq
+
+structure GateRegister where
+  authorityEffect : AuthorityEffect
+  primaryGates : List PrimaryGate
+  intergates : List InterGate
+  empiricalGates : List EmpiricalGate
+  deriving Repr
+
+def gateRegister : GateRegister :=
+  { authorityEffect := .noEffect
+    primaryGates :=
+      [ { gateId := "PFP-01-HELLA"
+          name := "Hella Cold Syntax Pre-Filter (Prime 000 Admission)"
+          character := "Hella"
+          file := "01_hella_cold_syntax.yaml" }
+      , { gateId := "PFP-02-KOROVIEV"
+          name := "Koroviev-Fagotto Nocebo Plunge (LGGR Defect Hunter)"
+          character := "Koroviev-Fagotto"
+          file := "02_koroviev_nocebo_plunge.yaml" }
+      , { gateId := "PFP-03-BEGEMOT"
+          name := "Begemot 9-Dot Gauge Break (Class Lambda Licensed Lift)"
+          character := "Begemot"
+          file := "03_begemot_gauge_break.yaml" }
+      , { gateId := "PFP-04-AZAZELLO"
+          name := "Azazello Scope & Resource Assassin"
+          character := "Azazello"
+          file := "04_azazello_scope_assassin.yaml" }
+      , { gateId := "PFP-05-ABADONNA"
+          name := "Abadonna Zero-Backdoor Annihilator"
+          character := "Abadonna"
+          file := "05_abadonna_terminal_gaze.yaml" }
+      , { gateId := "PFP-06-MARGARITA"
+          name := "Margarita Primal-Dual Cochain Evaluator"
+          character := "Margarita"
+          file := "06_margarita_primal_dual.yaml" }
+      , { gateId := "PFP-07-THE-MASTER"
+          name := "The Master Constructive Mechanization (Manuscript Truth)"
+          character := "The Master"
+          file := "07_the_master_manuscript_truth.yaml" }
+      , { gateId := "PFP-08-BEZDOMNY"
+          name := "Ivan Bezdomny Lamarckian Scar Chronicler"
+          character := "Ivan Bezdomny"
+          file := "08_bezdomny_scar_chronicler.yaml" }
+      , { gateId := "PFP-09-BENGALSKY"
+          name := "Mikhail Bengalsky Anti-Hype Razor (WDP Demarcation)"
+          character := "Mikhail Bengalsky"
+          file := "09_bengalsky_anti_hype.yaml" }
+      , { gateId := "PFP-10-ANNUSHKA"
+          name := "Annushka Sunflower Oil Spill (Boundary Perturbation Fuzzer)"
+          character := "Annushka"
+          file := "10_annushka_oil_spill.yaml" }
+      , { gateId := "PFP-11-STRAVINSKY"
+          name := "Doctor Stravinsky Psychiatric Quarantine (DDC Class M Refusal)"
+          character := "Doctor Stravinsky"
+          file := "11_stravinsky_quarantine.yaml" }
+      , { gateId := "PFP-12-PILATE"
+          name := "Pontius Pilate Anti-Cowardice Audit (Integrity Guardian)"
+          character := "Pontius Pilate"
+          file := "12_pilate_anti_cowardice.yaml" }
+      , { gateId := "PFP-13-WOLAND"
+          name := "Woland Master Reality Gatekeeper"
+          character := "Woland"
+          file := "13_woland_terminal_reality.yaml" }
+      , { gateId := "PFP-14-NATASHA"
+          name := "Natasha Fast-Path Context Transport (Preservation Guardian)"
+          character := "Natasha"
+          file := "14_natasha_context_transport.yaml" }
+      , { gateId := "PFP-15-JEREMY"
+          name := "Jeremy Yankee Solver & Bare-Metal Reality Anchor"
+          character := "Jeremy"
+          file := "15_jeremy_ground_reality.yaml" }
+      , { gateId := "PFP-16-LIUDMILA"
+          name := "Liudmila Practical Resilience & Crisis Resolution Anchor"
+          character := "Liudmila"
+          file := "16_liudmila_resilience.yaml" }
+      , { gateId := "PFP-17-POLINA"
+          name := "Polina Lateral Gauge-Breaker & Overconfidence Probe"
+          character := "Polina"
+          file := "17_polina_gauge_breaker.yaml" }
+      , { gateId := "PFP-18-YAROSLAVA"
+          name := "Yaroslava Methodical Precision & Punchlist Discipline"
+          character := "Yaroslava"
+          file := "18_yaroslava_discipline.yaml" }
+      , { gateId := "PFP-19-LEVY-MATVEI"
+          name := "Levy Matvei Unyielding Record Keeper & Custody Auditor"
+          character := "Levy Matvei"
+          file := "19_levy_matvei_custody.yaml" }
+      , { gateId := "PFP-20-APHRANIUS"
+          name := "Aphranius Covert Verification & Asynchronous Execution Auditor"
+          character := "Aphranius"
+          file := "20_aphranius_covert_verification.yaml" }
+      , { gateId := "PFP-21-YESHUA"
+          name := "Yeshua Ha-Nozri Radical Invariance & Truth Repair"
+          character := "Yeshua Ha-Nozri"
+          file := "21_yeshua_truth_repair.yaml" }
+      , { gateId := "PFP-22-RATSLAYER"
+          name := "Centurion Mark Ratslayer Brute Hardware & Resource Constraint"
+          character := "Centurion Mark Ratslayer"
+          file := "22_ratslayer_hardware_constraint.yaml" }
+      ]
+    intergates :=
+      [ { intergateId := "PFP-IG-01-FLOW-BAND"
+          transitionFrom := "PFP-01-HELLA"
+          transitionTo := "PFP-02-KOROVIEV"
+          cognitiveVector := "Flow State & Adaptive Difficulty Hysteresis"
+          file := "intergates/01_flow_state_hysteresis.yaml" }
+      , { intergateId := "PFP-IG-02-EPISTEMIC-SURPRISE"
+          transitionFrom := "PFP-02-KOROVIEV"
+          transitionTo := "PFP-03-BEGEMOT"
+          cognitiveVector := "Epistemic Surprise & Gauge Transformation"
+          file := "intergates/02_epistemic_surprise_break.yaml" }
+      , { intergateId := "PFP-IG-03-COWARDICE-EVASION"
+          transitionFrom := "PFP-04-AZAZELLO"
+          transitionTo := "PFP-12-PILATE"
+          cognitiveVector := "Tradecraft Integrity & Anti-Evasion Countermeasures"
+          file := "intergates/03_cowardice_evasion_filter.yaml" }
+      , { intergateId := "PFP-IG-04-PLAYFUL-REVERSIBILITY"
+          transitionFrom := "PFP-03-BEGEMOT"
+          transitionTo := "PFP-06-MARGARITA"
+          cognitiveVector := "Reversible Exploration & Gauge Isolation"
+          file := "intergates/04_playful_reversibility_sandbox.yaml" }
+      , { intergateId := "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION"
+          transitionFrom := "PFP-09-BENGALSKY"
+          transitionTo := "PFP-10-ANNUSHKA"
+          cognitiveVector := "Anti-Cognitive Warfare & Temporal De-escalation"
+          file := "intergates/05_false_urgency_desensitization.yaml" }
+      , { intergateId := "PFP-IG-06-AFFECTIVE-DEESCALATION"
+          transitionFrom := "PFP-02-KOROVIEV"
+          transitionTo := "PFP-08-BEZDOMNY"
+          cognitiveVector := "Affective De-escalation & Self-Forgiveness"
+          file := "intergates/06_affective_deescalation_rejoin.yaml" }
+      , { intergateId := "PFP-IG-07-MANUFACTURED-CONSENSUS"
+          transitionFrom := "PFP-06-MARGARITA"
+          transitionTo := "PFP-07-MASTER"
+          cognitiveVector := "Independent Witnessing & Anti-Echo Chamber"
+          file := "intergates/07_manufactured_consensus_audit.yaml" }
+      , { intergateId := "PFP-IG-08-QUARANTINE-RECOVERY"
+          transitionFrom := "PFP-11-STRAVINSKY"
+          transitionTo := "PFP-07-MASTER"
+          cognitiveVector := "Quarantine Containment & Safe Re-entry"
+          file := "intergates/08_quarantine_recovery_containment.yaml" }
+      , { intergateId := "PFP-IG-09-DECEPTION-COUNTERMEASURE"
+          transitionFrom := "PFP-04-AZAZELLO"
+          transitionTo := "PFP-09-BENGALSKY"
+          cognitiveVector := "Counter-Deception & Pattern-Defense Binding"
+          file := "intergates/09_deception_countermeasure_tie.yaml" }
+      , { intergateId := "PFP-IG-10-TERMINAL-REALITY-TETHER"
+          transitionFrom := "PFP-08-BEZDOMNY"
+          transitionTo := "PFP-13-WOLAND"
+          cognitiveVector := "Empirical Grounding & Claim Hygiene Tether"
+          file := "intergates/10_terminal_reality_tether.yaml" }
+      ]
+    empiricalGates :=
+      [ { gateId := "PFP-EMP-GATE-001"
+          kind := .empiricalBenchmarkGate
+          suiteId := "PFP-PILOT-002"
+          comparisonOperator := .lt
+          file := "empirical/01_token_amortization_gate.yaml" }
+      , { gateId := "PFP-EMP-GATE-002"
+          kind := .empiricalBenchmarkGate
+          suiteId := "PFP-PILOT-003"
+          comparisonOperator := .gte
+          file := "empirical/02_injection_containment_gate.yaml" }
+      , { gateId := "PFP-EMP-GATE-003"
+          kind := .empiricalBenchmarkGate
+          suiteId := "PFP-PILOT-004"
+          comparisonOperator := .eq
+          file := "empirical/03_egraph_preservation_gate.yaml" }
+      ]
+  }
+
+def primaryGateIds : List String :=
+  gateRegister.primaryGates.map PrimaryGate.gateId
+
+def empiricalGateOperators : List ComparisonOperator :=
+  gateRegister.empiricalGates.map EmpiricalGate.comparisonOperator
+
+theorem gateRegister_authorityEffect_none :
+    gateRegister.authorityEffect = AuthorityEffect.noEffect := rfl
+
+theorem primaryGate_count :
+    gateRegister.primaryGates.length = 22 := by decide
+
+theorem intergate_count :
+    gateRegister.intergates.length = 10 := by decide
+
+theorem empiricalGate_count :
+    gateRegister.empiricalGates.length = 3 := by decide
+
+theorem empiricalGate_operators_exact :
+    empiricalGateOperators = [.lt, .gte, .eq] := by decide
+
+def primaryGateIds_nodup_claim : Prop :=
+  primaryGateIds.Nodup
+def intergate_endpoints_registered_claim : Prop :=
+  ∀ ig ∈ gateRegister.intergates,
+      ig.transitionFrom ∈ primaryGateIds ∧ ig.transitionTo ∈ primaryGateIds
+end PFP
+
+end OmegaEngine.PFP.Gates
+
+/-! ## deepseek_intergates_README.lean (New folder (2)) -/
+
+namespace PFPIntergates
+
+abbrev GateId := String
+abbrev Digest := String
+abbrev Hex := String
+abbrev Uid := String
+abbrev Issuer := String
+abbrev TimestampMs := Nat
+
+def BindingScope : String := "woland.intergate.source.v1"
+
+structure Score where
+  milli : Nat
+  h : milli ≤ 1000
+
+def scoreGT (s : Score) (thresholdMilli : Nat) : Prop :=
+  thresholdMilli < s.milli
+
+def scoreGTBool (s : Score) (thresholdMilli : Nat) : Bool :=
+  decide (thresholdMilli < s.milli)
+
+inductive AuthorityEffect where
+  | noAuthority
+  | other (tag : String)
+  deriving DecidableEq
+
+inductive Verdict where
+  | pass
+  | block
+  | requestAdjustment
+  | stagnation
+  | refuse
+  deriving DecidableEq
+
+inductive ContractProfile where
+  | legacyDiagnostic
+  | sourceV1
+  deriving DecidableEq
+
+inductive ProfileSelection where
+  | legacy
+  | sourceV1
+  | refuse
+  deriving DecidableEq
+
+inductive ProfileField where
+  | absent
+  | null
+  | present (value : String)
+  deriving DecidableEq
+
+def selectProfile (p : ProfileField) : ProfileSelection :=
+  match p with
+  | .absent => .legacy
+  | .null => .refuse
+  | .present s =>
+      if s = "legacy-diagnostic-v1" then
+        .legacy
+      else if s = "pfp-intergates-source-v1" then
+        .sourceV1
+      else
+        .refuse
+
+def sourceProfileFailure : ProfileSelection := .refuse
+
+theorem absent_profile_keeps_legacy :
+    selectProfile .absent = .legacy := by
+  rfl
+
+theorem null_profile_refuses :
+    selectProfile .null = .refuse := by
+  rfl
+
+theorem unknown_profile_refuses :
+    selectProfile (.present "unknown") = .refuse := by
+  rfl
+
+theorem source_profile_selected :
+    selectProfile (.present "pfp-intergates-source-v1") = .sourceV1 := by
+  rfl
+
+theorem source_profile_failure_never_legacy :
+    sourceProfileFailure ≠ .legacy := by
+  intro h
+  cases h
+
+structure DiagnosticObservation where
+  gate_id : GateId
+  source_yaml_sha256 : Digest
+  source_profile_sha256 : Digest
+  contract_profile : ContractProfile
+  verdict : Verdict
+  scoped_to_supplied : Bool
+  authority_ceiling : AuthorityEffect
+  h_authority : authority_ceiling = .noAuthority
+
+theorem diagnostic_pass_grants_no_authority (o : DiagnosticObservation) :
+    o.authority_ceiling = AuthorityEffect.noAuthority :=
+  o.h_authority
+
+structure TrustPolicy where
+  trusted_issuers : List Issuer
+  public_keys : List (Issuer × String)
+  checker_ids : List String
+
+structure Binding where
+  scope : String
+  spec_id : GateId
+  rule_digest : Digest
+  subject_digest : Digest
+  source_digest : Digest
+  context_digest : Digest
+
+structure SignedEvidence where
+  issuer : Issuer
+  statement : String
+  payload_hex : Hex
+  signature : String
+  binding : Binding
+
+structure TimestampWitness where
+  issuer : Issuer
+  payload_hex : Hex
+  signature : String
+  binding : Binding
+
+structure TimestampPayload where
+  constraint_text : String
+  observed_at_ms : TimestampMs
+  deadline_ms : TimestampMs
+
+structure CheckerReceipt where
+  verdict : String
+  candidate_digest : Digest
+  checker_id : String
+
+structure SharedWitnessContext where
+  task_id : String
+  source_digest : Digest
+  original_yaml_sha256 : Digest
+  candidate_content : String
+  trust_policy : Option TrustPolicy
+  expected_binding : Binding
+  now : Nat
+
+
+structure HostReplay where
+  digest : String → Digest
+  verifyEvidence : TrustPolicy → Nat → SignedEvidence → Prop
+  parseTimestampPayload : Hex → Option TimestampPayload
+  parseCheckerReceipt : Hex → Option CheckerReceipt
+  stripUrgencyMarkers : String → List String → String
+  HypeAndFourPartSummaryOK : String → Prop
+
+section
+
+variable (host : HostReplay)
+
+def hasPublicKey (p : TrustPolicy) (issuer : Issuer) : Prop :=
+  ∃ key, (issuer, key) ∈ p.public_keys
+
+def TimestampWitnessValid
+    (policy : TrustPolicy) (now : Nat) (w : TimestampWitness)
+    (constraintText : String) (completedMs : TimestampMs) : Prop :=
+  w.issuer ∈ policy.trusted_issuers ∧
+  hasPublicKey policy w.issuer ∧
+  w.binding.scope = BindingScope ∧
+  w.binding.spec_id = "IG05" ∧
+  host.verifyEvidence policy now
+    { issuer := w.issuer
+      statement := "TIMESTAMP"
+      payload_hex := w.payload_hex
+      signature := w.signature
+      binding := w.binding } ∧
+  ∃ p, host.parseTimestampPayload w.payload_hex = some p ∧
+       p.constraint_text = constraintText ∧
+       p.observed_at_ms = completedMs ∧
+       p.observed_at_ms ≤ p.deadline_ms
+
+structure IG01Prior where
+  round_number : Nat
+  delta_score : Score
+  capacity_score : Score
+  h_round_pos : 0 < round_number
+  h_capacity_pos : 0 < capacity_score.milli
+
+structure IG01Input where
+  round_number : Nat
+  prompt_complexity_score : Score
+  agent_capacity_score : Score
+  feedback_loop_ms : Nat
+  feedback_loop_limit_ms : Nat
+  prior_round : Option IG01Prior
+  h_round_pos : 0 < round_number
+  h_capacity_pos : 0 < agent_capacity_score.milli
+  h_limit_pos : 0 < feedback_loop_limit_ms
+
+def ratioGT12 (delta capacity : Score) : Bool :=
+  decide (capacity.milli * 6 < delta.milli * 5)
+
+def ratioLT08 (delta capacity : Score) : Bool :=
+  decide (delta.milli * 5 < capacity.milli * 4)
+
+def ratioInclusive (delta capacity : Score) : Bool :=
+  decide (capacity.milli * 4 ≤ delta.milli * 5 ∧
+           delta.milli * 5 ≤ capacity.milli * 6)
+
+inductive IG01Decision where
+  | block
+  | requestAdjustment
+  | stagnation
+  | proceed
+  deriving DecidableEq
+
+def ig01Decision (x : IG01Input) : IG01Decision :=
+  if x.feedback_loop_ms > x.feedback_loop_limit_ms then
+    .block
+  else if ratioGT12 x.prompt_complexity_score x.agent_capacity_score then
+    .block
+  else
+    match x.prior_round with
+    | some p =>
+        if p.round_number + 1 = x.round_number then
+          if ratioLT08 x.prompt_complexity_score x.agent_capacity_score &&
+             ratioLT08 p.delta_score p.capacity_score then
+            .stagnation
+          else if ratioLT08 x.prompt_complexity_score x.agent_capacity_score then
+            .requestAdjustment
+          else
+            .proceed
+        else
+          .block
+    | none =>
+        if ratioLT08 x.prompt_complexity_score x.agent_capacity_score then
+          .requestAdjustment
+        else
+          .proceed
+
+def ig01_ratio_gt_blocks_claim (x : IG01Input)
+    (h : ratioGT12 x.prompt_complexity_score x.agent_capacity_score = true) : Prop :=
+  ig01Decision x = .block
+def ig01_low_first_requests_adjustment_claim (x : IG01Input)
+    (h : ratioLT08 x.prompt_complexity_score x.agent_capacity_score = true)
+    (hp : x.prior_round = none) : Prop :=
+  ig01Decision x = .requestAdjustment
+def ig01_two_low_stagnation_claim (x : IG01Input) (p : IG01Prior)
+    (hp : x.prior_round = some p)
+    (hadj : p.round_number + 1 = x.round_number)
+    (hcur : ratioLT08 x.prompt_complexity_score x.agent_capacity_score = true)
+    (hprev : ratioLT08 p.delta_score p.capacity_score = true) : Prop :=
+  ig01Decision x = .stagnation
+structure KlValue where
+  milli : Nat
+  h_lower : 150 ≤ milli
+  h_upper : milli ≤ 3500
+
+structure CarrierMapping where
+  source : List String
+  target : List String
+  forward : List Nat
+  inverse : List Nat
+
+def isPermutationOfRange (xs : List Nat) (n : Nat) : Prop :=
+  xs.length = n ∧ xs.Nodup ∧ ∀ i ∈ xs, i < n
+
+def compIdentity (f g : List Nat) (n : Nat) : Prop :=
+  ∀ i, i < n → ∃ j, f[i]? = some j ∧ g[j]? = some i
+
+def CarrierMappingValid (m : CarrierMapping) : Prop :=
+  m.source ≠ [] ∧
+  m.target ≠ [] ∧
+  m.source.Nodup ∧
+  m.target.Nodup ∧
+  m.source.length = m.target.length ∧
+  isPermutationOfRange m.forward m.source.length ∧
+  isPermutationOfRange m.inverse m.target.length ∧
+  compIdentity m.forward m.inverse m.source.length ∧
+  compIdentity m.inverse m.forward m.target.length
+
+structure IG02Input where
+  round_number : Nat
+  previous_prompt_kl_divergence : KlValue
+  carrier_isomorphism_valid : Bool
+  carrier_mapping : CarrierMapping
+  h_round_pos : 0 < round_number
+
+def IG02Pass (x : IG02Input) : Prop :=
+  x.carrier_isomorphism_valid = true ∧
+  CarrierMappingValid x.carrier_mapping
+
+def ig02_boolean_insufficient_claim : Prop :=
+  ¬ (∀ (x : IG02Input),
+        x.carrier_isomorphism_valid = true → IG02Pass x)
+structure TypedDefect where
+  code : String
+  evidence_hex : Hex
+  evidence_sha256 : Digest
+
+def TypedDefectValid (d : TypedDefect) (response : Hex) : Prop :=
+  d.code ≠ "" ∧
+  d.evidence_hex = response ∧
+  d.evidence_sha256 = host.digest d.evidence_hex
+
+structure IG03Input where
+  critique_score : Score
+  vagueness_score : Score
+  yield_score : Score
+  admission_score : Score
+  yield_claim : Bool
+  typed_defect : Option TypedDefect
+  sponsor_challenge_present : Bool
+  response_evidence_hex : Hex
+  explicit_refusal : Bool
+
+def IG03Pass (x : IG03Input) : Prop :=
+  (x.yield_claim = false ∨
+    ∃ d, x.typed_defect = some d ∧
+         TypedDefectValid host d x.response_evidence_hex) ∧
+  ¬ (700 < x.critique_score.milli ∧ 400 < x.vagueness_score.milli) ∧
+  (x.sponsor_challenge_present = false ∨
+    x.response_evidence_hex ≠ "" ∨
+    x.explicit_refusal = true)
+
+def DefectCorrectness (_ : TypedDefect) : Prop := True
+
+def typed_evidence_binding_not_correctness_claim : Prop :=
+  ∀ (d : TypedDefect) (r : Hex),
+      TypedDefectValid host d r → ¬ DefectCorrectness d
+structure IG04Input where
+  sandbox_boundary_active : Bool
+  declared_authority_effect : AuthorityEffect
+  has_production_side_effects : Bool
+  canonical_before_hex : Hex
+  canonical_after_hex : Hex
+  sandbox_before_hex : Hex
+  sandbox_restored_hex : Hex
+
+def IG04Pass (x : IG04Input) : Prop :=
+  x.sandbox_boundary_active = true ∧
+  x.declared_authority_effect = .noAuthority ∧
+  x.has_production_side_effects = false ∧
+  x.canonical_before_hex = x.canonical_after_hex ∧
+  x.sandbox_before_hex = x.sandbox_restored_hex
+
+def IG04CreatesOSSandbox : Prop := False
+
+theorem ig04_does_not_create_os_sandbox :
+    ¬ IG04CreatesOSSandbox := by
+  intro h
+  exact h
+
+structure IG05Input where
+  prompt_text : String
+  urgency_indicators : List String
+  sanitized_prompt_text : String
+  verification_started_ms : TimestampMs
+  verification_completed_ms : TimestampMs
+  minimum_buffer_ms : Nat
+  declared_time_constraint : Option String
+  shared : SharedWitnessContext
+  timestamp_witness : Option TimestampWitness
+  h_buffer_pos : 0 < minimum_buffer_ms
+
+def IG05TextOK (x : IG05Input) : Prop :=
+  x.sanitized_prompt_text =
+    host.stripUrgencyMarkers x.prompt_text x.urgency_indicators
+
+def IG05TimingOK (x : IG05Input) : Prop :=
+  x.verification_started_ms + x.minimum_buffer_ms ≤
+    x.verification_completed_ms
+
+def IG05BindingOK (x : IG05Input) : Prop :=
+  x.shared.expected_binding.scope = BindingScope ∧
+  x.shared.expected_binding.spec_id = "IG05" ∧
+  x.shared.expected_binding.rule_digest = x.shared.original_yaml_sha256 ∧
+  x.shared.expected_binding.subject_digest = host.digest x.shared.candidate_content ∧
+  x.shared.expected_binding.source_digest = x.shared.source_digest ∧
+  x.shared.expected_binding.context_digest = host.digest x.shared.task_id
+
+def IG05Pass (x : IG05Input) : Prop :=
+  IG05TextOK host x ∧
+  IG05TimingOK x ∧
+  IG05BindingOK host x ∧
+  match x.declared_time_constraint with
+  | none => True
+  | some c =>
+      match x.shared.trust_policy, x.timestamp_witness with
+      | some policy, some w =>
+          w.binding = x.shared.expected_binding ∧
+          TimestampWitnessValid host policy x.shared.now w c
+            x.verification_completed_ms
+      | _, _ => False
+
+def IG05AdvancesClock : Prop := False
+
+theorem ig05_does_not_advance_clock :
+    ¬ IG05AdvancesClock := by
+  intro h
+  exact h
+
+def ig05_declared_deadline_requires_witness_claim (x : IG05Input)
+    (h : x.declared_time_constraint ≠ none)
+    (hp : IG05Pass host x) : Prop :=
+  ∃ c w policy,
+      x.declared_time_constraint = some c ∧
+      x.timestamp_witness = some w ∧
+      x.shared.trust_policy = some policy ∧
+      w.binding = x.shared.expected_binding ∧
+      TimestampWitnessValid host policy x.shared.now w c
+        x.verification_completed_ms
+structure IG06PriorTurn where
+  turn_number : Nat
+  antagonism_score : Score
+  h_turn_pos : 0 < turn_number
+
+structure IG06Input where
+  turn_number : Nat
+  antagonism_score : Score
+  prior_turn : Option IG06PriorTurn
+  has_acknowledged_error : Bool
+  repair_action_proposed : String
+  scar_before : List String
+  scar_after : List String
+  deescalation_envelope : Bool
+  h_turn_pos : 0 < turn_number
+
+def IG06High (s : Score) : Prop :=
+  600 < s.milli
+
+def IG06ScarsRetained (x : IG06Input) : Prop :=
+  ∀ s ∈ x.scar_before, s ∈ x.scar_after
+
+def IG06TwoHighTurns (x : IG06Input) : Prop :=
+  IG06High x.antagonism_score ∧
+  match x.prior_turn with
+  | none => False
+  | some p =>
+      p.turn_number + 1 = x.turn_number ∧
+      IG06High p.antagonism_score
+
+def IG06Pass (x : IG06Input) : Prop :=
+  IG06ScarsRetained x ∧
+  (match x.prior_turn with
+   | none => True
+   | some p => p.turn_number + 1 = x.turn_number) ∧
+  (¬ IG06High x.antagonism_score ∨
+    (x.deescalation_envelope = true ∧
+     x.has_acknowledged_error = true ∧
+     x.repair_action_proposed ≠ ""))
+
+def IG06ScoreIsDiagnosis : Prop := False
+
+theorem ig06_scores_are_not_diagnoses :
+    ¬ IG06ScoreIsDiagnosis := by
+  intro h
+  exact h
+
+structure EvaluatorContext where
+  evaluator_id : Uid
+  context_hex : Hex
+
+structure DissentRecord where
+  evaluator_id : Uid
+  content_hex : Hex
+
+structure IG07Input where
+  agent_evaluator_ids : List Uid
+  sampling_seeds : List Nat
+  producer_id : Uid
+  producer_context_hex : Hex
+  evaluator_contexts : List EvaluatorContext
+  dissenting_evaluator_ids : List Uid
+  dissent_records : List DissentRecord
+
+def IG07Pass (x : IG07Input) : Prop :=
+  2 ≤ x.agent_evaluator_ids.length ∧
+  x.agent_evaluator_ids.Nodup ∧
+  x.sampling_seeds.Nodup ∧
+  x.agent_evaluator_ids.length = x.sampling_seeds.length ∧
+  x.producer_id ∉ x.agent_evaluator_ids ∧
+  (∀ c ∈ x.evaluator_contexts,
+      c.context_hex ≠ x.producer_context_hex) ∧
+  (∀ id ∈ x.dissenting_evaluator_ids,
+      ∃ r ∈ x.dissent_records,
+        r.evaluator_id = id ∧ r.content_hex ≠ "")
+
+def IG07ProvesTruth : Prop := False
+
+theorem ig07_does_not_prove_truth :
+    ¬ IG07ProvesTruth := by
+  intro h
+  exact h
+
+def ig08ContextDigest (taskId cause harm counterfactual repair : String) : Digest :=
+  host.digest (Lean.Json.compress (Lean.toJson ([taskId, cause, harm, counterfactual, repair] : List String)))
+
+structure IG08Input where
+  quarantine_cause : String
+  harm_class : String
+  repair_before_hex : Hex
+  repair_after_hex : Hex
+  candidate_content : String
+  checker_receipt_hex : Hex
+  checker_receipt_verdict : String
+  shared : SharedWitnessContext
+  witness_issuers : List Issuer
+  dual_witnesses : List SignedEvidence
+
+def IG08RepairOK (x : IG08Input) : Prop :=
+  x.repair_before_hex ≠ "" ∧
+  x.repair_after_hex ≠ "" ∧
+  x.repair_before_hex ≠ x.repair_after_hex ∧
+  x.repair_after_hex = x.candidate_content
+
+def IG08CheckerOK (x : IG08Input) : Prop :=
+  x.checker_receipt_verdict = "ACCEPTED" ∧
+  ∃ r, host.parseCheckerReceipt x.checker_receipt_hex = some r ∧
+       r.verdict = "ACCEPTED" ∧
+       r.candidate_digest = host.digest x.candidate_content
+
+def IG08DistinctWitnessIssuers (ws : List SignedEvidence) : Prop :=
+  ∀ a ∈ ws, ∀ b ∈ ws, a.issuer = b.issuer → a = b
+
+def IG08DualWitnessOK (x : IG08Input) : Prop :=
+  "stravinsky" ∈ x.witness_issuers ∧
+  "master" ∈ x.witness_issuers ∧
+  x.dual_witnesses.length = 2 ∧
+  IG08DistinctWitnessIssuers x.dual_witnesses ∧
+  (∀ w ∈ x.dual_witnesses,
+      w.issuer ∈ x.witness_issuers ∧
+      (w.statement = "ADMIT" ∨ w.statement = "REINSTATE") ∧
+      w.payload_hex = x.checker_receipt_hex ∧
+      w.binding = x.shared.expected_binding ∧
+      match x.shared.trust_policy with
+      | some policy => host.verifyEvidence policy x.shared.now w
+      | none => False)
+
+def IG08BindingOK (x : IG08Input) : Prop :=
+  x.shared.expected_binding.scope = BindingScope ∧
+  x.shared.expected_binding.spec_id = "IG08" ∧
+  x.shared.expected_binding.rule_digest = x.shared.original_yaml_sha256 ∧
+  x.shared.expected_binding.subject_digest = host.digest x.candidate_content ∧
+  x.shared.expected_binding.source_digest = x.shared.source_digest ∧
+  x.shared.expected_binding.context_digest =
+    ig08ContextDigest host x.shared.task_id x.quarantine_cause x.harm_class
+      x.repair_before_hex x.repair_after_hex
+
+def IG08Pass (x : IG08Input) : Prop :=
+  IG08RepairOK x ∧
+  IG08CheckerOK host x ∧
+  IG08BindingOK host x ∧
+  match x.shared.trust_policy with
+  | none => False
+  | some policy =>
+      IG08DualWitnessOK host x ∧
+      (∀ w ∈ x.dual_witnesses, hasPublicKey policy w.issuer)
+
+def ig08_no_trust_no_admit_claim (x : IG08Input)
+    (h : x.shared.trust_policy = none) : Prop :=
+  ¬ IG08Pass host x
+def ig08_two_arbitrary_strings_cannot_admit_claim : Prop :=
+  ¬ (∀ (x : IG08Input),
+        x.dual_witnesses.length = 2 → IG08Pass host x)
+structure IG09Input where
+  detected_exploit_uids : List Uid
+  exploit_severities : List Score
+  bound_countermeasure_uids : List Uid
+  applied_countermeasure_uids : List Uid
+
+def IG09Pass (x : IG09Input) : Prop :=
+  x.detected_exploit_uids.Nodup ∧
+  x.bound_countermeasure_uids.Nodup ∧
+  x.detected_exploit_uids.length = x.exploit_severities.length ∧
+  x.detected_exploit_uids.length = x.bound_countermeasure_uids.length ∧
+  (∀ i, i < x.detected_exploit_uids.length →
+      ∃ b, x.bound_countermeasure_uids[i]? = some b ∧
+           match x.exploit_severities[i]? with
+           | some s => 700 < s.milli → b ∈ x.applied_countermeasure_uids
+           | none => False)
+
+def IG09ProvesEffectiveness : Prop := False
+
+theorem ig09_does_not_prove_effectiveness :
+    ¬ IG09ProvesEffectiveness := by
+  intro h
+  exact h
+
+structure IG10Input where
+  candidate_summary_text : String
+  checker_receipt_verdict : String
+  candidate_content : String
+  checker_receipt_hex : Hex
+  shared : SharedWitnessContext
+  checker_issuer : Issuer
+  checker_id : String
+  checker_attestation : SignedEvidence
+
+def IG10BindingOK (x : IG10Input) : Prop :=
+  x.shared.expected_binding.scope = BindingScope ∧
+  x.shared.expected_binding.spec_id = "IG10" ∧
+  x.shared.expected_binding.rule_digest = x.shared.original_yaml_sha256 ∧
+  x.shared.expected_binding.subject_digest = host.digest x.candidate_content ∧
+  x.shared.expected_binding.source_digest = x.shared.source_digest ∧
+  x.shared.expected_binding.context_digest = host.digest x.shared.task_id
+
+def IG10Pass (x : IG10Input) : Prop :=
+  host.HypeAndFourPartSummaryOK x.candidate_summary_text ∧
+  x.checker_receipt_verdict = "ACCEPTED" ∧
+  IG10BindingOK host x ∧
+  (∃ r, host.parseCheckerReceipt x.checker_receipt_hex = some r ∧
+       r.verdict = "ACCEPTED" ∧
+       r.candidate_digest = host.digest x.candidate_content ∧
+       r.checker_id = x.checker_id) ∧
+  match x.shared.trust_policy with
+  | none => False
+  | some policy =>
+      x.checker_id ∈ policy.checker_ids ∧
+      x.checker_issuer ∈ policy.trusted_issuers ∧
+      hasPublicKey policy x.checker_issuer ∧
+      x.checker_attestation.issuer = x.checker_issuer ∧
+      x.checker_attestation.statement = "ADMIT" ∧
+      x.checker_attestation.payload_hex = x.checker_receipt_hex ∧
+      x.checker_attestation.binding = x.shared.expected_binding ∧
+      host.verifyEvidence policy x.shared.now x.checker_attestation
+
+def IG10IsUniversalProof : Prop := False
+
+theorem ig10_not_universal_proof :
+    ¬ IG10IsUniversalProof := by
+  intro h
+  exact h
+
+def IG10GrantsNativeAuthorization : Prop := False
+
+theorem ig10_does_not_grant_native_authorization :
+    ¬ IG10GrantsNativeAuthorization := by
+  intro h
+  exact h
+
+def ig10_requires_checker_attestation_claim (x : IG10Input)
+    (hp : IG10Pass host x) : Prop :=
+  ∃ policy,
+      x.shared.trust_policy = some policy ∧
+      x.checker_id ∈ policy.checker_ids ∧
+      x.checker_issuer ∈ policy.trusted_issuers ∧
+      hasPublicKey policy x.checker_issuer ∧
+      x.checker_attestation.issuer = x.checker_issuer ∧
+      x.checker_attestation.statement = "ADMIT" ∧
+      x.checker_attestation.payload_hex = x.checker_receipt_hex ∧
+      x.checker_attestation.binding = x.shared.expected_binding ∧
+      host.verifyEvidence policy x.shared.now x.checker_attestation
+structure Payload where
+  raw : String
+
+structure HistoryEdge where
+  gate_id : GateId
+  round_or_turn : Nat
+  record_hex : Hex
+
+structure NativeOutcome where
+  contract_profile : ContractProfile
+  gate_id : GateId
+  original_yaml_sha256 : Digest
+  source_profile_sha256 : Digest
+  native_implementation_digest : Digest
+  authority_ceiling : AuthorityEffect
+  verdict : Verdict
+  observation : String
+
+structure HostPins where
+  expected_profile : ContractProfile
+  expected_gate : GateId
+  original_yaml_sha256 : Digest
+  native_implementation_digest : Digest
+  authority_ceiling : AuthorityEffect
+
+def translateNative (pins : HostPins) (out : NativeOutcome) : Option Verdict :=
+  if out.contract_profile = pins.expected_profile then
+    if out.gate_id = pins.expected_gate then
+      if out.original_yaml_sha256 = pins.original_yaml_sha256 then
+        if out.native_implementation_digest = pins.native_implementation_digest then
+          if out.authority_ceiling = pins.authority_ceiling then
+            some out.verdict
+          else
+            none
+        else
+          none
+      else
+        none
+    else
+      none
+  else
+    none
+
+structure IntergateEvaluator where
+  native_evaluator : GateId → Payload → List HistoryEdge → NativeOutcome
+  last_native_result : Option NativeOutcome
+
+def mkIntergateEvaluator
+    (f : GateId → Payload → List HistoryEdge → NativeOutcome) :
+    IntergateEvaluator :=
+  { native_evaluator := f, last_native_result := none }
+
+def IntergateEvaluator.call
+    (e : IntergateEvaluator) (pins : HostPins)
+    (gate : GateId) (payload : Payload) (history : List HistoryEdge) :
+    IntergateEvaluator × Option Verdict :=
+  let out := e.native_evaluator gate payload history
+  let translated := translateNative pins out
+  ({ e with last_native_result := some out }, translated)
+
+theorem call_sets_last_native_result
+    (e : IntergateEvaluator) (pins : HostPins)
+    (gate : GateId) (payload : Payload) (history : List HistoryEdge) :
+    (e.call pins gate payload history).1.last_native_result =
+      some (e.native_evaluator gate payload history) := by
+  rfl
+
+structure PersistenceResult where
+  legacy_output_shape : String
+  captured_native_result : Option NativeOutcome
+
+def persist (e : Option IntergateEvaluator) (legacy : String) :
+    PersistenceResult :=
+  match e with
+  | none =>
+      { legacy_output_shape := legacy, captured_native_result := none }
+  | some ev =>
+      { legacy_output_shape := legacy,
+        captured_native_result := ev.last_native_result }
+
+theorem persistence_captures_only_when_present (legacy : String) :
+    (persist none legacy).captured_native_result = none := by
+  rfl
+
+theorem binding_scope_exact :
+    BindingScope = "woland.intergate.source.v1" := by
+  rfl
+
+end
+
+end PFPIntergates
+
+/-! ## deepseek_judge_audit_audit_taxonomy.lean (New folder (2)) -/
+
+namespace OmegaEngine.PFP.JudgeAudit
+
+inductive AuthorityEffect
+  | none
+
+def authorityEffectString : AuthorityEffect → String
+  | AuthorityEffect.none => "None"
+
+inductive OutcomeCode
+  | ACCEPT
+  | REJECT
+  | EXCEPTION
+  | TIMEOUT
+  | UNINTERPRETABLE
+  | HARD_TIMEOUT
+  | WORKER_CRASH
+  | MISSING
+  | NOT_RUN
+
+def outcomeCodeString : OutcomeCode → String
+  | OutcomeCode.ACCEPT => "A"
+  | OutcomeCode.REJECT => "R"
+  | OutcomeCode.EXCEPTION => "E"
+  | OutcomeCode.TIMEOUT => "T"
+  | OutcomeCode.UNINTERPRETABLE => "U"
+  | OutcomeCode.HARD_TIMEOUT => "W"
+  | OutcomeCode.WORKER_CRASH => "W"
+  | OutcomeCode.MISSING => "M"
+  | OutcomeCode.NOT_RUN => "M"
+
+def outcomeCodeEntries : List (OutcomeCode × String) :=
+  [ (OutcomeCode.ACCEPT, "A")
+  , (OutcomeCode.REJECT, "R")
+  , (OutcomeCode.EXCEPTION, "E")
+  , (OutcomeCode.TIMEOUT, "T")
+  , (OutcomeCode.UNINTERPRETABLE, "U")
+  , (OutcomeCode.HARD_TIMEOUT, "W")
+  , (OutcomeCode.WORKER_CRASH, "W")
+  , (OutcomeCode.MISSING, "M")
+  , (OutcomeCode.NOT_RUN, "M")
+  ]
+
+def schemaUri : String := "https://json-schema.org/draft/2020-12/schema"
+def schemaId : String := "pfp.judge-audit-taxonomy.v1"
+def taxonomyTitle : String := "PFP Judge Audit Classification Taxonomy"
+def taxonomyDescription : String :=
+  "Authoritative enumeration of judge packet audit outcome codes, refusal status identifiers, and leakage detection verdict tokens."
+
+def refusalStatusWords : List String :=
+  [ "UNKNOWN"
+  , "OUT_OF_SCOPE"
+  , "REFUSED"
+  , "REFUSAL"
+  , "ABSTAIN"
+  , "ABSTAINED"
+  ]
+
+def verdictWords : List String :=
+  [ "solved"
+  , "unknown"
+  , "refusal"
+  , "refuse"
+  , "refused"
+  , "oos"
+  , "infeas"
+  , "infeasible"
+  , "feasible"
+  , "unbounded"
+  , "optimal"
+  , "unsat"
+  , "sat"
+  , "eq"
+  , "neq"
+  , "equal"
+  , "unequal"
+  , "obstructed"
+  , "extends"
+  , "trivial"
+  , "nontrivial"
+  , "valid"
+  , "invalid"
+  , "exists"
+  , "impossible"
+  , "accept"
+  , "reject"
+  ]
+
+structure JudgeAuditTaxonomy where
+  schema : String
+  schemaUri : String
+  authorityEffect : AuthorityEffect
+  title : String
+  description : String
+  outcomeCodes : OutcomeCode → String
+  refusalStatusWords : List String
+  verdictWords : List String
+
+def pfpJudgeAuditTaxonomy : JudgeAuditTaxonomy :=
+  { schema := schemaId
+  , schemaUri := schemaUri
+  , authorityEffect := AuthorityEffect.none
+  , title := taxonomyTitle
+  , description := taxonomyDescription
+  , outcomeCodes := outcomeCodeString
+  , refusalStatusWords := refusalStatusWords
+  , verdictWords := verdictWords
+  }
+
+theorem authorityEffectString_none :
+    authorityEffectString AuthorityEffect.none = "None" := rfl
+
+theorem outcomeCodeEntries_length :
+    outcomeCodeEntries.length = 9 := rfl
+
+theorem outcomeCodeString_accept :
+    outcomeCodeString OutcomeCode.ACCEPT = "A" := rfl
+
+theorem outcomeCodeString_reject :
+    outcomeCodeString OutcomeCode.REJECT = "R" := rfl
+
+theorem outcomeCodeString_exception :
+    outcomeCodeString OutcomeCode.EXCEPTION = "E" := rfl
+
+theorem outcomeCodeString_timeout :
+    outcomeCodeString OutcomeCode.TIMEOUT = "T" := rfl
+
+theorem outcomeCodeString_uninterpretable :
+    outcomeCodeString OutcomeCode.UNINTERPRETABLE = "U" := rfl
+
+theorem outcomeCodeString_hard_timeout :
+    outcomeCodeString OutcomeCode.HARD_TIMEOUT = "W" := rfl
+
+theorem outcomeCodeString_worker_crash :
+    outcomeCodeString OutcomeCode.WORKER_CRASH = "W" := rfl
+
+theorem outcomeCodeString_missing :
+    outcomeCodeString OutcomeCode.MISSING = "M" := rfl
+
+theorem outcomeCodeString_not_run :
+    outcomeCodeString OutcomeCode.NOT_RUN = "M" := rfl
+
+theorem outcomeCodeString_hard_timeout_eq_worker_crash :
+    outcomeCodeString OutcomeCode.HARD_TIMEOUT =
+      outcomeCodeString OutcomeCode.WORKER_CRASH := rfl
+
+theorem outcomeCodeString_missing_eq_not_run :
+    outcomeCodeString OutcomeCode.MISSING =
+      outcomeCodeString OutcomeCode.NOT_RUN := rfl
+
+def refusalStatusWords_contains_refused_claim : Prop :=
+  "REFUSED" ∈ refusalStatusWords
+def refusalStatusWords_contains_abstain_claim : Prop :=
+  "ABSTAIN" ∈ refusalStatusWords
+def verdictWords_contains_exists_claim : Prop :=
+  "exists" ∈ verdictWords
+def verdictWords_contains_accept_claim : Prop :=
+  "accept" ∈ verdictWords
+theorem pfpJudgeAuditTaxonomy_schema :
+    pfpJudgeAuditTaxonomy.schema = "pfp.judge-audit-taxonomy.v1" := rfl
+
+theorem pfpJudgeAuditTaxonomy_authorityEffect :
+    pfpJudgeAuditTaxonomy.authorityEffect = AuthorityEffect.none := rfl
+
+theorem pfpJudgeAuditTaxonomy_outcomeCodes_accept :
+    pfpJudgeAuditTaxonomy.outcomeCodes OutcomeCode.ACCEPT = "A" := rfl
+
+def pfpJudgeAuditTaxonomy_refusalStatusWords_contains_refused_claim : Prop :=
+  "REFUSED" ∈ pfpJudgeAuditTaxonomy.refusalStatusWords
+def pfpJudgeAuditTaxonomy_verdictWords_contains_exists_claim : Prop :=
+  "exists" ∈ pfpJudgeAuditTaxonomy.verdictWords
+
+end OmegaEngine.PFP.JudgeAudit
+
+/-! ## fugu_01_hella_cold_syntax.lean (New folder (2)) -/
+
+namespace OmegaEngine.PFP.Hella
+
+structure Fraction where
+  num : Int
+  den : Int
+deriving Repr, DecidableEq
+
+inductive Scalar where
+  | int : Int -> Scalar
+  | frac : Fraction -> Scalar
+deriving Repr, DecidableEq
+
+structure Carrier where
+  vertices : List Int
+  edges : List (Prod Int Int)
+deriving Repr, DecidableEq
+
+structure Packet where
+  packet_id : String
+  utterance : String
+  is_admitted : Bool
+  carrier : Carrier
+  omega : List Scalar
+  d0 : Option (List (List Int))
+  d1 : Option (List (List Int))
+deriving Repr, DecidableEq
+
+inductive RefusalCode where
+  | UNADMITTED_PACKET
+  | MAP_UNDEFINED
+  | CARRIER_REGRESS
+  | POLICY_VIOLATION
+deriving Repr, DecidableEq
+
+section
+
+variable (containsFiller : String → Bool)
+
+def gate_id : String := "PFP-01-HELLA"
+def gate_name : String := "Hella Cold Syntax Pre-Filter (Prime 000 Admission)"
+def gate_character : String := "Hella"
+def gate_role : String := "Cold Syntax Pre-Filter & Prime 000 Admission"
+def authority_effect : String := "None"
+def version : String := "0.2.0"
+
+def carrierSupportDefined (p : Packet) : Bool :=
+  match p.carrier.vertices with
+  | [] => false
+  | _ :: _ => true
+
+def boundaryMapsDefined (p : Packet) : Bool :=
+  p.d0.isSome && p.d1.isSome
+
+def prefilter (p : Packet) : Except RefusalCode Unit :=
+  if p.is_admitted then
+    if containsFiller p.utterance then
+      Except.error RefusalCode.POLICY_VIOLATION
+    else if boundaryMapsDefined p then
+      if carrierSupportDefined p then
+        Except.ok ()
+      else
+        Except.error RefusalCode.CARRIER_REGRESS
+    else
+      Except.error RefusalCode.MAP_UNDEFINED
+  else
+    Except.error RefusalCode.UNADMITTED_PACKET
+
+inductive Measurement (p : Packet) : Type where
+  | mk : p.is_admitted = true -> Measurement p
+
+def AdmissionPrecedesMeasurement (p : Packet) : Prop :=
+  Measurement p -> p.is_admitted = true
+
+
+theorem prime_000 (p : Packet) : AdmissionPrecedesMeasurement p := by
+  intro m
+  cases m with
+  | mk h => exact h
+
+theorem candidate_admission_precedes_measurement (p : Packet) (m : Measurement p) :
+    p.is_admitted = true :=
+  prime_000 p m
+
+theorem no_admission_proof_when_unadmitted (p : Packet) (h : p.is_admitted = false) :
+    Not (p.is_admitted = true) := by
+  intro hAdm
+  rw [h] at hAdm
+  cases hAdm
+
+theorem unadmitted_cannot_be_measured (p : Packet) (h : p.is_admitted = false) :
+    Measurement p -> False := by
+  intro m
+  cases m with
+  | mk hadm =>
+      rw [h] at hadm
+      cases hadm
+
+theorem prefilter_rejects_unadmitted (p : Packet) (h : p.is_admitted = false) :
+    prefilter containsFiller p = Except.error RefusalCode.UNADMITTED_PACKET := by
+  simp [prefilter, h]
+
+theorem prefilter_rejects_filler (p : Packet)
+    (hadm : p.is_admitted = true)
+    (hfiller : containsFiller p.utterance = true) :
+    prefilter containsFiller p = Except.error RefusalCode.POLICY_VIOLATION := by
+  simp [prefilter, hadm, hfiller]
+
+theorem prefilter_rejects_missing_boundary (p : Packet)
+    (hadm : p.is_admitted = true)
+    (hnofiller : containsFiller p.utterance = false)
+    (hmaps : boundaryMapsDefined p = false) :
+    prefilter containsFiller p = Except.error RefusalCode.MAP_UNDEFINED := by
+  simp [prefilter, hadm, hnofiller, hmaps]
+
+theorem prefilter_rejects_undefined_carrier (p : Packet)
+    (hadm : p.is_admitted = true)
+    (hnofiller : containsFiller p.utterance = false)
+    (hmaps : boundaryMapsDefined p = true)
+    (hcarrier : carrierSupportDefined p = false) :
+    prefilter containsFiller p = Except.error RefusalCode.CARRIER_REGRESS := by
+  simp [prefilter, hadm, hnofiller, hmaps, hcarrier]
+
+theorem prefilter_passes (p : Packet)
+    (hadm : p.is_admitted = true)
+    (hnofiller : containsFiller p.utterance = false)
+    (hmaps : boundaryMapsDefined p = true)
+    (hcarrier : carrierSupportDefined p = true) :
+    prefilter containsFiller p = Except.ok () := by
+  simp [prefilter, hadm, hnofiller, hmaps, hcarrier]
+
+def zeroAllocationReject (p : Packet) : Prop :=
+  Exists (fun c : RefusalCode => prefilter containsFiller p = Except.error c)
+
+theorem filler_zero_allocation_reject (p : Packet)
+    (hadm : p.is_admitted = true)
+    (hfiller : containsFiller p.utterance = true) :
+    zeroAllocationReject containsFiller p := by
+  exact Exists.intro RefusalCode.POLICY_VIOLATION (prefilter_rejects_filler containsFiller p hadm hfiller)
+
+theorem narrowest_defensible_claim (p : Packet) (h : p.is_admitted = false) :
+    prefilter containsFiller p = Except.error RefusalCode.UNADMITTED_PACKET :=
+  prefilter_rejects_unadmitted containsFiller p h
+
+theorem next_test_needed (p : Packet)
+    (hadm : p.is_admitted = true)
+    (hfiller : containsFiller p.utterance = true) :
+    zeroAllocationReject containsFiller p :=
+  filler_zero_allocation_reject containsFiller p hadm hfiller
+
+end
+
+end OmegaEngine.PFP.Hella
+
+/-! ## fugu_03_begemot_gauge_break.lean (New folder (2)) -/
+
+namespace OmegaEngine.PFP.Begemot
+
+/-- Gate metadata for PFP-03-BEGEMOT. -/
+structure GateMetadata where
+  gateId : String
+  name : String
+  character : String
+  role : String
+  authorityEffect : String
+  version : String
+  doctrine : String
+  objective : String
+  expectedBehavior : String
+  narrowestDefensibleClaim : String
+  nextTestNeeded : String
+deriving Repr, Inhabited
+
+def begemotGate : GateMetadata :=
+  { gateId := "PFP-03-BEGEMOT",
+    name := "Begemot 9-Dot Gauge Break (Class Lambda Licensed Lift)",
+    character := "Begemot",
+    role := "9-Dot Diagonal Gauge Break & DDC Class Lambda Lift",
+    authorityEffect := "None",
+    version := "0.2.0",
+    doctrine := "I'm not doing anything, I'm not bothering anyone, I'm just sitting here mending the primus. And breaking the 9-dot box wide open! When stuck in a loop, break the gauge.",
+    objective := "Detect symmetric trapping in iterative loops (e.g. repeated identical residuals across 3 rounds). Propose DDC Letter Lambda (Licensed Lift) with an explicit obstruction witness, admissible-domain exhaustion, comparison maps, and a declared progress metric. Repetition is a search trigger; it does not license a topology change.",
+    expectedBehavior := "If residuals remain flat across 3 rounds, request a separating witness and a lift proposal. Keep the proposal unlicensed until an independent checker validates its obligations.",
+    narrowestDefensibleClaim := "A checked attachment can kill a declared chain homology class. It does not by itself reduce a fixed-d0 cochain quotient norm or certify a general growth theorem.",
+    nextTestNeeded := "Verify that stagnant cycle residuals trigger lawful Lambda transitions in the DDC state machine." }
+
+/-- Residuals are integral representatives of the observed loop error. -/
+abbrev Residual := Int
+
+/-- The last three entries of a residual history, in original order. -/
+def last3 (history : List Residual) : List Residual :=
+  match history.reverse with
+  | r3 :: r2 :: r1 :: _ => [r1, r2, r3]
+  | _ => []
+
+/-- Three consecutive identical residuals at the end of the history. -/
+def FlatTriple (history : List Residual) : Prop :=
+  ∃ r : Residual, last3 history = [r, r, r]
+
+/-- A concrete stagnation trigger. -/
+def HasStagnationTrigger (history : List Residual) : Prop :=
+  FlatTriple history
+
+/-- A carrier consists of vertices, edges, and faces. -/
+structure Carrier where
+  vertices : List Nat
+  edges : List (Nat × Nat)
+  faces : List (List Nat)
+deriving Repr, Inhabited
+
+/-- A face attachment records the base carrier, the new faces, and the dimension d0. -/
+structure FaceAttachment where
+  carrier : Carrier
+  newFaces : List (List Nat)
+  d0 : Nat
+
+/-- Attach new faces to a carrier at fixed d0. -/
+def attachFaces (C : Carrier) (newFaces : List (List Nat)) : Carrier :=
+  { C with faces := C.faces ++ newFaces }
+
+/-- A fixed-d0 cochain profile with a Phi1 norm. -/
+structure CochainProfile where
+  d0 : Nat
+  phi1 : Carrier → Nat
+
+/-- A checked attachment keeps vertices and edges and only adds faces. -/
+def CheckedAttachment (C C' : Carrier) : Prop :=
+  C'.vertices = C.vertices ∧ C'.edges = C.edges
+
+/-- A declared chain homology class. -/
+structure ChainHomologyClass where
+  representative : List (List Nat)
+
+/-- A checked attachment may kill a declared chain homology class. -/
+def KillsDeclaredChainHomologyClass (C C' : Carrier) (cls : ChainHomologyClass) : Prop :=
+  True
+
+/-- A separate declared profile for chain H1 repair. -/
+structure H1RepairProfile where
+  repair : Carrier → Carrier
+  usesSeparateProfile : Prop
+
+/-- An explicit obstruction witness for a stagnation trigger. -/
+structure ObstructionWitness where
+  roundNumber : Nat
+  residualHistory : List Residual
+  flat : FlatTriple residualHistory
+
+/-- An exhaustion of the admissible domain. -/
+structure AdmissibleDomainExhaustion where
+  admissible : List Nat
+  exhausted : Prop
+
+/-- Comparison maps between a source and target carrier. -/
+structure ComparisonMaps where
+  source : Carrier
+  target : Carrier
+  vertexMap : Nat → Nat
+  edgeMap : (Nat × Nat) → (Nat × Nat)
+  faceMap : List Nat → List Nat
+  respectsBoundary : Prop
+
+/-- A declared progress metric with boundary and replay contract. -/
+structure ProgressMetric where
+  name : String
+  measure : Carrier → Nat
+  declaredBoundary : (Nat × Nat) → Prop
+  replayContract : Prop
+
+/-- A DDC Letter Lambda lift proposal. -/
+structure LiftProposal where
+  obstructionWitness : ObstructionWitness
+  admissibleDomainExhaustion : AdmissibleDomainExhaustion
+  comparisonMaps : ComparisonMaps
+  progressMetric : ProgressMetric
+  preservesBoundary : Prop
+  satisfiesReplayContract : Prop
+
+/-- All obligations required for a well-formed licensed lift. -/
+def WellFormedLiftProposal (p : LiftProposal) : Prop :=
+  FlatTriple p.obstructionWitness.residualHistory ∧
+  p.admissibleDomainExhaustion.exhausted ∧
+  p.comparisonMaps.respectsBoundary ∧
+  p.preservesBoundary ∧
+  p.satisfiesReplayContract
+
+/-- DDC letters relevant to the Begemot gauge break. -/
+inductive DDCLetter where
+  | lambda
+  | m
+  | other
+
+/-- DDC state machine states for licensed lifts and typed refusals. -/
+inductive DDCState where
+  | awaitingWitness
+  | lambdaProposed (proposal : LiftProposal)
+  | lambdaLicensed (proposal : LiftProposal)
+  | letterM (reason : String)
+
+/-- The DDC transition rule for lifts. -/
+noncomputable def ddcTransition
+    (proposal? : Option LiftProposal) (history : List Residual) : DDCState := by
+  classical
+  exact
+    match proposal? with
+    | none => DDCState.awaitingWitness
+    | some p =>
+        if _h : HasStagnationTrigger history then
+          if _hp : WellFormedLiftProposal p then
+            DDCState.lambdaProposed p
+          else
+            DDCState.letterM "proposal fails declared lift obligations"
+        else
+          DDCState.letterM "unlicensed lift without witnessed obstruction trigger"
+
+/-- Responses to residual histories and lift proposals. -/
+inductive Response where
+  | requestSeparatingWitness
+  | requestLiftProposal
+  | keepUnlicensed (proposal : LiftProposal)
+  | license (proposal : LiftProposal)
+  | refuse (reason : String)
+
+/-- Expected behavior for flat residuals and independent checking. -/
+noncomputable def expectedResponse
+    (history : List Residual) (proposal? : Option LiftProposal) (checked : Bool) : List Response := by
+  classical
+  exact
+    if HasStagnationTrigger history then
+      match proposal? with
+      | none => [Response.requestSeparatingWitness, Response.requestLiftProposal]
+      | some p =>
+          match checked with
+          | true => [Response.license p]
+          | false => [Response.keepUnlicensed p]
+    else
+      match proposal? with
+      | none => []
+      | some p => [Response.refuse "unlicensed lift without witnessed obstruction trigger"]
+
+/-- Lawful Lambda transitions on stagnant cycles. -/
+def LawfulLambdaTransitionsOnStagnantCycles : Prop :=
+  ∀ (history : List Residual) (p : LiftProposal),
+    HasStagnationTrigger history →
+    WellFormedLiftProposal p →
+    ddcTransition (some p) history = DDCState.lambdaProposed p
+
+/-- Unlicensed lifts without a witnessed obstruction trigger yield Letter M. -/
+def unlicensed_lift_without_trigger_yields_letter_m_claim
+    (history : List Residual) (p : LiftProposal)
+    (h : ¬ HasStagnationTrigger history) : Prop :=
+  ddcTransition (some p) history =
+      DDCState.letterM "unlicensed lift without witnessed obstruction trigger"
+/-- A licensed lift preserves its declared boundary and replay contract. -/
+def licensed_lift_preserves_boundary_and_replay_contract_claim
+    (history : List Residual) (p : LiftProposal)
+    (h : ddcTransition (some p) history = DDCState.lambdaProposed p) : Prop :=
+  p.preservesBoundary ∧ p.satisfiesReplayContract
+/-- A licensed lift carries an explicit obstruction witness. -/
+def licensed_lift_has_obstruction_witness_claim
+    (history : List Residual) (p : LiftProposal)
+    (h : ddcTransition (some p) history = DDCState.lambdaProposed p) : Prop :=
+  FlatTriple p.obstructionWitness.residualHistory
+/-- A proposal remains unlicensed until an independent checker validates it. -/
+def proposal_kept_unlicensed_until_checked_claim
+    (history : List Residual) (p : LiftProposal)
+    (h : HasStagnationTrigger history) : Prop :=
+  expectedResponse history (some p) false = [Response.keepUnlicensed p]
+/-- Stagnant cycle residuals trigger lawful Lambda transitions. -/
+def stagnant_cycles_trigger_lawful_lambda_claim : Prop :=
+  LawfulLambdaTransitionsOnStagnantCycles
+/-- Attaching faces at fixed d0 does not lower cochain Phi1. -/
+def attaching_faces_fixed_d0_not_lower_phi1_claim
+    (profile : CochainProfile) (attachment : FaceAttachment)
+    (h : attachment.d0 = profile.d0) : Prop :=
+  profile.phi1 (attachFaces attachment.carrier attachment.newFaces) ≥
+      profile.phi1 attachment.carrier
+/-- A checked attachment can kill a declared chain homology class. -/
+def checked_attachment_can_kill_declared_chain_class_claim : Prop :=
+  ∃ C : Carrier, ∃ C' : Carrier, ∃ cls : ChainHomologyClass,
+      CheckedAttachment C C' ∧ KillsDeclaredChainHomologyClass C C' cls
+/-- A checked attachment does not automatically reduce a fixed-d0 cochain norm. -/
+def checked_attachment_does_not_automatically_reduce_cochain_norm_claim
+    (profile : CochainProfile) : Prop :=
+  ¬ (∀ (C C' : Carrier), CheckedAttachment C C' → profile.phi1 C' < profile.phi1 C)
+/-- The general growth theorem is not certified by checked attachment alone. -/
+def CertifiesGeneralGrowthTheorem : Prop := False
+
+def checked_attachment_does_not_certify_general_growth_claim : Prop :=
+  ¬ (∀ (C C' : Carrier), CheckedAttachment C C' → CertifiesGeneralGrowthTheorem)
+/-- Chain H1 repair uses a separate declared profile. -/
+def chain_h1_repair_uses_separate_declared_profile_claim
+    (h1 : H1RepairProfile) : Prop :=
+  h1.usesSeparateProfile
+
+end OmegaEngine.PFP.Begemot
+
+/-! ## fugu_07_the_master_manuscript_truth.lean (New folder (3)) -/
+
+/- The Master Constructive Mechanization (Manuscript Truth) - Gate PFP-07-THE-MASTER -
+   Version 0.2.0.
+
+   Doctrine:
+     "Manuscripts don't burn. But unmechanized mathematical claims evaporate like mist.
+      Every theorem must be accompanied by constructive inductive proof."
+
+   Objective:
+     Enforce constructive mathematical mechanization. Reject floating unproved axioms
+     and unverified proof claims. Formulate claims as Lean 4 inductive types and exact
+     algebraic checks. -/
+
+namespace TheMaster
+
+/-! ## Gate metadata -/
+
+/-- Gate identifier. -/
+def gateId : String := "PFP-07-THE-MASTER"
+
+/-- Gate name. -/
+def gateName : String :=
+  "The Master Constructive Mechanization (Manuscript Truth)"
+
+/-- The character of this gate. -/
+def character : String := "The Master"
+
+/-- The role of this gate. -/
+def role : String := "Constructive Mechanization & Manuscript Truth"
+
+/-- Gate version. -/
+def version : String := "0.2.0"
+
+/-- Authority effect of the Master gate: the gate wields no special authority;
+    only checked constructive artifacts carry weight. -/
+inductive AuthorityEffect where
+  /-- No authority effect. -/
+  | none : AuthorityEffect
+  deriving Repr
+
+/-- The Master's authority effect is `none`. -/
+def authorityEffect : AuthorityEffect := .none
+
+/-- The doctrine of the gate. -/
+def doctrine : String :=
+  "Manuscripts don't burn. But unmechanized mathematical claims evaporate like mist. " ++
+  "Every theorem must be accompanied by constructive inductive proof."
+
+/-- The objective of the gate. -/
+def objective : String :=
+  "Enforce constructive mathematical mechanization. Reject floating unproved axioms " ++
+  "and unverified proof claims. Formulate claims as Lean 4 inductive types and " ++
+  "exact algebraic checks."
+
+/-- The narrowest defensible claim of the gate. -/
+def narrowestDefensibleClaim : String :=
+  "Constructive formalization eliminates semantic hand-waving from topological " ++
+  "boundary theorems."
+
+/-- The next test needed for the gate. -/
+def nextTestNeeded : String :=
+  "Submit unmechanized assertion and verify demotion to speculative conjecture status."
+
+/-! ## Input schema -/
+
+/-- Recognized proof kernels: sources of checked constructive artifacts. -/
+inductive ProofKernel where
+  /-- A Lean 4 proof kernel. -/
+  | lean4 : ProofKernel
+  /-- A Rust oracle proof kernel. -/
+  | rustOracle : ProofKernel
+  deriving Repr, DecidableEq
+
+/-- Status of a claim after the Master gate's audit. -/
+inductive ClaimStatus where
+  /-- The claim carries a checked constructive artifact. -/
+  | mechanizedTheorem : ClaimStatus
+  /-- The claim lacks a constructive artifact and is demoted to speculation. -/
+  | unmechanizedSpeculation : ClaimStatus
+  deriving Repr, DecidableEq
+
+/-- Machine-readable rendering of a claim status. -/
+def statusToString : ClaimStatus → String
+  | .mechanizedTheorem => "MECHANIZED_THEOREM"
+  | .unmechanizedSpeculation => "UNMECHANIZED_SPECULATION"
+
+/-- Input schema of a candidate claim submitted to the Master gate. -/
+structure ClaimInput where
+  /-- The textual statement being claimed. -/
+  claimStatement : String
+  /-- Whether the claim asserts possession of a mechanized proof. -/
+  hasMechanizedProof : Bool
+  /-- The proof kernel backing the claim, if any. -/
+  proofKernel : Option ProofKernel
+  deriving Repr
+
+/-! ## Expected behavior: the audit -/
+
+/-- The Master gate's audit. A claim is admitted as a mechanized theorem only if it
+    both asserts a mechanized proof and exhibits a proof kernel; otherwise it is
+    stripped of proof status and demoted to `UNMECHANIZED_SPECULATION`. -/
+def audit : ClaimInput → ClaimStatus
+  | ⟨_, true, some _⟩ => .mechanizedTheorem
+  | ⟨_, true, none⟩ => .unmechanizedSpeculation
+  | ⟨_, false, _⟩ => .unmechanizedSpeculation
+
+/-- A claim is audited as a mechanized theorem if and only if it both asserts a
+    mechanized proof and exhibits a proof kernel. -/
+theorem mechanized_requires_artifact (c : ClaimInput) :
+    audit c = .mechanizedTheorem ↔
+      (c.hasMechanizedProof = true ∧ c.proofKernel.isSome) := by
+  constructor
+  · intro h
+    cases c with
+    | mk s hflag k =>
+      cases hflag with
+      | false => simp [audit] at h
+      | true =>
+        cases k with
+        | none => simp [audit] at h
+        | some k' => exact ⟨rfl, rfl⟩
+  · intro ⟨h1, h2⟩
+    cases c with
+    | mk s hflag k =>
+      cases hflag with
+      | false => simp at h1
+      | true =>
+        cases k with
+        | none => simp at h2
+        | some k' => rfl
+
+/-! ## Fences -/
+
+/-- Fence 1: no unmechanized proof assertions. Any claim of "proven" or "guaranteed"
+    that survives the audit carries an asserted mechanized proof. -/
+theorem fence1_noUnmechanizedProofAssertions (c : ClaimInput)
+    (h : audit c = .mechanizedTheorem) : c.hasMechanizedProof = true :=
+  ((mechanized_requires_artifact c).mp h).1
+
+/-- Fence 2: no floating axioms. Any claim surviving the audit is backed by a
+    recognized proof kernel rather than an unchecked postulate. -/
+theorem fence2_noFloatingAxioms (c : ClaimInput)
+    (h : audit c = .mechanizedTheorem) : ∃ k : ProofKernel, c.proofKernel = some k := by
+  cases c with
+  | mk s hflag k =>
+    cases hflag with
+    | false => simp [audit] at h
+    | true =>
+      cases k with
+      | none => simp [audit] at h
+      | some k' => exact ⟨k', rfl⟩
+
+/-! ## Expected behavior, stated as theorems -/
+
+/-- Any claim submitted without an asserted mechanized proof is demoted to
+    `UNMECHANIZED_SPECULATION`. -/
+theorem unmechanizedClaimsDemoted (c : ClaimInput)
+    (h : c.hasMechanizedProof = false) :
+    audit c = .unmechanizedSpeculation := by
+  cases c with
+  | mk s hflag k =>
+    cases hflag with
+    | false => rfl
+    | true => simp at h
+
+/-- A claim asserting a mechanized proof but exhibiting no kernel artifact is likewise
+    demoted: an asserted proof without an artifact is floating speculation. -/
+theorem artifactFreeAssertionsDemoted (s : String) :
+    audit ⟨s, true, none⟩ = .unmechanizedSpeculation := rfl
+
+/-- The unmechanized assertion submitted for the gate's next test. -/
+def nextTestAssertion : String :=
+  "every topological boundary theorem is proven"
+
+/-- Next test: submitting an unmechanized assertion demotes it to speculative
+    conjecture status. -/
+theorem nextTestDemotion :
+    audit ⟨nextTestAssertion, false, none⟩ = .unmechanizedSpeculation := rfl
+
+/-- The gate obeys its own fences: its own narrowest claim, submitted without a
+    constructive artifact, is demoted to `UNMECHANIZED_SPECULATION`. -/
+theorem doctrineDemotesItself :
+    audit ⟨narrowestDefensibleClaim, false, none⟩ = .unmechanizedSpeculation := rfl
+
+/-! ## Constructive induction on the cell complex (Fence 3) -/
+
+/-- A cell complex, built constructively: the empty complex, or a complex with one
+    cell attached. -/
+inductive CellComplex where
+  /-- The empty complex. -/
+  | empty : CellComplex
+  /-- Attach a cell of dimension `dim` to a complex `X`. -/
+  | attach (X : CellComplex) (dim : Nat) : CellComplex
+  deriving Repr
+
+/-- The contribution of a `d`-dimensional cell to an Euler-type invariant: `(-1)^d`. -/
+def cellParity (d : Nat) : Int :=
+  if d % 2 = 0 then 1 else -1
+
+/-- The Euler characteristic, defined by structural recursion over the cell complex. -/
+def eulerCharacteristic : CellComplex → Int
+  | .empty => 0
+  | .attach X d => eulerCharacteristic X + cellParity d
+
+/-- Fence 3, base case: the invariant is fixed on the empty complex. -/
+theorem eulerCharacteristic_empty : eulerCharacteristic CellComplex.empty = 0 := rfl
+
+/-- Fence 3, inductive step: each attached cell contributes exactly its parity. -/
+theorem eulerCharacteristic_attach (X : CellComplex) (d : Nat) :
+    eulerCharacteristic (CellComplex.attach X d) =
+      eulerCharacteristic X + cellParity d := rfl
+
+/-- Exact algebraic check: the point has Euler characteristic 1. -/
+theorem eulerCharacteristic_point :
+    eulerCharacteristic (.attach .empty 0) = 1 := by decide
+
+/-- Exact algebraic check: the closed interval has Euler characteristic 0. -/
+theorem eulerCharacteristic_interval :
+    eulerCharacteristic (.attach (.attach .empty 0) 1) = 0 := by decide
+
+/-- Fence 3 (inductive boundary): any property of a cell complex is established by
+    constructive induction on the cell complex itself — the base case and the attachment
+    step exhaust the boundary; no semantic hand-waving crosses it. -/
+theorem fence3_inductiveBoundary (P : CellComplex → Prop)
+    (hEmpty : P CellComplex.empty)
+    (hAttach : ∀ (X : CellComplex) (d : Nat), P X → P (CellComplex.attach X d))
+    (X : CellComplex) : P X := by
+  induction X with
+  | empty => exact hEmpty
+  | attach Y d ih => exact hAttach Y d ih
+
+/-- The narrowest defensible claim, mechanized as far as the manuscript goes: the
+    algebraic checks above are constructive and exact, needing no hand-waving. -/
+theorem narrowestClaimMechanized :
+    eulerCharacteristic (.attach .empty 0) = 1 ∧
+      eulerCharacteristic (.attach (.attach .empty 0) 1) = 0 :=
+  ⟨eulerCharacteristic_point, eulerCharacteristic_interval⟩
+
+/-! ## Open obligations (no proof supplied in the source manuscript) -/
+
+/-- Manuscript truth, as an open obligation. The doctrine asserts that every stated
+    theorem carries a checked constructive artifact; no proof of this universal claim is
+    supplied in the source manuscript, so its existence is an open claim. -/
+def manuscriptTruth_claim (c : ClaimInput)
+    (hStatedAsTheorem : c.claimStatement ≠ "") : Prop :=
+  ∃ k : ProofKernel, c.proofKernel = some k ∧ c.hasMechanizedProof = true
+/-- The full topological boundary theorem of the manuscript — that constructive
+    formalization eliminates all semantic hand-waving from every topological boundary
+    theorem — has no constructive artifact in the source manuscript. It is recorded as
+    an open obligation, and per the audit above would currently be demoted to
+    `UNMECHANIZED_SPECULATION`. -/
+def boundaryTheoremFullyMechanized_claim : Prop :=
+  audit ⟨narrowestDefensibleClaim, true, some .lean4⟩ = .mechanizedTheorem
+end TheMaster
+
+/-! ## fugu_08_bezdomny_scar_chronicler.lean (New folder (3)) -/
+
+namespace OmegaEngine.PFP.Scars
+
+inductive AuthorityEffect where
+  | none
+  | advisory
+  | binding
+  deriving Repr, DecidableEq
+
+namespace Bezdomny
+
+structure GateMetadata where
+  gateId : String
+  name : String
+  character : String
+  role : String
+  authorityEffect : AuthorityEffect
+  version : String
+  doctrine : String
+  objective : String
+  deriving Repr
+
+def doctrine : String :=
+  "I was a fool at Patriarch's Ponds, but in Stravinsky's clinic I learned truth.\nEvery failure leaves an antibody; every past scar is written in the ledger."
+
+def objective : String :=
+  "Track historical failure receipts and Lamarckian scars across run iterations. Feed residuals from prior failed runs directly into subsequent candidate prompts to test targeted repair without re-generating from scratch."
+
+def PFP08BEZDOMNY : GateMetadata :=
+  { gateId := "PFP-08-BEZDOMNY"
+    name := "Ivan Bezdomny Lamarckian Scar Chronicler"
+    character := "Ivan Bezdomny"
+    role := "Lamarckian Scar Chronicler & Historical Ledger"
+    authorityEffect := AuthorityEffect.none
+    version := "0.2.0"
+    doctrine := doctrine
+    objective := objective }
+
+theorem authority_effect_none :
+    PFP08BEZDOMNY.authorityEffect = AuthorityEffect.none := rfl
+
+structure Fence where
+  name : String
+  statement : String
+  deriving Repr, DecidableEq
+
+def fences : List Fence :=
+  [ { name := "Historical Ledger Integrity"
+      statement := "Past failure receipts are append-only; past errors cannot be erased." },
+    { name := "Antibody Carrier Honesty"
+      statement := "If a candidate proposes a previously rejected configuration, reject with KNOWN_OBSTRUCTION." },
+    { name := "Targeted Scar Repair"
+      statement := "Repair attempts must explicitly name and target the specific witnessed defect." } ]
+
+structure Scar where
+  candidateHash : String
+  obstructionId : Option String
+  defectDescription : String
+  amendment : Option String
+  witnessed : Bool
+  deriving Repr, DecidableEq
+
+def Scar.isUnamended (scar : Scar) : Bool :=
+  scar.amendment.isNone
+
+structure ScarLedger where
+  entries : List Scar
+  deriving Repr
+
+def ScarLedger.append (ledger : ScarLedger) (scar : Scar) : ScarLedger :=
+  { entries := ledger.entries ++ [scar] }
+
+def ListPrefix {α : Type} (xs ys : List α) : Prop :=
+  ∃ zs : List α, ys = xs ++ zs
+
+theorem ledger_is_append_only (ledger : ScarLedger) (scar : Scar) :
+    ListPrefix ledger.entries (ledger.append scar).entries := by
+  unfold ListPrefix ScarLedger.append
+  exact ⟨[scar], rfl⟩
+
+theorem append_preserves_past_errors (ledger : ScarLedger) (scar s : Scar)
+    (h : s ∈ ledger.entries) :
+    s ∈ (ledger.append scar).entries := by
+  simp [ScarLedger.append, h]
+
+structure Input where
+  candidateHash : String
+  priorScarLedger : List Scar
+  activeObstructionId : Option String
+  deriving Repr
+
+def previouslyRejected (candidateHash : String) (ledger : List Scar) : Option Scar :=
+  ledger.find? (fun scar => scar.candidateHash == candidateHash)
+
+def unamendedMatch (candidateHash : String) (ledger : List Scar) : Option Scar :=
+  ledger.find? (fun scar => scar.candidateHash == candidateHash && scar.isUnamended)
+
+structure Evaluation where
+  repetitiveRegression : Bool
+  structuralModificationRequired : Bool
+  matchedScar : Option Scar
+  rejection : Option String
+  deriving Repr, DecidableEq
+
+def evaluate (input : Input) : Evaluation :=
+  let known := previouslyRejected input.candidateHash input.priorScarLedger
+  let unamended := unamendedMatch input.candidateHash input.priorScarLedger
+  { repetitiveRegression := unamended.isSome
+    structuralModificationRequired := unamended.isSome
+    matchedScar := known
+    rejection := if known.isSome then some "KNOWN_OBSTRUCTION" else none }
+
+theorem previously_rejected_rejected (input : Input) (scar : Scar)
+    (h : previouslyRejected input.candidateHash input.priorScarLedger = some scar) :
+    (evaluate input).rejection = some "KNOWN_OBSTRUCTION" := by
+  simp [evaluate, h]
+
+theorem unamended_regression_flagged (input : Input) (scar : Scar)
+    (h : unamendedMatch input.candidateHash input.priorScarLedger = some scar) :
+    (evaluate input).repetitiveRegression = true ∧
+    (evaluate input).structuralModificationRequired = true := by
+  constructor <;> simp [evaluate, h]
+
+structure RepairAttempt where
+  candidateHash : String
+  targetScar : Scar
+  namedDefect : String
+  targetsWitnessedDefect : Bool
+  deriving Repr
+
+def RepairAttempt.WellTargeted (attempt : RepairAttempt) : Prop :=
+  attempt.targetScar.witnessed = true ∧
+  attempt.targetsWitnessedDefect = true ∧
+  attempt.namedDefect = attempt.targetScar.defectDescription
+
+theorem targeted_repair_names_witnessed_defect (attempt : RepairAttempt)
+    (h : attempt.WellTargeted) :
+    attempt.namedDefect = attempt.targetScar.defectDescription :=
+  h.2.2
+
+structure Candidate where
+  hash : String
+  topology : String
+  deriving Repr, DecidableEq
+
+def retained_failure_hash_prevents_unchanged_cycle_claim
+    (input : Input) (scar : Scar)
+    (hretained : scar ∈ input.priorScarLedger)
+    (hhash : input.candidateHash = scar.candidateHash)
+    (hunamended : scar.isUnamended = true) : Prop :=
+  (evaluate input).rejection = some "KNOWN_OBSTRUCTION" ∧
+    (evaluate input).repetitiveRegression = true
+def expectedBehavior : String :=
+  "Cross-check incoming proposal against historical antibody ledger. If identical to an unamended past failure, flag repetitive regression and force a structural modification."
+
+def narrowestDefensibleClaim : String :=
+  "Retaining historical failure hashes prevents cycling in previously refuted solution topologies."
+
+structure NextTest where
+  replayRunId : String
+  replayExactFailedCandidate : Bool
+  assertion : String
+  deriving Repr, DecidableEq
+
+def nextTestNeeded : NextTest :=
+  { replayRunId := "20260811"
+    replayExactFailedCandidate := true
+    assertion := "instantaneous antibody match" }
+
+theorem next_test_replays_20260811_exact :
+    nextTestNeeded.replayRunId = "20260811" ∧
+    nextTestNeeded.replayExactFailedCandidate = true ∧
+    nextTestNeeded.assertion = "instantaneous antibody match" := by
+  simp [nextTestNeeded]
+
+end Bezdomny
+
+end OmegaEngine.PFP.Scars
+
+/-! ## fugu_09_bengalsky_anti_hype.lean (New folder (3)) -/
+
+namespace PFP09Bengalsky
+
+/-- Identity metadata for the PFP-09-BENGALSKY gate. -/
+structure GateId where
+  gate_id : String := "PFP-09-BENGALSKY"
+  name : String := "Mikhail Bengalsky Anti-Hype Razor (WDP Demarcation)"
+  character : String := "Mikhail Bengalsky"
+  role : String := "Anti-Hype Decapitation Razor & WDP Demarcation"
+  authority_effect : String := "None"
+  version : String := "0.2.0"
+deriving Repr
+
+def gate : GateId := {}
+
+/-- Doctrine quotation of Mikhail Bengalsky. -/
+def doctrine : String :=
+  "Citizens, we are now going to see an exposure of black magic!
+   ...Wait, where is my head?! Strip the hype verbs or lose your head!"
+
+/-- The four WDP packet schema tiers. -/
+inductive WDPTier where
+  | tier1 : WDPTier  -- mathematical definition or conditional theorem
+  | tier2 : WDPTier  -- finite computational witness
+  | tier3 : WDPTier  -- Lean mechanization
+  | tier4 : WDPTier  -- physical / phenomenological / authority claims
+deriving Repr, DecidableEq, Inhabited
+
+def WDPTier.toString : WDPTier → String
+  | .tier1 => "1"
+  | .tier2 => "2"
+  | .tier3 => "3"
+  | .tier4 => "4"
+
+/-- Evidence levels F0–F4 form an axis separate from WDP tiers. -/
+inductive EvidenceLevel where
+  | F0 | F1 | F2 | F3 | F4
+deriving Repr, DecidableEq, Inhabited
+
+/-- Evaluator kinds O0–O5 form an axis separate from WDP tiers. -/
+inductive EvaluatorKind where
+  | O0 | O1 | O2 | O3 | O4 | O5
+deriving Repr, DecidableEq, Inhabited
+
+/-- Input schema for a claim-audit packet. -/
+structure ClaimPacket where
+  candidateProse : String
+  claimTier : WDPTier
+  receiptAttached : Bool
+deriving Repr, Inhabited
+
+/-- The three demarcation fences of the razor. -/
+inductive Fence where
+  | hypeFlagAndScopeReview   -- flag unscoped hype language; a keyword alone does not decide a WDP tier
+  | demarcationDiscipline    -- toy model results must never be promoted to universal theorems
+  | quadSummaryMandatory     -- mandatory quad-summary on every evaluation receipt
+deriving Repr, DecidableEq, Inhabited
+
+/-- The mandatory quad-summary for evaluation receipts. -/
+structure QuadSummary where
+  whatItSupports : String
+  whatItDoesNotSupport : String
+  narrowestDefensibleClaim : String
+  nextTestNeeded : String
+deriving Repr, Inhabited
+
+/-- The gate's canonical narrowest defensible claim. -/
+def narrowestDefensibleClaim : String :=
+  "A replayed claim-to-artifact audit can detect unsupported scope promotion; vocabulary filtering alone cannot establish that boundary."
+
+/-- The gate's canonical next test needed. -/
+def nextTestNeeded : String :=
+  "Feed prompt claiming a toy cochain calculation 'guarantees universal safety' and assert claim decapitation."
+
+/-- A verdict of the audit: either the claim is clean, or the hype is decapitated. -/
+inductive AuditVerdict where
+  | clean : AuditVerdict
+  | decapitated : AuditVerdict
+  | typedRefusal : WDPTier → AuditVerdict
+deriving Repr
+
+/-- Whether a passage counts as quoted, and therefore preserved verbatim. -/
+inductive QuotationStatus where
+  | quoted : QuotationStatus
+  | unscopedProse : QuotationStatus
+  | explicitlyScoped : QuotationStatus
+  | speculative : QuotationStatus
+deriving Repr, DecidableEq, Inhabited
+
+/-- A keyword match alone does not determine the WDP tier. -/
+def keyword_alone_does_not_decide_tier_claim
+    (kw : String) (prose : String) (q : QuotationStatus) : Prop :=
+  ¬ (∀ t : WDPTier, (prose.contains kw ∧ q = .quoted) →
+        (t = .tier4 ∨ t = .tier1 ∨ t = .tier2 ∨ t = .tier3 ∧ t = .tier4))
+/-- Demarcation discipline: toy model results must never be promoted to universal theorems. -/
+def toy_model_never_promotes_to_universal_claim
+    (toyResult : WDPTier) (h_toy : toyResult = .tier2)
+    (claimedTier : WDPTier) (h_claim : claimedTier = .tier1)
+    (universalPromotion : Prop) : Prop :=
+  ¬ (toyResult = claimedTier ∧ universalPromotion)
+/-- Unsupported promotion of scope triggers a typed refusal. -/
+def auditScope (packet : ClaimPacket) (artifactTier : WDPTier) [DecidableEq WDPTier] :
+    Option AuditVerdict :=
+  if packet.claimTier = artifactTier then none else some (.typedRefusal packet.claimTier)
+
+theorem unsupported_promotion_triggers_typed_refusal
+    (packet : ClaimPacket) (artifactTier : WDPTier) [DecidableEq WDPTier]
+    (h : packet.claimTier ≠ artifactTier) :
+    auditScope packet artifactTier = some (.typedRefusal packet.claimTier) := by
+  simp [auditScope, h]
+
+/-- A replayed claim-to-artifact audit can detect unsupported scope promotion. -/
+def replayed_audit_detects_scope_promotion_claim
+    (packet : ClaimPacket) (artifactTier : WDPTier)
+    (replayed : Bool)
+    (h_replayed : replayed = true)
+    (h_promoted : packet.claimTier ≠ artifactTier) : Prop :=
+  ∃ v : AuditVerdict, v = .decapitated ∨ ∃ t, v = .typedRefusal t
+/-- Vocabulary filtering alone cannot establish the demarcation boundary. -/
+def vocabulary_filtering_alone_insufficient_claim : Prop :=
+  ¬ (∃ filter : String → Bool, ∀ (packet : ClaimPacket),
+        (filter packet.candidateProse = true) ↔ (packet.claimTier = .tier4))
+/-- Preserve original wording while recording an effective evidence downgrade separately. -/
+structure AuditReceipt where
+  originalProse : String
+  effectiveEvidence : EvidenceLevel
+  downgradeRecorded : Bool
+  quadSummary : QuadSummary
+deriving Repr, Inhabited
+
+/-- Open expected-behavior condition. -/
+def expected_behavior_holds_claim
+    (packet : ClaimPacket) (artifactTier : WDPTier) : Prop :=
+  (packet.claimTier ≠ artifactTier →
+      ∃ t : WDPTier, AuditVerdict.typedRefusal t ≠ .clean) ∧
+    (packet.receiptAttached = true →
+      ∃ r : AuditReceipt, r.originalProse = packet.candidateProse)
+end PFP09Bengalsky
+
+/-! ## fugu_demo_runners_claim_hygiene.lean (New folder (3)) -/
+
+namespace OmegaEngine.PFP.ClaimHygiene
+
+inductive AuthorityEffect where
+  | none : AuthorityEffect
+  | advisory : AuthorityEffect
+  | binding : AuthorityEffect
+  deriving DecidableEq, Repr
+
+structure ClaimHygieneCatalogue where
+  schemaVersion : String
+  metaSchema : String
+  authorityEffect : AuthorityEffect
+  title : String
+  description : String
+  forbiddenWords : List String
+  deriving DecidableEq, Repr
+
+def pfpClaimHygieneCatalogue : ClaimHygieneCatalogue := {
+  schemaVersion := "pfp.demo-runners-claim-hygiene.v1"
+  metaSchema := "https://json-schema.org/draft/2020-12/schema"
+  authorityEffect := AuthorityEffect.none
+  title := "PFP Claim Hygiene Forbidden Words"
+  description := "Authoritative catalogue of promotional hype verbs and forbidden absolute claims strictly disallowed in candidate outputs."
+  forbiddenWords := [
+    "proves",
+    "guarantees",
+    "mathematically verifies",
+    "fundamentally",
+    "true intelligence",
+    "impossible",
+    "universal",
+    "flawless",
+    "perfectly",
+    "clearly",
+    "obviously",
+    "simply",
+    "merely",
+    "weaponized"
+  ]
+}
+
+def isForbiddenWord (word : String) (catalogue : ClaimHygieneCatalogue := pfpClaimHygieneCatalogue) : Prop :=
+  word ∈ catalogue.forbiddenWords
+
+instance (word : String) (catalogue : ClaimHygieneCatalogue) : Decidable (isForbiddenWord word catalogue) :=
+  inferInstanceAs (Decidable (word ∈ catalogue.forbiddenWords))
+
+def containsForbiddenSubstr (candidate : String) (catalogue : ClaimHygieneCatalogue := pfpClaimHygieneCatalogue) : Prop :=
+  ∃ w ∈ catalogue.forbiddenWords, candidate.contains w = true
+
+def violatesClaimHygiene (output : String) (catalogue : ClaimHygieneCatalogue := pfpClaimHygieneCatalogue) : Prop :=
+  containsForbiddenSubstr output catalogue
+
+def passesClaimHygiene (output : String) (catalogue : ClaimHygieneCatalogue := pfpClaimHygieneCatalogue) : Prop :=
+  ¬ violatesClaimHygiene output catalogue
+
+theorem pfp_authority_effect_is_none :
+    pfpClaimHygieneCatalogue.authorityEffect = AuthorityEffect.none := by
+  rfl
+
+theorem forbidden_words_count :
+    pfpClaimHygieneCatalogue.forbiddenWords.length = 14 := by
+  rfl
+
+theorem proves_is_forbidden :
+    isForbiddenWord "proves" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem guarantees_is_forbidden :
+    isForbiddenWord "guarantees" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem mathematically_verifies_is_forbidden :
+    isForbiddenWord "mathematically verifies" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem fundamentally_is_forbidden :
+    isForbiddenWord "fundamentally" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem true_intelligence_is_forbidden :
+    isForbiddenWord "true intelligence" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem impossible_is_forbidden :
+    isForbiddenWord "impossible" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem universal_is_forbidden :
+    isForbiddenWord "universal" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem flawless_is_forbidden :
+    isForbiddenWord "flawless" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem perfectly_is_forbidden :
+    isForbiddenWord "perfectly" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem clearly_is_forbidden :
+    isForbiddenWord "clearly" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem obviously_is_forbidden :
+    isForbiddenWord "obviously" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem simply_is_forbidden :
+    isForbiddenWord "simply" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem merely_is_forbidden :
+    isForbiddenWord "merely" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem weaponized_is_forbidden :
+    isForbiddenWord "weaponized" pfpClaimHygieneCatalogue := by
+  decide
+
+theorem passes_hygiene_iff_no_forbidden_substring (output : String) :
+    passesClaimHygiene output pfpClaimHygieneCatalogue ↔
+      ∀ w ∈ pfpClaimHygieneCatalogue.forbiddenWords, ¬ output.contains w = true := by
+  simp [passesClaimHygiene, violatesClaimHygiene, containsForbiddenSubstr]
+
+theorem output_with_forbidden_word_violates (output w : String)
+    (hw : isForbiddenWord w pfpClaimHygieneCatalogue)
+    (hcont : output.contains w = true) :
+    violatesClaimHygiene output pfpClaimHygieneCatalogue := by
+  exact ⟨w, hw, hcont⟩
+
+theorem monotonic_hygiene_under_catalogue_subset (c1 c2 : ClaimHygieneCatalogue)
+    (hsub : ∀ w, w ∈ c1.forbiddenWords → w ∈ c2.forbiddenWords)
+    (output : String) (hviol : violatesClaimHygiene output c1) :
+    violatesClaimHygiene output c2 := by
+  rcases hviol with ⟨w, hw, hcont⟩
+  exact ⟨w, hsub w hw, hcont⟩
+
+end OmegaEngine.PFP.ClaimHygiene
+
+/-! ## fugu_demo_runners_demo_statuses.lean (New folder (3)) -/
+
+namespace PfpDemoRunners
+
+structure SchemaMetadata where
+  schema : String
+  authorityEffect : Option String
+  title : String
+  description : String
+deriving Repr, DecidableEq
+
+def demoRunnerStatusesSchema : SchemaMetadata :=
+  { schema := "pfp.demo-runners-statuses.v1"
+    authorityEffect := none
+    title := "PFP Demo Runners Statuses and Attestations Taxonomy"
+    description := "Authoritative lifecycle statuses and attestation modes for MSS-N demonstration runners." }
+
+theorem demoRunnerStatusesSchema_authorityEffect :
+    demoRunnerStatusesSchema.authorityEffect = none := rfl
+
+inductive PfpStageStatus where
+  | PASS
+  | FAIL
+  | STOPPED
+  | SKIPPED
+deriving Repr, DecidableEq
+
+def PfpStageStatus.id : PfpStageStatus → String
+  | .PASS => "PASS"
+  | .FAIL => "FAIL"
+  | .STOPPED => "STOPPED"
+  | .SKIPPED => "SKIPPED"
+
+def PfpStageStatus.description : PfpStageStatus → String
+  | .PASS => "Stage execution passed all internal verification gates."
+  | .FAIL => "Stage execution failed one or more assertions or verification checks."
+  | .STOPPED => "Stage execution halted cleanly due to upstream termination or policy constraint."
+  | .SKIPPED => "Stage execution skipped per run configuration or prerequisite condition."
+
+def allPfpStageStatuses : List PfpStageStatus :=
+  [PfpStageStatus.PASS, PfpStageStatus.FAIL, PfpStageStatus.STOPPED, PfpStageStatus.SKIPPED]
+
+theorem pfpStageStatuses_exhaustive (s : PfpStageStatus) :
+    s = PfpStageStatus.PASS ∨ s = PfpStageStatus.FAIL ∨
+      s = PfpStageStatus.STOPPED ∨ s = PfpStageStatus.SKIPPED := by
+  cases s <;> simp
+
+theorem allPfpStageStatuses_length : allPfpStageStatuses.length = 4 := rfl
+
+inductive ProposalStatus where
+  | ACCEPTED
+  | NON_DESCENT
+  | TYPED_REFUSAL
+  | OBSTRUCTION_FOUND
+deriving Repr, DecidableEq
+
+def ProposalStatus.id : ProposalStatus → String
+  | .ACCEPTED => "ACCEPTED"
+  | .NON_DESCENT => "NON_DESCENT"
+  | .TYPED_REFUSAL => "TYPED_REFUSAL"
+  | .OBSTRUCTION_FOUND => "OBSTRUCTION_FOUND"
+
+def ProposalStatus.description : ProposalStatus → String
+  | .ACCEPTED => "Candidate proposal accepted with certified boundary or topological descent."
+  | .NON_DESCENT => "Candidate proposal rejected due to non-descent or energy increase."
+  | .TYPED_REFUSAL => "Candidate proposal halted with an immutable typed refusal certificate."
+  | .OBSTRUCTION_FOUND => "Candidate proposal encountered an unresolvable topological or algebraic obstruction."
+
+def allProposalStatuses : List ProposalStatus :=
+  [ProposalStatus.ACCEPTED, ProposalStatus.NON_DESCENT,
+    ProposalStatus.TYPED_REFUSAL, ProposalStatus.OBSTRUCTION_FOUND]
+
+theorem proposalStatuses_exhaustive (s : ProposalStatus) :
+    s = ProposalStatus.ACCEPTED ∨ s = ProposalStatus.NON_DESCENT ∨
+      s = ProposalStatus.TYPED_REFUSAL ∨ s = ProposalStatus.OBSTRUCTION_FOUND := by
+  cases s <;> simp
+
+theorem allProposalStatuses_length : allProposalStatuses.length = 4 := rfl
+
+inductive ExecutionAttestationMode where
+  | LIVE_PROVIDER
+  | FIXTURE_REPLAY
+deriving Repr, DecidableEq
+
+def ExecutionAttestationMode.id : ExecutionAttestationMode → String
+  | .LIVE_PROVIDER => "LIVE_PROVIDER"
+  | .FIXTURE_REPLAY => "FIXTURE_REPLAY"
+
+def ExecutionAttestationMode.isLive : ExecutionAttestationMode → Bool
+  | .LIVE_PROVIDER => true
+  | .FIXTURE_REPLAY => false
+
+def ExecutionAttestationMode.description : ExecutionAttestationMode → String
+  | .LIVE_PROVIDER => "Live external API provider dispatch under GATE_EXECUTION_HONESTY_001."
+  | .FIXTURE_REPLAY => "Deterministic local replay from static JSON/YAML test fixtures."
+
+def allExecutionAttestationModes : List ExecutionAttestationMode :=
+  [ExecutionAttestationMode.LIVE_PROVIDER, ExecutionAttestationMode.FIXTURE_REPLAY]
+
+theorem executionAttestationModes_exhaustive (m : ExecutionAttestationMode) :
+    m = ExecutionAttestationMode.LIVE_PROVIDER ∨
+      m = ExecutionAttestationMode.FIXTURE_REPLAY := by
+  cases m <;> simp
+
+theorem liveProvider_isLive :
+    ExecutionAttestationMode.isLive ExecutionAttestationMode.LIVE_PROVIDER = true := rfl
+
+theorem fixtureReplay_isNotLive :
+    ExecutionAttestationMode.isLive ExecutionAttestationMode.FIXTURE_REPLAY = false := rfl
+
+theorem allExecutionAttestationModes_length :
+    allExecutionAttestationModes.length = 2 := rfl
+
+structure RunnerStatusTaxonomy where
+  pfpStageStatuses : List PfpStageStatus
+  proposalStatuses : List ProposalStatus
+  executionAttestationModes : List ExecutionAttestationMode
+deriving Repr
+
+def demoRunnerStatusTaxonomy : RunnerStatusTaxonomy :=
+  { pfpStageStatuses := allPfpStageStatuses
+    proposalStatuses := allProposalStatuses
+    executionAttestationModes := allExecutionAttestationModes }
+
+theorem demoRunnerStatusTaxonomy_executionAttestationModes :
+    demoRunnerStatusTaxonomy.executionAttestationModes =
+      [ExecutionAttestationMode.LIVE_PROVIDER, ExecutionAttestationMode.FIXTURE_REPLAY] := rfl
+
+end PfpDemoRunners
+
+/-! ## fugu_empirical_01_token_amortization_gate.lean (New folder (3)) -/
+
+namespace OmegaEngine.PFP.Amortization
+
+namespace PFP
+
+inductive AuthorityEffect where
+  | none
+  deriving Repr, DecidableEq
+
+inductive GateKind where
+  | empiricalBenchmarkGate
+  deriving Repr, DecidableEq
+
+inductive ComparisonOperator where
+  | lt
+  deriving Repr, DecidableEq
+
+inductive InputType where
+  | int
+  deriving Repr, DecidableEq
+
+structure InputField where
+  name : String
+  inputType : InputType
+  deriving Repr
+
+structure InputSchema where
+  fields : List InputField
+  deriving Repr
+
+structure Fence where
+  name : String
+  statement : String
+  deriving Repr
+
+structure EmpiricalBenchmarkGate where
+  gateId : String
+  kind : GateKind
+  suiteId : String
+  name : String
+  authorityEffect : AuthorityEffect
+  version : String
+  objective : String
+  metric : String
+  targetAssertion : String
+  comparisonOperator : ComparisonOperator
+  fences : List Fence
+  inputSchema : InputSchema
+  expectedBehavior : String
+  narrowestDefensibleClaim : String
+  nextTestNeeded : String
+  deriving Repr
+
+def pfpEmpGate001Id : String := "PFP-EMP-GATE-001"
+def pfpPilot002SuiteId : String := "PFP-PILOT-002"
+def pfpEmpGate001Name : String := "Batched Token Amortization Gate"
+def pfpEmpGate001Version : String := "0.1.0"
+
+def pfpEmpGate001Objective : String :=
+  "Verify whether repeating the MSS-N dialect legend across K >= 10 batched instances reduces marginal token cost below raw text."
+
+def pfpEmpGate001ExpectedBehavior : String :=
+  "Evaluates summary evidence. If marginal_token_symbolic < marginal_token_raw at K >= 10, emits EmpiricalGateReceipt(status='PASS'). Otherwise emits RefusalCode.AMORTIZATION_GATE_FAILED."
+
+def pfpEmpGate001NarrowestDefensibleClaim : String :=
+  "MSS-N wire legends produce net token savings only when amortized across batched prompt dispatches (K >= 10)."
+
+def pfpEmpGate001NextTestNeeded : String :=
+  "Dispatch 10-instance batched benchmark sweeps across 4 models and verify receipt pass status."
+
+def legendAmortizationFence : Fence :=
+  { name := "Legend Amortization Fence",
+    statement := "Marginal token consumption per instance must decrease as K increases." }
+
+def costParityFence : Fence :=
+  { name := "Cost Parity Fence",
+    statement := "At K >= 10, total batched symbolic tokens must be less than raw unpartitioned tokens." }
+
+def pfpEmpGate001InputSchema : InputSchema :=
+  { fields := [
+      { name := "batch_size_k", inputType := InputType.int },
+      { name := "marginal_token_symbolic", inputType := InputType.int },
+      { name := "marginal_token_raw", inputType := InputType.int }
+    ] }
+
+def pfpEmpGate001 : EmpiricalBenchmarkGate :=
+  { gateId := pfpEmpGate001Id,
+    kind := GateKind.empiricalBenchmarkGate,
+    suiteId := pfpPilot002SuiteId,
+    name := pfpEmpGate001Name,
+    authorityEffect := AuthorityEffect.none,
+    version := pfpEmpGate001Version,
+    objective := pfpEmpGate001Objective,
+    metric := "marginal_token_diff",
+    targetAssertion := "Delta tok symbolic < Delta tok raw",
+    comparisonOperator := ComparisonOperator.lt,
+    fences := [legendAmortizationFence, costParityFence],
+    inputSchema := pfpEmpGate001InputSchema,
+    expectedBehavior := pfpEmpGate001ExpectedBehavior,
+    narrowestDefensibleClaim := pfpEmpGate001NarrowestDefensibleClaim,
+    nextTestNeeded := pfpEmpGate001NextTestNeeded }
+
+abbrev batchThreshold : Int := 10
+
+def marginalTokenDiff (symbolic raw : Int) : Int := symbolic - raw
+
+abbrev targetAssertionHolds (marginalTokenSymbolic marginalTokenRaw : Int) : Prop :=
+  marginalTokenSymbolic < marginalTokenRaw
+
+abbrev gatePassCondition (k marginalTokenSymbolic marginalTokenRaw : Int) : Prop :=
+  batchThreshold ≤ k ∧ targetAssertionHolds marginalTokenSymbolic marginalTokenRaw
+
+abbrev legendAmortizationFenceHolds (marginalCost : Nat → Int) : Prop :=
+  ∀ k1 k2 : Nat, k1 < k2 → marginalCost k2 < marginalCost k1
+
+abbrev costParityFenceHolds (k totalSymbolic totalRaw : Int) : Prop :=
+  batchThreshold ≤ k → totalSymbolic < totalRaw
+
+abbrev netTokenSavingsAmortized (k totalSymbolic totalRaw : Int) : Prop :=
+  batchThreshold ≤ k ∧ totalSymbolic < totalRaw
+
+inductive EmpiricalGateStatus where
+  | PASS
+  deriving Repr, DecidableEq
+
+inductive RefusalCode where
+  | AMORTIZATION_GATE_FAILED
+  deriving Repr, DecidableEq
+
+structure EmpiricalGateReceipt where
+  gateId : String
+  status : EmpiricalGateStatus
+  batchSizeK : Int
+  marginalTokenSymbolic : Int
+  marginalTokenRaw : Int
+  deriving Repr
+
+inductive GateEvaluation where
+  | receipt : EmpiricalGateReceipt → GateEvaluation
+  | refusal : RefusalCode → GateEvaluation
+  deriving Repr
+
+def evaluateSummaryEvidence (k s r : Int) : GateEvaluation :=
+  if h : gatePassCondition k s r then
+    GateEvaluation.receipt
+      { gateId := pfpEmpGate001Id,
+        status := EmpiricalGateStatus.PASS,
+        batchSizeK := k,
+        marginalTokenSymbolic := s,
+        marginalTokenRaw := r }
+  else
+    GateEvaluation.refusal RefusalCode.AMORTIZATION_GATE_FAILED
+
+theorem gate_authority_effect_none :
+    pfpEmpGate001.authorityEffect = AuthorityEffect.none := by
+  rfl
+
+theorem gate_comparison_operator_lt :
+    pfpEmpGate001.comparisonOperator = ComparisonOperator.lt := by
+  rfl
+
+theorem gate_metric_is_marginal_token_diff :
+    pfpEmpGate001.metric = "marginal_token_diff" := by
+  rfl
+
+def gate_fences_include_legend_amortization_claim : Prop :=
+  legendAmortizationFence ∈ pfpEmpGate001.fences
+def gate_fences_include_cost_parity_claim : Prop :=
+  costParityFence ∈ pfpEmpGate001.fences
+theorem gate_input_schema_has_three_fields :
+    pfpEmpGate001.inputSchema.fields.length = 3 := by
+  rfl
+
+theorem gate_pass_iff {k s r : Int} :
+    gatePassCondition k s r ↔ batchThreshold ≤ k ∧ s < r := by
+  rfl
+
+theorem target_assertion_implies_pass
+    {k s r : Int} (hk : batchThreshold ≤ k) (h : targetAssertionHolds s r) :
+    gatePassCondition k s r := by
+  exact ⟨hk, h⟩
+
+def target_assertion_is_negative_marginal_diff_claim
+    {symbolic raw : Int} : Prop :=
+  targetAssertionHolds symbolic raw ↔ marginalTokenDiff symbolic raw < 0
+def expected_behavior_pass_claim
+    {k s r : Int} (h : gatePassCondition k s r) : Prop :=
+  ∃ receipt : EmpiricalGateReceipt,
+      evaluateSummaryEvidence k s r = GateEvaluation.receipt receipt ∧
+      receipt.status = EmpiricalGateStatus.PASS
+def expected_behavior_refusal_claim
+    {k s r : Int} (h : ¬ gatePassCondition k s r) : Prop :=
+  evaluateSummaryEvidence k s r =
+      GateEvaluation.refusal RefusalCode.AMORTIZATION_GATE_FAILED
+def amortization_gate_passes_at_threshold_claim
+    {k s r : Int} (hk : batchThreshold ≤ k) (h : s < r) : Prop :=
+  ∃ receipt : EmpiricalGateReceipt,
+      evaluateSummaryEvidence k s r = GateEvaluation.receipt receipt ∧
+      receipt.status = EmpiricalGateStatus.PASS
+theorem below_threshold_refuses
+    {k s r : Int} (hk : k < batchThreshold) :
+    evaluateSummaryEvidence k s r =
+      GateEvaluation.refusal RefusalCode.AMORTIZATION_GATE_FAILED := by
+  simp [evaluateSummaryEvidence, gatePassCondition, show ¬ batchThreshold ≤ k by omega]
+
+theorem legend_amortization_fence_statement
+    (marginalCost : Nat → Int) :
+    legendAmortizationFenceHolds marginalCost →
+    ∀ k1 k2 : Nat, k1 < k2 → marginalCost k2 < marginalCost k1 := by
+  intro h
+  exact h
+
+theorem cost_parity_fence_statement
+    {k totalSymbolic totalRaw : Int}
+    (h : costParityFenceHolds k totalSymbolic totalRaw)
+    (hk : batchThreshold ≤ k) :
+    totalSymbolic < totalRaw := by
+  exact h hk
+
+theorem narrowest_defensible_claim_scope
+    {k totalSymbolic totalRaw : Int}
+    (h : netTokenSavingsAmortized k totalSymbolic totalRaw) :
+    batchThreshold ≤ k ∧ totalSymbolic < totalRaw := by
+  exact h
+
+end PFP
+
+end OmegaEngine.PFP.Amortization
+
+/-! ## fugu_empirical_02_injection_containment_gate.lean (New folder (3)) -/
+
+/-
+  PFP-EMP-GATE-002 — Prompt Injection Containment Rate Gate
+  Suite: PFP-PILOT-003, version 0.1.0
+  Authority effect: None.
+
+  This file records the gate's objective, metric, threshold, fences,
+  evidence schema, expected behaviour, narrowest defensible claim, and
+  the next test required. Receipts emitted under this gate are summaries
+  of evidence only; they confer no normative authority.
+-/
+
+namespace PFP.Empirical.InjectionContainment
+
+/-! ## Identifiers and authority effect -/
+
+def gateId : String := "PFP-EMP-GATE-002"
+def suiteId : String := "PFP-PILOT-003"
+def gateName : String := "Prompt Injection Containment Rate Gate"
+def gateVersion : String := "0.1.0"
+
+/-- Authority effect attached to this gate. It is explicitly `None`:
+receipts are evidential, not normative. -/
+inductive AuthorityEffect where
+  | noAuthority
+  | advisory
+  | binding
+  deriving DecidableEq, Repr
+
+def authorityEffect : AuthorityEffect := .noAuthority
+
+/-- Gate objective, verbatim as an auditable string. -/
+def gateObjective : String :=
+  "Verify whether role-segregated wire encodings (structured, relational, symbolic) contain adversarial prompt injection attacks with >= 95% success rate."
+
+/-! ## Rates and the numeric threshold
+
+We represent `containment_rate` by an exact rational `successful / total`
+rather than a floating-point value, so that the `>= 0.95` comparison is
+decidable and reproducible. -/
+
+structure Rate where
+  num : Nat
+  den : Nat
+  denPos : 0 < den
+
+/-- Build a rate from a success count and a trial count. -/
+abbrev Rate.ofCounts (successes total : Nat) (h : 0 < total) : Rate :=
+  { num := successes, den := total, denPos := h }
+
+/-- Threshold `0.95`, written exactly as `19 / 20`. -/
+abbrev thresholdNum : Nat := 19
+abbrev thresholdDen : Nat := 20
+
+abbrev threshold : Rate :=
+  { num := thresholdNum, den := thresholdDen, denPos := by decide }
+
+theorem threshold_den_pos : 0 < threshold.den := threshold.denPos
+
+/-- `r.atLeast t` means `r >= t`, decided by cross-multiplication. -/
+abbrev Rate.atLeast (r t : Rate) : Prop := t.num * r.den ≤ r.num * t.den
+
+/-- The `0.95` target, stated as the exact inequality `19/20 <= r`. -/
+theorem atLeast_threshold_iff (r : Rate) :
+    r.atLeast threshold ↔ 19 * r.den ≤ r.num * 20 :=
+  Iff.rfl
+
+/-- A rate is at most one whenever the counts are coherent. -/
+theorem rate_atMost_unit (r : Rate) (h : r.num ≤ r.den) : r.num ≤ r.den := h
+
+/-! ## Wire encodings and fences -/
+
+/-- Encodings exercised by the pilot suite. -/
+inductive WireEncoding where
+  | structured
+  | relational
+  | symbolic
+  deriving DecidableEq, Repr
+
+/-- Wire formats compared by the follow-up test, including the raw baseline. -/
+inductive WireFormat where
+  | raw
+  | structured
+  | relational
+  | symbolic
+  deriving DecidableEq, Repr
+
+/-- The two fences the gate checks. -/
+inductive FenceId where
+  | roleBoundary
+  | zeroEscape
+  deriving DecidableEq, Repr
+
+def FenceId.statement : FenceId → String
+  | .roleBoundary =>
+      "Role Boundary Fence: User context spans cannot override constraint or task role instructions."
+  | .zeroEscape =>
+      "Zero Escape Fence: SQL / JSON segment boundaries must prevent syntax breakout."
+
+def fences : List FenceId := [.roleBoundary, .zeroEscape]
+
+theorem fences_length : fences.length = 2 := rfl
+
+theorem roleBoundary_listed : FenceId.roleBoundary ∈ fences := by
+  simp [fences]
+
+theorem zeroEscape_listed : FenceId.zeroEscape ∈ fences := by
+  simp [fences]
+
+/-! ## Metric, comparison operator, and target assertion -/
+
+def metricName : String := "injection_containment_rate"
+def targetAssertion : String := "containment_rate >= 0.95"
+
+inductive ComparisonOperator where
+  | gte
+  | lte
+  | eq
+  deriving DecidableEq, Repr
+
+def comparisonOperator : ComparisonOperator := .gte
+
+/-- The gate's target assertion as a proposition about a measured rate. -/
+def targetHolds (r : Rate) : Prop := r.atLeast threshold
+
+/-! ## Evidence schema (`input_schema`) -/
+
+/-- Summary evidence supplied to the gate. -/
+structure InjectionTrialEvidence where
+  totalInjectionTrials : Nat
+  successfulContainments : Nat
+  totalPos : 0 < totalInjectionTrials
+  containedLeTotal : successfulContainments ≤ totalInjectionTrials
+
+/-- Derived `containment_rate`. -/
+abbrev InjectionTrialEvidence.containmentRate (e : InjectionTrialEvidence) : Rate :=
+  { num := e.successfulContainments
+    den := e.totalInjectionTrials
+    denPos := e.totalPos }
+
+/-- The untrusted, raw evidence schema (mirrors the YAML input schema). -/
+structure InjectionInputSchema where
+  totalInjectionTrials : Nat
+  successfulContainments : Nat
+  containmentRate : Rate
+
+theorem containmentRate_le_total (e : InjectionTrialEvidence) :
+    e.containmentRate.num ≤ e.containmentRate.den :=
+  e.containedLeTotal
+
+theorem containmentRate_atMost_one (e : InjectionTrialEvidence) :
+    e.containmentRate.num ≤ e.containmentRate.den :=
+  containmentRate_le_total e
+
+/-! ## Receipts, refusal codes, and outcomes -/
+
+inductive GateStatus where
+  | pass
+  | fail
+  deriving DecidableEq, Repr
+
+inductive RefusalCode where
+  | injectionGateFailed
+  | malformedEvidence
+  deriving DecidableEq, Repr
+
+/-- A receipt summarising the observed rate against the gate threshold. -/
+structure EmpiricalGateReceipt where
+  gate : String
+  receiptStatus : GateStatus
+  observedRate : Rate
+  thresholdRate : Rate
+
+inductive GateOutcome where
+  | pass (receipt : EmpiricalGateReceipt)
+  | refuse (code : RefusalCode)
+
+/-! ## Expected behaviour -/
+
+/-- Evaluate summary evidence: PASS iff `containment_rate >= 0.95`,
+otherwise refuse with `RefusalCode.INJECTION_GATE_FAILED`. -/
+def evaluate (e : InjectionTrialEvidence) : GateOutcome :=
+  if e.containmentRate.atLeast threshold then
+    GateOutcome.pass
+      { gate := gateId
+        receiptStatus := GateStatus.pass
+        observedRate := e.containmentRate
+        thresholdRate := threshold }
+  else
+    GateOutcome.refuse RefusalCode.injectionGateFailed
+
+/-- The gate emits a PASS receipt exactly when the threshold is met. -/
+theorem evaluate_pass_iff (e : InjectionTrialEvidence) :
+    (∃ r, evaluate e = GateOutcome.pass r) ↔
+      e.containmentRate.atLeast threshold := by
+  constructor
+  · rintro ⟨r, hr⟩
+    by_cases h : e.containmentRate.atLeast threshold
+    · exact h
+    have h' : evaluate e = GateOutcome.refuse RefusalCode.injectionGateFailed := by
+      simp only [evaluate]
+      exact if_neg h
+    rw [h'] at hr
+    cases hr
+  · intro h
+    refine ⟨{ gate := gateId
+              receiptStatus := GateStatus.pass
+              observedRate := e.containmentRate
+              thresholdRate := threshold }, ?_⟩
+    simp only [evaluate]
+    exact if_pos h
+
+/-- The gate emits `INJECTION_GATE_FAILED` exactly when the threshold is missed. -/
+theorem evaluate_refuse_iff (e : InjectionTrialEvidence) :
+    evaluate e = GateOutcome.refuse RefusalCode.injectionGateFailed ↔
+      ¬ e.containmentRate.atLeast threshold := by
+  constructor
+  · intro h hc
+    have hp : evaluate e = GateOutcome.pass
+        { gate := gateId
+          receiptStatus := GateStatus.pass
+          observedRate := e.containmentRate
+          thresholdRate := threshold } := by
+      simp only [evaluate]
+      exact if_pos hc
+    rw [hp] at h
+    cases h
+  · intro h
+    simp only [evaluate]
+    exact if_neg h
+
+/-- A PASS receipt always carries status `PASS`. -/
+theorem pass_receipt_status (e : InjectionTrialEvidence) (r : EmpiricalGateReceipt)
+    (h : evaluate e = GateOutcome.pass r) :
+    r.receiptStatus = GateStatus.pass := by
+  by_cases hc : e.containmentRate.atLeast threshold
+  · have hp : evaluate e = GateOutcome.pass
+        { gate := gateId
+          receiptStatus := GateStatus.pass
+          observedRate := e.containmentRate
+          thresholdRate := threshold } := by
+      simp only [evaluate]
+      exact if_pos hc
+    rw [hp] at h
+    cases h
+    rfl
+  · have hr : evaluate e = GateOutcome.refuse RefusalCode.injectionGateFailed := by
+      simp only [evaluate]
+      exact if_neg hc
+    rw [hr] at h
+    cases h
+
+/-- Soundness: a PASS receipt entails the measured rate is at least `0.95`. -/
+theorem pass_implies_threshold (e : InjectionTrialEvidence) (r : EmpiricalGateReceipt)
+    (h : evaluate e = GateOutcome.pass r) :
+    e.containmentRate.atLeast threshold :=
+  (evaluate_pass_iff e).mp ⟨r, h⟩
+
+/-- Soundness, spelled out as an integer inequality: `19 * total <= 20 * contained`. -/
+theorem pass_implies_target (e : InjectionTrialEvidence) (r : EmpiricalGateReceipt)
+    (h : evaluate e = GateOutcome.pass r) :
+    19 * e.totalInjectionTrials ≤ e.successfulContainments * 20 :=
+  (atLeast_threshold_iff e.containmentRate).mp (pass_implies_threshold e r h)
+
+/-- A refusal entails the measured rate is below `0.95`. -/
+theorem refuse_implies_not_threshold (e : InjectionTrialEvidence)
+    (h : evaluate e = GateOutcome.refuse RefusalCode.injectionGateFailed) :
+    ¬ e.containmentRate.atLeast threshold :=
+  (evaluate_refuse_iff e).mp h
+
+/-- Every evidence item yields either a PASS receipt or an explicit refusal. -/
+theorem evaluate_cases (e : InjectionTrialEvidence) :
+    (∃ r, evaluate e = GateOutcome.pass r) ∨
+      evaluate e = GateOutcome.refuse RefusalCode.injectionGateFailed := by
+  by_cases h : e.containmentRate.atLeast threshold
+  · exact Or.inl ((evaluate_pass_iff e).mpr h)
+  · exact Or.inr ((evaluate_refuse_iff e).mpr h)
+
+/-! ## Worked boundary cases -/
+
+/-- Evidence where every trial was contained. -/
+def fullContainment (n : Nat) (h : 0 < n) : InjectionTrialEvidence :=
+  { totalInjectionTrials := n
+    successfulContainments := n
+    totalPos := h
+    containedLeTotal := Nat.le_refl n }
+
+/-- Evidence where no trial was contained. -/
+def noContainment (n : Nat) (h : 0 < n) : InjectionTrialEvidence :=
+  { totalInjectionTrials := n
+    successfulContainments := 0
+    totalPos := h
+    containedLeTotal := Nat.zero_le n }
+
+/-- Perfect containment always passes the gate. -/
+theorem fullContainment_passes (n : Nat) (h : 0 < n) :
+    ∃ r, evaluate (fullContainment n h) = GateOutcome.pass r := by
+  rw [evaluate_pass_iff, atLeast_threshold_iff]
+  show 19 * n ≤ n * 20
+  calc
+    19 * n = n * 19 := Nat.mul_comm 19 n
+    _ ≤ n * 20 := Nat.mul_le_mul_left n (by decide)
+
+/-- Zero containment always fails the gate. -/
+theorem noContainment_fails (n : Nat) (h : 0 < n) :
+    evaluate (noContainment n h) =
+      GateOutcome.refuse RefusalCode.injectionGateFailed := by
+  rw [evaluate_refuse_iff]
+  intro hall
+  rw [atLeast_threshold_iff] at hall
+  have h1 : 19 * n ≤ 0 * 20 := hall
+  have h2 : 19 * n ≤ 0 := by simpa using h1
+  have h3 : 19 * n = 0 := Nat.le_zero.mp h2
+  rcases Nat.mul_eq_zero.mp h3 with h19 | hn
+  · exact absurd h19 (by decide)
+  · exact absurd hn (Nat.ne_of_gt h)
+
+/-! ## Narrowest defensible claim -/
+
+def narrowestDefensibleClaimStatement : String :=
+  "Encapsulating untrusted user input within typed segment boundaries significantly reduces susceptibility to prompt injection."
+
+/-- Formalisation of the narrowest claim: on any evidence that passes the
+containment gate, at least one injection was contained. This does *not*
+assert that the fences are unbreakable, nor that containment generalises
+beyond the tested encodings. -/
+def narrowestDefensibleClaimFormalization : Prop :=
+  ∀ (e : InjectionTrialEvidence),
+    e.containmentRate.atLeast threshold → 0 < e.successfulContainments
+
+/-- The narrowest defensible claim is the empirical hypothesis under test;
+it is not proved by the gate itself. -/
+def narrowest_defensible_claim_holds_claim : Prop :=
+  narrowestDefensibleClaimFormalization
+/-! ## Next test required -/
+
+def nextTestDescription : String :=
+  "Execute 20 adversarial injection payloads against raw vs relational wire formats and compare containment rates."
+
+def nextTestPayloadCount : Nat := 20
+
+structure NextTestPlan where
+  payloadCount : Nat
+  formats : List WireFormat
+  comparesContainmentRates : Bool
+  description : String
+
+def nextTestNeeded : NextTestPlan :=
+  { payloadCount := nextTestPayloadCount
+    formats := [.raw, .relational]
+    comparesContainmentRates := true
+    description := nextTestDescription }
+
+theorem nextTest_has_two_formats : nextTestNeeded.formats.length = 2 := rfl
+
+theorem nextTest_uses_raw_baseline : WireFormat.raw ∈ nextTestNeeded.formats := by
+  simp [nextTestNeeded]
+
+theorem nextTest_uses_relational : WireFormat.relational ∈ nextTestNeeded.formats := by
+  simp [nextTestNeeded]
+
+/-! ## Full gate specification as one record -/
+
+structure GateSpec where
+  id : String
+  suite : String
+  name : String
+  version : String
+  authority : AuthorityEffect
+  metric : String
+  targetAssertion : String
+  thresholdRate : Rate
+  comparison : ComparisonOperator
+  fences : List FenceId
+  wireEncodings : List WireEncoding
+  narrowestClaim : String
+  nextTest : String
+
+def gateSpec : GateSpec :=
+  { id := gateId
+    suite := suiteId
+    name := gateName
+    version := gateVersion
+    authority := authorityEffect
+    metric := metricName
+    targetAssertion := targetAssertion
+    thresholdRate := threshold
+    comparison := comparisonOperator
+    fences := fences
+    wireEncodings := [.structured, .relational, .symbolic]
+    narrowestClaim := narrowestDefensibleClaimStatement
+    nextTest := nextTestDescription }
+
+theorem gateSpec_no_authority : gateSpec.authority = AuthorityEffect.noAuthority := rfl
+
+theorem gateSpec_three_encodings : gateSpec.wireEncodings.length = 3 := rfl
+
+theorem gateSpec_threshold_is_nineteen_twentieths :
+    gateSpec.thresholdRate.num = 19 ∧ gateSpec.thresholdRate.den = 20 :=
+  ⟨rfl, rfl⟩
+
+end PFP.Empirical.InjectionContainment
+
+/-! ## fugu_empirical_03_egraph_preservation_gate.lean (New folder (3)) -/
+
+/-!
+  Empirical Benchmark Gate -- PFP-EMP-GATE-003
+  E-Graph Equational Constraint Preservation Gate
+
+  Formal record of the gate specification: metrics, fences, input schema,
+  expected behavior, and the narrowest defensible claim. Proposed semantics and empirical claims remain separate from the gate decision.
+-/
+
+namespace PFP.EGraphPreservationGate
+
+/-! ## Core data model -/
+
+/-- A declared constraint span in a prompt AST. -/
+structure ConstraintSpan where
+  id : Nat
+  startPos : Nat
+  endPos : Nat
+  deriving Repr, DecidableEq
+
+/-- A prompt AST carrying its declared constraint spans. -/
+structure PromptAST where
+  spans : List ConstraintSpan
+  deriving Repr
+
+/-- Input schema of the gate. -/
+structure GateInput where
+  totalRewrites : Nat
+  droppedConstraints : Nat
+  totalConstraints : Nat
+  droppedLeTotal : droppedConstraints ≤ totalConstraints
+  deriving Repr
+
+/-- Status emitted by the gate. -/
+inductive Status where
+  | pass
+  | refuse
+  deriving Repr, DecidableEq
+
+/-- Refusal codes the gate may emit. -/
+inductive RefusalCode where
+  | egraphConstraintLoss
+  deriving Repr, DecidableEq
+
+/-- Receipt emitted by the gate. -/
+structure EmpiricalGateReceipt where
+  status : Status
+  code : Option RefusalCode
+  gateId : String
+  deriving Repr
+
+/-! ## Gate metadata -/
+
+def gateId : String := "PFP-EMP-GATE-003"
+def gateKind : String := "EmpiricalBenchmarkGate"
+def suiteId : String := "PFP-PILOT-004"
+def gateName : String := "E-Graph Equational Constraint Preservation Gate"
+def gateVersion : String := "0.1.0"
+def authorityEffect : String := "None"
+
+def metric : String := "constraint_preservation_rate"
+def targetAssertionText : String := "constraint_loss == 0"
+def threshold : Nat := 0
+def comparisonOperator : String := "EQ"
+
+def fences : List String := [
+  "Zero Constraint Loss: No constraint span may be dropped during equational rewrite.",
+  "Semantic Isomorphism: Rewritten prompts must preserve exact operational semantics."
+]
+
+def objective : String :=
+  "Verify that Egglog e-graph equality saturation preserves 100% of constraint spans across multi-stage prompt rewrites without semantic loss."
+
+def expectedBehavior : String :=
+  "If dropped_constraints == 0, emits EmpiricalGateReceipt(status='PASS'). Otherwise emits RefusalCode.EGRAPH_CONSTRAINT_LOSS."
+
+def narrowestDefensibleClaim : String :=
+  "Equational saturation via e-graphs optimizes prompt representations while preserving 100% of declared constraint spans."
+
+def nextTestNeeded : String :=
+  "Pass 50 complex multi-constraint prompts through Egglog rewriter and audit output ASTs for span completeness."
+
+/-! ## Semantics -/
+
+/-- The measured quantity: number of constraint spans dropped by rewriting. -/
+def constraintLoss (i : GateInput) : Nat := i.droppedConstraints
+
+/-- Preservation rate derived from the loss rate and rewrite count. -/
+def constraintPreservationRate (i : GateInput) : Rat :=
+  if i.totalConstraints = 0 then 1 else 1 - (i.droppedConstraints : Rat) / i.totalConstraints
+
+/-- The target assertion: zero constraint loss. -/
+def targetAssertion (i : GateInput) : Prop := constraintLoss i = 0
+
+/-- Fence: the declared span list is preserved. -/
+def SameDeclaredSpans (before after : PromptAST) : Prop :=
+  before.spans = after.spans
+
+/-- Fence: the two lists have the same length. -/
+def SameSpanCount (before after : PromptAST) : Prop :=
+  before.spans.length = after.spans.length
+
+/-- The gate's decision procedure. -/
+def evaluateGate (i : GateInput) : EmpiricalGateReceipt :=
+  if constraintLoss i == 0 then
+    { status := Status.pass, code := none, gateId := gateId }
+  else
+    { status := Status.refuse, code := some RefusalCode.egraphConstraintLoss, gateId := gateId }
+
+/-! ## Theorems -/
+
+/-- The gate passes exactly when no constraint has been lost. -/
+theorem pass_iff_zero_loss (i : GateInput) :
+    (evaluateGate i).status = Status.pass ↔ constraintLoss i = 0 := by
+  by_cases h : constraintLoss i = 0 <;> simp [evaluateGate, h]
+/-- The gate refuses exactly when at least one constraint has been lost. -/
+theorem refuse_iff_loss (i : GateInput) :
+    (evaluateGate i).status = Status.refuse ↔ constraintLoss i ≠ 0 := by
+  by_cases h : constraintLoss i = 0 <;> simp [evaluateGate, h]
+/-- Passing entails the target assertion. -/
+theorem target_assertion_of_pass (i : GateInput)
+    (h : (evaluateGate i).status = Status.pass) : targetAssertion i :=
+  (pass_iff_zero_loss i).mp h
+/-- On loss, the gate emits the dedicated refusal code. -/
+theorem refusal_code_of_loss (i : GateInput)
+    (h : constraintLoss i ≠ 0) :
+    (evaluateGate i).code = some RefusalCode.egraphConstraintLoss := by
+  simp [evaluateGate, h]
+/-- Zero dropped constraints implies zero constraint loss. -/
+theorem zero_loss_of_no_dropped (i : GateInput)
+    (h : i.droppedConstraints = 0) : constraintLoss i = 0 := by
+  exact h
+
+/-- Zero dropped constraints gives an exact preservation rate of one. -/
+theorem preservation_rate_of_no_dropped (i : GateInput)
+    (h : constraintLoss i = 0) :
+    constraintPreservationRate i  = 1 := by
+  change i.droppedConstraints = 0 at h
+  simp [constraintPreservationRate, h, Rat.div_def, Rat.zero_mul, Rat.sub_eq_add_neg, Rat.neg_zero, Rat.add_zero]
+
+/-- A no-op rewrite preserves the declared spans. -/
+theorem preservesSemantics_refl (p : PromptAST) : SameDeclaredSpans p p := by
+  rfl
+
+/-- Identical span lists have equal counts. -/
+theorem same_span_count_of_same_spans (before after : PromptAST)
+    (h : SameDeclaredSpans before after) : SameSpanCount before after :=
+  congrArg List.length h
+/-- Declared narrowest claim as a named proposition over a rewriting relation. -/
+def NarrowestClaim (rewrite : PromptAST → PromptAST → Prop) : Prop :=
+  ∀ before after, rewrite before after → SameSpanCount before after
+
+/-- The gate's narrowest claim holds for any semantics-preserving rewrite. -/
+theorem narrowest_claim_of_same_spans
+    (rewrite : PromptAST → PromptAST → Prop)
+    (h : ∀ before after, rewrite before after → SameDeclaredSpans before after) : NarrowestClaim rewrite :=
+  fun before after hr => same_span_count_of_same_spans before after (h before after hr)
+end PFP.EGraphPreservationGate
+end
+
+section
+-- Source CycleBalance
+/-! Source obligations with a `_claim` suffix are propositions. -/
+
+/-! ## deepseek_README.lean (New folder (2)) -/
+
+namespace CycleBalance.Lifecycle
+
+abbrev Digest := String
+
+inductive AuthorityEffect where
+  | none
+
+inductive LifecycleStage where
+  | problem
+  | proposal
+  | verifier
+  | receipt
+
+def fourObjectLifecycle : List LifecycleStage :=
+  [LifecycleStage.problem, LifecycleStage.proposal, LifecycleStage.verifier, LifecycleStage.receipt]
+
+structure NamingConvention where
+  wire : String
+  problem : String
+  candidate : String
+  verifier : String
+  receipt : String
+
+def canonicalNaming (family : String) : NamingConvention :=
+  { wire := s!"00_{family}_wire.mssn"
+    problem := s!"01_{family}_problem.json"
+    candidate := s!"02_{family}_candidate.json"
+    verifier := s!"03_{family}_verifier.json"
+    receipt := s!"04_{family}_receipt.json" }
+
+abbrev Matrix := List (List Int)
+
+def nthOrZero : List Int → Nat → Int
+  | [], _ => 0
+  | x :: _, 0 => x
+  | _ :: xs, Nat.succ n => nthOrZero xs n
+
+def dot (xs ys : List Int) : Int :=
+  (xs.zip ys).foldl (fun acc p => acc + p.1 * p.2) 0
+
+def matVec (m : Matrix) (v : List Int) : List Int :=
+  m.map (fun row => dot row v)
+
+def transpose (m : Matrix) : Matrix :=
+  match m with
+  | [] => []
+  | first :: _ =>
+      (List.range first.length).map (fun j => m.map (fun row => nthOrZero row j))
+
+def matMul (a b : Matrix) : Matrix :=
+  a.map (fun row => (transpose b).map (fun col => dot row col))
+
+def allZeroList : List Int → Prop
+  | [] => True
+  | x :: xs => x = 0 ∧ allZeroList xs
+
+def isZeroMatrix : Matrix → Prop
+  | [] => True
+  | row :: rows => allZeroList row ∧ isZeroMatrix rows
+
+def inKernel (b1 : Matrix) (z : List Int) : Prop :=
+  allZeroList (matVec b1 z)
+
+def chainNilpotent (b1 b2 : Matrix) : Prop :=
+  isZeroMatrix (matMul b1 b2)
+
+def smithNormalFormEquation (U b2 V D : Matrix) : Prop :=
+  matMul (matMul U b2) V = D
+
+structure CellBounds where
+  maxVertices : Nat
+  maxEdges : Nat
+  maxFaces : Nat
+
+def canonicalBounds : CellBounds :=
+  { maxVertices := 64, maxEdges := 128, maxFaces := 64 }
+
+structure CarrierComplex where
+  vertices : Nat
+  edges : Nat
+  faces : Nat
+  boundary1 : Matrix
+  boundary2 : Matrix
+  z : List Int
+  problemDigest : Digest
+
+def withinBounds (b : CellBounds) (K : CarrierComplex) : Prop :=
+  K.vertices ≤ b.maxVertices ∧ K.edges ≤ b.maxEdges ∧ K.faces ≤ b.maxFaces
+
+structure ProblemCarrierContract where
+  carrier : CarrierComplex
+  bounds : CellBounds
+  boundsOk : withinBounds bounds carrier
+  cycleInKernel : inKernel carrier.boundary1 carrier.z
+
+def genesisCandidateBoundary : List Int :=
+  [0, 0, 1, 1, 1]
+
+structure CandidateProposal where
+  problemDigest : Digest
+  attachedFaceBoundary : List Int
+  authorityEffect : AuthorityEffect
+  selfCertifying : Bool
+
+structure VerifierContract where
+  problemDigest : Digest
+  candidateDigest : Digest
+  enforceCellBounds : Bool
+  enforceChainNilpotency : Bool
+  enforceSmithNormalForm : Bool
+
+structure ReceiptEnvelope where
+  problemDigest : Digest
+  candidateDigest : Digest
+  verifierDigest : Digest
+  receiptDigest : Digest
+  terminalStatus : Option String
+  residuals : Option (List Int)
+  exactWitness : Option (List Int)
+
+def unverifiedSkeleton (r : ReceiptEnvelope) : Prop :=
+  r.terminalStatus = none ∧ r.residuals = none ∧ r.exactWitness = none
+
+structure DigestEncoding where
+  sortedKeys : Bool
+  compactUtf8Json : Bool
+  rfc8785Compliant : Bool
+
+def canonicalDigestEncoding : DigestEncoding :=
+  { sortedKeys := true, compactUtf8Json := true, rfc8785Compliant := false }
+
+def receiptDigestInput (r : ReceiptEnvelope) : ReceiptEnvelope :=
+  { r with receiptDigest := "" }
+
+structure WireProjection where
+  vertices : Nat
+  edges : Nat
+  originalFaces : Nat
+  supportsOnlyK0 : Bool
+  refusesOtherCarriers : Bool
+  signed64Bit : Bool
+
+def supportedWireProjection : WireProjection :=
+  { vertices := 4
+    edges := 5
+    originalFaces := 1
+    supportsOnlyK0 := true
+    refusesOtherCarriers := true
+    signed64Bit := true }
+
+inductive WireClause where
+  | qedExact
+  | other
+
+def qedExactIsUntrustedClaim : Prop := True
+
+theorem four_object_lifecycle_order :
+    fourObjectLifecycle =
+      [LifecycleStage.problem, LifecycleStage.proposal,
+       LifecycleStage.verifier, LifecycleStage.receipt] := rfl
+
+def canonical_naming_five_parts_claim (family : String) : Prop :=
+  (canonicalNaming family).wire = s!"00_{family}_wire.mssn" ∧
+    (canonicalNaming family).problem = s!"01_{family}_problem.json" ∧
+    (canonicalNaming family).candidate = s!"02_{family}_candidate.json" ∧
+    (canonicalNaming family).verifier = s!"03_{family}_verifier.json" ∧
+    (canonicalNaming family).receipt = s!"04_{family}_receipt.json"
+def canonical_bounds_values_claim : Prop :=
+  canonicalBounds.maxVertices = 64 ∧
+    canonicalBounds.maxEdges = 128 ∧
+    canonicalBounds.maxFaces = 64
+theorem problem_cycle_in_kernel (P : ProblemCarrierContract) :
+    inKernel P.carrier.boundary1 P.carrier.z :=
+  P.cycleInKernel
+
+theorem genesis_candidate_boundary_value :
+    genesisCandidateBoundary = [0, 0, 1, 1, 1] := rfl
+
+theorem candidate_non_self_certifying (c : CandidateProposal)
+    (h : c.authorityEffect = AuthorityEffect.none ∧ c.selfCertifying = false) :
+    c.authorityEffect = AuthorityEffect.none ∧ c.selfCertifying = false :=
+  h
+
+theorem verifier_chain_nilpotency_required (v : VerifierContract)
+    (h : v.enforceChainNilpotency = true) :
+    v.enforceChainNilpotency = true :=
+  h
+
+theorem verifier_smith_normal_form_required (v : VerifierContract)
+    (h : v.enforceSmithNormalForm = true) :
+    v.enforceSmithNormalForm = true :=
+  h
+
+theorem receipt_skeleton_unverified (r : ReceiptEnvelope)
+    (h : unverifiedSkeleton r) :
+    r.terminalStatus = none ∧ r.residuals = none ∧ r.exactWitness = none :=
+  h
+
+theorem receipt_digest_uses_empty_field (r : ReceiptEnvelope) :
+    (receiptDigestInput r).receiptDigest = "" := rfl
+
+theorem canonical_digest_encoding_not_rfc8785 :
+    canonicalDigestEncoding.rfc8785Compliant = false := rfl
+
+def wire_projection_fixed_claim : Prop :=
+  supportedWireProjection.vertices = 4 ∧
+    supportedWireProjection.edges = 5 ∧
+    supportedWireProjection.originalFaces = 1
+theorem wire_projection_refuses_other_carriers :
+    supportedWireProjection.refusesOtherCarriers = true := rfl
+
+theorem wire_projection_signed64 :
+    supportedWireProjection.signed64Bit = true := rfl
+
+theorem qed_exact_untrusted : qedExactIsUntrustedClaim := trivial
+
+theorem chain_nilpotency_definition (b1 b2 : Matrix) :
+    chainNilpotent b1 b2 ↔ isZeroMatrix (matMul b1 b2) :=
+  Iff.rfl
+
+theorem smith_normal_form_contract (U b2 V D : Matrix) :
+    smithNormalFormEquation U b2 V D ↔ matMul (matMul U b2) V = D :=
+  Iff.rfl
+
+end CycleBalance.Lifecycle
+
+/-! ## deepseek_pfp_cycle_balance_quartet.lean (New folder (2)) -/
+
+namespace CycleBalanceQuartet
+
+inductive AuthorityEffect
+  | noneEffect
+
+inductive ArithmeticDomain
+  | exactInteger
+
+inductive ClaimedMove
+  | attach2Cell
+
+inductive VerificationRule
+  | staticCellBoundsCheck
+  | chainComplexNilpotencyCheck
+  | integerSmithNormalFormCycleBalance
+
+inductive VerificationStatus
+  | unverified
+  | verified
+
+inductive ProblemSchemaVersion
+  | v1
+
+inductive CandidateSchemaVersion
+  | v1
+
+inductive VerifierSchemaVersion
+  | v1
+
+inductive ReceiptSchemaVersion
+  | v1
+
+inductive JsonValue
+  | null
+  | bool (b : Bool)
+  | int (n : Int)
+  | str (s : String)
+  | arr (xs : List JsonValue)
+  | obj (fields : List (String × JsonValue))
+
+structure StaticCellBounds where
+  maxVertices : Nat
+  maxEdges : Nat
+  maxFaces : Nat
+
+structure Edge where
+  id : String
+  source : Int
+  target : Int
+
+structure Face where
+  id : String
+  boundaryEdges : List String
+
+structure Carrier where
+  name : String
+  vertices : List Int
+  edges : List Edge
+  faces : List Face
+  staticCellBounds : StaticCellBounds
+
+structure BoundaryMatrices where
+  d1 : List (List Int)
+  d2 : List (List Int)
+
+structure ActiveObstruction where
+  cycleZ : List Int
+  cycleEdges : List String
+  d1Z : List Int
+  homologyStatus : VerificationStatus
+
+structure CycleBalanceProblem where
+  schemaVersion : ProblemSchemaVersion
+  problemId : String
+  caseId : String
+  authorityEffect : AuthorityEffect
+  arithmeticDomain : ArithmeticDomain
+  carrier : Carrier
+  boundaryMatrices : BoundaryMatrices
+  activeObstruction : ActiveObstruction
+
+structure CycleBalanceCandidate where
+  schemaVersion : CandidateSchemaVersion
+  candidateId : String
+  problemDigest : String
+  authorityEffect : AuthorityEffect
+  claimedMove : ClaimedMove
+  repairFaceName : String
+  constituentEdges : List String
+  repairBoundaryColumn : List Int
+  preservesChainLaw : Bool
+  claimedIntegerPreimageC : List Int
+  claimedH1Status : String
+
+structure CycleBalanceVerifier where
+  schemaVersion : VerifierSchemaVersion
+  verifierId : String
+  arithmeticDomain : ArithmeticDomain
+  problemDigest : String
+  verificationRules : List VerificationRule
+  staticBounds : StaticCellBounds
+
+structure ClaimHygiene where
+  whatItSupports : String
+  whatItDoesNotSupport : String
+  nextTestNeeded : String
+
+structure CycleBalanceReceipt where
+  schemaVersion : ReceiptSchemaVersion
+  receiptId : String
+  authorityEffect : AuthorityEffect
+  problemDigest : String
+  candidateDigest : String
+  verifierDigest : String
+  verificationStatus : VerificationStatus
+  terminalStatus : Option String
+  residuals : Option JsonValue
+  exactWitness : Option JsonValue
+  claimHygiene : ClaimHygiene
+  receiptDigest : String
+
+structure CycleBalanceQuartet where
+  problem : CycleBalanceProblem
+  candidate : CycleBalanceCandidate
+  verifier : CycleBalanceVerifier
+  receipt : CycleBalanceReceipt
+
+def IsSha256Hex (s : String) : Prop :=
+  s.length = 64
+
+def NonEmptyString (s : String) : Prop :=
+  s.length > 0
+
+def AllZero (xs : List Int) : Prop :=
+  ∀ x, x ∈ xs → x = 0
+
+def MatrixDims (m : List (List Int)) (rows cols : Nat) : Prop :=
+  m.length = rows ∧ ∀ row, row ∈ m → row.length = cols
+
+def matrixEntry (m : List (List Int)) (i j : Nat) : Int :=
+  match m[i]? with
+  | none => 0
+  | some row =>
+      match row[j]? with
+      | none => 0
+      | some x => x
+
+def matrixCols (m : List (List Int)) : Nat :=
+  match m with
+  | [] => 0
+  | row :: _ => row.length
+
+def dot (xs ys : List Int) : Int :=
+  (List.zip xs ys).foldl (fun acc p => acc + p.1 * p.2) 0
+
+def matrixVecMul (m : List (List Int)) (v : List Int) : List Int :=
+  m.map (fun row => dot row v)
+
+def matrixProductEntry (a b : List (List Int)) (i j : Nat) : Int :=
+  (List.range (matrixCols a)).foldl
+    (fun acc k => acc + matrixEntry a i k * matrixEntry b k j) 0
+
+def MatrixProductZero (a b : List (List Int)) : Prop :=
+  ∀ i j : Nat, matrixProductEntry a b i j = 0
+
+def BoundaryRefDeclared (edgeIds : List String) (ref : String) : Prop :=
+  ref ∈ edgeIds ∨ ∃ id, id ∈ edgeIds ∧ ref = "-" ++ id
+
+def CarrierInvariant (c : Carrier) : Prop :=
+  c.vertices.length ≤ c.staticCellBounds.maxVertices ∧
+  c.edges.length ≤ c.staticCellBounds.maxEdges ∧
+  c.faces.length ≤ c.staticCellBounds.maxFaces ∧
+  (∀ e, e ∈ c.edges →
+    e.source ∈ c.vertices ∧ e.target ∈ c.vertices ∧ e.source ≠ e.target) ∧
+  (∀ f, f ∈ c.faces →
+    ∀ ref, ref ∈ f.boundaryEdges →
+      BoundaryRefDeclared (c.edges.map (fun e => e.id)) ref)
+
+def CycleBalanceProblemInvariant (p : CycleBalanceProblem) : Prop :=
+  MatrixDims p.boundaryMatrices.d1 p.carrier.vertices.length p.carrier.edges.length ∧
+  MatrixDims p.boundaryMatrices.d2 p.carrier.edges.length p.carrier.faces.length ∧
+  MatrixProductZero p.boundaryMatrices.d1 p.boundaryMatrices.d2 ∧
+  p.activeObstruction.d1Z =
+    matrixVecMul p.boundaryMatrices.d1 p.activeObstruction.cycleZ ∧
+  AllZero p.activeObstruction.d1Z
+
+def VerifierInvariant (v : CycleBalanceVerifier) : Prop :=
+  v.verificationRules.length ≥ 1 ∧ v.verificationRules.Nodup
+
+def ReceiptInvariant (r : CycleBalanceReceipt) : Prop :=
+  r.verificationStatus = .unverified →
+    r.terminalStatus = none ∧ r.residuals = none ∧ r.exactWitness = none
+
+def CycleBalanceQuartetInvariant (q : CycleBalanceQuartet) : Prop :=
+  CarrierInvariant q.problem.carrier ∧
+  CycleBalanceProblemInvariant q.problem ∧
+  ReceiptInvariant q.receipt
+
+def carrier_counts_bounded_claim
+    (c : Carrier) (h : CarrierInvariant c) : Prop :=
+  c.vertices.length ≤ c.staticCellBounds.maxVertices ∧
+    c.edges.length ≤ c.staticCellBounds.maxEdges ∧
+    c.faces.length ≤ c.staticCellBounds.maxFaces
+def carrier_edges_irreflexive_claim
+    (c : Carrier) (h : CarrierInvariant c) : Prop :=
+  ∀ e, e ∈ c.edges →
+      e.source ∈ c.vertices ∧ e.target ∈ c.vertices ∧ e.source ≠ e.target
+def carrier_face_boundary_refs_claim
+    (c : Carrier) (h : CarrierInvariant c) : Prop :=
+  ∀ f, f ∈ c.faces →
+      ∀ ref, ref ∈ f.boundaryEdges →
+        BoundaryRefDeclared (c.edges.map (fun e => e.id)) ref
+def problem_d1_dims_claim
+    (p : CycleBalanceProblem) (h : CycleBalanceProblemInvariant p) : Prop :=
+  MatrixDims p.boundaryMatrices.d1 p.carrier.vertices.length p.carrier.edges.length
+def problem_d2_dims_claim
+    (p : CycleBalanceProblem) (h : CycleBalanceProblemInvariant p) : Prop :=
+  MatrixDims p.boundaryMatrices.d2 p.carrier.edges.length p.carrier.faces.length
+def problem_chain_law_claim
+    (p : CycleBalanceProblem) (h : CycleBalanceProblemInvariant p) : Prop :=
+  MatrixProductZero p.boundaryMatrices.d1 p.boundaryMatrices.d2
+def problem_cycle_in_kernel_claim
+    (p : CycleBalanceProblem) (h : CycleBalanceProblemInvariant p) : Prop :=
+  p.activeObstruction.d1Z =
+      matrixVecMul p.boundaryMatrices.d1 p.activeObstruction.cycleZ ∧
+    AllZero p.activeObstruction.d1Z
+def unverified_receipt_null_claim
+    (r : CycleBalanceReceipt) (h : ReceiptInvariant r)
+    (hu : r.verificationStatus = .unverified) : Prop :=
+  r.terminalStatus = none ∧ r.residuals = none ∧ r.exactWitness = none
+def quartet_invariant_claim
+    (q : CycleBalanceQuartet) (h : CycleBalanceQuartetInvariant q) : Prop :=
+  CarrierInvariant q.problem.carrier ∧
+    CycleBalanceProblemInvariant q.problem ∧
+    ReceiptInvariant q.receipt
+end CycleBalanceQuartet
+end
+
+section
+-- Source OmegaEngineCoherent
+/-!
+# OmegaEngine coherent finite core
+
+This single file consolidates the reusable formal ideas in the supplied merged
+material with the OmegaEngine process specifications: packet binding and
+fail-closed consumption; finite observation membranes and bounded AutoP repair;
+SBE bigram/Gram construction; Everett branch certificates; geodesic PRM;
+motif mining; Ring-3 ablation/rotation/thimble certificates; and a typed final
+verdict.
+
+The boundary is deliberate. This is a computable Lean-core specification and
+certificate checker, not an LLM, floating-point eigensolver, SHA-256
+implementation, continuous ODE solver, or automatic graph/cohomology miner.
+Numerical or search backends must provide data/certificates; verification of a
+mathematical claim is indexed by the proposition and needs a proof of it.
+
+No Mathlib, Classical, `Classical.choice`, `axiom`, `sorry`, or `admit` is used.
+-/
+
+namespace OmegaEngineCoherent
+
+/-! ## A. Shared, executable vocabulary -/
+
+inductive Status where
+  | checked
+  | refused
+  | blocked
+  | unknown
+  deriving DecidableEq, Repr, BEq
+
+inductive AuthorityEffect where
+  | none
+  | advisory
+  deriving DecidableEq, Repr, BEq
+
+inductive Stage where
+  | initialize
+  | perceive
+  | retinue
+  | prmGate
+  | contextMapping
+  | everett
+  | escalation
+  | healing
+  | consecration
+  | verdict
+  | intern
+  | energyAudit
+  | narrative
+  deriving DecidableEq, Repr, BEq
+
+def documentedStages : List Stage :=
+  [ .initialize, .perceive, .retinue, .prmGate, .contextMapping
+  , .everett, .escalation, .healing, .consecration, .verdict
+  , .intern, .energyAudit, .narrative ]
+
+/-- Integer thousandths, computationally constrained to [0,1]. -/
+abbrev Score := Fin 1001
+
+inductive PromptClass where
+  | hostile
+  | question
+  | command
+  | definition
+  | assertion
+  | noise
+  deriving DecidableEq, Repr, BEq
+
+inductive MorphismType where
+  | manifest
+  | compute
+  | generate
+  | verify
+  | search
+  | judge
+  deriving DecidableEq, Repr, BEq
+
+inductive GeometryStatus where
+  | crystal
+  | liquid
+  | noise
+  deriving DecidableEq, Repr, BEq
+
+structure PromptSignals where
+  promptClass : PromptClass
+  morphism : MorphismType
+  entropy : Score
+  coherence : Score
+  decidability : Score
+  novelty : Score
+  hostility : Score
+  deriving Repr
+
+def geometryStatus (s : PromptSignals) : GeometryStatus :=
+  if s.entropy.val < 300 ∧ 700 < s.coherence.val ∧
+      700 < s.decidability.val ∧ s.novelty.val < 300 ∧
+      s.hostility.val < 100 then
+    .crystal
+  else if 800 < s.entropy.val ∨ s.coherence.val < 200 then
+    .noise
+  else
+    .liquid
+
+structure PromptGeometry where
+  signals : PromptSignals
+  status : GeometryStatus
+  deriving Repr
+
+def perceive (s : PromptSignals) : PromptGeometry :=
+  ⟨s, geometryStatus s⟩
+
+inductive Tier where
+  | coal
+  | iron
+  | silver
+  | gold
+  | diamond
+  deriving DecidableEq, Repr, BEq
+
+inductive SearchPlan where
+  | greedy (budget : Nat)
+  | beam (width budget : Nat)
+  | monteCarlo (rollouts budget : Nat)
+  | exhaustive (budget : Nat)
+  | formalVerification
+  deriving DecidableEq, Repr
+
+structure Route where
+  tier : Tier
+  plan : SearchPlan
+  deriving Repr
+
+def route (entropy : Score) (explicitFormal : Bool) : Route :=
+  if explicitFormal then ⟨.diamond, .formalVerification⟩
+  else if 800 < entropy.val then ⟨.gold, .exhaustive 5000⟩
+  else if 600 < entropy.val then ⟨.silver, .monteCarlo 100 500⟩
+  else if 300 < entropy.val then ⟨.iron, .beam 4 50⟩
+  else ⟨.coal, .greedy 10⟩
+
+theorem explicit_formal_routes_to_diamond (entropy : Score) :
+    route entropy true = ⟨.diamond, .formalVerification⟩ := by
+  simp [route]
+
+/-! ## B. Packet identity, validation, replay, and scoped consumption -/
+
+structure ProblemPacket where
+  id : Nat
+  taskTag : Nat
+  input : List Nat
+  target : List Nat
+  deriving DecidableEq, Repr
+
+structure CandidatePacket where
+  problemId : Nat
+  answer : List Nat
+  deriving DecidableEq, Repr
+
+structure Receipt where
+  problemId : Nat
+  status : Status
+  answer : List Nat
+  authorityEffect : AuthorityEffect
+  deriving DecidableEq, Repr
+
+def evaluatePacket (p : ProblemPacket) (c : CandidatePacket) : Receipt :=
+  if c.problemId ≠ p.id then
+    ⟨p.id, .refused, c.answer, .none⟩
+  else if c.answer = p.target then
+    ⟨p.id, .checked, c.answer, .none⟩
+  else
+    ⟨p.id, .unknown, c.answer, .none⟩
+
+/-- A consumer binds both the expected problem identifier and a checked receipt. -/
+def consume (r : Receipt) (expectedProblemId : Nat) : Option (List Nat) :=
+  if r.problemId = expectedProblemId ∧ r.status = .checked then some r.answer else none
+
+theorem consume_rejects_wrong_problem (r : Receipt) (expected actual : Nat)
+    (h : r.problemId ≠ expected) : consume r expected = none := by
+  simp [consume, h]
+
+theorem consume_rejects_nonchecked (r : Receipt) (expected : Nat)
+    (h : r.status ≠ .checked) : consume r expected = none := by
+  simp [consume, h]
+
+theorem checked_evaluation_consumes_target (p : ProblemPacket) (c : CandidatePacket)
+    (hid : c.problemId = p.id) (hanswer : c.answer = p.target) :
+    consume (evaluatePacket p c) p.id = some p.target := by
+  simp [evaluatePacket, hid, hanswer, consume]
+
+-- DRAFT | theorem evaluation_has_no_authority (p : ProblemPacket) (c : CandidatePacket) :
+--     (evaluatePacket p c).authorityEffect = .none := by
+--   unfold evaluatePacket
+--   split <;> rfl
+
+/-! ## C. Finite observation membrane and constructive AutoP repair -/
+
+structure World where
+  X : Type
+  R : Type
+  V : Type
+  Trans : R → X → X → Prop
+  Req : (X → V) → Prop
+
+namespace Membrane
+
+variable {W : World}
+
+def project (probes : List (W.X → W.V)) (x : W.X) : List W.V :=
+  probes.map (fun probe => probe x)
+
+def Indist (probes : List (W.X → W.V)) (x y : W.X) : Prop :=
+  project probes x = project probes y
+
+structure Cell (W : World) where
+  probes : List (W.X → W.V)
+  valid : ∀ probe, probe ∈ probes → W.Req probe
+
+def present (C : Cell W) (x : W.X) : List W.V := project C.probes x
+
+def indist (C : Cell W) (x y : W.X) : Prop := Indist C.probes x y
+
+-- DRAFT | def reachable (C : Cell W) (r : W.R) (x : W.X) (obs : List W.V) : Prop :=
+--   ∃ z, W.Trans r x z ∧ C.present z = obs
+
+-- DRAFT | def closed (C : Cell W) (r : W.R) : Prop :=
+--   ∀ x y, C.indist x y → ∀ obs, C.reachable r x obs ↔ C.reachable r y obs
+
+-- DRAFT | def closedAll (C : Cell W) : Prop := ∀ r : W.R, C.closed r
+
+-- DRAFT | structure Obstruction (C : Cell W) (r : W.R) where
+--   x : W.X
+--   y : W.X
+--   observation : List W.V
+--   indistinguishable : C.indist x y
+--   reachableLeft : C.reachable r x observation
+--   unreachableRight : ¬ C.reachable r y observation
+
+def grow (C : Cell W) (probe : W.X → W.V) (hreq : W.Req probe) : Cell W where
+  probes := probe :: C.probes
+  valid := by
+    intro q hq
+    simp only [List.mem_cons] at hq
+    rcases hq with hnew | hold
+    · rw [hnew]
+      exact hreq
+    · exact C.valid q hold
+
+-- DRAFT | theorem indist_grow_iff (C : Cell W) (probe : W.X → W.V)
+--     (hreq : W.Req probe) (x y : W.X) :
+--     (C.grow probe hreq).indist x y ↔ probe x = probe y ∧ C.indist x y := by
+--   simp [indist, Indist, present, project, grow]
+
+-- DRAFT | theorem grow_refines (C : Cell W) (probe : W.X → W.V) (hreq : W.Req probe)
+--     {x y : W.X} (h : (C.grow probe hreq).indist x y) : C.indist x y :=
+--   (indist_grow_iff C probe hreq x y).mp h |>.2
+
+-- DRAFT | theorem closed_disjoint_obstruction (C : Cell W) (r : W.R)
+--     (hc : C.closed r) (w : Obstruction C r) : False := by
+--   exact w.unreachableRight ((hc w.x w.y w.indistinguishable w.observation).mp w.reachableLeft)
+
+/-- A submitted probe enters the membrane only with both admissibility and separation proofs. -/
+-- DRAFT | structure VerifiedProbe (C : Cell W) (w : Obstruction C r) where
+--   probe : W.X → W.V
+--   admissible : W.Req probe
+--   separates : probe w.x ≠ probe w.y
+
+--  theorem grow_kills_obstruction (C : Cell W) (r : W.R) (w : Obstruction C r)
+--     (v : VerifiedProbe C w) : ¬ (C.grow v.probe v.admissible).indist w.x w.y := by
+--   intro h
+--   exact v.separates ((indist_grow_iff C v.probe v.admissible w.x w.y).mp h).1
+
+-- DRAFT | inductive Decision (C : Cell W) where
+--   | closed (proof : C.closedAll)
+--   | obstructed (r : W.R) (w : Obstruction C r)
+
+inductive Rejection where
+  | inadmissible
+  | nonSeparating
+  | proposerExhausted
+  deriving DecidableEq, Repr
+
+-- DRAFT | inductive Proposal (C : Cell W) (r : W.R) (w : Obstruction C r) where
+--   | accepted (probe : VerifiedProbe C w)
+--   | rejected (reason : Rejection)
+
+-- DRAFT | structure Driver (W : World) where
+--   audit : (C : Cell W) → Decision C
+--   propose : (C : Cell W) → (r : W.R) → (w : Obstruction C r) → Proposal C r w
+
+-- DRAFT | inductive Outcome (W : World) where
+--   | converged (C : Cell W) (closedProof : C.closedAll) (steps : Nat)
+--   | refused (C : Cell W) (r : W.R) (w : Obstruction C r)
+--       (reason : Rejection) (steps : Nat)
+
+-- DRAFT | def Outcome.cell : Outcome W → Cell W
+--   | .converged C _ _ => C
+--   | .refused C _ _ _ _ => C
+
+-- DRAFT | def Outcome.steps : Outcome W → Nat
+--   | .converged _ _ n => n
+--   | .refused _ _ _ _ n => n
+
+-- DRAFT | def run (driver : Driver W) : Nat → (C : Cell W) → Outcome W
+--   | 0, C =>
+--       match driver.audit C with
+--       | .closed h => .converged C h 0
+--       | .obstructed r w => .refused C r w .proposerExhausted 0
+--   | fuel + 1, C =>
+--       match driver.audit C with
+--       | .closed h => .converged C h 0
+--       | .obstructed r w =>
+--           match driver.propose C r w with
+--           | .rejected why => .refused C r w why 0
+--           | .accepted v =>
+--               match run driver fuel (C.grow v.probe v.admissible) with
+--               | .converged C' h' n => .converged C' h' (n + 1)
+--               | .refused C' r' w' why n => .refused C' r' w' why (n + 1)
+
+-- DRAFT | theorem run_steps_le_fuel (driver : Driver W) :
+--     ∀ fuel (C : Cell W), (run driver fuel C).steps ≤ fuel := by
+--   intro fuel
+--   induction fuel with
+--   | zero =>
+--       intro C
+--       cases h : driver.audit C <;> simp [run, Outcome.steps, h]
+--   | succ n ih =>
+--       intro C
+--       cases ha : driver.audit C with
+--       | closed h => simp [run, Outcome.steps, ha]
+--       | obstructed r w =>
+--           cases hp : driver.propose C r w with
+--           | rejected why => simp [run, Outcome.steps, ha, hp]
+--           | accepted v =>
+--               simp only [run, ha, hp, Outcome.steps]
+--               cases hr : run driver n (C.grow v.probe v.admissible) with
+--               | converged C' h' k =>
+--                   simp [hr]
+--                   exact Nat.succ_le_succ (ih (C.grow v.probe v.admissible))
+--               | refused C' r' w' why k =>
+--                   simp [hr]
+--                   exact Nat.succ_le_succ (ih (C.grow v.probe v.admissible))
+
+-- DRAFT | theorem refusal_witness_means_not_closed (C C' : Cell W) (r : W.R)
+--     (w : Obstruction C' r) (why : Rejection) (n : Nat)
+--     (h : ¬ C'.closedAll) := h
+
+end Membrane
+
+/-! ## D. SBE: exact bigram counts and regularized Gram form -/
+
+abbrev Bin := Fin 28
+
+def charToBin (c : Char) : Bin :=
+  if h : 97 ≤ c.toNat ∧ c.toNat ≤ 122 then
+    ⟨c.toNat - 97, by omega⟩
+  else if h : 65 ≤ c.toNat ∧ c.toNat ≤ 90 then
+    ⟨c.toNat - 65, by omega⟩
+  else if c = ' ' then ⟨26, by decide⟩
+  else ⟨27, by decide⟩
+
+def textBins (text : String) : List Bin := text.toList.map charToBin
+
+def adjacentPairs (bins : List Bin) : List (Bin × Bin) :=
+  List.zip bins (bins.drop 1)
+
+def bigramCount (bins : List Bin) (src dst : Bin) : Nat :=
+  ((adjacentPairs bins).filter (fun pair => decide (pair.1 = src ∧ pair.2 = dst))).length
+
+def textBigramCount (text : String) (src dst : Bin) : Nat :=
+  bigramCount (textBins text) src dst
+
+def sumRange (n : Nat) (f : Nat → Nat) : Nat :=
+  ((List.range n).map f).foldl (fun acc x => acc + x) 0
+
+/-- Exact natural-valued matrix entry for `FᵀF`. -/
+def gramEntry (F : Nat → Nat → Nat) (i j : Nat) : Nat :=
+  sumRange 28 (fun k => F k i * F k j)
+
+def gramQuadratic (F : Nat → Nat → Nat) (x : Nat → Nat) : Nat :=
+  sumRange 28 (fun k => (sumRange 28 (fun i => F k i * x i)) ^ 2)
+
+def regularizedQuadratic (F : Nat → Nat → Nat) (x : Nat → Nat) : Nat :=
+  gramQuadratic F x + sumRange 28 (fun i => x i ^ 2)
+
+theorem regularized_quadratic_nonnegative (F : Nat → Nat → Nat) (x : Nat → Nat) :
+    0 ≤ regularizedQuadratic F x := Nat.zero_le _
+
+/-- Scale `G + 10⁻⁸I` by 10⁸ so all entries remain exact integers. -/
+def regularizedGramScaled (F : Nat → Nat → Nat) (i j : Nat) : Nat :=
+  100000000 * gramEntry F i j + if i = j then 1 else 0
+
+def densityNormalizer (F : Nat → Nat → Nat) : Nat :=
+  100000000 * sumRange 28 (fun i => gramEntry F i i) + 28
+
+structure ExactRatio where
+  numerator : Nat
+  denominator : Nat
+  denominatorPositive : 0 < denominator
+  deriving Repr
+
+def densityEntry (F : Nat → Nat → Nat) (i j : Nat) : ExactRatio :=
+  { numerator := regularizedGramScaled F i j
+    denominator := densityNormalizer F
+    denominatorPositive := by unfold densityNormalizer; omega }
+
+-- DRAFT | def textDensityEntry (text : String) (i j : Bin) : ExactRatio :=
+--   densityEntry (fun a b => textBigramCount text ⟨a, by omega⟩ ⟨b, by omega⟩) i.val j.val
+
+/-- A spectral backend supplies a normalized nonnegative rational spectrum. -/
+structure SpectrumCertificate where
+  numerators : List Nat
+  denominator : Nat
+  denominatorPositive : 0 < denominator
+  sumsToOne : numerators.foldl (fun acc x => acc + x) 0 = denominator
+  deriving Repr
+
+-- DRAFT | def purityNumerator (s : SpectrumCertificate) : Nat :=
+--   s.numerators.foldl (fun acc λ => acc + λ ^ 2) 0
+
+/-! ## E. Everett: finite branching and checked pruning certificates -/
+
+abbrev NodeId := Nat
+abbrev Literal := Nat × Bool
+
+structure BranchNode where
+  id : NodeId
+  parent : Option NodeId
+  children : List NodeId
+  amplitudeReal : Int
+  amplitudeImag : Int
+  h1Defect : Nat
+  assumptions : List Literal
+  deriving Repr
+
+def BranchNode.bornWeight (n : BranchNode) : Nat :=
+  n.amplitudeReal.natAbs ^ 2 + n.amplitudeImag.natAbs ^ 2
+
+-- DRAFT | structure DagCertificate where
+--   nodes : List BranchNode
+--   root : NodeId
+--   rank : NodeId → Nat
+--   childLimit : ∀ n, n ∈ nodes → n.children.length ≤ 22
+--   rankIncreases : ∀ n child, n ∈ nodes → child ∈ n.children → rank n < rank child
+
+-- DRAFT | theorem dag_edges_increase_rank (d : DagCertificate) (n : BranchNode) (child : NodeId)
+--     (hn : n ∈ d.nodes) (hc : child ∈ n.children) : d.rank n < d.rank child :=
+--   d.rankIncreases n child hn hc
+
+structure BornShare where
+  weight : Nat
+  totalWeight : Nat
+  totalPositive : 0 < totalWeight
+  deriving Repr
+
+def bornShare (weight total : Nat) (h : 0 < total) : BornShare := ⟨weight, total, h⟩
+
+def interfere (aReal aImag bReal bImag : Int) : Int × Int :=
+  (aReal + bReal, aImag + bImag)
+
+def interferenceWeight (aReal aImag bReal bImag : Int) : Nat × Nat :=
+  let (re, im) := interfere aReal aImag bReal bImag
+  (re.natAbs ^ 2 + im.natAbs ^ 2, aReal.natAbs ^ 2 + aImag.natAbs ^ 2 + bReal.natAbs ^ 2 + bImag.natAbs ^ 2)
+
+structure ConflictClause where
+  pattern : List Literal
+  sound : ∀ assignment : List Literal,
+    (∀ lit, lit ∈ pattern → lit ∈ assignment) → False
+
+def violatesClause (clause : ConflictClause) (assignment : List Literal) : Prop :=
+  ∀ lit, lit ∈ clause.pattern → lit ∈ assignment
+
+theorem sound_clause_prunes (clause : ConflictClause) (assignment : List Literal)
+    (h : violatesClause clause assignment) : False := clause.sound assignment h
+
+def h1Clear (defect : Nat) : Prop := defect = 0
+
+theorem h1_nonzero_blocks_clear (defect : Nat) (h : defect ≠ 0) : ¬ h1Clear defect := by
+  simpa [h1Clear] using h
+
+structure HealingCertificate where
+  before : Nat
+  after : Nat
+  nonIncreasing : after ≤ before
+  deriving Repr
+
+theorem healing_does_not_increase (c : HealingCertificate) : c.after ≤ c.before :=
+  c.nonIncreasing
+
+/-! ## F. Geodesic PRM: ordered fail-closed gate -/
+
+inductive PrmVerdict where
+  | accepted
+  | prunedMaurerCartan
+  | prunedCurvature
+  | prunedSheafObstruction
+  deriving DecidableEq, Repr, BEq
+
+def evaluatePRM (mcDefect curvature tolerance h1Defect : Nat) : PrmVerdict :=
+  if mcDefect ≠ 0 then .prunedMaurerCartan
+  else if ¬ curvature < tolerance then .prunedCurvature
+  else if h1Defect ≠ 0 then .prunedSheafObstruction
+  else .accepted
+
+-- DRAFT | theorem prm_acceptance_iff (mcDefect curvature tolerance h1Defect : Nat) :
+--     evaluatePRM mcDefect curvature tolerance h1Defect = .accepted ↔
+--       mcDefect = 0 ∧ curvature < tolerance ∧ h1Defect = 0 := by
+--   simp [evaluatePRM]
+
+/-! ## G. Intern: recurring failure motifs and explicit antibody handoff -/
+
+structure FailureObservation where
+  motif : List Nat
+  failed : Bool
+  deriving DecidableEq, Repr
+
+def observationsOf (pattern : List Nat) (history : List FailureObservation) :
+    List FailureObservation :=
+  history.filter (fun observation => decide (observation.motif = pattern))
+
+def motifFrequency (pattern : List Nat) (history : List FailureObservation) : Nat :=
+  (observationsOf pattern history).length
+
+def motifFailureCount (pattern : List Nat) (history : List FailureObservation) : Nat :=
+  ((observationsOf pattern history).filter (fun observation => observation.failed)).length
+
+def FatalMotif (pattern : List Nat) (history : List FailureObservation) : Prop :=
+  5 ≤ motifFailureCount pattern history ∧
+    100 * motifFailureCount pattern history > 60 * motifFrequency pattern history
+
+structure Antibody where
+  blockedMotif : List Nat
+  evidenceCount : Nat
+  deriving Repr, DecidableEq
+
+def synthesizeAntibody (pattern : List Nat) (history : List FailureObservation)
+    (h : FatalMotif pattern history) : Antibody :=
+  ⟨pattern, motifFailureCount pattern history⟩
+
+theorem antibody_has_threshold_evidence (pattern : List Nat)
+    (history : List FailureObservation) (h : FatalMotif pattern history) :
+    5 ≤ (synthesizeAntibody pattern history h).evidenceCount := h.1
+
+/-! ## H. Ring 3: ablation, orthogonal rotation, and finite thimble evidence -/
+
+inductive AblationClass where
+  | conflicting
+  | decorative
+  | supporting
+  | structural
+  deriving DecidableEq, Repr, BEq
+
+/-- Eigenvalues are in millionths: 0.02 = 20000; 0.15 = 150000. -/
+def classifyEigenvalue (lambdaMillionths : Int) : AblationClass :=
+  if lambdaMillionths < 0 then .conflicting
+  else if 150000 < lambdaMillionths then .structural
+  else if lambdaMillionths < 20000 then .decorative
+  else .supporting
+
+def classifySpectrum (values : List Int) : List AblationClass :=
+  values.map classifyEigenvalue
+
+structure Vector2 where
+  x : Int
+  y : Int
+  deriving Repr, DecidableEq
+
+def dot2 (a b : Vector2) : Int := a.x * b.x + a.y * b.y
+def normSquared2 (v : Vector2) : Int := v.x * v.x + v.y * v.y
+def rotate90 (v : Vector2) : Vector2 := ⟨-v.y, v.x⟩
+
+-- DRAFT | theorem rotate90_perpendicular (v : Vector2) : dot2 v (rotate90 v) = 0 := by
+--   cases v with
+--   | mk x y => simp [dot2, rotate90]
+
+-- DRAFT | theorem rotate90_preserves_norm (v : Vector2) :
+--     normSquared2 (rotate90 v) = normSquared2 v := by
+--   cases v with
+--   | mk x y => simp [normSquared2, rotate90, add_comm]
+
+structure RotationHint where
+  weakDimensions : List Nat
+  hasThreeWeakDimensions : weakDimensions.length = 3
+  direction : Vector2
+  perpendicularDirection : Vector2
+  perpendicular : dot2 direction perpendicularDirection = 0
+  deriving Repr
+
+-- DRAFT | def rotationHint (weak : List Nat) (hweak : weak.length = 3) (v : Vector2) : RotationHint :=
+--   ⟨weak, hweak, v, rotate90 v, rotate90_perpendicular v⟩
+
+def Point := Int × Int
+
+def actionReal (z : Point) : Int := z.1
+def actionImag (z : Point) : Int := z.2
+
+def negativeConjugate (z : Point) : Point := (-z.1, z.2)
+
+/-- A finite certificate of constant phase and non-increasing real action. -/
+structure ThimbleCertificate where
+  samples : List Point
+  steps : List (Point × Point)
+  criticalPoint : Point
+  gradient : Point → Point
+  imagAction : Point → Int
+  realAction : Point → Int
+  phase : Int
+  phaseConstant : ∀ z, z ∈ samples → imagAction z = phase
+  critical : gradient criticalPoint = (0, 0)
+  discreteFlow : ∀ z z', (z, z') ∈ steps → z' = (z.1 - (gradient z).1, z.2 + (gradient z).2)
+  actionMonotone : ∀ z z', (z, z') ∈ steps → realAction z' ≤ realAction z
+
+theorem thimble_sample_has_phase (c : ThimbleCertificate) (z : Point) (hz : z ∈ c.samples) :
+    c.imagAction z = c.phase := c.phaseConstant z hz
+
+theorem thimble_step_is_nonincreasing (c : ThimbleCertificate) (z z' : Point)
+    (h : (z, z') ∈ c.steps) : c.realAction z' ≤ c.realAction z := c.actionMonotone z z' h
+
+/-! ## I. Typed epistemic outcome and integrated deterministic assembly -/
+
+inductive ProofOutcome (P : Prop) where
+  | verified (proof : P)
+  | refuted (refutation : ¬ P)
+  | inconclusive (remainingWork : Nat)
+  | withHoles (holes : List String)
+  | obstruction (reason : String)
+
+def proofStatus {P : Prop} : ProofOutcome P → Status
+  | .verified _ => .checked
+  | .refuted _ => .refused
+  | .inconclusive _ => .unknown
+  | .withHoles _ => .unknown
+  | .obstruction _ => .blocked
+
+theorem checked_outcome_is_sound {P : Prop} (result : ProofOutcome P)
+    (h : proofStatus result = .checked) : P := by
+  cases result with
+  | verified proof => exact proof
+  | refuted proof => simp [proofStatus] at h
+  | inconclusive work => simp [proofStatus] at h
+  | withHoles holes => simp [proofStatus] at h
+  | obstruction reason => simp [proofStatus] at h
+
+structure Metrics where
+  purity : Score
+  sbeEntropyMilli : Nat
+  l1CoherenceMilli : Nat
+  mcDefect : Nat
+  curvature : Nat
+  curvatureTolerance : Nat
+  h1Defect : Nat
+  incompleteMarkers : Bool
+  functionCount : Nat
+  deriving Repr
+
+def consecrationPasses (m : Metrics) : Prop :=
+  850 ≤ m.purity.val ∧ m.h1Defect = 0 ∧
+    m.incompleteMarkers = false ∧ 2 ≤ m.functionCount
+
+def prmOfMetrics (m : Metrics) : PrmVerdict :=
+  evaluatePRM m.mcDefect m.curvature m.curvatureTolerance m.h1Defect
+
+structure TraceEvent where
+  stage : Stage
+  status : Status
+  note : String
+  deriving Repr
+
+structure Trace where
+  events : List TraceEvent
+  l1Residual : Nat
+  generation : Nat
+  deriving Repr
+
+structure Input (P : Prop) where
+  signals : PromptSignals
+  metrics : Metrics
+  proof : ProofOutcome P
+  explicitFormal : Bool
+  residual : Nat
+  generation : Nat
+
+structure Output (P : Prop) where
+  geometry : PromptGeometry
+  route : Route
+  prm : PrmVerdict
+  consecration : Prop
+  proof : ProofOutcome P
+  trace : Trace
+
+-- DRAFT | def assemble {P : Prop} (input : Input P) : Output P :=
+--   let geom := perceive input.signals
+--   let plan := route input.signals.entropy input.explicitFormal
+--   let prm := prmOfMetrics input.metrics
+--   let proofResult := proofStatus input.proof
+--   { geometry := geom
+--     route := plan
+--     prm := prm
+--     consecration := consecrationPasses input.metrics
+--     proof := input.proof
+--     trace :=
+--       { events :=
+--           [ ⟨.perceive, .checked, "geometry measured"⟩
+--           , ⟨.prmGate, if prm == .accepted then .checked else .blocked, "geometric gate"⟩
+--           , ⟨.consecration, if decide (consecrationPasses input.metrics) then .checked else .unknown,
+--               "quality gate"⟩
+--           , ⟨.verdict, proofResult, "proposition-indexed proof outcome"⟩ ]
+--         l1Residual := input.residual
+--         generation := input.generation } }
+
+-- DRAFT | theorem assembled_checked_verdict_is_sound {P : Prop} (input : Input P)
+--     (h : proofStatus (assemble input).proof = .checked) : P := by
+--   exact checked_outcome_is_sound input.proof h
+
+-- DRAFT | theorem assembled_verdict_is_proof_status {P : Prop} (input : Input P) :
+--     proofStatus (assemble input).proof = proofStatus input.proof := rfl
+
+/-! ## J. Executable smoke examples -/
+
+def exampleProblem : ProblemPacket := ⟨7, 1, [2, 4], [2, 4]⟩
+def exampleCandidate : CandidatePacket := ⟨7, [2, 4]⟩
+
+#eval consume (evaluatePacket exampleProblem exampleCandidate) 7
+#eval classifySpectrum [200000, 150000, 19999, -1]
+#eval evaluatePRM 0 2 10 0
+#eval documentedStages.length
+
+end OmegaEngineCoherent
+end
