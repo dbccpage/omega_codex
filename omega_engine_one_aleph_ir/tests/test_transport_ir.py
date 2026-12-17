@@ -40,9 +40,8 @@ from aleph_ir.transport_ir import (  # noqa: E402
     canonical_equal,
     canonical_json,
     canonicalize,
-    collection_ratio,
     cost_account,
-    cost_vector,
+    declared_cost_vector,
     declared_collection_ratio,
     display_collision,
     factors_finite,
@@ -55,7 +54,7 @@ from aleph_ir.transport_ir import (  # noqa: E402
     make_obstruction,
     meet_partitions,
     partition_refines,
-    ratio_exact,
+    declared_ratio_exact,
     route_failed_transport,
 )
 
@@ -101,7 +100,7 @@ class DeclIdentityTests(unittest.TestCase):
         self.assertNotEqual(left, right)
         self.assertTrue(display_collision(left, right))
 
-    def test_repair_datum_separates_collision(self):
+    def test_repair_datum_separates_classic_collision(self):
         left = ident([], [P("A"), P("B"), P("C")])
         right = ident([], [P("A"), Q("B.C")])
         self.assertEqual(left.repair_datum(), ("A.B", 3, ("C", False)))
@@ -806,8 +805,14 @@ class FiniteKernelTests(unittest.TestCase):
                                 same_joint,
                                 report[i] == report[j]
                                 and demand[i] == demand[j])
+                    # Factors iff ker(report) subset ker(demand) iff
+                    # no obstruction witness exists (independent).
+                    ker_subset = all(
+                        report[i] != report[j] or demand[i] == demand[j]
+                        for i in range(n) for j in range(n))
                     result = factors_finite(carrier, list(report),
                                             list(demand))
+                    self.assertEqual(result.factors, ker_subset)
                     if result.factors:
                         for i in range(n):
                             self.assertEqual(
@@ -819,12 +824,20 @@ class FiniteKernelTests(unittest.TestCase):
                         self.assertEqual(report[i], report[j])
                         self.assertNotEqual(demand[i], demand[j])
                         self.assertTrue(result.obstruction.checked)
+                        # Independently revalidate the record fields.
+                        obs = result.obstruction
+                        self.assertEqual(obs.left, a)
+                        self.assertEqual(obs.right, b)
+                        self.assertEqual(obs.report_value, report[i])
+                        self.assertEqual(obs.demand_left, demand[i])
+                        self.assertEqual(obs.demand_right, demand[j])
+                        self.assertEqual(obs.carrier, tuple(carrier))
         self.assertEqual(checked_cases, 340)
 
 
 class CostTests(unittest.TestCase):
     def test_cost_vector_stays_a_vector_declared(self):
-        vector = cost_vector(complete_transport(), generator_cost=7,
+        vector = declared_cost_vector(complete_transport(), generator_cost=7,
                              substitution_cost=11)
         self.assertEqual(vector, CostVector(3, 2, 5, 7, 11))
         self.assertEqual(vector.as_tuple(), (3, 2, 5, 7, 11))
@@ -842,20 +855,20 @@ class CostTests(unittest.TestCase):
         # completeness does not verify them.
         incomplete = complete_transport(residuals=None)
         self.assertFalse(incomplete.shape_complete)
-        self.assertEqual(cost_vector(incomplete), CostVector(3, 2, 5, 0, 0))
-        account = cost_account(incomplete)
+        self.assertEqual(declared_cost_vector(incomplete, generator_cost=0, substitution_cost=0), CostVector(3, 2, 5, 0, 0))
+        account = cost_account(incomplete, generator_cost=0, substitution_cost=0)
         self.assertFalse(account.shape_complete)
         self.assertEqual(account.status, "declared-not-measured")
-        self.assertEqual(declared_collection_ratio(incomplete, 10),
+        self.assertEqual(declared_collection_ratio(incomplete, 10, generator_cost=0, substitution_cost=0),
                          Fraction(1, 1))
 
     def test_exact_declared_ratio_reduced(self):
         record = complete_transport()  # 3 + 2 + 5, plus 7 + 11 = 28
-        ratio = collection_ratio(record, 8, generator_cost=7,
+        ratio = declared_collection_ratio(record, 8, generator_cost=7,
                                  substitution_cost=11)
         self.assertEqual(ratio, Fraction(7, 2))
         self.assertIsInstance(ratio, Fraction)
-        self.assertEqual(ratio_exact(record, 8, generator_cost=7,
+        self.assertEqual(declared_ratio_exact(record, 8, generator_cost=7,
                                      substitution_cost=11), [7, 2])
 
     def test_ratio_carries_different_information_than_vector(self):
@@ -863,22 +876,22 @@ class CostTests(unittest.TestCase):
                                   certificate_cost=0)
         right = complete_transport(adapter_cost=0, residual_cost=0,
                                    certificate_cost=10)
-        self.assertNotEqual(cost_vector(left), cost_vector(right))
-        self.assertEqual(collection_ratio(left, 10),
-                         collection_ratio(right, 10))
+        self.assertNotEqual(declared_cost_vector(left, generator_cost=0, substitution_cost=0), declared_cost_vector(right, generator_cost=0, substitution_cost=0))
+        self.assertEqual(declared_collection_ratio(left, 10, generator_cost=0, substitution_cost=0),
+                         declared_collection_ratio(right, 10, generator_cost=0, substitution_cost=0))
 
     def test_zero_declared_costs_do_not_establish_cost_free(self):
         record = complete_transport(adapter_cost=0, residual_cost=0,
                                     certificate_cost=0)
-        account = cost_account(record)
+        account = cost_account(record, generator_cost=0, substitution_cost=0)
         self.assertTrue(account.zero_declared)
         self.assertEqual(account.status, "declared-not-measured")
-        self.assertEqual(collection_ratio(record, 10), Fraction(0, 1))
+        self.assertEqual(declared_collection_ratio(record, 10, generator_cost=0, substitution_cost=0), Fraction(0, 1))
 
     def test_ratio_refuses_zero_bool_and_float_denominator(self):
         for bad in (0, -3, True, 2.0):
             with self.assertRaises(RefusalError) as caught:
-                collection_ratio(complete_transport(), bad)
+                declared_collection_ratio(complete_transport(), bad, generator_cost=0, substitution_cost=0)
             self.assertEqual(caught.exception.code, "invalid-denominator")
 
     def test_cost_vector_refuses_bool_and_float_cost(self):
@@ -889,9 +902,9 @@ class CostTests(unittest.TestCase):
             CostVector(adapter=1.5, residual=0, certificate=0,
                        generator=0, substitution=0)
         with self.assertRaises(RefusalError):
-            cost_vector(complete_transport(), generator_cost=-1)
+            declared_cost_vector(complete_transport(), generator_cost=-1, substitution_cost=0)
         with self.assertRaises(RefusalError):
-            cost_vector(complete_transport(adapter_cost=1.5))
+            declared_cost_vector(complete_transport(adapter_cost=1.5), generator_cost=0, substitution_cost=0)
 
 
 HUGE = 10 ** 5000
@@ -954,11 +967,11 @@ class AuditDefectRepairTests(unittest.TestCase):
         self.assertEqual(caught.exception.code, "not-content-addressable")
         for build in (
                 lambda: CostVector(HUGE, 0, 0, 0, 0),
-                lambda: cost_vector(record),
-                lambda: cost_vector(complete_transport(),
-                                    generator_cost=HUGE),
-                lambda: collection_ratio(complete_transport(), HUGE),
-                lambda: cost_account(complete_transport(), denominator=HUGE),
+                lambda: declared_cost_vector(record, generator_cost=0, substitution_cost=0),
+                lambda: declared_cost_vector(complete_transport(),
+                                    generator_cost=HUGE, substitution_cost=0),
+                lambda: declared_collection_ratio(complete_transport(), HUGE, generator_cost=0, substitution_cost=0),
+                lambda: cost_account(complete_transport(), denominator=HUGE, generator_cost=0, substitution_cost=0),
         ):
             with self.assertRaises(RefusalError) as caught:
                 build()
@@ -1228,3 +1241,177 @@ class AuditDefectRepairTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FinalCorrectivePassTests(unittest.TestCase):
+    """PR #1503 second review: immutability, exact equality, boundary."""
+
+    def test_attribute_reassignment_refused_everywhere(self):
+        from dataclasses import FrozenInstanceError
+        sig = StructuralLawSignature(law="l", relation=None,
+                                     direction="forward")
+        fp = LawFingerprint(law="l", relation=None, direction="forward",
+                            subject=ident([P("A")], [P("B")]))
+        obs = make_obstruction(report_left=1, report_right=1, demand_left=1,
+                               demand_right=2, demand_class="d", scope="s")
+        chk = make_checked_obstruction(["a", "b"], [1, 1], [1, 2],
+                                       left="a", right="b")
+        dec = Decoder([(1, 2)])
+        tr = complete_transport()
+        cases = [(sig, "_law", "x"), (fp, "_subject", fp.subject),
+                 (obs, "_demand_right", ("int", 1)),
+                 (chk, "_demand_right", ("int", 1)),
+                 (dec, "_entries", {}), (tr, "_relation", ("str", "x"))]
+        for obj, attr, value in cases:
+            with self.subTest(type=type(obj).__name__):
+                before = hash(obj) if not isinstance(
+                    obj, (TransportRecord, Decoder)) else None
+                with self.assertRaises(FrozenInstanceError):
+                    setattr(obj, attr, value)
+                with self.assertRaises(FrozenInstanceError):
+                    delattr(obj, attr)
+                if before is not None:
+                    self.assertEqual(hash(obj), before)
+                    self.assertIn(obj, {obj})
+        with self.assertRaises(TypeError):
+            dec._entries[("int", 9)] = ("int", 9)
+        self.assertEqual(dec.decode(1), 2)
+        # Nested: FactorsResult pair interior mutation cannot move it.
+        result = factors_finite([["a"], ["b"]], [1, 1], [1, 2])
+        pair = result.obstruction_pair
+        pair[0].append("mutated")
+        self.assertEqual(result.obstruction_pair, (["a"], ["b"]))
+
+    def test_mocked_digest_collision_not_equal_not_candidate(self):
+        from unittest import mock
+        from aleph_ir import transport_ir as module
+        s1 = StructuralLawSignature(law="a", relation=None,
+                                    direction="forward")
+        s2 = StructuralLawSignature(law="b", relation=None,
+                                    direction="forward")
+        f1 = LawFingerprint(law="a", relation=None, direction="forward",
+                            subject=ident([P("A")], [P("B")]))
+        f2 = LawFingerprint(law="b", relation=None, direction="forward",
+                            subject=ident([P("A")], [P("B")]))
+        o1 = make_obstruction(report_left=1, report_right=1, demand_left=1,
+                              demand_right=2, demand_class="d", scope="s")
+        o2 = make_obstruction(report_left=1, report_right=1, demand_left=1,
+                              demand_right=3, demand_class="d", scope="s")
+        t1, t2 = complete_transport(), complete_transport(adapter_cost=9)
+        with mock.patch.object(module, "_digest_canonical",
+                               return_value="0" * 64):
+            self.assertEqual(s1.signature(), s2.signature())  # index clash
+            self.assertNotEqual(s1, s2)
+            self.assertEqual(s1.match_status(s2), "no-candidate")
+            self.assertNotEqual(f1, f2)
+            self.assertEqual(law_candidate_match(f1, f2), "no-candidate")
+            self.assertNotEqual(o1, o2)
+            self.assertNotEqual(t1, t2)
+            self.assertEqual(len({s1, s2}), 2)
+
+    def test_stable_with_preserves_module_name_boundary(self):
+        left = ident([P("X")], [P("Y"), P("Z")], "k")
+        right = ident([P("X"), P("Y")], [P("Z")], "k")
+        self.assertNotEqual(left.identity_key(), right.identity_key())
+        self.assertTrue(display_collision(left, right))
+        self.assertFalse(left.stable_with(right))
+        # The weaker flattened predicate says so under its own name.
+        self.assertTrue(left.flattened_stable_with(right))
+        self.assertTrue(left.stable_with(left))
+        # Quoted vs unquoted: identity differs; stability is weaker.
+        quoted = ident([P("X")], [Q("Y")], "k")
+        plain = ident([P("X")], [P("Y")], "k")
+        self.assertNotEqual(quoted.identity_key(), plain.identity_key())
+        self.assertNotEqual(quoted, plain)
+        # Missing vs recorded exact key.
+        self.assertFalse(plain.stable_with(ident([P("X")], [P("Y")], None)))
+        # Equal structural signature, unequal declaration identity.
+        f1 = LawFingerprint(law="l", relation=None, direction="forward",
+                            subject=left)
+        f2 = LawFingerprint(law="l", relation=None, direction="forward",
+                            subject=right)
+        self.assertEqual(law_candidate_match(f1, f2), "candidate")
+        self.assertNotEqual(f1, f2)
+        self.assertFalse(f1.same_declaration(f2))
+
+    def test_repair_datum_is_partial_separator(self):
+        pairs = [
+            (ident([P("X")], [P("Y"), P("Z")], "k"),
+             ident([P("X"), P("Y")], [P("Z")], "k")),          # split
+            (ident([], [Q("A"), P("B")]), ident([], [P("A"), P("B")])),
+            (ident([P("M")], [P("f")], "k"),
+             ident([P("M")], [P("f")], None)),                 # exact key
+            (ident([], [Q("A.B"), P("C"), P("D")]),
+             ident([], [P("A"), Q("B.C"), P("D")])),           # parent
+        ]
+        for left, right in pairs:
+            with self.subTest(left=left.flatten()):
+                self.assertEqual(left.repair_datum(), right.repair_datum())
+                self.assertNotEqual(left.identity_key(),
+                                    right.identity_key())
+
+    def test_assembled_admissible_fields_stay_addressable(self):
+        deep = 1
+        for _ in range(100):
+            deep = [deep]
+        record = complete_transport(adapter_tree=deep)
+        self.assertTrue(record.shape_complete)
+        self.assertEqual(record.content_key(),
+                         complete_transport(adapter_tree=deep).content_key())
+        self.assertEqual(record, complete_transport(adapter_tree=deep))
+        # Joint admits exactly what kernel admits at the depth bound.
+        self.assertEqual(joint_pattern(["a"], [deep], [0]),
+                         kernel_pattern(["a"], [deep]))
+        big = list(range(60000))
+        obs = make_obstruction(report_left=big, report_right=big,
+                               demand_left=big, demand_right=[],
+                               demand_class="d", scope="s")
+        self.assertEqual(obs, obs)
+        self.assertEqual(hash(obs), hash(obs))
+        self.assertEqual(len(obs.content_key()), 64)
+
+    def test_duplicate_canonical_dict_key_refused(self):
+        class Weird(str):
+            def __hash__(self):
+                return id(self) % 1000003
+
+        weird = {Weird("a"): 1, Weird("a"): 2}
+        self.assertEqual(len(weird), 2)
+        with self.assertRaises(RefusalError) as caught:
+            canonicalize(weird)
+        self.assertEqual(caught.exception.code, "duplicate-canonical-key")
+        # Refusal precedence is content-determined, not insertion order.
+        cyclic = []
+        cyclic.append(cyclic)
+        for value in ({"a": 0.5, "b": cyclic}, {"b": cyclic, "a": 0.5}):
+            with self.assertRaises(RefusalError) as caught:
+                canonicalize(value)
+            self.assertEqual(caught.exception.code, "float-refused")
+
+    def test_zero_declared_vs_undeclared_cost(self):
+        undeclared = complete_transport(adapter_cost=None)
+        self.assertIn("undeclared-cost:adapter_cost",
+                      undeclared.refusals())
+        self.assertFalse(undeclared.shape_complete)
+        declared_zero = complete_transport(adapter_cost=0)
+        self.assertNotIn("undeclared-cost:adapter_cost",
+                         declared_zero.refusals())
+        self.assertNotEqual(undeclared.content_key(),
+                            declared_zero.content_key())
+        with self.assertRaises(RefusalError) as caught:
+            declared_cost_vector(complete_transport())
+        self.assertEqual(caught.exception.code,
+                         "undeclared-cost:generator_cost")
+
+    def test_checked_route_binds_no_maps_to_transport(self):
+        # Checked explains supplied maps only; link is asserted label.
+        record = complete_transport()
+        checked = route_failed_transport(
+            record, demand_class="anything", scope="anywhere",
+            mode="checked", carrier=["a", "b"], report=[1, 1],
+            demand=[1, 2], left="a", right="b")
+        self.assertEqual(checked.status, "checked-finite")
+        self.assertEqual(checked.transport_content_key,
+                         record.content_key())
+        self.assertFalse(hasattr(checked, "src"))
+        self.assertFalse(hasattr(checked, "report_map"))

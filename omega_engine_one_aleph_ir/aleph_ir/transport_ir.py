@@ -1,106 +1,63 @@
-"""Seam-aware transport records for the Aleph IR.
+"""Seam-aware transport records for the Aleph IR.  AuthorityEffect: None.
 
-AuthorityEffect: None.  This module records and checks the *shape* of
-transport evidence; it grants no authority, runs no Lean, and proves no
-equivalence.  Terminology (coordinated with PR #1500's caller-asserted vs
-checker-validated distinction):
+This module records and shape-checks transport evidence; it grants no
+authority, runs no Lean, and proves no equivalence.  Terminology is
+coordinated with PR #1500 (caller-asserted vs checker-validated):
 
-* A :class:`TransportRecord` with no refusals is **shape-complete**
-  (``record_complete``), never "verified".  Its replay / axiom /
-  environment / toolchain / cost fields are **caller-asserted claims**;
-  structural validation establishes only that the claims are present and
-  well-formed.  There is no checker-evidence type in this module, so
-  checked replay is **unresolved** here and promotion to a checked edge
-  is refused (:meth:`TransportRecord.promote_to_checked`); a future
-  ``verify.py`` evidence type must discharge it.  Shape completeness
-  confers no authority on any future checked edge.
-* An :class:`ObstructionRecord` is a **claimed** (proposed) obstruction:
-  caller-asserted report/demand values, possibly with missing witnesses.
-  A :class:`CheckedObstructionRecord` is **finite-checked**: witnesses
-  ``a != b`` in a supplied carrier with report/demand *evaluated* at
-  ``a`` and ``b`` (``One.Kernel.O`` / ``Cert``).
-* Costs are **declared**, not measured; a declared ratio is not verified
-  compression, and zero declared costs do not establish a cost-free
-  transport.
+* A :class:`TransportRecord` with no refusals is **shape-complete**,
+  never "verified".  Replay/axiom/environment/toolchain/cost fields are
+  **caller-asserted**; checked replay is unresolved here (no
+  checker-evidence type exists in this module) and
+  :meth:`TransportRecord.promote_to_checked` always refuses.  Shape
+  completeness confers no authority on any future checked edge.
+* :class:`ObstructionRecord` is **claimed** (caller-asserted values);
+  :class:`CheckedObstructionRecord` is **finite-checked** over supplied
+  finite maps/carrier only.  Finite-checked is not Lean-proved, and a
+  checked obstruction routed to a transport explains failure of the
+  supplied maps, not thereby of the transport (no map/endpoint binding
+  is recorded; the content-key link is caller-asserted association).
+* Costs are **declared, not measured**; undeclared cost (``None``) is
+  distinct from declared zero, and a declared ratio is not verified
+  compression.  Minting gates (checked obstruction, factors result)
+  are API discipline, not an authority boundary against same-process
+  Python.
 
-Provenance of ideas (semantics reimplemented here, no Lean code copied):
+Provenance (semantics reimplemented, no Lean code copied): ANA-666
+``ComponentBoundary`` (display forgets quoting/boundaries, so identity
+keys on components + quoting + module/name split + ``exact_key``;
+``repair_datum`` is a partial separator, not identity;
+``stable_with`` preserves the split, ``flattened_stable_with`` is the
+weaker flattened predicate -- neither is identity equality);
+``One.Kernel`` (``O``/``Factors``/``Joint``: checked obstructions,
+kernel/joint patterns, :func:`factors_finite`; empty carrier factors
+vacuously as a finite partial decoder, asserting no total decoder);
+``One.Transport``/``TOEV0`` (residuals explicit: ``None`` undeclared
+refused, ``()`` declared none); ``One.Erasure.noScalar`` +
+``One.Capacity`` (cost vector, presentation-relative declared ratio;
+identical endpoints do not imply identity endomorphism, distinct
+identities do not imply identity-shaped adapter impossible).
 
-* ANA-666 ``ComponentBoundary``: flattening/display forgets quoting and
-  boundaries, so ``A.B.C`` and ``A.«B.C»`` collide in display while
-  parent, arity, and last component separate them.  Hence
-  :class:`DeclIdentity` keys on components + quoting + module/name split
-  + ``exact_key`` and treats display as a report only.  ``Component`` /
-  ``display`` / ``parent`` / ``stable`` are reused from
-  ``aleph_ir.component_boundary``, not duplicated.
-* ``One.Kernel``: ``O pi need a b`` is ``pi a = pi b`` and ``need a != need b``;
-  ``Factors`` is decodability of demand from report; ``Joint`` is the
-  least distinguishing repair; a report's decodability content is its
-  kernel pattern.  Hence checked obstructions, :func:`kernel_pattern`,
-  :func:`joint_pattern`, :func:`factors_finite`.
-* ``One.Fence`` / empty source: an empty carrier has no O witness.  It
-  does *not* follow that factorization fails there: the finite partial
-  decoder is vacuously correct on an empty carrier (Lean's
-  ``empty_source_no_O_and_no_factors`` is the specific ``Unit -> Empty``
-  total-decoder case, and ``factors_iff_fiberConstant`` needs
-  ``[Nonempty Q]`` for a total decoder).  :func:`factors_finite` therefore
-  returns a vacuous finite decoder, labelled ``vacuous=True``; refusing
-  it would be evidence policy, not mathematics.
-* ``One.Transport`` / ``One.TOEV0``: residuals are explicit data;
-  ``residuals=None`` (undeclared) is refused while ``residuals=()``
-  (declared: none) is not, and :func:`route_failed_transport` attaches a
-  proposed or finite-checked obstruction to a transport record.
-* ``One.Erasure.Boundary.noScalar``: no scalar faithfully encodes a
-  multi-coordinate cost order.  Costs stay a vector; the only scalar is
-  an explicitly declared exact ratio against a supplied denominator,
-  which carries strictly different (less) information than the vector.
-* ``One.Capacity``: cost is relative to a declared presentation.
-  Identical endpoints do not imply an identity endomorphism (a claimed
-  automorphism on identical endpoints is representable as-is; no distinct
-  exact key may be fabricated for it), and distinct identities do not
-  imply an identity-shaped adapter is impossible (a claimed rename /
-  definitional unfolding is representable).  The shape checker records
-  these claims; it cannot validate them.
+Canonical equality: one typed encoding (v2) throughout; every admitted
+type is tagged, so ``True``/``1``, ``Fraction(1,1)``/``1``,
+``Fraction(3,4)``/``["fraction",3,4]``, ``1``/``"1"``, tuple/list are
+distinct.  Identifications are exactly dict key order, ``Fraction``
+normalization, and subclass-to-base values (subclass identity not
+recorded).  Record equality/hash use exact canonical preimages;
+digests (``signature``/``fingerprint``/``content_key``) are indexes
+only -- a digest collision makes nothing equal or a candidate.
+Records are immutable: attribute reassignment, caller-input mutation,
+and returned-payload mutation cannot move a record, its key, or its
+predicates (ordinary Python immutability, as with frozen dataclasses).
 
-Canonical equality: one typed encoding (:func:`canonicalize`, format v2)
-is used throughout kernel / factorization / obstruction / decoder.
-Every admitted type is tagged, so ``True`` vs ``1``, ``Fraction(1,1)``
-vs ``1``, ``Fraction(3,4)`` vs ``["fraction",3,4]``, ``1`` vs ``"1"``,
-and tuple vs list are all distinct.  The identifications are exactly:
-dict key order, ``Fraction`` normalization (the value itself), and
-**subclass-to-base value identification** -- an ``IntEnum`` member is
-its ``int`` value, a ``str`` subclass (incl. ``StrEnum``) is its string
-value, ``list``/``tuple`` (incl. ``namedtuple``)/``dict``/``Fraction``
-subclasses are their base-type values, and snapshots thaw as the base
-types.  Subclass identity is not recorded; a caller who needs it must
-encode it explicitly (e.g. ``["my-enum", value]``).  Content-address
-preimage versions were bumped (``*/v2``) because the encoding changed;
-v1 keys are not comparable.  Hashes index, they never prove equivalence.
+Limits (carrier 10,000; depth 100; nodes 100,000 per value; int 2048
+bits) are admission/resource policy, not mathematics: refusal
+establishes nothing about factorization, obstruction, or equivalence.
+The int bound is fixed (not interpreter-derived) below the smallest
+configurable digit limit, so admitted values always serialize.
+Exact integers / ``Fraction`` only; floats refused everywhere.
+Malformed inputs produce stable refusal codes, not bare exceptions.
 
-Integer magnitude is bounded: an ``int`` (or a ``Fraction``
-numerator/denominator, a cost, a denominator) beyond
-:data:`MAX_CANONICAL_INT_BITS` bits refuses with ``value-too-large``
-rather than reaching Python's decimal-conversion limit as a bare
-``ValueError`` from JSON/repr.  The bound is fixed (not read from the
-interpreter's configurable digit limit) so content addressability is
-environment-independent, and it sits below the smallest configurable
-digit limit, so admitted values always serialize.  In a
-:class:`TransportRecord` such a field is recorded inadmissible: the
-refusal taxonomy names the field (e.g. ``invalid-cost:adapter_cost``,
-``invalid-adapter``), the record is never shape-complete, and
-:meth:`TransportRecord.content_key` refuses
-``not-content-addressable``.  Inadmissible records have no content
-address and compare equal only to themselves (identity); two distinct
-inadmissible records are never equal merely for sharing a refusal.
-
-Records hold immutable canonical snapshots: mutating caller-held inputs
-after construction, or mutating any payload a record returns, cannot
-change the record, its content key, or its predicates.  Exact integers /
-``Fraction`` only -- floats are refused everywhere.  Fail closed:
-malformed inputs produce stable refusal codes, not uncontrolled
-exceptions.
-
-Pin for the estate this was written against:
-``93bb1b931103e483e50c385f448a72ea869d601d``.
+Pin: ``93bb1b931103e483e50c385f448a72ea869d601d``.
 """
 from __future__ import annotations
 
@@ -108,7 +65,8 @@ import hashlib
 import json
 import re
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import FrozenInstanceError, dataclass, field
+from types import MappingProxyType
 from fractions import Fraction
 from typing import Any, Callable, Iterable, Optional, Sequence, Union
 
@@ -118,47 +76,18 @@ except ImportError:  # pragma: no cover - exercised by loose-script runs
     from component_boundary import Component, display, parent, stable  # type: ignore
 
 __all__ = [
-    "Component",
-    "RefusalError",
-    "MISSING",
-    "canonicalize",
-    "canonical_json",
-    "canonical_equal",
-    "MAX_CANONICAL_DEPTH",
-    "MAX_CANONICAL_INT_BITS",
-    "DeclIdentity",
-    "display_collision",
-    "find_display_collisions",
-    "identity_from_display",
-    "LawFingerprint",
-    "StructuralLawSignature",
-    "law_candidate_match",
-    "TransportRecord",
-    "RELATIONS",
-    "DIRECTIONS",
-    "FULL_ENVIRONMENT_KIND",
-    "ObstructionRecord",
-    "CheckedObstructionRecord",
-    "make_obstruction",
-    "make_checked_obstruction",
-    "route_failed_transport",
-    "MAX_FINITE_CARRIER",
-    "kernel_pattern",
-    "joint_pattern",
-    "meet_partitions",
-    "partition_refines",
-    "Decoder",
-    "FactorsResult",
-    "factors_finite",
-    "CostVector",
-    "CostAccount",
-    "cost_vector",
-    "declared_cost_vector",
-    "cost_account",
-    "collection_ratio",
-    "declared_collection_ratio",
-    "ratio_exact",
-    "declared_ratio_exact",
+    "Component", "RefusalError", "MISSING", "canonicalize",
+    "canonical_json", "canonical_equal", "MAX_CANONICAL_DEPTH",
+    "MAX_CANONICAL_INT_BITS", "DeclIdentity", "display_collision",
+    "find_display_collisions", "identity_from_display", "LawFingerprint",
+    "StructuralLawSignature", "law_candidate_match", "TransportRecord",
+    "RELATIONS", "DIRECTIONS", "FULL_ENVIRONMENT_KIND",
+    "ObstructionRecord", "CheckedObstructionRecord", "make_obstruction",
+    "make_checked_obstruction", "route_failed_transport",
+    "MAX_FINITE_CARRIER", "kernel_pattern", "joint_pattern",
+    "meet_partitions", "partition_refines", "Decoder", "FactorsResult",
+    "factors_finite", "CostVector", "CostAccount", "declared_cost_vector",
+    "cost_account", "declared_collection_ratio", "declared_ratio_exact",
 ]
 
 FULL_ENVIRONMENT_KIND = "full-environment-manifest"
@@ -196,6 +125,8 @@ class _MissingType:
     """Explicit missing sentinel, distinct from ``None`` (which may be a
     legitimate carrier/report/demand value)."""
 
+    __slots__ = ()
+
     _instance = None
 
     def __new__(cls):
@@ -213,21 +144,9 @@ class _MissingType:
 MISSING = _MissingType()
 
 
-# ---------------------------------------------------------------------------
-# Canonicalization v2: unambiguous typed encoding of exact data.
-#   None -> ["none", null]        bool -> ["bool", b]
-#   int  -> ["int", n]            str  -> ["str", s]
-#   Fraction -> ["fraction", num, den]
-#   list -> ["list", [items]]     tuple -> ["tuple", [items]]
-#   dict -> ["dict", [[key, value], ...]] sorted by key
-# No two admitted values of different types share an encoding; tuple and
-# list are distinct (no declared equivalence).  Identifications: dict key
-# order, Fraction normalization, and subclass-to-base values (IntEnum is
-# its int, str/list/tuple/dict/Fraction subclasses are their base values;
-# subclass identity is not recorded).  Integers beyond
-# MAX_CANONICAL_INT_BITS refuse value-too-large.
-# ---------------------------------------------------------------------------
-
+# --- Canonicalization v2: typed encoding (none/bool/int/str/fraction/
+# list/tuple/dict tags; tuple != list; subclass-to-base identification;
+# int magnitude bound refuses value-too-large).
 def _check_str(value: str) -> str:
     try:
         encoded = value.encode("utf-8")
@@ -249,19 +168,13 @@ def _check_int_magnitude(value: int) -> int:
 
 
 def canonicalize(obj: Any) -> Any:
-    """Typed canonical JSON-able form of exact data, or ``RefusalError``.
+    """Typed canonical form of exact data, or ``RefusalError``.
 
-    Accepts ``None``, ``bool``, ``str`` (valid unicode), ``int``,
-    ``Fraction``, lists, tuples, and dicts with string keys.  Refuses
-    floats (``float-refused``), sets/bytes/other types
-    (``uncanonicalizable``), non-string dict keys, lone surrogates
-    (``invalid-unicode``), cyclic structures (``cyclic-value``),
-    nesting beyond :data:`MAX_CANONICAL_DEPTH` (``excessive-nesting``),
-    and integers (incl. ``Fraction`` numerator/denominator) beyond
-    :data:`MAX_CANONICAL_INT_BITS` bits (``value-too-large``) -- never
-    a bare ``ValueError`` from decimal conversion.  Subclasses are
-    identified with their base-type values (see module docstring).
-    Shared (acyclic) substructure is admitted.
+    Accepts None/bool/str/int/Fraction/list/tuple/str-keyed dict;
+    refuses floats, sets/bytes, non-string keys, lone surrogates,
+    cycles, depth/node/int-magnitude beyond admission bounds, and
+    duplicate canonical dict keys.  Subclasses identify with base
+    values; shared acyclic substructure is admitted.
     """
     nodes = [0]
 
@@ -298,16 +211,24 @@ def canonicalize(obj: Any) -> Any:
             if marker in active:
                 raise RefusalError("cyclic-value", "dict")
             inner = active | {marker}
-            pairs = []
+            checked = []
             for key, item in value.items():
                 if not isinstance(key, str):
                     # Type name only: repr of a huge int key would itself
                     # raise a bare ValueError at the digit limit.
                     raise RefusalError("non-string-key",
                                        type(key).__name__)
-                pairs.append([_check_str(key), walk(item, depth + 1, inner)])
-            pairs.sort(key=lambda pair: pair[0])
-            return ["dict", pairs]
+                checked.append((_check_str(key), item))
+            # Sorted-key walk: refusal precedence is a function of dict
+            # content, not insertion order.  A hash-overriding str
+            # subclass can smuggle two keys canonicalizing alike; that
+            # snapshot would not be faithful, so refuse it.
+            checked.sort(key=lambda pair: pair[0])
+            if len({key for key, _ in checked}) != len(checked):
+                raise RefusalError("duplicate-canonical-key",
+                                   "two dict keys canonicalize alike")
+            return ["dict", [[key, walk(item, depth + 1, inner)]
+                             for key, item in checked]]
         raise RefusalError("uncanonicalizable", type(value).__name__)
 
     return walk(obj, 0, frozenset())
@@ -377,15 +298,71 @@ def _snapshot_or_invalid(obj: Any) -> Any:
         return _InvalidSnapshot(exc.code, type(obj).__name__)
 
 
-def _frozen_key(frozen: Any) -> str:
-    return json.dumps(_unfreeze(frozen), sort_keys=True,
-                      separators=(",", ":"), ensure_ascii=False)
+def _digest_canonical(prefix: str, canon: Any) -> str:
+    """Digest of an already-canonical preimage.  Indexes, never proves.
 
-
-def _sha256_versioned(prefix: str, payload: Any) -> str:
-    """Hash of a versioned canonical preimage.  Indexes, never proves."""
-    preimage = prefix + "\n" + canonical_json(payload)
+    Building digests from stored frozen snapshots (rather than
+    re-canonicalizing an assembled payload) means separately admissible
+    fields stay addressable when assembled: wrapper depth/nodes are not
+    re-charged against per-value admission limits.
+    """
+    preimage = prefix + "\n" + json.dumps(
+        canon, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
     return hashlib.sha256(preimage.encode("utf-8")).hexdigest()
+
+
+def _canon_dict(fields: dict) -> list:
+    """Canonical form of a dict whose values are already canonical."""
+    return ["dict", [[key, fields[key]] for key in sorted(fields)]]
+
+
+def _thaw_field(frozen: Any) -> Any:
+    """Fresh copy of a stored snapshot field (invalid markers as-is)."""
+    return frozen if isinstance(frozen, _InvalidSnapshot) else _thaw(frozen)
+
+
+def _prop(attr: str, thaw: Any = None) -> property:
+    """Read-only fresh-copy property over a stored snapshot field."""
+    if thaw is None:
+        return property(lambda self: getattr(self, attr))
+    return property(lambda self: thaw(getattr(self, attr)))
+
+
+class _FrozenSnapshot:
+    """Ordinary immutability for slots snapshot classes.
+
+    Attribute assignment/deletion raise ``FrozenInstanceError`` (as on
+    frozen dataclasses); construction uses ``object.__setattr__``.
+    ``__getstate__``/``__setstate__`` keep pickle/deepcopy working.
+    Not an authority boundary against same-process Python.
+    """
+
+    __slots__ = ()
+
+    def __setattr__(self, name: str, value: Any) -> None:
+        raise FrozenInstanceError(f"cannot assign to field {name!r}")
+
+    def __delattr__(self, name: str) -> None:
+        raise FrozenInstanceError(f"cannot delete field {name!r}")
+
+    def __getstate__(self) -> dict:
+        return {slot: getattr(self, slot)
+                for slot in type(self).__slots__ if hasattr(self, slot)}
+
+    def __setstate__(self, state: dict) -> None:
+        for slot, value in state.items():
+            object.__setattr__(self, slot, value)
+
+
+def _set(obj: Any, **fields: Any) -> None:
+    for name, value in fields.items():
+        object.__setattr__(obj, name, value)
+
+
+def _check_nonempty_str(value: Any, code: str, what: str) -> str:
+    if not isinstance(value, str) or not value:
+        raise RefusalError(code, f"{what} must be a nonempty str")
+    return _check_str(value)
 
 
 def _is_exact_nonneg_int(value: Any) -> bool:
@@ -411,9 +388,7 @@ def _check_denominator(value: Any) -> int:
     return int(value)
 
 
-# ---------------------------------------------------------------------------
-# 1. Seam-aware declaration identity.
-# ---------------------------------------------------------------------------
+# --- 1. Seam-aware declaration identity.
 
 def _check_components(value: Any, what: str) -> tuple[Component, ...]:
     if not isinstance(value, tuple):
@@ -451,11 +426,15 @@ class DeclIdentity:
         _check_components(self.name, "name")
         if not self.name:
             raise RefusalError("invalid-components", "name must be nonempty")
+        # Subclass-to-base identification, stored as such: plain tuples
+        # of Components with base-str text, base-str exact_key.
+        for field_name in ("module", "name"):
+            object.__setattr__(self, field_name, tuple(
+                Component(_check_str(c.text), c.quoted)
+                for c in getattr(self, field_name)))
         if self.exact_key is not None:
-            if not isinstance(self.exact_key, str) or self.exact_key == "":
-                raise RefusalError("invalid-exact-key",
-                                   "exact_key must be None or a nonempty str")
-            _check_str(self.exact_key)
+            object.__setattr__(self, "exact_key", _check_nonempty_str(
+                self.exact_key, "invalid-exact-key", "exact_key"))
 
     @property
     def components(self) -> tuple[Component, ...]:
@@ -464,15 +443,6 @@ class DeclIdentity:
     def flatten(self) -> str:
         """Dot-joined display of all components.  Report only."""
         return display(self.components)
-
-    def display_text(self) -> str:
-        return self.flatten()
-
-    def module_display(self) -> str:
-        return display(self.module)
-
-    def name_display(self) -> str:
-        return display(self.name)
 
     def identity_key(self) -> tuple:
         """Structured identity: module/name split, quoting, exact key.
@@ -487,20 +457,40 @@ class DeclIdentity:
         )
 
     def identity_digest(self) -> str:
-        return _sha256_versioned("decl-identity/v2", self.identity_key())
+        return _digest_canonical("decl-identity/v2",
+                                 canonicalize(self.identity_key()))
 
     def repair_datum(self) -> tuple:
-        """``(parent display, arity, last component)`` repair triple.
-        Report data, not identity."""
+        """``(parent display, arity, last component)``: a **partial**
+        separator, not identity reconstruction.  It separates the
+        classic ``A.B.C`` vs ``A.«B.C»`` collision but not module/name
+        split, non-last quoting, exact-key, or parent-display
+        collisions.  Report data only."""
         components = self.components
         last = components[-1]
         return (display(parent(components)), len(components),
                 (last.text, last.quoted))
 
     def stable_with(self, other: "DeclIdentity") -> bool:
+        """Boundary-preserving stability: exact key plus iterated
+        parent-display agreement of module and of name separately, so
+        module ``X``/name ``Y.Z`` is not stable with module ``X.Y``/
+        name ``Z``.  Still weaker than identity (quoting of equal text
+        is forgotten); use ``==``/``identity_key()`` for identity."""
         if not isinstance(other, DeclIdentity):
             raise RefusalError("invalid-identity",
                                "stable_with needs a DeclIdentity")
+        return (self.exact_key == other.exact_key
+                and stable(self.module, other.module)
+                and stable(self.name, other.name))
+
+    def flattened_stable_with(self, other: "DeclIdentity") -> bool:
+        """Weaker flattened predicate: exact key plus parent-display
+        agreement of the flattened component sequence.  Forgets the
+        module/name split and quoting; not identity stability."""
+        if not isinstance(other, DeclIdentity):
+            raise RefusalError("invalid-identity",
+                               "flattened_stable_with needs a DeclIdentity")
         return (self.exact_key == other.exact_key
                 and stable(self.components, other.components))
 
@@ -540,27 +530,16 @@ def identity_from_display(display_text: str) -> DeclIdentity:
         f"({type(display_text).__name__})")
 
 
-# ---------------------------------------------------------------------------
-# 2. Law fingerprints (declaration-specific) vs structural law signatures
-#    (candidate discovery).  Identity is not similarity: two declarations
-#    may share a structural signature (candidate pair) while their
-#    fingerprints, which carry the full identity_key, differ.  No
-#    discovery engine is implemented here.
-# ---------------------------------------------------------------------------
+# --- 2. Law fingerprints (declaration-specific) vs structural law signatures
 
-def _check_law_fields(law: Any, relation: Any, direction: Any) -> None:
-    if not isinstance(law, str) or not law:
-        raise RefusalError("invalid-law", "law must be a nonempty str")
-    _check_str(law)
-    if relation is not None:
-        if not isinstance(relation, str) or not relation:
-            raise RefusalError("invalid-relation",
-                               "relation must be None or a nonempty str")
-        _check_str(relation)
-    if not isinstance(direction, str) or not direction:
-        raise RefusalError("invalid-direction",
-                           "direction must be a nonempty str")
-    _check_str(direction)
+def _check_law_fields(law: Any, relation: Any, direction: Any) -> tuple:
+    """Validated (law, relation, direction) as base strings."""
+    return (
+        _check_nonempty_str(law, "invalid-law", "law"),
+        None if relation is None else _check_nonempty_str(
+            relation, "invalid-relation", "relation"),
+        _check_nonempty_str(direction, "invalid-direction", "direction"),
+    )
 
 
 def _snapshot_restrictions(restrictions: Any) -> tuple:
@@ -568,11 +547,11 @@ def _snapshot_restrictions(restrictions: Any) -> tuple:
         raise RefusalError("invalid-restrictions",
                            "restrictions must be a tuple")
     frozen = [_snapshot(item) for item in restrictions]
-    frozen.sort(key=_frozen_key)
+    frozen.sort(key=lambda f: json.dumps(_unfreeze(f), sort_keys=True))
     return tuple(frozen)
 
 
-class StructuralLawSignature:
+class StructuralLawSignature(_FrozenSnapshot):
     """Subject-free structural signature of a law instance.
 
     Equality yields a *candidate* pair for checking (candidate
@@ -588,32 +567,18 @@ class StructuralLawSignature:
     def __init__(self, *, law: str, relation: Optional[str], direction: str,
                  restrictions: tuple = (),
                  substitution_signature: Any = None):
-        _check_law_fields(law, relation, direction)
-        self._law = law
-        self._relation = relation
-        self._direction = direction
-        self._restrictions = _snapshot_restrictions(restrictions)
-        self._substitution = _snapshot(substitution_signature)
+        law, relation, direction = _check_law_fields(
+            law, relation, direction)
+        _set(self, _law=law, _relation=relation, _direction=direction,
+             _restrictions=_snapshot_restrictions(restrictions),
+             _substitution=_snapshot(substitution_signature))
 
-    @property
-    def law(self) -> str:
-        return self._law
-
-    @property
-    def relation(self) -> Optional[str]:
-        return self._relation
-
-    @property
-    def direction(self) -> str:
-        return self._direction
-
-    @property
-    def restrictions(self) -> tuple:
-        return tuple(_thaw(item) for item in self._restrictions)
-
-    @property
-    def substitution_signature(self) -> Any:
-        return _thaw(self._substitution)
+    law = _prop("_law")
+    relation = _prop("_relation")
+    direction = _prop("_direction")
+    restrictions = _prop(
+        "_restrictions", lambda frozen: tuple(_thaw(i) for i in frozen))
+    substitution_signature = _prop("_substitution", _thaw)
 
     def preimage(self) -> dict:
         return {
@@ -624,29 +589,43 @@ class StructuralLawSignature:
             "substitution_signature": _thaw(self._substitution),
         }
 
+    def _exact_key(self) -> tuple:
+        """Exact structural preimage (stored snapshots, no digest)."""
+        return (self._law, self._relation, self._direction,
+                self._restrictions, self._substitution)
+
     def signature(self) -> str:
-        return _sha256_versioned("structural-law-sig/v1", self.preimage())
+        """Digest index of the preimage; equality is exact, below."""
+        return _digest_canonical("structural-law-sig/v1", _canon_dict({
+            "law": canonicalize(self._law),
+            "relation": canonicalize(self._relation),
+            "direction": canonicalize(self._direction),
+            "restrictions": ["list", [_unfreeze(r)
+                                      for r in self._restrictions]],
+            "substitution_signature": _unfreeze(self._substitution),
+        }))
 
     def match_status(self, other: "StructuralLawSignature") -> str:
         if not isinstance(other, StructuralLawSignature):
             raise RefusalError("invalid-signature",
                                "match_status needs a StructuralLawSignature")
-        return ("candidate" if self.signature() == other.signature()
+        return ("candidate" if self._exact_key() == other._exact_key()
                 else "no-candidate")
 
     def __eq__(self, other: Any) -> bool:
-        return (isinstance(other, StructuralLawSignature)
-                and self.signature() == other.signature())
+        if type(other) is not StructuralLawSignature:
+            return NotImplemented
+        return self._exact_key() == other._exact_key()
 
     def __hash__(self) -> int:
-        return hash(self.signature())
+        return hash(self._exact_key())
 
     def __repr__(self) -> str:
         return (f"StructuralLawSignature(law={self._law!r}, "
                 f"relation={self._relation!r}, direction={self._direction!r})")
 
 
-class LawFingerprint:
+class LawFingerprint(_FrozenSnapshot):
     """Declaration-specific fingerprint of a law instance.
 
     Preimage ``law-fp/v2`` over the structural signature fields plus the
@@ -669,11 +648,10 @@ class LawFingerprint:
             raise RefusalError("invalid-subject",
                                "subject must be a DeclIdentity (complete "
                                "identity_key required)")
-        self._structural = StructuralLawSignature(
+        _set(self, _subject=subject, _structural=StructuralLawSignature(
             law=law, relation=relation, direction=direction,
             restrictions=restrictions,
-            substitution_signature=substitution_signature)
-        self._subject = subject
+            substitution_signature=substitution_signature))
 
     @classmethod
     def of_subject(cls, *, law: str, relation: Optional[str], direction: str,
@@ -683,39 +661,16 @@ class LawFingerprint:
                    subject=subject, restrictions=restrictions,
                    substitution_signature=substitution_signature)
 
-    @property
-    def law(self) -> str:
-        return self._structural.law
-
-    @property
-    def relation(self) -> Optional[str]:
-        return self._structural.relation
-
-    @property
-    def direction(self) -> str:
-        return self._structural.direction
-
-    @property
-    def restrictions(self) -> tuple:
-        return self._structural.restrictions
-
-    @property
-    def substitution_signature(self) -> Any:
-        return self._structural.substitution_signature
-
-    @property
-    def subject(self) -> DeclIdentity:
-        return self._subject
-
-    @property
-    def subject_components(self) -> tuple[Component, ...]:
-        return self._subject.components
-
-    @property
-    def subject_exact_key(self) -> Optional[str]:
-        return self._subject.exact_key
+    law = _prop("_structural", lambda st: st.law)
+    relation = _prop("_structural", lambda st: st.relation)
+    direction = _prop("_structural", lambda st: st.direction)
+    restrictions = _prop("_structural", lambda st: st.restrictions)
+    substitution_signature = _prop(
+        "_structural", lambda st: st.substitution_signature)
+    subject = _prop("_subject")
 
     def structural_signature(self) -> StructuralLawSignature:
+        """Shared immutable structural signature (candidate discovery)."""
         return self._structural
 
     def preimage(self) -> dict:
@@ -723,8 +678,23 @@ class LawFingerprint:
         payload["subject_identity_key"] = self._subject.identity_key()
         return payload
 
+    def _exact_key(self) -> tuple:
+        return (self._structural._exact_key(),
+                self._subject.identity_key())
+
     def fingerprint(self) -> str:
-        return _sha256_versioned("law-fp/v2", self.preimage())
+        """Digest index; equality is exact preimage equality, below."""
+        payload = self._structural.preimage()
+        return _digest_canonical("law-fp/v2", _canon_dict({
+            **{key: canonicalize(value) for key, value in payload.items()
+               if key not in ("restrictions", "substitution_signature")},
+            "restrictions": ["list", [_unfreeze(r) for r in
+                                      self._structural._restrictions]],
+            "substitution_signature": _unfreeze(
+                self._structural._substitution),
+            "subject_identity_key": canonicalize(
+                self._subject.identity_key()),
+        }))
 
     def same_declaration(self, other: "LawFingerprint") -> bool:
         if not isinstance(other, LawFingerprint):
@@ -736,11 +706,12 @@ class LawFingerprint:
         return law_candidate_match(self, other)
 
     def __eq__(self, other: Any) -> bool:
-        return (isinstance(other, LawFingerprint)
-                and self.fingerprint() == other.fingerprint())
+        if type(other) is not LawFingerprint:
+            return NotImplemented
+        return self._exact_key() == other._exact_key()
 
     def __hash__(self) -> int:
-        return hash(self.fingerprint())
+        return hash(self._exact_key())
 
     def __repr__(self) -> str:
         return (f"LawFingerprint(law={self.law!r}, "
@@ -761,9 +732,7 @@ def law_candidate_match(left: LawFingerprint, right: LawFingerprint) -> str:
         right.structural_signature())
 
 
-# ---------------------------------------------------------------------------
-# 3. Transport records: shape completeness is a refusal taxonomy.
-# ---------------------------------------------------------------------------
+# --- 3. Transport records: shape completeness is a refusal taxonomy.
 
 def _is_identity_adapter(tree: Any) -> bool:
     """Explicit identity markers an adapter tree might claim."""
@@ -778,32 +747,18 @@ def _is_identity_adapter(tree: Any) -> bool:
                      canonicalize({"identity": True}))
 
 
-class TransportRecord:
+class TransportRecord(_FrozenSnapshot):
     """One claimed transport between two declaration identities.
 
-    Construction is permissive so incomplete evidence can be *recorded*;
-    :meth:`refusals` decides shape completeness.  ``shape_complete``
-    (alias ``record_complete``) means only "no refusals": replay,
-    axioms, environment, toolchain, adapter, residuals, and costs are
-    caller-asserted claims a checker must still discharge.  There is
-    deliberately no ``verified`` attribute and no status ``"verified"``
-    from structural validation; checked replay is unresolved in this
-    module (no checker-evidence type exists here).
-
-    Endpoint/adapter shape rules: distinct endpoints require an adapter
-    tree (``missing-adapter``).  Identical endpoints with
-    ``adapter_tree=None`` record a claimed identity transport; identical
-    endpoints *with* an adapter record a claimed endomorphism /
-    automorphism (identical endpoints do not imply identity, and no
-    fabricated distinct exact key is needed).  Distinct endpoints with
-    an identity-shaped adapter record a claimed identity-shaped adapter
-    (distinct identities do not imply that is impossible).  The shape
-    checker records these claims; it validates none of them.
-
-    ``residuals=None`` = undeclared (refused); ``residuals=()`` =
-    declared none; the distinction is preserved in :meth:`content_key`.
-    All payload fields are immutable canonical snapshots; properties
-    return fresh copies.
+    Construction is permissive so incomplete evidence can be recorded;
+    :meth:`refusals` decides shape completeness (never "verified":
+    claims remain caller-asserted, checked status unresolved).
+    Distinct endpoints require an adapter; identical endpoints with an
+    adapter record a claimed endomorphism, distinct endpoints with an
+    identity-shaped adapter a claimed rename -- shape refutes neither.
+    ``residuals=None`` undeclared (refused) vs ``()`` declared none;
+    costs likewise ``None`` undeclared vs declared zero.  Immutable
+    snapshots; properties return fresh copies.
     """
 
     __slots__ = ("_src", "_dst", "_relation", "_direction", "_adapter",
@@ -817,127 +772,43 @@ class TransportRecord:
                  obligations: Any = (), discharged: Any = (),
                  residuals: Any = None, environment_kind: Any = None,
                  toolchain: Any = None, replay_claimed: Any = False,
-                 axioms: Any = (), adapter_cost: Any = 0,
-                 residual_cost: Any = 0, certificate_cost: Any = 0):
-        # DeclIdentity endpoints are already immutable; anything else is
-        # snapshotted so later mutation cannot move the record.
-        self._src = src if isinstance(src, DeclIdentity) \
-            else _snapshot_or_invalid(src)
-        self._dst = dst if isinstance(dst, DeclIdentity) \
-            else _snapshot_or_invalid(dst)
-        self._relation = _snapshot_or_invalid(relation)
-        self._direction = _snapshot_or_invalid(direction)
-        self._adapter = None if adapter_tree is None \
-            else _snapshot_or_invalid(adapter_tree)
-        self._context = _snapshot_or_invalid(context)
-        self._obligations = _snapshot_or_invalid(obligations)
-        self._discharged = _snapshot_or_invalid(discharged)
-        self._residuals = None if residuals is None \
-            else _snapshot_or_invalid(residuals)
-        self._environment_kind = _snapshot_or_invalid(environment_kind)
-        self._toolchain = _snapshot_or_invalid(toolchain)
-        self._replay_claimed = _snapshot_or_invalid(replay_claimed)
-        self._axioms = _snapshot_or_invalid(axioms)
-        self._adapter_cost = _snapshot_or_invalid(adapter_cost)
-        self._residual_cost = _snapshot_or_invalid(residual_cost)
-        self._certificate_cost = _snapshot_or_invalid(certificate_cost)
+                 axioms: Any = (), adapter_cost: Any = None,
+                 residual_cost: Any = None, certificate_cost: Any = None):
+        # DeclIdentity endpoints are already immutable; anything else
+        # is snapshotted so later mutation cannot move the record.
+        # Costs default None = undeclared (refused), distinct from
+        # declared zero -- as residuals None vs ().
+        snap = _snapshot_or_invalid
+        _set(self,
+             _src=src if isinstance(src, DeclIdentity) else snap(src),
+             _dst=dst if isinstance(dst, DeclIdentity) else snap(dst),
+             _relation=snap(relation), _direction=snap(direction),
+             _adapter=None if adapter_tree is None else snap(adapter_tree),
+             _context=snap(context), _obligations=snap(obligations),
+             _discharged=snap(discharged),
+             _residuals=None if residuals is None else snap(residuals),
+             _environment_kind=snap(environment_kind),
+             _toolchain=snap(toolchain),
+             _replay_claimed=snap(replay_claimed), _axioms=snap(axioms),
+             _adapter_cost=snap(adapter_cost),
+             _residual_cost=snap(residual_cost),
+             _certificate_cost=snap(certificate_cost))
 
-    # -- field access (fresh copies; mutation cannot move the record) ----
-    @property
-    def src(self) -> Any:
-        return self._src if isinstance(self._src, DeclIdentity) \
-            else _thaw(self._src) if not isinstance(self._src, _InvalidSnapshot) \
-            else self._src
-
-    @property
-    def dst(self) -> Any:
-        return self._dst if isinstance(self._dst, DeclIdentity) \
-            else _thaw(self._dst) if not isinstance(self._dst, _InvalidSnapshot) \
-            else self._dst
-
-    @property
-    def relation(self) -> Any:
-        return _thaw(self._relation) \
-            if not isinstance(self._relation, _InvalidSnapshot) else self._relation
-
-    @property
-    def direction(self) -> Any:
-        return _thaw(self._direction) \
-            if not isinstance(self._direction, _InvalidSnapshot) else self._direction
-
-    @property
-    def adapter_tree(self) -> Any:
-        if self._adapter is None:
-            return None
-        return _thaw(self._adapter) \
-            if not isinstance(self._adapter, _InvalidSnapshot) else self._adapter
-
-    @property
-    def context(self) -> Any:
-        return _thaw(self._context) \
-            if not isinstance(self._context, _InvalidSnapshot) else self._context
-
-    @property
-    def obligations(self) -> Any:
-        return _thaw(self._obligations) \
-            if not isinstance(self._obligations, _InvalidSnapshot) \
-            else self._obligations
-
-    @property
-    def discharged(self) -> Any:
-        return _thaw(self._discharged) \
-            if not isinstance(self._discharged, _InvalidSnapshot) \
-            else self._discharged
-
-    @property
-    def residuals(self) -> Any:
-        if self._residuals is None:
-            return None
-        return _thaw(self._residuals) \
-            if not isinstance(self._residuals, _InvalidSnapshot) \
-            else self._residuals
-
-    @property
-    def environment_kind(self) -> Any:
-        return _thaw(self._environment_kind) \
-            if not isinstance(self._environment_kind, _InvalidSnapshot) \
-            else self._environment_kind
-
-    @property
-    def toolchain(self) -> Any:
-        return _thaw(self._toolchain) \
-            if not isinstance(self._toolchain, _InvalidSnapshot) \
-            else self._toolchain
-
-    @property
-    def replay_claimed(self) -> Any:
-        """Caller-asserted replay claim.  Not checker-validated."""
-        return _thaw(self._replay_claimed) \
-            if not isinstance(self._replay_claimed, _InvalidSnapshot) \
-            else self._replay_claimed
-
-    @property
-    def axioms(self) -> Any:
-        return _thaw(self._axioms) \
-            if not isinstance(self._axioms, _InvalidSnapshot) else self._axioms
-
-    @property
-    def adapter_cost(self) -> Any:
-        return _thaw(self._adapter_cost) \
-            if not isinstance(self._adapter_cost, _InvalidSnapshot) \
-            else self._adapter_cost
-
-    @property
-    def residual_cost(self) -> Any:
-        return _thaw(self._residual_cost) \
-            if not isinstance(self._residual_cost, _InvalidSnapshot) \
-            else self._residual_cost
-
-    @property
-    def certificate_cost(self) -> Any:
-        return _thaw(self._certificate_cost) \
-            if not isinstance(self._certificate_cost, _InvalidSnapshot) \
-            else self._certificate_cost
+    # Field access: fresh copies; mutation cannot move the record.
+    src = _prop("_src", lambda v: v if isinstance(v, DeclIdentity)
+                else _thaw_field(v))
+    dst = _prop("_dst", lambda v: v if isinstance(v, DeclIdentity)
+                else _thaw_field(v))
+    adapter_tree = _prop("_adapter",
+                         lambda v: None if v is None else _thaw_field(v))
+    residuals = _prop("_residuals",
+                      lambda v: None if v is None else _thaw_field(v))
+    for _name in ("relation", "direction", "context", "obligations",
+                  "discharged", "environment_kind", "toolchain",
+                  "replay_claimed", "axioms", "adapter_cost",
+                  "residual_cost", "certificate_cost"):
+        locals()[_name] = _prop("_" + _name, _thaw_field)
+    del _name
 
     @property
     def adapter_is_identity_claimed(self) -> bool:
@@ -1028,7 +899,10 @@ class TransportRecord:
             codes.append("sorry-axiom")
 
         for field_name in ("adapter_cost", "residual_cost", "certificate_cost"):
-            if not _is_exact_nonneg_int(getattr(self, field_name)):
+            value = getattr(self, field_name)
+            if value is None:
+                codes.append(f"undeclared-cost:{field_name}")
+            elif not _is_exact_nonneg_int(value):
                 codes.append(f"invalid-cost:{field_name}")
 
         return tuple(dict.fromkeys(codes))
@@ -1079,71 +953,71 @@ class TransportRecord:
             "environment claims are caller-asserted until a checker "
             "(verify.py) discharges them")
 
-    def _payload(self) -> dict:
-        def endpoint(value: Any) -> Any:
+    _FIELDS = ("relation", "direction", "context", "obligations",
+               "discharged", "environment_kind", "toolchain",
+               "replay_claimed", "axioms", "adapter_cost",
+               "residual_cost", "certificate_cost")
+
+    def _exact_key(self) -> Optional[tuple]:
+        """Exact preimage over stored snapshots; ``None`` if any field
+        was inadmissible (no exact key, no content address).  Endpoint
+        identity is tagged, so a snapshot tuple value equal to an
+        ``identity_key()`` never conflates with a DeclIdentity."""
+        def endpoint(value: Any) -> Optional[tuple]:
             if isinstance(value, DeclIdentity):
-                return value.identity_key()
+                return ("decl-identity", value.identity_key())
             if isinstance(value, _InvalidSnapshot):
-                raise RefusalError("not-content-addressable",
-                                   f"endpoint inadmissible: {value.code}")
-            return _thaw(value)
+                return None
+            return ("snapshot", value)
 
-        def field(value: Any, name: str) -> Any:
-            if isinstance(value, _InvalidSnapshot):
-                raise RefusalError("not-content-addressable",
-                                   f"{name} inadmissible: {value.code}")
-            return _thaw(value)
-
-        return {
-            "src": endpoint(self._src),
-            "dst": endpoint(self._dst),
-            "relation": field(self._relation, "relation"),
-            "direction": field(self._direction, "direction"),
-            "adapter_tree": None if self._adapter is None
-            else field(self._adapter, "adapter_tree"),
-            "context": field(self._context, "context"),
-            "obligations": field(self._obligations, "obligations"),
-            "discharged": field(self._discharged, "discharged"),
-            "residuals": None if self._residuals is None
-            else field(self._residuals, "residuals"),
-            "environment_kind": field(self._environment_kind,
-                                      "environment_kind"),
-            "toolchain": field(self._toolchain, "toolchain"),
-            "replay_claimed": field(self._replay_claimed, "replay_claimed"),
-            "axioms": field(self._axioms, "axioms"),
-            "adapter_cost": field(self._adapter_cost, "adapter_cost"),
-            "residual_cost": field(self._residual_cost, "residual_cost"),
-            "certificate_cost": field(self._certificate_cost,
-                                      "certificate_cost"),
-        }
+        fields = (endpoint(self._src), endpoint(self._dst),
+                  self._relation, self._direction, self._adapter,
+                  self._context, self._obligations, self._discharged,
+                  self._residuals, self._environment_kind,
+                  self._toolchain, self._replay_claimed, self._axioms,
+                  self._adapter_cost, self._residual_cost,
+                  self._certificate_cost)
+        if fields[0] is None or fields[1] is None or any(
+                isinstance(f, _InvalidSnapshot) for f in fields[2:]):
+            return None
+        return fields
 
     def content_key(self) -> str:
-        """Versioned content address (``transport-record/v2``) over every
-        field; endpoint identity keys, not displays.  Raises
-        ``RefusalError("not-content-addressable")`` if a field was
-        inadmissible (e.g. cyclic/float): such a record gets no address.
+        """Versioned content address (``transport-record/v2``) over
+        every field, built from stored snapshots so separately
+        admissible fields stay addressable assembled.  Raises
+        ``not-content-addressable`` only for an inadmissible field.
         The key indexes the record; it proves nothing about its claims.
         """
-        return _sha256_versioned("transport-record/v2", self._payload())
+        if self._exact_key() is None:
+            raise RefusalError("not-content-addressable",
+                               "a field was inadmissible")
+        def endpoint(value: Any) -> Any:
+            return canonicalize(value.identity_key()) \
+                if isinstance(value, DeclIdentity) else _unfreeze(value)
+
+        def field(value: Any) -> Any:
+            return ["none", None] if value is None else _unfreeze(value)
+
+        return _digest_canonical("transport-record/v2", _canon_dict({
+            "src": endpoint(self._src), "dst": endpoint(self._dst),
+            "adapter_tree": field(self._adapter),
+            "residuals": field(self._residuals),
+            **{name: _unfreeze(getattr(self, "_" + name))
+               for name in self._FIELDS},
+        }))
 
     def __eq__(self, other: Any) -> bool:
-        """Equality is content-key equality, nothing else.
-
-        An inadmissible record (cyclic/float/huge field, ...) has no
-        content address, so it compares equal only to itself (identity):
-        two distinct inadmissible records are never equal merely for
-        sharing refusals -- a cyclic adapter and a float adapter are
-        different records, and even two cyclic adapters are not thereby
-        the same record.
-        """
+        """Exact preimage equality.  An inadmissible record has no
+        exact key and compares equal only to itself (identity): two
+        distinct inadmissible records are never equal for sharing
+        refusals, and a digest collision makes nothing equal."""
         if self is other:
             return True
-        if not isinstance(other, TransportRecord):
+        if type(other) is not TransportRecord:
             return NotImplemented
-        try:
-            return self.content_key() == other.content_key()
-        except RefusalError:
-            return False
+        left, right = self._exact_key(), other._exact_key()
+        return left is not None and left == right
 
     __hash__ = None  # type: ignore[assignment]
 
@@ -1152,24 +1026,21 @@ class TransportRecord:
                 f"{'shape-complete' if self.shape_complete else 'refused'})")
 
 
-# ---------------------------------------------------------------------------
-# 4. Obstructions: claimed records vs finite-checked witnesses.
-# ---------------------------------------------------------------------------
+# --- 4. Obstructions: claimed records vs finite-checked witnesses.
 
 def _check_demand_scope(demand_class: Any, scope: Any,
-                        transport_content_key: Any) -> None:
-    if not isinstance(demand_class, str) or not demand_class:
-        raise RefusalError("invalid-demand-class",
-                           "demand_class must be a nonempty str")
-    _check_str(demand_class)
-    if not isinstance(scope, str) or not scope:
-        raise RefusalError("invalid-scope", "scope must be a nonempty str")
-    _check_str(scope)
+                        transport_content_key: Any) -> tuple:
+    """Validated (demand_class, scope) as base strings.  Both are
+    caller labels; neither binds maps or endpoints to a transport."""
+    demand_class = _check_nonempty_str(
+        demand_class, "invalid-demand-class", "demand_class")
+    scope = _check_nonempty_str(scope, "invalid-scope", "scope")
     if transport_content_key is not None and not (
             isinstance(transport_content_key, str)
             and _HEX64.match(transport_content_key)):
         raise RefusalError("invalid-transport-content-key",
                            "must be None or a sha256 hex digest")
+    return demand_class, scope
 
 
 def _witness_snapshot(value: Any) -> Any:
@@ -1185,7 +1056,7 @@ def _witness_thaw(frozen: Any) -> Any:
     return _thaw(frozen)
 
 
-class ObstructionRecord:
+class ObstructionRecord(_FrozenSnapshot):
     """A **claimed** (proposed) obstruction: caller-asserted values.
 
     Construction checks only that the asserted reports are canonically
@@ -1209,16 +1080,15 @@ class ObstructionRecord:
                  demand_left: Any, demand_right: Any, demand_class: str,
                  scope: str, left: Any = MISSING, right: Any = MISSING,
                  transport_content_key: Optional[str] = None):
-        _check_demand_scope(demand_class, scope, transport_content_key)
-        self._report_left = _snapshot(report_left)
-        self._report_right = _snapshot(report_right)
-        self._demand_left = _snapshot(demand_left)
-        self._demand_right = _snapshot(demand_right)
-        self._left = _witness_snapshot(left)
-        self._right = _witness_snapshot(right)
-        self._demand_class = demand_class
-        self._scope = scope
-        self._transport_content_key = transport_content_key
+        demand_class, scope = _check_demand_scope(
+            demand_class, scope, transport_content_key)
+        _set(self, _report_left=_snapshot(report_left),
+             _report_right=_snapshot(report_right),
+             _demand_left=_snapshot(demand_left),
+             _demand_right=_snapshot(demand_right),
+             _left=_witness_snapshot(left), _right=_witness_snapshot(right),
+             _demand_class=demand_class, _scope=scope,
+             _transport_content_key=transport_content_key)
         if self._report_left != self._report_right:
             raise RefusalError("reports-differ",
                                "an O witness needs equal reports")
@@ -1232,76 +1102,55 @@ class ObstructionRecord:
                 "same element on both sides cannot carry two demands "
                 "(O is irreflexive)")
 
-    @property
-    def report_left(self) -> Any:
-        return _thaw(self._report_left)
+    report_left = _prop("_report_left", _thaw)
+    report_right = _prop("_report_right", _thaw)
+    demand_left = _prop("_demand_left", _thaw)
+    demand_right = _prop("_demand_right", _thaw)
+    demand_class = _prop("_demand_class")
+    scope = _prop("_scope")
+    left = _prop("_left", _witness_thaw)
+    right = _prop("_right", _witness_thaw)
+    transport_content_key = _prop("_transport_content_key")
 
-    @property
-    def report_right(self) -> Any:
-        return _thaw(self._report_right)
-
-    @property
-    def demand_left(self) -> Any:
-        return _thaw(self._demand_left)
-
-    @property
-    def demand_right(self) -> Any:
-        return _thaw(self._demand_right)
-
-    @property
-    def demand_class(self) -> str:
-        return self._demand_class
-
-    @property
-    def scope(self) -> str:
-        return self._scope
-
-    @property
-    def left(self) -> Any:
-        return _witness_thaw(self._left)
-
-    @property
-    def right(self) -> Any:
-        return _witness_thaw(self._right)
-
-    @property
-    def transport_content_key(self) -> Optional[str]:
-        return self._transport_content_key
-
-    def _payload(self) -> dict:
-        return {
-            "status": self.status,
-            "report_left": _thaw(self._report_left),
-            "report_right": _thaw(self._report_right),
-            "demand_left": _thaw(self._demand_left),
-            "demand_right": _thaw(self._demand_right),
-            "demand_class": self._demand_class,
-            "scope": self._scope,
-            # Tuple wrappers keep MISSING distinct from every present
-            # value, including a present ("missing",) tuple.
-            "left": ("missing",) if self._left == ("missing",)
-            else ("present", _thaw(self._left)),
-            "right": ("missing",) if self._right == ("missing",)
-            else ("present", _thaw(self._right)),
-            "transport_content_key": self._transport_content_key,
-        }
+    def _exact_key(self) -> tuple:
+        return (self._report_left, self._report_right, self._demand_left,
+                self._demand_right, self._demand_class, self._scope,
+                self._left, self._right, self._transport_content_key)
 
     def content_key(self) -> str:
-        return _sha256_versioned("obstruction-record/v2", self._payload())
+        def witness(frozen: Any) -> Any:
+            # Tuple wrappers keep MISSING distinct from every present
+            # value, including a present ("missing",) tuple.
+            return canonicalize(("missing",)) if frozen == ("missing",) \
+                else ["tuple", [["str", "present"], _unfreeze(frozen)]]
+
+        return _digest_canonical("obstruction-record/v2", _canon_dict({
+            "status": canonicalize(self.status),
+            "report_left": _unfreeze(self._report_left),
+            "report_right": _unfreeze(self._report_right),
+            "demand_left": _unfreeze(self._demand_left),
+            "demand_right": _unfreeze(self._demand_right),
+            "demand_class": canonicalize(self._demand_class),
+            "scope": canonicalize(self._scope),
+            "left": witness(self._left), "right": witness(self._right),
+            "transport_content_key": canonicalize(
+                self._transport_content_key),
+        }))
 
     def __eq__(self, other: Any) -> bool:
-        return type(other) is ObstructionRecord \
-            and self.content_key() == other.content_key()
+        if type(other) is not ObstructionRecord:
+            return NotImplemented
+        return self._exact_key() == other._exact_key()
 
     def __hash__(self) -> int:
-        return hash(self.content_key())
+        return hash(self._exact_key())
 
     def __repr__(self) -> str:
         return (f"ObstructionRecord(status='claimed', "
                 f"demand_class={self._demand_class!r}, scope={self._scope!r})")
 
 
-class CheckedObstructionRecord:
+class CheckedObstructionRecord(_FrozenSnapshot):
     """A **finite-checked** O witness (``One.Kernel.Cert`` shape).
 
     Minted only by :func:`make_checked_obstruction` /
@@ -1329,81 +1178,55 @@ class CheckedObstructionRecord:
             raise RefusalError(
                 "checked-obstruction-not-mintable",
                 "use make_checked_obstruction so witnesses are evaluated")
-        _check_demand_scope(demand_class, scope, transport_content_key)
-        self._left = _snapshot(left)
-        self._right = _snapshot(right)
-        self._report = _snapshot(report_value)
-        self._demand_left = _snapshot(demand_left)
-        self._demand_right = _snapshot(demand_right)
-        self._carrier = tuple(_snapshot(item) for item in carrier)
-        self._demand_class = demand_class
-        self._scope = scope
-        self._transport_content_key = transport_content_key
+        demand_class, scope = _check_demand_scope(
+            demand_class, scope, transport_content_key)
+        _set(self, _left=_snapshot(left), _right=_snapshot(right),
+             _report=_snapshot(report_value),
+             _demand_left=_snapshot(demand_left),
+             _demand_right=_snapshot(demand_right),
+             _carrier=tuple(_snapshot(item) for item in carrier),
+             _demand_class=demand_class, _scope=scope,
+             _transport_content_key=transport_content_key)
 
-    @property
-    def left(self) -> Any:
-        return _thaw(self._left)
+    left = _prop("_left", _thaw)
+    right = _prop("_right", _thaw)
+    report_value = _prop("_report", _thaw)
+    report_left = _prop("_report", _thaw)
+    report_right = _prop("_report", _thaw)
+    demand_left = _prop("_demand_left", _thaw)
+    demand_right = _prop("_demand_right", _thaw)
+    carrier = _prop("_carrier", lambda frozen: tuple(
+        _thaw(item) for item in frozen))
+    demand_class = _prop("_demand_class")
+    scope = _prop("_scope")
+    transport_content_key = _prop("_transport_content_key")
 
-    @property
-    def right(self) -> Any:
-        return _thaw(self._right)
-
-    @property
-    def report_value(self) -> Any:
-        return _thaw(self._report)
-
-    @property
-    def report_left(self) -> Any:
-        return self.report_value
-
-    @property
-    def report_right(self) -> Any:
-        return self.report_value
-
-    @property
-    def demand_left(self) -> Any:
-        return _thaw(self._demand_left)
-
-    @property
-    def demand_right(self) -> Any:
-        return _thaw(self._demand_right)
-
-    @property
-    def carrier(self) -> tuple:
-        return tuple(_thaw(item) for item in self._carrier)
-
-    @property
-    def demand_class(self) -> str:
-        return self._demand_class
-
-    @property
-    def scope(self) -> str:
-        return self._scope
-
-    @property
-    def transport_content_key(self) -> Optional[str]:
-        return self._transport_content_key
+    def _exact_key(self) -> tuple:
+        return (self._left, self._right, self._report, self._demand_left,
+                self._demand_right, self._carrier, self._demand_class,
+                self._scope, self._transport_content_key)
 
     def content_key(self) -> str:
-        return _sha256_versioned("checked-obstruction/v1", {
-            "status": self.status,
-            "left": _thaw(self._left),
-            "right": _thaw(self._right),
-            "report_value": _thaw(self._report),
-            "demand_left": _thaw(self._demand_left),
-            "demand_right": _thaw(self._demand_right),
-            "carrier": [_thaw(item) for item in self._carrier],
-            "demand_class": self._demand_class,
-            "scope": self._scope,
-            "transport_content_key": self._transport_content_key,
-        })
+        return _digest_canonical("checked-obstruction/v1", _canon_dict({
+            "status": canonicalize(self.status),
+            "left": _unfreeze(self._left), "right": _unfreeze(self._right),
+            "report_value": _unfreeze(self._report),
+            "demand_left": _unfreeze(self._demand_left),
+            "demand_right": _unfreeze(self._demand_right),
+            "carrier": ["list", [_unfreeze(i) for i in self._carrier]],
+            "demand_class": canonicalize(self._demand_class),
+            "scope": canonicalize(self._scope),
+            "transport_content_key": canonicalize(
+                self._transport_content_key),
+        }))
 
     def __eq__(self, other: Any) -> bool:
-        return type(other) is CheckedObstructionRecord \
-            and self.content_key() == other.content_key()
+        if type(other) is not CheckedObstructionRecord:
+            return NotImplemented
+        return self._exact_key() == other._exact_key()
 
     def __hash__(self) -> int:
-        return hash(self.content_key())
+        return hash(self._exact_key())
 
     def __repr__(self) -> str:
         return (f"CheckedObstructionRecord(status='checked-finite', "
@@ -1436,9 +1259,9 @@ def make_obstruction(*, report_left: Any, report_right: Any,
         if left is MISSING or right is MISSING:
             raise RefusalError("missing-witness",
                                "carrier supplied but witness missing")
-        keys = {canonical_json(item) for item in items}
+        keys = {_snapshot(item) for item in items}
         for witness in (left, right):
-            if canonical_json(witness) not in keys:
+            if _snapshot(witness) not in keys:
                 raise RefusalError("witness-not-in-carrier",
                                    type(witness).__name__)
     return ObstructionRecord(
@@ -1458,17 +1281,11 @@ def make_checked_obstruction(carrier: Sequence,
                              ) -> CheckedObstructionRecord:
     """Finite-check an O witness against supplied maps/functions.
 
-    Requires a nonempty carrier, present distinct witnesses ``a != b``
-    in it, and evaluates ``report``/``demand`` (aligned sequence or
-    callable) at both: ``report(a) == report(b)`` canonically and
-    ``demand(a) != demand(b)`` canonically.  Caller-asserted values
-    play no part.
-
-    Only the two witnesses are evaluated: a callable that raises (or a
-    sequence holding an inadmissible value) at a non-witness element
-    does not refuse a valid witness pair, and no claim is made about
-    report/demand anywhere else on the carrier.  Sequence/range values
-    must still align in length with the carrier.
+    Nonempty carrier, present distinct witnesses in it, report/demand
+    (aligned sequence or callable) evaluated at both witnesses only:
+    equal reports, unequal demands, canonical typed equality.
+    Caller-asserted values play no part; nothing is claimed about
+    non-witness elements (callable purity assumed).
     """
     items = _carrier_items(carrier)
     if not items:
@@ -1477,15 +1294,15 @@ def make_checked_obstruction(carrier: Sequence,
     if left is MISSING or right is MISSING:
         raise RefusalError("missing-witness",
                            "checked obstruction needs both witnesses")
-    index = {canonical_json(item): i for i, item in enumerate(items)}
+    index = {_snapshot(item): i for i, item in enumerate(items)}
     for witness in (left, right):
-        if canonical_json(witness) not in index:
+        if _snapshot(witness) not in index:
             raise RefusalError("witness-not-in-carrier",
                                type(witness).__name__)
     if canonical_equal(left, right):
         raise RefusalError("witnesses-not-distinct",
                            "checked O witness needs a != b")
-    i, j = index[canonical_json(left)], index[canonical_json(right)]
+    i, j = index[_snapshot(left)], index[_snapshot(right)]
     report_left = _evaluate_at(items, report, i, "report")
     report_right = _evaluate_at(items, report, j, "report")
     if not canonical_equal(report_left, report_right):
@@ -1516,36 +1333,20 @@ def route_failed_transport(transport: TransportRecord, *,
                            report: Any = None, demand: Any = None
                            ) -> Union[ObstructionRecord,
                                       CheckedObstructionRecord]:
-    """Attach an obstruction to a transport record, linked by content key.
+    """Attach an obstruction to a transport, linked by content key.
 
-    Two routes, distinguished by the result's ``status``.  ``mode``
-    (``"proposed"`` / ``"checked"``) selects one explicitly; with
-    ``mode=None`` the route is inferred by one rule: supplying either
-    checked map (``report``/``demand``) selects the checked route,
-    otherwise the proposed route.  Extraneous inputs for the selected
-    route refuse (``ambiguous-route-input``) rather than being ignored,
-    and partial checked inputs never downgrade to a proposed record.
-
-    * **Checked** -- ``carrier`` + ``report`` + ``demand`` +
-      ``left``/``right``, no claimed values: witnesses are evaluated
-      (:func:`make_checked_obstruction`); the result is
-      ``checked-finite`` and does explain failure of those maps.
-      Missing any of carrier/report/demand refuses
-      ``incomplete-checked-obstruction-input``.
-    * **Proposed** -- claimed ``report_left``/``report_right`` /
-      ``demand_left``/``demand_right``, no checked maps; the result is
-      ``claimed`` and explains nothing until checked.  ``carrier`` is
-      optional here and, when supplied, is a **ghost-witness check**:
-      both witnesses must be present, distinct, and in the carrier
-      (:func:`make_obstruction`), so a proposed record cannot name
-      witnesses outside its declared carrier -- but the claimed
-      report/demand values are still not evaluated, and the record
-      stays ``claimed``, never ``checked-finite``.
-
-    Shape completeness neither blocks nor licenses routing: a
-    shape-complete record can still fail checking, and a refused record
-    is not thereby explained.  What matters is the obstruction's own
-    evidence class.
+    ``mode`` selects proposed/checked explicitly; ``mode=None`` infers
+    checked iff a checked map is supplied.  Extraneous inputs refuse
+    ``ambiguous-route-input``; partial checked inputs never downgrade.
+    Proposed: claimed values, optional carrier ghost-witness check,
+    status ``claimed``, explains nothing.  Checked: carrier+report+
+    demand evaluated at witnesses, status ``checked-finite``.
+    Binding fence: checked establishes failure of the supplied maps on
+    the supplied carrier only -- no field binds maps to the transport's
+    endpoints/adapter/relation, maps are not recorded, and
+    demand_class/scope/link are caller-asserted labels, so attachment
+    does not establish the transport failed.  Shape completeness
+    neither blocks nor licenses routing.
     """
     if not isinstance(transport, TransportRecord):
         raise RefusalError("invalid-transport", "needs a TransportRecord")
@@ -1596,13 +1397,7 @@ def route_failed_transport(transport: TransportRecord, *,
         transport_content_key=link)
 
 
-# ---------------------------------------------------------------------------
-# 5. Finite kernel patterns, Joint (least repair), and Factors.
-#    Partitions have one canonical representation: elements within a
-#    block sorted by canonical key, blocks sorted by their element keys.
-#    Hence kernel(Joint) == meet(kernel, kernel) as tuples, not merely
-#    extensionally.  All comparisons use canonical typed equality.
-# ---------------------------------------------------------------------------
+# --- 5. Finite kernel patterns, Joint (least repair), and Factors.
 
 def _range_length(value: range) -> int:
     """Length of a range by arithmetic, never materializing it.
@@ -1634,7 +1429,7 @@ def _carrier_items(carrier: Any) -> list:
     else:
         raise RefusalError("invalid-carrier",
                            "carrier must be a list, tuple, or range")
-    keys = [canonical_json(item) for item in items]
+    keys = [_snapshot(item) for item in items]
     if len(set(keys)) != len(keys):
         raise RefusalError("duplicate-carrier-element",
                            "carrier elements must be canonically distinct")
@@ -1689,18 +1484,20 @@ def _values_over(items: list, values: Any, what: str) -> list:
 
 
 def _canonical_partition(blocks: Iterable[Iterable[Any]]) -> tuple[tuple, ...]:
-    canonical_blocks = []
+    # Snapshot keys computed once per element; ordering by frozen
+    # canonical form is the declared canonical partition order.
+    keyed = []
     for block in blocks:
-        elements = sorted(block, key=canonical_json)
+        elements = sorted((_snapshot(item), item) for item in block)
         if elements:
-            canonical_blocks.append(tuple(elements))
-    canonical_blocks.sort(
-        key=lambda block: tuple(canonical_json(item) for item in block))
-    return tuple(canonical_blocks)
+            keyed.append((tuple(k for k, _ in elements),
+                          tuple(item for _, item in elements)))
+    keyed.sort(key=lambda pair: pair[0])
+    return tuple(block for _, block in keyed)
 
 
-def _partition_by_key(items: list, keys: list[str]) -> tuple[tuple, ...]:
-    blocks: dict[str, list] = {}
+def _partition_by_key(items: list, keys: list) -> tuple[tuple, ...]:
+    blocks: dict[Any, list] = {}
     for item, key in zip(items, keys):
         blocks.setdefault(key, []).append(item)
     return _canonical_partition(blocks.values())
@@ -1716,7 +1513,7 @@ def kernel_pattern(carrier: Sequence,
     """
     items = _carrier_items(carrier)
     values = _values_over(items, report, "report")
-    return _partition_by_key(items, [canonical_json(v) for v in values])
+    return _partition_by_key(items, [_snapshot(v) for v in values])
 
 
 def joint_pattern(carrier: Sequence,
@@ -1729,7 +1526,10 @@ def joint_pattern(carrier: Sequence,
     items = _carrier_items(carrier)
     reports = _values_over(items, report, "report")
     demands = _values_over(items, demand, "demand")
-    keys = [canonical_json((r, d)) for r, d in zip(reports, demands)]
+    # Pair of snapshots, not a wrapped tuple value: depth-100 report
+    # values joint_pattern admits exactly what kernel_pattern admits.
+    keys = [(_snapshot(r), _snapshot(d))
+            for r, d in zip(reports, demands)]
     return _partition_by_key(items, keys)
 
 
@@ -1755,13 +1555,18 @@ def _validated_partition(partition: Any, what: str) -> list[list]:
     for block in partition:
         elements = [_thaw(_snapshot(item)) for item in block]
         for element in elements:
-            key = canonical_json(element)
+            key = _snapshot(element)
             if key in seen:
                 raise RefusalError("invalid-partition",
                                    f"{what} repeats an element")
             seen.add(key)
         blocks.append(elements)
     return blocks
+
+
+def _block_index(blocks: list[list]) -> dict:
+    return {_snapshot(item): idx
+            for idx, block in enumerate(blocks) for item in block}
 
 
 def meet_partitions(left: Sequence[Sequence], right: Sequence[Sequence]
@@ -1774,18 +1579,14 @@ def meet_partitions(left: Sequence[Sequence], right: Sequence[Sequence]
     """
     left_blocks = _validated_partition(left, "left")
     right_blocks = _validated_partition(right, "right")
-    right_index: dict[str, int] = {}
-    for idx, block in enumerate(right_blocks):
-        for item in block:
-            right_index[canonical_json(item)] = idx
-    left_keys = {canonical_json(item) for block in left_blocks for item in block}
-    if left_keys != set(right_index):
+    right_index = _block_index(right_blocks)
+    if {_snapshot(i) for b in left_blocks for i in b} != set(right_index):
         raise RefusalError("invalid-partition",
                            "partitions cover different carriers")
     cells: dict[tuple[int, int], list] = {}
     for left_idx, block in enumerate(left_blocks):
         for item in block:
-            cells.setdefault((left_idx, right_index[canonical_json(item)]),
+            cells.setdefault((left_idx, right_index[_snapshot(item)]),
                              []).append(item)
     return _canonical_partition(cells.values())
 
@@ -1796,47 +1597,47 @@ def partition_refines(fine: Sequence[Sequence],
     (same carrier required, else ``invalid-partition``)."""
     fine_blocks = _validated_partition(fine, "fine")
     coarse_blocks = _validated_partition(coarse, "coarse")
-    coarse_index: dict[str, int] = {}
-    for idx, block in enumerate(coarse_blocks):
-        for item in block:
-            coarse_index[canonical_json(item)] = idx
-    if {canonical_json(i) for b in fine_blocks for i in b} != set(coarse_index):
+    coarse_index = _block_index(coarse_blocks)
+    if {_snapshot(i) for b in fine_blocks for i in b} != set(coarse_index):
         raise RefusalError("invalid-partition",
                            "partitions cover different carriers")
     return all(
-        len({coarse_index[canonical_json(item)] for item in block}) == 1
+        len({coarse_index[_snapshot(item)] for item in block}) == 1
         for block in fine_blocks)
 
 
-class Decoder(Mapping):
+class Decoder(_FrozenSnapshot, Mapping):
     """Immutable finite decoder keyed by canonical typed equality.
 
-    Lookup accepts the *original* report value -- including unhashable
-    values, ``True`` vs ``1``, ``Fraction(1,1)`` vs ``1`` -- and resolves
-    it by canonical key, so distinct report values never collide in a
-    Python dict.  Defined only on observed report values (a finite
-    partial decoder; extending to a total Lean ``Factors`` decoder needs
-    a default/codomain inhabitant).  Values returned are fresh copies.
+    Lookup by original report value (incl. unhashable, ``True`` vs
+    ``1``, ``Fraction(1,1)`` vs ``1``); defined only on observed
+    reports (finite partial decoder).  Values are fresh copies.
     """
 
-    __slots__ = ("_entries",)  # canonical key -> (frozen report, frozen demand)
+    __slots__ = ("_entries",)  # frozen report -> frozen demand
 
     def __init__(self, entries: Iterable[tuple[Any, Any]] = ()):
-        store: dict[str, tuple] = {}
+        store: dict[tuple, tuple] = {}
         for report_value, demand_value in entries:
-            key = canonical_json(report_value)
+            key = _snapshot(report_value)
             frozen_demand = _snapshot(demand_value)
-            if key in store and store[key][1] != frozen_demand:
+            if key in store and store[key] != frozen_demand:
                 raise RefusalError(
                     "decoder-conflict",
                     "one report value, two demand values")
-            store[key] = (_snapshot(report_value), frozen_demand)
-        self._entries = store
+            store[key] = frozen_demand
+        _set(self, _entries=MappingProxyType(store))
+
+    def __getstate__(self) -> dict:
+        return {"_entries": dict(self._entries)}
+
+    def __setstate__(self, state: dict) -> None:
+        _set(self, _entries=MappingProxyType(state["_entries"]))
 
     def decode(self, report_value: Any) -> Any:
-        key = canonical_json(report_value)
+        key = _snapshot(report_value)
         try:
-            return _thaw(self._entries[key][1])
+            return _thaw(self._entries[key])
         except KeyError:
             raise RefusalError("decoder-undefined",
                                f"no demand recorded for report "
@@ -1860,12 +1661,12 @@ class Decoder(Mapping):
 
     def __contains__(self, report_value: Any) -> bool:
         try:
-            return canonical_json(report_value) in self._entries
+            return _snapshot(report_value) in self._entries
         except RefusalError:
             return False
 
     def __iter__(self):
-        return iter([_thaw(report) for report, _ in self._entries.values()])
+        return iter([_thaw(report) for report in self._entries])
 
     def __len__(self) -> int:
         return len(self._entries)
@@ -1885,37 +1686,42 @@ class Decoder(Mapping):
     def __repr__(self) -> str:
         inner = ", ".join(
             f"{_thaw(report)!r}: {_thaw(demand)!r}"
-            for report, demand in self._entries.values())
+            for report, demand in self._entries.items())
         return f"Decoder({{{inner}}})"
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, init=False)
 class FactorsResult:
-    """Outcome of :func:`factors_finite`.
-
-    Exactly one of ``decoder`` / ``obstruction`` is present (empty
-    carrier: vacuous decoder, ``vacuous=True``, no obstruction).
-    ``obstruction`` is finite-checked.  The decoder was independently
-    revalidated against every carrier element before success.
-
-    The invariants are enforced at construction
-    (``invalid-factors-result``), so a hand-built result cannot claim
-    ``factors=True`` with an obstruction, ``factors=False`` with a
-    decoder, both, neither, or a ``vacuous`` flag inconsistent with the
-    decoder: ``factors``/``vacuous`` are exact bools, a factoring result
-    carries a :class:`Decoder` and no obstruction/pair, a non-factoring
-    result carries a :class:`CheckedObstructionRecord` and an
-    ``obstruction_pair`` canonically equal to its distinct witnesses,
-    and ``vacuous`` holds exactly for the empty decoder.
-    """
+    """Outcome of :func:`factors_finite`: exactly one of ``decoder`` /
+    ``obstruction`` (empty carrier: vacuous decoder, ``vacuous=True``).
+    Invariants enforced at construction (``invalid-factors-result``):
+    exact-bool flags, flag/field consistency, ``obstruction_pair``
+    canonically equal to the checked obstruction's distinct witnesses,
+    ``vacuous`` exactly for the empty decoder.  The pair is stored as
+    canonical snapshots and exposed as fresh copies, so caller mutation
+    cannot move the result.  Shape invariants only: a hand-built result
+    claims an outcome no carrier was checked for (API discipline)."""
 
     factors: bool
     decoder: Optional[Decoder] = None
-    obstruction_pair: Optional[tuple] = None
     obstruction: Optional[CheckedObstructionRecord] = None
     vacuous: bool = False
+    _pair: Optional[tuple] = field(default=None, repr=False)
 
-    def __post_init__(self) -> None:
+    def __init__(self, factors: bool, decoder: Optional[Decoder] = None,
+                 obstruction_pair: Optional[tuple] = None,
+                 obstruction: Optional[CheckedObstructionRecord] = None,
+                 vacuous: bool = False):
+        _set(self, factors=factors, decoder=decoder,
+             obstruction=obstruction, vacuous=vacuous, _pair=None)
+        self._validate(obstruction_pair)
+
+    @property
+    def obstruction_pair(self) -> Optional[tuple]:
+        return None if self._pair is None else tuple(
+            _thaw(item) for item in self._pair)
+
+    def _validate(self, obstruction_pair: Any) -> None:
         def refuse(detail: str) -> None:
             raise RefusalError("invalid-factors-result", detail)
 
@@ -1928,7 +1734,7 @@ class FactorsResult:
         if self.factors:
             if not isinstance(self.decoder, Decoder):
                 refuse("factors=True needs a Decoder")
-            if self.obstruction_pair is not None:
+            if obstruction_pair is not None:
                 refuse("factors=True takes no obstruction_pair")
             if self.vacuous != (len(self.decoder) == 0):
                 refuse("vacuous holds exactly for the empty decoder")
@@ -1937,7 +1743,7 @@ class FactorsResult:
             refuse("a non-factoring result is not vacuous")
         if not isinstance(self.obstruction, CheckedObstructionRecord):
             refuse("factors=False needs a CheckedObstructionRecord")
-        pair = self.obstruction_pair
+        pair = obstruction_pair
         if not isinstance(pair, tuple) or len(pair) != 2:
             refuse("factors=False needs an obstruction_pair of two witnesses")
         if not canonical_equal(pair[0], self.obstruction.left) \
@@ -1945,6 +1751,7 @@ class FactorsResult:
             refuse("obstruction_pair must be the obstruction's witnesses")
         if canonical_equal(pair[0], pair[1]):
             refuse("obstruction witnesses must be distinct")
+        _set(self, _pair=tuple(_snapshot(value) for value in pair))
 
     def __bool__(self) -> bool:
         return self.factors
@@ -1971,10 +1778,10 @@ def factors_finite(carrier: Sequence,
     if not items:
         return FactorsResult(factors=True, decoder=Decoder(), vacuous=True)
 
-    first_by_report: dict[str, int] = {}
+    first_by_report: dict[tuple, int] = {}
     entries: list[tuple[Any, Any]] = []
     for index, (report_value, demand_value) in enumerate(zip(reports, demands)):
-        key = canonical_json(report_value)
+        key = _snapshot(report_value)
         if key not in first_by_report:
             first_by_report[key] = index
             entries.append((report_value, demand_value))
@@ -2000,12 +1807,7 @@ def factors_finite(carrier: Sequence,
     return FactorsResult(factors=True, decoder=decoder)
 
 
-# ---------------------------------------------------------------------------
-# 6. Declared cost account: a vector, plus one declared exact ratio.
-#    Declared != measured; shape-complete != verified; a declared ratio
-#    is not verified compression and carries different information than
-#    the vector (many vectors share one ratio).
-# ---------------------------------------------------------------------------
+# --- 6. Declared cost account: a vector, plus one declared exact ratio.
 
 @dataclass(frozen=True)
 class CostVector:
@@ -2041,11 +1843,6 @@ class CostVector:
         return (self.adapter, self.residual, self.certificate,
                 self.generator, self.substitution)
 
-    def as_dict(self) -> dict:
-        return dict(zip(
-            ("adapter", "residual", "certificate", "generator",
-             "substitution"), self.as_tuple()))
-
     def collection_sum_for_ratio(self) -> int:
         """Sum of all five coordinates, for the declared ratio only."""
         return sum(self.as_tuple())
@@ -2053,19 +1850,10 @@ class CostVector:
 
 @dataclass(frozen=True)
 class CostAccount:
-    """Declared cost account for a transport record.
-
-    ``status`` is always ``"declared-not-measured"`` in this module --
-    enforced at construction (``invalid-cost-status``), so a hand-built
-    account cannot claim measured/verified costs; ``shape_complete``
-    reports record shape only and does not verify costs.
-    ``presentation`` names the declared presentation the counts are
-    relative to; ``denominator`` (when a ratio is taken) is part of that
-    presentation, supplied by the caller.  ``vector`` must be a
-    :class:`CostVector`, ``presentation`` a nonempty string,
-    ``shape_complete`` an exact bool, and ``denominator`` ``None`` or an
-    exact positive int within the magnitude bound.
-    """
+    """Declared cost account: status always ``declared-not-measured``
+    (enforced), presentation/denominator part of the declared
+    presentation, ``shape_complete`` reports record shape only and
+    verifies no cost.  Hand-built accounts are shape claims."""
 
     vector: CostVector
     presentation: str = "caller-declared"
@@ -2102,8 +1890,8 @@ class CostAccount:
 
 
 def declared_cost_vector(transport: TransportRecord, *,
-                         generator_cost: int = 0,
-                         substitution_cost: int = 0) -> CostVector:
+                         generator_cost: Optional[int] = None,
+                         substitution_cost: Optional[int] = None) -> CostVector:
     """Declared cost vector of a transport record.
 
     Available regardless of shape completeness (declared costs of an
@@ -2113,6 +1901,11 @@ def declared_cost_vector(transport: TransportRecord, *,
     """
     if not isinstance(transport, TransportRecord):
         raise RefusalError("invalid-transport", "needs a TransportRecord")
+    for name, value in (("generator_cost", generator_cost),
+                        ("substitution_cost", substitution_cost)):
+        if value is None:
+            raise RefusalError(f"undeclared-cost:{name}",
+                               "declare it explicitly; zero is a claim")
     for stored in (transport._adapter_cost, transport._residual_cost,
                    transport._certificate_cost):
         if isinstance(stored, _InvalidSnapshot) \
@@ -2120,6 +1913,10 @@ def declared_cost_vector(transport: TransportRecord, *,
             raise RefusalError(
                 "value-too-large",
                 f"cost magnitude bound is {MAX_CANONICAL_INT_BITS} bits")
+    for name in ("adapter_cost", "residual_cost", "certificate_cost"):
+        if getattr(transport, name) is None:
+            raise RefusalError(f"undeclared-cost:{name}",
+                               "declare it explicitly; zero is a claim")
     return CostVector(adapter=transport.adapter_cost,
                       residual=transport.residual_cost,
                       certificate=transport.certificate_cost,
@@ -2127,23 +1924,10 @@ def declared_cost_vector(transport: TransportRecord, *,
                       substitution=substitution_cost)
 
 
-def cost_vector(transport: TransportRecord, *, generator_cost: int = 0,
-                substitution_cost: int = 0) -> CostVector:
-    """Alias of :func:`declared_cost_vector` (declared, not verified)."""
-    return declared_cost_vector(transport, generator_cost=generator_cost,
-                                substitution_cost=substitution_cost)
-
-
-def cost_account(transport: TransportRecord, *, generator_cost: int = 0,
-                 substitution_cost: int = 0,
+def cost_account(transport: TransportRecord, *, generator_cost: Optional[int] = None,
+                 substitution_cost: Optional[int] = None,
                  presentation: str = "caller-declared",
                  denominator: Optional[int] = None) -> CostAccount:
-    if not isinstance(presentation, str) or not presentation:
-        raise RefusalError("invalid-presentation",
-                           "presentation must be a nonempty str")
-    _check_str(presentation)
-    if denominator is not None:
-        denominator = _check_denominator(denominator)
     vector = declared_cost_vector(transport, generator_cost=generator_cost,
                                   substitution_cost=substitution_cost)
     return CostAccount(vector=vector, presentation=presentation,
@@ -2152,8 +1936,8 @@ def cost_account(transport: TransportRecord, *, generator_cost: int = 0,
 
 
 def declared_collection_ratio(transport: TransportRecord, denominator: int, *,
-                              generator_cost: int = 0,
-                              substitution_cost: int = 0) -> Fraction:
+                              generator_cost: Optional[int] = None,
+                              substitution_cost: Optional[int] = None) -> Fraction:
     """Declared exact ratio: (adapter+residual+certificate+generator+
     substitution) / caller-supplied ``denominator``, as a ``Fraction``.
 
@@ -2169,15 +1953,6 @@ def declared_collection_ratio(transport: TransportRecord, denominator: int, *,
     return Fraction(vector.collection_sum_for_ratio(), denominator)
 
 
-def collection_ratio(transport: TransportRecord, denominator: int, *,
-                     generator_cost: int = 0,
-                     substitution_cost: int = 0) -> Fraction:
-    """Alias of :func:`declared_collection_ratio`."""
-    return declared_collection_ratio(
-        transport, denominator, generator_cost=generator_cost,
-        substitution_cost=substitution_cost)
-
-
 def declared_ratio_exact(transport: TransportRecord, denominator: int, *,
                          generator_cost: int = 0,
                          substitution_cost: int = 0) -> list[int]:
@@ -2188,10 +1963,3 @@ def declared_ratio_exact(transport: TransportRecord, denominator: int, *,
     return [ratio.numerator, ratio.denominator]
 
 
-def ratio_exact(transport: TransportRecord, denominator: int, *,
-                generator_cost: int = 0,
-                substitution_cost: int = 0) -> list[int]:
-    """Alias of :func:`declared_ratio_exact`."""
-    return declared_ratio_exact(transport, denominator,
-                                generator_cost=generator_cost,
-                                substitution_cost=substitution_cost)
