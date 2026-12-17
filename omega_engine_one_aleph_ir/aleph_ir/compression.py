@@ -7,6 +7,7 @@ proof compression.
 from __future__ import annotations
 
 import hashlib
+from dataclasses import dataclass
 
 from .ir import CHILD_POS
 
@@ -17,6 +18,27 @@ DECLARED_ENCODING_COSTS = {
     "proof_node": 1,
     "certificate_byte": 1,
 }
+
+FULL_ENVIRONMENT_KIND = "full-environment-manifest"
+
+
+@dataclass(frozen=True)
+class ReplayBinding:
+    """Replay evidence bound to one certificate payload digest.
+
+    A binding is evidence supplied by the caller, not authority:
+    ``AuthorityEffect: None``. It only lets ``compression_account``
+    distinguish a checked replay from a self-hashed payload.
+    """
+
+    payload_digest: str
+    relation: str
+    replay_passed: bool
+    environment_kind: str
+    toolchain: str
+    axioms: tuple = ()
+    stale: bool = False
+
 
 VERIFIED_CONSOLIDATION_RELATIONS = frozenset({
     "exact structural agreement",
@@ -46,8 +68,21 @@ def _positive_int(value):
     return isinstance(value, int) and not isinstance(value, bool) and value > 0
 
 
-def _certificate_refusal(item, relation):
-    """Refuse a certificate that is not a checked payload for ``relation``."""
+def _binding_for(replay_bindings, digest):
+    if isinstance(replay_bindings, dict):
+        return replay_bindings.get(digest)
+    for binding in replay_bindings or ():
+        if getattr(binding, "payload_digest", None) == digest:
+            return binding
+    return None
+
+
+def _certificate_refusal(item, relation, replay_bindings=None):
+    """Refuse a certificate that is not a checked payload for ``relation``.
+
+    Without ``replay_bindings`` this stays fail-closed: a self-supplied
+    digest proves byte integrity, not replay provenance.
+    """
     if not isinstance(item, dict):
         return "bogus-certificate"
     if item.get("stale") is True:
@@ -66,15 +101,34 @@ def _certificate_refusal(item, relation):
     actual = hashlib.sha256(payload.encode("utf-8")).hexdigest()
     if actual != digest:
         return "bogus-certificate"
-    # A self-supplied digest proves byte integrity, not replay provenance.
-    return "replay-evidence-unbound"
+    if replay_bindings is None:
+        return "replay-evidence-unbound"
+    binding = _binding_for(replay_bindings, actual)
+    if not isinstance(binding, ReplayBinding):
+        return "replay-evidence-unbound"
+    if binding.stale:
+        return "stale-certificate"
+    if any("sorryAx" in str(axiom) for axiom in binding.axioms or ()):
+        return "sorryAx"
+    if binding.relation != relation:
+        return "unrelated-certificate"
+    if not binding.replay_passed:
+        return "failed-rfl"
+    if (binding.payload_digest != actual
+            or binding.environment_kind != FULL_ENVIRONMENT_KIND
+            or not isinstance(binding.toolchain, str)
+            or not binding.toolchain
+            or ("toolchain" in item and item["toolchain"] != binding.toolchain)):
+        return "replay-evidence-unbound"
+    return None
 
 
 def compression_account(*, source_bytes, expressions, statements, proofs,
                         certificates, relation, statements_before=None,
                         collection_cost=None, generator_cost=None,
                         substitution_cost=None, adapter_cost=None,
-                        residual_cost=None, replay_cost=None):
+                        residual_cost=None, replay_cost=None,
+                        replay_bindings=None):
     """Report one account. ``kolmogorov_claimed`` stays false.
 
     ``proofs is None`` means the bodies were not extracted, so proof
@@ -82,8 +136,13 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
     numeric consolidation ratio is ``collection / (generator +
     substitutions + adapters + certificate + residual)`` and is reported
     only when each of those costs is a positive integer on a checked
-    certificate. This entry point has no authenticated replay binding and
-    therefore cannot promote a self-hashed payload. ``replay_cost`` is recorded separately and is not folded
+    certificate. Without ``replay_bindings`` (``ReplayBinding`` records
+    keyed by, or carrying, the payload digest) a self-hashed payload
+    stays ``replay-evidence-unbound``; a bound, passed, full-environment
+    replay is what reaches ``verified-relation``.
+    ``consolidation_ratio_exact`` is ``[collection_cost, denominator]``
+    as exact integers when that ratio is measured, else ``None``.
+    ``replay_cost`` is recorded separately and is not folded
     into that ratio.
     """
     costs = dict(DECLARED_ENCODING_COSTS)
@@ -105,6 +164,7 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
     # A cost is not a compression ratio. This function has no before/after
     # proof-body pair, so the ratio stays unmeasured.
     proof_compression = "unmeasured"
+    consolidation_ratio_exact = None
     if relation not in VERIFIED_CONSOLIDATION_RELATIONS:
         consolidation = None
         consolidation_ratio = None
@@ -116,7 +176,8 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         consolidation_status = "certificates-absent"
         certificate_cost = None
     else:
-        refusals = [_certificate_refusal(item, relation) for item in certificates]
+        refusals = [_certificate_refusal(item, relation, replay_bindings)
+                    for item in certificates]
         refusal = next((item for item in refusals if item), None)
         if refusal is not None:
             consolidation = None
@@ -133,6 +194,7 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
                 denominator = (generator_cost + substitution_cost + adapter_cost
                                + certificate_cost + residual_cost)
                 consolidation_ratio = collection_cost / denominator
+                consolidation_ratio_exact = [collection_cost, denominator]
             else:
                 consolidation_ratio = "unmeasured"
             consolidation = {
@@ -159,6 +221,7 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         "proof_compression": proof_compression,
         "verified_mathematical_consolidation": consolidation,
         "consolidation_ratio": consolidation_ratio,
+        "consolidation_ratio_exact": consolidation_ratio_exact,
         "consolidation_status": consolidation_status,
         "certificate_cost": certificate_cost,
         "encoding_costs": costs,

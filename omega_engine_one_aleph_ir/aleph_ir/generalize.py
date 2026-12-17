@@ -129,25 +129,32 @@ def _escapes(tree, depth):
         return True
     if tag in ("pi", "lam") and len(tree) >= 4:
         return _escapes(tree[2], depth) or _escapes(tree[3], depth + 1)
+    if tag == "let" and len(tree) >= 5:
+        return (_escapes(tree[2], depth) or _escapes(tree[3], depth)
+                or _escapes(tree[4], depth + 1))
+    if tag == "proj" and len(tree) >= 4:
+        return _escapes(tree[3], depth)
     for part in tree[1:]:
         if isinstance(part, list) and _escapes(part, depth):
             return True
     return False
 
 
-def _hole(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth):
+def _hole(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth,
+          *, bijective_holes=False):
     if _escapes(left, depth) or _escapes(right, depth):
         raise _Refuse("capture", "substitution captures a surrounding binder")
     left_key = _term_key(left)
     right_key = _term_key(right)
-    if left_key in left_to_right and left_to_right[left_key] != right_key:
-        raise _Refuse("inconsistent-substitution",
-                      "one term would map to two images")
-    if right_key in right_to_left and right_to_left[right_key] != left_key:
-        raise _Refuse("inconsistent-substitution",
-                      "one term would map to two images")
-    left_to_right[left_key] = right_key
-    right_to_left[right_key] = left_key
+    if bijective_holes:
+        if left_key in left_to_right and left_to_right[left_key] != right_key:
+            raise _Refuse("inconsistent-substitution",
+                          "one term would map to two images")
+        if right_key in right_to_left and right_to_left[right_key] != left_key:
+            raise _Refuse("inconsistent-substitution",
+                          "one term would map to two images")
+        left_to_right[left_key] = right_key
+        right_to_left[right_key] = left_key
     pair_key = left_key + "\n" + right_key
     if pair_key in reuse:
         return ["hole", reuse[pair_key]]
@@ -163,7 +170,8 @@ def _hole(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth
     return ["hole", name]
 
 
-def _walk(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth):
+def _walk(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth,
+          *, bijective_holes=False):
     if left == right:
         return left
     reason = _unsupported(left, right)
@@ -178,26 +186,57 @@ def _walk(left, right, holes, thetas, reuse, left_to_right, right_to_left, depth
                           "function positions differ")
         return ["@",
                 _walk(left[1], right[1], holes, thetas, reuse,
-                      left_to_right, right_to_left, depth),
+                      left_to_right, right_to_left, depth,
+                      bijective_holes=bijective_holes),
                 _walk(left[2], right[2], holes, thetas, reuse,
-                      left_to_right, right_to_left, depth)]
+                      left_to_right, right_to_left, depth,
+                      bijective_holes=bijective_holes)]
     if left_tag == right_tag and left_tag in ("pi", "lam"):
         return [left_tag, left[1],
                 _walk(left[2], right[2], holes, thetas, reuse,
-                      left_to_right, right_to_left, depth),
+                      left_to_right, right_to_left, depth,
+                      bijective_holes=bijective_holes),
                 _walk(left[3], right[3], holes, thetas, reuse,
-                      left_to_right, right_to_left, depth + 1)]
+                      left_to_right, right_to_left, depth + 1,
+                      bijective_holes=bijective_holes)]
+    if left_tag == right_tag == "let":
+        if len(left) < 5 or len(right) < 5 or left[1] != right[1]:
+            raise _Refuse("unsupported-fragment",
+                          "incompatible let telescope")
+        return ["let", left[1],
+                _walk(left[2], right[2], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth,
+                      bijective_holes=bijective_holes),
+                _walk(left[3], right[3], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth,
+                      bijective_holes=bijective_holes),
+                _walk(left[4], right[4], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth + 1,
+                      bijective_holes=bijective_holes)]
+    if left_tag == right_tag == "proj":
+        if len(left) < 4 or len(right) < 4 or left[1] != right[1] \
+                or left[2] != right[2]:
+            raise _Refuse("unsupported-fragment",
+                          "incompatible projection")
+        return ["proj", left[1], left[2],
+                _walk(left[3], right[3], holes, thetas, reuse,
+                      left_to_right, right_to_left, depth,
+                      bijective_holes=bijective_holes)]
     if left_tag not in _FIRST_ORDER or right_tag not in _FIRST_ORDER:
         raise _Refuse("unsupported-fragment",
                       f"tag {left_tag!r}/{right_tag!r} is outside the fragment")
     return _hole(left, right, holes, thetas, reuse, left_to_right,
-                 right_to_left, depth)
+                 right_to_left, depth, bijective_holes=bijective_holes)
 
 
-def anti_unify(left, right):
+def anti_unify(left, right, *, bijective_holes=False):
     """Propose one template and two substitutions, or a refusal.
 
     The same ordered mismatch in compatible contexts reuses one hole.
+    Distinct ordered mismatches get distinct holes by default, so a
+    repeated term on one side may map to different images through
+    different holes; ``bijective_holes=True`` restores the strict
+    one-term/one-image guard in both directions.
     Every hole carries an unresolved type obligation, so the proposal
     is not a certified result. Each substitution is checked by
     rebuilding the expression it came from.
@@ -205,7 +244,8 @@ def anti_unify(left, right):
     holes = []
     thetas = [{}, {}]
     try:
-        template = _walk(left, right, holes, thetas, {}, {}, {}, 0)
+        template = _walk(left, right, holes, thetas, {}, {}, {}, 0,
+                         bijective_holes=bijective_holes)
     except _Refuse as exc:
         return _refused(exc.code, exc.detail, discovered=True)
     substitutions = [dict(thetas[0]), dict(thetas[1])]

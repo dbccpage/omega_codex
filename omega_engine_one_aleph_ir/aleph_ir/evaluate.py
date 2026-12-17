@@ -92,8 +92,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 try:  # package import (normal); plain import if run as a loose script
+    from . import detect as _detect
     from . import schemas as _schemas
 except ImportError:  # pragma: no cover
+    import detect as _detect  # type: ignore
     import schemas as _schemas  # type: ignore
 
 POSITIVE = set(_schemas.POSITIVE_EVIDENCE)
@@ -246,81 +248,35 @@ def name_similarity(a: str, b: str) -> float:
 
 
 # ---------------------------------------------------------------- law shapes
-# Reimplementation of the pilot detect.py conclusion-shape logic over the
-# Export.lean tree encoding.  Syntactic leads only: hypotheses stay in the
-# tree and a shape hit does not prove a contract (spec section 3).
-def _peel(e, tag):
-    while isinstance(e, list) and e and e[0] == tag:
-        e = e[-1]
-    return e
-
-
-def _app(e):
-    args = []
-    while isinstance(e, list) and e and e[0] == "@":
-        args.append(e[2])
-        e = e[1]
-    return e, args[::-1]
-
-
-def _const_name(n) -> str:
-    parts = []
-    while n:
-        parts.append(str(n[1]))
-        n = n[0]
-    return ".".join(reversed(parts))
-
-
-def _head(e) -> str:
-    h, _ = _app(e)
-    return _const_name(h[1]) if isinstance(h, list) and h and h[0] == "c" else ""
-
-
-def _args(e, c):
-    h, a = _app(e)
-    return a if isinstance(h, list) and h and h[0] == "c" and h[1] == [None, c] else []
-
-
-def _unary(e) -> bool:
-    return (isinstance(e, list) and len(e) == 3 and e[0] == "@"
-            and bool(_head(e)) and isinstance(e[2], list) and e[2][0] == "v")
-
-
+# Law-shape detection has one owner: detect.detect_laws.  This module only
+# projects its hits onto the pilot role names the retrieval methods use;
+# it does not re-parse conclusion shapes.  Syntactic leads only: a shape
+# hit does not prove a contract (spec section 3).
 def law_roles(type_tree) -> list[tuple[str, str]]:
-    """Return [(role, operation_head)] for a theorem type tree."""
-    out: list[tuple[str, str]] = []
+    """Return [(role, operation_head)] for a theorem type tree.
+
+    Delegates to ``detect.detect_laws`` over a single synthetic theorem
+    record.  Hits with no pilot role (representative,
+    transformation_descent, certificate_validation) are skipped, and a
+    reconstruction hit counts as ``round_trip`` only when the recovered
+    side is the identity (``extra["recovered"] == "identity"``), not a
+    readout.  Duplicate (role, operation) pairs collapse, order kept.
+    """
     if not isinstance(type_tree, list):
-        return out
-    e = _peel(type_tree, "pi")
-    sides = _args(e, "Iff")
-    for eq in sides or [e]:
-        vs = _args(eq, "Eq")
-        if len(vs) != 3:
+        return []
+    hits = _detect.detect_laws(
+        [_detect.Record("", "_eval", "theorem", 0, type_tree)])
+    out: list[tuple[str, str]] = []
+    for hit in hits:
+        role = hit.pilot_role
+        if role is None:
             continue
-        _, l, r = vs
-        for a, b in ((l, r), (r, l)):
-            if not _unary(b) or not (isinstance(a, list) and a[0] == "@") or a[1] != b[1]:
-                continue
-            if sides and _unary(a) and a[2] != b[2]:
-                out.append(("classifier", _head(b)))
-                break
-            if not sides and _unary(a[2]) and a[2][2] == b[2]:
-                role = "idempotence" if a[2][1] == b[1] else "readout_invariance"
-                out.append((role, _head(b)))
-                break
-        if not sides:
-            for a, b in ((l, r), (r, l)):
-                if (isinstance(b, list) and b[0] == "v" and isinstance(a, list)
-                        and a[0] == "@" and _head(a) and _unary(a[2]) and a[2][2] == b):
-                    out.append(("round_trip", _head(a[2])))
-                _, xs = _app(a)
-                _, ys = _app(b)
-                if (_head(a) and _head(b) and len(xs) >= 2 and ys
-                        and _unary(xs[-1]) and _unary(xs[-2])
-                        and xs[-1][1] == xs[-2][1]
-                        and isinstance(b, list) and b[0] == "v"
-                        and _app(ys[-1])[1][-2:] == [xs[-2][2], xs[-1][2]]):
-                    out.append(("binary_transport", _head(b)))
+        if hit.law == "reconstruction" \
+                and hit.extra.get("recovered") != "identity":
+            continue
+        pair = (role, hit.operation)
+        if pair not in out:
+            out.append(pair)
     return out
 
 

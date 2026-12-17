@@ -76,7 +76,10 @@ from typing import Iterator, Optional
 # identifier «...» (Lean allows e.g. import Aleph.«foo-bar»).
 _COMPONENT = r"(?:«[^»\n]+»|[\w']+)"
 _MODULE_NAME = re.compile(_COMPONENT + r"(?:\." + _COMPONENT + r")*")
-_IMPORT_START = re.compile(r"^(?:(public|private)\s+)?import\b(.*)$")
+_IMPORT_START = re.compile(
+    r"^(?:(public|private)\s+)?(?:(meta)\s+)?import\b(.*)$")
+# Lean module-header keywords that may precede/accompany imports.
+_HEADER_KEYWORD = re.compile(r"^(?:prelude|module)\b")
 _TERMINAL = ("ok", "unsupported")
 
 @dataclass
@@ -191,26 +194,93 @@ def _scan_modules(rest: str) -> tuple:
     return modules, True
 
 
-def parse_import_facts(text: str) -> tuple:
+def _strip_lean_comments_by_line(text: str) -> list:
+    """Source lines with Lean comments blanked to spaces.
+
+    Nested ``/- ... -/`` block comments (including ``/--`` doc and
+    ``/-!`` module comments) and ``--`` line comments are removed, so
+    an ``import`` inside a comment is never a target.  Comment markers
+    inside a ``«...»`` quoted identifier are identifier text, not
+    comments, and are preserved verbatim.  One output line per input
+    line, so header scanning keeps its line structure.
+    """
+    lines, depth = [], 0
+    for raw in text.splitlines():
+        out, i, n, quoted = [], 0, len(raw), False
+        while i < n:
+            if depth:
+                if raw.startswith("/-", i):
+                    depth += 1
+                    i += 2
+                elif raw.startswith("-/", i):
+                    depth -= 1
+                    i += 2
+                    if not depth:
+                        out.append(" ")
+                else:
+                    i += 1
+                continue
+            if quoted:
+                out.append(raw[i])
+                if raw[i] == "»":
+                    quoted = False
+                i += 1
+                continue
+            if raw[i] == "«":
+                quoted = True
+                out.append(raw[i])
+                i += 1
+            elif raw.startswith("/-", i):
+                depth = 1
+                out.append(" ")
+                i += 2
+            elif raw.startswith("--", i):
+                out.append(" ")
+                break
+            else:
+                out.append(raw[i])
+                i += 1
+        lines.append("".join(out))
+    return lines
+
+
+def parse_import_facts(text: str, *, lean_header_only: bool = True) -> tuple:
     """``(targets, modifiers, anomaly_count)`` for one source text.
 
     ``targets`` is the sorted unique module list. ``import all Foo``
-    records ``Foo`` and modifier ``all``. ``public`` and ``private``
-    are modifiers too. A plain import and ``import all`` of the same
-    target merge to ``["all"]``. Several modules on one import line are
-    each a target. A line that begins as an import and does not finish
-    as modules plus an optional ``--`` comment adds one anomaly and no
-    target. Modifiers are not an input to ``dep-fp/v1``.
+    records ``Foo`` and modifier ``all``. ``public``, ``private`` and
+    ``meta`` are modifiers too. A plain import and ``import all`` of
+    the same target merge to ``["all"]``. Several modules on one
+    import line are each a target. A line that begins as an import
+    and does not finish as modules plus an optional ``--`` comment
+    adds one anomaly and no target. Modifiers are not an input to
+    ``dep-fp/v1``.
+
+    Comments are stripped first (nested block comments included), so
+    imports named in docstrings/comments are not targets.  With
+    ``lean_header_only`` (the Lean default) scanning stops at the
+    first non-header line: only blank/comment lines, ``prelude``,
+    ``module`` and import lines belong to the header, so an
+    ``import``-shaped line in a body or string is not a target.
+    Non-Lean side files pass ``lean_header_only=False`` and keep the
+    full-text scan.
     """
     found, modifiers, anomalies = set(), {}, 0
-    for line in text.splitlines():
-        match = _IMPORT_START.match(line.strip())
+    for line in _strip_lean_comments_by_line(text):
+        stripped = line.strip()
+        if not stripped or _HEADER_KEYWORD.match(stripped):
+            continue
+        match = _IMPORT_START.match(stripped)
         if not match:
+            if lean_header_only:
+                break
             continue
         mods = set()
         if match.group(1):
             mods.add(match.group(1))
-        modules, ok = _scan_modules(match.group(2))
+        if match.group(2):
+            mods.add(match.group(2))
+        modules, ok = _scan_modules(match.group(3))
         if modules and modules[0] == "all" and len(modules) > 1:
             mods.add("all")
             modules = modules[1:]
@@ -785,7 +855,7 @@ class Inventory:
         that graph and are not a fingerprint input.
         """
         targets, modifiers, anomalies = parse_import_facts(
-            data.decode("utf-8", "replace"))
+            data.decode("utf-8", "replace"), lean_header_only=is_lean)
         if is_lean:
             graph, side = targets, []
         else:
