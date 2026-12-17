@@ -1819,13 +1819,15 @@ def routeGBQNF {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
     | some α => if K.d0 α = ω then .Repair else .Invalidate
     | none => .Escalate
 
--- DRAFT | theorem gbqnf_exact_witness_repairs {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
---     (K : CochainComplex C0 C1 C2) (ω : C1) (α : C0)
---     (hnz : ω ≠ K.zero1) (hex : K.d0 α = ω) :
---     routeGBQNF K ω (some α) = .Repair := by
---   unfold routeGBQNF
---   have hclosed : K.d1 ω = K.zero2 := cochain_exact_implies_closed K ω ⟨α, hex⟩
---   rw [if_neg hnz, if_neg (fun h => h hclosed), if_pos hex]
+theorem gbqnf_exact_witness_repairs {C0 C1 C2 : Type} [DecidableEq C1] [DecidableEq C2]
+    (K : CochainComplex C0 C1 C2) (ω : C1) (α : C0) (hnz : ω ≠ K.zero1) :
+    routeGBQNF K ω (some α) = .Repair ↔ K.d0 α = ω := by
+  by_cases h : K.d0 α = ω
+  · have closed : K.d1 ω = K.zero2 := cochain_exact_implies_closed K ω ⟨α, h⟩
+    simp [routeGBQNF, hnz, closed, h]
+  · by_cases c : K.d1 ω = K.zero2 <;> simp [routeGBQNF, hnz, h, c]
+
+#print axioms gbqnf_exact_witness_repairs
 
 /-  **`nf.ai.ascnf` (`ASCNF`)**. -/
 inductive RouteASCNF where
@@ -1968,63 +1970,42 @@ private theorem hodge_sub_eq_zero_iff {C0 C1 C2 : Type}
   exact h1
 
 /-  **DHNF Orthogonal Decomposition Uniqueness Theorem**. -/
--- DRAFT | theorem dhnf_decomposition_unique {C0 C1 C2 : Type}
---     (H : HodgeComplex C0 C1 C2)
---     (p1 p2 : C0) (h1 h2 : C1) (q1 q2 : C2)
---     (hh1 : H.IsHarmonic h1) (hh2 : H.IsHarmonic h2)
---     (heq : H.add1 (H.add1 (H.d0 p1) h1) (H.d1star q1) =
---            H.add1 (H.add1 (H.d0 p2) h2) (H.d1star q2)) :
---     H.d0 p1 = H.d0 p2 ∧ h1 = h2 ∧ H.d1star q1 = H.d1star q2 := by
---   let e1 := H.d0 p1; let e2 := H.d0 p2
---   let s1 := H.d1star q1; let s2 := H.d1star q2
---   have hdot : ∀ w : C1,
---       H.ip1 e1 w + H.ip1 h1 w + H.ip1 s1 w = H.ip1 e2 w + H.ip1 h2 w + H.ip1 s2 w := by
---     intro w
---     have h0 := congrArg (fun v => H.ip1 v w) heq
---     rw [H.ip1_add_left, H.ip1_add_left, H.ip1_add_left, H.ip1_add_left] at h0
---     exact h0
---   have he : e1 = e2 := by
---     let de := H.d0 (H.sub0 p1 p2)
---     have hde_eq : de = H.add1 e1 (H.neg1 e2) := H.d0_sub p1 p2
---     have hd := hdot de
---     have hh1d : H.ip1 h1 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_harmonic H _ h1 hh1
---     have hh2d : H.ip1 h2 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_harmonic H _ h2 hh2
---     have hs1d : H.ip1 s1 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_coexact H _ q1
---     have hs2d : H.ip1 s2 de = 0 := by rw [H.ip1_symm]; exact hodge_exact_ortho_coexact H _ q2
---     rw [hh1d, hh2d, hs1d, hs2d] at hd
---     have hsplit : H.ip1 (H.add1 e1 (H.neg1 e2)) de = H.ip1 e1 de - H.ip1 e2 de := by
---       rw [H.ip1_add_left, H.ip1_neg_left]; omega
---     rw [← hde_eq] at hsplit
---     have hnorm : H.ip1 de de = 0 := by omega
---     exact hodge_sub_eq_zero_iff H e1 e2 (hde_eq.symm.trans (H.ip1_posdef de hnorm))
---   have hs : s1 = s2 := by
---     let ds := H.d1star (H.sub2 q1 q2)
---     have hds_eq : ds = H.add1 s1 (H.neg1 s2) := H.d1star_sub q1 q2
---     have hd := hdot ds
---     have he1d : H.ip1 e1 ds = 0 := hodge_exact_ortho_coexact H p1 _
---     have he2d : H.ip1 e2 ds = 0 := hodge_exact_ortho_coexact H p2 _
---     have hh1d : H.ip1 h1 ds = 0 := by rw [H.ip1_symm]; exact hodge_coexact_ortho_harmonic H _ h1 hh1
---     have hh2d : H.ip1 h2 ds = 0 := by rw [H.ip1_symm]; exact hodge_coexact_ortho_harmonic H _ h2 hh2
---     rw [he1d, he2d, hh1d, hh2d] at hd
---     have hsplit : H.ip1 (H.add1 s1 (H.neg1 s2)) ds = H.ip1 s1 ds - H.ip1 s2 ds := by
---       rw [H.ip1_add_left, H.ip1_neg_left]; omega
---     rw [← hds_eq] at hsplit
---     have hnorm : H.ip1 ds ds = 0 := by omega
---     exact hodge_sub_eq_zero_iff H s1 s2 (hds_eq.symm.trans (H.ip1_posdef ds hnorm))
---   have hh : h1 = h2 := by
---     have hsum : H.add1 (H.add1 e1 h1) s1 = H.add1 (H.add1 e1 h2) s1 := by
---       change H.add1 (H.add1 (H.d0 p1) h1) (H.d1star q1) =
---              H.add1 (H.add1 (H.d0 p1) h2) (H.d1star q1)
---       rw [heq]; dsimp [e1, e2, s1, s2] at he hs; rw [he, hs]
---     have h2' : H.add1 e1 h1 = H.add1 e1 h2 := by
---       have hc := congrArg (fun z => H.add1 z (H.neg1 s1)) hsum
---       rw [H.add1_assoc, H.add1_assoc, H.add1_neg, H.add1_zero, H.add1_zero] at hc
---       exact hc
---     have hc2 := congrArg (fun z => H.add1 z (H.neg1 e1)) h2'
---     rw [H.add1_comm e1 h1, H.add1_comm e1 h2, H.add1_assoc, H.add1_assoc,
---         H.add1_neg, H.add1_zero, H.add1_zero] at hc2
---     exact hc2
---   exact ⟨he, hh, hs⟩
+theorem dhnf_decomposition_unique {C0 C1 C2 : Type}
+    (H : HodgeComplex C0 C1 C2)
+    (p1 p2 : C0) (h1 h2 : C1) (q1 q2 : C2)
+    (hh1 : H.IsHarmonic h1) (hh2 : H.IsHarmonic h2)
+    (heq : H.add1 (H.add1 (H.d0 p1) h1) (H.d1star q1) =
+           H.add1 (H.add1 (H.d0 p2) h2) (H.d1star q2)) :
+    H.d0 p1 = H.d0 p2 ∧ h1 = h2 ∧ H.d1star q1 = H.d1star q2 := by
+  have dot (w : C1) := congrArg (fun v => H.ip1 v w) heq
+  have separate (x y w : C1) (hw : w = H.add1 x (H.neg1 y))
+      (h : H.ip1 x w = H.ip1 y w) : x = y := by
+    apply hodge_sub_eq_zero_iff H
+    rw [← hw]
+    apply H.ip1_posdef
+    calc
+      H.ip1 w w = H.ip1 (H.add1 x (H.neg1 y)) w := congrArg (fun v => H.ip1 v w) hw
+      _ = 0 := by rw [H.ip1_add_left, H.ip1_neg_left, h]; omega
+  have e : H.d0 p1 = H.d0 p2 := by
+    apply separate _ _ _ (H.d0_sub p1 p2)
+    have h := dot (H.d0 (H.sub0 p1 p2))
+    simp only [H.ip1_add_left, H.ip1_symm h1, H.ip1_symm h2, H.ip1_symm (H.d1star _),
+      hodge_exact_ortho_harmonic H _ _ hh1, hodge_exact_ortho_harmonic H _ _ hh2,
+      hodge_exact_ortho_coexact, Int.add_zero] at h
+    exact h
+  have c : H.d1star q1 = H.d1star q2 := by
+    apply separate _ _ _ (H.d1star_sub q1 q2)
+    have h := dot (H.d1star (H.sub2 q1 q2))
+    simp only [H.ip1_add_left, H.ip1_symm h1, H.ip1_symm h2,
+      hodge_coexact_ortho_harmonic H _ _ hh1, hodge_coexact_ortho_harmonic H _ _ hh2,
+      hodge_exact_ortho_coexact, Int.zero_add] at h
+    exact h
+  refine ⟨e, separate h1 h2 _ rfl ?_, c⟩
+  have h := dot (H.add1 h1 (H.neg1 h2))
+  simp only [H.ip1_add_left, e, c] at h
+  omega
+
+#print axioms dhnf_decomposition_unique
 
 /-  **`nf.coda.tsnf` (`TSNF`)**. -/
 def isStrictlyAscending : List Nat → Bool

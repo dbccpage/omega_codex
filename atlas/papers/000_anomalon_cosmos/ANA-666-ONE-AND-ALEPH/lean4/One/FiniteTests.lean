@@ -209,7 +209,7 @@ theorem orderBound (xs : List (Nat × (Bool × Bool × Bool))) :
     weighted (fun r => guesses r.2.1 r.2.2) xs ≤ mass xs * 6 := by
   apply bound
   rintro ⟨_,a,b⟩
-  cases a <;> cases b <;> decide
+  cases a <;> cases b <;> decide +revert
 
 -- The strategy contraction is independently expanded in check_rounds.py.
 -- For task false A guesses y, for true B guesses x.
