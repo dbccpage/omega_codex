@@ -76,10 +76,10 @@
     }
   ],
   "summary": {
-    "total_files": 812,
-    "total_lines": 279225,
-    "total_theorems": 16615,
-    "total_defs": 8812,
+    "total_files": 813,
+    "total_lines": 279281,
+    "total_theorems": 16621,
+    "total_defs": 8814,
     "total_sorry": 0,
     "total_custom_axioms": 0,
     "exact_duplicate_clusters": 0,
@@ -87,14 +87,14 @@
     "drifted_stem_forks": 0,
     "classical_files_count": 18,
     "mathlib_files_count": 2,
-    "formal_internal_import_edges": 1572,
+    "formal_internal_import_edges": 1573,
     "external_import_edges": 243,
-    "internal_section_edges": 1084,
+    "internal_section_edges": 1085,
     "unresolved_imports": 15,
     "toolchain_imports": 50,
     "outside_aleph_file_imports": 178,
     "ambiguous_external_imports": 1,
-    "in_aggregate_closure": 687,
+    "in_aggregate_closure": 688,
     "outside_aggregate_closure": [
       "fm/lean/Aleph/0.2.4.0.1.ClosureContinuation.lean",
       "fm/lean/Aleph/0.2.4.0.14.ReadingFClasses.lean",
@@ -257,15 +257,15 @@
         "in_aggregate_closure": 1
       },
       "Reading addresses": {
-        "files": 796,
-        "lines": 272665,
-        "theorems": 16288,
-        "defs": 8608,
+        "files": 797,
+        "lines": 272721,
+        "theorems": 16294,
+        "defs": 8610,
         "sorry": 0,
         "custom_axioms": 0,
         "classical_files": 18,
         "mathlib_files": 2,
-        "in_aggregate_closure": 680
+        "in_aggregate_closure": 681
       },
       "Woland": {
         "files": 12,
@@ -282,14 +282,14 @@
     "topological_checks": {
       "file_import_dag": {
         "acyclic": true,
-        "node_count": 812,
-        "visited_count": 812,
+        "node_count": 813,
+        "visited_count": 813,
         "cycle_nodes": []
       },
       "aleph_section_dag": {
         "acyclic": true,
-        "node_count": 796,
-        "visited_count": 796,
+        "node_count": 797,
+        "visited_count": 797,
         "cycle_nodes": []
       }
     }
@@ -300,11 +300,12 @@
       "name": "No-Thing-Ness <> & Pre-Genesis",
       "focus": "Empty mark <>, ends, d2/oneOcc, UniqueFibers",
       "color": "#38bdf8",
-      "files": 75,
-      "theorems": 1410,
-      "lines": 20689,
+      "files": 76,
+      "theorems": 1416,
+      "lines": 20745,
       "sorry": 0,
       "aleph_sections": [
+        "0.0.0.0.0",
         "0.0.0.0.0",
         "0.0.0.0.1",
         "0.0.0.0.2",
@@ -366,7 +367,7 @@
         "1.0.0.0.8",
         "1.0.0.0.9"
       ],
-      "aleph_theorems": 1083
+      "aleph_theorems": 1089
     },
     {
       "rung": "R1",
@@ -2154,7 +2155,7 @@
     ]
   },
   "tree": {
-    "name": "Aleph (812 Lean modules)",
+    "name": "Aleph (813 Lean modules)",
     "children": [
       {
         "name": "R0: No-Thing-Ness <> & Pre-Genesis",
@@ -2195,16 +2196,25 @@
             ]
           },
           {
-            "name": "Reading addresses (60 files)",
+            "name": "Reading addresses (61 files)",
             "children": [
               {
                 "name": "0.0.0.0.0.Mark.lean",
                 "id": "Aleph.«0.0.0.0.0.Mark»",
-                "lines": 77,
-                "theorems": 7,
+                "lines": 86,
+                "theorems": 8,
                 "lifecycle": "active",
                 "path": "fm/lean/Aleph/0.0.0.0.0.Mark.lean",
-                "section_id": "aleph:sec_0.0.0.0.0"
+                "section_id": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»"
+              },
+              {
+                "name": "0.0.0.0.0.PreMark.lean",
+                "id": "Aleph.«0.0.0.0.0.PreMark»",
+                "lines": 47,
+                "theorems": 5,
+                "lifecycle": "active",
+                "path": "fm/lean/Aleph/0.0.0.0.0.PreMark.lean",
+                "section_id": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.PreMark»"
               },
               {
                 "name": "0.0.0.0.1.Relation.lean",
@@ -10072,10 +10082,10 @@
       "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.0.0.0.0, branch 0.",
       "pkg_scope": "fm/lean",
       "lifecycle": "active",
-      "norm_sha16": "6382bd1946e925a3",
+      "norm_sha16": "a264269e4e5d0fa2",
       "path": "fm/lean/Aleph/0.0.0.0.0.Mark.lean",
-      "lines": 77,
-      "theorem_count": 7,
+      "lines": 86,
+      "theorem_count": 8,
       "def_count": 1,
       "abbrev_count": 2,
       "opaque_count": 0,
@@ -10085,13 +10095,15 @@
       "instance_count": 0,
       "example_count": 0,
       "custom_axiom_count": 0,
-      "print_axioms_count": 7,
+      "print_axioms_count": 8,
       "sorry_count": 0,
       "ctor_admit_count": 0,
       "uses_classical": false,
       "uses_mathlib": false,
       "prelude": false,
-      "imports": [],
+      "imports": [
+        "Aleph.«0.0.0.0.0.PreMark»"
+      ],
       "namespaces": [
         "Aleph.EmptyCarrier",
         "Aleph.Mark"
@@ -10109,68 +10121,169 @@
           "kind": "abbrev",
           "name": "Presentation",
           "visibility": "public",
-          "line": 23
+          "line": 25
         },
         {
           "kind": "theorem",
           "name": "nothing_required",
           "visibility": "public",
-          "line": 26
+          "line": 28
         },
         {
           "kind": "theorem",
           "name": "no_witness",
           "visibility": "public",
-          "line": 30
+          "line": 32
         },
         {
           "kind": "theorem",
           "name": "no_report_in_empty_expr",
           "visibility": "public",
-          "line": 34
+          "line": 36
         },
         {
           "kind": "theorem",
           "name": "empty_list_holds_no_report",
           "visibility": "public",
-          "line": 39
+          "line": 41
         },
         {
           "kind": "abbrev",
           "name": "Presentation",
           "visibility": "public",
-          "line": 51
+          "line": 53
         },
         {
           "kind": "def",
           "name": "token",
           "visibility": "public",
-          "line": 54
+          "line": 56
         },
         {
           "kind": "theorem",
           "name": "token_unique",
           "visibility": "public",
-          "line": 57
+          "line": 59
         },
         {
           "kind": "theorem",
           "name": "no_two_cases",
           "visibility": "public",
-          "line": 63
+          "line": 65
         },
         {
           "kind": "theorem",
           "name": "presentation_not_empty_carrier",
           "visibility": "public",
-          "line": 67
+          "line": 69
+        },
+        {
+          "kind": "theorem",
+          "name": "only_read",
+          "visibility": "public",
+          "line": 80
         }
       ],
       "in_aggregate_closure": true,
       "reading_address": "0.0.0.0.0",
       "address_branch": "0",
-      "section_id": "aleph:sec_0.0.0.0.0",
+      "section_id": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»",
       "prose_section_id": "aleph:sec_3A"
+    },
+    {
+      "id": "Aleph.«0.0.0.0.0.PreMark»",
+      "label": "0.0.0.0.0.PreMark.lean",
+      "stem": "0.0.0.0.0.PreMark",
+      "pillar": "Aleph",
+      "subgroup": "Reading addresses",
+      "rung": "R0",
+      "rung_rule": "Second component of the reading address, using the cosmos_dag branch map. Address 0.0.0.0.0, branch 0.",
+      "pkg_scope": "fm/lean",
+      "lifecycle": "active",
+      "norm_sha16": "75be2d649e46182f",
+      "path": "fm/lean/Aleph/0.0.0.0.0.PreMark.lean",
+      "lines": 47,
+      "theorem_count": 5,
+      "def_count": 2,
+      "abbrev_count": 1,
+      "opaque_count": 0,
+      "structure_count": 0,
+      "class_count": 0,
+      "inductive_count": 0,
+      "instance_count": 0,
+      "example_count": 0,
+      "custom_axiom_count": 0,
+      "print_axioms_count": 4,
+      "sorry_count": 0,
+      "ctor_admit_count": 0,
+      "uses_classical": false,
+      "uses_mathlib": false,
+      "prelude": false,
+      "imports": [],
+      "namespaces": [
+        "Aleph.PreMark"
+      ],
+      "sample_theorems": [
+        "atSlot_natural",
+        "representation",
+        "possible",
+        "noAnonymousChoice",
+        "no_empty_reader"
+      ],
+      "declarations": [
+        {
+          "kind": "abbrev",
+          "name": "Read",
+          "visibility": "public",
+          "line": 13
+        },
+        {
+          "kind": "def",
+          "name": "Natural",
+          "visibility": "public",
+          "line": 15
+        },
+        {
+          "kind": "def",
+          "name": "atSlot",
+          "visibility": "public",
+          "line": 18
+        },
+        {
+          "kind": "theorem",
+          "name": "atSlot_natural",
+          "visibility": "public",
+          "line": 20
+        },
+        {
+          "kind": "theorem",
+          "name": "representation",
+          "visibility": "public",
+          "line": 23
+        },
+        {
+          "kind": "theorem",
+          "name": "possible",
+          "visibility": "public",
+          "line": 27
+        },
+        {
+          "kind": "theorem",
+          "name": "noAnonymousChoice",
+          "visibility": "public",
+          "line": 35
+        },
+        {
+          "kind": "theorem",
+          "name": "no_empty_reader",
+          "visibility": "public",
+          "line": 40
+        }
+      ],
+      "in_aggregate_closure": true,
+      "reading_address": "0.0.0.0.0",
+      "address_branch": "0",
+      "section_id": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.PreMark»"
     },
     {
       "id": "Aleph.«0.0.0.0.1.Relation»",
@@ -215193,18 +215306,32 @@
   ],
   "aleph_sections": [
     {
-      "id": "aleph:sec_0.0.0.0.0",
+      "id": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»",
       "module_id": "Aleph.«0.0.0.0.0.Mark»",
       "section_no": "0.0.0.0.0",
       "title": "Mark",
       "file": "fm/lean/Aleph/0.0.0.0.0.Mark.lean",
       "line_start": 1,
-      "line_end": 77,
+      "line_end": 86,
       "rung": "R0",
       "address_branch": "0",
-      "theorem_count": 7,
-      "lines": 77,
+      "theorem_count": 8,
+      "lines": 86,
       "prose_section_id": "aleph:sec_3A"
+    },
+    {
+      "id": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.PreMark»",
+      "module_id": "Aleph.«0.0.0.0.0.PreMark»",
+      "section_no": "0.0.0.0.0",
+      "title": "PreMark",
+      "file": "fm/lean/Aleph/0.0.0.0.0.PreMark.lean",
+      "line_start": 1,
+      "line_end": 47,
+      "rung": "R0",
+      "address_branch": "0",
+      "theorem_count": 5,
+      "lines": 47,
+      "prose_section_id": null
     },
     {
       "id": "aleph:sec_0.0.0.0.1",
@@ -229262,6 +229389,12 @@
         "import_name": "Aleph.Woland.Operads.Planar"
       },
       {
+        "from": "Aleph.«0.0.0.0.0.PreMark»",
+        "to": "Aleph.«0.0.0.0.0.Mark»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.0.0.0.PreMark»"
+      },
+      {
         "from": "Aleph.«0.0.0.0.0.Mark»",
         "to": "Aleph.«0.0.0.0.1.Relation»",
         "kind": "lean_import",
@@ -235774,7 +235907,13 @@
     ],
     "internal_section": [
       {
-        "from": "aleph:sec_0.0.0.0.0",
+        "from": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.PreMark»",
+        "to": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»",
+        "kind": "lean_import",
+        "import_name": "Aleph.«0.0.0.0.0.PreMark»"
+      },
+      {
+        "from": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»",
         "to": "aleph:sec_0.0.0.0.1",
         "kind": "lean_import",
         "import_name": "Aleph.«0.0.0.0.0.Mark»"
@@ -235798,7 +235937,7 @@
         "import_name": "Aleph.«0.0.0.0.3.Obstruction»"
       },
       {
-        "from": "aleph:sec_0.0.0.0.0",
+        "from": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»",
         "to": "aleph:sec_0.0.0.0.6",
         "kind": "lean_import",
         "import_name": "Aleph.«0.0.0.0.0.Mark»"
@@ -236050,7 +236189,7 @@
         "import_name": "Aleph.«0.0.0.0.1.Relation»"
       },
       {
-        "from": "aleph:sec_0.0.0.0.0",
+        "from": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»",
         "to": "aleph:sec_0.1.1.2.0",
         "kind": "lean_import",
         "import_name": "Aleph.«0.0.0.0.0.Mark»"
@@ -236062,7 +236201,7 @@
         "import_name": "Aleph.«0.1.1.1.0.TallyArithmetic»"
       },
       {
-        "from": "aleph:sec_0.0.0.0.0",
+        "from": "aleph:sec_0.0.0.0.0:Aleph.«0.0.0.0.0.Mark»",
         "to": "aleph:sec_0.1.1.3.0",
         "kind": "lean_import",
         "import_name": "Aleph.«0.0.0.0.0.Mark»"

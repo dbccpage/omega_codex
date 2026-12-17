@@ -1,3 +1,5 @@
+import Aleph.«0.0.0.0.0.PreMark»
+
 /-!
 # Aleph.Mark — inhabited one-token presentation
 
@@ -73,5 +75,12 @@ theorem presentation_not_empty_carrier :
 #print axioms presentation_not_empty_carrier
 #print axioms Aleph.EmptyCarrier.nothing_required
 #print axioms Aleph.EmptyCarrier.no_witness
+
+/-- A named slot is supplied here. Uniform reading can now specialize. -/
+theorem only_read (r : PreMark.Read Presentation) (h : PreMark.Natural r)
+    (X : Type) (a : Presentation → X) : r X a = a token :=
+  (PreMark.representation r h X a).trans (congrArg a (token_unique _ _))
+
+#print axioms only_read
 
 end Aleph.Mark
