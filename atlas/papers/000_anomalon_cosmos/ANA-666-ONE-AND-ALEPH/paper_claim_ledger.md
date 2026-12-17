@@ -157,7 +157,7 @@ Historical source: `paper_aleph_claim_ledger.md` (pinned main revision `012d37ac
 
 #### Related research (no claim promotion)
 
-The [joint ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses C03–C05 and C14 to distinguish information loss, recovery, and constructive repair. The existence and licensing of a successful extension remain open; no new theorem or check receipt is entered here.
+The [joint ONE / Aleph / two-rule experiment](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses C03–C05 and C14 to distinguish information loss, recovery, and constructive repair. The existence and licensing of a successful extension remain open; no new theorem or check receipt is entered here.
 
 ## Part III: Aleph IR
 
@@ -183,7 +183,7 @@ Historical source: `paper_aleph_ir_claim_ledger.md` (pinned main revision `012d3
 
 #### Related research (no claim promotion)
 
-The [joint ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses AIR-C01 as its continuation gate. This adds no resolver coverage, Lean receipt, or IR equivalence claim.
+The [joint ONE / Aleph / two-rule experiment](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses AIR-C01 as its continuation gate. This adds no resolver coverage, Lean receipt, or IR equivalence claim.
 
 ## Cross-system integration (2026-12-16)
 
@@ -192,3 +192,16 @@ The [joint ONE / Aleph / two-rule experiment](../../../../experiments/900_one_al
 | SG-AIR-01 | A partial step that refuses on one state and succeeds on another separates their IR-3 futures. Equal current reports then give an IR-1 decoder obstruction. | ELABORATED (Lean 4.35.0) | `AlephIR.SymbolGame.refusal_blocks_merge`, `refusal_blocks_decoder`; no axioms reported for either | Pinned Lean 4.33.0 replay |
 | SG-AIR-02 | Typed partial section descent refuses exactly outside the section image. | ELABORATED (Lean 4.35.0) | `AlephIR.SymbolGame.PartialSection.refuses_iff`; no axioms reported | Bind concrete cross-package carriers |
 | SG-AIR-03 | The Symbol Game's 182 original grammar examples retain their expected answers under an explicit bounded recognizer. | CHECKED (Lean 4.35.0) | `SymbolGame.Grammar.cases`, `mismatches`, guards in `GrammarRewriting.lean` | Pinned toolchain replay; completeness and a sufficient fuel bound for all inputs |
+
+
+## Part IV. Recovery and repair
+
+**Question.** What survives the consolidation of the [source experiment](https://github.com/dbccpage/omega_codex/tree/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph)?
+
+**Terms.** G1 separates capacity and permission, G2 separates answers and generation, and G3 protects future observations.
+
+**Result.** [Part IV](paper.md#part-iv-recovery-construction-and-stable-use) retains the source claim identifiers. R02 refutes support membership alone. Q09 refutes transitivity of projected edges. Q10 refutes an implication from lawful levels to EK. T03 covers five paths only.
+
+**Evidence.** The [entry point](lean4/One.lean) requests dependencies for all 74 source theorem counterparts. Independent arithmetic checks matched both extension sequences through eight and all 25 path pairs for three readouts.
+
+**Limit.** The combined Lean build is unverified. Q13, the T01 bound and T02 classification remain open. The archived model discussion supplies no empirical or general impossibility result.

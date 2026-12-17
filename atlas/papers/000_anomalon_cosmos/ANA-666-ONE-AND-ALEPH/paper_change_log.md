@@ -6,6 +6,8 @@ The three historical change streams are grouped by component; their original dat
 
 2026-12-16: Consolidated the three manuscripts, ledgers and change logs, and added the explicit partial-rewrite observation boundary.
 
+2026-12-17 — Integrated the six standalone Lean sources by reusing existing proofs, restoring missing results and extending the finite replay. Added [Part IV](paper.md#part-iv-recovery-construction-and-stable-use) and pinned the experimental provenance before retiring the source directory. The combined Lean 4.33.0 build remains unverified.
+
 ## Part I: One
 
 Historical source: `paper_change_log.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).

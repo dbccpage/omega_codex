@@ -48,9 +48,9 @@ The suite checks the twelve encoding exposure counts, Cosmos and history witness
 3. **Narrowest defensible claim.** On these terms the saying is not an encoding, and the checked host statements do not produce one.
 4. **Not done.** The Python mirror is not a proof translation, and its selected replay checks do not establish equivalence for all inputs.
 
-## Related experiment
+## Recovery and repair
 
-The [consolidated ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/README.md) investigates post-admission repair and normal forms. Its supplied-domain constructions do not add a consequence to the saying or change this paper's claim ledger.
+[Part IV](paper.md#part-iv-recovery-construction-and-stable-use) gives the source map and counterexamples. [Consolidation.lean](lean4/One/Consolidation.lean) extends the existing proofs. Run `lake build One` followed by `lake env lean --run One.lean` in `lean4` for the combined audit and finite replay.
 
 ## Symbol Game interface
 
