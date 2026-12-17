@@ -22,7 +22,7 @@ From the repository root with CPython 3.12.12 and Lean 4.33.0 (d8b18978322de05a8
 
 ```powershell
 Get-ChildItem experiments/900_one_aleph/*.lean | ForEach-Object { lean $_.FullName; if ($LASTEXITCODE) { throw $_.Name } }
-python3.12 -B -m unittest discover -s fm/aleph_ir/tests -p test_component_boundary.py
+python3.12 -B -m unittest discover -s omega_engine_one_aleph_ir/tests -p test_component_boundary.py
 Push-Location atlas/papers/000_anomalon_cosmos/ANA-668-ALEPH/code
 python3.12 -B -c "import test_observation_construction as t; print([f() or k for k,f in vars(t).items() if k.startswith('test_')])"
 Pop-Location

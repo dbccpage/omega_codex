@@ -20,7 +20,7 @@ authority_effect: "None"
 
 Aleph, in this paper, is the Lean layer. The reusable mathematics for the cosmos papers lives in `fm/lean/Aleph`, and the aggregate import is `fm/lean/Aleph.lean`. This manuscript explains that layer. It does not own a second cosmos. Reading order is not a proof dependency. The earlier papers remain the accounts of their own bands: [cosmos index](../README.md).
 
-Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat is [ANA-667-ALEPH-IR](../ANA-667-ALEPH-IR/paper.md), the Python package `fm/aleph_ir`, and the Rust package `src/aleph/ir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
+Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat is [ANA-667-ALEPH-IR](../ANA-667-ALEPH-IR/paper.md), the Python package `omega_engine_one_aleph_ir`, and the Rust package `src/aleph/ir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
 
 ## 1. How this draft was checked
 
@@ -125,7 +125,7 @@ Each claim below uses the five fields of an active claim. Status names in the le
 
 ### ALEPH-C01. The Lean layer and the seats under it
 
-1. **Statement.** The Lean layer accounted for here is `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`. Normal forms have a first Lean seat at `fm/lean/NormalForms`. IR has a first seat in ANA-667, `fm/aleph_ir`, and `src/aleph/ir`. Further normal-form layers and further IR layers remain to be built under this Lean layer.
+1. **Statement.** The Lean layer accounted for here is `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`. Normal forms have a first Lean seat at `fm/lean/NormalForms`. IR has a first seat in ANA-667, `omega_engine_one_aleph_ir`, and `src/aleph/ir`. Further normal-form layers and further IR layers remain to be built under this Lean layer.
 2. **Holds On (Terms).** The survey revision, the import line of `NormalFormsCore.lean`, and the absence of a `NormalForms` import in `Aleph.lean`, as checked by search in this pass.
 3. **Discharges / Extends.** Replaces the v0.0.0.1 sentence that the package supported no mathematical claim.
 4. **Counterexamples / Excluded Scope.** `countermodel:` ANA-667 still records the λ=0 claim that a scorer always minimizes at the quotient as conjectured in that paper. `obstructs:` reading a conjecture of ANA-667, or a theorem of `NormalForms`, as a theorem of the Aleph aggregate.

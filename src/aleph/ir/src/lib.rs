@@ -1,4 +1,4 @@
-//! Production Rust for the Aleph IR application in `fm/aleph_ir`.
+//! Production Rust for the Aleph IR application in `omega_engine_one_aleph_ir`.
 //!
 //! AuthorityEffect: None.
 //!
