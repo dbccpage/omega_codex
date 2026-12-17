@@ -8,11 +8,11 @@ The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), 
 
 The Lift. Forget. notes were copied into `paper.md`, section Carried external statements, and then removed. The copy lists 52 Lean declarations, all written with the keyword `theorem`, the prose headings that restate them, and two citations (Zorn's Lemma, Lambek's lemma). Status `UNCOMPILED_EXTERNAL`. They are not premises of the reading. The ledger is [paper_claim_ledger.md](paper_claim_ledger.md).
 
-A later query, [docs/fugu_one_residue_prompt.md](docs/fugu_one_residue_prompt.md), asked what remains of those seven shapes after every refused clause is deleted. The reply, [docs/fugu_one_residue_reply.md](docs/fugu_one_residue_reply.md), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
+A later query, `docs/fugu_one_residue_prompt.md` (historical; not in the current tree), asked what remains of those seven shapes after every refused clause is deleted. The reply, `docs/fugu_one_residue_reply.md` (historical; not in the current tree), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
 
-`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration is [lean4/LaterDemand.lean](lean4/LaterDemand.lean). It is not a consequence of the saying, and it is not one of the twelve host readings.
+`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration now lives in [lean4/One/Core.lean](lean4/One/Core.lean) as `One.Kernel.every_binary_demand_factors_iff_injective` (absorbed from the former standalone `lean4/LaterDemand.lean`). It is not a consequence of the saying, and it is not one of the twelve host readings.
 
-`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full [original research transcript](docs/one_ring_to_rule_them_all.md) (prompt, five model responses, and review) is preserved verbatim inside this package, relocated from the former `_ow/` path. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
+`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full original research transcript (historical `docs/one_ring_to_rule_them_all.md`, blob `2771226359b478b04dde948fd21dc12a8d2578f6`; not in the current tree) (prompt, five model responses, and review) was preserved verbatim, relocated from the former `_ow/` path; it is not in the current tree and its evidence status is downgraded accordingly. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
 
 ## Checks
 
@@ -23,7 +23,14 @@ lake build One
 lake env lean -DwarningAsError=true One.lean
 ```
 
-Both commands exit 0. The `#print axioms` census uses only Lean's standard `propext`, `Classical.choice`, and `Quot.sound`; no `sorryAx` or custom axioms were reported.
+Historical receipt only: both commands exited 0 on the earlier tree. That
+claim does **not** cover the current combined tree — the combined Lean
+4.33.0 build is unverified pending a fresh pinned replay, as the claim
+ledger and change log record. (This resolves the former contradiction
+between this README and the ledger in favour of the ledger.) The historical
+`#print axioms` census used only Lean's standard `propext`,
+`Classical.choice`, and `Quot.sound`; no `sorryAx` or custom axioms were
+reported then.
 
 Python finite checks, from the `code` directory:
 
@@ -54,4 +61,4 @@ The suite checks the twelve encoding exposure counts, Cosmos and history witness
 
 ## Symbol Game interface
 
-The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/lean/GrammarRewriting.lean). The new declarations were checked using the locally available Lean 4.35.0; a pinned 4.33.0 check remains open.
+The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). The new declarations were checked using the locally available Lean 4.35.0 only; the package toolchain pin is 4.33.0 (`lean4/lean-toolchain`), and a pinned 4.33.0 replay remains open. Do not cite SG-AIR-01..03 as 4.33.0 evidence.

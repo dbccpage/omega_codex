@@ -1,4 +1,4 @@
-# ANA-666 differential ledger (skeleton, Worker A)
+# ANA-666 differential ledger
 
 AuthorityEffect: None. Actions: KEEP / STRENGTHEN / GENERALIZE / INTEGRATE /
 REFUTE / REJECT / DEFER. Relationship is statement-level where read;
@@ -109,3 +109,33 @@ target unless a path is given. Evidence class in Value: [kernel-historical]
    until standalone compile + statement compare vs owners.
 5. fm/lean/Aleph and ANA-051 bodies largely unfetched in this slice;
    merged file segmentation owed before any duplicate-owner claim.
+
+
+## Completion pass (Slice C, 2026-12-17)
+
+Checked sequentially against main `a66b2e00` (PR #1509 base; head
+`81f8d82a`): target directory, `lean4/`, `lean4/One/`, `code/`, `docs/`
+listings; `experiments/alephir` absent; ANA-051 `lean/` listing
+(GrammarRewriting at `lean/GrammarRewriting.lean`, not `lean/lean/`);
+`lean4/lean-toolchain` = `leanprover/lean4:v4.33.0`; parent directory has no
+ANA-667/ANA-668 (consolidated into ANA-666 Parts II/III) and does have
+`CANONICAL_ALEPH_ALIGNMENT.md` and `README.md`; `fm/lean/Aleph` Mark,
+Relation, and README present. A GitHub 429 then stopped further fetches:
+ANA-051 `lean/normal_forms/` contents were **not** re-verified this pass and
+the NormalForms owner reference stands on the earlier audit only.
+
+Resolved in the staged docs: LaterDemand links repointed to
+`One/Core.lean` owner; alephir receipt commit-pinned historical
+(`5434b4cd`) and downgraded; GrammarRewriting link fixed; observation
+evidence repointed to `docs/observation_construction.py` embedded tests;
+Rust `code/one`, fugu residue, one-ring transcript, and retired `docs/`
+records downgraded to historical (transcript blob `27712263…` retained);
+README build contradiction resolved by downgrading exit-0 to a historical
+receipt (combined build unverified); SG-AIR labelled 4.35.0-only against
+the 4.33.0 pin; AIR-C02 cross-referenced to fm/ANA-051 owners; Part IV and
+NF/no-largest rows added to the ledger as provenance only.
+
+Still open: fresh pinned combined build and SG-AIR 4.33.0 replay;
+`docs/MUSE_IR_005_oracle.py` custody (in tree vs changelog "stays out of
+the commit") — owner decision; PFP016Audit/NF-audit rehoming; embedded
+gemini/fugu/alpha_ir Lean remains DEFER until extracted and compiled.

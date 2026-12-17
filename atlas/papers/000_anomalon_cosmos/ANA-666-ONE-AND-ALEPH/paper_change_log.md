@@ -6,6 +6,21 @@ The three historical change streams are grouped by component; their original dat
 
 2026-12-16: Consolidated the three manuscripts, ledgers and change logs, and added the explicit partial-rewrite observation boundary.
 
+2026-12-17 — Completion pass (Slice C, PR #1509): evidence-custody repairs
+against main `a66b2e00` — LaterDemand repointed to its `One/Core.lean` owner,
+`experiments/alephir` pinned as historical at PR #1499 head `5434b4cd`,
+GrammarRewriting link corrected, observation evidence repointed to
+`docs/observation_construction.py`, Rust `code/one` and retired `docs/`
+records downgraded to historical receipts, README exit-0 claim downgraded
+(combined build unverified; SG-AIR is 4.35.0-only evidence against the
+4.33.0 pin). Decoding uniqueness qualified (realized-image determination;
+off-image freedom codomain-dependent; subsingleton counterexample; five
+decoding levels). Audit results integrated into the paper spine
+(witnessed distinction → demand → kernel → stable future → normalization →
+separating → admitted reconstruction → lift/refusal), with reachability
+collapse beside lift/forget and maximal-vs-greatest beside normal-form
+existence. No claim promoted; `AuthorityEffect: None`.
+
 2026-12-17 — Integrated the six standalone Lean sources by reusing existing proofs, restoring missing results and extending the finite replay. Added [Part IV](paper.md#part-iv-recovery-construction-and-stable-use) and pinned the experimental provenance before retiring the source directory. The combined Lean 4.33.0 build remains unverified.
 
 ## Part I: One
@@ -71,7 +86,7 @@ Historical source: `paper_aleph_ir_change_log.md` (pinned main revision `012d37a
 | `2026-12-13` | Replaced `paper.md` from `_ow/paper.md` (*When must Aleph remember a distinction? — Aleph IR research plan and decisions B1–B6*) and moved 8 supporting files (`ideas.md`, `ideas_prompts.md`, `ideas_review_plan.md`, `ir_0.md`, `ir_1.md`, `ir_2.md`, `MUSE-IR-005.md`, `MUSE_IR_005_oracle.py`) from `_ow/ir/` into `docs/`. | Antigravity |
 | `2026-12-13` | Aligned `paper_claim_ledger.md` (`AIR-C01`–`AIR-C06`) and `paper_change_log.md` to the moved `paper.md` and `docs/` contents. | Antigravity |
 | `2026-12-13` | Slice 0: five-path component boundary in `lean4/ComponentBoundary.lean`, `omega_engine_one_aleph_ir/aleph_ir/component_boundary.py`, and `src/aleph/ir`. `canon_module` is unchanged. The sealed answer key `docs/MUSE_IR_005_oracle.py` stays out of the commit. | Jeremy, via this session |
-| `2026-12-13` | Consolidated the five notes into [docs/aleph_ir_notes.md](docs/aleph_ir_notes.md). The former paths are sections: [ir_0.md](docs/aleph_ir_notes.md#source-ir-0), [ir_1.md](docs/aleph_ir_notes.md#source-ir-1), [ir_2.md](docs/aleph_ir_notes.md#source-ir-2), [ideas.md](docs/aleph_ir_notes.md#source-ideas), [MUSE-IR-005.md](docs/aleph_ir_notes.md#source-muse-ir-005). | Jeremy, via this session |
+| `2026-12-13` | Consolidated the five notes into `docs/aleph_ir_notes.md` (historical; not in current tree). The former paths are sections: `ir_0.md` (historical IR notes section; not in current tree), `ir_1.md` (historical IR notes section; not in current tree), `ir_2.md` (historical IR notes section; not in current tree), `ideas.md` (historical IR notes section; not in current tree), `MUSE-IR-005.md` (historical IR notes section; not in current tree). | Jeremy, via this session |
 | `2026-12-15` | Recorded the repaired-parser source inventory at `079cb43ad88` as `AIR-C07` and `AIR-C08`. Aleph: 920 files, 536 complete certificates. bignum-main: 42 files, 16 complete certificates. External `import all`: 218 lines in 127 files, text parse only. No elaboration and no External union rebuild. | this session |
 | `2026-12-15` | Elaborated the two size-2 pairs with Lean 4.33.0 (`d8b18978322de05a8f3dba51ef03cf5461676c17`) as `AIR-C09`. Four files, exit 0, `.olean` files outside the repository. `finite_nested_attains_infCriterion` and four bignum theorems depend on `propext`, `Classical.choice`, and `Quot.sound`. No `lake` build, no detect, no verify, no External union rebuild. | this session |
 | `2026-12-17` | Differential audit vs nine attachments: DIFFERENTIAL_AUDIT.md ledger, lean4/One/DifferentialAudit/ three standalone verified modules, paper section + DA-01..DA-10 ledger rows. PR #1499 already merged, patch not re-applied. AuthorityEffect/GenesisEffect: None. | Arlo |

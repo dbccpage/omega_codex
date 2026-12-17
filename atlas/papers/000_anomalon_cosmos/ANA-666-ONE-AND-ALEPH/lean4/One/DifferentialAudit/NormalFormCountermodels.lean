@@ -1,19 +1,53 @@
-import Init
+import One.Core
+import One.Aleph
+import One.DifferentialAudit.RepairBoundaries
 
 /-!
-# ANA-666 differential audit, worker C — standalone counterexamples/theorems
-AuthorityEffect: None. GenesisEffect: None. Do NOT push (per task).
-Lean 4.33.0 core only (`import Init`). No Mathlib, no sorry, no new axioms,
-no floats. Exact Rat/Int/Nat only.
+# ANA-666 differential audit, Slice B completion: normal-form countermodels
 
-Definitions in §D are copied (renamed namespace only) from the N1 module in
-`~/workspace/user/files/gemini.md` lines 110–191 (RREF) and 336–590
-(Boolean union, Nat semiring saturation), so the countermodels apply to the
+AuthorityEffect: None. GenesisEffect: None. No push.
+
+Drop-in completion of the PR #1509 staged
+`NormalFormCountermodels.lean` (`lean4/One/DifferentialAudit/`).
+Parallel owners eliminated or transported:
+
+* Row equivalence closure: owner `Aleph.Chains.Path`; `RowEquivalent`
+  is the symmetric closure stated as a `Path` over
+  `RowStep M N ∨ RowStep N M`, with the staged constructors recovered
+  as theorems. No parallel closure inductive.
+* Lift/forget terms: owner `One.Dual.Words.Term`/`value`/`unary`/
+  `noPair`. The staged parallel `UTerm` grammar is deleted;
+  depends-on-one-input is transported from the owner's `unary`.
+* Apartness laws: `One.Kernel.Irrefl`/`One.Kernel.Symm` owners;
+  `Cotrans` is the third field of fm/lean `Aleph.Apartness.IsApart`
+  (fetched 2026-12-17; different Lake project, statement-level
+  transport only). Tightness is not a field of `IsApart`.
+* Saturation: owner `Aleph.Algebra.cap`/`capAdd`/`capMul`
+  (`cap r a = min (r+1) a`); the staged `min t` laws are transported
+  to the owner and back.
+* Maximal vs greatest: ordering convention declared in §H
+  (coarser = larger). `Aleph.Dynamics.largest` is the greatest
+  stable refinement inside a fixed kernel — a different family,
+  meet-closed; the separating family here is not join-closed.
+  `no_largest`/`repair_breaks_step` are the sibling module's.
+* RREF: six separations among well-formedness, certificate,
+  row-equivalence, uniqueness, algorithm, verification (§D1b), with
+  the canonical contract stated once (`RREFContract`) and the
+  certificate transported to it. Uniqueness of the RREF result under
+  the full contract is NOT refuted and NOT proved here; what is
+  separated is exactly what each component does not give.
+
+Definitions in §D are copied (renamed namespace only) from the N1
+module in `gemini.md` lines 110–191 (RREF) and 336–590 (Boolean
+union, Nat semiring saturation), so the countermodels apply to the
 audited definitions themselves, not to paraphrases.
+
+Lean 4.33.0 core only. No Mathlib, no sorry/admit/new axioms, no
+floats. Exact Rat/Int/Nat only.
 -/
 set_option autoImplicit false
 
-namespace AuditC
+namespace One.DifferentialAudit
 
 /-! ## D1. RREF certificate structure (gemini.md N1, verbatim shapes) -/
 
@@ -43,12 +77,31 @@ inductive RowStep : Mat → Mat → Prop where
   | add (M : Mat) (i j : Nat) (c : ExactQ) (hij : i ≠ j) :
       RowStep M (addScaleRow M i j c)
 
-inductive RowEquivalent : Mat → Mat → Prop where
-  | refl (M : Mat) : RowEquivalent M M
-  | step {M N : Mat} : RowStep M N → RowEquivalent M N
-  | symm {M N : Mat} : RowEquivalent M N → RowEquivalent N M
-  | trans {M N K : Mat} :
-      RowEquivalent M N → RowEquivalent N K → RowEquivalent M K
+/-- Row equivalence is the symmetric closure of `RowStep`, stated
+with the owner's generic closure `Aleph.Chains.Path`. The staged
+inductive's constructors are recovered as theorems below; there is
+no parallel closure owner. -/
+abbrev RowEquivalent : Mat → Mat → Prop :=
+  Aleph.Chains.Path (fun M N => RowStep M N ∨ RowStep N M)
+
+theorem rowEquivalent_refl (M : Mat) : RowEquivalent M M :=
+  Aleph.Chains.Path.stay M
+
+theorem rowEquivalent_step {M N : Mat} (h : RowStep M N) :
+    RowEquivalent M N :=
+  Aleph.Chains.Path.step (Aleph.Chains.Path.stay M) (Or.inl h)
+
+theorem rowEquivalent_symm {M N : Mat} (h : RowEquivalent M N) :
+    RowEquivalent N M :=
+  Aleph.Chains.least _ (fun M N => RowEquivalent N M)
+    rowEquivalent_refl
+    (fun _ _ _ h₁ h₂ => Aleph.Chains.trans h₂ h₁)
+    (fun _ _ hstep => Aleph.Chains.Path.step
+      (Aleph.Chains.Path.stay _) (hstep.symm)) h
+
+theorem rowEquivalent_trans {M N K : Mat} (h₁ : RowEquivalent M N)
+    (h₂ : RowEquivalent N K) : RowEquivalent M K :=
+  Aleph.Chains.trans h₁ h₂
 
 def pivotFrom (k : Nat) : List ExactQ → Option Nat
   | [] => none
@@ -89,9 +142,9 @@ theorem ragged_add_truncates :
     RowEquivalent [[2], [1]] [[1, 2], [1]] := by
   have h : addScaleRow [[1, 2], [1]] 0 1 1 = [[2], [1]] := by decide +kernel
   refine ⟨h ▸ RowStep.add _ 0 1 1 (by decide), ?_, ?_⟩
-  · exact RowEquivalent.step (h ▸ RowStep.add _ 0 1 1 (by decide))
-  · exact RowEquivalent.symm
-      (RowEquivalent.step (h ▸ RowStep.add _ 0 1 1 (by decide)))
+  · exact rowEquivalent_step (h ▸ RowStep.add _ 0 1 1 (by decide))
+  · exact rowEquivalent_symm
+      (rowEquivalent_step (h ▸ RowStep.add _ 0 1 1 (by decide)))
 
 /-- GAP: out-of-range indices are silent identity steps. A derivation may
 contain arbitrarily many junk steps; indices are not checked against the
@@ -169,10 +222,240 @@ theorem rowStep_length {M N : Mat} (h : RowStep M N) :
 theorem rowEquivalent_length {M N : Mat} (h : RowEquivalent M N) :
     N.length = M.length := by
   induction h with
-  | refl M => rfl
-  | step h => exact rowStep_length h
-  | symm _ ih => exact ih.symm
-  | trans _ _ ih1 ih2 => exact ih2.trans ih1
+  | stay => rfl
+  | step _ hstep ih =>
+      cases hstep with
+      | inl hstep => exact (rowStep_length hstep).trans ih
+      | inr hstep => exact (rowStep_length hstep).symm.trans ih
+
+/-! ## D1b. RREF: six separations and the canonical contract
+
+Well-formedness, certificate, row-equivalence, uniqueness, algorithm
+and verification are six different statements. The canonical contract
+is stated once; each separation below is a theorem, not a remark.
+Uniqueness of the result under the full contract is neither proved
+nor refuted here: it needs a row-space invariant that the audited
+certificate does not contain, and claiming either direction without
+that invariant would be the error this section exists to fence. -/
+
+def WellFormed (M : Mat) (width : Nat) : Prop :=
+  ∀ row, row ∈ M → row.length = width
+
+/-- The canonical RREF contract: well-formed source and result at one
+width, row-equivalent, result in RREF shape. -/
+def RREFContract (source : Mat) (width : Nat) (result : Mat) : Prop :=
+  WellFormed source width ∧ WellFormed result width ∧
+  RowEquivalent source result ∧ RREFShape result
+
+/-- Certificate = contract, transported: `RREFCert` is exactly the
+contract with the result packaged. Nothing more is in the
+certificate: no uniqueness field, no algorithm, no checker. -/
+theorem cert_iff_contract (source : Mat) (width : Nat) :
+    Nonempty (RREFCert source width) ↔
+      ∃ result, RREFContract source width result := by
+  constructor
+  · rintro ⟨c⟩
+    exact ⟨c.result, c.sourceWidth, c.resultWidth, c.derivation, c.shape⟩
+  · rintro ⟨result, hsrc, hres, hderiv, hshape⟩
+    exact ⟨⟨result, hderiv, hshape, hsrc, hres⟩⟩
+
+/-- Separation 1: well-formed does not imply shape. -/
+theorem rref_sep_wellformed_not_shape :
+    WellFormed [[2]] 1 ∧ ¬ RREFShape [[2]] := by
+  refine ⟨fun row hrow => by simp at hrow; subst hrow; rfl, ?_⟩
+  intro hshape
+  have h := hshape.2.1 [2] List.mem_cons_self 0 rfl
+  simp at h
+
+/-- Separation 2: shape does not imply well-formed at any width. -/
+theorem rref_sep_shape_not_wellformed :
+    RREFShape [[1, 1], []] ∧ ∀ width, ¬ WellFormed [[1, 1], []] width := by
+  refine ⟨shape_admits_ragged, fun width hWF => ?_⟩
+  have h1 := hWF [1, 1] List.mem_cons_self
+  have h2 := hWF [] (List.mem_cons_of_mem _ List.mem_cons_self)
+  simp only [List.length_cons, List.length_nil] at h1 h2
+  omega
+
+/-- Separation 3a: row-equivalence does not preserve well-formedness
+(the truncation step), in either direction, because the symmetric
+closure is by fiat. Row count is preserved (`rowEquivalent_length`);
+width is not. -/
+theorem rref_sep_rowEquiv_not_wellformed :
+    RowEquivalent [[1, 2], [1]] [[2], [1]] ∧
+    (∀ width, ¬ WellFormed [[1, 2], [1]] width) ∧
+    WellFormed [[2], [1]] 1 ∧ ¬ RREFShape [[2], [1]] := by
+  refine ⟨ragged_add_truncates.2.1, fun width hWF => ?_,
+    fun row hrow => by simp at hrow; rcases hrow with rfl | rfl <;> rfl, ?_⟩
+  · have h1 := hWF [1, 2] List.mem_cons_self
+    have h2 := hWF [1] (List.mem_cons_of_mem _ List.mem_cons_self)
+    simp only [List.length_cons, List.length_nil] at h1 h2; omega
+  · intro hshape
+    have hord := hshape.1
+    simp only [List.map_cons, List.map_nil] at hord
+    have hlt := hord.1 0 List.mem_cons_self
+    omega
+
+/-- Separation 3b: row-equivalence does not preserve shape. -/
+theorem rref_sep_rowEquiv_not_shape :
+    RREFShape [[1]] ∧ ¬ RREFShape [[2]] ∧
+    RowEquivalent [[1]] [[2]] := by
+  refine ⟨?_, rref_sep_wellformed_not_shape.2, ?_⟩
+  · simp [RREFShape, OrderedPivots, rowPivot?, pivotFrom]
+    intro row other p hr ho hp _
+    cases hr <;> cases ho <;> simp_all [pivotFrom]
+  · have h : scaleRow [[1]] 0 2 = [[2]] := by decide +kernel
+    exact rowEquivalent_step (h ▸ RowStep.scale _ 0 2 (by decide +kernel))
+
+/-- Separation 4: shape + well-formedness + same dimensions does not
+give uniqueness. The row-equivalence link to a fixed source is the
+missing ingredient, and even with it uniqueness is the unproved
+row-space theorem, not a field of the certificate. -/
+theorem rref_sep_uniqueness :
+    RREFShape [[1, 0]] ∧ RREFShape [[0, 1]] ∧
+    WellFormed [[1, 0]] 2 ∧ WellFormed [[0, 1]] 2 ∧
+    ([[1, 0]] : Mat) ≠ [[0, 1]] := by
+  obtain ⟨h1, h2, hne⟩ := shape_not_unique_same_dims
+  refine ⟨h1, h2, fun row hrow => by simp at hrow; subst hrow; rfl,
+    fun row hrow => by simp at hrow; subst hrow; rfl, hne⟩
+
+/-- Derivations are not canonical data: a derivation may contain
+arbitrarily many out-of-range junk steps, and the derivation field
+is a proof, so two certificates with the same result are equal by
+proof irrelevance. A certificate therefore determines neither a
+derivation nor a computation. -/
+theorem rref_derivation_not_canonical :
+    RowStep [[1]] [[1]] ∧
+    (∀ c₁ c₂ : RREFCert [[1]] 1, c₁.result = c₂.result → c₁ = c₂) := by
+  constructor
+  · have h := (oob_steps_are_identity [[1]] 0).1
+    exact h ▸ RowStep.swap _ 6 10
+  · intro c₁ c₂ hres
+    cases c₁; cases c₂
+    simp only [] at hres
+    subst hres
+    rfl
+
+/-- An algorithm is a total function with a correctness contract.
+The identity algorithm terminates trivially and is not correct:
+termination is not correctness. -/
+def AlgorithmCorrect (f : Mat → Mat) (width : Nat) : Prop :=
+  ∀ M, WellFormed M width → RREFContract M width (f M)
+
+theorem rref_naive_algorithm_not_correct :
+    ¬ AlgorithmCorrect (fun M => M) 1 := by
+  intro h
+  have hcon := h [[2]] rref_sep_wellformed_not_shape.1
+  exact rref_sep_wellformed_not_shape.2 hcon.2.2.2
+
+/-- Separation 5a: algorithm → certificate is constructive. -/
+theorem rref_algorithm_to_cert {f : Mat → Mat} {width : Nat}
+    (hf : AlgorithmCorrect f width) (M : Mat) (hM : WellFormed M width) :
+    Nonempty (RREFCert M width) :=
+  (cert_iff_contract M width).mpr ⟨f M, hf M hM⟩
+
+/-- Separation 5b: certificates for all inputs → algorithm needs
+choice: the certificate's result is data, but selecting it uniformly
+from a `∀ M, Nonempty (RREFCert M width)` hypothesis is a uniform
+selection principle, supplied here by `Classical.choice`. Axiom
+fence: both directions inherit `Classical.choice` transitively from
+the audited `RowStep` substrate (List indexing in
+`swapRows`/`scaleRow`/`addScaleRow`), so the separation is at
+statement level — a function with a contract vs a ∀∃ existence
+claim — not an axiom delta between the two theorems. -/
+theorem rref_certs_to_algorithm {width : Nat}
+    (h : ∀ M, WellFormed M width → Nonempty (RREFCert M width)) :
+    ∃ f, AlgorithmCorrect f width := by
+  classical
+  refine ⟨fun M => if hM : WellFormed M width then
+    (Classical.choice (h M hM)).result else M, fun M hM => ?_⟩
+  show RREFContract M width
+    (if hM' : WellFormed M width then
+      (Classical.choice (h M hM')).result else M)
+  rw [dif_pos hM]
+  exact ⟨hM, (Classical.choice (h M hM)).resultWidth,
+    (Classical.choice (h M hM)).derivation,
+    (Classical.choice (h M hM)).shape⟩
+
+/-- Verification: a Bool checker for well-formedness + shape. -/
+def orderedPivotsBool : List (Option Nat) → Bool
+  | [] => true
+  | none :: os => os.all (fun o => o == none)
+  | some p :: os =>
+      os.all (fun o => match o with | none => true | some q => p < q) &&
+      orderedPivotsBool os
+
+def shapeBool (M : Mat) : Bool :=
+  orderedPivotsBool (M.map rowPivot?) &&
+  M.all (fun row => match rowPivot? row with
+    | none => true
+    | some p => decide (row[p]? = some 1)) &&
+  M.all (fun row => M.all (fun other => match rowPivot? row with
+    | none => true
+    | some p => decide (other = row) ||
+        decide ((other[p]?).getD 0 = 0)))
+
+def verifyRREF (M : Mat) (width : Nat) : Bool :=
+  M.all (fun row => row.length == width) && shapeBool M
+
+theorem orderedPivotsBool_sound :
+    ∀ os : List (Option Nat), orderedPivotsBool os = true →
+      OrderedPivots os
+  | [], _ => trivial
+  | none :: os, h => by
+      intro o ho
+      have hall : os.all (fun o => o == none) = true := h
+      have := List.all_eq_true.mp hall o ho
+      cases o with
+      | none => rfl
+      | some q => simp at this
+  | some p :: os, h => by
+      have h' : (os.all (fun o => match o with
+            | none => true | some q => p < q) &&
+          orderedPivotsBool os) = true := h
+      rw [Bool.and_eq_true] at h'
+      refine ⟨fun q hq => ?_, orderedPivotsBool_sound os h'.2⟩
+      have := List.all_eq_true.mp h'.1 (some q) hq
+      exact of_decide_eq_true this
+
+/-- The checker is sound for the contract components it checks:
+well-formedness and shape. It does not check row-equivalence to any
+source, and acceptance does not give uniqueness (next theorem). -/
+theorem verifyRREF_sound {M : Mat} {width : Nat}
+    (h : verifyRREF M width = true) :
+    WellFormed M width ∧ RREFShape M := by
+  unfold verifyRREF shapeBool at h
+  rw [Bool.and_eq_true, Bool.and_eq_true, Bool.and_eq_true] at h
+  obtain ⟨hWF, ⟨hord, hpiv⟩, hclean⟩ := h
+  refine ⟨fun row hrow => by
+    have := List.all_eq_true.mp hWF row hrow
+    exact of_decide_eq_true (by simpa using this), ?_, ?_, ?_⟩
+  · exact orderedPivotsBool_sound _ hord
+  · intro row hrow p hp
+    have := List.all_eq_true.mp hpiv row hrow
+    rw [hp] at this
+    exact of_decide_eq_true this
+  · intro row other p hrow hother hp hne
+    have h1 := List.all_eq_true.mp hclean row hrow
+    have h2 := List.all_eq_true.mp h1 other hother
+    rw [hp] at h2
+    rw [Bool.or_eq_true] at h2
+    cases h2 with
+    | inl he => exact absurd (of_decide_eq_true he) hne
+    | inr he => exact of_decide_eq_true he
+
+/-- Separation 6: verification accepts two different results at the
+same width (no uniqueness), rejects a matrix row-equivalent to an
+accepted one (verification ≠ row-equivalence), and the shape-only
+checker accepts the ragged matrix that the width checker rejects
+(shape verification ≠ well-formedness verification). -/
+theorem rref_sep_verification :
+    verifyRREF [[1, 0]] 2 = true ∧ verifyRREF [[0, 1]] 2 = true ∧
+    verifyRREF [[2]] 1 = false ∧ RowEquivalent [[1]] [[2]] ∧
+    shapeBool [[1, 1], []] = true ∧
+    verifyRREF [[1, 1], []] 2 = false := by
+  refine ⟨by decide +kernel, by decide +kernel, by decide +kernel,
+    rref_sep_rowEquiv_not_shape.2.2, by decide +kernel,
+    by decide +kernel⟩
 
 /-! ## D2. Boolean union closure (gemini.md N1, verbatim shapes) -/
 
@@ -216,6 +499,29 @@ theorem inU_no_complement : ¬ InU 1 [[false]] [true] := by
     | union e f ihe ihf => simp [evalU, ihe, ihf]
   rw [this e] at he
   exact absurd he (by decide)
+
+/-- Canonical contract for the union closure, repaired: if every
+generator has length `width`, every member does. The leak above is
+exactly the missing generator hypothesis; with it, closure stays
+inside the width-`width` Boolean vectors. -/
+theorem inU_length_of_generators {width : Nat} {A : List (List Bool)}
+    {u : List Bool} (hA : ∀ v ∈ A, v.length = width)
+    (h : InU width A u) : u.length = width := by
+  obtain ⟨e, rfl⟩ := h
+  induction e with
+  | empty => simp [evalU]
+  | gen v hv => exact hA v hv
+  | union e f ihe ihf =>
+      simp [evalU, List.length_zipWith, ihe, ihf]
+
+theorem union_closure_contract :
+    InU 2 [[true]] [true] ∧
+    (∀ u, InU 2 [[true, false]] u → u.length = 2) ∧
+    ¬ InU 1 [[false]] [true] :=
+  ⟨inU_width_leak.1,
+   fun u h => inU_length_of_generators
+     (fun v hv => by simp at hv; subst hv; rfl) h,
+   inU_no_complement⟩
 
 /-! ## D3. Positive Nat semiring + target-capped saturation -/
 
@@ -287,54 +593,65 @@ theorem no_negcert_at_top {t target : Nat} (h : target = t) :
 /-- A zero top admits no in-box target at all. -/
 theorem no_inbox_zero_top (x : Nat) : ¬ (x < 0) := Nat.not_lt_zero x
 
+/-- Saturation transport to the owner: `Aleph.Algebra.cap r a` is
+`min (r+1) a`, so the `min t` semiring laws above are the owner's
+`capAdd`/`capMul` at `t = r+1`, and conversely every `min t` law
+with `0 < t` is a cap law at `r = t-1`. The audited saturation is
+not a parallel owner. -/
+theorem cap_eq_min_succ (r a : Nat) :
+    Aleph.Algebra.cap r a = min (r + 1) a := rfl
+
+theorem min_succ_add_owner (r x y : Nat) :
+    min (r + 1) (min (r + 1) x + min (r + 1) y) =
+      min (r + 1) (x + y) :=
+  Aleph.Algebra.capAdd r x y
+
+theorem min_succ_mul_owner (r x y : Nat) :
+    min (r + 1) (min (r + 1) x * min (r + 1) y) =
+      min (r + 1) (x * y) :=
+  Aleph.Algebra.capMul r x y
+
+/-- Clipping is not injective at the top and carries no overflow
+flag: distinct overflowing values have the same saturated value.
+This is the same boundary as `no_negcert_at_top`. -/
+theorem clip_not_injective_at_top (t : Nat) :
+    min t (t + 1) = min t (t + 2) ∧ t + 1 ≠ t + 2 := by
+  constructor
+  · simp [Nat.min_eq_left (Nat.le_succ t),
+      Nat.min_eq_left (by omega : t ≤ t + 2)]
+  · omega
+
 /-! ## E. Below Mark: forced vs sufficient vs primitive vs host -/
 
-/-- Unary term grammar over two inputs: the `noPair` content.
-Every term depends on at most one input, by induction on the grammar.
-This is a statement about THIS signature (unary L/F only, no binary
-constructor, no constants/diagonal); it does not by itself establish
-independence of any four proposed sub-Mark mechanisms. -/
-inductive UTerm where
-  | var0 : UTerm
-  | var1 : UTerm
-  | lift : UTerm → UTerm
-  | forget : UTerm → UTerm
+/-- Lift/forget terms are the owner's `One.Dual.Words.Term`/`value`;
+the staged parallel `UTerm` grammar is deleted. Distinction: the
+owner grammar also has `lit`, so a term may depend on neither input;
+depends-on-at-most-one and no-pairing are unchanged. This is a
+statement about THIS signature (unary lift/forget only, no binary
+constructor/diagonal); it does not by itself establish independence
+of any four proposed sub-Mark mechanisms. -/
+theorem term_depends_one {X : Type} (L F : X → X)
+    (t : One.Dual.Words.Term X) :
+    (∀ x y y', One.Dual.Words.value L F x y t =
+      One.Dual.Words.value L F x y' t) ∨
+    (∀ x x' y, One.Dual.Words.value L F x y t =
+      One.Dual.Words.value L F x' y t) := by
+  cases One.Dual.Words.unary L F t with
+  | inl h => exact Or.inl h
+  | inr h => exact Or.inr (fun x x' y => h y x x')
 
-def UTerm.eval {X : Type} (L F : X → X) : UTerm → X → X → X
-  | .var0, x, _ => x
-  | .var1, _, y => y
-  | .lift t, x, y => L (t.eval L F x y)
-  | .forget t, x, y => F (t.eval L F x y)
-
-theorem uterm_depends_one {X : Type} (L F : X → X) (t : UTerm) :
-    (∀ x y y', t.eval L F x y = t.eval L F x y') ∨
-    (∀ x x' y, t.eval L F x y = t.eval L F x' y) := by
-  induction t with
-  | var0 => exact Or.inl (fun _ _ _ => rfl)
-  | var1 => exact Or.inr (fun _ _ _ => rfl)
-  | lift t ih =>
-      cases ih with
-      | inl h => exact Or.inl (fun x y y' => congrArg L (h x y y'))
-      | inr h => exact Or.inr (fun x x' y => congrArg L (h x x' y))
-  | forget t ih =>
-      cases ih with
-      | inl h => exact Or.inl (fun x y y' => congrArg F (h x y y'))
-      | inr h => exact Or.inr (fun x x' y => congrArg F (h x x' y))
-
-/-- Hence no unary term is an injective pairing on a carrier with two
-distinct points. The two-point hypothesis is essential: on a subsingleton
-pairing is vacuous. -/
-theorem uterm_no_injective_pair {X Y : Type} (L F : X → X) (t : UTerm)
-    (pair : X → Y) (a b : X) (hab : a ≠ b)
-    (hinj : ∀ x y x' y', pair (t.eval L F x y) = pair (t.eval L F x' y') →
-      x = x' ∧ y = y') : False := by
-  cases uterm_depends_one L F t with
-  | inl h =>
-      have := (hinj a a a b (congrArg pair (h a a b))).2
-      exact hab this
-  | inr h =>
-      have := (hinj a a b a (congrArg pair (h a b a))).1
-      exact hab this
+/-- Hence no lift/forget term is an injective pairing on a carrier
+with two distinct points: the owner's `noPair`, transported. The
+two-point hypothesis is essential: on a subsingleton pairing is
+vacuous. -/
+theorem term_no_injective_pair {X Y : Type} (L F : X → X)
+    (t : One.Dual.Words.Term X) (pair : X → Y) (a b : X) (hab : a ≠ b)
+    (hinj : ∀ x y x' y',
+      pair (One.Dual.Words.value L F x y t) =
+        pair (One.Dual.Words.value L F x' y' t) →
+      x = x' ∧ y = y') : False :=
+  One.Dual.Words.noPair L F t a b hab
+    (fun x y u v h => hinj x y u v (congrArg pair h))
 
 /-- Retraction without commutation (the audited example shape), and the
 exact extra hypotheses that DO force commutation: image preservation.
@@ -397,6 +714,18 @@ theorem natural_reader_iff_nonempty (S : Type) :
   · rintro ⟨s⟩
     exact ⟨fun _ a => a s, fun _ _ _ _ => rfl⟩
 
+/-- Owner transport: a natural reader exists on the owner's Mark
+(`One.Fence.Mark = Unit`) and none, natural or not, on the empty
+carrier. `One.Kernel.mark_no_witnessed` is the distinction-side
+statement of the same boundary. -/
+theorem reader_mark_empty :
+    (∃ r : Read One.Fence.Mark, Natural r) ∧
+    ¬ Nonempty (Read Empty) ∧
+    ¬ Nonempty (One.Kernel.Witnessed One.Fence.Mark) :=
+  ⟨(natural_reader_iff_nonempty One.Fence.Mark).mpr ⟨One.Fence.token⟩,
+   fun ⟨r⟩ => no_reader_empty_at_all r,
+   One.Kernel.mark_no_witnessed⟩
+
 /-- Apartness laws are independent in finite models:
 (1) irrefl + symm does not imply cotrans (symmetrized single edge on
 three points, bystander 2);
@@ -416,8 +745,8 @@ def edgeSym : Tri → Tri → Prop
   | _, _ => False
 
 theorem edgeSym_irrefl_symm_not_cotrans :
-    (∀ x, ¬ edgeSym x x) ∧
-    (∀ x y, edgeSym x y → edgeSym y x) ∧
+    One.Kernel.Irrefl edgeSym ∧
+    One.Kernel.Symm edgeSym ∧
     ¬ Cotrans edgeSym := by
   refine ⟨fun x => by cases x <;> simp [edgeSym],
     fun x y h => by cases x <;> cases y <;> simp_all [edgeSym], ?_⟩
@@ -431,8 +760,8 @@ def edgeDir : Bool → Bool → Prop
   | _, _ => False
 
 theorem edgeDir_irrefl_cotrans_not_symm :
-    (∀ x, ¬ edgeDir x x) ∧ Cotrans edgeDir ∧
-    ¬ (∀ x y, edgeDir x y → edgeDir y x) := by
+    One.Kernel.Irrefl edgeDir ∧ Cotrans edgeDir ∧
+    ¬ One.Kernel.Symm edgeDir := by
   refine ⟨fun x => by cases x <;> simp [edgeDir], ?_, ?_⟩
   · intro x y h z
     cases x <;> cases y <;> cases z <;> simp_all [edgeDir]
@@ -442,8 +771,8 @@ theorem edgeDir_irrefl_cotrans_not_symm :
 def apartFst (x y : Bool × Bool) : Prop := x.1 ≠ y.1
 
 theorem apartFst_cotrans_not_tight :
-    (∀ x, ¬ apartFst x x) ∧
-    (∀ x y, apartFst x y → apartFst y x) ∧
+    One.Kernel.Irrefl apartFst ∧
+    One.Kernel.Symm apartFst ∧
     Cotrans apartFst ∧
     ¬ (∀ x y, ¬ apartFst x y → x = y) := by
   refine ⟨fun x h => h rfl, fun _ _ h => Ne.symm h, ?_, ?_⟩
@@ -524,6 +853,100 @@ theorem sepA_maximal {S : Tri → Tri → Prop} (heq : Equivalence S)
       | exact hsep (heq.trans (hsub Tri.t0 Tri.t2 (by simp)) hxy)
       | exact hsep (heq.symm (heq.trans (hsub Tri.t2 Tri.t0 (by simp)) hxy))
 
+/-- Ordering convention, declared: admissible = equivalence
+separating `t0` from `t1`; `SepLe S T` = `S` refines `T`
+(pointwise inclusion), so coarser is larger and a greatest element
+would be the coarsest separating equivalence. Under the opposite
+convention the answer flips (below), so the convention is part of
+the statement, not decoration. -/
+def SepAdmissible (S : Tri → Tri → Prop) : Prop :=
+  Equivalence S ∧ ¬ S Tri.t0 Tri.t1
+
+def SepLe (S T : Tri → Tri → Prop) : Prop :=
+  ∀ x y, S x y → T x y
+
+def SepMaximal (S : Tri → Tri → Prop) : Prop :=
+  SepAdmissible S ∧ ∀ T, SepAdmissible T → SepLe S T → SepLe T S
+
+def SepGreatest (S : Tri → Tri → Prop) : Prop :=
+  SepAdmissible S ∧ ∀ T, SepAdmissible T → SepLe T S
+
+theorem sepA_admissible : SepAdmissible sepA :=
+  ⟨sepA_equiv, sep_both_separate.1⟩
+
+theorem sepB_admissible : SepAdmissible sepB :=
+  ⟨sepB_equiv, sep_both_separate.2⟩
+
+theorem sepB_maximal {S : Tri → Tri → Prop} (heq : Equivalence S)
+    (hsub : ∀ x y, sepB x y → S x y) (hsep : ¬ S Tri.t0 Tri.t1) :
+    ∀ x y, S x y → sepB x y := by
+  intro x y hxy
+  cases x <;> cases y <;> simp_all [sepB] <;>
+    solve
+      | exact hsep hxy
+      | exact hsep (heq.symm hxy)
+      | exact hsep (heq.trans hxy (hsub Tri.t2 Tri.t1 (by simp)))
+      | exact hsep (heq.trans (heq.symm hxy)
+          (hsub Tri.t2 Tri.t1 (by simp)))
+
+theorem sepA_isMaximal : SepMaximal sepA :=
+  ⟨sepA_admissible, fun _T hT hle =>
+    sepA_maximal hT.1 hle hT.2⟩
+
+theorem sepB_isMaximal : SepMaximal sepB :=
+  ⟨sepB_admissible, fun _T hT hle =>
+    sepB_maximal hT.1 hle hT.2⟩
+
+/-- Stronger than no-greatest: `sepA` and `sepB` have no common
+upper bound in the admissible family at all. The family is not
+join-closed; maximal elements exist, are incomparable, and are not
+unique. -/
+theorem sep_no_common_upper_bound :
+    ¬ ∃ T, SepAdmissible T ∧ SepLe sepA T ∧ SepLe sepB T := by
+  rintro ⟨T, hT, hA, hB⟩
+  exact sep_no_greatest ⟨T, hT.1, hA, hB, hT.2⟩
+
+theorem sep_no_greatest_element : ¬ ∃ S, SepGreatest S := by
+  rintro ⟨S, hS⟩
+  exact sep_no_common_upper_bound
+    ⟨S, hS.1, hS.2 sepA sepA_admissible, hS.2 sepB sepB_admissible⟩
+
+theorem sep_maximal_not_greatest :
+    SepMaximal sepA ∧ SepMaximal sepB ∧
+    ¬ (∀ x y, sepA x y ↔ sepB x y) ∧
+    ¬ ∃ S, SepGreatest S :=
+  ⟨sepA_isMaximal, sepB_isMaximal,
+   fun h => sep_incomparable.1 (fun x y hxy => (h x y).mp hxy),
+   sep_no_greatest_element⟩
+
+/-- Convention check: under the opposite order (finer is larger),
+equality is the greatest admissible element. "Maximal vs greatest"
+has no convention-free answer; the separating family refutes the
+coarsest-separating reading, which is the reading repair claims use. -/
+theorem eq_greatest_opposite_order :
+    SepAdmissible (fun x y : Tri => x = y) ∧
+    ∀ T, SepAdmissible T →
+      ∀ x y, x = y → T x y :=
+  ⟨⟨⟨fun _ => rfl, fun h => h.symm, fun h1 h2 => h1.trans h2⟩,
+    fun h => by cases h⟩,
+   fun T hT x y hxy => hxy ▸ hT.1.refl x⟩
+
+/-- Canonical-contract bundle: maximal separating equivalences with
+no greatest (this section) alongside the owner's greatest stable
+refinement inside a fixed kernel (`Aleph.Dynamics.largest`, whose
+family is meet-closed). Both are true; they are different families
+and neither substitutes for the other. Sibling-module form:
+`no_largest`. -/
+theorem maximal_vs_greatest_contract :
+    SepMaximal sepA ∧ SepMaximal sepB ∧ (¬ ∃ S, SepGreatest S) ∧
+    (∀ (step : Tri → Bool → Tri) (q : Tri → Bool)
+      (R : Tri → Tri → Prop),
+      (∀ x y, R x y → q x = q y) →
+      (∀ x y, R x y → ∀ a, R (step x a) (step y a)) →
+      ∀ x y, R x y → Aleph.Dynamics.Future step q x y) :=
+  ⟨sepA_isMaximal, sepB_isMaximal, sep_no_greatest_element,
+   fun step q R => Aleph.Dynamics.largest step q R⟩
+
 /-- Fugu Prompt 2 minimality is false: THREE elements suffice for
 naive repair destroying a quotient operation. E = universal (a
 congruence for any f), demand {t0,t1}, naive split {t0}|{t1,t2},
@@ -546,6 +969,30 @@ no irreducible state; termination/confluence/normal-form claims need
 the decreasing-cost hypothesis, which is a Term, not a default. -/
 theorem flip_rewrite_no_normal_form :
     ∀ b : Bool, (!b) ≠ b := by decide
+
+/-- The naive-repair split is `sepB` itself: a maximal separating
+equivalence that is not a congruence for `f3`. Maximality in the
+separating family does not buy stability under the dynamics
+(sibling-module form: `repair_breaks_step`). -/
+theorem naive3_eq_sepB : naive3 = sepB := rfl
+
+theorem naive_maximal_not_congruence :
+    SepMaximal naive3 ∧
+    ¬ ∀ x y, naive3 x y → naive3 (f3 x) (f3 y) := by
+  refine ⟨naive3_eq_sepB ▸ sepB_isMaximal, fun h => ?_⟩
+  exact naive_repair_three_elements.2.2.2
+    (h Tri.t1 Tri.t2 naive_repair_three_elements.2.2.1)
+
+/-- No measure decreases along the flip: termination by decreasing
+measure is impossible, not merely unproved. The decreasing-cost
+hypothesis is a Term that this rewrite does not carry. -/
+theorem flip_no_measure :
+    ¬ ∃ m : Bool → Nat, ∀ b, m (!b) < m b := by
+  rintro ⟨m, hm⟩
+  have h1 := hm false
+  have h2 := hm true
+  simp at h1 h2
+  omega
 
 /-! ## Physics boundaries: Bell / PR / Tsirelson / flat path -/
 
@@ -587,33 +1034,71 @@ theorem flat_twin_discrepancy :
     (3 : Int) * 3 + 4 * 4 = 5 * 5 ∧ (10 : Int) - 6 = 4 ∧
     (10 : Int) ≠ 6 := by decide
 
-end AuditC
+/-- Physics contract, bundled: deterministic assignments obey
+CHSH ≤ 2, the PR correlators reach 4, and the PR distribution is
+no-signalling. Hence no-signalling alone does not imply the CHSH
+bound; the deterministic joint law is the priced assumption. -/
+theorem chsh_contract :
+    (∀ a0 a1 b0 b1 : Bool,
+      sgn a0 * sgn b0 + sgn a0 * sgn b1 + sgn a1 * sgn b0
+        - sgn a1 * sgn b1 ≤ 2) ∧
+    prCorr false false + prCorr false true + prCorr true false
+      - prCorr true true = 4 ∧
+    (∀ a x y : Bool, prProb a false x y + prProb a true x y = 1 / 2) ∧
+    ¬ (4 : Int) ≤ 2 :=
+  ⟨chsh_deterministic_bound, pr_chsh_four, pr_no_signalling, by decide⟩
 
-#print axioms AuditC.ragged_add_truncates
-#print axioms AuditC.oob_steps_are_identity
-#print axioms AuditC.scale_by_zero_would_collapse
-#print axioms AuditC.shape_admits_ragged
-#print axioms AuditC.shape_not_unique_rowcount
-#print axioms AuditC.shape_not_unique_same_dims
-#print axioms AuditC.rowEquivalent_length
-#print axioms AuditC.inU_width_leak
-#print axioms AuditC.inU_no_complement
-#print axioms AuditC.min_mul_min_all
-#print axioms AuditC.clip_sub_fails
-#print axioms AuditC.uterm_depends_one
-#print axioms AuditC.uterm_no_injective_pair
-#print axioms AuditC.commutation_of_image_preserving
-#print axioms AuditC.retraction_without_commutation
-#print axioms AuditC.no_reader_empty_at_all
-#print axioms AuditC.natural_reader_iff_nonempty
-#print axioms AuditC.edgeSym_irrefl_symm_not_cotrans
-#print axioms AuditC.edgeDir_irrefl_cotrans_not_symm
-#print axioms AuditC.apartFst_cotrans_not_tight
-#print axioms AuditC.orientation_lost_by_symmetrization
-#print axioms AuditC.sep_no_greatest
-#print axioms AuditC.sepA_maximal
-#print axioms AuditC.naive_repair_three_elements
-#print axioms AuditC.chsh_deterministic_bound
-#print axioms AuditC.pr_chsh_four
-#print axioms AuditC.pr_no_signalling
-#print axioms AuditC.flat_twin_discrepancy
+end One.DifferentialAudit
+
+#print axioms One.DifferentialAudit.cert_iff_contract
+#print axioms One.DifferentialAudit.rref_sep_wellformed_not_shape
+#print axioms One.DifferentialAudit.rref_sep_shape_not_wellformed
+#print axioms One.DifferentialAudit.rref_sep_rowEquiv_not_wellformed
+#print axioms One.DifferentialAudit.rref_sep_rowEquiv_not_shape
+#print axioms One.DifferentialAudit.rref_sep_uniqueness
+#print axioms One.DifferentialAudit.rref_derivation_not_canonical
+#print axioms One.DifferentialAudit.rref_algorithm_to_cert
+#print axioms One.DifferentialAudit.rref_certs_to_algorithm
+#print axioms One.DifferentialAudit.verifyRREF_sound
+#print axioms One.DifferentialAudit.rref_sep_verification
+#print axioms One.DifferentialAudit.inU_length_of_generators
+#print axioms One.DifferentialAudit.union_closure_contract
+#print axioms One.DifferentialAudit.min_succ_mul_owner
+#print axioms One.DifferentialAudit.reader_mark_empty
+#print axioms One.DifferentialAudit.sepA_isMaximal
+#print axioms One.DifferentialAudit.sepB_isMaximal
+#print axioms One.DifferentialAudit.sep_no_common_upper_bound
+#print axioms One.DifferentialAudit.sep_maximal_not_greatest
+#print axioms One.DifferentialAudit.eq_greatest_opposite_order
+#print axioms One.DifferentialAudit.maximal_vs_greatest_contract
+#print axioms One.DifferentialAudit.naive_maximal_not_congruence
+#print axioms One.DifferentialAudit.flip_no_measure
+#print axioms One.DifferentialAudit.chsh_contract
+#print axioms One.DifferentialAudit.ragged_add_truncates
+#print axioms One.DifferentialAudit.oob_steps_are_identity
+#print axioms One.DifferentialAudit.scale_by_zero_would_collapse
+#print axioms One.DifferentialAudit.shape_admits_ragged
+#print axioms One.DifferentialAudit.shape_not_unique_rowcount
+#print axioms One.DifferentialAudit.shape_not_unique_same_dims
+#print axioms One.DifferentialAudit.rowEquivalent_length
+#print axioms One.DifferentialAudit.inU_width_leak
+#print axioms One.DifferentialAudit.inU_no_complement
+#print axioms One.DifferentialAudit.min_mul_min_all
+#print axioms One.DifferentialAudit.clip_sub_fails
+#print axioms One.DifferentialAudit.term_depends_one
+#print axioms One.DifferentialAudit.term_no_injective_pair
+#print axioms One.DifferentialAudit.commutation_of_image_preserving
+#print axioms One.DifferentialAudit.retraction_without_commutation
+#print axioms One.DifferentialAudit.no_reader_empty_at_all
+#print axioms One.DifferentialAudit.natural_reader_iff_nonempty
+#print axioms One.DifferentialAudit.edgeSym_irrefl_symm_not_cotrans
+#print axioms One.DifferentialAudit.edgeDir_irrefl_cotrans_not_symm
+#print axioms One.DifferentialAudit.apartFst_cotrans_not_tight
+#print axioms One.DifferentialAudit.orientation_lost_by_symmetrization
+#print axioms One.DifferentialAudit.sep_no_greatest
+#print axioms One.DifferentialAudit.sepA_maximal
+#print axioms One.DifferentialAudit.naive_repair_three_elements
+#print axioms One.DifferentialAudit.chsh_deterministic_bound
+#print axioms One.DifferentialAudit.pr_chsh_four
+#print axioms One.DifferentialAudit.pr_no_signalling
+#print axioms One.DifferentialAudit.flat_twin_discrepancy

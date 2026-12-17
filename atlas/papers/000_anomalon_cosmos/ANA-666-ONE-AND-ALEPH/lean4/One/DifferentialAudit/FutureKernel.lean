@@ -1,44 +1,78 @@
+import One.Core
+import One.Future
+import One.LocalCuts
+
+set_option autoImplicit false
+
 /-!
-# ANA-666 differential audit, worker B — genuinely missing pieces only
+# ANA-666 differential audit — FutureKernel (PR #1509 completion, Slice A)
 
 AuthorityEffect: None. Genesis: None. Not pushed.
 
-Source declarations audited (attachments `Aleph.patch`, `Aleph.md`,
-`merged_aleph_0_wtv4.lean`, `PFP016Audit.lean`); this standalone module
-restates only the minimal *definitions* needed to state new results, under
-namespace `AuditB`, and does not clone existing proofs:
+## Owner reconciliation (parallel-owner elimination)
 
-* `Aleph.Discovery.Pfp.FutureTable/Stable/Refines/Faithful/runWord/wordCost/
-  futureProfile` (merged file, Pfp section) — definitions restated verbatim
-  in shape.
-* Already present, NOT reproved here: `finite_refinement_bound`,
-  `finite_fixed`, `sameFuture`, `mergeable_iff`, `stable_iff_fixed`,
-  `sameFuture_joint`, `sameFuture_iff`, `horizon_refines`,
-  `horizon_complete` (Aleph.patch); `stabilized_refineReport_coarsest`,
-  `stable_word`, `profile_stable` (merged Pfp section);
-  `One.Kernel.realized_fiber_decode_iff`, `One.Kernel.joint_least`
-  (merged Obstruction/Refinement sections, under Aleph names there);
-  `Aleph.FiniteReport.canonicalLabels_eq_iff`, `IR.llr_decode_rows`,
-  `IR.accepted_unique` (merged FiniteReport/IR sections).
+Existing owners fetched sequentially via `github get_file_contents`
+(no 429; fresh copies byte-identical to the audit fetch):
 
-New here: (1) finite-family joint law, monotonicity, contraction,
-idempotence at a coarsest witness, incremental admission, and the
-equivalence/greatest packaging conditional on the cited coarsest-witness
-existence (`stabilized_refineReport_coarsest` + `finite_fixed`);
-(2) constructive extraction of a *shortest* separating word with a
-minimality certificate (Aleph.md §8 item 2, open there), including
-refusal-only, cost-only and label-only separations; (3) sharpness of the
-distinguishing-length bound `d = m - |im q|` on a general countdown
-(Aleph.md §6: general lower bound was a paper argument only);
-(4) three factorization levels (realized-fiber / total / admitted) with
-empty, off-image, surjectivity, section and policy separations;
-(5) IR-level separations: kernel vs canonical labels vs literal
-dictionary vs operations vs algebra (product) vs authority (policy).
+* `lean4/One/Core.lean` — `One.Kernel.Refines`/`FiberConstant`/`Factors`/
+  `Joint` are importable from this package and are USED below. The base
+  module's local `Refines`, `FiberConstant` and `TotalDecoder`
+  definitions are deleted: `Refines`/`FiberConstant` were verbatim
+  `One.Kernel.FiberConstant` (kernel inclusion), `TotalDecoder` was
+  verbatim `One.Kernel.Factors`, and the binary joint demand now uses
+  `One.Kernel.Joint`. Realized-fiber/total factorization theorems are
+  the owner's (`realized_fiber_decode_iff`, `total_factorization`),
+  transported by name in §4, not reproved.
+* `lean4/One/Aleph.lean` (`Aleph.Dynamics.Future`/`run`: total step, no
+  refusal/cost/label), `lean4/One/AlephIR.lean`
+  (`AlephIR.SymbolGame.partialAutomaton`, refusal but no cost/label) and
+  `lean4/One/Future.lean` (`joint_future`) differ from the profile
+  notion; §7 proves transports and a cost separation showing the
+  difference is real, not notational.
+* `lean4/One/LocalCuts.lean` — `One.LocalCuts.Context.paid` is the
+  admitted-decoder notion at identity demand; §4 transports to it.
+
+Remaining independent definitions, and why: `FutureTable`, `Stable`,
+`Faithful`, `runWord`, `wordCost`, `profile`, `HorizonEq`, `FutureEq`,
+`refineStep`/`refineIter`/`refineReport` are verbatim in shape the
+`Aleph.Discovery.Pfp` owner in
+`fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`, and
+`dedupList`/`classCount` are verbatim
+`Aleph.Discovery.ObservationalAdequacy` in
+`fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean` (both fetched and
+compared declaration-by-declaration for this slice). That owner is NOT
+importable here: this package's `lakefile.toml` declares zero
+dependencies and lib roots `["One", "ComponentBoundary"]`, so
+`Aleph.«0.2.3.1.5.FutureFaithfulCompression»` is outside the package.
+`Mergeable` has no definition in any owner; it is the right-hand side
+of `Aleph.Discovery.Pfp.mergeable_iff` in
+`ANA-051-PFP-SYMGAME/lean/PFP016FutureFaithfulness.lean`, named here.
+Transport obligation (OPEN, package-level): if `fm/lean` becomes a
+dependency of this package, delete the local copies above and alias
+the Pfp/ObservationalAdequacy owners; every statement below is shaped
+to survive that aliasing unchanged. Name collisions that are NOT
+owners: `Aleph.Chains.Faithful` (EK-table law) and
+`Aleph.Criteria.Refines` (judge preorder) in `One/Aleph.lean`.
+
+New/completed here: finite-family law (empty/singleton/binary/
+nonempty/cons/append/subset-monotone/duplicate-idempotent and a
+heterogeneous family), monotonicity, incremental admission, greatest
+stable equivalence both conditional on a coarsest witness and
+unconditional (label-augmented profile witness, extending the owner's
+label-coverage-only `profile_faithful`), shortest separating-word
+extraction (soundness, minimality, horizon and all-words
+characterizations, refusal/label/cost and empty-alphabet cases, exact
+rational cost), sharpness of `d = m - |im q|` on the countdown for the
+three distinct quantities (strict splitting steps, horizon detection,
+distinguishing length), canonical `refineReport` connection and
+refinement-history extraction, factorization-level and IR-level
+separations.
 
 Core Lean only, no Mathlib, no `sorry`/`axiom`. Exact `Rat`/`Int`.
 -/
 
-namespace AuditB
+namespace One.DifferentialAudit.FutureKernel
+
 
 /-! ## Restated definitions (shape of `Aleph.Discovery.Pfp`) -/
 
@@ -52,12 +86,9 @@ def Stable {X A L Z : Type} (T : FutureTable X A L) (q : X → Z) : Prop :=
     ∀ a, (T.step a x).map q = (T.step a y).map q ∧
       ((T.step a x).isSome → T.cost a x = T.cost a y)
 
-def Refines {X Z W : Type} (q : X → Z) (q0 : X → W) : Prop :=
-  ∀ x y, q x = q y → q0 x = q0 y
-
 def Faithful {X A L Z W : Type} (T : FutureTable X A L)
     (q0 : X → W) (q : X → Z) : Prop :=
-  Refines q q0 ∧ Stable T q
+  One.Kernel.Refines q q0 ∧ Stable T q
 
 def runWord {X A L : Type} (T : FutureTable X A L) : List A → X → Option X
   | [], x => some x
@@ -108,7 +139,7 @@ theorem stable_pair {X A L Z₁ Z₂ : Type} (T : FutureTable X A L)
 `sameFuture_joint`, used as the induction step below). -/
 theorem mergeable_joint {X A L W V : Type} (T : FutureTable X A L)
     (q : X → W) (p : X → V) (x y : X) :
-    Mergeable T (fun i => (q i, p i)) x y ↔
+    Mergeable T (One.Kernel.Joint q p) x y ↔
       Mergeable T q x y ∧ Mergeable T p x y := by
   constructor
   · rintro ⟨Z, r, ⟨href, hst⟩, hxy⟩
@@ -131,7 +162,7 @@ theorem mergeable_congr_kernel {X A L W V : Type} (T : FutureTable X A L)
 /-- **Monotonicity** (new as a theorem; prose only in Aleph.md §3):
 a finer demand normalizes to a smaller relation. -/
 theorem mergeable_mono {X A L W V : Type} (T : FutureTable X A L)
-    {q : X → W} {p : X → V} (h : Refines q p) {x y : X}
+    {q : X → W} {p : X → V} (h : One.Kernel.Refines q p) {x y : X}
     (hm : Mergeable T q x y) : Mergeable T p x y := by
   obtain ⟨Z, r, ⟨href, hst⟩, hxy⟩ := hm
   exact ⟨Z, r, ⟨fun a b hab => h a b (href a b hab), hst⟩, hxy⟩
@@ -179,9 +210,9 @@ theorem mergeable_family {X A L : Type} (T : FutureTable X A L)
       (fun _ _ => ⟨fun _ => rfl, fun _ => rfl⟩) x y).mpr h.1⟩
   | cons q qs ih =>
     have hker : ∀ a b, jointList (q :: qs) a = jointList (q :: qs) b ↔
-        (q a, jointList qs a) = (q b, jointList qs b) := by
+        One.Kernel.Joint q (jointList qs) a = One.Kernel.Joint q (jointList qs) b := by
       intro a b
-      simp [jointList, Prod.ext_iff]
+      simp [jointList, One.Kernel.Joint, Prod.ext_iff]
     rw [mergeable_congr_kernel T hker, mergeable_joint, ih]
     constructor
     · rintro ⟨hq, hconst, hqs⟩
@@ -212,9 +243,9 @@ normalization already implies the new demand's normalization. This is
 the reuse statement behind Aleph.md §3, at fixed `T`. -/
 theorem mergeable_adjoin {X A L W V : Type} (T : FutureTable X A L)
     (q : X → W) (p : X → V) (x y : X) :
-    (Mergeable T (fun i => (q i, p i)) x y → Mergeable T q x y) ∧
+    (Mergeable T (One.Kernel.Joint q p) x y → Mergeable T q x y) ∧
     ((∀ a b, Mergeable T q a b → Mergeable T p a b) →
-      (Mergeable T (fun i => (q i, p i)) x y ↔ Mergeable T q x y)) := by
+      (Mergeable T (One.Kernel.Joint q p) x y ↔ Mergeable T q x y)) := by
   refine ⟨fun h => ((mergeable_joint T q p x y).mp h).1, fun himp => ?_⟩
   rw [mergeable_joint]
   exact ⟨fun h => h.1, fun h => ⟨h, himp x y h⟩⟩
@@ -445,7 +476,7 @@ theorem extractSep_some_spec {m k : Nat} {L W : Type} [DecidableEq W]
 
 /-- Separation datum without label coverage: if labels differ, the
 empty word's *label* separates even when every profile agrees — this
-is why `sameFuture_iff`/`horizon_complete` need `Refines q T.label`,
+is why `sameFuture_iff`/`horizon_complete` need `One.Kernel.Refines q T.label`,
 while `mergeable_iff` does not. Executable instance below. -/
 def labelTable : FutureTable (Fin 2) (Fin 0) Nat :=
   ⟨fun i => i.val, fun a => a.elim0, fun a => a.elim0⟩
@@ -692,11 +723,6 @@ answers classically (`total_factorization`, existing, uses
 needs a policy to accept the decoder (`One.LocalCuts.permission_matters`,
 cited in Aleph.md). The separations below are new packaging. -/
 
-def FiberConstant {X R Q : Type} (π : X → R) (ν : X → Q) : Prop :=
-  ∀ a b, π a = π b → ν a = ν b
-
-def TotalDecoder {X R Q : Type} (π : X → R) (ν : X → Q) : Prop :=
-  ∃ d : R → Q, ∀ a, d (π a) = ν a
 
 /-- Empty source, nonempty report type, empty answer type: fiber
 constancy holds vacuously and the realized-fiber decoder exists
@@ -704,8 +730,8 @@ constancy holds vacuously and the realized-fiber decoder exists
 exists. (Aleph.md §6 lists this as a direct example; here it is a
 checked separation of the two levels.) -/
 theorem realized_not_total_empty :
-    FiberConstant (fun e : Empty => ()) (fun e : Empty => e) ∧
-    ¬ TotalDecoder (fun e : Empty => ()) (fun e : Empty => e) := by
+    One.Kernel.FiberConstant (fun e : Empty => ()) (fun e : Empty => e) ∧
+    ¬ One.Kernel.Factors (fun e : Empty => ()) (fun e : Empty => e) := by
   refine ⟨fun a => a.elim, ?_⟩
   rintro ⟨d, -⟩
   exact (d ()).elim
@@ -713,8 +739,8 @@ theorem realized_not_total_empty :
 /-- A supplied section gives a total decoder constructively (no
 choice): `d = ν ∘ section`. Contrast classical `total_factorization`. -/
 theorem total_of_section {X R Q : Type} {π : X → R} {ν : X → Q}
-    (hfc : FiberConstant π ν) (sec : R → X)
-    (hsec : ∀ r, π (sec r) = r) : TotalDecoder π ν :=
+    (hfc : One.Kernel.FiberConstant π ν) (sec : R → X)
+    (hsec : ∀ r, π (sec r) = r) : One.Kernel.Factors π ν :=
   ⟨fun r => ν (sec r), fun a => hfc (sec (π a)) a (hsec (π a))⟩
 
 /-- Total decoders are unique on the image of `π`. -/
@@ -750,7 +776,7 @@ def AdmittedDecoder {X R Q : Type} (π : X → R) (ν : X → Q)
   ∃ d : R → Q, (∀ a, d (π a) = ν a) ∧ policy d
 
 theorem total_not_admitted :
-    TotalDecoder (fun _ : Unit => ()) (fun _ : Unit => true) ∧
+    One.Kernel.Factors (fun _ : Unit => ()) (fun _ : Unit => true) ∧
     ¬ AdmittedDecoder (fun _ : Unit => ()) (fun _ : Unit => true)
       (fun d => d () = false) := by
   refine ⟨⟨fun _ => true, fun _ => rfl⟩, ?_⟩
@@ -834,19 +860,1331 @@ theorem kernel_not_values :
     (fun _ : Fin 2 => (0 : Nat)) 0 ≠ (fun _ : Fin 2 => (1 : Nat)) 0 := by
   exact ⟨fun _ _ => ⟨fun _ => rfl, fun _ => rfl⟩, by decide⟩
 
-end AuditB
+/-! ## 6. Family-law completion: empty, singleton, cons, append,
+subset monotonicity, duplicate idempotence, heterogeneous families -/
 
-#print axioms AuditB.mergeable_family
-#print axioms AuditB.mergeable_family_nonempty
-#print axioms AuditB.mergeable_mono
-#print axioms AuditB.mergeable_idempotent
-#print axioms AuditB.mergeable_trans_of_coarsest
-#print axioms AuditB.mergeable_adjoin
-#print axioms AuditB.extractSep_some_spec
-#print axioms AuditB.extractSep_complete
-#print axioms AuditB.countdown_sharp
-#print axioms AuditB.label_only_separation
-#print axioms AuditB.total_of_section
-#print axioms AuditB.realized_not_total_empty
-#print axioms AuditB.total_not_admitted
-#print axioms AuditB.sum_not_product
+/-- Empty family, explicit: normalization of the constant demand, not
+the total relation. -/
+theorem mergeable_family_empty {X A L : Type} (T : FutureTable X A L)
+    (x y : X) :
+    Mergeable T (jointList ([] : List (X → Nat))) x y ↔
+      Mergeable T (fun _ => ()) x y :=
+  mergeable_congr_kernel T
+    (fun _ _ => ⟨fun _ => rfl, fun _ => rfl⟩) x y
+
+/-- Singleton family, explicit: the base `Mergeable T (const)` term of
+`mergeable_family` is absorbed. -/
+theorem mergeable_family_singleton {X A L : Type} (T : FutureTable X A L)
+    (q : X → Nat) (x y : X) :
+    Mergeable T (jointList [q]) x y ↔ Mergeable T q x y := by
+  rw [mergeable_family_nonempty]
+  constructor
+  · intro h; exact h q (List.mem_cons_self)
+  · intro h p hp
+    cases hp with
+    | head => exact h
+    | tail _ hp => cases hp
+
+/-- Cons form (incremental admission of one demand to a family). -/
+theorem mergeable_family_cons {X A L : Type} (T : FutureTable X A L)
+    (q : X → Nat) (qs : List (X → Nat)) (x y : X) :
+    Mergeable T (jointList (q :: qs)) x y ↔
+      Mergeable T q x y ∧ Mergeable T (jointList qs) x y := by
+  have hker : ∀ a b, jointList (q :: qs) a = jointList (q :: qs) b ↔
+      One.Kernel.Joint q (jointList qs) a =
+        One.Kernel.Joint q (jointList qs) b := by
+    intro a b
+    simp [jointList, One.Kernel.Joint, Prod.ext_iff]
+  rw [mergeable_congr_kernel T hker, mergeable_joint]
+
+/-- Append form: adjoining a whole family intersects normalizations. -/
+theorem mergeable_family_append {X A L : Type} (T : FutureTable X A L)
+    (qs ps : List (X → Nat)) (x y : X) :
+    Mergeable T (jointList (qs ++ ps)) x y ↔
+      Mergeable T (jointList qs) x y ∧
+        Mergeable T (jointList ps) x y := by
+  rw [mergeable_family, mergeable_family, mergeable_family]
+  constructor
+  · rintro ⟨hconst, hall⟩
+    exact ⟨⟨hconst, fun q hq => hall q (List.mem_append_left ps hq)⟩,
+      ⟨hconst, fun q hq => hall q (List.mem_append_right qs hq)⟩⟩
+  · rintro ⟨⟨hconst, hqs⟩, ⟨-, hps⟩⟩
+    refine ⟨hconst, fun q hq => ?_⟩
+    cases List.mem_append.mp hq with
+    | inl h => exact hqs q h
+    | inr h => exact hps q h
+
+/-- Family monotonicity: a larger family normalizes to a smaller
+relation (subset form of `mergeable_mono`). -/
+theorem mergeable_family_mono_subset {X A L : Type}
+    (T : FutureTable X A L) {qs ps : List (X → Nat)}
+    (hsub : ∀ q ∈ qs, q ∈ ps) {x y : X}
+    (hm : Mergeable T (jointList ps) x y) :
+    Mergeable T (jointList qs) x y := by
+  rw [mergeable_family] at hm ⊢
+  exact ⟨hm.1, fun q hq => hm.2 q (hsub q hq)⟩
+
+/-- Duplicate demands change nothing (family-level idempotence). -/
+theorem mergeable_family_duplicate {X A L : Type}
+    (T : FutureTable X A L) (qs : List (X → Nat)) (x y : X) :
+    Mergeable T (jointList (qs ++ qs)) x y ↔
+      Mergeable T (jointList qs) x y := by
+  rw [mergeable_family_append]
+  exact ⟨fun h => h.1, fun h => ⟨h, h⟩⟩
+
+/-- Heterogeneous finite family of demands: codomains may differ.
+The joint demand's codomain is computed from the family, so no
+encoding into `Nat` and no universe bump in `Mergeable` is needed. -/
+inductive HetDemands (X : Type) : Type 1 where
+  | nil : HetDemands X
+  | cons {V : Type} (q : X → V) (rest : HetDemands X) : HetDemands X
+
+/-- Codomain of the joint demand of a heterogeneous family. -/
+def HetDemands.jointType {X : Type} : HetDemands X → Type
+  | .nil => Unit
+  | .cons (V := V) _ rest => V × rest.jointType
+
+/-- Joint demand of a heterogeneous family. -/
+def HetDemands.jointDemand {X : Type} :
+    (qs : HetDemands X) → X → qs.jointType
+  | .nil, _ => ()
+  | .cons q rest, x => (q x, rest.jointDemand x)
+
+/-- Membership of a demand in a heterogeneous family. -/
+inductive HetMem {X V : Type} (q : X → V) : HetDemands X → Prop where
+  | head {rest : HetDemands X} : HetMem q (.cons q rest)
+  | tail {W : Type} {p : X → W} {rest : HetDemands X} :
+      HetMem q rest → HetMem q (.cons p rest)
+
+/-- **Heterogeneous finite-family joint law.** Same base-term
+phenomenon as the homogeneous law: the empty family normalizes to
+`Mergeable T (const)`, absorbed once the family is nonempty. -/
+theorem mergeable_hetFamily {X A L : Type} (T : FutureTable X A L)
+    (qs : HetDemands X) (x y : X) :
+    Mergeable T qs.jointDemand x y ↔
+      Mergeable T (fun _ => ()) x y ∧
+        ∀ (V : Type) (q : X → V), HetMem q qs → Mergeable T q x y := by
+  induction qs with
+  | nil =>
+    constructor
+    · intro h
+      exact ⟨mergeable_congr_kernel T
+        (q := HetDemands.jointDemand .nil) (p := fun _ => ())
+        (fun _ _ => ⟨fun _ => rfl, fun _ => rfl⟩) x y |>.mp h,
+        fun _ _ hm => by cases hm⟩
+    · intro h
+      exact mergeable_congr_kernel T
+        (q := HetDemands.jointDemand .nil) (p := fun _ => ())
+        (fun _ _ => ⟨fun _ => rfl, fun _ => rfl⟩) x y |>.mpr h.1
+  | @cons V q rest ih =>
+    have hker : ∀ a b,
+        HetDemands.jointDemand (.cons q rest) a =
+          HetDemands.jointDemand (.cons q rest) b ↔
+        One.Kernel.Joint q rest.jointDemand a =
+          One.Kernel.Joint q rest.jointDemand b := by
+      intro a b
+      exact Iff.rfl
+    rw [mergeable_congr_kernel T hker, mergeable_joint, ih]
+    constructor
+    · rintro ⟨hq, hconst, hrest⟩
+      refine ⟨hconst, fun W p hm => ?_⟩
+      cases hm with
+      | head => exact hq
+      | tail hm => exact hrest W p hm
+    · rintro ⟨hconst, hall⟩
+      exact ⟨hall V q HetMem.head, hconst,
+        fun W p hm => hall W p (HetMem.tail hm)⟩
+
+/-- Nonempty heterogeneous family: pure intersection form. -/
+theorem mergeable_hetFamily_cons {X A L V : Type}
+    (T : FutureTable X A L) (q : X → V) (rest : HetDemands X)
+    (x y : X) :
+    Mergeable T (HetDemands.jointDemand (.cons q rest)) x y ↔
+      ∀ (W : Type) (p : X → W), HetMem p (.cons q rest) →
+        Mergeable T p x y := by
+  rw [mergeable_hetFamily]
+  constructor
+  · exact fun h => h.2
+  · intro h
+    refine ⟨?_, h⟩
+    exact mergeable_mono T (p := fun _ => ()) (fun _ _ _ => rfl)
+      (h V q HetMem.head)
+
+/-! ## 7. Unconditional greatest witness: label-augmented profile
+
+The owner's `futureProfile` is faithful only under label coverage
+(`profile_faithful`); without it the label clause of stability can
+fail (`label_only_separation`). Augmenting the profile with the
+current label and the endpoint-label profile removes the hypothesis:
+a coarsest faithful witness exists for arbitrary `X`, `A`, `L`, `W`
+with no finiteness and no label coverage. Finiteness buys only
+decidability and the bound `d`, not existence. -/
+
+/-- Endpoint-label profile of a word. -/
+def labelProfile {X A L : Type} (T : FutureTable X A L)
+    (x : X) (w : List A) : Option L :=
+  (runWord T w x).map T.label
+
+/-- Label-augmented future report: current label, endpoint-report/cost
+profile, endpoint-label profile. -/
+def futureReport {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) (x : X) :
+    L × (List A → Option W × Option Rat) × (List A → Option L) :=
+  (T.label x, fun w => profile T q x w, fun w => labelProfile T x w)
+
+/-- Stable fibre-mates agree on successor fibres, accumulated cost and
+endpoint labels, for every word. (Owner shape: `stable_word` plus the
+endpoint-label clause `stable_endpoint_label`.) -/
+theorem stable_word_all {X A L Z : Type} (T : FutureTable X A L)
+    {s : X → Z} (hs : Stable T s) :
+    ∀ (w : List A) (x y : X), s x = s y →
+      (runWord T w x).map s = (runWord T w y).map s ∧
+        wordCost T w x = wordCost T w y ∧
+        labelProfile T x w = labelProfile T y w := by
+  intro w
+  induction w with
+  | nil =>
+    intro x y hxy
+    refine ⟨by simp [runWord, hxy], rfl, ?_⟩
+    simp [labelProfile, runWord, (hs x y hxy).1]
+  | cons a w ih =>
+    intro x y hxy
+    have hsucc := ((hs x y hxy).2 a).1
+    cases hx : T.step a x with
+    | none =>
+      cases hy : T.step a y with
+      | none =>
+        refine ⟨by simp [runWord, hx, hy], by simp [wordCost, hx, hy],
+          by simp [labelProfile, runWord, hx, hy]⟩
+      | some v => simp [hx, hy] at hsucc
+    | some u =>
+      cases hy : T.step a y with
+      | none => simp [hx, hy] at hsucc
+      | some v =>
+        have huv : s u = s v := by
+          rw [hx, hy] at hsucc
+          simpa using hsucc
+        have hcost : T.cost a x = T.cost a y :=
+          ((hs x y hxy).2 a).2 (by rw [hx]; rfl)
+        obtain ⟨h1, h2, h3⟩ := ih u v huv
+        refine ⟨by simpa [runWord, hx, hy] using h1, ?_, ?_⟩
+        · simp only [wordCost, hx, hy, h2, hcost]
+        · simpa [labelProfile, runWord, hx, hy] using h3
+
+/-- A faithful witness's kernel is contained in the future-report
+kernel (owner shape: `profile_coarsest`, label-augmented). -/
+theorem faithful_kernel_futureReport {X A L W Z : Type}
+    (T : FutureTable X A L) (q : X → W) {s : X → Z}
+    (hf : Faithful T q s) {x y : X} (hxy : s x = s y) :
+    futureReport T q x = futureReport T q y := by
+  obtain ⟨hlabel, -⟩ := hf.2 x y hxy
+  refine Prod.ext hlabel (Prod.ext ?_ ?_)
+  · funext w
+    obtain ⟨hmap, hcost, -⟩ := stable_word_all T hf.2 w x y hxy
+    show profile T q x w = profile T q y w
+    unfold profile
+    refine Prod.ext ?_ hcost
+    cases hx : runWord T w x with
+    | none =>
+      cases hy : runWord T w y with
+      | none => rfl
+      | some v => simp [hx, hy] at hmap
+    | some u =>
+      cases hy : runWord T w y with
+      | none => simp [hx, hy] at hmap
+      | some v =>
+        have huv : s u = s v := by
+          rw [hx, hy] at hmap
+          simpa using hmap
+        simp [hf.1 u v huv]
+  · funext w
+    show labelProfile T x w = labelProfile T y w
+    exact (stable_word_all T hf.2 w x y hxy).2.2
+
+/-- The future report is faithful, unconditionally. -/
+theorem futureReport_faithful {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) : Faithful T q (futureReport T q) := by
+  constructor
+  · intro x y hxy
+    have h0 := congrFun (congrArg (fun p => p.2.1) hxy) []
+    simp [futureReport, profile, runWord] at h0
+    exact h0.1
+  · intro x y hxy
+    have hlabel : T.label x = T.label y := congrArg Prod.fst hxy
+    have hprof : ∀ w, profile T q x w = profile T q y w :=
+      fun w => congrFun (congrArg (fun p => p.2.1) hxy) w
+    have hlab : ∀ w, labelProfile T x w = labelProfile T y w :=
+      fun w => congrFun (congrArg (fun p => p.2.2) hxy) w
+    refine ⟨hlabel, fun a => ⟨?_, ?_⟩⟩
+    · cases hx : T.step a x with
+      | none =>
+        cases hy : T.step a y with
+        | none => rfl
+        | some v =>
+          have h1 := congrArg Prod.fst (hprof [a])
+          simp [profile, runWord, hx, hy] at h1
+      | some u =>
+        cases hy : T.step a y with
+        | none =>
+          have h1 := congrArg Prod.fst (hprof [a])
+          simp [profile, runWord, hx, hy] at h1
+        | some v =>
+          have hcost : T.cost a x = T.cost a y := by
+            have hc := congrArg Prod.snd (hprof [a])
+            simp [profile, wordCost, hx, hy] at hc
+            rwa [Rat.add_zero, Rat.add_zero] at hc
+          have huv : futureReport T q u = futureReport T q v := by
+            have hlab1 := hlab [a]
+            simp [labelProfile, runWord, hx, hy] at hlab1
+            refine Prod.ext hlab1 (Prod.ext ?_ ?_)
+            · funext w
+              show profile T q u w = profile T q v w
+              have hw := hprof (a :: w)
+              simp only [profile, runWord, hx, hy] at hw
+              have hw1 : (runWord T w u).map q =
+                  (runWord T w v).map q := congrArg Prod.fst hw
+              unfold profile
+              refine Prod.ext hw1 ?_
+              simp only [wordCost, hx, hy] at hw
+              cases hcu : wordCost T w u with
+              | none =>
+                cases hcv : wordCost T w v with
+                | none => simp
+                | some c => simp [hcu, hcv] at hw
+              | some c =>
+                cases hcv : wordCost T w v with
+                | none => simp [hcu, hcv] at hw
+                | some d =>
+                  simp only [hcu, hcv, Option.map_some] at hw
+                  rw [hcost] at hw
+                  have hw2 : (some (T.cost a y + c) : Option Rat) =
+                      some (T.cost a y + d) := congrArg Prod.snd hw
+                  have hcd : c = d :=
+                    Rat.add_left_cancel _ (Option.some.inj hw2)
+                  simp [hcd]
+            · funext w
+              show labelProfile T u w = labelProfile T v w
+              have hw := hlab (a :: w)
+              simpa [labelProfile, runWord, hx, hy] using hw
+          simp [huv]
+    · intro hx
+      cases hxx : T.step a x with
+      | none => simp [hxx] at hx
+      | some u =>
+        cases hyy : T.step a y with
+        | none =>
+          have h1 := congrArg Prod.fst (hprof [a])
+          simp [profile, runWord, hxx, hyy] at h1
+        | some v =>
+          have hc := congrArg Prod.snd (hprof [a])
+          simp [profile, wordCost, hxx, hyy] at hc
+          rwa [Rat.add_zero, Rat.add_zero] at hc
+
+/-- **Unconditional coarsest witness existence.** Discharges the
+`CoarsestWitness` hypothesis of §1 for every table and demand. -/
+theorem futureReport_coarsestWitness {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) :
+    CoarsestWitness T q (futureReport T q) :=
+  ⟨futureReport_faithful T q,
+   fun _ s hf x y hxy => faithful_kernel_futureReport T q hf hxy⟩
+
+theorem exists_coarsestWitness {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) :
+    ∃ (Z : Type) (r : X → Z), CoarsestWitness T q r :=
+  ⟨_, futureReport T q, futureReport_coarsestWitness T q⟩
+
+/-- `Mergeable` is exactly the future-report kernel, unconditionally. -/
+theorem mergeable_eq_futureReport {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) (x y : X) :
+    Mergeable T q x y ↔ futureReport T q x = futureReport T q y :=
+  mergeable_eq_kernel_of_coarsest T q (futureReport_coarsestWitness T q) x y
+
+/-- Transitivity, unconditional (conditional form:
+`mergeable_trans_of_coarsest`). -/
+theorem mergeable_trans {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) {x y z : X} (hxy : Mergeable T q x y)
+    (hyz : Mergeable T q y z) : Mergeable T q x z :=
+  mergeable_trans_of_coarsest T q (futureReport_coarsestWitness T q) hxy hyz
+
+/-- **Greatest stable equivalence, unconditional packaging:**
+`Mergeable T q` is an equivalence relation, contained in `K(q)`,
+containing the kernel of every faithful witness, and equal to the
+kernel of the stable future report. -/
+theorem mergeable_greatest {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) :
+    Equivalence (Mergeable T q) ∧
+    (∀ x y, Mergeable T q x y → q x = q y) ∧
+    (∀ (Z : Type) (s : X → Z), Faithful T q s →
+      ∀ x y, s x = s y → Mergeable T q x y) ∧
+    Stable T (futureReport T q) ∧
+    (∀ x y, Mergeable T q x y ↔
+      futureReport T q x = futureReport T q y) :=
+  ⟨⟨mergeable_refl T q, fun h => mergeable_symm T q h,
+    fun h₁ h₂ => mergeable_trans T q h₁ h₂⟩,
+   fun _ _ h => mergeable_subset_kernel T q h,
+   fun Z s hf x y hxy => ⟨Z, s, hf, hxy⟩,
+   (futureReport_faithful T q).2,
+   fun x y => mergeable_eq_futureReport T q x y⟩
+
+/-- Idempotence, unconditional: normalizing the future report again
+changes nothing. -/
+theorem mergeable_idempotent_futureReport {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) (x y : X) :
+    Mergeable T (futureReport T q) x y ↔ Mergeable T q x y :=
+  mergeable_idempotent T q (futureReport_coarsestWitness T q) x y
+
+/-! ## 8. Horizon, all-words, and shortest-word completion -/
+
+/-- Horizon indistinguishability (owner shape: `Pfp.HorizonEq`). -/
+def HorizonEq {X A L W : Type} (T : FutureTable X A L) (q : X → W)
+    (h : Nat) (x y : X) : Prop :=
+  ∀ w : List A, w.length ≤ h →
+    (runWord T w x).map q = (runWord T w y).map q ∧
+      wordCost T w x = wordCost T w y
+
+/-- All-words indistinguishability (owner shape: `Pfp.FutureEq`). -/
+def FutureEq {X A L W : Type} (T : FutureTable X A L) (q : X → W)
+    (x y : X) : Prop :=
+  ∀ w : List A,
+    (runWord T w x).map q = (runWord T w y).map q ∧
+      wordCost T w x = wordCost T w y
+
+theorem profile_eq_iff {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) (x y : X) (w : List A) :
+    profile T q x w = profile T q y w ↔
+      (runWord T w x).map q = (runWord T w y).map q ∧
+        wordCost T w x = wordCost T w y :=
+  ⟨fun h => ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩,
+   fun h => Prod.ext h.1 h.2⟩
+
+theorem futureEq_iff_profile {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) (x y : X) :
+    FutureEq T q x y ↔ ∀ w, profile T q x w = profile T q y w :=
+  ⟨fun h w => (profile_eq_iff T q x y w).mpr (h w),
+   fun h w => (profile_eq_iff T q x y w).mp (h w)⟩
+
+theorem horizonEq_iff_profile {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) (h : Nat) (x y : X) :
+    HorizonEq T q h x y ↔
+      ∀ w, w.length ≤ h → profile T q x w = profile T q y w :=
+  ⟨fun hh w hw => (profile_eq_iff T q x y w).mpr (hh w hw),
+   fun hh w hw => (profile_eq_iff T q x y w).mp (hh w hw)⟩
+
+theorem horizonEq_mono {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) {h k : Nat} (hhk : h ≤ k) {x y : X}
+    (hxy : HorizonEq T q k x y) : HorizonEq T q h x y :=
+  fun w hw => hxy w (Nat.le_trans hw hhk)
+
+theorem futureEq_iff_all_horizons {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) (x y : X) :
+    FutureEq T q x y ↔ ∀ h, HorizonEq T q h x y :=
+  ⟨fun h _ w _ => h w, fun h w => h w.length w (Nat.le_refl _)⟩
+
+theorem horizonEq_zero_iff {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) (x y : X) : HorizonEq T q 0 x y ↔ q x = q y := by
+  constructor
+  · intro h
+    have h0 := (h [] (Nat.le_refl 0)).1
+    simpa [runWord] using h0
+  · intro h w hw
+    have hw0 : w = [] := by
+      cases w with
+      | nil => rfl
+      | cons a t => simp at hw
+    subst hw0
+    exact ⟨by simp [runWord, h], rfl⟩
+
+/-- Extraction soundness, named: a returned word separates. -/
+theorem extractSep_sound {m k : Nat} {L W : Type} [DecidableEq W]
+    (T : FutureTable (Fin m) (Fin k) L) (q : Fin m → W)
+    (x y : Fin m) {d : Nat} {w : List (Fin k)}
+    (hw : extractSep T q x y d = some w) :
+    profile T q x w ≠ profile T q y w ∧ w.length ≤ d :=
+  ⟨(extractSep_some_spec T q x y hw).1,
+   (extractSep_some_spec T q x y hw).2.1⟩
+
+/-- Extraction minimality, named: no strictly shorter word separates,
+over all words (not only length `≤ d`). -/
+theorem extractSep_minimal {m k : Nat} {L W : Type} [DecidableEq W]
+    (T : FutureTable (Fin m) (Fin k) L) (q : Fin m → W)
+    (x y : Fin m) {d : Nat} {w : List (Fin k)}
+    (hw : extractSep T q x y d = some w) :
+    ∀ v : List (Fin k), profile T q x v ≠ profile T q y v →
+      w.length ≤ v.length :=
+  (extractSep_some_spec T q x y hw).2.2
+
+/-- Extraction failure is exactly horizon indistinguishability. -/
+theorem extractSep_none_iff_horizon {m k : Nat} {L W : Type}
+    [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
+    (q : Fin m → W) (x y : Fin m) (d : Nat) :
+    extractSep T q x y d = none ↔ HorizonEq T q d x y := by
+  constructor
+  · intro hd
+    rw [horizonEq_iff_profile]
+    exact fun w hw => extractSep_none_spec T q x y hd w hw
+  · intro hh
+    cases hd : extractSep T q x y d with
+    | none => rfl
+    | some w =>
+      obtain ⟨hsep, hlen⟩ := extractSep_sound T q x y hd
+      exact absurd ((horizonEq_iff_profile T q d x y).mp hh w hlen) hsep
+
+/-- A separating word refutes mergeability, unconditionally (no label
+coverage needed in this direction). -/
+theorem profile_separation_not_mergeable {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) {x y : X} {w : List A}
+    (hw : profile T q x w ≠ profile T q y w) :
+    ¬ Mergeable T q x y := by
+  rintro ⟨Z, s, hf, hxy⟩
+  exact hw (congrFun (congrArg (fun p => p.2.1)
+    (faithful_kernel_futureReport T q hf hxy)) w)
+
+/-- A label separation refutes mergeability, unconditionally. -/
+theorem label_separation_not_mergeable {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) {x y : X}
+    (h : T.label x ≠ T.label y) : ¬ Mergeable T q x y := by
+  rintro ⟨Z, s, hf, hxy⟩
+  exact h (hf.2 x y hxy).1
+
+/-- Under label coverage, mergeability is exactly all-words profile
+indistinguishability (owner shape: `sameFuture_iff` /
+`horizon_complete` at the all-words level). -/
+theorem mergeable_iff_futureEq_of_label_coverage {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W)
+    (labels : One.Kernel.Refines q T.label) (x y : X) :
+    Mergeable T q x y ↔ FutureEq T q x y := by
+  constructor
+  · intro hm w
+    rw [mergeable_eq_futureReport] at hm
+    exact (profile_eq_iff T q x y w).mp
+      (congrFun (congrArg (fun p => p.2.1) hm) w)
+  · intro hfuture
+    rw [mergeable_eq_futureReport]
+    have hprof : ∀ w, profile T q x w = profile T q y w :=
+      (futureEq_iff_profile T q x y).mp hfuture
+    have hq : q x = q y := by
+      have h0 := congrArg Prod.fst (hprof [])
+      simpa [profile, runWord] using h0
+    refine Prod.ext (labels x y hq) (Prod.ext (funext hprof) ?_)
+    funext w
+    show labelProfile T x w = labelProfile T y w
+    have hw := (profile_eq_iff T q x y w).mp (hprof w)
+    cases hx : runWord T w x with
+    | none =>
+      cases hy : runWord T w y with
+      | none => simp [labelProfile, hx, hy]
+      | some v => simp [hx, hy] at hw
+    | some u =>
+      cases hy : runWord T w y with
+      | none => simp [hx, hy] at hw
+      | some v =>
+        have hquv : q u = q v := by
+          have h1 := hw.1
+          rw [hx, hy] at h1
+          simpa using h1
+        simp [labelProfile, hx, hy, labels u v hquv]
+
+/-- Under label coverage, non-mergeability yields a separating word.
+Classical: existence is extracted from the future-report inequality;
+the finite extraction below is the constructive form. -/
+theorem exists_separating_of_not_mergeable {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W)
+    (labels : One.Kernel.Refines q T.label) {x y : X}
+    (hm : ¬ Mergeable T q x y) :
+    ∃ w : List A, profile T q x w ≠ profile T q y w := by
+  apply Classical.byContradiction
+  intro hcon
+  apply hm
+  apply (mergeable_iff_futureEq_of_label_coverage T q labels x y).mpr
+  apply (futureEq_iff_profile T q x y).mpr
+  intro w
+  by_cases h : profile T q x w = profile T q y w
+  · exact h
+  · exact absurd ⟨w, h⟩ hcon
+
+/-- Extraction completeness from non-mergeability under label
+coverage: some depth returns a shortest separating word. The uniform
+depth `d = m - classCount q` is the owner's `horizon_complete`
+bound, cited not reproved (see §9); here depth is the separating
+word's own length. -/
+theorem extractSep_complete_of_not_mergeable {m k : Nat} {L W : Type}
+    [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
+    (q : Fin m → W) (labels : One.Kernel.Refines q T.label)
+    {x y : Fin m} (hm : ¬ Mergeable T q x y) :
+    ∃ (d : Nat) (w : List (Fin k)), extractSep T q x y d = some w ∧
+      profile T q x w ≠ profile T q y w ∧
+      ∀ v : List (Fin k), profile T q x v ≠ profile T q y v →
+        w.length ≤ v.length := by
+  obtain ⟨v, hv⟩ := exists_separating_of_not_mergeable T q labels hm
+  obtain ⟨w, hw⟩ := extractSep_complete T q x y
+    (d := v.length) ⟨v, Nat.le_refl _, hv⟩
+  exact ⟨v.length, w, hw, (extractSep_some_spec T q x y hw).1,
+    (extractSep_some_spec T q x y hw).2.2⟩
+
+/-- Empty alphabet: the only word is `[]`, extraction at any depth
+decides exactly current-report separation, and label-only separation
+is invisible to it at every depth. -/
+theorem empty_alphabet_extract {m : Nat} {L W : Type} [DecidableEq W]
+    (T : FutureTable (Fin m) (Fin 0) L) (q : Fin m → W)
+    (x y : Fin m) (d : Nat) :
+    extractSep T q x y d = if q x = q y then none else some [] := by
+  have hsep : separates T q x y [] = decide (q x ≠ q y) := by
+    simp [separates, profile, runWord, wordCost]
+  induction d with
+  | zero =>
+    by_cases hq : q x = q y
+    · rw [if_pos hq]
+      unfold extractSep wordsOfLength
+      simp [hsep, hq]
+    · rw [if_neg hq]
+      unfold extractSep wordsOfLength
+      simp [hsep, hq]
+  | succ d ih =>
+    by_cases hq : q x = q y
+    · rw [if_pos hq] at ih
+      rw [if_pos hq]
+      unfold extractSep
+      rw [ih]
+      simp [wordsOfLength]
+    · rw [if_neg hq] at ih
+      rw [if_neg hq]
+      unfold extractSep
+      rw [ih]
+
+theorem label_only_extract_none (d : Nat) :
+    extractSep labelTable (fun _ => ()) 0 1 d = none := by
+  rw [empty_alphabet_extract]
+  simp
+
+/-- Separation classification: a separating word separates by
+endpoint report/refusal or by exact accumulated cost (or both). -/
+theorem profile_ne_classification {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) {x y : X} {w : List A}
+    (hw : profile T q x w ≠ profile T q y w) :
+    (runWord T w x).map q ≠ (runWord T w y).map q ∨
+      wordCost T w x ≠ wordCost T w y := by
+  by_cases h1 : (runWord T w x).map q = (runWord T w y).map q
+  · by_cases h2 : wordCost T w x = wordCost T w y
+    · exact absurd ((profile_eq_iff T q x y w).mpr ⟨h1, h2⟩) hw
+    · exact Or.inr h2
+  · exact Or.inl h1
+
+/-- Exact rational cost is additive over word concatenation, and
+refusal is absorbing on the left factor. -/
+theorem runWord_append {X A L : Type} (T : FutureTable X A L) :
+    ∀ (w₁ w₂ : List A) (x : X),
+      runWord T (w₁ ++ w₂) x =
+        (runWord T w₁ x).bind (fun u => runWord T w₂ u) := by
+  intro w₁
+  induction w₁ with
+  | nil => intro w₂ x; rfl
+  | cons a w₁ ih =>
+    intro w₂ x
+    simp only [List.cons_append, runWord]
+    cases hx : T.step a x with
+    | none => rfl
+    | some u => exact ih w₂ u
+
+theorem wordCost_append_of_run {X A L : Type} (T : FutureTable X A L) :
+    ∀ (w₁ w₂ : List A) (x u : X) (c : Rat),
+      runWord T w₁ x = some u → wordCost T w₁ x = some c →
+      wordCost T (w₁ ++ w₂) x =
+        (wordCost T w₂ u).map (fun c₂ => c + c₂) := by
+  intro w₁
+  induction w₁ with
+  | nil =>
+    intro w₂ x u c hr hc
+    simp only [runWord, Option.some.injEq] at hr
+    simp only [wordCost, Option.some.injEq] at hc
+    subst hr; subst hc
+    cases h₂ : wordCost T w₂ x <;> simp [h₂, Rat.zero_add]
+  | cons a w₁ ih =>
+    intro w₂ x u c hr hc
+    cases hx : T.step a x with
+    | none => simp [runWord, hx] at hr
+    | some v =>
+      have hr' : runWord T w₁ v = some u := by
+        simpa [runWord, hx] using hr
+      cases hc₁ : wordCost T w₁ v with
+      | none => simp [wordCost, hx, hc₁] at hc
+      | some c₁ =>
+        have hcc : T.cost a x + c₁ = c := by
+          have := hc
+          simp [wordCost, hx, hc₁] at this
+          exact this
+        have happ := ih w₂ v u c₁ hr' hc₁
+        show wordCost T (a :: (w₁ ++ w₂)) x = _
+        simp only [wordCost, hx]
+        rw [happ]
+        cases h₂ : wordCost T w₂ u with
+        | none => simp
+        | some c₂ =>
+          simp [← hcc, Rat.add_assoc]
+
+theorem wordCost_append_of_refusal {X A L : Type}
+    (T : FutureTable X A L) :
+    ∀ (w₁ w₂ : List A) (x : X), runWord T w₁ x = none →
+      wordCost T (w₁ ++ w₂) x = none := by
+  intro w₁
+  induction w₁ with
+  | nil => intro w₂ x hr; simp [runWord] at hr
+  | cons a w₁ ih =>
+    intro w₂ x hr
+    cases hx : T.step a x with
+    | none =>
+      show wordCost T (a :: (w₁ ++ w₂)) x = none
+      simp [wordCost, hx]
+    | some v =>
+      have hr' : runWord T w₁ v = none := by
+        simpa [runWord, hx] using hr
+      show wordCost T (a :: (w₁ ++ w₂)) x = none
+      simp [wordCost, hx, ih w₂ v hr']
+
+/-! ## 9. Canonical splitting algorithm and refinement-history extraction
+
+`refineStep`/`refineIter`/`refineReport` are verbatim the owner's
+signature-splitting algorithm (see header for why they are local).
+The bound `d = m - classCount q` for stabilization/distinguishing
+length is the owner's counting argument (`finite_refinement_bound`,
+`strict_refinement_increases_classes`, `finite_fixed`,
+`horizon_complete` in the fm/ANA-051 owners), cited not reproved;
+what is proved here is the exact connection between refinement
+history, horizon indistinguishability and extraction, plus
+countdown sharpness for all three quantities. -/
+
+/-- One signature-splitting step (owner shape: `Pfp.refineStep`). -/
+def refineStep {X A L Z : Type} (T : FutureTable X A L) (q : X → Z)
+    (x : X) : L × Z × (A → Option Z × Option Rat) :=
+  (T.label x, q x, fun a =>
+    ((T.step a x).map q,
+     if (T.step a x).isSome then some (T.cost a x) else none))
+
+/-- Iterated splitting codomains (owner shape: `Pfp.refineIter`). -/
+def refineIter {X A L W : Type} (T : FutureTable X A L) (q : X → W) :
+    Nat → Type
+  | 0 => W
+  | n + 1 => L × refineIter T q n ×
+      (A → Option (refineIter T q n) × Option Rat)
+
+/-- The `n`-th splitting iterate (owner shape: `Pfp.refineReport`). -/
+def refineReport {X A L W : Type} (T : FutureTable X A L) (q : X → W) :
+    ∀ n, X → refineIter T q n
+  | 0 => q
+  | n + 1 => refineStep T (refineReport T q n)
+
+theorem refineReport_refines_prev {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) (n : Nat) :
+    One.Kernel.Refines (refineReport T q (n + 1)) (refineReport T q n) :=
+  fun _ _ h => congrArg (fun p => p.2.1) h
+
+/-- Refinement-history soundness: agreement at iterate `n` is horizon
+indistinguishability at depth `n`, unconditionally. -/
+theorem refineReport_eq_horizon {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) :
+    ∀ (n : Nat) (x y : X),
+      refineReport T q n x = refineReport T q n y →
+      HorizonEq T q n x y := by
+  intro n
+  induction n with
+  | zero =>
+    intro x y h
+    exact (horizonEq_zero_iff T q x y).mpr h
+  | succ n ih =>
+    intro x y h w hw
+    have hprev : refineReport T q n x = refineReport T q n y :=
+      refineReport_refines_prev T q n x y h
+    have hsig : ∀ a, ((T.step a x).map (refineReport T q n),
+        if (T.step a x).isSome then some (T.cost a x) else none) =
+        ((T.step a y).map (refineReport T q n),
+        if (T.step a y).isSome then some (T.cost a y) else none) :=
+      fun a => congrFun (congrArg (fun p => p.2.2) h) a
+    cases w with
+    | nil =>
+      have hq : q x = q y :=
+        (horizonEq_zero_iff T q x y).mp
+          (horizonEq_mono T q (Nat.zero_le n) (ih x y hprev))
+      exact ⟨by simp [runWord, hq], rfl⟩
+    | cons a w =>
+      have hw' : w.length ≤ n := by simpa using hw
+      have ha := hsig a
+      cases hx : T.step a x with
+      | none =>
+        cases hy : T.step a y with
+        | none =>
+          exact ⟨by simp [runWord, hx, hy], by simp [wordCost, hx, hy]⟩
+        | some v =>
+          rw [hx, hy] at ha
+          simp at ha
+      | some u =>
+        cases hy : T.step a y with
+        | none =>
+          rw [hx, hy] at ha
+          simp at ha
+        | some v =>
+          have huv : refineReport T q n u = refineReport T q n v := by
+            have h1 := congrArg Prod.fst ha
+            rw [hx, hy] at h1
+            simpa using h1
+          have hcost : T.cost a x = T.cost a y := by
+            have h2 := congrArg Prod.snd ha
+            rw [hx, hy] at h2
+            simpa using h2
+          obtain ⟨h1, h2⟩ := ih u v huv w hw'
+          refine ⟨by simpa [runWord, hx, hy] using h1, ?_⟩
+          simp only [wordCost, hx, hy, h2, hcost]
+
+/-- Successor horizon extraction: horizon `n+1` agreement restricts
+to horizon `n` agreement of successors, with equal enabled cost. -/
+theorem horizon_succ_successor {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) {n : Nat} {x y u v : X}
+    {a : A} (h : HorizonEq T q (n + 1) x y)
+    (hx : T.step a x = some u) (hy : T.step a y = some v) :
+    HorizonEq T q n u v ∧ T.cost a x = T.cost a y := by
+  have hcost : T.cost a x = T.cost a y := by
+    have hc := (h [a] (by simp)).2
+    simp [wordCost, hx, hy] at hc
+    rwa [Rat.add_zero, Rat.add_zero] at hc
+  refine ⟨fun w hw => ?_, hcost⟩
+  have hw' := h (a :: w) (by simpa using Nat.succ_le_succ hw)
+  refine ⟨by simpa [runWord, hx, hy] using hw'.1, ?_⟩
+  have hc := hw'.2
+  simp only [wordCost, hx, hy] at hc
+  cases hcu : wordCost T w u with
+  | none =>
+    cases hcv : wordCost T w v with
+    | none => rfl
+    | some c => simp [hcu, hcv] at hc
+  | some c =>
+    cases hcv : wordCost T w v with
+    | none => simp [hcu, hcv] at hc
+    | some d =>
+      simp only [hcu, hcv, Option.map_some, Option.some.injEq] at hc
+      rw [hcost] at hc
+      simp [Rat.add_left_cancel _ hc]
+
+/-- Refinement-history completeness under label coverage: horizon
+agreement at depth `n` is agreement at iterate `n`. Without label
+coverage this fails (`label_only_separation`: horizon agreement at
+every depth, iterate `1` separates by label). -/
+theorem refineReport_eq_of_horizon_of_label_coverage
+    {X A L W : Type} (T : FutureTable X A L) (q : X → W)
+    (labels : One.Kernel.Refines q T.label) :
+    ∀ (n : Nat) (x y : X), HorizonEq T q n x y →
+      refineReport T q n x = refineReport T q n y := by
+  intro n
+  induction n with
+  | zero =>
+    intro x y h
+    exact (horizonEq_zero_iff T q x y).mp h
+  | succ n ih =>
+    intro x y h
+    have hn : HorizonEq T q n x y :=
+      horizonEq_mono T q (Nat.le_succ n) h
+    have hq : q x = q y :=
+      (horizonEq_zero_iff T q x y).mp
+        (horizonEq_mono T q (Nat.zero_le (n + 1)) h)
+    refine Prod.ext (labels x y hq) (Prod.ext (ih x y hn) ?_)
+    funext a
+    show ((T.step a x).map (refineReport T q n),
+        if (T.step a x).isSome then some (T.cost a x) else none) =
+      ((T.step a y).map (refineReport T q n),
+        if (T.step a y).isSome then some (T.cost a y) else none)
+    cases hx : T.step a x with
+    | none =>
+      cases hy : T.step a y with
+      | none => simp
+      | some v =>
+        have h1 := (h [a] (by simp)).1
+        simp [runWord, hx, hy] at h1
+    | some u =>
+      cases hy : T.step a y with
+      | none =>
+        have h1 := (h [a] (by simp)).1
+        simp [runWord, hx, hy] at h1
+      | some v =>
+        obtain ⟨huv, hcost⟩ := horizon_succ_successor T q h hx hy
+        simp [hx, hy, ih u v huv, hcost]
+
+theorem refineReport_eq_iff_horizon_of_label_coverage
+    {X A L W : Type} (T : FutureTable X A L) (q : X → W)
+    (labels : One.Kernel.Refines q T.label) (n : Nat) (x y : X) :
+    refineReport T q n x = refineReport T q n y ↔
+      HorizonEq T q n x y :=
+  ⟨refineReport_eq_horizon T q n x y,
+   refineReport_eq_of_horizon_of_label_coverage T q labels n x y⟩
+
+/-- **Refinement-history extraction:** if iterate `d` separates the
+pair (under label coverage), extraction at depth `d` returns a
+shortest separating word. Constructive: failure of extraction is
+horizon agreement, which is iterate agreement. -/
+theorem extractSep_of_refineReport_ne {m k : Nat} {L W : Type}
+    [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
+    (q : Fin m → W) (labels : One.Kernel.Refines q T.label)
+    {d : Nat} {x y : Fin m}
+    (hne : refineReport T q d x ≠ refineReport T q d y) :
+    ∃ w, extractSep T q x y d = some w ∧
+      profile T q x w ≠ profile T q y w ∧ w.length ≤ d ∧
+      ∀ v : List (Fin k), profile T q x v ≠ profile T q y v →
+        w.length ≤ v.length := by
+  cases hd : extractSep T q x y d with
+  | some w =>
+    obtain ⟨h1, h2, h3⟩ := extractSep_some_spec T q x y hd
+    exact ⟨w, rfl, h1, h2, h3⟩
+  | none =>
+    exfalso
+    apply hne
+    apply refineReport_eq_of_horizon_of_label_coverage T q labels
+    exact (extractSep_none_iff_horizon T q x y d).mp hd
+
+/-- Converse, unconditional: a returned separating word at depth `d`
+separates iterate `d`. -/
+theorem refineReport_ne_of_extractSep_some {m k : Nat} {L W : Type}
+    [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
+    (q : Fin m → W) {d : Nat} {x y : Fin m} {w : List (Fin k)}
+    (hw : extractSep T q x y d = some w) :
+    refineReport T q d x ≠ refineReport T q d y := by
+  intro heq
+  obtain ⟨hsep, hlen⟩ := extractSep_sound T q x y hw
+  exact hsep ((horizonEq_iff_profile T q d x y).mp
+    (refineReport_eq_horizon T q d x y heq) w hlen)
+
+/-- First-separation stage = shortest separating length: if iterate
+`n` merges and iterate `n+1` separates (label coverage), extraction
+at depth `n+1` returns a word of length exactly `n+1`. -/
+theorem extractSep_length_eq_of_refine_history {m k : Nat}
+    {L W : Type} [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
+    (q : Fin m → W) (labels : One.Kernel.Refines q T.label)
+    {n : Nat} {x y : Fin m}
+    (hmerge : refineReport T q n x = refineReport T q n y)
+    (hsep : refineReport T q (n + 1) x ≠ refineReport T q (n + 1) y) :
+    ∃ w, extractSep T q x y (n + 1) = some w ∧ w.length = n + 1 ∧
+      profile T q x w ≠ profile T q y w := by
+  obtain ⟨w, hw, hprof, hlen, -⟩ :=
+    extractSep_of_refineReport_ne T q labels hsep
+  refine ⟨w, hw, ?_, hprof⟩
+  by_cases hle : w.length ≤ n
+  · exfalso
+    exact hprof ((horizonEq_iff_profile T q n x y).mp
+      (refineReport_eq_horizon T q n x y hmerge) w hle)
+  · omega
+
+/-! ### Countdown: canonical algorithm and the three quantities -/
+
+/-- Strict kernel refinement between two reports. -/
+def StrictRefines {X Z W : Type} (q : X → Z) (p : X → W) : Prop :=
+  One.Kernel.Refines q p ∧ ¬ One.Kernel.Refines p q
+
+theorem stable_of_injective {X A L Z : Type} (T : FutureTable X A L)
+    {s : X → Z} (hs : ∀ x y, s x = s y → x = y) : Stable T s := by
+  intro x y hxy
+  have h : x = y := hs x y hxy
+  subst h
+  exact ⟨rfl, fun _ => ⟨rfl, fun _ => rfl⟩⟩
+
+/-- Countdown horizon pair: states `i < j` agree to horizon `i` and
+separate at horizon `i+1` (refusal of the lower state). -/
+theorem countdown_horizon_pair {m i j : Nat} (hij : i < j) (hj : j < m) :
+    HorizonEq (countdown m) (fun _ => ()) i
+        ⟨i, Nat.lt_trans hij hj⟩ ⟨j, hj⟩ ∧
+      ¬ HorizonEq (countdown m) (fun _ => ()) (i + 1)
+        ⟨i, Nat.lt_trans hij hj⟩ ⟨j, hj⟩ := by
+  constructor
+  · rw [horizonEq_iff_profile]
+    intro w hw
+    rw [word_fin1_eq_replicate w,
+      countdown_profile_replicate m w.length i (Nat.lt_trans hij hj),
+      countdown_profile_replicate m w.length j hj,
+      if_pos hw, if_pos (Nat.le_trans hw (Nat.le_of_lt hij))]
+  · intro h
+    have h1 := (horizonEq_iff_profile (countdown m) (fun _ => ())
+      (i + 1) _ _).mp h (List.replicate (i + 1) 0) (by simp)
+    rw [countdown_profile_replicate m (i + 1) i (Nat.lt_trans hij hj),
+      countdown_profile_replicate m (i + 1) j hj,
+      if_neg (by omega), if_pos (by omega)] at h1
+    simp at h1
+
+/-- Countdown canonical iterates: pair `i < j` merges at iterate `i`
+and separates at iterate `i+1`. -/
+theorem countdown_refineReport_pair {m i j : Nat} (hij : i < j)
+    (hj : j < m) :
+    refineReport (countdown m) (fun _ => ()) i
+        ⟨i, Nat.lt_trans hij hj⟩ =
+      refineReport (countdown m) (fun _ => ()) i ⟨j, hj⟩ ∧
+    refineReport (countdown m) (fun _ => ()) (i + 1)
+        ⟨i, Nat.lt_trans hij hj⟩ ≠
+      refineReport (countdown m) (fun _ => ()) (i + 1) ⟨j, hj⟩ := by
+  have labels : One.Kernel.Refines (fun _ : Fin m => ())
+      (countdown m).label := fun _ _ _ => rfl
+  obtain ⟨h1, h2⟩ := countdown_horizon_pair hij hj
+  exact ⟨(refineReport_eq_iff_horizon_of_label_coverage
+      (countdown m) (fun _ => ()) labels i _ _).mpr h1,
+    fun heq => h2 ((refineReport_eq_iff_horizon_of_label_coverage
+      (countdown m) (fun _ => ()) labels (i + 1) _ _).mp heq)⟩
+
+/-- Every canonical splitting step on the countdown is strict, for
+`n + 1 < m`: quantity 1 (strict steps) attains `m - 1` steps. -/
+theorem countdown_refineReport_strict_step {m n : Nat}
+    (hn : n + 1 < m) :
+    StrictRefines (refineReport (countdown m) (fun _ => ()) (n + 1))
+      (refineReport (countdown m) (fun _ => ()) n) := by
+  refine ⟨refineReport_refines_prev _ _ n, ?_⟩
+  intro href
+  obtain ⟨hmerge, hsep⟩ := countdown_refineReport_pair
+    (i := n) (j := n + 1) (by omega) hn
+  exact hsep (href _ _ hmerge)
+
+/-- Countdown iterate `m - 1` has identity kernel, hence is stable
+and stabilized: no further strict step. -/
+theorem countdown_refineReport_stabilized {m : Nat} (hm : 1 ≤ m) :
+    (∀ x y : Fin m,
+      refineReport (countdown m) (fun _ => ()) (m - 1) x =
+        refineReport (countdown m) (fun _ => ()) (m - 1) y → x = y) ∧
+    Stable (countdown m)
+      (refineReport (countdown m) (fun _ => ()) (m - 1)) ∧
+    One.Kernel.Refines
+      (refineReport (countdown m) (fun _ => ()) (m - 1))
+      (refineReport (countdown m) (fun _ => ()) m) := by
+  have hinj : ∀ x y : Fin m,
+      refineReport (countdown m) (fun _ => ()) (m - 1) x =
+        refineReport (countdown m) (fun _ => ()) (m - 1) y → x = y := by
+    intro x y heq
+    apply Classical.byContradiction
+    intro hne
+    have hhor := refineReport_eq_horizon (countdown m) (fun _ => ())
+      (m - 1) x y heq
+    rcases Nat.lt_trichotomy x.val y.val with hlt | heqv | hgt
+    · have hsep := (countdown_horizon_pair (m := m) (i := x.val)
+        (j := y.val) hlt y.isLt).2
+      have hx : (⟨x.val, Nat.lt_trans hlt y.isLt⟩ : Fin m) = x :=
+        Fin.ext rfl
+      have hy : (⟨y.val, y.isLt⟩ : Fin m) = y := Fin.ext rfl
+      rw [hx, hy] at hsep
+      exact hsep (horizonEq_mono _ _ (by omega) hhor)
+    · exact hne (Fin.ext heqv)
+    · have hsep := (countdown_horizon_pair (m := m) (i := y.val)
+        (j := x.val) hgt x.isLt).2
+      have hx : (⟨x.val, x.isLt⟩ : Fin m) = x := Fin.ext rfl
+      have hy : (⟨y.val, Nat.lt_trans hgt x.isLt⟩ : Fin m) = y :=
+        Fin.ext rfl
+      rw [hx, hy] at hsep
+      exact hsep (horizonEq_mono _ _
+        (by have := x.isLt; omega)
+        (fun w hw => ⟨(hhor w hw).1.symm, (hhor w hw).2.symm⟩))
+  refine ⟨hinj, stable_of_injective _ hinj, fun x y heq => ?_⟩
+  have h : x = y := hinj x y heq
+  subst h
+  rfl
+
+/-- **Three quantities, kept distinct, all sharp on the countdown**
+at `d = m - classCount (const) = m - 1`:
+(1) strict canonical splitting steps: strict at every `n < m - 1`,
+stabilized at `m - 1`;
+(2) horizon detection depth for the top pair: agreement at `m - 2`,
+separation at `m - 1`;
+(3) distinguishing length for the top pair: agreement on all words
+of length `< m - 1`, separation at length `m - 1`, extraction
+returns that word. Equality of values on this family does not
+identify the quantities: (1) is a property of a refinement chain,
+(2)–(3) of a pair; see `strict_chain_not_distinguishing_length`. -/
+theorem countdown_three_quantities {m : Nat} (hm : 2 ≤ m)
+    (x y : Fin m) (hx : x.val = m - 2) (hy : y.val = m - 1) :
+    (∀ n, n < m - 1 →
+      StrictRefines (refineReport (countdown m) (fun _ => ()) (n + 1))
+        (refineReport (countdown m) (fun _ => ()) n)) ∧
+    One.Kernel.Refines
+      (refineReport (countdown m) (fun _ => ()) (m - 1))
+      (refineReport (countdown m) (fun _ => ()) m) ∧
+    HorizonEq (countdown m) (fun _ => ()) (m - 2) x y ∧
+    ¬ HorizonEq (countdown m) (fun _ => ()) (m - 1) x y ∧
+    (∀ w : List (Fin 1), w.length < m - 1 →
+      profile (countdown m) (fun _ => ()) x w =
+        profile (countdown m) (fun _ => ()) y w) ∧
+    extractSep (countdown m) (fun _ => ()) x y (m - 1) =
+      some (List.replicate (m - 1) 0) ∧
+    m - classCount (fun _ : Fin m => ()) = m - 1 := by
+  obtain ⟨hagree, -, hclass, hextract, -⟩ := countdown_sharp hm x y hx hy
+  have hxe : x = ⟨m - 2, by omega⟩ := Fin.ext hx
+  have hye : y = ⟨m - 1, by omega⟩ := Fin.ext hy
+  have hpair := countdown_horizon_pair (m := m) (i := m - 2)
+    (j := m - 1) (by omega) (by omega)
+  rw [show (⟨m - 2, by omega⟩ : Fin m) = x from hxe.symm,
+    show (⟨m - 1, by omega⟩ : Fin m) = y from hye.symm] at hpair
+  have hpair2 : ¬ HorizonEq (countdown m) (fun _ => ()) (m - 1) x y := by
+    have h := hpair.2
+    rwa [show m - 2 + 1 = m - 1 by omega] at h
+  exact ⟨fun n hn => countdown_refineReport_strict_step (by omega),
+    (countdown_refineReport_stabilized (by omega)).2.2,
+    hpair.1, hpair2, hagree, hextract, hclass⟩
+
+/-- The quantities are not the same notion: a one-step strict chain
+(constant report to identity on `Fin 4`) coexists with distinguishing
+length `3` for the countdown top pair. Chain length is a property of
+the chosen chain; distinguishing length is a property of the pair. -/
+theorem strict_chain_not_distinguishing_length :
+    StrictRefines (id : Fin 4 → Fin 4) (fun _ => ()) ∧
+    (∀ w : List (Fin 1), w.length < 3 →
+      profile (countdown 4) (fun _ => ()) 2 w =
+        profile (countdown 4) (fun _ => ()) 3 w) ∧
+    profile (countdown 4) (fun _ => ()) 2
+        (List.replicate 3 0) ≠
+      profile (countdown 4) (fun _ => ()) 3
+        (List.replicate 3 0) := by
+  obtain ⟨hagree, hsep, -, -, -⟩ :=
+    countdown_sharp (m := 4) (by decide) 2 3 rfl rfl
+  refine ⟨⟨fun _ _ _ => rfl, fun href => ?_⟩, hagree, hsep⟩
+  have h := href 0 1 rfl
+  simp at h
+
+/-! ## 10. Transports to existing owners in this package -/
+
+/-- Realized-fiber decoding is the owner's theorem, transported by
+name (not reproved): fiber constancy is exactly decodability from
+the realized quotient. -/
+theorem realized_fiber_decode_iff_owner {X R Q : Type}
+    (π : X → R) (ν : X → Q) :
+    One.Kernel.Factors
+        (fun a => Quotient.mk (One.Kernel.ReportKernel π) a) ν ↔
+      One.Kernel.FiberConstant π ν :=
+  One.Kernel.realized_fiber_decode_iff π ν
+
+/-- Total decoding is the owner's classical characterization:
+fiber constancy plus surjectivity or inhabited answers. The
+`Classical.choice` in its proof is the owner's; the constructive
+section form is `total_of_section` in §4. -/
+theorem total_factorization_owner {X R Q : Type}
+    (π : X → R) (ν : X → Q) :
+    One.Kernel.Factors π ν ↔
+      One.Kernel.FiberConstant π ν ∧
+        ((∀ r, ∃ x, π x = r) ∨ Nonempty Q) :=
+  One.Kernel.total_factorization π ν
+
+theorem factors_iff_fiberConstant_of_nonempty_owner {X R Q : Type}
+    [Nonempty Q] (π : X → R) (ν : X → Q) :
+    One.Kernel.Factors π ν ↔ One.Kernel.FiberConstant π ν :=
+  One.Kernel.factors_iff_fiberConstant π ν
+
+/-- Admitted decoding at identity demand is `One.LocalCuts.paid`:
+authority is supplied policy data, not a consequence of decodability
+(cf. `total_not_admitted`, `One.LocalCuts.permission_matters`). -/
+theorem admitted_id_iff_paid {X R : Type}
+    (c : One.LocalCuts.Context X R) :
+    AdmittedDecoder c.mark id c.allowed ↔ One.LocalCuts.paid c := by
+  constructor
+  · rintro ⟨d, hd, hpol⟩
+    exact ⟨d, hpol, fun x => hd x⟩
+  · rintro ⟨d, hpol, hd⟩
+    exact ⟨d, fun x => hd x, hpol⟩
+
+/-- Joint-demand profile transport: profile agreement for the joint
+demand is conjunction of profile agreements (same cost component).
+The all-words, cost-free form is the owner's
+`AlephIR.SymbolGame.joint_future` in `One/Future.lean`. -/
+theorem profile_joint_eq_iff {X A L W V : Type}
+    (T : FutureTable X A L) (q : X → W) (p : X → V) (x y : X)
+    (w : List A) :
+    profile T (One.Kernel.Joint q p) x w =
+        profile T (One.Kernel.Joint q p) y w ↔
+      profile T q x w = profile T q y w ∧
+        profile T p x w = profile T p y w := by
+  unfold profile One.Kernel.Joint
+  cases hx : runWord T w x with
+  | none =>
+    cases hy : runWord T w y with
+    | none => simp
+    | some v => simp
+  | some u =>
+    cases hy : runWord T w y with
+    | none => simp
+    | some v =>
+      simp only [hx, hy, Option.map_some]
+      constructor
+      · intro h
+        have h1 : (q u, p u) = (q v, p v) :=
+          Option.some.inj (congrArg Prod.fst h)
+        have h3 : wordCost T w x = wordCost T w y :=
+          congrArg Prod.snd h
+        have hq : q u = q v := congrArg Prod.fst h1
+        have hp : p u = p v := congrArg Prod.snd h1
+        have hq1 : (some (q u) : Option W) = some (q v) := by rw [hq]
+        have hp1 : (some (p u) : Option V) = some (p v) := by rw [hp]
+        exact ⟨Prod.ext hq1 h3, Prod.ext hp1 h3⟩
+      · rintro ⟨hql, hpl⟩
+        have h1 : q u = q v :=
+          Option.some.inj (congrArg Prod.fst hql)
+        have h2 : p u = p v :=
+          Option.some.inj (congrArg Prod.fst hpl)
+        have h3 : wordCost T w x = wordCost T w y :=
+          congrArg Prod.snd hql
+        have hj : (some (q u, p u) : Option (W × V)) =
+            some (q v, p v) := by rw [h1, h2]
+        exact Prod.ext hj h3
+
+/-- The partial-automaton run (owner: `Aleph.Dynamics.run` on
+`Option X`, via `AlephIR.SymbolGame.partialAutomaton`) is `runWord`. -/
+theorem dynamics_run_option_eq_runWord {X A L : Type}
+    (T : FutureTable X A L) :
+    ∀ (w : List A) (x : X),
+      Aleph.Dynamics.run (fun s a => s.bind (fun t => T.step a t))
+          (some x) w = runWord T w x := by
+  intro w
+  induction w with
+  | nil => intro x; rfl
+  | cons a w ih =>
+    intro x
+    show Aleph.Dynamics.run (fun s a => s.bind (fun t => T.step a t))
+        ((some x).bind (fun t => T.step a t)) w = runWord T (a :: w) x
+    cases hx : T.step a x with
+    | none =>
+      simp only [hx, Option.bind_some, runWord]
+      clear ih
+      induction w with
+      | nil => rfl
+      | cons b w ihw =>
+        show Aleph.Dynamics.run (fun s a => s.bind (fun t => T.step a t))
+            ((none : Option X).bind (fun t => T.step b t)) w = none
+        exact ihw
+    | some u =>
+      simp only [hx, Option.bind_some, runWord]
+      exact ih u
+
+/-- Transport to `AlephIR.SymbolGame.partialAutomaton`: its
+equivalence is endpoint-report agreement for all words — no cost, no
+label. Profile agreement implies it; the converse fails by cost
+(`partialAutomaton_equiv_not_profile`). -/
+theorem partialAutomaton_equiv_iff {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) (x y : X) :
+    (AlephIR.SymbolGame.partialAutomaton (fun s a => T.step a s) q).Equiv
+        (some x) (some y) ↔
+      ∀ w : List A, (runWord T w x).map q = (runWord T w y).map q := by
+  constructor
+  · intro h w
+    have hw := h w
+    simp only [AlephIR.SymbolGame.partialAutomaton] at hw
+    rw [dynamics_run_option_eq_runWord, dynamics_run_option_eq_runWord]
+      at hw
+    exact hw
+  · intro h w
+    show (Option.map q)
+        (Aleph.Dynamics.run
+          (fun s a => s.bind (fun t => (fun s a => T.step a s) t a))
+          (some x) w) =
+      (Option.map q)
+        (Aleph.Dynamics.run
+          (fun s a => s.bind (fun t => (fun s a => T.step a s) t a))
+          (some y) w)
+    rw [dynamics_run_option_eq_runWord, dynamics_run_option_eq_runWord]
+    exact h w
+
+theorem runWord_costOnlyTable (w : List (Fin 1)) (i : Fin 2) :
+    runWord costOnlyTable w i = some i := by
+  induction w generalizing i with
+  | nil => rfl
+  | cons a w ih =>
+    show runWord costOnlyTable w i = some i
+    exact ih i
+
+/-- Cost separation from the partial-automaton owner: equivalent
+there, separated here. The difference is real, not notational. -/
+theorem partialAutomaton_equiv_not_profile :
+    (AlephIR.SymbolGame.partialAutomaton
+        (fun s a => costOnlyTable.step a s) (fun _ => ())).Equiv
+        (some 0) (some 1) ∧
+    profile costOnlyTable (fun _ => ()) 0 [0] ≠
+      profile costOnlyTable (fun _ => ()) 1 [0] := by
+  refine ⟨(partialAutomaton_equiv_iff costOnlyTable (fun _ => ()) 0 1).mpr
+    (fun w => by simp [runWord_costOnlyTable]), ?_⟩
+  exact fun h => by
+    have := cost_only_separation
+    rw [this.1, this.2.1] at h
+    have h2 : (1 / 3 : Rat) = 2 / 3 := Option.some.inj (congrArg Prod.snd h)
+    exact (by decide +kernel : ¬ (1 / 3 : Rat) = 2 / 3) h2
+
+/-- Transport to `Aleph.Dynamics.Future` (total step, no refusal):
+for a total table with zero cost, all-words profile agreement is
+exactly Dynamics future equivalence. Refusal and cost are the two
+extra data the profile notion carries. -/
+theorem futureEq_iff_dynamics_future_of_total_zero {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) (s : X → A → X)
+    (hstep : ∀ a x, T.step a x = some (s x a))
+    (hcost : ∀ a x, T.cost a x = 0) (x y : X) :
+    FutureEq T q x y ↔ Aleph.Dynamics.Future s q x y := by
+  have hrun : ∀ (w : List A) (z : X),
+      runWord T w z = some (Aleph.Dynamics.run s z w) := by
+    intro w
+    induction w with
+    | nil => intro z; rfl
+    | cons a w ih =>
+      intro z
+      show runWord T (a :: w) z = _
+      simp only [runWord, hstep a z]
+      exact ih (s z a)
+  have hwc : ∀ (w : List A) (z : X), wordCost T w z = some 0 := by
+    intro w
+    induction w with
+    | nil => intro z; rfl
+    | cons a w ih =>
+      intro z
+      show wordCost T (a :: w) z = some 0
+      simp only [wordCost, hstep a z, ih, hcost, Option.map_some,
+        Rat.add_zero]
+  constructor
+  · intro h w
+    have hw := (h w).1
+    rw [hrun w x, hrun w y] at hw
+    simpa using hw
+  · intro h w
+    refine ⟨?_, by rw [hwc w x, hwc w y]⟩
+    rw [hrun w x, hrun w y]
+    simp [h w]
+
+end One.DifferentialAudit.FutureKernel
+
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_family
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_family_empty
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_family_singleton
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_family_nonempty
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_family_append
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_family_mono_subset
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_family_duplicate
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_hetFamily
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_hetFamily_cons
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_mono
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_adjoin
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_idempotent
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_trans_of_coarsest
+#print axioms One.DifferentialAudit.FutureKernel.futureReport_coarsestWitness
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_greatest
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_trans
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_idempotent_futureReport
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_some_spec
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_sound
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_minimal
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_complete
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_none_iff_horizon
+#print axioms One.DifferentialAudit.FutureKernel.mergeable_iff_futureEq_of_label_coverage
+#print axioms One.DifferentialAudit.FutureKernel.exists_separating_of_not_mergeable
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_complete_of_not_mergeable
+#print axioms One.DifferentialAudit.FutureKernel.empty_alphabet_extract
+#print axioms One.DifferentialAudit.FutureKernel.label_only_separation
+#print axioms One.DifferentialAudit.FutureKernel.refusal_only_separation
+#print axioms One.DifferentialAudit.FutureKernel.cost_only_separation
+#print axioms One.DifferentialAudit.FutureKernel.wordCost_append_of_run
+#print axioms One.DifferentialAudit.FutureKernel.countdown_sharp
+#print axioms One.DifferentialAudit.FutureKernel.countdown_three_quantities
+#print axioms One.DifferentialAudit.FutureKernel.countdown_refineReport_strict_step
+#print axioms One.DifferentialAudit.FutureKernel.countdown_refineReport_stabilized
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_of_refineReport_ne
+#print axioms One.DifferentialAudit.FutureKernel.refineReport_ne_of_extractSep_some
+#print axioms One.DifferentialAudit.FutureKernel.extractSep_length_eq_of_refine_history
+#print axioms One.DifferentialAudit.FutureKernel.refineReport_eq_iff_horizon_of_label_coverage
+#print axioms One.DifferentialAudit.FutureKernel.total_of_section
+#print axioms One.DifferentialAudit.FutureKernel.realized_not_total_empty
+#print axioms One.DifferentialAudit.FutureKernel.realized_fiber_decode_iff_owner
+#print axioms One.DifferentialAudit.FutureKernel.total_factorization_owner
+#print axioms One.DifferentialAudit.FutureKernel.admitted_id_iff_paid
+#print axioms One.DifferentialAudit.FutureKernel.total_not_admitted
+#print axioms One.DifferentialAudit.FutureKernel.profile_joint_eq_iff
+#print axioms One.DifferentialAudit.FutureKernel.partialAutomaton_equiv_iff
+#print axioms One.DifferentialAudit.FutureKernel.partialAutomaton_equiv_not_profile
+#print axioms One.DifferentialAudit.FutureKernel.futureEq_iff_dynamics_future_of_total_zero
+#print axioms One.DifferentialAudit.FutureKernel.sum_not_product
