@@ -1,6 +1,7 @@
 import One.Core
 import One.Aleph
 import One.AlephIR
+import One.Consolidation
 
 set_option autoImplicit false
 
@@ -40,6 +41,92 @@ set_option autoImplicit false
 #print axioms AlephIR.SymbolGame.refusal_blocks_merge
 #print axioms AlephIR.SymbolGame.refusal_blocks_decoder
 #print axioms AlephIR.SymbolGame.PartialSection.refuses_iff
+
+-- Remaining source theorems and additional consolidation results.
+#print axioms One.Kernel.sharing
+#print axioms One.Kernel.ek_collapse
+#print axioms Aleph.Algebra.wire
+#print axioms Aleph.Algebra.splitWire
+#print axioms Aleph.Algebra.equalityGadget
+#print axioms Aleph.Algebra.zeroGadget
+#print axioms Aleph.Algebra.signedCycle
+#print axioms Aleph.Algebra.productLoss
+#print axioms Aleph.Algebra.doubleBasis
+#print axioms Aleph.Algebra.orStar
+#print axioms Aleph.Algebra.noEquivariant
+#print axioms Aleph.Algebra.tagFlip
+#print axioms One.Kernel.joint
+#print axioms One.Kernel.realized
+#print axioms One.Kernel.binary_retains_iff_injective
+#print axioms Aleph.Dynamics.largest
+#print axioms Aleph.Dynamics.stableFuture
+#print axioms Aleph.Dynamics.criterion
+#print axioms Aleph.Dynamics.adjoin
+#print axioms Aleph.Chains.trans
+#print axioms Aleph.Chains.least
+#print axioms Aleph.Chains.antisymm
+#print axioms Aleph.Chains.monotone
+#print axioms Aleph.Chains.broken
+#print axioms Aleph.Chains.pair
+#print axioms Aleph.Chains.forced
+#print axioms Aleph.Chains.oldBound
+#print axioms Aleph.Chains.row
+#print axioms Aleph.Chains.obstruction
+#print axioms Aleph.Chains.unitObstruction
+#print axioms Aleph.Chains.noThree
+#print axioms Aleph.Chains.rightMember
+#print axioms Aleph.Chains.widthMember
+#print axioms Aleph.Chains.normal
+#print axioms Aleph.Chains.baseObstruction
+#print axioms Aleph.Algebra.capOne
+#print axioms Aleph.Algebra.substitute
+#print axioms Aleph.Algebra.exactTarget
+#print axioms Aleph.Algebra.capAdd
+#print axioms Aleph.Algebra.capLeft
+#print axioms Aleph.Algebra.capMul
+#print axioms Aleph.Algebra.forward
+#print axioms Aleph.Algebra.backward
+#print axioms Aleph.Algebra.hitTransfer
+#print axioms Aleph.Algebra.unionCriterion
+#print axioms Aleph.Algebra.invisible
+#print axioms Aleph.Algebra.emptyFailure
+#print axioms Aleph.Algebra.parity
+#print axioms Aleph.Algebra.noUnitVector
+#print axioms Aleph.Algebra.transport
+#print axioms Aleph.Algebra.unionLeaf
+#print axioms Aleph.Algebra.unionMeet
+#print axioms Aleph.Algebra.constantOffset
+#print axioms Aleph.Algebra.necessary
+#print axioms Aleph.Algebra.realizeMeet
+#print axioms Aleph.Algebra.numeral
+#print axioms One.Dual.Words.inject
+#print axioms One.Dual.Words.invert
+#print axioms One.Dual.Words.loss
+#print axioms One.Dual.Words.infiniteOrbit
+#print axioms One.Dual.Words.sound
+#print axioms One.Dual.Words.freeEval
+#print axioms One.Dual.Words.noCoarsest
+#print axioms One.Dual.Words.unary
+#print axioms One.Dual.Words.noPair
+#print axioms One.Kernel.twoReports
+#print axioms One.Kernel.receiptLimit
+#print axioms Aleph.Algebra.finiteUse
+#print axioms Aleph.Algebra.jointPool
+#print axioms Aleph.Algebra.avoid
+#print axioms Aleph.Algebra.orCompletion
+#print axioms Aleph.Chains.badEK
+#print axioms Aleph.Chains.badLaw
+#print axioms Aleph.Finite.flipFixture
+#print axioms AlephIR.ComponentBoundary.parentAgrees
+#print axioms AlephIR.ComponentBoundary.displayAgrees
+#print axioms AlephIR.ComponentBoundary.distinctions
+#print axioms AlephIR.ComponentBoundary.parentStable
+#print axioms Aleph.Models.threeAnswers
+#print axioms Aleph.Models.binaryLoss
+#print axioms Aleph.Models.rayCover
+#print axioms Aleph.Models.noInvariantMap
+#print axioms Aleph.Models.modFourObstruction
+#print axioms Aleph.Models.certificateGap
 
 def main : IO Unit := do
   IO.println "=== OneAleph Unified Verification (AuthorityEffect: none) ==="
