@@ -6129,6 +6129,33 @@ def refusalCause? (p : InputPacket) (ctx : GateContext) : Option RefusalCause :=
   else
     some .gatePolicyBreach
 
+private theorem refusalCause_none_gamma2_pos
+    (p : InputPacket) (ctx : GateContext) (hg : p.gamma2 > 0)
+    (hrc : refusalCause? p ctx = none) :
+    obstructionChecked ctx = true := by
+  simp [refusalCause?, hg] at hrc
+  grind
+
+private theorem refusalCause_none_exact
+    (p : InputPacket) (ctx : GateContext)
+    (hg0 : p.gamma2 = 0) (hp0 : p.phi1 = 0)
+    (hrc : refusalCause? p ctx = none) :
+    verifiedCoboundary ctx = true := by
+  simp [refusalCause?, hg0, hp0] at hrc
+  grind
+
+private theorem refusalCause_none_stabilized
+    (p : InputPacket) (ctx : GateContext)
+    (hg0 : p.gamma2 = 0) (hpos : p.phi1 > 0)
+    (hrc : refusalCause? p ctx = none) :
+    verifiedDual ctx = true := by
+  have hne : p.phi1 ≠ 0 := by
+    intro e
+    rw [e] at hpos
+    exact (by decide : ¬ ((0 : Rat) > 0)) hpos
+  simp [refusalCause?, hg0, hpos, hne] at hrc
+  grind
+
 def classify (p : InputPacket) (ctx : GateContext) : TerminalStatus :=
   match refusalCause? p ctx with
   | some _ => .Refused
