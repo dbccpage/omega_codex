@@ -14,8 +14,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir.compression import (FULL_ENVIRONMENT_KIND, ReplayBinding,  # noqa: E402
-                                 compression_account)
+from aleph_ir.compression import (  # noqa: E402
+    FULL_ENVIRONMENT_KIND, AssertedReplayBinding,
+    CheckerValidatedReplay, CheckerValidationUnavailable, ReplayBinding,
+    _exact_ratio, checker_validate_replay, compression_account)
 from aleph_ir.evaluate import law_roles  # noqa: E402
 from aleph_ir.generalize import anti_unify, substitute  # noqa: E402
 from aleph_ir.inventory import parse_import_facts  # noqa: E402
@@ -134,13 +136,20 @@ class TestAntiUnifyProjLetCapture(unittest.TestCase):
 
 
 class TestCompressionReplayBindingGate(unittest.TestCase):
+    # Authority repair: a caller-constructed binding is a claim, not a
+    # check.  However complete and consistent its fields, it must
+    # never reach verified-relation or a ratio.  Only sealed
+    # CheckerValidatedReplay minted by checker_validate_replay could,
+    # and that producer refuses until a real payload checker exists.
     RELATION = "exact structural agreement"
     PAYLOAD = "cert-payload"  # 12 certificate bytes
+    MANIFEST = hashlib.sha256(b"env-manifest").hexdigest()
 
-    def _account(self, bindings_marker):
+    def _account(self, bindings_marker, cert_over=None, **account_over):
         digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
         cert = {"payload": self.PAYLOAD, "digest": digest,
                 "relation": self.RELATION}
+        cert.update(cert_over or {})
         kwargs = dict(
             source_bytes=8, expressions=[_const("f")],
             statements=[_const("f")], proofs=[], certificates=[cert],
@@ -149,55 +158,200 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
             residual_cost=2)
         if bindings_marker is not None:
             kwargs["replay_bindings"] = bindings_marker(digest)
+        kwargs.update(account_over)
         return compression_account(**kwargs)
 
     def _binding(self, digest, **over):
-        fields = dict(payload_digest=digest, relation=self.RELATION,
-                      replay_passed=True,
-                      environment_kind=FULL_ENVIRONMENT_KIND,
-                      toolchain="4.35.0")
+        # A *perfect* fabricated binding: every bound field present
+        # and consistent.  It still must not verify.
+        fields = dict(
+            payload_digest=digest, relation=self.RELATION,
+            checker_result="passed",
+            environment_kind=FULL_ENVIRONMENT_KIND,
+            environment_manifest_digest=self.MANIFEST,
+            toolchain="leanprover/lean4:v4.35.0",
+            checker_id="aleph-ir-payload-checker",
+            checker_version="1.0.0")
         fields.update(over)
         return ReplayBinding(**fields)
 
-    def test_self_hashed_certificate_stays_unbound(self):
-        account = self._account(None)
-        self.assertEqual(account["consolidation_status"],
-                         "replay-evidence-unbound")
+    def assertRefused(self, account, status):
+        self.assertEqual(account["consolidation_status"], status)
         self.assertEqual(account["consolidation_ratio"], "unmeasured")
         self.assertIsNone(account["consolidation_ratio_exact"])
         self.assertIsNone(account["verified_mathematical_consolidation"])
+        self.assertIsNone(account["certificate_cost"])
 
-    def test_bound_replay_reaches_exact_ratio(self):
-        # denominator = 10 + 5 + 3 + 12 (certificate bytes) + 2 = 32.
+    def test_self_hashed_certificate_stays_unbound(self):
+        account = self._account(None)
+        self.assertRefused(account, "replay-evidence-unbound")
+        self.assertEqual(account["replay_evidence_class"], "none")
+
+    def test_fabricated_binding_never_verifies(self):
+        # Regression for the self-authorization defect: this exact
+        # shape previously reached verified-relation with ratio
+        # [100, 32].  List, dict-keyed, single-record, and
+        # replay_evidence spellings all refuse identically.
         for make in (lambda d: [self._binding(d)],
-                     lambda d: {d: self._binding(d)}):
+                     lambda d: {d: self._binding(d)},
+                     lambda d: self._binding(d)):
             account = self._account(make)
-            self.assertEqual(account["consolidation_status"],
-                             "verified-relation")
-            self.assertEqual(account["consolidation_ratio_exact"], [100, 32])
-            self.assertEqual(account["consolidation_ratio"], 100 / 32)
+            self.assertRefused(account, "caller-asserted-replay")
+            self.assertEqual(account["replay_evidence_class"],
+                             "caller-asserted")
+        digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
+        account = self._account(
+            None, replay_evidence=[self._binding(digest)],
+            expected_environment_manifest_digest=self.MANIFEST,
+            expected_toolchain="leanprover/lean4:v4.35.0")
+        self.assertRefused(account, "caller-asserted-replay")
+        # The deprecated replay_passed spelling is still only asserted.
+        legacy = AssertedReplayBinding(
+            payload_digest=digest, relation=self.RELATION,
+            replay_passed=True, environment_kind=FULL_ENVIRONMENT_KIND,
+            environment_manifest_digest=self.MANIFEST,
+            toolchain="leanprover/lean4:v4.35.0",
+            checker_id="aleph-ir-payload-checker",
+            checker_version="1.0.0")
+        self.assertEqual(legacy.checker_result, "passed")
+        self.assertRefused(self._account(lambda d: [legacy]),
+                           "caller-asserted-replay")
+        # A plain dict with every field is not evidence at all.
+        forged = {"payload_digest": digest, "relation": self.RELATION,
+                  "checker_result": "passed",
+                  "environment_kind": FULL_ENVIRONMENT_KIND,
+                  "environment_manifest_digest": self.MANIFEST,
+                  "toolchain": "leanprover/lean4:v4.35.0",
+                  "checker_id": "aleph-ir-payload-checker",
+                  "checker_version": "1.0.0"}
+        self.assertRefused(self._account(lambda d: {d: forged}),
+                           "replay-evidence-unbound")
+
+    def test_validated_evidence_cannot_be_caller_constructed(self):
+        digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
+        with self.assertRaises(TypeError):
+            CheckerValidatedReplay(
+                payload_digest=digest, relation=self.RELATION,
+                checker_result="passed",
+                environment_kind=FULL_ENVIRONMENT_KIND,
+                environment_manifest_digest=self.MANIFEST,
+                toolchain="leanprover/lean4:v4.35.0",
+                checker_id="aleph-ir-payload-checker",
+                checker_version="1.0.0")
+        # Bypassing __init__ still fails the seal check at account time.
+        forged = object.__new__(CheckerValidatedReplay)
+        for name, value in dict(
+                payload_digest=digest, relation=self.RELATION,
+                checker_result="passed",
+                environment_kind=FULL_ENVIRONMENT_KIND,
+                environment_manifest_digest=self.MANIFEST,
+                toolchain="leanprover/lean4:v4.35.0",
+                checker_id="aleph-ir-payload-checker",
+                checker_version="1.0.0", axioms=(), stale=False,
+                replay_passed=True, _seal="0" * 64).items():
+            object.__setattr__(forged, name, value)
+        self.assertRefused(self._account(lambda d: [forged]),
+                           "checker-evidence-invalid")
+
+    def test_checker_producer_refuses_without_payload_checker(self):
+        # No trustworthy validation is available in this tree, so the
+        # sole legitimate producer refuses rather than simulating.
+        with self.assertRaises(CheckerValidationUnavailable):
+            checker_validate_replay(self.PAYLOAD, self.RELATION)
+        with self.assertRaises(ValueError):
+            checker_validate_replay(self.PAYLOAD, "transport")
+
+    def test_exact_ratio_arithmetic_retained(self):
+        # Denominator would be 10 + 5 + 3 + 12 + 2 = 32 on a verified
+        # account; the exact-integer pair is retained for that path
+        # and is never reported for the unverified accounts above.
+        self.assertEqual(_exact_ratio(100, 32), [100, 32])
+        self.assertIsNone(_exact_ratio(100, 0))
+        self.assertIsNone(_exact_ratio(0, 32))
+        self.assertIsNone(_exact_ratio(100, None))
+        self.assertIsNone(_exact_ratio(True, 32))
 
     def test_defective_bindings_refuse(self):
         cases = [
-            (lambda d: [self._binding("0" * 64)],
+            # Binding for a different payload digest.
+            (lambda d: [self._binding("0" * 64)], {},
              "replay-evidence-unbound"),
-            (lambda d: [self._binding(d, replay_passed=False)],
+            # Checker result failed / missing / unresolved.
+            (lambda d: [self._binding(d, checker_result="failed")], {},
              "failed-rfl"),
+            (lambda d: [self._binding(d, checker_result="")], {},
+             "checker-evidence-missing"),
+            (lambda d: [self._binding(d, checker_result="unresolved")],
+             {}, "checker-evidence-missing"),
+            # Missing checker evidence: identity, version, manifest,
+            # toolchain.
+            (lambda d: [self._binding(d, checker_id="")], {},
+             "checker-evidence-missing"),
+            (lambda d: [self._binding(d, checker_version="")], {},
+             "checker-evidence-missing"),
+            (lambda d: [self._binding(d, environment_manifest_digest="")],
+             {}, "checker-evidence-missing"),
+            (lambda d: [self._binding(d, toolchain="")], {},
+             "checker-evidence-missing"),
+            # Mismatched environment: partial kind, manifest digest
+            # against the expected current environment, manifest
+            # digest against the certificate.
             (lambda d: [self._binding(d, environment_kind="partial")],
-             "replay-evidence-unbound"),
-            (lambda d: [self._binding(d, relation="transport")],
+             {}, "environment-mismatch"),
+            (lambda d: [self._binding(d)],
+             {"expected_environment_manifest_digest": "f" * 64},
+             "environment-mismatch"),
+            (lambda d: [self._binding(d)], {},
+             "environment-mismatch"),
+            # Mismatched toolchain against expected / certificate.
+            (lambda d: [self._binding(d)],
+             {"expected_toolchain": "leanprover/lean4:v4.33.0"},
+             "toolchain-mismatch"),
+            # Mismatched relation, stale, forbidden axioms.
+            (lambda d: [self._binding(d, relation="transport")], {},
              "unrelated-certificate"),
-            (lambda d: [self._binding(d, stale=True)],
+            (lambda d: [self._binding(d, stale=True)], {},
              "stale-certificate"),
-            (lambda d: [self._binding(d, axioms=("sorryAx",))],
+            (lambda d: [self._binding(d, axioms=("sorryAx",))], {},
              "sorryAx"),
+            (lambda d: [self._binding(d, axioms=("Lean.ofReduceBool",))],
+             {}, "forbidden-axiom"),
         ]
-        for make, status in cases:
-            with self.subTest(status=status):
-                account = self._account(make)
-                self.assertEqual(account["consolidation_status"], status)
-                self.assertEqual(account["consolidation_ratio"], "unmeasured")
-                self.assertIsNone(account["consolidation_ratio_exact"])
+        cert_overs = [None] * len(cases)
+        cert_overs[10] = {"environment_manifest_digest": "e" * 64}
+        for (make, account_over, status), cert_over in zip(
+                cases, cert_overs):
+            with self.subTest(status=status, cert_over=cert_over,
+                              account_over=account_over):
+                account = self._account(make, cert_over=cert_over,
+                                        **account_over)
+                self.assertRefused(account, status)
+
+    def test_changed_payload_refuses(self):
+        # Payload changed, digest not recomputed: byte-integrity fail.
+        account = self._account(
+            lambda d: [self._binding(d)],
+            cert_over={"payload": "cert-payload-tampered"})
+        self.assertRefused(account, "bogus-certificate")
+        # Payload changed and re-hashed: the binding minted for the
+        # old payload no longer binds the new digest.
+        changed = "cert-payload-v2"
+        changed_digest = hashlib.sha256(
+            changed.encode("utf-8")).hexdigest()
+        account = self._account(
+            lambda d: [self._binding(d)],
+            cert_over={"payload": changed, "digest": changed_digest})
+        self.assertRefused(account, "replay-evidence-unbound")
+        # Certificate-level stale / forbidden axioms refuse before
+        # any evidence is consulted.
+        self.assertRefused(
+            self._account(lambda d: [self._binding(d)],
+                          cert_over={"stale": True}),
+            "stale-certificate")
+        self.assertRefused(
+            self._account(lambda d: [self._binding(d)],
+                          cert_over={"axioms": ["sorryAx"]}),
+            "sorryAx")
 
 
 class TestEvaluateBinaryTransport(unittest.TestCase):
@@ -228,7 +382,7 @@ class TestEvaluateBinaryTransport(unittest.TestCase):
 class TestParseImportFacts(unittest.TestCase):
     def test_comments_and_body_phantoms_ignored(self):
         text = """\
-/-- Module doc.
+/- Module comment.
 import Phantom.Doc
 -/
 /- outer
@@ -238,7 +392,6 @@ import Phantom.Inner
 import Phantom.StillComment
 -/
 -- import Phantom.Line
-prelude
 module
 import Real.One
 public import all Aleph.«0.0.0.0.0.Mark»

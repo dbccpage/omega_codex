@@ -55,6 +55,13 @@ the preimage and is stored on ``closure_digest_version``. Completeness
 is ``closure_status``, not a bit hidden in the digest. Cycles are not
 given that acyclic formula.
 
+Import facts are syntactic header extraction (``IMPORT_PARSER_VERSION``),
+not elaborator verification: classification ``ok`` means inventoried,
+not compiled, and a recorded import means the header grammar names the
+module.  Any import-parse anomaly makes the closure incomplete.
+A parser-version change is a resume-key mismatch, so records parsed
+under an older grammar reprocess once instead of resuming on stale facts.
+
 Resume key: a stored record is skipped only if ALL of source sha256,
 repository revision, package, pinned toolchain, checked toolchain, parsed
 imports, import closure digest, module, and root match the current scan,
@@ -76,10 +83,6 @@ from typing import Iterator, Optional
 # identifier «...» (Lean allows e.g. import Aleph.«foo-bar»).
 _COMPONENT = r"(?:«[^»\n]+»|[\w']+)"
 _MODULE_NAME = re.compile(_COMPONENT + r"(?:\." + _COMPONENT + r")*")
-_IMPORT_START = re.compile(
-    r"^(?:(public|private)\s+)?(?:(meta)\s+)?import\b(.*)$")
-# Lean module-header keywords that may precede/accompany imports.
-_HEADER_KEYWORD = re.compile(r"^(?:prelude|module)\b")
 _TERMINAL = ("ok", "unsupported")
 
 @dataclass
@@ -96,6 +99,7 @@ class SourceRecord:
     import_modifiers: dict = field(default_factory=dict)
     non_lean_imports: list = field(default_factory=list)
     import_parse_anomalies: int = 0
+    import_parser_version: str = ""  # grammar that produced the facts above
     import_closure_digest: str = ""   # invalidation fingerprint, not a certificate
     closure_certificate: str = ""     # fingerprint only when closure_status is complete
     closure_status: str = ""          # complete | incomplete
@@ -172,127 +176,280 @@ def module_of(relpath: str) -> str:
     """Module display for a path relative to the Lean module root."""
     return display_module(components_from_relpath(relpath))
 
-def _scan_modules(rest: str) -> tuple:
-    """Module names in ``rest``, and whether the remainder is empty or a comment.
+# Syntactic header extraction only: this parser mirrors Lean 4.35 header
+# grammar (checked against the toolchain), it does not elaborate, resolve
+# names, or verify that a file compiles.  Bump on any grammar change so
+# stored records reprocess instead of resuming on stale parse facts.
+IMPORT_PARSER_VERSION = "import-parser/v2"
 
-    A comma or other trailing junk makes the line not ok. The caller
-    then keeps no target from that line.
+# Command keywords that legitimately end a Lean header.  An unknown
+# identifier in header position is malformed header, not a body.
+_BODY_COMMANDS = frozenset({
+    "abbrev", "add_decl_doc", "axiom", "builtin_initialize", "class",
+    "coinductive", "def", "elab", "end", "example", "inductive",
+    "initialize", "instance", "macro", "namespace", "notation", "opaque",
+    "open", "section", "set_option", "structure", "syntax", "theorem",
+    "universe", "variable", "infix", "infixl", "infixr", "prefix",
+    "postfix", "attribute", "export", "mutual", "where", "deriving",
+})
+_MODIFIERS = ("public", "private", "meta")
+
+
+class _HeaderTokens:
+    """Lazy Lean-ish tokenizer for header/side scanning.
+
+    Yields ``(kind, text)`` with kind in name|doc|comment|string|punct.
+    Nested block comments, line comments, quoted identifiers (comment
+    markers inside ``«...»`` are text), and string/char literals with
+    escapes are consumed as units, so an ``import`` inside any of them
+    is never a target.  ``anomalies`` counts BOM/CR (both rejected by
+    Lean), unterminated comment/string/quoted identifier.  Lazy: body
+    text after the header is never tokenized in header mode.
     """
-    i, n, modules = 0, len(rest), []
-    while i < n:
-        while i < n and rest[i] in " \t":
+
+    def __init__(self, text: str, *, lean: bool):
+        self.text = text
+        self.lean = lean
+        self.i = 0
+        self.anomalies = 0
+        self._cr_counted = False
+        if text.startswith("\ufeff"):
+            if lean:
+                self.anomalies += 1  # Lean: expected token at BOM
+            self.i = 1
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        text, n = self.text, len(self.text)
+        i = self.i
+        while i < n and text[i] in " \t\n\r\f\v":
+            if text[i] == "\r" and self.lean and not self._cr_counted:
+                self.anomalies += 1  # Lean rejects carriage returns
+                self._cr_counted = True
             i += 1
-        if i >= n or rest.startswith("--", i):
-            return modules, True
-        match = _MODULE_NAME.match(rest, i)
-        if not match:
-            return modules, False
-        modules.append(match.group(0))
-        i = match.end()
-        if i < n and rest[i] not in " \t" and not rest.startswith("--", i):
-            return modules, False
-    return modules, True
-
-
-def _strip_lean_comments_by_line(text: str) -> list:
-    """Source lines with Lean comments blanked to spaces.
-
-    Nested ``/- ... -/`` block comments (including ``/--`` doc and
-    ``/-!`` module comments) and ``--`` line comments are removed, so
-    an ``import`` inside a comment is never a target.  Comment markers
-    inside a ``«...»`` quoted identifier are identifier text, not
-    comments, and are preserved verbatim.  One output line per input
-    line, so header scanning keeps its line structure.
-    """
-    lines, depth = [], 0
-    for raw in text.splitlines():
-        out, i, n, quoted = [], 0, len(raw), False
-        while i < n:
-            if depth:
-                if raw.startswith("/-", i):
+        if i >= n:
+            self.i = i
+            raise StopIteration
+        ch = text[i]
+        if text.startswith("--", i):
+            j = text.find("\n", i)
+            self.i = n if j < 0 else j
+            return "comment", text[i:self.i]
+        if text.startswith("/-", i):
+            doc = text.startswith("/--", i) or text.startswith("/-!", i)
+            depth, j = 0, i
+            while j < n:
+                if text.startswith("/-", j):
                     depth += 1
-                    i += 2
-                elif raw.startswith("-/", i):
+                    j += 2
+                elif text.startswith("-/", j):
                     depth -= 1
-                    i += 2
+                    j += 2
                     if not depth:
-                        out.append(" ")
+                        break
                 else:
-                    i += 1
-                continue
-            if quoted:
-                out.append(raw[i])
-                if raw[i] == "»":
-                    quoted = False
-                i += 1
-                continue
-            if raw[i] == "«":
-                quoted = True
-                out.append(raw[i])
-                i += 1
-            elif raw.startswith("/-", i):
-                depth = 1
-                out.append(" ")
-                i += 2
-            elif raw.startswith("--", i):
-                out.append(" ")
-                break
+                    j += 1
+            if depth:
+                self.anomalies += 1  # unterminated comment
+                j = n
+            self.i = j
+            return ("doc" if doc else "comment"), text[i:j]
+        if ch == '"':
+            j = i + 1
+            while j < n and text[j] not in '"\n':
+                j += 2 if text[j] == "\\" else 1
+            if j >= n or text[j] != '"':
+                self.anomalies += 1  # unterminated string
+                self.i = min(j, n)
             else:
-                out.append(raw[i])
-                i += 1
-        lines.append("".join(out))
-    return lines
+                self.i = j + 1
+            return "string", text[i:self.i]
+        if ch == "'" and i + 2 < n and text[i + 2] == "'" \
+                and text[i + 1] not in "'\n":
+            self.i = i + 3  # char literal, e.g. '/'
+            return "string", text[i:self.i]
+        if ch == "'" and text.startswith("'\\", i) and i + 3 < n \
+                and text[i + 3] == "'":
+            self.i = i + 4  # escaped char literal, e.g. '\''
+            return "string", text[i:self.i]
+        match = _MODULE_NAME.match(text, i)
+        if match and (ch == "«" or ch.isalnum() or ch == "_"):
+            # A dotted name is one token; trailing '.' is not part of it.
+            self.i = match.end()
+            if ch == "«" and "»" not in match.group(0):
+                self.anomalies += 1
+            return "name", match.group(0)
+        if ch == "«":  # unterminated quoted identifier
+            self.anomalies += 1
+            j = text.find("\n", i)
+            self.i = n if j < 0 else j
+            return "punct", text[i:self.i]
+        self.i = i + 1
+        return "punct", ch
 
 
 def parse_import_facts(text: str, *, lean_header_only: bool = True) -> tuple:
     """``(targets, modifiers, anomaly_count)`` for one source text.
 
-    ``targets`` is the sorted unique module list. ``import all Foo``
-    records ``Foo`` and modifier ``all``. ``public``, ``private`` and
-    ``meta`` are modifiers too. A plain import and ``import all`` of
-    the same target merge to ``["all"]``. Several modules on one
-    import line are each a target. A line that begins as an import
-    and does not finish as modules plus an optional ``--`` comment
-    adds one anomaly and no target. Modifiers are not an input to
-    ``dep-fp/v1``.
+    Syntactic extraction, not elaborator verification: a target means
+    the header grammar names that module, not that Lean accepts the
+    file (e.g. ``public import`` without ``module`` is recorded with
+    its modifier; Lean's validation error is a compile-status fact).
 
-    Comments are stripped first (nested block comments included), so
-    imports named in docstrings/comments are not targets.  With
-    ``lean_header_only`` (the Lean default) scanning stops at the
-    first non-header line: only blank/comment lines, ``prelude``,
-    ``module`` and import lines belong to the header, so an
-    ``import``-shaped line in a body or string is not a target.
-    Non-Lean side files pass ``lean_header_only=False`` and keep the
-    full-text scan.
+    Header grammar (Lean 4.35): optional ``module``, optional
+    ``prelude``, then imports -- each ``[public|private] [meta] import
+    [all] Name`` with exactly one module name.  Whitespace (including
+    newlines) and plain/line comments may separate header tokens, so
+    same-line and multiline imports parse; ``import A B`` is malformed
+    (``B`` is an anomaly, not a second target) and ``import all``
+    alone has no target.  A doc comment (``/--``, ``/-!``), attribute,
+    or command ends the header: imports after it are body text, as in
+    Lean.  Malformed header tokens, BOM/CR, and unterminated
+    comment/string/quoted identifier each add an anomaly; targets
+    already parsed are kept, and callers must treat anomaly > 0 as an
+    incomplete closure (``Inventory`` does).  Modifiers are not an
+    input to ``dep-fp/v1``.
+
+    Non-Lean side files pass ``lean_header_only=False``: the whole
+    text is scanned for import token sequences outside comments and
+    strings, as a side record only.
     """
-    found, modifiers, anomalies = set(), {}, 0
-    for line in _strip_lean_comments_by_line(text):
-        stripped = line.strip()
-        if not stripped or _HEADER_KEYWORD.match(stripped):
-            continue
-        match = _IMPORT_START.match(stripped)
-        if not match:
-            if lean_header_only:
+    found, modifiers = set(), {}
+    anomalies = 0
+    tokens = _HeaderTokens(text, lean=lean_header_only)
+    pending = []
+
+    def peek():
+        if not pending:
+            try:
+                pending.append(next(tokens))
+            except StopIteration:
+                pending.append(None)
+        return pending[0]
+
+    def take():
+        tok = peek()
+        pending.clear()
+        return tok
+
+    def skip_comments():
+        while True:
+            tok = peek()
+            if tok is not None and tok[0] == "comment":
+                take()
+            else:
+                return tok
+
+    def record(mods):
+        """Parse ``import [all] Name``; ``import`` not yet consumed."""
+        nonlocal anomalies
+        take()  # import
+        tok = skip_comments()
+        if tok == ("name", "all"):
+            take()
+            mods = mods | {"all"}
+            tok = skip_comments()
+        if tok is None or tok[0] != "name" or tok[1] in (
+                "import", "module", "prelude", "all") + _MODIFIERS \
+                or tok[1] in _BODY_COMMANDS:
+            anomalies += 1  # import with no module name
+            return False
+        take()
+        found.add(tok[1])
+        if mods:
+            modifiers.setdefault(tok[1], set()).update(mods)
+        return True
+
+    if not lean_header_only:
+        while True:
+            tok = take()
+            if tok is None:
                 break
+            if tok[0] != "name":
+                continue
+            mods = set()
+            if tok[1] in ("public", "private"):
+                mods.add(tok[1])
+                tok = skip_comments()
+                if tok == ("name", "meta"):
+                    mods.add("meta")
+                    tok = skip_comments()
+            elif tok[1] == "meta":
+                mods.add("meta")
+                tok = skip_comments()
+            if tok == ("name", "import"):
+                pending.append(tok)
+                record(mods)
+        stored = {k: sorted(v) for k, v in modifiers.items() if v}
+        return sorted(found), stored, anomalies + tokens.anomalies
+
+    seen_module = seen_prelude = seen_import = False
+    while True:
+        tok = skip_comments()
+        if tok is None:
+            break
+        kind, word = tok
+        if kind == "doc":
+            break  # doc comment is a command; header is over
+        if kind != "name":
+            if word not in ("@", "#"):
+                # ';' ',' '.' unterminated «...», a string/number:
+                # none of these can start a command or a header item.
+                anomalies += 1
+            break
+        if word == "module" and not (seen_module or seen_prelude
+                                     or seen_import):
+            seen_module = True
+            take()
+            continue
+        if word == "prelude" and not (seen_prelude or seen_import):
+            seen_prelude = True
+            take()
             continue
         mods = set()
-        if match.group(1):
-            mods.add(match.group(1))
-        if match.group(2):
-            mods.add(match.group(2))
-        modules, ok = _scan_modules(match.group(3))
-        if modules and modules[0] == "all" and len(modules) > 1:
-            mods.add("all")
-            modules = modules[1:]
-        if not ok or not modules:
-            anomalies += 1
+        if word in ("public", "private"):
+            mods.add(word)
+            take()
+            tok = skip_comments()
+            if tok == ("name", "meta"):
+                mods.add("meta")
+                take()
+                tok = skip_comments()
+        elif word == "meta":
+            mods.add("meta")
+            take()
+            tok = skip_comments()
+        if tok == ("name", "import"):
+            seen_import = True
+            if not record(mods):
+                # Recovery: a following import may still be parsed;
+                # anything else ends the (malformed) header.
+                nxt = skip_comments()
+                if nxt == ("name", "import") or (
+                        nxt is not None and nxt[0] == "name"
+                        and nxt[1] in _MODIFIERS):
+                    continue
+                if nxt is not None and not (
+                        nxt[0] == "doc" or nxt[1] in _BODY_COMMANDS
+                        or nxt[0] in ("punct", "string")):
+                    anomalies += 1
+                break
             continue
-        for target in modules:
-            found.add(target)
-            if mods:
-                modifiers.setdefault(target, set()).update(mods)
-    stored = {name: sorted(mods) for name, mods in modifiers.items() if mods}
-    return sorted(found), stored, anomalies
+        if mods:
+            # public/private/meta not introducing an import: a body
+            # command (public section, private theorem) or malformed.
+            if tok is not None and tok[0] == "name" \
+                    and tok[1] not in _BODY_COMMANDS:
+                anomalies += 1
+            break
+        if word in _BODY_COMMANDS:
+            break
+        anomalies += 1  # unknown identifier in header position
+        break
+    stored = {k: sorted(v) for k, v in modifiers.items() if v}
+    return sorted(found), stored, anomalies + tokens.anomalies
 
 
 def parse_imports(text: str) -> list:
@@ -344,6 +501,7 @@ class FingerprintNode:
     source_digest: str
     edges: tuple = ()
     certifiable: bool = True
+    incomplete_reasons: tuple = ()  # e.g. import-parse-anomaly
 
 
 @dataclass(frozen=True)
@@ -495,7 +653,8 @@ def fingerprint_dependencies(nodes: dict) -> FingerprintGraphResult:
 
     def assign(node_id, fingerprint, reasons):
         computations[node_id] += 1
-        ordered = tuple(sorted(set(reasons)))
+        ordered = tuple(sorted(set(reasons)
+                               | set(nodes[node_id].incomplete_reasons)))
         if ordered or not nodes[node_id].certifiable:
             if not nodes[node_id].certifiable and "not-certifiable" not in ordered:
                 ordered = tuple(sorted(set(ordered) | {"not-certifiable"}))
@@ -933,9 +1092,10 @@ class Inventory:
         are not inputs to ``dep-fp/v1``.
         """
         rows = self.conn.execute(
-            "SELECT path, sha256, imports_json FROM discovery")
+            "SELECT path, sha256, imports_json, anomaly_count "
+            "FROM discovery")
         nodes = {}
-        for path, sha, imports_json in rows:
+        for path, sha, imports_json, anomalies in rows:
             edges = []
             for raw in json.loads(imports_json):
                 status = self._import_status(raw)
@@ -951,7 +1111,9 @@ class Inventory:
                 edges.append((canon_module(raw), status, target))
             nodes[path] = FingerprintNode(
                 source_digest=sha, edges=tuple(edges),
-                certifiable=str(path).lower().endswith(".lean"))
+                certifiable=str(path).lower().endswith(".lean"),
+                incomplete_reasons=(("import-parse-anomaly",)
+                                    if anomalies else ()))
         self._fp = fingerprint_dependencies(nodes)
         return self._fp
 
@@ -985,7 +1147,8 @@ class Inventory:
                           closure_incomplete_reasons=None,
                           import_modifiers=None,
                           non_lean_imports=None,
-                          import_parse_anomalies=None) -> list:
+                          import_parse_anomalies=None,
+                          import_parser_version=None) -> list:
         """Resume-key components that differ from the current scan.
         Empty means the stored record may be skipped as current.
         A ``None`` current value is not compared, so an old caller does
@@ -1003,6 +1166,7 @@ class Inventory:
                 ("import_modifiers", import_modifiers),
                 ("non_lean_imports", non_lean_imports),
                 ("import_parse_anomalies", import_parse_anomalies),
+                ("import_parser_version", import_parser_version),
                 ("import_closure_digest", closure_digest),
                 ("closure_status", closure_status),
                 ("closure_certificate", closure_certificate),
@@ -1038,7 +1202,8 @@ class Inventory:
                             closure_incomplete_reasons=None,
                             import_modifiers=None,
                             non_lean_imports=None,
-                            import_parse_anomalies=None) -> bool:
+                            import_parse_anomalies=None,
+                            import_parser_version=None) -> bool:
         """Skip only when every input to classification is unchanged."""
         return bool(known) and not Inventory._mismatch_reasons(
             known, sha256=sha256, repo_revision=repo_revision,
@@ -1051,7 +1216,8 @@ class Inventory:
             closure_incomplete_reasons=closure_incomplete_reasons,
             import_modifiers=import_modifiers,
             non_lean_imports=non_lean_imports,
-            import_parse_anomalies=import_parse_anomalies)
+            import_parse_anomalies=import_parse_anomalies,
+            import_parser_version=import_parser_version)
 
     @staticmethod
     def _was_current(known: Optional[dict], classification_col) -> bool:
@@ -1100,7 +1266,10 @@ class Inventory:
                      stale_pending=0, remaining_estimate=None,
                      discovery_complete=True, root_id=rid,
                      dependency_fingerprint_version=
-                     DEPENDENCY_FINGERPRINT_VERSION)
+                     DEPENDENCY_FINGERPRINT_VERSION,
+                     import_parser_version=IMPORT_PARSER_VERSION,
+                     import_extraction="syntactic-header-parse; "
+                     "not elaborator-verified")
         toolchain_mismatch = bool(pinned_toolchain and checked_toolchain
                                   and pinned_toolchain != checked_toolchain)
         stats["seen"] = self._discover(root, module_root)
@@ -1129,6 +1298,7 @@ class Inventory:
                 import_modifiers=dict(modifiers or {}),
                 non_lean_imports=list(side or []),
                 import_parse_anomalies=int(anomalies or 0),
+                import_parser_version=IMPORT_PARSER_VERSION,
                 import_closure_digest=closure,
                 closure_certificate=certificate, closure_status=cstatus,
                 closure_digest_version=DEPENDENCY_FINGERPRINT_VERSION,
@@ -1175,7 +1345,8 @@ class Inventory:
                     closure_incomplete_reasons=creasons,
                     import_modifiers=modifiers,
                     non_lean_imports=side,
-                    import_parse_anomalies=anomalies)
+                    import_parse_anomalies=anomalies,
+                    import_parser_version=IMPORT_PARSER_VERSION)
                 if not reasons:
                     stats["skipped"] += 1
                     if backfill:  # legacy record: fill root_id/stale fields

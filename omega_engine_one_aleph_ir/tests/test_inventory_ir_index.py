@@ -81,17 +81,20 @@ class TestInventory(unittest.TestCase):
         self.assertEqual(
             parse_import_facts("public import Foo\nprivate import Foo\n"),
             (["Foo"], {"Foo": ["private", "public"]}, 0))
+        # Lean: one module name per import; Bar is malformed header,
+        # not a second target (Slice C audit vs Lean 4.35).
         self.assertEqual(
             parse_import_facts("import Foo Bar\n"),
-            (["Bar", "Foo"], {}, 0))
+            (["Foo"], {}, 1))
         self.assertEqual(
             parse_import_facts("import all Aleph.«foo-bar»\n"),
             (["Aleph.«foo-bar»"], {"Aleph.«foo-bar»": ["all"]}, 0))
-        self.assertEqual(parse_import_facts("import Foo, Bar\n"), ([], {}, 1))
+        self.assertEqual(parse_import_facts("import Foo, Bar\n"),
+                         (["Foo"], {}, 1))
         self.assertEqual(
             parse_import_facts("import Foo -- comment\n"),
             (["Foo"], {}, 0))
-        self.assertEqual(parse_import_facts("import all\n"), (["all"], {}, 0))
+        self.assertEqual(parse_import_facts("import all\n"), ([], {}, 1))
         self.assertEqual(
             parse_import_facts("import all.Foo\n"),
             (["all.Foo"], {}, 0))

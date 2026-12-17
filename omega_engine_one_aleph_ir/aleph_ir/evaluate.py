@@ -70,9 +70,13 @@ environment-compatible/current-replay *and* complete evidence
 (proposition/contract/proof artifact/environment), so the same Lean
 version with a changed dependency environment does not promote.
 
-Metrics per method: eligible coverage, candidates/query, verified hits in
-first 10, missed known bridges, false promotions, unresolved count, wall
-time, storage bytes (serialized index size).  Deterministic given a seed;
+Metrics per method: eligible coverage, candidates/query, ground-truth
+hits in first 10 (``verified_hits_*`` keys kept for compatibility: a hit
+means a ground-truth positive was among the candidates, not that the
+method verified anything -- shape/name/tree evidence is a syntactic
+lead, ``shape_is_verification`` is false), missed known bridges, false
+promotions, unresolved count, wall time, storage bytes (serialized
+index size).  Deterministic given a seed;
 the only nondeterminism is wall time, reported separately from counts.
 
 Fence: if no pilot ``decl.jsonl`` is present, ``--synthetic`` builds a
@@ -252,21 +256,30 @@ def name_similarity(a: str, b: str) -> float:
 # projects its hits onto the pilot role names the retrieval methods use;
 # it does not re-parse conclusion shapes.  Syntactic leads only: a shape
 # hit does not prove a contract (spec section 3).
-def law_roles(type_tree) -> list[tuple[str, str]]:
-    """Return [(role, operation_head)] for a theorem type tree.
+def law_witnesses(type_tree, *, name: str = "_eval", file: str = "",
+                  universes: int = 0, module: str = "",
+                  group=None) -> list[dict]:
+    """Distinct law-shape witnesses for one theorem type tree.
 
-    Delegates to ``detect.detect_laws`` over a single synthetic theorem
-    record.  Hits with no pilot role (representative,
+    Delegates to ``detect.detect_laws`` over one record carrying the
+    caller's metadata (theorem name/file/universe count/module/group
+    are preserved on every witness, not replaced by a synthetic
+    identity).  Hits with no pilot role (representative,
     transformation_descent, certificate_validation) are skipped, and a
-    reconstruction hit counts as ``round_trip`` only when the recovered
-    side is the identity (``extra["recovered"] == "identity"``), not a
-    readout.  Duplicate (role, operation) pairs collapse, order kept.
+    reconstruction hit counts only when the recovered side is the
+    identity (``extra["recovered"] == "identity"``), not a readout.
+    Dedup is exact-witness only: hits differing in decoder, combiner,
+    relation, direction, signature, or theorem stay distinct.
+    A witness is a syntactic lead (``confidence`` from detect), not
+    verification of the law.
     """
     if not isinstance(type_tree, list):
         return []
-    hits = _detect.detect_laws(
-        [_detect.Record("", "_eval", "theorem", 0, type_tree)])
-    out: list[tuple[str, str]] = []
+    hits = _detect.detect_laws([_detect.Record(
+        file, name, "theorem", universes, type_tree,
+        group=group, module=module)])
+    out: list[dict] = []
+    seen = set()
     for hit in hits:
         role = hit.pilot_role
         if role is None:
@@ -274,7 +287,26 @@ def law_roles(type_tree) -> list[tuple[str, str]]:
         if hit.law == "reconstruction" \
                 and hit.extra.get("recovered") != "identity":
             continue
-        pair = (role, hit.operation)
+        witness = hit.to_dict()
+        witness["role"] = role
+        key = json.dumps(witness, sort_keys=True, default=str)
+        if key not in seen:
+            seen.add(key)
+            out.append(witness)
+    return out
+
+
+def law_roles(type_tree, **metadata) -> list[tuple[str, str]]:
+    """Return [(role, operation_head)] for a theorem type tree.
+
+    Projection of ``law_witnesses``: duplicate (role, operation)
+    pairs collapse here by design; use ``law_witnesses`` when
+    distinct witnesses (different decoder/combiner/relation/theorem)
+    must not collapse.  ``metadata`` is forwarded to the record.
+    """
+    out: list[tuple[str, str]] = []
+    for witness in law_witnesses(type_tree, **metadata):
+        pair = (witness["role"], witness["operation"])
         if pair not in out:
             out.append(pair)
     return out
@@ -349,9 +381,13 @@ def method_normalized_tree(decls, queries, **_) -> MethodResult:
     return res
 
 
-def decl_roles(decls: list[Decl]) -> dict[str, set[str]]:
-    """Roles per definition, via same-corpus theorems naming it as operation."""
-    roles: dict[str, set[str]] = defaultdict(set)
+def decl_role_witnesses(decls: list[Decl]) -> dict[str, list[dict]]:
+    """Law witnesses per definition, via same-corpus theorems naming
+    it as operation.  Theorem metadata (name/file/universes/module/
+    corpus) is preserved on each witness; distinct witnesses for the
+    same role stay distinct."""
+    witnesses: dict[str, list[dict]] = defaultdict(list)
+    seen: dict[str, set] = defaultdict(set)
     by_last: dict[tuple[str, str], list[str]] = defaultdict(list)
     for d in _eligible_defs(decls):
         by_last[(d.corpus, d.last)].append(d.name)
@@ -359,11 +395,25 @@ def decl_roles(decls: list[Decl]) -> dict[str, set[str]]:
     for d in decls:
         if d.kind != "theorem":
             continue
-        for role, op in law_roles(d.type_tree):
+        for witness in law_witnesses(
+                d.type_tree, name=d.name, file=d.file,
+                universes=d.universes, module=d.module, group=d.corpus):
+            op = witness["operation"]
             for key in ((d.corpus, op), (d.corpus, op.rsplit(".", 1)[-1])):
                 for name in by_last.get(key, []):
-                    roles[name].add(role)
-    return roles
+                    ident = json.dumps(witness, sort_keys=True,
+                                       default=str)
+                    if ident not in seen[name]:
+                        seen[name].add(ident)
+                        witnesses[name].append(witness)
+    return witnesses
+
+
+def decl_roles(decls: list[Decl]) -> dict[str, set[str]]:
+    """Roles per definition (projection of ``decl_role_witnesses``;
+    distinct witnesses of one role collapse to that role here)."""
+    return {name: {w["role"] for w in ws}
+            for name, ws in decl_role_witnesses(decls).items()}
 
 
 def method_typed_law(decls, queries, **_) -> MethodResult:
@@ -515,6 +565,11 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
         "expected_toolchain": expected_toolchain,
         "expected_environment": expected_environment,
         "expected_environment_kind": expected_environment_kind,
+        # Shape/name/tree methods produce syntactic leads only; a
+        # "verified hit" below means a ground-truth positive was
+        # among the candidates, not that the method verified it.
+        "shape_evidence_class": "syntactic-lead",
+        "shape_is_verification": False,
         "methods": {},
     }
     for name in _CANONICAL_METHODS:
@@ -546,6 +601,11 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
             "storage_bytes": r.index_bytes,
             "flags": dict(r.flags),
             "evidence_levels": dict(r.evidence_levels),
+            "evidence_basis": ("recorded-evidence; not replayed"
+                               if name == "recorded-evidence"
+                               else "syntactic-lead; not verification"),
+            "ground_truth_hits_first10": len(positives & top10),
+            "ground_truth_hits_total": len(positives & cand_pairs),
         }
     # Deprecated alias entry: identical scoring under the old name, so
     # existing reports/consumers reading methods["lean-replay"] keep
