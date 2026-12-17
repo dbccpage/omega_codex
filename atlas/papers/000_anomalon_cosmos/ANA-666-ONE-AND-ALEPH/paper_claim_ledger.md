@@ -1,4 +1,14 @@
-# ANA-666-ONE Claim Ledger
+# ANA-666 — Unified claim ledger
+
+**AuthorityEffect: None.**
+
+The three component ledgers retain their original claim IDs, status vocabulary, evidence, and unresolved obligations. No historical status is promoted by consolidation.
+
+## Part I: One
+
+Historical source: `paper_claim_ledger.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).
+
+### ANA-666-ONE Claim Ledger
 
 **AuthorityEffect:** None.
 
@@ -16,7 +26,7 @@ The working claims are ONE-SAY-01 through ONE-GRM-09 in [paper.md](paper.md). St
 | `ONE-MRK-08` | Local `Unit` presentation: unique token, no two cases, not `Empty`. | `HOST_CHECKED` | `HostMark.token_unique`, `HostMark.no_two_cases` | Does not import or rebuild Aleph. |
 | `ONE-GRM-09` | The grammar list is two words. It is not the numeral reading. | `HOST_CHECKED` | `saying_uses_grammar`; Rust `saying_grammar` | None inside the host statement. |
 
-## Carried external statements
+#### Carried external statements
 
 Status `UNCOMPILED_EXTERNAL` means the statement was copied from the Lift. Forget. notes into [paper.md](paper.md), section Carried external statements, and was not elaborated in `lean4/One.lean` or `code/one`. It is not a consequence of the saying. The notes were removed after the copy. Status `FINITE_HOST` means the statement was elaborated for a supplied finite code. The elaboration is not a consequence of the saying, and it is not one of the twelve host readings. Neither note used the keyword `lemma`. Every Lean declaration used the keyword `theorem`. `lemma-shaped` names the equivalence, stability, and factorization steps.
 
@@ -32,7 +42,7 @@ Status `UNCOMPILED_EXTERNAL` means the statement was copied from the Lift. Forge
 | `ONE-C04` | The stable observational relation is stated to be the largest invariant equivalence inside the report kernel. Sentence S. | `UNCOMPILED_EXTERNAL` | Sentence S | Not elaborated. |
 | `ONE-C05` | The inclusion of nonempty sets into sets is stated to have no left adjoint. Sentence N. Distinct from the field-to-sets sentence. | `UNCOMPILED_EXTERNAL` | Fugu §5.2 | Not elaborated. |
 
-### Name index
+##### Name index
 
 | Name | Shape | Sentence | Status |
 | --- | --- | --- | --- |
@@ -118,3 +128,67 @@ Status `UNCOMPILED_EXTERNAL` means the statement was copied from the Lift. Forge
 | Fugu §5.2 | prose | N | `UNCOMPILED_EXTERNAL` |
 | Zorn's Lemma | citation | N | `UNCOMPILED_EXTERNAL` |
 | Lambek's lemma | citation | N | `UNCOMPILED_EXTERNAL` |
+
+## Part II: Aleph
+
+Historical source: `paper_aleph_claim_ledger.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).
+
+### ANA-668-ALEPH Claim Ledger
+
+**AuthorityEffect:** None.  
+**Scope:** Claims in `paper.md` `v0.0.0.6`. Parent `a8a887c41cb19c5aa84b4ee763b4c85d0dbfa831`. No `lake build` of the library. `OPENED` means the declaration text was read. `PAPER_READING` means a consequence read off a definition in the manuscript. `LOWER_LAYER` means a seat under the Aleph aggregate. `NOTE` means the moved development record. `OPEN` means the alignment register already leaves the row open. `ELABORATED` means the pinned `lean` binary accepted the declaration. `CHECKED` means the finite witness in this pass was executed. It is not a declaration in `fm/lean/Aleph`. Acceptance item 14.3 is not complete.
+
+| Claim ID | Statement | Status | Evidence / Witness | Unresolved Obligation |
+| --- | --- | --- | --- | --- |
+| `ALEPH-C01` | The Lean layer is `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`. Normal forms and IR already have first seats under it, and further layers of both remain to be built. | `OPENED` | Directory census; `Aleph.lean` has no `NormalForms` import; `NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»`; ANA-667, `omega_engine_one_aleph_ir`, `src/aleph/ir` | Lake and Cargo receipts for those seats; the further layers |
+| `ALEPH-C02` | Mark presentation is `Unit`; the empty carrier is `Empty`; `presentation_not_empty_carrier`; `no_two_cases`. | `OPENED` | `fm/lean/Aleph/0.0.0.0.0.Mark.lean` | Lake replay and axiom footprint |
+| `ALEPH-C03` | `O` is equal report and unequal demand. `O_blocks_factors` rules out `Factors` for that pair. | `OPENED` | `fm/lean/Aleph/0.0.0.0.3.Obstruction.lean` | Lake replay. Absence of an `O` pair is not a decoder |
+| `ALEPH-C04` | Fiber constancy is equivalent to a decoder on the realized-report quotient. `Factors` asks for a map on all of `R`. | `OPENED` | `realized_fiber_decode_iff` and `demand_descends_to_realized_fibers` for the realized-fiber decoder. `adequate_iff_quotient` is an endomorphism of `Image p`. `factors_empty_report_empty_demand` is the case where a total decoder exists (`Factors` on `Empty → Empty` and `¬ Nonempty Empty`). The separation is `fiberConstant_not_factors_empty_demand`. The FiberWidth boundary is `factors_iff_recoverable_and_nonempty_of_nonempty_report` | The double-negation reading of `¬ O` is `PAPER_READING`, not a named theorem |
+| `ALEPH-C05` | `Joint` retains both coordinates. `joint_least` is separation on the source under the two decoder equations. | `OPENED` | `fm/lean/Aleph/0.0.0.0.4.Refinement.lean`; `joint_has_no_own_obstruction` | The file defines no preorder |
+| `ALEPH-C06` | Minimum report width is 2 for one edge between distinct endpoints and 3 for the five-cycle. Task, class, and cost are the edge relation, maps into `Fin k`, and `k`. | `OPENED` | `fm/lean/Aleph/0.2.1.3.0.FiniteReportWidth.lean` | Lake replay. Width is a label count |
+| `ALEPH-C07` | A map commuting with report and demand transports `O` on its image. A `Bool`/`Unit` fixture keeps an obstruction off that image. | `OPENED` | `fm/lean/Aleph/0.2.3.3.0.RestrictionTransport.lean` | Not a sheaf |
+| `ALEPH-C08` | Through depth `d ≤ T`, the unit-action trajectory report blocks the first-bit demand. Depth `T + 1` has a separating strategy in Ch04. | `OPENED` | `fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean`, importing `GenesisAtlas.Ch04_HorizonAndEndogenous` | Ch04 was not rebuilt |
+| `ALEPH-C09` | On the three-edge integer cycle, `IsExact g ↔ period g = 0`. | `OPENED` | `fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean` | The file states no H¹ class. Exactness for longer cycles stays open in the note |
+| `ALEPH-C10` | `[10, 9]` and `[10, 2]` are an `O` witness for `maxL` and one deletion. The two-deletion pair is a different pair. | `LOWER_LAYER` | `fm/lean/NormalForms/NormalFormsCore.lean` | Outside the Aleph aggregate. No Lake replay. Other normal-form theorems in that file were not reviewed |
+| `ALEPH-C11` | K1 with K7, as written, is list equality. K7 is `x = y` as host lists. Symmetry, transitivity, and distinctiveness have separate countermodels. | `NOTE` | `docs/aleph_developed.md` §2; archived witness `docs/archive/archive_aleph/src-20261213-015-wit-aleph-canonical.lean` | Not in `fm/lean/Aleph`. Witness not typechecked here |
+| `ALEPH-C12` | `OWE-05`, `Q-01`–`Q-07`, MSS-N depth `D = 0`, and `GCA-C8-06` stay open. The register's refuted and `NOT_PORTED` rows stay as registered. | `OPEN` | `CANONICAL_ALEPH_ALIGNMENT.md` | Alignment gate not run. No row promoted |
+| `ALEPH-C13` | One-step `Adequate` is definitionally `FiberConstant` of `p ∘ t`. The loop sum of `twistedOneCochain` is the integer 1, and that cochain is not exact. | `ELABORATED` | `fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean` `adequate_iff_fiberConstant`; `fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean` `twisted_period_is_one` | The integer is not shown to be, or not to be, an `H¹` class. `Stable`, total `Factors`, the six predicates, and ANA-110 `H¹` stay separate |
+| `ALEPH-C14` | Observational equivalence of finite families agrees with equality of constructive closures for every pair if and only if \(\mathrm{cl}_\Omega(A)=\{r:r\preceq_D A\}\) for every finite \(A\). On \(\mathbb N_0^3\), with constructors \(0,1,+,\odot\), \(U=\{100,010,001\}\) and \(V=\{200,020,002\}\) share both readout kernels, while \(010\in S(U)\) and \(010\notin S(V)\). From \(\{110,101\}\), multiplication builds \(100\), which those two tests do not recover. | `CHECKED` | [code/observation_construction.py](code/observation_construction.py); pytest of [code/test_observation_construction.py](code/test_observation_construction.py), 6 passed. Capped certificate for \(010\notin S(V)\): 9 triples in a 12-state box. Box counts \(55,125,35\) for \(W,U,V\). | Not a declaration in `fm/lean/Aleph`. No `lake build`. The general biconditional is the comparison of \(A\) with \(A\cup\{r\}\) in the manuscript. The \(128\)-family regression does not quantify over every input in \(\mathbb N_0^3\). `factors_iff_recoverable_and_nonempty_of_nonempty_report` is not restated. No characteristic-wide canonicality dichotomy. Subtraction is outside the cap. |
+
+#### Related research (no claim promotion)
+
+The [joint ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses C03–C05 and C14 to distinguish information loss, recovery, and constructive repair. The existence and licensing of a successful extension remain open; no new theorem or check receipt is entered here.
+
+## Part III: Aleph IR
+
+Historical source: `paper_aleph_ir_claim_ledger.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).
+
+### ANA-667-ALEPH-IR Claim Ledger
+
+**AuthorityEffect:** None.  
+**Disposition:** SLICE 0.  
+**Scope:** Claims aligned to [paper.md](paper.md#part-iii-aleph-ir) (*When must Aleph remember a distinction? — Aleph IR research plan and decisions B1–B6*) and supporting files in `docs/`.
+
+| Claim ID | Statement | Status | Evidence / Witness | Unresolved Obligation |
+| --- | --- | --- | --- | --- |
+| `AIR-C01` | Five-state module-path boundary witness: `[A, "B.C"]` and `[A, B, C]` flatten to `A.B.C` yet yield distinct `parent` outputs (`A` vs `A.B`); agreement of `flatten` through three parents is equality on these five paths. | `FINITELY CHECKED` | [lean4/ComponentBoundary.lean](lean4/ComponentBoundary.lean) on Lean 4.33.0; `src/aleph/ir` crate `aleph-ir` (`cargo test --offline`, 3 passed); `omega_engine_one_aleph_ir/tests/test_component_boundary.py` (3 tests OK). `stableBit_iff_eq`, `sole_flatten_collision`, `flatten_collision`, `parent_separates`, `parent_displays`, and `display_hit` depend on no axioms. `flatten_lands` depends on `propext`. | A real Lean module resolver is still unchecked: quoted components in imports, package identity, search paths, and ambiguous imports. |
+| `AIR-C02` | Fixed-terms coarsest stable quotient theorem: for carrier $X$, observation $O$, and total deterministic operations $G$, $x \sim y \iff \forall w \in G^*, O(w(x)) = O(w(y))$ is the unique coarsest stable equivalence preserving $O$, and finite splitting makes at most $\lvert X \rvert - \lvert X / \ker O \rvert$ strict block increases. | `PAPER_PROOF` | [paper.md](paper.md#L16-L25) | Formalize in `lean4/` and state explicit partiality/frontier terms separately. |
+| `AIR-C03` | Architecture and wire contract decisions B1–B6 (refiner schema v1 with hash-linked unsigned `EpochReceipt`, prospective B3 threshold hypotheses, `omega_codex` root Lean 4.33.0 shard targets). Production Rust is `src/aleph/ir`, package `aleph-ir`. The application remains `omega_engine_one_aleph_ir`. | `DESIGN_DECISION` | [paper.md](paper.md#L27-L118) | The separate `fm/aleph_refiner` proposal is not the location in use. Schema v1, the MDL scorer, and the six-target shard are not implemented. |
+| `AIR-C04` | General Q16 integer MDL proxy scorer $L_\lambda$ at $\lambda = 0$ always minimizes at the coarsest stable quotient. | `CONJECTURED` | [paper.md](paper.md#L91-L112) | Unavailable as an implementation assumption; requires narrower hypotheses (no soft exceptions, fixed alphabet/aux cost, monotonicity proof). |
+| `AIR-C05` | Historical pilot and baseline census counts ([docs/ir_0.md](docs/aleph_ir_notes.md#source-ir-0): 32 Aleph + 7 Math files, 2,415 declarations, 29 candidate pairs; supplied baseline: 654 systems and 7,425 assertions; reference tree count: 190,791 tracked Math paths). | `SOURCE_REPORTED` | [paper.md](paper.md#L124), [paper.md](paper.md#L132), [docs/ir_0.md](docs/aleph_ir_notes.md#source-ir-0) | Independently replay CP2–CP4, LLR, and exact node-to-shard manifest counts; tree counts do not supply training-node denominators. |
+| `AIR-C06` | Lawful-selection counterexamples (Experiment D): `{p}, {p,q}, {q}` yields two incomparable coarsenings, and `{p,q}, {q,r}, {r,p}` is pairwise consistent with empty triple intersection, distinguishing lawful selection from deterministic continuation equivalence. | `PAPER_PROOF` | [paper.md](paper.md#L134) | Formalize counterexample pair in `lean4/` / executable tests if Experiment D is executed. |
+| `AIR-C07` | Repaired import parse and the Aleph source inventory at `079cb43ad88`: `import all Foo` stores `Foo` with modifier `all`; non-Lean origin lines leave the Lean graph; a line that begins as an import and does not finish as modules adds one anomaly and no target. Aleph, module root `fm/lean`: 920 files, 1108 resolved edges, 403 external, 17 non-Lean origin, 536 complete `dep-fp/v1` certificates. The six certificates added since the pre-repair count of 530 are the prose line `import wiring is not yet verified (see RECEIPT lake fence).` in `0.8.6.0.0.ProposalFidelityCore.lean` and its five importers. External text walk: 127 files, 218 `import all` lines, no bare target `all`. | `MEASURED` | [paper.md](paper.md#part-iii-aleph-ir) section `Source inventory at 079cb43`, AIR-C07. Uncommitted `omega_engine_one_aleph_ir/aleph_ir/inventory.py`. Inventory unit tests passed inside a 145-test run. | External union graph not rebuilt. Block comments are not skipped. Prose that begins with `import` can still raise an anomaly. The 99 `AlephExternal` files were not edited and their package identity is undecided. `compile_status` is `not_attempted`. |
+| `AIR-C08` | Smallest complete source closures on the repaired parser. Rank by closure size, then direct edges, then path. Aleph minimum is `0.0.0.0.0.Mark.lean` (size 1, digest `100736afae05a6db5e5a4e7af7c5f6f4da1ceb2d0373f0a2e2e358c3510856d3`). Aleph minimum with an edge is `0.0.0.0.1.Relation.lean` importing that file (digest `f9f7789b7be482164de282f67e73c2a70a58d732d9aede41206d982bd31d5957`). bignum minimum is `Bignum/BitVec/Basic.lean` (digest `9d85d3a446171f42ccafdd3114860fcd8ebbb178a35fccdcb33901a1fe3b0c11`). bignum minimum with an edge is `Bignum/BitVec/Lemmas.lean` with `public import Bignum.BitVec.Basic` (digest `c8284472db051b059e258c34790bf9905fda7123db2068c861b2a3edb1dd69cd`). Recomputation from stored source hashes matched all four. bignum keeps 16 certificates and one outside edge, `Batteries.Data.Nat` from `Bignum/Memory/Lemmas.lean`. | `MEASURED` | [paper.md](paper.md#part-iii-aleph-ir) section `Source inventory at 079cb43`, AIR-C08. | Size 1 is not a dependency witness. Elaboration of the four files is `AIR-C09`. Detect and verify were not run. Not a compression of External or Math. The `Aleph.AlephExternal` filter removed 0 certificates and does not decide that package name. |
+| `AIR-C09` | The four files of the two size-2 closures elaborate on Lean 4.33.0, commit `d8b18978322de05a8f3dba51ef03cf5461676c17`. Each `lean -o` exit code was 0. A second run loaded `Mark.olean` for Relation and `Basic.olean` for Lemmas, with the dependency source absent, and both exited 0. The seven theorems printed from `0.0.0.0.0.Mark.lean` and twenty-three Relation theorems depend on no axioms. `Aleph.Relation.finite_nested_attains_infCriterion` and four bignum theorems depend on `propext`, `Classical.choice`, and `Quot.sound`. No printed declaration uses an axiom outside that set. The four sources contain no `sorry`, `admit`, or `axiom`. | `FINITELY CHECKED` | [paper.md](paper.md#part-iii-aleph-ir) section `Source inventory at 079cb43`, AIR-C09. `.olean` SHA-256 values are in that section. Files were written outside the repository. | The other Aleph, bignum, External, and Math files were not elaborated. `aleph_ir.detect` and `aleph_ir.verify` were not run. The inventory `compile_status` column still says `not_attempted`. Not a compression. |
+
+#### Related research (no claim promotion)
+
+The [joint ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/RESEARCH_CONTRACT.md) reuses AIR-C01 as its continuation gate. This adds no resolver coverage, Lean receipt, or IR equivalence claim.
+
+## Cross-system integration (2026-12-16)
+
+| Claim ID | Statement | Status | Evidence | Unresolved |
+| --- | --- | --- | --- | --- |
+| SG-AIR-01 | A partial step that refuses on one state and succeeds on another separates their IR-3 futures. Equal current reports then give an IR-1 decoder obstruction. | ELABORATED (Lean 4.35.0) | `AlephIR.SymbolGame.refusal_blocks_merge`, `refusal_blocks_decoder`; no axioms reported for either | Pinned Lean 4.33.0 replay |
+| SG-AIR-02 | Typed partial section descent refuses exactly outside the section image. | ELABORATED (Lean 4.35.0) | `AlephIR.SymbolGame.PartialSection.refuses_iff`; no axioms reported | Bind concrete cross-package carriers |
+| SG-AIR-03 | The Symbol Game's 182 original grammar examples retain their expected answers under an explicit bounded recognizer. | CHECKED (Lean 4.35.0) | `SymbolGame.Grammar.cases`, `mismatches`, guards in `GrammarRewriting.lean` | Pinned toolchain replay; completeness and a sufficient fuel bound for all inputs |
