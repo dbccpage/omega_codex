@@ -265,6 +265,18 @@ def envQuery (o : Opts) : IO Unit := do
 end ExportIR
 
 def main (args : List String) : IO Unit := do
+  -- A batch uses one Lean process but a separate identity and receipt per artifact.
+  if let "--pairs" :: rest := args then
+    let (o, items) ← ExportIR.parse rest {} []
+    if items.isEmpty || items.length % 2 != 0 || o.envQuery || o.moduleOverride.isSome then
+      throw <| IO.userError "expected --pairs [flags] MODULE FILE [MODULE FILE ...]"
+    let pairs := items.toArray
+    for i in [:pairs.size / 2] do
+      let file := pairs[2*i+1]!
+      let opts := { o with moduleOverride := some pairs[2*i]! }
+      let (emitted, filtered, truncated) ← ExportIR.scan opts file
+      ExportIR.emitReceipt opts file emitted filtered truncated "emitted" true
+    return
   let (o, files) ← ExportIR.parse args {} []
   if o.envQuery then
     if o.decls.isEmpty then

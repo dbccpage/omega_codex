@@ -1,5 +1,8 @@
 # aleph_ir — typed declaration IR and normal-form detector
 
+Start with [One ingestion and reversible rewriting](ONE.md) for the Math
+inventory, bounded source builds, Mathlib artifacts and lossless grammar.
+
 Implementation of Astra's `Aleph_IR_NF.md` design (MUSE-IR-001).
 AuthorityEffect: None. The former `fm/aleph_llr/` harness now lives in
 [`llr/`](llr/README.md). Aleph IR is the shared project home; the last-literal
