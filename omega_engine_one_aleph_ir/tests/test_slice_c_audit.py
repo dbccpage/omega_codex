@@ -17,9 +17,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from aleph_ir import detect  # noqa: E402
-from aleph_ir.evaluate import (Decl, decl_role_witnesses, decl_roles,  # noqa: E402
-                               evaluate, law_roles, law_witnesses,
-                               synthetic_corpus)
+from aleph_ir.evaluate import (Decl, Edge, decl_role_witnesses,  # noqa: E402
+                               decl_roles, evaluate, law_roles,
+                               law_witnesses, markdown_table,
+                               method_normalized_tree, synthetic_corpus)
 from aleph_ir.inventory import (IMPORT_PARSER_VERSION, Inventory,  # noqa: E402
                                parse_import_facts)
 
@@ -43,13 +44,13 @@ class TestHeaderGrammar(unittest.TestCase):
         self.assertEqual(len(targets), 2)
         self.assertEqual(mods[targets[0]], ["public"])
 
-    def test_bom_and_crlf_anomaly_but_extracted(self):
-        # Lean rejects both; extraction continues, anomaly recorded.
+    def test_bom_anomaly_crlf_accepted(self):
+        # Lean 4.35 rejects BOM and isolated CR; CRLF is accepted.
         self.assertEqual(self.facts("\ufeffimport A.One\ntheorem t:=1\n"),
                          (["A.One"], {}, 1))
         self.assertEqual(
             self.facts("import A.One\r\nimport B.Two\r\ntheorem t:=1\r\n"),
-            (["A.One", "B.Two"], {}, 1))
+            (["A.One", "B.Two"], {}, 0))
 
     def test_same_line_and_multiline_imports(self):
         self.assertEqual(
@@ -286,6 +287,8 @@ class TestEvaluateWitnesses(unittest.TestCase):
         self.assertEqual(witness["universe_count"], 3)
         self.assertEqual(witness["decoder"], "decode")
         self.assertEqual(witness["confidence"], "syntactic-lead")
+        self.assertEqual(witness["module"], "Aleph.A")
+        self.assertEqual(witness["group"], "Aleph")
 
     def test_distinct_witnesses_do_not_collapse(self):
         def decl(name, kind, ty):
@@ -297,12 +300,55 @@ class TestEvaluateWitnesses(unittest.TestCase):
             decl("A.round2", "theorem", _pi(_X, _eq(
                 _app(_c("decode2"), _app(_c("norm"), _v(0))), _v(0)))),
         ]
-        witnesses = decl_role_witnesses(decls)["A.norm"]
+        witnesses = decl_role_witnesses(decls)[decls[0].identity]
         self.assertEqual(
             {(w["theorem"], w["decoder"]) for w in witnesses},
             {("A.round1", "decode"), ("A.round2", "decode2")})
         # The role projection collapses by design, and says so.
-        self.assertEqual(decl_roles(decls)["A.norm"], {"round_trip"})
+        self.assertEqual(decl_roles(decls)[decls[0].identity],
+                         {"round_trip"})
+
+    def test_role_aggregation_by_identity_not_display_name(self):
+        def decl(file, name, kind, ty, module):
+            return Decl(file, name, kind, 1, ty, None, "Aleph",
+                        module=module)
+        qualified = _pi(_X, _eq(
+            _app(_c("decode"), _app(_c("A.norm"), _v(0))), _v(0)))
+        a1 = decl("Aleph/A.lean", "A.norm", "def", _pi(_X, _X), "Aleph.A")
+        a2 = decl("Aleph/A2.lean", "A.norm", "def", _pi(_X, _X),
+                  "Aleph.A2")
+        b = decl("Aleph/B.lean", "B.norm", "def", _pi(_X, _X), "Aleph.B")
+        thms = [decl("Aleph/T1.lean", "A.rt", "theorem", qualified,
+                     "Aleph.T1"),
+                decl("Aleph/T2.lean", "A.rt", "theorem", qualified,
+                     "Aleph.T2")]
+        witnesses = decl_role_witnesses([a1, a2, b] + thms)
+        # A.norm's theorem does not credit B.norm (last component).
+        self.assertNotIn(b.identity, witnesses)
+        # Same-named A.norm identities aggregate separately; the two
+        # same-named theorems in different modules/files both count.
+        for target in (a1, a2):
+            got = witnesses[target.identity]
+            self.assertEqual({(w["file"], w["module"]) for w in got},
+                             {("Aleph/T1.lean", "Aleph.T1"),
+                              ("Aleph/T2.lean", "Aleph.T2")})
+            self.assertTrue(all(
+                w["decl_identity"] == list(target.identity) for w in got))
+        # Ambiguous unqualified operation credits none.
+        unqualified = [a1, b, decl("Aleph/T.lean", "A.rt", "theorem",
+                                   SHAPES["round_trip"], "Aleph.T")]
+        self.assertEqual(decl_role_witnesses(unqualified), {})
+
+    def test_same_name_distinct_identity_is_candidate(self):
+        ty, body = _pi(_X, _X), ["lam", 0, _X, _v(0)]
+        d1 = Decl("Aleph/A.lean", "X.norm", "def", 0, ty, body, "Aleph",
+                  module="Aleph.A")
+        d2 = Decl("Math/B.lean", "X.norm", "def", 0, ty, body, "Math",
+                  module="Math.B")
+        res = method_normalized_tree([d1, d2], [d1])
+        self.assertEqual(res.candidates["X.norm"], ["X.norm"])
+        report = evaluate([d1, d2], [Edge("X.norm", "X.norm", "RFL")])
+        self.assertEqual(report["ambiguous_query_names"], ["X.norm"])
 
     def test_shape_is_not_verification_wording(self):
         decls, gt, verification = synthetic_corpus(0)
@@ -314,7 +360,57 @@ class TestEvaluateWitnesses(unittest.TestCase):
         self.assertEqual(typed["ground_truth_hits_first10"],
                          typed["verified_hits_first10"])
         recorded = report["methods"]["recorded-evidence"]
-        self.assertIn("not replayed", recorded["evidence_basis"])
+        self.assertEqual(recorded["candidate_basis"], "recorded-evidence")
+        self.assertEqual(recorded["promoted_current_replay"], 0)
+        self.assertGreater(recorded["promoted_recorded_only"], 0)
+        # Complete evidence, full-manifest env match, replayed:
+        # counts as current replay, not recorded-only.
+        from aleph_ir.schemas import FULL_ENVIRONMENT_KIND
+        edge = Edge("A.SigEq", "B.SigEq", "RFL", "4.35.0",
+                    proposition="p", contract="c", proof_artifact="a",
+                    environment="env1",
+                    environment_kind=FULL_ENVIRONMENT_KIND,
+                    replayed=True)
+        recorded = evaluate(
+            decls, gt, [edge], expected_environment="env1",
+            expected_environment_kind=FULL_ENVIRONMENT_KIND
+        )["methods"]["recorded-evidence"]
+        self.assertEqual(recorded["promoted_current_replay"], 1)
+        self.assertEqual(recorded["promoted_recorded_only"], 0)
+        self.assertIn("1 promoted on current replay",
+                      recorded["evidence_basis"])
+        self.assertIn("recorded evidence only",
+                      recorded["evidence_basis"])
+        self.assertEqual(typed["candidate_basis"], "syntactic-lead")
+        self.assertEqual(typed["promoted_current_replay"], 0)
+        self.assertNotIn("verified hits", markdown_table(report))
+        self.assertIn("ground truth hits", markdown_table(report))
+
+    def test_replayed_promotion_separated_from_recorded(self):
+        decls, gt, _ = synthetic_corpus(0)
+        # No environment supplied: replayed flag alone is not
+        # current-replay level, so nothing counts as replayed.
+        ver = [Edge(e.left, e.right, e.evidence, "4.35.0",
+                    replayed=True) for e in gt if e.evidence == "RFL"]
+        recorded = evaluate(decls, gt, ver)["methods"]["recorded-evidence"]
+        self.assertEqual(recorded["promoted_current_replay"], 0)
+        self.assertGreater(recorded["promoted_recorded_only"], 0)
+        # Complete evidence, full-manifest env match, replayed:
+        # counts as current replay, not recorded-only.
+        from aleph_ir.schemas import FULL_ENVIRONMENT_KIND
+        edge = Edge("A.SigEq", "B.SigEq", "RFL", "4.35.0",
+                    proposition="p", contract="c", proof_artifact="a",
+                    environment="env1",
+                    environment_kind=FULL_ENVIRONMENT_KIND,
+                    replayed=True)
+        recorded = evaluate(
+            decls, gt, [edge], expected_environment="env1",
+            expected_environment_kind=FULL_ENVIRONMENT_KIND
+        )["methods"]["recorded-evidence"]
+        self.assertEqual(recorded["promoted_current_replay"], 1)
+        self.assertEqual(recorded["promoted_recorded_only"], 0)
+        self.assertIn("1 promoted on current replay",
+                      recorded["evidence_basis"])
 
 
 if __name__ == "__main__":

@@ -2,8 +2,9 @@ import hashlib, io, json, os, sqlite3, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from aleph_ir.ir import (DeclRecord, Interner, exact_key, type_key, skeleton_key,
                          read_jsonl, write_jsonl)
-from aleph_ir.inventory import (Inventory, canon_module, git_blob_digest,
-                               module_of, parse_import_facts, parse_imports)
+from aleph_ir.inventory import (IMPORT_PARSER_VERSION, Inventory,
+                               canon_module, git_blob_digest, module_of,
+                               parse_import_facts, parse_imports)
 from aleph_ir import index as idx
 
 def _dep_fp(source_digest, children):
@@ -546,3 +547,103 @@ class TestIndex(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestHeaderGrammarAgainstLean435(unittest.TestCase):
+    """PR1500 slice C: header facts checked against Lean 4.35.0 and
+    5,414 real .lean files under ~/workspace (58 anomalous before,
+    5 after -- all 5 genuinely garbage-prefixed downloads)."""
+
+    def test_crlf_accepted_isolated_cr_and_bom_anomalous(self):
+        # Lean 4.35 accepts CRLF; it rejects isolated CR and BOM.
+        self.assertEqual(
+            parse_import_facts("import A.One\r\nimport B.Two\r\n"
+                               "theorem t := 1\r\n"),
+            (["A.One", "B.Two"], {}, 0))
+        self.assertEqual(
+            parse_import_facts("import A.One\rtheorem t := 1\n"),
+            (["A.One"], {}, 1))
+        self.assertEqual(
+            parse_import_facts("\ufeffimport A.One\ntheorem t := 1\n"),
+            (["A.One"], {}, 1))
+
+    def test_body_command_starters_are_not_anomalies(self):
+        for body in ("noncomputable section", "noncomputable def x := 1",
+                     "lemma t : True := trivial",
+                     "protected theorem t : True := trivial",
+                     "private noncomputable def x := 1",
+                     "unsafe def x := 1", "macro_rules | `(t) => `(True)",
+                     "local notation \"x\" => 1"):
+            with self.subTest(body=body):
+                self.assertEqual(
+                    parse_import_facts(f"import A.One\n{body}\n"
+                                       "import Phantom.Body\n"),
+                    (["A.One"], {}, 0))
+
+    def test_component_grammar_digit_apostrophe_suffix(self):
+        # Digit/apostrophe-led components are Lean parse errors.
+        self.assertEqual(parse_import_facts("import 123\n"), ([], {}, 1))
+        self.assertGreaterEqual(
+            parse_import_facts("import Foo.123\n")[2], 1)
+        self.assertGreaterEqual(
+            parse_import_facts("import Foo.'Bar\n")[2], 1)
+        # ?/! are identifier suffixes and part of the module name.
+        self.assertEqual(
+            parse_import_facts("import Foo?\nimport Foo.Bar!\n"
+                               "theorem t := 1\n"),
+            (["Foo.Bar!", "Foo?"], {}, 0))
+
+    def test_nested_comment_quoted_and_unterminated(self):
+        self.assertEqual(
+            parse_import_facts(
+                "/- a /- b -/ import Phantom.X -/\n"
+                "import Aleph.«foo-bar»\nimport Aleph.«a--b»\n"
+                "theorem t := 1\n"),
+            (["Aleph.«a--b»", "Aleph.«foo-bar»"], {}, 0))
+        self.assertEqual(
+            parse_import_facts("import A.One\n/- never closed\n"
+                               "import B.Two\n"),
+            (["A.One"], {}, 1))
+
+    def test_multiline_raw_and_escaped_strings_hide_imports(self):
+        side = lambda text: parse_import_facts(  # noqa: E731
+            text, lean_header_only=False)
+        self.assertEqual(
+            side('s = "a\nimport Phantom.X\nb"\nimport Side.One\n'),
+            (["Side.One"], {}, 0))  # Lean strings span lines
+        self.assertEqual(
+            side('s = r#"a " import Phantom.X " b"#\n'
+                 'import Side.One\n'),
+            (["Side.One"], {}, 0))  # raw string, no escapes
+        self.assertEqual(
+            side('s = "a \\" import Phantom.X \\" b"\n'
+                 'import Side.One\n'),
+            (["Side.One"], {}, 0))
+
+    def test_parser_version_change_invalidates_cached_record(self):
+        tmp = tempfile.mkdtemp()
+        for rel, text in (("A.lean", "import B\r\ndef a := 1\r\n"),
+                          ("B.lean", "def b := 2\n")):
+            with open(os.path.join(tmp, rel), "w", newline="") as fh:
+                fh.write(text)
+        db = os.path.join(tmp, "inv.db")
+        inv = Inventory(db)
+        inv.scan(tmp)
+        rec = inv.get("A.lean")  # CRLF file: complete closure, no anomaly
+        self.assertEqual((rec.import_parse_anomalies, rec.closure_status,
+                          rec.import_parser_version),
+                         (0, "complete", IMPORT_PARSER_VERSION))
+        self.assertEqual(inv.scan(tmp)["skipped"], 2)
+        # A record stored under the previous grammar must reprocess.
+        conn = sqlite3.connect(db)
+        row = conn.execute("SELECT record_json FROM inventory_state "
+                           "WHERE path='A.lean'").fetchone()
+        data = json.loads(row[0])
+        data["import_parser_version"] = "import-parser/v2"
+        conn.execute("UPDATE inventory_state SET record_json=? "
+                     "WHERE path='A.lean'", (json.dumps(data),))
+        conn.commit(); conn.close()
+        stats = inv.scan(tmp, batch=0)
+        self.assertEqual(stats["invalidated"], 1)
+        self.assertIn("import_parser_version", inv.get("A.lean").stale_reason)
+        inv.close()

@@ -8,15 +8,17 @@ imports from comments/bodies in inventory.parse_import_facts.
 AuthorityEffect: None.
 """
 import hashlib
+import inspect
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from aleph_ir import compression as compression_module  # noqa: E402
 from aleph_ir.compression import (  # noqa: E402
     FULL_ENVIRONMENT_KIND, AssertedReplayBinding,
-    CheckerValidatedReplay, CheckerValidationUnavailable, ReplayBinding,
+    CheckerValidationUnavailable, ReplayBinding,
     _exact_ratio, checker_validate_replay, compression_account)
 from aleph_ir.evaluate import law_roles  # noqa: E402
 from aleph_ir.generalize import anti_unify, substitute  # noqa: E402
@@ -138,9 +140,10 @@ class TestAntiUnifyProjLetCapture(unittest.TestCase):
 class TestCompressionReplayBindingGate(unittest.TestCase):
     # Authority repair: a caller-constructed binding is a claim, not a
     # check.  However complete and consistent its fields, it must
-    # never reach verified-relation or a ratio.  Only sealed
-    # CheckerValidatedReplay minted by checker_validate_replay could,
-    # and that producer refuses until a real payload checker exists.
+    # never reach verified-relation or a ratio.  The dormant sealed
+    # minting machinery was deleted outright, and the producer seam
+    # checker_validate_replay refuses until a real payload checker
+    # exists, so verified-relation is unconditionally unreachable.
     RELATION = "exact structural agreement"
     PAYLOAD = "cert-payload"  # 12 certificate bytes
     MANIFEST = hashlib.sha256(b"env-manifest").hexdigest()
@@ -201,10 +204,29 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
                              "caller-asserted")
         digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
         account = self._account(
-            None, replay_evidence=[self._binding(digest)],
-            expected_environment_manifest_digest=self.MANIFEST,
-            expected_toolchain="leanprover/lean4:v4.35.0")
+            None, replay_evidence=[self._binding(digest)])
         self.assertRefused(account, "caller-asserted-replay")
+        # Caller-supplied expected environment/toolchain values are
+        # not independent evidence of current-environment
+        # applicability, so the account accepts no such parameters:
+        # matching two caller strings must not enable verification,
+        # and omitting them must not either (asserted above).
+        params = inspect.signature(compression_account).parameters
+        self.assertNotIn("expected_environment_manifest_digest", params)
+        self.assertNotIn("expected_toolchain", params)
+        with self.assertRaises(TypeError):
+            self._account(
+                lambda d: [self._binding(d)],
+                expected_environment_manifest_digest=self.MANIFEST,
+                expected_toolchain="leanprover/lean4:v4.35.0")
+        # A perfect claim about an arbitrary historical environment
+        # is still only a claim.
+        self.assertRefused(
+            self._account(lambda d: [self._binding(
+                d, environment_manifest_digest="a" * 64,
+                toolchain="anything", checker_id="x",
+                checker_version="9")]),
+            "caller-asserted-replay")
         # The deprecated replay_passed spelling is still only asserted.
         legacy = AssertedReplayBinding(
             payload_digest=digest, relation=self.RELATION,
@@ -227,31 +249,39 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
         self.assertRefused(self._account(lambda d: {d: forged}),
                            "replay-evidence-unbound")
 
-    def test_validated_evidence_cannot_be_caller_constructed(self):
+    def test_no_dormant_minting_machinery(self):
+        # Prefer deletion: no validated-evidence type, no seal, no
+        # mint function remains executable behind a private name.
+        for name in ("CheckerValidatedReplay", "_mint_checker_validated",
+                     "_seal_for", "_seal_valid", "_SEAL_KEY",
+                     "_BOUND_FIELDS"):
+            self.assertFalse(hasattr(compression_module, name), name)
+        # A partially initialized asserted record neither crashes
+        # nor verifies.  Unset defaulted fields read as the dataclass
+        # defaults, i.e. exactly the equivalent sparse claim, so it
+        # refuses as missing checker evidence; a record too partial
+        # to name its payload, or tampered into a wrong shape,
+        # refuses as malformed evidence.
         digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
-        with self.assertRaises(TypeError):
-            CheckerValidatedReplay(
-                payload_digest=digest, relation=self.RELATION,
-                checker_result="passed",
-                environment_kind=FULL_ENVIRONMENT_KIND,
-                environment_manifest_digest=self.MANIFEST,
-                toolchain="leanprover/lean4:v4.35.0",
-                checker_id="aleph-ir-payload-checker",
-                checker_version="1.0.0")
-        # Bypassing __init__ still fails the seal check at account time.
-        forged = object.__new__(CheckerValidatedReplay)
-        for name, value in dict(
-                payload_digest=digest, relation=self.RELATION,
-                checker_result="passed",
-                environment_kind=FULL_ENVIRONMENT_KIND,
-                environment_manifest_digest=self.MANIFEST,
-                toolchain="leanprover/lean4:v4.35.0",
-                checker_id="aleph-ir-payload-checker",
-                checker_version="1.0.0", axioms=(), stale=False,
-                replay_passed=True, _seal="0" * 64).items():
-            object.__setattr__(forged, name, value)
-        self.assertRefused(self._account(lambda d: [forged]),
-                           "checker-evidence-invalid")
+        partial = object.__new__(AssertedReplayBinding)
+        object.__setattr__(partial, "payload_digest", digest)
+        object.__setattr__(partial, "relation", self.RELATION)
+        account = self._account(lambda d: [partial])
+        self.assertRefused(account, "checker-evidence-missing")
+        self.assertEqual(account["replay_evidence_class"],
+                         "caller-asserted")
+        empty = object.__new__(AssertedReplayBinding)
+        account = self._account(lambda d: [empty])
+        self.assertRefused(account, "malformed-replay-evidence")
+        self.assertEqual(account["replay_evidence_class"], "none")
+        tampered = self._binding(digest)
+        object.__setattr__(tampered, "axioms", 42)
+        self.assertRefused(self._account(lambda d: [tampered]),
+                           "malformed-replay-evidence")
+        object.__setattr__(tampered, "axioms", ())
+        object.__setattr__(tampered, "checker_id", 42)
+        self.assertRefused(self._account(lambda d: [tampered]),
+                           "malformed-replay-evidence")
 
     def test_checker_producer_refuses_without_payload_checker(self):
         # No trustworthy validation is available in this tree, so the
@@ -260,16 +290,29 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
             checker_validate_replay(self.PAYLOAD, self.RELATION)
         with self.assertRaises(ValueError):
             checker_validate_replay(self.PAYLOAD, "transport")
+        # No caller-supplied environment seam confers anything.
+        self.assertNotIn(
+            "environment",
+            inspect.signature(checker_validate_replay).parameters)
 
     def test_exact_ratio_arithmetic_retained(self):
         # Denominator would be 10 + 5 + 3 + 12 + 2 = 32 on a verified
         # account; the exact-integer pair is retained for that path
         # and is never reported for the unverified accounts above.
         self.assertEqual(_exact_ratio(100, 32), [100, 32])
+        # Zero collection is a real zero, distinct from missing;
+        # the denominator must be positive.
+        self.assertEqual(_exact_ratio(0, 32), [0, 32])
         self.assertIsNone(_exact_ratio(100, 0))
-        self.assertIsNone(_exact_ratio(0, 32))
+        self.assertIsNone(_exact_ratio(0, 0))
         self.assertIsNone(_exact_ratio(100, None))
+        self.assertIsNone(_exact_ratio(None, 32))
         self.assertIsNone(_exact_ratio(True, 32))
+        self.assertIsNone(_exact_ratio(100, True))
+        self.assertIsNone(_exact_ratio(-1, 32))
+        self.assertIsNone(_exact_ratio(100, -32))
+        self.assertIsNone(_exact_ratio(100.0, 32))
+        self.assertIsNone(_exact_ratio("100", 32))
 
     def test_defective_bindings_refuse(self):
         cases = [
@@ -293,19 +336,18 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
              {}, "checker-evidence-missing"),
             (lambda d: [self._binding(d, toolchain="")], {},
              "checker-evidence-missing"),
-            # Mismatched environment: partial kind, manifest digest
-            # against the expected current environment, manifest
-            # digest against the certificate.
+            # Mismatched environment: partial kind, and manifest
+            # digest against the certificate's claim.
             (lambda d: [self._binding(d, environment_kind="partial")],
              {}, "environment-mismatch"),
-            (lambda d: [self._binding(d)],
-             {"expected_environment_manifest_digest": "f" * 64},
-             "environment-mismatch"),
             (lambda d: [self._binding(d)], {},
              "environment-mismatch"),
-            # Mismatched toolchain against expected / certificate.
-            (lambda d: [self._binding(d)],
-             {"expected_toolchain": "leanprover/lean4:v4.33.0"},
+            # Malformed manifest digest format.
+            (lambda d: [self._binding(
+                d, environment_manifest_digest="not-hex")], {},
+             "invalid-digest"),
+            # Mismatched toolchain against the certificate.
+            (lambda d: [self._binding(d)], {},
              "toolchain-mismatch"),
             # Mismatched relation, stale, forbidden axioms.
             (lambda d: [self._binding(d, relation="transport")], {},
@@ -318,7 +360,8 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
              {}, "forbidden-axiom"),
         ]
         cert_overs = [None] * len(cases)
-        cert_overs[10] = {"environment_manifest_digest": "e" * 64}
+        cert_overs[9] = {"environment_manifest_digest": "e" * 64}
+        cert_overs[11] = {"toolchain": "leanprover/lean4:v4.33.0"}
         for (make, account_over, status), cert_over in zip(
                 cases, cert_overs):
             with self.subTest(status=status, cert_over=cert_over,
@@ -352,6 +395,271 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
             self._account(lambda d: [self._binding(d)],
                           cert_over={"axioms": ["sorryAx"]}),
             "sorryAx")
+
+
+    def test_evidence_selection_is_order_independent(self):
+        digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
+        perfect = self._binding(digest)
+        # Identical duplicates are one claim repeated.
+        account = self._account(lambda d: [perfect, self._binding(d)])
+        self.assertRefused(account, "caller-asserted-replay")
+        self.assertEqual(account["replay_evidence_class"],
+                         "caller-asserted")
+        # Hard defects refuse by name in either order; a perfect
+        # claim beside them does not mask or outrank them.
+        for over, status in (
+                ({"checker_result": "failed"}, "failed-rfl"),
+                ({"stale": True}, "stale-certificate"),
+                ({"axioms": ("sorryAx",)}, "sorryAx")):
+            defective = self._binding(digest, **over)
+            for records in ([defective, perfect], [perfect, defective]):
+                with self.subTest(status=status, records=records):
+                    self.assertRefused(
+                        self._account(lambda d, r=records: r), status)
+        # Disagreeing non-hard claims about the same payload and
+        # relation conflict, in either order, instead of the first
+        # record winning.
+        for over in ({"checker_version": "2.0.0"},
+                     {"environment_manifest_digest": "b" * 64},
+                     {"checker_id": ""},
+                     {"toolchain": "leanprover/lean4:v4.33.0"}):
+            other = self._binding(digest, **over)
+            for records in ([other, perfect], [perfect, other]):
+                with self.subTest(over=over):
+                    self.assertRefused(
+                        self._account(lambda d, r=records: r),
+                        "conflicting-replay-evidence")
+        # A different relation for the same digest neither masks an
+        # applicable claim nor conflicts with it; alone it is
+        # unrelated and contributes no evidence class.
+        other_relation = self._binding(digest, relation="transport")
+        for records in ([other_relation, perfect],
+                        [perfect, other_relation]):
+            account = self._account(lambda d, r=records: r)
+            self.assertRefused(account, "caller-asserted-replay")
+            self.assertEqual(account["replay_evidence_class"],
+                             "caller-asserted")
+        account = self._account(lambda d: [other_relation])
+        self.assertRefused(account, "unrelated-certificate")
+        self.assertEqual(account["replay_evidence_class"], "none")
+        # Unrelated evidence (different digest) beside an applicable
+        # claim is ignored; alone it is unbound with class "none":
+        # the class comes only from applicable evidence.
+        unrelated = self._binding("0" * 64)
+        account = self._account(lambda d: [unrelated, perfect])
+        self.assertRefused(account, "caller-asserted-replay")
+        account = self._account(lambda d: [unrelated])
+        self.assertRefused(account, "replay-evidence-unbound")
+        self.assertEqual(account["replay_evidence_class"], "none")
+        # No certificate, or a non-verifiable relation, makes no
+        # evidence applicable however perfect the claim.
+        account = self._account(lambda d: [perfect], certificates=[])
+        self.assertRefused(account, "certificates-absent")
+        self.assertEqual(account["replay_evidence_class"], "none")
+        account = self._account(
+            lambda d: [self._binding(d, relation="transport")],
+            cert_over={"relation": "transport"}, relation="transport")
+        self.assertEqual(
+            account["consolidation_status"],
+            "not-verified-mathematical-consolidation")
+        self.assertIsNone(account["consolidation_ratio"])
+        self.assertIsNone(account["consolidation_ratio_exact"])
+        self.assertIsNone(account["verified_mathematical_consolidation"])
+        self.assertEqual(account["replay_evidence_class"], "none")
+
+    def test_evidence_containers(self):
+        digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
+        perfect = self._binding(digest)
+        # Dict addressing: applicable only under its own digest key,
+        # alongside unrelated entries.
+        account = self._account(
+            lambda d: {"0" * 64: self._binding("0" * 64), d: perfect})
+        self.assertRefused(account, "caller-asserted-replay")
+        self.assertEqual(account["replay_evidence_class"],
+                         "caller-asserted")
+        account = self._account(lambda d: {"0" * 64: perfect})
+        self.assertRefused(account, "replay-evidence-unbound")
+        self.assertEqual(account["replay_evidence_class"], "none")
+        # Malformed dict values are non-evidence, not unwrapped.
+        for value in ([perfect], "record", 42, None):
+            with self.subTest(value=value):
+                account = self._account(lambda d, v=value: {d: v})
+                self.assertRefused(account, "replay-evidence-unbound")
+                self.assertEqual(account["replay_evidence_class"], "none")
+        with self.assertRaises(ValueError):
+            self._account(lambda d: {42: perfect})
+        # Malformed containers are shape errors.
+        for bad in (42, "abc", b"abc", object()):
+            with self.subTest(bad=type(bad).__name__):
+                with self.assertRaises(ValueError):
+                    self._account(lambda d, b=bad: b)
+        # Simultaneous spellings refuse even if one is empty.
+        with self.assertRaises(ValueError):
+            self._account(lambda d: [perfect], replay_evidence=[])
+        with self.assertRaises(ValueError):
+            self._account(lambda d: [], replay_evidence=[perfect])
+        # One-shot generators are materialized exactly once, for
+        # evidence and for certificates alike.
+        consumed = []
+
+        def evidence_gen():
+            consumed.append("evidence")
+            yield perfect
+            yield self._binding(digest)
+
+        account = self._account(lambda d: evidence_gen())
+        self.assertRefused(account, "caller-asserted-replay")
+        self.assertEqual(consumed, ["evidence"])
+
+        cert = {"payload": self.PAYLOAD, "digest": digest,
+                "relation": self.RELATION}
+
+        def cert_gen():
+            consumed.append("certificates")
+            yield dict(cert)
+            yield dict(cert)
+
+        account = self._account(lambda d: [perfect],
+                                certificates=cert_gen())
+        self.assertRefused(account, "caller-asserted-replay")
+        self.assertEqual(consumed, ["evidence", "certificates"])
+        # Multiple certificates refuse by fixed precedence in either
+        # order (bogus outranks caller-asserted; sorryAx outranks
+        # bogus).
+        bogus = dict(cert, payload="tampered")
+        sorry = dict(cert, axioms=["sorryAx"])
+        for certs, status in (([cert, bogus], "bogus-certificate"),
+                              ([bogus, cert], "bogus-certificate"),
+                              ([bogus, sorry], "sorryAx"),
+                              ([sorry, bogus], "sorryAx")):
+            with self.subTest(status=status):
+                self.assertRefused(
+                    self._account(lambda d: [perfect],
+                                  certificates=certs), status)
+        # Malformed certificate containers refuse, never iterate
+        # characters or keys.
+        for bad in ("cert", b"cert", dict(cert), 42):
+            with self.subTest(bad=type(bad).__name__):
+                self.assertRefused(
+                    self._account(lambda d: [perfect], certificates=bad),
+                    "bogus-certificate")
+
+    def test_malformed_inputs_refuse_or_raise_documented(self):
+        digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
+        perfect = self._binding(digest)
+        # Unhashable / non-string relation is a ValueError, not a
+        # TypeError from a frozenset lookup.
+        for bad_relation in ([], {}, 42, None, "\ud800"):
+            with self.subTest(relation=repr(bad_relation)):
+                with self.assertRaises(ValueError):
+                    self._account(lambda d: [perfect],
+                                  relation=bad_relation)
+                with self.assertRaises(ValueError):
+                    checker_validate_replay(self.PAYLOAD, bad_relation)
+        # Invalid-unicode payload: documented refusal in the
+        # account, ValueError from the producer seam (not masked as
+        # checker unavailability).
+        self.assertRefused(
+            self._account(lambda d: [perfect],
+                          cert_over={"payload": "\ud800"}),
+            "bogus-certificate")
+        with self.assertRaises(ValueError):
+            checker_validate_replay("\ud800", self.RELATION)
+        with self.assertRaises(ValueError):
+            checker_validate_replay("", self.RELATION)
+        # Axioms: a bare string is one axiom; non-iterable or
+        # non-string axioms are malformed, never iterated blindly.
+        self.assertRefused(
+            self._account(lambda d: [perfect],
+                          cert_over={"axioms": "sorryAx"}), "sorryAx")
+        self.assertRefused(
+            self._account(lambda d: [perfect],
+                          cert_over={"axioms": 42}), "bogus-certificate")
+        self.assertRefused(
+            self._account(lambda d: [perfect],
+                          cert_over={"axioms": [42]}),
+            "bogus-certificate")
+        # sorryAx outranks other forbidden markers in either order.
+        for axioms in (["Lean.ofReduceBool", "sorryAx"],
+                       ["sorryAx", "Lean.ofReduceBool"]):
+            self.assertRefused(
+                self._account(lambda d: [perfect],
+                              cert_over={"axioms": axioms}), "sorryAx")
+        for kwargs in ({"axioms": 42}, {"axioms": [42]},
+                       {"axioms": b"sorryAx"}, {"stale": "yes"},
+                       {"replay_passed": "yes"},
+                       {"checker_id": 42},
+                       {"payload_digest": "\ud800"}):
+            with self.subTest(kwargs=kwargs):
+                with self.assertRaises(ValueError):
+                    self._binding(digest, **kwargs)
+        # Invalid digests refuse by name, distinct from a valid
+        # digest that merely mismatches the payload (bogus).
+        for bad_digest in ("zz", digest.upper(), digest[:63], 42, ""):
+            with self.subTest(digest=repr(bad_digest)):
+                self.assertRefused(
+                    self._account(lambda d: [perfect],
+                                  cert_over={"digest": bad_digest}),
+                    "invalid-digest")
+        self.assertRefused(self._account(lambda d: [self._binding("zz")]),
+                           "invalid-digest")
+        # Non-bool stale / empty payload on the certificate.
+        self.assertRefused(
+            self._account(lambda d: [perfect],
+                          cert_over={"stale": "yes"}),
+            "bogus-certificate")
+        empty_digest = hashlib.sha256(b"").hexdigest()
+        self.assertRefused(
+            self._account(lambda d: [perfect],
+                          cert_over={"payload": "",
+                                     "digest": empty_digest}),
+            "bogus-certificate")
+        # Shape errors in collections and costs.
+        for over in ({"expressions": 42}, {"statements": "tree"},
+                     {"proofs": 42}, {"source_bytes": "8"},
+                     {"source_bytes": -1}, {"source_bytes": True},
+                     {"collection_cost": -1},
+                     {"generator_cost": 1.5},
+                     {"residual_cost": "2"},
+                     {"replay_cost": False}):
+            with self.subTest(over=over):
+                with self.assertRaises(ValueError):
+                    self._account(lambda d: [perfect], **over)
+
+    def test_zero_missing_and_declared_costs(self):
+        digest = hashlib.sha256(self.PAYLOAD.encode("utf-8")).hexdigest()
+        perfect = self._binding(digest)
+        # Declared, not measured.
+        account = self._account(lambda d: [perfect])
+        self.assertEqual(account["encoding_cost_basis"],
+                         "declared-not-measured")
+        # Zero costs stay zero and distinct from missing; the
+        # unverified ratio is withheld at zero and at positive
+        # would-be denominators alike.
+        account = self._account(
+            lambda d: [perfect], collection_cost=0, generator_cost=0,
+            substitution_cost=0, adapter_cost=0, residual_cost=0,
+            replay_cost=0, source_bytes=0, proofs=[])
+        self.assertRefused(account, "caller-asserted-replay")
+        self.assertEqual(account["collection_cost"], 0)
+        self.assertEqual(account["generator_cost"], 0)
+        self.assertEqual(account["replay_cost"], 0)
+        self.assertEqual(account["source_cost"], 0)
+        self.assertEqual(account["proof_nodes"], 0)
+        self.assertEqual(account["proof_cost"], 0)
+        account = self._account(
+            lambda d: [perfect], collection_cost=None,
+            generator_cost=None, replay_cost=None, source_bytes=None,
+            proofs=None, statements=None)
+        self.assertRefused(account, "caller-asserted-replay")
+        self.assertIsNone(account["collection_cost"])
+        self.assertIsNone(account["generator_cost"])
+        self.assertIsNone(account["replay_cost"])
+        self.assertIsNone(account["source_cost"])
+        self.assertIsNone(account["proof_nodes"])
+        self.assertIsNone(account["proof_cost"])
+        self.assertIsNone(account["statement_nodes"])
+        self.assertIsNone(account["statement_cost"])
 
 
 class TestEvaluateBinaryTransport(unittest.TestCase):

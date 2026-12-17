@@ -80,8 +80,11 @@ from dataclasses import dataclass, field, asdict, fields
 from typing import Iterator, Optional
 
 # A module-name component is either a plain identifier or a quoted
-# identifier «...» (Lean allows e.g. import Aleph.«foo-bar»).
-_COMPONENT = r"(?:«[^»\n]+»|[\w']+)"
+# identifier «...» (Lean allows e.g. import Aleph.«foo-bar»).  A plain
+# component starts with a letter/underscore (not a digit or apostrophe:
+# ``import Foo.123`` and ``import Foo.'Bar`` are Lean parse errors) and
+# may end in ?/! suffixes (``import Foo?`` names module ``Foo?``).
+_COMPONENT = r"(?:«[^»\n]+»|[^\W\d][\w']*[?!]*)"
 _MODULE_NAME = re.compile(_COMPONENT + r"(?:\." + _COMPONENT + r")*")
 _TERMINAL = ("ok", "unsupported")
 
@@ -180,17 +183,30 @@ def module_of(relpath: str) -> str:
 # grammar (checked against the toolchain), it does not elaborate, resolve
 # names, or verify that a file compiles.  Bump on any grammar change so
 # stored records reprocess instead of resuming on stale parse facts.
-IMPORT_PARSER_VERSION = "import-parser/v2"
+IMPORT_PARSER_VERSION = "import-parser/v3"
 
 # Command keywords that legitimately end a Lean header.  An unknown
 # identifier in header position is malformed header, not a body.
+# Core command starters (Lean 4.35 error messages enumerate most) plus
+# common Mathlib/Std starters (lemma, irreducible_def, alias,
+# declare_config_elab) and declaration modifiers that can head a body
+# command (noncomputable section/def, protected/unsafe/partial def,
+# scoped/local notation).  A user-defined command from an imported
+# module can still head a body with an unlisted identifier; that is
+# indistinguishable from malformed header text without elaboration, so
+# it records an anomaly (incomplete closure) rather than guessing.
 _BODY_COMMANDS = frozenset({
-    "abbrev", "add_decl_doc", "axiom", "builtin_initialize", "class",
-    "coinductive", "def", "elab", "end", "example", "inductive",
-    "initialize", "instance", "macro", "namespace", "notation", "opaque",
-    "open", "section", "set_option", "structure", "syntax", "theorem",
-    "universe", "variable", "infix", "infixl", "infixr", "prefix",
-    "postfix", "attribute", "export", "mutual", "where", "deriving",
+    "abbrev", "add_decl_doc", "alias", "axiom", "binder_predicate",
+    "builtin_cbv_simproc", "builtin_dsimproc", "builtin_initialize",
+    "builtin_simproc", "cbv_simproc", "class", "coinductive", "def",
+    "declare_config_elab", "dsimproc", "elab", "elab_rules", "end",
+    "example", "export", "grind_pattern", "inductive", "initialize",
+    "instance", "irreducible_def", "lemma", "local", "macro",
+    "macro_rules", "mutual", "namespace", "noncomputable", "notation",
+    "opaque", "open", "partial", "protected", "scoped", "section",
+    "set_option", "simproc", "structure", "syntax", "theorem",
+    "unif_hint", "universe", "unsafe", "variable", "infix", "infixl",
+    "infixr", "prefix", "postfix", "attribute", "where", "deriving",
 })
 _MODIFIERS = ("public", "private", "meta")
 
@@ -202,8 +218,9 @@ class _HeaderTokens:
     Nested block comments, line comments, quoted identifiers (comment
     markers inside ``«...»`` are text), and string/char literals with
     escapes are consumed as units, so an ``import`` inside any of them
-    is never a target.  ``anomalies`` counts BOM/CR (both rejected by
-    Lean), unterminated comment/string/quoted identifier.  Lazy: body
+    is never a target.  ``anomalies`` counts BOM and isolated CR (both
+    rejected by Lean; CRLF is accepted), unterminated
+    comment/string/quoted identifier.  Lazy: body
     text after the header is never tokenized in header mode.
     """
 
@@ -225,8 +242,11 @@ class _HeaderTokens:
         text, n = self.text, len(self.text)
         i = self.i
         while i < n and text[i] in " \t\n\r\f\v":
-            if text[i] == "\r" and self.lean and not self._cr_counted:
-                self.anomalies += 1  # Lean rejects carriage returns
+            if text[i] == "\r" and self.lean and not self._cr_counted \
+                    and not text.startswith("\r\n", i):
+                # Lean 4.35 accepts CRLF (and CR inside comments and
+                # strings, consumed there); isolated CR is rejected.
+                self.anomalies += 1
                 self._cr_counted = True
             i += 1
         if i >= n:
@@ -256,9 +276,23 @@ class _HeaderTokens:
                 j = n
             self.i = j
             return ("doc" if doc else "comment"), text[i:j]
+        if ch == "r" and (text.startswith('r"', i)
+                          or re.match(r"r#+\"", text[i:])):
+            # Raw string r"..." / r#"..."#: no escapes, ends at the
+            # quote plus the same number of #'s.  Without this the
+            # inner quotes split it and import-shaped text leaks out.
+            hashes = len(re.match(r"r(#*)\"", text[i:]).group(1))
+            end = text.find('"' + "#" * hashes, i + hashes + 2)
+            if end < 0:
+                self.anomalies += 1  # unterminated raw string
+                self.i = n
+            else:
+                self.i = end + hashes + 1
+            return "string", text[i:self.i]
         if ch == '"':
+            # Lean strings may span lines; a newline does not end one.
             j = i + 1
-            while j < n and text[j] not in '"\n':
+            while j < n and text[j] != '"':
                 j += 2 if text[j] == "\\" else 1
             if j >= n or text[j] != '"':
                 self.anomalies += 1  # unterminated string
@@ -306,7 +340,7 @@ def parse_import_facts(text: str, *, lean_header_only: bool = True) -> tuple:
     (``B`` is an anomaly, not a second target) and ``import all``
     alone has no target.  A doc comment (``/--``, ``/-!``), attribute,
     or command ends the header: imports after it are body text, as in
-    Lean.  Malformed header tokens, BOM/CR, and unterminated
+    Lean.  Malformed header tokens, BOM/isolated CR, and unterminated
     comment/string/quoted identifier each add an anomaly; targets
     already parsed are kept, and callers must treat anomaly > 0 as an
     incomplete closure (``Inventory`` does).  Modifiers are not an
@@ -867,9 +901,6 @@ class Inventory:
         data.setdefault("root_id", "")
         return data, row[0], backfill or not data["root_id"]
 
-    def _known_record(self, path: str) -> Optional[dict]:
-        return self._known(path)[0]
-
     def _store(self, rec: SourceRecord):
         self.conn.execute(
             "INSERT INTO inventory_state"
@@ -1191,33 +1222,6 @@ class Inventory:
         if known.get("stale", known.get("classification") not in _TERMINAL):
             reasons.append("stale")
         return reasons
-
-    @staticmethod
-    def _resume_key_matches(known: Optional[dict], *, sha256, repo_revision,
-                            package, pinned_toolchain, checked_toolchain,
-                            imports, closure_digest, module=None,
-                            root_id="", closure_status=None,
-                            closure_certificate=None,
-                            closure_digest_version=None,
-                            closure_incomplete_reasons=None,
-                            import_modifiers=None,
-                            non_lean_imports=None,
-                            import_parse_anomalies=None,
-                            import_parser_version=None) -> bool:
-        """Skip only when every input to classification is unchanged."""
-        return bool(known) and not Inventory._mismatch_reasons(
-            known, sha256=sha256, repo_revision=repo_revision,
-            package=package, pinned_toolchain=pinned_toolchain,
-            checked_toolchain=checked_toolchain, imports=imports,
-            closure_digest=closure_digest, module=module, root_id=root_id,
-            closure_status=closure_status,
-            closure_certificate=closure_certificate,
-            closure_digest_version=closure_digest_version,
-            closure_incomplete_reasons=closure_incomplete_reasons,
-            import_modifiers=import_modifiers,
-            non_lean_imports=non_lean_imports,
-            import_parse_anomalies=import_parse_anomalies,
-            import_parser_version=import_parser_version)
 
     @staticmethod
     def _was_current(known: Optional[dict], classification_col) -> bool:

@@ -236,6 +236,10 @@ class TestMalformedAndOutOfScope(GeneralizeCase):
              "malformed-tree"),
             (["@"], ["@", C("f"), C("a")], "malformed-tree"),
             ("x", "y", "malformed-tree"),
+            (["hole", "h0"], C("a"), "malformed-tree"),
+            (app(C("f"), ["hole", "h0"]), app(C("f"), C("a")),
+             "malformed-tree"),
+            (app(C("f"), v(-2)), app(C("f"), C("a")), "malformed-tree"),
         ]
         for left, right, refusal in cases:
             with self.subTest(left=left, right=right):
@@ -291,6 +295,41 @@ class TestSuppliedGenerator(GeneralizeCase):
         self.assertEqual(
             substitute(["c", ["hole", "h0"], []], {"h0": [None, "Nat"]}),
             ["c", ["hole", "h0"], []])
+        # Hole-shaped name metadata in both inputs is a name, not a
+        # pre-existing hole: it reconstructs exactly.
+        self.assertProposed(["c", ["hole", "h0"], []],
+                            ["c", ["hole", "h0"], []], holes=0)
+
+    def test_substitute_malformed_raises_not_silent_hole(self):
+        for template in (["@", ["hole", "h0"]],
+                         ["pi", 0, NAT, ["hole", "h0"], "x"],
+                         ["let", False, NAT, ["hole", "h0"]],
+                         ["proj", "S", 0, ["hole", "h0"], "x"],
+                         ["hole", 1], ["hole", ""], ["bogus", ["hole", "h0"]],
+                         "x", []):
+            with self.subTest(template=template):
+                with self.assertRaises(ValueError):
+                    substitute(template, {"h0": C("a"), 1: C("a"),
+                                          "": C("a")})
+        with self.assertRaises(KeyError):
+            substitute(["hole", "nope"], {})
+
+    def test_supplied_variable_head_via_hole_refuses(self):
+        term = lam(NAT, app(v(0), C("a")))
+        got = supplied_generator_control(
+            ["hole", "h0"], [{"h0": term}, {"h0": term}], [term, term])
+        self.assertEqual(got["status"], "refused", got)
+        self.assertEqual(got["refusal"], "unsupported-higher-order")
+
+    def test_results_do_not_alias_inputs(self):
+        left, right = app(C("f"), C("a")), app(C("f"), C("b"))
+        got = self.assertProposed(left, right, holes=1)
+        got["template"][1][1][1] = "MUT"
+        got["substitutions"][0]["h0"][1][1] = "MUT"
+        self.assertEqual(left, app(C("f"), C("a")))
+        theta = {"h0": C("a")}
+        substitute(["hole", "h0"], theta)[1][1] = "MUT"
+        self.assertEqual(theta, {"h0": C("a")})
 
 
 class TestDeterminismAndWording(GeneralizeCase):
@@ -305,8 +344,9 @@ class TestDeterminismAndWording(GeneralizeCase):
             [C("a"), C("c"), C("e")])
 
     def test_no_least_general_claim(self):
-        self.assertIn("not claimed to be a least general",
-                      generalize.__doc__)
+        self.assertIn("not claimed", generalize.__doc__)
+        self.assertIn("least general", generalize.__doc__)
+        self.assertIn("not typed elaboration", generalize.__doc__)
         got = self.assertProposed(C("a"), C("b"), holes=1)
         self.assertEqual(got["relation"], "shared statement schema")
         self.assertFalse(got["unconditional_symmetric"])

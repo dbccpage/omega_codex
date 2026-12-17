@@ -1,14 +1,17 @@
 """Narrow first-order anti-unification for statement trees.
 
-A proposed template is a shared statement schema. It is not a proof
-generalization and it is not an unconditional symmetric edge. It is
-also not claimed to be a least general generalization: composite,
-binder, and projection-metadata mismatches are refused rather than
-holed, and hole reuse is keyed by binder/projection context, which
-can allocate more holes than plain Plotkin anti-unification.
+A proposed template is a shared statement schema: not a proof
+generalization, not an unconditional symmetric edge, and not claimed
+least general (composite/binder/projection-metadata mismatches refuse
+rather than hole; context-keyed hole reuse can allocate more holes
+than plain Plotkin anti-unification). ``reconstructs`` is syntactic
+tree equality under substitution only -- not typed elaboration,
+definitional equality, or a discharged hole type obligation.
+AuthorityEffect: None.
 """
 from __future__ import annotations
 
+import copy
 import json
 
 RELATION_KINDS = (
@@ -112,7 +115,9 @@ def _validate(tree, *, allow_holes=False):
     if not isinstance(tree, list) or not tree or not isinstance(tree[0], str):
         _malformed(f"not a tagged tree: {tree!r:.80}")
     tag = tree[0]
-    if tag == "hole" and allow_holes:
+    if tag == "hole":
+        if not allow_holes:
+            _malformed("pre-existing hole marker in input tree")
         if len(tree) != 2 or not isinstance(tree[1], str) or not tree[1]:
             _malformed("hole needs exactly one non-empty name")
         return
@@ -264,35 +269,38 @@ def _unsupported(left, right):
 
 
 def substitute(template, theta):
-    """Replace holes. A hole's image is the stored term, not the template.
+    """Replace holes, returning a fresh tree (no aliasing of inputs).
 
     Only child positions are traversed; name/level/index metadata is
-    carried through untouched, never substituted into.
+    carried through untouched (a ``["hole", name]``-shaped name tree
+    in metadata is a name, not a hole). Malformed composite/hole
+    shapes raise ``ValueError`` instead of silently leaving a hole
+    unsubstituted; an unknown hole name raises ``KeyError``.
     """
-    if not isinstance(template, list) or not template:
-        return template
+    if not isinstance(template, list) or not template \
+            or not isinstance(template[0], str):
+        raise ValueError(f"malformed template: {template!r:.80}")
     tag = template[0]
     if tag == "hole":
-        if len(template) != 2:
+        if len(template) != 2 or not isinstance(template[1], str) \
+                or not template[1]:
             raise ValueError("malformed hole")
-        name = template[1]
-        if name not in theta:
-            raise KeyError(name)
-        return theta[name]
-    if tag == "@" and len(template) == 3:
-        return ["@", substitute(template[1], theta),
-                substitute(template[2], theta)]
-    if tag in ("pi", "lam") and len(template) == 4:
-        return [tag, template[1], substitute(template[2], theta),
-                substitute(template[3], theta)]
-    if tag == "let" and len(template) == 5:
-        return ["let", template[1], substitute(template[2], theta),
-                substitute(template[3], theta),
-                substitute(template[4], theta)]
-    if tag == "proj" and len(template) == 4:
-        return ["proj", template[1], template[2],
-                substitute(template[3], theta)]
-    return template
+        if template[1] not in theta:
+            raise KeyError(template[1])
+        return copy.deepcopy(theta[template[1]])
+    arity = {"@": 3, "pi": 4, "lam": 4, "let": 5, "proj": 4}.get(tag)
+    if arity is not None:
+        if len(template) != arity:
+            raise ValueError(f"malformed {tag}: arity {len(template)}")
+        children = {"@": (1, 2), "pi": (2, 3), "lam": (2, 3),
+                    "let": (2, 3, 4), "proj": (3,)}[tag]
+        out = copy.deepcopy(template)
+        for i in children:
+            out[i] = substitute(template[i], theta)
+        return out
+    if tag in _FIRST_ORDER:
+        return copy.deepcopy(template)
+    raise ValueError(f"unknown template tag {tag!r}")
 
 
 def _reconstructs(template, substitutions, originals):
@@ -461,11 +469,10 @@ def anti_unify(left, right, *, bijective_holes=False):
     allocated in deterministic left-to-right traversal order
     (domain before body, let domain/value before body).
 
-    This is not a least general generalization claim: mismatches
-    that are not first-order leaves in matching structure refuse.
-    Every hole carries an unresolved type obligation, so the proposal
-    is not a certified result. Each substitution is checked by
-    rebuilding the expression it came from.
+    Not a least-general claim (see module docstring). Every hole
+    carries an unresolved type obligation; ``reconstructs`` checks
+    syntactic rebuilding only, not typed elaboration. Returned
+    template/substitutions are copies, unaliased from the inputs.
     """
     holes = []
     thetas = [{}, {}]
@@ -480,7 +487,8 @@ def anti_unify(left, right, *, bijective_holes=False):
         return _refused("malformed-tree",
                         "tree is nested too deeply to check",
                         discovered=True)
-    substitutions = [dict(thetas[0]), dict(thetas[1])]
+    substitutions = [copy.deepcopy(thetas[0]), copy.deepcopy(thetas[1])]
+    template = copy.deepcopy(template)
     if not _reconstructs(template, substitutions, [left, right]):
         return _refused(
             "reconstruction-failed",
@@ -530,9 +538,10 @@ def supplied_generator_control(template, substitutions, originals):
     This does not search for a generator. The template, substitutions,
     and originals must be well-formed and closed, every hole must be
     substituted by a closed term at each of its occurrence depths (no
-    capture, no escaping index), and reconstruction is computed from
-    ``substitute``. Malformed or out-of-scope input refuses rather
-    than claiming a successful reconstruction.
+    capture, no escaping index, no variable-headed application in
+    template, images, or originals), and reconstruction is computed
+    from ``substitute``. Syntactic reconstruction only, not typed
+    elaboration. Malformed/out-of-scope input refuses.
     """
     try:
         if (not isinstance(substitutions, (list, tuple))
@@ -550,6 +559,9 @@ def supplied_generator_control(template, substitutions, originals):
                           "de Bruijn index escapes every surrounding binder")
         for original in originals:
             _validate(original)
+            if _has_variable_head(original):
+                raise _Refuse("unsupported-higher-order",
+                              "variable in head position")
             if _has_out_of_scope(original, 0):
                 raise _Refuse(
                     "out-of-scope",
@@ -569,6 +581,9 @@ def supplied_generator_control(template, substitutions, originals):
                     "substitution must name exactly the template holes")
             for value in theta.values():
                 _validate(value)
+                if _has_variable_head(value):
+                    raise _Refuse("unsupported-higher-order",
+                                  "variable in head position")
             for name, depth in occurrences:
                 refusal = _free_var_refusal(theta[name], depth)
                 if refusal == "capture":
@@ -594,8 +609,9 @@ def supplied_generator_control(template, substitutions, originals):
         "status": "accepted",
         "refusal": None,
         "detail": "",
-        "template": template,
-        "substitutions": [dict(theta) for theta in substitutions],
+        "template": copy.deepcopy(template),
+        "substitutions": [copy.deepcopy(dict(theta))
+                          for theta in substitutions],
         "holes": [{"name": name, "type": None,
                    "type_obligation": "unresolved"}
                   for name in hole_names],

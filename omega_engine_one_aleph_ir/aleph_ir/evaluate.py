@@ -70,14 +70,23 @@ environment-compatible/current-replay *and* complete evidence
 (proposition/contract/proof artifact/environment), so the same Lean
 version with a changed dependency environment does not promote.
 
-Metrics per method: eligible coverage, candidates/query, ground-truth
-hits in first 10 (``verified_hits_*`` keys kept for compatibility: a hit
-means a ground-truth positive was among the candidates, not that the
-method verified anything -- shape/name/tree evidence is a syntactic
-lead, ``shape_is_verification`` is false), missed known bridges, false
-promotions, unresolved count, wall time, storage bytes (serialized
-index size).  Deterministic given a seed;
-the only nondeterminism is wall time, reported separately from counts.
+Metrics per method keep four things separate: the candidate basis
+(``candidate_basis``: ``syntactic-lead`` for name/tree/law-shape, or
+``recorded-evidence``), ground-truth hits (``ground_truth_hits_*``: a
+ground-truth positive was among the candidates -- not verification by
+the method; ``verified_hits_*`` is a deprecated alias of exactly those
+counts, kept for existing consumers, and the table no longer uses it),
+promotions resting on recorded evidence only
+(``promoted_recorded_only``), and promotions resting on a current
+replay (``promoted_current_replay``; zero unless a promotable row is
+at ``current-replay`` level).  Also: eligible coverage,
+candidates/query, missed known bridges, false promotions, unresolved
+count, wall time, storage bytes.  Deterministic given a seed except
+wall time.  Ground-truth/verification edges name declarations by
+display name only, so hit/promotion scoring is name-level; declaration
+identity (corpus/module/file/name) is distinguished in role
+aggregation and candidate generation, and query names matching
+several identities are reported in ``ambiguous_query_names``.
 
 Fence: if no pilot ``decl.jsonl`` is present, ``--synthetic`` builds a
 seeded synthetic corpus modelled on the pilot's shapes.  Synthetic numbers
@@ -123,6 +132,12 @@ class Decl:
     @property
     def last(self) -> str:
         return self.name.rsplit(".", 1)[-1]
+
+    @property
+    def identity(self) -> tuple:
+        """Exact declaration identity: same display name in a
+        different corpus/module/file is a different declaration."""
+        return (self.corpus, self.module, self.file, self.name)
 
 
 @dataclass(frozen=True)
@@ -289,6 +304,10 @@ def law_witnesses(type_tree, *, name: str = "_eval", file: str = "",
             continue
         witness = hit.to_dict()
         witness["role"] = role
+        # detect.LawHit.to_dict drops these; without them witnesses
+        # from same-named theorems in different modules dedup away.
+        witness["module"] = module
+        witness["group"] = group
         key = json.dumps(witness, sort_keys=True, default=str)
         if key not in seen:
             seen.add(key)
@@ -324,6 +343,11 @@ class MethodResult:
     # Per-level counts over verification rows (recorded-evidence only);
     # kept out of flags, whose exact contents older reports pin.
     evidence_levels: Counter = field(default_factory=Counter)
+    # Promoted pairs split by basis (recorded-evidence only):
+    # current-replay vs recorded-but-not-replayed.  Syntactic-lead
+    # methods leave both at zero; their promotions are leads.
+    promoted_recorded_only: int = 0
+    promoted_current_replay: int = 0
 
 
 def _eligible_defs(decls: list[Decl]) -> list[Decl]:
@@ -332,8 +356,11 @@ def _eligible_defs(decls: list[Decl]) -> list[Decl]:
 
 
 def _cross(decls: list[Decl], query: Decl) -> list[Decl]:
-    """Candidates live in a different corpus when corpora are known."""
-    others = [d for d in decls if d.name != query.name]
+    """Candidates live in a different corpus when corpora are known.
+
+    Exclusion is by exact identity, not display name: a same-named
+    declaration in another module/file is a distinct candidate."""
+    others = [d for d in decls if d.identity != query.identity]
     cross = [d for d in others if d.corpus != query.corpus]
     return cross or others
 
@@ -342,7 +369,7 @@ def method_name_search(decls, queries, **_) -> MethodResult:
     t0 = time.perf_counter()
     res = MethodResult("name-search")
     pool = _eligible_defs(decls)
-    index = {d.name: normalize_name(d.name) for d in pool}
+    index = [[list(d.identity), normalize_name(d.name)] for d in pool]
     res.index_bytes = len(json.dumps(index, sort_keys=True).encode())
     for q in queries:
         scored = [(name_similarity(q.name, d.name), d.name) for d in _cross(pool, q)]
@@ -367,13 +394,18 @@ def method_normalized_tree(decls, queries, **_) -> MethodResult:
     index: dict[str, list[Decl]] = defaultdict(list)
     for d in pool:
         index[_tree_key(d)].append(d)
-    res.index_bytes = sum(len(k.encode()) + sum(len(d.name) for d in v)
-                          for k, v in index.items())
+    res.index_bytes = sum(
+        len(k.encode()) + sum(len(json.dumps(list(d.identity)))
+                              for d in v)
+        for k, v in index.items())
     for q in queries:
+        # Distinct same-named identities stay distinct candidates
+        # (the name may repeat in the ranked list).
         hits = [d.name for d in index.get(_tree_key(q), [])
-                if d.name != q.name and d.corpus != q.corpus]
+                if d.identity != q.identity and d.corpus != q.corpus]
         if not hits:  # single-corpus fallback, mirroring _cross
-            hits = [d.name for d in index.get(_tree_key(q), []) if d.name != q.name]
+            hits = [d.name for d in index.get(_tree_key(q), [])
+                    if d.identity != q.identity]
         res.candidates[q.name] = sorted(hits)
         for n in hits:
             res.promoted.add((q.name, n))
@@ -381,17 +413,24 @@ def method_normalized_tree(decls, queries, **_) -> MethodResult:
     return res
 
 
-def decl_role_witnesses(decls: list[Decl]) -> dict[str, list[dict]]:
-    """Law witnesses per definition, via same-corpus theorems naming
-    it as operation.  Theorem metadata (name/file/universes/module/
-    corpus) is preserved on each witness; distinct witnesses for the
-    same role stay distinct."""
-    witnesses: dict[str, list[dict]] = defaultdict(list)
-    seen: dict[str, set] = defaultdict(set)
-    by_last: dict[tuple[str, str], list[str]] = defaultdict(list)
-    for d in _eligible_defs(decls):
-        by_last[(d.corpus, d.last)].append(d.name)
-        by_last[(d.corpus, d.name)].append(d.name)
+def decl_role_witnesses(decls: list[Decl]) -> dict[tuple, list[dict]]:
+    """Law witnesses per definition identity, via same-corpus theorems.
+
+    Keyed by ``Decl.identity`` (corpus/module/file/name), never by
+    display name: same-named definitions in different modules/files
+    aggregate separately, and distinct witnesses (theorem identity,
+    decoder, combiner, relation, direction, signature) do not dedup
+    away.  Attribution is by exact operation name; an unqualified
+    operation (or unqualified definition name) attributes only when
+    exactly one eligible identity in the corpus matches by last
+    component -- an ambiguous last component (``A.norm``'s theorem
+    must not credit ``B.norm``) attributes to none.  Exact-name
+    matches in several identities each receive the witness under
+    their own key, with ``decl_identity`` recorded on the copy.
+    """
+    witnesses: dict[tuple, list[dict]] = defaultdict(list)
+    seen: dict[tuple, set] = defaultdict(set)
+    eligible = _eligible_defs(decls)
     for d in decls:
         if d.kind != "theorem":
             continue
@@ -399,21 +438,30 @@ def decl_role_witnesses(decls: list[Decl]) -> dict[str, list[dict]]:
                 d.type_tree, name=d.name, file=d.file,
                 universes=d.universes, module=d.module, group=d.corpus):
             op = witness["operation"]
-            for key in ((d.corpus, op), (d.corpus, op.rsplit(".", 1)[-1])):
-                for name in by_last.get(key, []):
-                    ident = json.dumps(witness, sort_keys=True,
-                                       default=str)
-                    if ident not in seen[name]:
-                        seen[name].add(ident)
-                        witnesses[name].append(witness)
+            pool = [e for e in eligible if e.corpus == d.corpus]
+            targets = [e for e in pool if e.name == op]
+            if not targets:
+                last = op.rsplit(".", 1)[-1]
+                targets = [e for e in pool if e.last == last
+                           and ("." not in op or "." not in e.name)]
+                if len({e.identity for e in targets}) != 1:
+                    continue  # ambiguous last component: credit none
+            for target in targets:
+                copy_w = {**witness,
+                          "decl_identity": list(target.identity)}
+                ident = json.dumps(copy_w, sort_keys=True, default=str)
+                if ident not in seen[target.identity]:
+                    seen[target.identity].add(ident)
+                    witnesses[target.identity].append(copy_w)
     return witnesses
 
 
-def decl_roles(decls: list[Decl]) -> dict[str, set[str]]:
-    """Roles per definition (projection of ``decl_role_witnesses``;
-    distinct witnesses of one role collapse to that role here)."""
-    return {name: {w["role"] for w in ws}
-            for name, ws in decl_role_witnesses(decls).items()}
+def decl_roles(decls: list[Decl]) -> dict[tuple, set[str]]:
+    """Roles per definition identity (projection of
+    ``decl_role_witnesses``; distinct witnesses of one role collapse
+    to that role here, identities never do)."""
+    return {ident: {w["role"] for w in ws}
+            for ident, ws in decl_role_witnesses(decls).items()}
 
 
 def method_typed_law(decls, queries, **_) -> MethodResult:
@@ -422,12 +470,13 @@ def method_typed_law(decls, queries, **_) -> MethodResult:
     pool = _eligible_defs(decls)
     roles = decl_roles(decls)
     res.index_bytes = len(json.dumps(
-        {k: sorted(v) for k, v in roles.items()}, sort_keys=True).encode())
+        [[list(k), sorted(v)] for k, v in roles.items()],
+        sort_keys=True).encode())
     for q in queries:
-        qroles = roles.get(q.name, set())
+        qroles = roles.get(q.identity, set())
         scored = []
         for d in _cross(pool, q):
-            shared = qroles & roles.get(d.name, set())
+            shared = qroles & roles.get(d.identity, set())
             if shared:
                 scored.append((len(shared), name_similarity(q.name, d.name), d.name))
         ranked = [n for _, _, n in sorted(scored, key=lambda x: (-x[0], -x[1], x[2]))]
@@ -475,6 +524,7 @@ def method_recorded_evidence(decls, queries, *, verification=(),
                 >= _LEVEL_RANK["environment-compatible"]
                 and e.evidence_complete)
 
+    replayed_pairs: set[tuple[str, str]] = set()
     by_left: dict[str, list[Edge]] = defaultdict(list)
     for e in verification:
         by_left[e.left].append(e)
@@ -492,6 +542,8 @@ def method_recorded_evidence(decls, queries, *, verification=(),
         for e in rows:
             if promotable(e):
                 res.promoted.add((q.name, e.right))
+                if level(e) == "current-replay":
+                    replayed_pairs.add((q.name, e.right))
     # Flag non-promoted positive records once per verification row (not
     # per query), with the reason the level fell short.
     for e in verification:
@@ -514,6 +566,9 @@ def method_recorded_evidence(decls, queries, *, verification=(),
         else:
             key = "environment_mismatch_not_promoted"
         res.flags[key] += 1
+    res.promoted_current_replay = len(replayed_pairs & res.promoted)
+    res.promoted_recorded_only = (len(res.promoted)
+                                  - res.promoted_current_replay)
     res.wall_s = time.perf_counter() - t0
     return res
 
@@ -543,9 +598,17 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
              expected_toolchain: str = DEFAULT_TOOLCHAIN,
              expected_environment=None,
              expected_environment_kind=None) -> dict:
-    by_name = {d.name: d for d in decls}
+    by_name: dict[str, list[Decl]] = defaultdict(list)
+    for d in decls:
+        by_name[d.name].append(d)
     gt_lefts = sorted({e.left for e in ground_truth})
-    queries = [by_name[n] for n in gt_lefts if n in by_name]
+    # Edges are name-level: a query name matching several identities
+    # is ambiguous.  Pick deterministically (lowest identity) and
+    # report the ambiguity instead of last-row-wins by input order.
+    ambiguous = sorted(n for n in gt_lefts
+                       if len({d.identity for d in by_name.get(n, [])}) > 1)
+    queries = [sorted(by_name[n], key=lambda d: d.identity)[0]
+               for n in gt_lefts if n in by_name]
     positives = {(e.left, e.right) for e in ground_truth if e.evidence in POSITIVE}
     negatives = {(e.left, e.right) for e in ground_truth if e.evidence == "SEPARATED"}
     unresolved_gt = {(e.left, e.right) for e in ground_truth
@@ -561,6 +624,7 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
         "unresolved_gt": len(unresolved_gt),
         "queries_total": len(gt_lefts),
         "queries_in_ir": len(queries),
+        "ambiguous_query_names": ambiguous,
         "eligible_coverage": (len(queries) / len(gt_lefts)) if gt_lefts else 0.0,
         "expected_toolchain": expected_toolchain,
         "expected_environment": expected_environment,
@@ -578,6 +642,10 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
                expected_toolchain=expected_toolchain,
                expected_environment=expected_environment,
                expected_environment_kind=expected_environment_kind)
+        # Multiplicity counts: distinct same-named candidate
+        # identities repeat in the ranked lists and must not
+        # collapse into one candidate here.  Hit scoring below is
+        # name-level because ground-truth edges carry names only.
         cand_pairs = {(q, c) for q, cs in r.candidates.items() for c in cs}
         top10 = {(q, c) for q, cs in r.candidates.items() for c in cs[:10]}
         false_prom = {p for p in r.promoted if p in negatives or p in unresolved_gt}
@@ -586,7 +654,11 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
         out["methods"][name] = {
             "candidates_per_query": (sum(len(c) for c in r.candidates.values())
                                      / len(queries)) if queries else 0.0,
-            "candidates_total": len(cand_pairs),
+            "candidates_total": sum(len(cs)
+                                    for cs in r.candidates.values()),
+            # Deprecated aliases of ground_truth_hits_*: a hit is a
+            # ground-truth positive among candidates, not method
+            # verification.  Kept for existing consumers.
             "verified_hits_first10": len(positives & top10),
             "verified_hits_total": len(positives & cand_pairs),
             "missed_known_bridges": len(positives - cand_pairs),
@@ -601,9 +673,17 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
             "storage_bytes": r.index_bytes,
             "flags": dict(r.flags),
             "evidence_levels": dict(r.evidence_levels),
-            "evidence_basis": ("recorded-evidence; not replayed"
-                               if name == "recorded-evidence"
-                               else "syntactic-lead; not verification"),
+            "candidate_basis": ("recorded-evidence"
+                                if name == "recorded-evidence"
+                                else "syntactic-lead"),
+            "evidence_basis": (
+                f"recorded-evidence; {r.promoted_current_replay} "
+                f"promoted on current replay, "
+                f"{r.promoted_recorded_only} on recorded evidence only"
+                if name == "recorded-evidence"
+                else "syntactic-lead; not verification"),
+            "promoted_recorded_only": r.promoted_recorded_only,
+            "promoted_current_replay": r.promoted_current_replay,
             "ground_truth_hits_first10": len(positives & top10),
             "ground_truth_hits_total": len(positives & cand_pairs),
         }
@@ -615,7 +695,8 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
 
 
 def markdown_table(report: dict) -> str:
-    cols = ["candidates_per_query", "verified_hits_first10", "missed_known_bridges",
+    cols = ["candidates_per_query", "ground_truth_hits_first10",
+            "missed_known_bridges",
             "false_promotions", "unresolved_count", "wall_s", "storage_bytes"]
     lines = ["| method | " + " | ".join(c.replace("_", " ") for c in cols) + " |",
              "|---|" + "---:|" * len(cols)]
