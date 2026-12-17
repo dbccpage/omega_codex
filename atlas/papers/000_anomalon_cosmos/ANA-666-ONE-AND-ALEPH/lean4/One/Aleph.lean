@@ -1643,6 +1643,18 @@ def check (s : String) (got expected : List Nat) : IO Unit := do
   unless got == expected do throw (IO.userError s!"{s}: {got} ≠ {expected}")
   IO.println s!"PASS {s}: {got}"
 
+-- Q07. Cross-multiply so that truncating division cannot hide an error.
+def fact : Nat → Nat
+  | 0 => 1
+  | n+1 => (n+1) * fact n
+
+def staircase (n e k : Nat) : Bool :=
+  let m := n * (n+1) / 2
+  let hook := (List.range n).foldl (fun p i => p * (2*i+1)^(n-i)) 1
+  let marked := (List.range (n-1)).foldl (fun p i => p * (2*i+3)) 1
+  let denom := (List.range (n-1)).foldl (fun p i => p * (2*i+2)) 1
+  e * hook == fact m && k * m * denom == e * marked
+
 def replay : IO Unit := do
   let ns := fun n => (List.range n).map Nat.succ
   let seq := fun n m => (ns n).map fun i => tables i m
@@ -1653,10 +1665,14 @@ def replay : IO Unit := do
   check "upper" (seq 5 .upper) [1, 1, 2, 9, 76]
   check "base unit" (seq 5 .base) [1, 2, 11, 170, 7429]
   check "partitions (Bell)" ((ns 6).map partitions) [1, 2, 5, 15, 52, 203]
-  check "extensions" ((ns 8).map (extensions · false))
+  let counts := (ns 8).map fun n => (n, extensions n false, extensions n true)
+  check "extensions" (counts.map fun row => row.2.1)
     [1, 2, 16, 768, 292864, 1100742656, 48608795688960, 29258366996258488320]
-  check "K-first" ((ns 8).map (extensions · true))
+  check "K-first" (counts.map fun row => row.2.2)
     [1, 1, 5, 168, 48048, 141892608, 5091106775040, 2553678271768166400]
+  for (n, e, k) in counts do
+    unless staircase n e k do throw (IO.userError s!"staircase mismatch at {n}")
+  IO.println "PASS staircase and K-first identities through n = 8"
   for (label, ok) in cosmosChecks do
     unless ok do throw (IO.userError s!"FAIL {label}")
     IO.println s!"PASS {label}"
