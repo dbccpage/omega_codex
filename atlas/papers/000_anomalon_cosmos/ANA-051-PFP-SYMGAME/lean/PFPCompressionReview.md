@@ -307,3 +307,13 @@ descent, MSS tower diagonal.
 - Baseline compilation of restored originals not run (they are byte-identical
   to base); reconstructed integrated compilation verified as above.
 - AuthorityEffect: None. GenesisEffect: None.
+
+## Second-review finish addendum (2026-12-17)
+
+Parallel reconstructed modules: canonical owner is `lean/reconstructed/`. Five orphan first-push modules directly under `lean/` (DiscreteStructures, Examples, Frontier, NormalForms, ProjectionFidelity; 458 lines) remain on the PR branch because the connector cannot delete; exact paths, expected blob SHAs, and git-rm runbook in `reconstructed/duplicate_deletion_runbook.md`. No historical original is in the deletion list; downstream code search found zero imports of the five names. Import-root fence: reconstructed bare imports require root at `lean/reconstructed/`.
+
+UNPORTED grouping (keyword heuristic, not semantic census): normal forms/protected 561, admitted/refusal 322, operadic repair 303, custody/replay 293, workflow/obstruction 188, MSS/contextual 173, holonomy/gauge 71, reentry 27, residual schema/record/example 4969; total 6907. `reconstructed/mechanism_grouping.tsv` has one row per declaration. `reconstructed/RecoveredMechanisms.lean` (438 lines, 38 theorems, core-only, compiles 4.33.0) recovers mechanism-level results across all eight priority families; statement-level reclassification earned: 18. Remaining UNPORTED 6889, mostly concrete schemas/computations needing porting or Aleph transport (Aleph.TaskBoundReplay stronger for custody; MSS-0 genuinely ANA-051-distinct). Not lossless; retirement blocked.
+
+Blocked sources: prior 429 discharged for 22/23 files. PFP002-PFP021: 223 decls, 205 #check pins to Aleph.Discovery.Pfp owners, 0 sorry; PFP016/PFP017 retain as distinct theory, rest partial/retain, none deletable. normal_forms/AlephIR.lean: 66 decls specification/catalog owner, retain. pfp/mergedlean.lean (2.1MB) still UNVERIFIED (connector display limit), blocks pfp/ deletion claims.
+
+Verification: 10 reconstructed modules integrated compile exit 0 Lean 4.33.0; exhaustive axiom audit 1260 theorems, axioms subset {propext, Quot.sound, Classical.choice}, no sorryAx. pr-fast failure pre-existing stale anomalon workflow paths, separate repair, no weakening. Downstream PFP016Replay binds restored originals; port-or-retire is Jeremy's call, no shim.
