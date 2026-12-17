@@ -1,219 +1,132 @@
-# ANA-050-PFP → ANA-051-PFP folderwise Lean review
+# ANA-051-PFP-SYMGAME — Reconstruction & Compression Review (updated)
 
-AuthorityEffect: None. Source pin: `245dcbdafe8559f5350ab04f21bde8470bd3234c`. PR #1494 supersedes the original Muse monolith; one review module per folder 002–021. This is additive mathematical distillation, not permission to delete anything. **Lean 4.33.0 checked**, source-to-statement equivalence only partially established. No external provider calls. Existing source receipts remain at their own toolchains and commits.
+AuthorityEffect: None. GenesisEffect: None. No source file is deleted by this
+change; superseded-file deletion is proposed only after the accounted residue
+below is reconciled and replacements are accepted.
 
-## Review protocol
+## What this pass is
 
-- CURRENT OWNER: actual existing declaration opened at the source pin; the linked review module uses `#check` after importing its owner, not a second declaration. All 205 checks passed.
-- CHECKED: Lean accepted the stated theorem. Correspondence to the manuscript still needs separate review.
-- RETAINED: any original source manuscript, ledger, code, exact checker, historical output or source-specific Lean module not subsumed by an exact correspondence stays in its original folder. No deletions authorized.
-- OPEN: a missing or stronger statement requires additional work before any retirement. A conditional abstraction is not a proof of the actual implementation. Theorems here are not asserted to cover all source claim IDs.
+A smallest coherent verified kernel library reconstructed from the five
+supplied attachments, plus a complete inventory/audit accounting of the
+attachments and of the repository `lean/` tree (listing-level for large
+files). It is **not** a claim that every one of the 9,351 attachment
+declarations was individually ported: the residue is named explicitly below.
+Line-count reduction is not presented as verified mathematical equivalence.
 
-## Index
+## Inventory findings (CHECKED, census script, comment/string-masked)
 
-| Folder | Review module | Source | New theorem declarations | Existing declaration references |
-|---|---|---|---:|---:|
-| 002 | [PFP002SignedPresentations.lean](PFP002SignedPresentations.lean) | [paper.md](../../ANA-050-PFP/002_pfp_signed_presentations_and_search_frontier/paper.md) | 8 | 9 |
-| 003 | [PFP003DetectorAdmission.lean](PFP003DetectorAdmission.lean) | [paper.md](../../ANA-050-PFP/003_pfp_host_admitted_failure_detectors/paper.md) | 4 | 12 |
-| 004 | [PFP004EvidenceCustody.lean](PFP004EvidenceCustody.lean) | [paper.md](../../ANA-050-PFP/004_pfp_native_verification_and_evidence_custody/paper.md) | 4 | 16 |
-| 005 | [PFP005PractitionerManual.lean](PFP005PractitionerManual.lean) | [paper.md](../../ANA-050-PFP/005_pfp_practitioners_field_manual/paper.md) | 8 | 9 |
-| 006 | [PFP006FailureMemory.lean](PFP006FailureMemory.lean) | [paper.md](../../ANA-050-PFP/006_pfp_epistemic_immune_system_and_cemetery_dag_mining/paper.md) | 6 | 9 |
-| 007 | [PFP007ExecutableLessons.lean](PFP007ExecutableLessons.lean) | [paper.md](../../ANA-050-PFP/007_pfp_executable_lessons_and_evidence_boundaries/paper.md) | 5 | 4 |
-| 008 | [PFP008TowerRetraction.lean](PFP008TowerRetraction.lean) | [paper.md](../../ANA-050-PFP/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/paper.md) | 6 | 4 |
-| 009 | [PFP009AdversarialGates.lean](PFP009AdversarialGates.lean) | [paper.md](../../ANA-050-PFP/009_pfp_adversarial_dialectics_and_terminal_reality_gates/paper.md) | 5 | 8 |
-| 010 | [PFP010NonabelianHolonomy.lean](PFP010NonabelianHolonomy.lean) | [paper.md](../../ANA-050-PFP/010_pfp_holonomy_checks_and_model_pilots/paper.md) | 5 | 4 |
-| 011 | [PFP011ArchiveReplay.lean](PFP011ArchiveReplay.lean) | [paper.md](../../ANA-050-PFP/011_recreated_demos_and_proposal_fidelity_evidence/paper.md) | 4 | 7 |
-| 012 | [PFP012MinimumTheorem.lean](PFP012MinimumTheorem.lean) | [paper.md](../../ANA-050-PFP/012_pfp_the_minimum_theorem/paper.md) | 5 | 7 |
-| 013 | [PFP013TaskBoundClaims.lean](PFP013TaskBoundClaims.lean) | [paper.md](../../ANA-050-PFP/013_pfp_task_bound_claims_and_hallucination_control/paper.md) | 5 | 9 |
-| 014 | [PFP014RecursiveReentry.lean](PFP014RecursiveReentry.lean) | [paper.md](../../ANA-050-PFP/014_pfp_recursive_reentry_and_evidence_scope/paper.md) | 1 | 17 |
-| 015 | [PFP015AgentComposition.lean](PFP015AgentComposition.lean) | [paper.md](../../ANA-050-PFP/015_pfp_local_to_global_agent_composition/paper.md) | 2 | 12 |
-| 016 | [PFP016FutureFaithfulness.lean](PFP016FutureFaithfulness.lean) | [paper.md](../../ANA-050-PFP/016_pfp_future_faithful_compression_and_cost/paper.md) | 3 | 18 |
-| 017 | [PFP017ProposalChannels.lean](PFP017ProposalChannels.lean) | [paper.md](../../ANA-050-PFP/017_pfp_proposal_channels_and_internal_interventions/paper.md) | 36 | 13 |
-| 018 | [PFP018OperadicRepair.lean](PFP018OperadicRepair.lean) | [paper.md](../../ANA-050-PFP/018_pfp_operadic_composition_and_bounded_ddc_repair/paper.md) | 4 | 18 |
-| 019 | [PFP019HarnessEvolution.lean](PFP019HarnessEvolution.lean) | [paper.md](../../ANA-050-PFP/019_pfp_evidence_bound_harness_evolution/paper.md) | 5 | 8 |
-| 020 | [PFP020BraidFrontier.lean](PFP020BraidFrontier.lean) | [paper.md](../../ANA-050-PFP/020_pfp_frontier_research/paper.md) | 6 | 8 |
-| 021 | [PFP021WorkflowDag.lean](PFP021WorkflowDag.lean) | [paper.md](../../ANA-050-PFP/021_pfp_workflow_dag_process_and_mathematics/paper.md) | 4 | 13 |
+Attachments: 5 files, 59,651 lines, 2,194,006 B, 9,351 declarations
+(def 3,795 / theorem 3,114 / structure 1,339 / inductive 933 / abbrev 102 /
+instance 18 / example 48 / axiom 1 / opaque 1), 252 namespaces.
+SymbolGame 23,613L/4,078d, Supplement 18,412/2,397, OmegaEngine 13,295/2,346,
+NormalForms 3,636/458, GrammarRewriting 695/72.
 
-Total: 20 review modules, 126 new theorem declarations, 205 reference occurrences, 1911 lines (not a proof count). All original source directories remain live. The previous monolith remains accessible at PR's original head `e1e01a9bdfd9b9e8850b80c30512cbcd626c064a`.
+1. Attachment `SymbolGame.lean` is a concatenation, INVALID as one module:
+   imports repeat at line 12979; the PFP half (2,079 decls) is exactly
+   428,792 B = repo `PFP.lean` size.
+2. Supplement ≈ duplicate of that PFP half: 1,685 exact normalized-decl
+   hashes shared Supplement↔SymbolGame (next pair 34); only 502/2,397
+   Supplement decls are hash-unique. Exact-duplicate groups: 1,718 groups /
+   3,865 decls. Duplicate short names cross-file: 1,718 (`AuthorityEffect`
+   ×108, `RefusalCode` ×51).
+3. Audit (code-masked): `sorry` SymbolGame 183 (all PFP half) + Supplement
+   87, others 0; DRAFT-decl lines 591; axiom `ModeEntered` (SymbolGame:22036),
+   opaque `digestLexLE` (23143); `native_decide` 7+12; Float code lines
+   51+72. `admit`/`unsafe`/`partial` hits are constructors only. No Mathlib
+   import anywhere (Lean/Std/Init.Data.Rat; GrammarRewriting Std-only).
+4. Repo `lean/` (30 top entries, listing ref recorded in working inventory):
+   PFP002–PFP021 review modules (prior review claims 126 theorems / 205
+   checks, equivalence partial, no deletions — supplied, not recomputed);
+   `DiscreteCochainRetractionAndInvolutions.lean` (51,329 B) and
+   `normal_forms/AlephIR.lean` (21,349 B) are not in the attachments and
+   were not fetched in full — UNVERIFIED residue. Grammar/Omega/Supplement
+   byte sizes match attachments exactly; NormalForms differs by 1,604 B.
 
-## Folder-by-folder audit
+## `pfp/` artifacts
 
-### 002 — pfp signed presentations and search frontier
+7 entries. `exe_inventory.csv` fetched: one custody row
+(`g01_second_checker.exe`, ANA-050 folder 011, NotSigned, SHA256 recorded) —
+establishes custody only, no executable spec. Both JUnit files share one
+blob SHA: a single historical pytest run (2026-10-02, 19/19
+`test_paper011_genesis_g03`) recorded twice — CHECKED as historical record,
+establishes nothing about ANA-051 Lean; control strength UNVERIFIED.
+`mergedlean.lean` (2,104,057 B), `mergedbin.bin` (232,279 B),
+`mergedenvelope..oeos-envelope` (139,457 B): metadata only, UNVERIFIED,
+never executed. No PROVED/REFUTED label is earned inside `pfp/`.
 
-- Source blob: `5a0105d578902a740cdb8724d5720c35157e7fbb` ([paper](../../ANA-050-PFP/002_pfp_signed_presentations_and_search_frontier/paper.md), [ledger](../../ANA-050-PFP/002_pfp_signed_presentations_and_search_frontier/paper_claim_ledger.md)).
-- Lean coverage: Sections 2–5: parity, honest search boundary and witnessed signed-pair cancellation. Existing finite obstruction results remain canonical; the gauge equation is required only on declared links.
-- Retained/open: PFP002-01 closed-walk equivalence for symmetric links proved using classical choice; finite spanning-forest certificate construction remains open; thermal exponential PFP002-03 and analytic convergence PFP002-12 are external. PFP002-09 exact 64-state Fock enumeration and rational exponential enclosures remain in exact_fock_gap.py and manuscript §6; a signed Int pairing theorem is NOT that analytic claim. PFP002-04–07,10–11 retain original search/replay tests, no runtime replay claimed.
-- Canonical imported modules: `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`, `fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean`.
+## Reconstructed library (all PROVED = kernel-checked, Lean core only)
 
-### 003 — pfp host admitted failure detectors
+Nine standalone modules, namespace `Ana051`, no imports (acyclic trivially),
+no `sorry`/`axiom`/`admit`/`unsafe`/`partial`/`opaque`/`native_decide`,
+exact Int/Nat accounting. Each module header cites the source declarations
+mined for it.
 
-- Source blob: `a7383c31a93cb373bcb31f2f879a3be719e27719` ([paper](../../ANA-050-PFP/003_pfp_host_admitted_failure_detectors/paper.md), [ledger](../../ANA-050-PFP/003_pfp_host_admitted_failure_detectors/paper_claim_ledger.md)).
-- Lean coverage: P3-01,05–06: typed transaction rollback and fuel accounting. Appendix A exact two-signal / Hill threshold / screen-execute results are referenced from their stronger canonical module (P3-20–22,28–29).
-- Retained/open: The concrete baseline and corrected empty-batch behavior differ: preserve source tests P3-01–07. P3-08–19,23–27,30 and live-study NOT_RUN are retained source evidence; abstract process does not establish native integration, actual regex behavior, Bernoulli confidence bounds, or experimental effects.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`, `fm/lean/Aleph/1.1.0.0.10.DetectorAdmissionLemmas.lean`, `fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean`.
+| Module | Lines | Theorems | Content |
+|---|---:|---:|---|
+| SymbolGame.lean | 238 | 26 | G38 alphabet (10+26+`<`/`>`; no `=` glyph, proved), raw vs grammatical, typed packets, admission/refusal, witnessed distinction, presentation-relative equivalence, lift/forget retraction + diagonal non-descent |
+| GrammarRewriting.lean | 230 | 16 | Grammar as data, semi-Thue step, rewrite paths, termination by measure, local/global confluence, **Newman (measure form) proved**, normal forms existence/uniqueness, lossless section, boundary repair, adversarial gate |
+| ProjectionFidelity.lean | 127 | 19 | Shared factorization theorem: fiber-constancy ⇔ decoder on realized image (unique, no arbitrary total decoder); obstruction witness ⇔ ¬fiber-constant; persistence under postprocessing; joint kernel = intersection |
+| PFP.lean | 335 | 36 | Proposal vs `CheckedEvidence` (private constructor, only `check` produces it; claimed receipt provably inert), detector admission, contract (authority none), custody chains, archive replay, failure memory/lessons, gates, reentry iff exact-repair ∧ dual-witness, agent composition, operadic repair arity refusal, workflow DAG acyclicity |
+| OmegaEngine.lean | 250 | 26 | Forge/sieve with recomputed defect, scoped receipts, finite budget exhaustion, strict progress, oriented integer triangle: curl, exact ⇔ curl = 0, L1 residual sharp lower bound + attainment, local-not-global |
+| DiscreteStructures.lean | 153 | 20 | Signs, signed edges, coboundary, telescoping walks, holonomy, retractions, tower composition |
+| NormalForms.lean | 97 | 21 | Abstract normalization system, canonical = fixed point, uniqueness, sign NF, exact cost preservation, retraction NF |
+| Examples.lean | 27 | 0 (21 examples) | Executable finite examples + negative controls (`rfl`/`decide`) |
+| Frontier.lean | 54 | 0 | CONJECTURE/OPEN Props only, none asserted: braid, harness evolution, general convergence, unweighted Newman, operadic completeness, future faithfulness, Hodge repair |
 
-### 004 — pfp native verification and evidence custody
+## Source-to-target crosswalk
 
-- Source blob: `eff5c887d4c64e724ac8fb6710ac0f6cc6226504` ([paper](../../ANA-050-PFP/004_pfp_native_verification_and_evidence_custody/paper.md), [ledger](../../ANA-050-PFP/004_pfp_native_verification_and_evidence_custody/paper_claim_ledger.md)).
-- Lean coverage: P4-12 weighted repair and P4-13 custody limits use canonical exact results; P4-15 and P4-17 add a formal refusal/no-fallback boundary. Actual Rust/Python host remains external.
-- Retained/open: P4-01–11,14–18 include interface inventory, exact four-vertex fixture (7,12 → 0,0) with admission refused, hashes, native tests, bounds, and legacy package census. Keep original lean4 sources IdentityTypes, SnTower, SparseLanding, SparseLandingGeneral, Topology50, TotalUnimodularity and axiom reports; reconcile their entire legacy declaration census separately, not infer from these imports.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`, `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`.
+| Original | Canonical replacement | Disposition | Proof status |
+|---|---|---|---|
+| SymbolGame first half (Glyph/Packets/LiftForget/Grammar) | SymbolGame, GrammarRewriting | UNIQUE/SPECIALIZATION, reconstructed | PROVED (kernel) |
+| SymbolGame PFP half (= repo PFP.lean size) | PFP, ProjectionFidelity | DUPLICATE of Supplement; spine reconstructed | PROVED spine; residue UNVERIFIED |
+| Supplement (PFP11–22, IG02–10, Modes, B0–B19) | PFP, Frontier | DUPLICATE (1,685 shared hashes) + OPEN; 502 hash-unique decls not individually ported | OPEN/UNVERIFIED residue |
+| GrammarRewriting attachment | GrammarRewriting | UNIQUE+EXECUTABLE, cleanest source (0 sorry/admit/axiom) | PROVED incl. Newman measure form |
+| OmegaEngine attachment | OmegaEngine, DiscreteStructures | SPECIALIZATION+EXECUTABLE (0 sorry, 25 examples) | PROVED spine incl. triangle |
+| NormalForms attachment | NormalForms, DiscreteStructures | UNIQUE | PROVED spine |
+| PFP002–PFP021 repo modules | retained as-is | UNIQUE distillation/OPEN, contents not refetched | supplied, UNVERIFIED here |
+| DiscreteCochainRetractionAndInvolutions.lean, normal_forms/AlephIR.lean | DiscreteStructures (partial theme) | not in attachments, unfetched | UNVERIFIED residue |
+| pfp/mergedlean.lean, mergedbin.bin, envelope | none | OBSOLETE/DUPLICATE candidate, metadata only | UNVERIFIED |
+| pfp JUnit pair, exe_inventory.csv | none | historical record / custody row | CHECKED-historical |
 
-### 005 — pfp practitioners field manual
+Equivalence claims: duplicate status above rests on exact normalized
+declaration hashes (identity of text modulo whitespace/comments), not on
+name similarity. Reconstructed theorems are new kernel-checked statements
+mined from named source declarations; they are not claimed definitionally
+equal to source statements where adaptations are noted in module headers
+(e.g. packet payload, productions as association list, `Realized→Image`).
 
-- Source blob: `e28c9eb473a58c999476c370ab193886886ddb92` ([paper](../../ANA-050-PFP/005_pfp_practitioners_field_manual/paper.md), [ledger](../../ANA-050-PFP/005_pfp_practitioners_field_manual/paper_claim_ledger.md)).
-- Lean coverage: G005-01–03 weighted triangle and claim replacement. Minimality is already certified by Aleph tri_isPhi_three rather than redefined with a single-edge score. G005-06,12,17–18: abstract atomic score/rollback contract.
-- Retained/open: G005-04,05,07–19 native routing, exact-type parser, concrete snapshots, capstone and educational evidence must be retained. The abstract cut is not the actual Python governor. No replay of original session performed.
-- Canonical imported modules: `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`.
+## Validation
 
-### 006 — pfp epistemic immune system and cemetery dag mining
+Toolchain: pinned Lean v4.33.0, core only.
+`lean <Module>.lean` for each of the nine staged modules: all compile clean
+(9/9, exit 0). Examples/negative controls execute via `rfl`/`decide` during
+compilation. `#print axioms` on 33 main theorems across slices: only
+`propext`, `Quot.sound`, and `Classical.choice` where the source used it
+(decoder construction, obstruction extraction); several main theorems
+(Newman, joint kernel, check soundness, claimed-receipt inertness, DAG
+acyclicity, sieve soundness) depend on no axioms. No `sorryAx`.
+Downstream consumers / external theorem-name compatibility: NOT verified —
+private theorems are rare in sources, so the compat surface is nearly
+everything; compatibility declarations are owed before any deletion.
 
-- Source blob: `fb142b867a8f691c94466da29e221bbfc83efae0` ([paper](../../ANA-050-PFP/006_pfp_epistemic_immune_system_and_cemetery_dag_mining/paper.md), [ledger](../../ANA-050-PFP/006_pfp_epistemic_immune_system_and_cemetery_dag_mining/paper_claim_ledger.md)).
-- Lean coverage: P6-01–05,16,20–22: distinguish count/head anchor, self-consistency and authenticity; use canonical custody proofs. P6-11 and P6-25: exact threshold and unit-size cumulative rewrite model. P6-13 scope transfer uses canonical rejection theorem.
-- Retained/open: P6-06–10,12–15,17–24,26 record real persistence, normalization, decay, catalog and controls; the decay law needs its actual exponential model, not an invented discrete replacement. Keep source evidence and implementation. No live verification or active detector authority.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`, `fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean`, `fm/lean/Aleph/1.1.0.0.10.DetectorAdmissionLemmas.lean`.
+## Compression receipt (exact integer pairs)
 
-### 007 — pfp executable lessons and evidence boundaries
+| Metric | Before (attachments) | After (this library) |
+|---|---:|---:|
+| Lean files | 5 | 9 |
+| Lean lines | 59,651 | 1,511 |
+| Declarations (def/struct/inductive/abbrev) | 6,169 | 146 |
+| Theorems | 3,114 | 164 |
+| Executable examples | 48 | 34 |
+| Duplicate declarations identified | 3,865 in 1,718 exact groups | 0 in library |
+| Shared general theorems introduced | — | factorization iff, Newman, joint-kernel, custody/replay, triangle exactness (5 spines) |
+| Unresolved obligations | 270 sorry + 591 DRAFT lines | 7 Frontier Props, labelled |
+| Compilation failures | SymbolGame concatenation INVALID as module | 0/9 |
+| Downstream compatibility failures | unknown | unverified (owed) |
 
-- Source blob: `ac2859bc930a3c0a7097d1d6114653e3768c083f` ([paper](../../ANA-050-PFP/007_pfp_executable_lessons_and_evidence_boundaries/paper.md), [ledger](../../ANA-050-PFP/007_pfp_executable_lessons_and_evidence_boundaries/paper_claim_ledger.md)).
-- Lean coverage: G007-02,03,12: exact normalized triangle and the sign mutant that survives the cycle check. Scaling is explicit and preserves all coordinates, not just the period.
-- Retained/open: G007-01,04–11,13–14 retain source routes, source-bound historical receipts and instructional boundaries. Keep legacy Expressivity.lean, GrammarCeiling.lean, GrammarDepthCeiling.lean and axiom reports; their actual declarations are not replaced by the worksheet. No learner-effect claim.
-- Canonical imported modules: `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`, `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`.
-
-### 008 — pfp mssn tower challenges and retraction benchmarks
-
-- Source blob: `5eb924f3e351a974a9e2b8830f38c2e048cb808d` ([paper](../../ANA-050-PFP/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/paper.md), [ledger](../../ANA-050-PFP/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/paper_claim_ledger.md)).
-- Lean coverage: PFP008-01–04: old-context retraction, refusal retaining the actual new packet, semantic countermodel and disjoint opcode blocks. PFP008-06: source flow-counterexample and canonical dual-certificate separation.
-- Retained/open: The inductive grammar here is a context-map abstraction, not the archived byte parser. Full source fixtures FlowCertificate (ExactRat), Level16IndObject, Level21DiscreteRegge, Level22FibredDependentContexts, Level23SheafDescent and their exact census remain authoritative. PFP008-05,07–end: source-bound grades, measured/NOT_RUN panels, exact paired p-values and trace corrections stay in their original files.
-- Canonical imported modules: `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`, `fm/lean/Aleph/1.1.0.0.141.ProposalAdmissionBridge.lean`.
-
-### 009 — pfp adversarial dialectics and terminal reality gates
-
-- Source blob: `66d42310c9ee9977a5c47f0b7d74fe89dc818b94` ([paper](../../ANA-050-PFP/009_pfp_adversarial_dialectics_and_terminal_reality_gates/paper.md), [ledger](../../ANA-050-PFP/009_pfp_adversarial_dialectics_and_terminal_reality_gates/paper_claim_ledger.md)).
-- Lean coverage: Appendix F1/F2/F3/F4: cochain replacement vs potential movement, keyword blindness and bound receipt. Native decision authority is still a separate source contract. Preserve legitimate false controls, not just success cases.
-- Retained/open: G009-01–18 audit provenance and original falsifier evidence, including exact 10-trial counts and corrected host behavior. Original Level15AuthorityCalculus, SLevel, RuntimeLimits and TriggerNotLicense proofs/axiom evidence stay in the archive. No claim of executing corrected gate.
-- Canonical imported modules: `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`, `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`, `fm/lean/Aleph/0.8.6.0.3.AuthorityFirewall.lean`, `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`.
-
-### 010 — pfp holonomy checks and model pilots
-
-- Source blob: `5876ea5b330212a458736e996e0d3661c5645fe3` ([paper](../../ANA-050-PFP/010_pfp_holonomy_checks_and_model_pilots/paper.md), [ledger](../../ANA-050-PFP/010_pfp_holonomy_checks_and_model_pilots/paper_claim_ledger.md)).
-- Lean coverage: PFP10-05–06,12,15: preserve nonabelian product and gauge conjugation; do not replace by additive holonomy. PFP10-13 all-identity skip is only a sound optimization, not a complete flatness test.
-- Retained/open: PFP10-01–04 group-table and lattice well-formedness, PFP10-07 open-lattice and torus classification (path-independence construction), PFP10-08–14,16–47 exact tables, seam exhaustive counts, pilot leakage and checker mutation receipts remain in original files. The general group laws above are assumed; original LatticeDecimation Lean and full axiom report stay retained.
-- Canonical imported modules: `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`, `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`, `fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean`.
-
-### 011 — recreated demos and proposal fidelity evidence
-
-- Source blob: `1a52ab8b8261e54768fa1863e62352dc8ef17f39` ([paper](../../ANA-050-PFP/011_recreated_demos_and_proposal_fidelity_evidence/paper.md)).
-- Lean coverage: Archive paper: preserve separate source/task/checker/execution identities and corrections without erasing old claims. Exact counts represent declared tasks only.
-- Retained/open: No standalone claim ledger found at base. The manuscript's mechanism inventory, historical self-falsification findings, source archive, individual demo evidence, dispatch surface, meron empirical receipts and replay corrections are retained. This file neither reruns nor establishes equivalence of recreated demos.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`, `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`, `fm/lean/Aleph/0.8.6.0.3.AuthorityFirewall.lean`.
-
-### 012 — pfp the minimum theorem
-
-- Source blob: `fb87b53cd3edee832f94744fab09c211c871a39d` ([paper](../../ANA-050-PFP/012_pfp_the_minimum_theorem/paper.md), [ledger](../../ANA-050-PFP/012_pfp_the_minimum_theorem/paper_claim_ledger.md)).
-- Lean coverage: CLAIM-PFP-009–011: exact factorization on the attained report image: canonical theorem with supplied representative; source three-object example and new-query obstruction. Heterogeneous partial pipeline preserves the actual protected query values. Host acceptance remains conditional on bound sound checker and separate authority.
-- Retained/open: CLAIM-PFP-001–008,012: F01–F06 host blockers, demo receipts, mutation targets and million-test campaign are not proved by arithmetic. Coarsest partition cardinal bound |Q(X)| and strict splitting iteration require finite enumeration/partition construction (only arithmetic bound here). Preserve source and tests.
-- Canonical imported modules: `fm/lean/Aleph/1.1.0.0.141.ProposalAdmissionBridge.lean`, `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`.
-
-### 013 — pfp task bound claims and hallucination control
-
-- Source blob: `1f2368f5a5a66ba0b526f99d574eb83f4baf39d2` ([paper](../../ANA-050-PFP/013_pfp_task_bound_claims_and_hallucination_control/paper.md), [ledger](../../ANA-050-PFP/013_pfp_task_bound_claims_and_hallucination_control/paper_claim_ledger.md)).
-- Lean coverage: PFP023-01–04: retain all checked claim indices plus actual task/witness/checker binding through existing owners; use exact two-solution source countermodel. Additional proved implications are allowed, not assumed impossible.
-- Retained/open: Source quote binding, outer exchange controls, parsing and concrete replays remain source implementation evidence. No arbitrary natural-language truth or global hallucination-elimination theorem.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`, `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`.
-
-### 014 — pfp recursive reentry and evidence scope
-
-- Source blob: `bc3a4e5ee255073c5a1f64b4a14a8f701ba09da5` ([paper](../../ANA-050-PFP/014_pfp_recursive_reentry_and_evidence_scope/paper.md), [ledger](../../ANA-050-PFP/014_pfp_recursive_reentry_and_evidence_scope/paper_claim_ledger.md)).
-- Lean coverage: Paper 014 §§1–4: stronger existing dependent-level decoding, coverage and recovery plus explicit typed edge composition. Shared fuel and changed-assumption scope remain separate. Antibody transfer uses the source countermodel in canonical owner.
-- Retained/open: The extra Edge structure is a supplied witness contract and does not construct a legal adapter. Original historical replay and research extension remain NOT_RUN wherever declared; no new evidence for grants, actual costs or successful provider search.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean`, `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`.
-
-### 015 — pfp local to global agent composition
-
-- Source blob: `8a04c3163707ba2a1e4ce9bea5c64195eaaca5b4` ([paper](../../ANA-050-PFP/015_pfp_local_to_global_agent_composition/paper.md), [ledger](../../ANA-050-PFP/015_pfp_local_to_global_agent_composition/paper_claim_ledger.md)).
-- Lean coverage: Paper 015 §§1–5: exact existence and covered uniqueness, full-cover uniqueness, permitted local rows and global correspondence via original owner. Preserve the distinction between jointly selected rows and pairwise satisfiable relations. §7 typed composition is separate from gluing.
-- Retained/open: Dependent varying/empty value domains require a covered-carrier (not inhabited total A) variant; the actual source already treats uncovered empty-domain failure. Keep local relation code and falsifiers, typed integration checks and campaign extension evidence.
-- Canonical imported modules: `fm/lean/Aleph/0.4.1.13.3.Gluing.lean`, `fm/lean/Aleph/0.8.6.1.0.OperadicInterface.lean`.
-
-### 016 — pfp future faithful compression and cost
-
-- Source blob: `deb2a95a13f2f4288ae52f2b81fa59ff83607a79` ([paper](../../ANA-050-PFP/016_pfp_future_faithful_compression_and_cost/paper.md), [ledger](../../ANA-050-PFP/016_pfp_future_faithful_compression_and_cost/paper_claim_ledger.md)).
-- Lean coverage: Exact quotient type, rational enabled costs, descending and reflecting operations, protected words, coarsest stable profile and refinement are already stronger in canonical owner. New disabled-cost regression prevents the mistaken strengthening in PR 1494. Section 3 numeric split ceiling is explicitly conditioned.
-- Retained/open: Finite termination of the concrete splitting algorithm and minimum among simple paths require finite-state enumeration and positive enabled costs; existing stabilized refinement and profile coarseness are referenced, not substituted by identity quotient. Preserve executable refinement evidence and bounded-context NOT_RUN claims.
-- Canonical imported modules: `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`.
-
-### 017 — pfp proposal channels and internal interventions
-
-- Source blob: `426c497c546354834fb4d0d331f40a484fa06388` ([paper](../../ANA-050-PFP/017_pfp_proposal_channels_and_internal_interventions/paper.md), [ledger](../../ANA-050-PFP/017_pfp_proposal_channels_and_internal_interventions/paper_claim_ledger.md)).
-- Lean coverage: Paper 017: T1 pointwise soundness and T2 scaled-integer primal/dual cycle bound+attainment via canonical owners; §§3–5 T3 two-sided NullTree guard absorption, P4 whole-token prefix soundness, T5 deterministic retry, T6 complete/partial kernel parameterization and residual, T7 independent chord coordinate correction, T8 arity, T9 conditional tree integration + exact syndrome, T10 scalar syndrome relation, T11 migration, T12 exact witness-label closure. These are source-derived finite statements with explicit hypothesis boundaries.
-- Retained/open: OPEN high-value: T2 general rational cycle cochain/dual basis equivalence; T3 genuine coloured operad ideal with actual byte/decoy/parameter checker soundness; P4 integer-slot DFA, merged-token completeness and fixed-seed causal decoder; T5 full rational probability/conditional Stage-2 precision (exact scaled failure numerator included) (requires history-conditional independence and positive admission); T7 punctured restriction and rank identification (unrestricted multi-coordinate parameterization included) and tree-dominance primal/dual; T8 actual spanning-tree uniqueness; T9 explicit simple cycle witness and false-refusal branch; T10 construct S (signed tree-path/chord matrix) and column-support classification; T11 general depth lower bound under specified coordinate policy; T12 nonempty/infinite invalid schema-valid witness classes for each C011–C020 and concrete exact verifiers. Source T12 description and displayed guard disagree about label relevance: keep label requirement as in displayed theorem, distinguish content-only checker. Empirical trials 1–12, tables, exact held-out data remain original evidence; no provider calls.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean`, `fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean`, `fm/lean/Aleph/0.8.6.1.0.OperadicInterface.lean`.
-
-### 018 — pfp operadic composition and bounded ddc repair
-
-- Source blob: `23da2cb9666f7033baa3d7f46fc0f1856fecfd91` ([paper](../../ANA-050-PFP/018_pfp_operadic_composition_and_bounded_ddc_repair/paper.md), [ledger](../../ANA-050-PFP/018_pfp_operadic_composition_and_bounded_ddc_repair/paper_claim_ledger.md)).
-- Lean coverage: §§2–5 preserve ordered typed ports, exact subcolour, trace C/R/E/I/M/T, request identity, before/after disposition including controls and check identity. Canonical OperadicInterface owns the complete guarded interface, not just equality of arbitrary IDs.
-- Retained/open: Actual patch application, isolated working copy, callbacks, source hashes, exact process exit codes and original-file byte identity require source implementation and tests. No general DDC calculus, code correctness, sandbox security, automated candidate discovery, deployment, or host permission inferred.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.1.0.OperadicInterface.lean`, `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`.
-
-### 019 — pfp evidence bound harness evolution
-
-- Source blob: `76858077aa7ed4ad0903a29f7f7347262cb0a5c9` ([paper](../../ANA-050-PFP/019_pfp_evidence_bound_harness_evolution/paper.md), [ledger](../../ANA-050-PFP/019_pfp_evidence_bound_harness_evolution/paper_claim_ledger.md)).
-- Lean coverage: §§3–7: exact frozen campaign key, fresh confirmation separate from held-out, no family regression guard and shared budget allocation. Uses existing formal scope/budget operators. Source mechanisms remain attributed to their actual owners.
-- Retained/open: All original ledger rows remain source evidence. The UCB/softmax policy, bounded public projection, archive replay, SQLite concurrency, rootless Linux containment, exact paired tests/Holm, ablations and ignition are not proved by the finite abstract guard. Live campaign NOT_RUN; no measured transfer or self-improvement.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean`, `fm/lean/Aleph/0.8.6.0.2.DetectorCustody.lean`, `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`.
-
-### 020 — pfp frontier research
-
-- Source blob: `c9afe923e1bdb5958d110dbad96f4f849519c8f3` ([paper](../../ANA-050-PFP/020_pfp_frontier_research/paper.md), [ledger](../../ANA-050-PFP/020_pfp_frontier_research/paper_claim_ledger.md)).
-- Lean coverage: PFP20-01,04 and identity-prefix action/defect/verdict from canonical channel module; actual inverse assumption proves no action change. Table 1 exact fraction correction is integer arithmetic; no measured live result inferred.
-- Retained/open: PFP20-02–03,05–12: SO(4N) orthogonality, det +1, exact rational matrix commutation defects, 16-mode routing/target equivalence, 120 noise couplings and train/held-out cross validation need original matrix checker and retained run bytes. Do not treat tolerance arithmetic as matrix verification; no physical implementation, model advantage or mitigation by identity prefix.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean`.
-
-### 021 — pfp workflow dag process and mathematics
-
-- Source blob: `65cdd9e8c4d4f39937a94b900ac71cfb103c3f59` ([paper](../../ANA-050-PFP/021_pfp_workflow_dag_process_and_mathematics/paper.md), [ledger](../../ANA-050-PFP/021_pfp_workflow_dag_process_and_mathematics/paper_claim_ledger.md)).
-- Lean coverage: Source common structure: arbitrary nonempty dependency cycles ruled out by a rank (rank supplied); WF1/WF2 actual typed check and slot coverage; WF3–5 and later compositions rely on independent exact gate, budget and frozen evidence, not narration. Use existing trace and scope theorems.
-- Retained/open: Original WF1–49 workflow DAG, every node/dependency, implementation status, pilot IDs and seat counts remain in source paper and workflow estate. The rank proof is conditional and does not check actual graph bytes. Keep exact individual source dispositions for all 49, never declare later families executed on the basis of this file. No live execution claimed.
-- Canonical imported modules: `fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean`, `fm/lean/Aleph/0.8.6.0.0.ProposalFidelityCore.lean`, `fm/lean/Aleph/0.8.6.0.1.ReentryScopeFuel.lean`.
-
-## Existing legacy Lean inventory — retained, not deleted
-
-These package-local source files were opened. Their declarations and historical axiom receipts must be reconciled before deletion. A names-only match is not a proof of equivalent statements. Existing packages may have distinct toolchain pins and imports.
-
-| Source path relative to ANA-050-PFP | Blob SHA | Named theorem lines |
-|---|---|---:|
-| `004_pfp_native_verification_and_evidence_custody/lean4/IdentityTypes.lean` | `84df626eb029d8e6e3b26b71449c243c9e2c98e4` | 3 |
-| `004_pfp_native_verification_and_evidence_custody/lean4/SnTower.lean` | `2d0748b8ca6abe9fca268198126be941f26ab92d` | 5 |
-| `004_pfp_native_verification_and_evidence_custody/lean4/SparseLanding.lean` | `f75340a7f5b21b948699fc4848557502ec213a45` | 10 |
-| `004_pfp_native_verification_and_evidence_custody/lean4/SparseLandingGeneral.lean` | `b1fb055462a70369c4625f1aaf8b0a15bcbd852a` | 3 |
-| `004_pfp_native_verification_and_evidence_custody/lean4/Topology50.lean` | `130e8d49322ea5397851d4c10606ee5505af3405` | 60 |
-| `004_pfp_native_verification_and_evidence_custody/lean4/TotalUnimodularity.lean` | `6175d99341204b10ba120eccfde6864e565a55b3` | 5 |
-| `007_pfp_executable_lessons_and_evidence_boundaries/lean4/Expressivity.lean` | `22afe5a809b38e9272870c8437dd2bfcc21f70aa` | 3 |
-| `007_pfp_executable_lessons_and_evidence_boundaries/lean4/GrammarCeiling.lean` | `fe788d38772fb259ad6538d89bb8cfa469045903` | 9 |
-| `007_pfp_executable_lessons_and_evidence_boundaries/lean4/GrammarDepthCeiling.lean` | `9bffbae2725d81066a276b6ac9f0a4c2c464ca26` | 3 |
-| `008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/FlowCertificate.lean` | `716b1c5655ceeaa34c97dcb62d3277ff224c4acb` | 24 |
-| `008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level16IndObject.lean` | `d45062bad0354078fcfb43fef5e7f4ccb12a7c2f` | 4 |
-| `008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level21DiscreteRegge.lean` | `720263da7dfa05a450e8b5e4f30eaa072d926bd1` | 5 |
-| `008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level22FibredDependentContexts.lean` | `db83796be1f284e69f8528819217f58b650c1eae` | 4 |
-| `008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level23SheafDescent.lean` | `16060905ef6aaa716a58915d8cc7192729a50e58` | 2 |
-| `009_pfp_adversarial_dialectics_and_terminal_reality_gates/lean4/Level15AuthorityCalculus.lean` | `fecef552f2804c066d728c5a12a9f61c45e2698f` | 9 |
-| `009_pfp_adversarial_dialectics_and_terminal_reality_gates/lean4/RuntimeLimits.lean` | `ff3e468f3055fa767c308d5e6bf4462e4208fae4` | 13 |
-| `009_pfp_adversarial_dialectics_and_terminal_reality_gates/lean4/SLevel.lean` | `e7f49c64c45dc4efc96c8c2cbd97d783e01547d0` | 6 |
-| `009_pfp_adversarial_dialectics_and_terminal_reality_gates/lean4/TriggerNotLicense.lean` | `796457fb2b2ef3a29618838e5823b4e84da73618` | 4 |
-| `010_pfp_holonomy_checks_and_model_pilots/lean4/LatticeDecimation.lean` | `07fe3c99aa67f98f6a9f9d62579be9f1045f9b7e` | 1 |
-
-## Build audit
-
-Lean 4.33.0 at the source pin above. From a clean staging directory with the original Aleph dependency paths and flat review files, export `LEAN_PATH="$PWD"`. In dependency order run `lean -j2 -o "${f%.lean}.olean" "$f"` for dependencies and each review file. Generate Audit.lean with one import per review module followed by `#print axioms PFPReview.FNNN.name` for every new theorem. Run `lean Audit.lean`. All 20 individual modules and the combined audit exited 0. The 205 checks use 11 direct imports.
-
-Of 126 theorems, 52 used no axioms, 32 used propext alone, 1 used Quot.sound alone, 38 used both, and 3 used both plus Classical.choice. No sorryAx or additional axioms appeared.
-
-Two references are documentary only. In 004 the ReceiptAdmission dependency chain lacks AdmissionReplay. In 020 Diagnostics failed at lines 609, 623 and 693 under this toolchain. Neither check is counted. The upstream modules and historical receipts remain unchanged.
-
-## Verification gate before retirement
-
-1. For each ledger row/section, resolve the exact original statement, hypotheses, corresponding declaration, and evidence artifact. If a stronger claim or executable fixture remains, retain it or extend the new file. Do not reclassify source-only results as PROVED by this distillation.
-2. Adversarial controls: disabled-cost quotient; candidate/source/witness swap; nonzero cycle parity/holonomy; complete versus partial guard; no-forward-coverage; false universal claim; nonempty workflow cycle; malformed or missing certificate; no family regression. Then rerun the actual code/Lean fixtures independently.
-3. Delete no source until Jeremy explicitly approves each folder after review. In particular 002 (analytic Fock obstruction), 004/007–010 (legacy Lean and exact checks), 017 (full channel math), 020 (matrix verification), 021 (WF1–49 evidence) have high-value retained obligations.
+Line compression ratio (after : before) = **1511 : 59651** exactly.
+This ratio measures the verified kernel against the attachment corpus; it
+does not assert that the unported residue (502 hash-unique Supplement
+decls, repo-only DiscreteCochain/AlephIR/PFP002–021 contents, mergedlean)
+is mathematically contained in the kernel. That residue remains in place,
+accounted above, and blocks any source deletion until reconciled.
