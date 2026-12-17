@@ -1,2 +1,0 @@
-info: paper011_genesis_g01: no previous manifest, creating one from scratch
-info: toolchain not updated; already up-to-date
