@@ -205,3 +205,18 @@ The [joint ONE / Aleph / two-rule experiment](https://github.com/dbccpage/omega_
 **Evidence.** The [entry point](lean4/One.lean) requests dependencies for all 74 source theorem counterparts. Independent arithmetic checks matched both extension sequences through eight and all 25 path pairs for three readouts.
 
 **Limit.** The combined Lean build is unverified. Q13, the T01 bound and T02 classification remain open. The archived model discussion supplies no empirical or general impossibility result.
+
+## Differential audit (2026-12-17)
+
+| Claim ID | Statement | Status | Evidence | Unresolved |
+| --- | --- | --- | --- | --- |
+| DA-01 | Finite-family joint law: N_T(jointList qs) = N_T(const) ∩ ⋂ N_T(q); empty family is not total. Nonempty = pure intersection. | PROVED (4.33.0) | `lean4/One/DifferentialAudit/FutureKernel.lean` | Heterogeneous demands by encoding |
+| DA-02 | Shortest separating word extraction with minimality certificate; countdown sharpness at length d, none at d−1. | PROVED/CHECKED (4.33.0) | FutureKernel.lean `#eval` witnesses | Exponential search; strict-refinement sharpness |
+| DA-03 | Realized-fiber ≠ total ≠ admitted decoding; uniqueness exactly on realized image. | PROVED (4.33.0) | FutureKernel.lean | — |
+| DA-04 | RREF shape admits ragged matrices; gemini N1 module has 17 elaboration errors on 4.33.0; certificate ≠ algorithm. | REFUTED/CHECKED | `NormalFormCountermodels.lean` | Uniqueness/producer owed |
+| DA-05 | Saturation clipping min(t,0·t)=0, all tops incl. t=0; boundary targets uncertifiable. | PROVED (4.33.0) | NormalFormCountermodels.lean | Negative-cert completeness |
+| DA-06 | Unary noPair does not establish four-mechanism independence; apartness axioms independent (finite models). | REFUTED/PROVED | NormalFormCountermodels.lean | Per-mechanism models |
+| DA-07 | Maximal separating congruences need not have a greatest (Fugu refuted); 3 elements suffice, not 4. | REFUTED | NormalFormCountermodels.lean | — |
+| DA-08 | Colliding writing ≠ identification; typed erasure residual forgets erased relation; persistence bought by refusal. | PROVED (4.33.0) | `RepairBoundaries.lean`, 23 `#guard` controls | Owner Seed namespaces differ |
+| DA-09 | Zero budget = pending ≠ exhaustion; exhaustion algebra-relative; refusal ≠ exhaustion; receipt never authority. | PROVED (4.33.0) | RepairBoundaries.lean | — |
+| DA-10 | Historical replay receipt is not authority for current source; experiments/alephir absent on main; README build claim contradicts ledger. | UNVERIFIED (downgrade) | DIFFERENTIAL_AUDIT.md | Fresh pinned combined build |

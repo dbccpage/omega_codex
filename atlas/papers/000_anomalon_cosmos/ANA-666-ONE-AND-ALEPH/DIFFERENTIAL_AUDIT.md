@@ -1,0 +1,111 @@
+# ANA-666 differential ledger (skeleton, Worker A)
+
+AuthorityEffect: None. Actions: KEEP / STRENGTHEN / GENERALIZE / INTEGRATE /
+REFUTE / REJECT / DEFER. Relationship is statement-level where read;
+name match alone was not treated as equivalence. "Existing" = current main
+target unless a path is given. Evidence class in Value: [kernel-historical]
+= receipt/PR claim, not re-run; [read] = statement inspected this run;
+[shape] = census only.
+
+## A. PR #1499 / Aleph.patch / Aleph.md / receipt / PFP016Audit
+
+| Candidate | Existing declaration | Relationship | Value | Action |
+|---|---|---|---|---|
+| Aleph.patch as a whole | main @ a66b2e00 | PR #1499 merged=true; 6/11 files byte/size-identical on main, experiments/alephir 5 files removed since | Re-applying would duplicate/regress [read] | REJECT (do not apply) |
+| sameFuture_joint (PFP016FutureFaithfulness:136) | One/Future.joint_future; paper front section | Distinct statements: finite table+rational cost+decided Bool vs all-word partial-automaton iff, no cost/bound. Both on main; paper already cross-states | Composition law, no label-coverage premise [kernel-historical] | KEEP (both; do not identify) |
+| finite_refinement_bound / finite_stabilization_bound (fm ObservationalAdequacy:407/420) | Aleph.Dynamics.largest/stableFuture; AIR-C02 PAPER_PROOF | fm version is the computable bound m−c; target Dynamics is semantic largest-fixed-point, no bound. AIR-C02 still says "formalize" — stale vs fm+ANA-051 owners | Closes AIR-C02 formalization gap by reference [read] | INTEGRATE (ledger cross-ref; no copy) |
+| mergeable_iff, stable_iff_fixed, horizon_complete, finite_fixed | AlephIR.IR3Automaton.sound_merge_iff_future | Semantic merge criterion vs decided finite procedure; horizon needs label coverage, mergeable does not | Decidability + sharp horizon [kernel-historical] | KEEP in ANA-051 owner |
+| GBQNF gbqnf_exact_witness_repairs; DHNF dhnf_decomposition_unique (NormalForms) | One.Dual.Cycle exactness/period; Aleph.Chains | Router iff for supplied witness / component uniqueness under Hodge hyps; neither existence. Target Cycle is 3-edge integer exactness — different terms | Drafts closed [kernel-historical] | KEEP in NormalForms owner; paper ref exists |
+| Γ38 word round trip + futureGate/word_replay (PFP016Replay) | AlephIR.SymbolGame refusal/PartialSection; SG-AIR-01/02 | Wire/replay gate vs semantic refusal laws; gate checks supplied word only | Executable separation certificate [kernel-historical] | KEEP; STRENGTHEN SG-AIR pinned-4.33 replay |
+| PFP016Audit.kernel_agreement / refusal_agreement | One.Kernel.Retains; AlephIR.SymbolGame.partialAutomaton | Iff.rfl definitional agreements across 4 owners (Retains=Refines=KernelRefines=FiberConstant) — proves same judgement, not same owner | Cross-owner identity evidence; no home on main since alephir removal | INTEGRATE (rehoming decision needed; do not duplicate owners) |
+| PFP016Audit.no_largest / no_natural_representative | Aleph.Dynamics.largest (fixed table) | Bare-prohibition countermodels: no greatest safe quotient / no equivariant representative. Does not contradict largest for fixed dynamics — different demand | Boundary fence for "coarsest" claims [read] | INTEGRATE into paper/ledger as countermodel rows |
+| PFP016Audit.repair_breaks_step + delayed_refusal/countdown | Aleph.Models obstructions; paper front section (prose) | Three-state involution: repairing collision breaks stability; sharp delay instance only, general lower bound is paper argument | Fixture [kernel-historical] | KEEP fixture; DEFER general bound |
+| disabled-cost merge (inert guards) | AlephIR refusal laws | Disabled-edge costs invisible to kernel; enabling separates. Kernel forgets disabled costs/names/multiplicities | Loss inventory [read] | INTEGRATE into loss/limit prose |
+| Aleph.md declaration ledger (§1 table, §4 NF audit, §8 five obstructions) | paper_claim_ledger (no rows for these) | Surviving copy only (experiments/alephir gone); NF decisions BQNF…MFNF, B rejected, C deferred | Only record of NF audit + next obstructions | INTEGRATE (adopt into target docs or ledger; fix dangling link) |
+| receipt.txt 69 axiom audits + hashes | README build claim vs changelog "unverified" | Historical receipt at head 5434b4c; target has since moved (Future.lean, Part IV) | Provenance, not current receipt | KEEP as historical; STRENGTHEN by fresh pinned replay |
+| Exporter/pack accounting (28 records, JSON 1.60MB→250KB) | AIR-C05/C07/C08 inventory counts | Record equality only; no proof regeneration; single-record control grew | Bounded compression evidence | DEFER (no NF claim) |
+| Legacy PFP 169 / Supplement 74 sorry warnings | ANA-051 reconstruction census (183/87 code sorry in attachments) | Counts differ by source version; both nonzero | Fence: legacy bundles not certified | REFUTE any "PFP/Supplement checked" reading |
+
+## B. Existing target internal differentials
+
+| Candidate | Existing declaration | Relationship | Value | Action |
+|---|---|---|---|---|
+| ONE-EXT-LATER / LaterDemand.lean links | One.Kernel.every_binary_demand_factors_iff_injective (Core:427), AlephIR.later_demand_absorbed | Theorem absorbed, file deleted, links stale | Claim survives | INTEGRATE (fix links) |
+| ONE-SAY…GRM HOST_CHECKED Rust evidence | code/ has Python only; code/one absent | Lean half present, Rust half not in tree | Ledger overstates in-tree evidence | STRENGTHEN (re-scope status or restore) |
+| ALEPH-C14 evidence paths | docs/observation_construction.py (tests embedded) | Ledger cites code/ paths that don't exist | — | INTEGRATE (path fix) |
+| ONE-EXT-RES / ONE-EXT-RING evidence | docs/fugu_one_residue_*, one_ring_* absent | MODEL_REPLY/UNCOMPILED rows with dangling evidence | External, not host | DEFER (restore or mark evidence lost) |
+| AIR-C02 coarsest stable quotient PAPER_PROOF | fm finite bound + ANA-051 sameFuture (above) | Formalized elsewhere, ledger not updated | — | INTEGRATE cross-ref |
+| AIR-C03 B1–B6 / AIR-C04 MDL conjecture | AlephIR packets (IR1–IR4 facets only) | Wire contract, scorer, shard unimplemented; facets are semantic, not wire | Design record | DEFER |
+| SG-AIR-01/02/03 | AlephIR.SymbolGame; ANA-051 GrammarRewriting (182 cases) | Elaborated 4.35.0 only; link lean/lean/ broken | Interface laws | STRENGTHEN pinned 4.33 replay |
+| AlephIR *_absorbed bridges | Aleph.Models/Auth/Capacity originals | Several Iff.rfl restatements; absorption is definitional unfolding, not compression | Navigation only | KEEP, do not count as new results |
+| Part IV R02/Q09/Q10/T03, Q13/T01/T02 open | Consolidation/Aleph.Models theorems | Prose-only ledger coverage; no ID rows | Refutations valuable | INTEGRATE (ID rows) |
+| docs/merged_final.md | AIR-C05/C07 counts; paper Part III | Merged archive with float computations, unreplayed claims | Provenance | KEEP as archive; REJECT as evidence |
+| docs/MUSE_IR_005_oracle.py in tree | changelog: "stays out of the commit" | Custody contradiction | Sealed key exposure question | DEFER to owner decision |
+| README "both commands exit 0" | changelog/ledger "combined build unverified" | Direct contradiction | Receipt integrity | STRENGTHEN (fresh replay decides) |
+
+## C. gemini.md
+
+| Candidate | Existing declaration | Relationship | Value | Action |
+|---|---|---|---|---|
+| Kimi N1 module (AlephIR_N1: LLR/FLR, RREF certs, bounded re-entry, detection/repair orthogonality) | Aleph.FiniteReport LLR (fm, per receipt llr_decode_rows); AlephIR IR1 packet | Embedded Lean, uncompiled here; LLR already has fm owner — name overlap, statement equivalence unchecked | Possible N1 contract | DEFER (extract+compile vs fm owner before any claim) |
+| Mistral ReportLift spine / four IR facets attach | AlephIR IR1–IR4; One.Kernel.Factors | Design proposal; facets exist semantically, ReportLift algebra absent | Architecture candidate | DEFER |
+| "Why files should not simply be concatenated" | merged_aleph_0_wtv4.lean; docs/merged_final.md | Directly applicable warning, borne out by both concatenations | Method fence | KEEP (as policy) |
+| Constructive total decoding needs positive data | One.Kernel.total_factorization (Classical); realized_fiber_decode_iff | Agrees with existing split: quotient decoder constructive, total needs surjectivity/inhabited | Boundary restatement [read] | KEEP existing; REJECT duplicate |
+| Eschaton residue (BQNF incremental verification, reciprocal recognition, Tower regression, Γ38 park) | NormalForms BQNF; AlephIR | Research directions, partly superseded by PR #1499 NF audit | Agenda | DEFER |
+| CleanSubMark / CW0Core + 7 pillars (Sequential, Contextual CHSH, Causal OCB/switch, SignClock, Horizon, MixedObstruction) | One.FiniteTests (CHSH/Tsirelson/PR), One.Transport, One.TOEV0, Aleph.Models.Cosmos | Overlapping finite controls; embedded, uncompiled; pillar claims broader (OCB, switch) than target fixtures | Candidate fixtures | DEFER (compile standalone; compare statement-by-statement vs FiniteTests/Transport) |
+| TOEv0 facade (Prompt 10) | One.TOEV0 (20 decls) | Same name, different content — name match != equivalence | — | REJECT identification; DEFER content |
+| One.IR05 (IR-0+IR-5 extension) | AlephIR IR1–IR4 | New facets proposed, no owner | — | DEFER |
+
+## D. fugu.md (20 prompts; prose + embedded Lean, no axiom prints)
+
+| Candidate | Existing declaration | Relationship | Value | Action |
+|---|---|---|---|---|
+| P1 least stable quotient / P2 conservative refinement + naive-repair counterexamples | Aleph.Dynamics.largest; fm/ANA-051 sameFuture; repair_breaks_step | Largely settled by PR #1499 owners; counterexamples parallel three-state fixture | Historical | KEEP existing; REJECT re-derivation |
+| P3 costed lift/forget, additive-minimality counterexamples | Aleph.Erasure.optimal; Aleph.Models.Criteria; MinimumRepair | Cost hierarchy vs supplied-list optimum; additive minimality refuted in prose | Boundary | DEFER formalization |
+| P4 realized decoder (quotient uniqueness, extension iff) | One.Kernel.realized_fiber_decode_iff, total_factorization | Same split, embedded version unchecked | Duplicate candidate | REJECT duplicate; KEEP Core owner |
+| P5 retraction defect / homology | One.Dual.Cycle; NormalForms GBQNF/DHNF | Topological framing vs finite cochain owners; smallest extension destroying class unformalized | — | DEFER |
+| P6 minimal retention hitting-set algorithm | Aleph.Erasure.Cl/complete/trimSafe/optimal | Exact algorithm claim vs existing retention laws; minimal≠minimum distinction matches trimSafe≠optimal | Possible strengthening | DEFER (statement compare) |
+| P7 changing demand families | sameFuture_joint (fixed table) | Demand change on fixed T settled; action/label/cost change = Aleph.md obstruction 3, open | — | DEFER |
+| P8 generative normal form / P9 generator discovery | Aleph.Algebra.Gen/saturation/finiteUse | Saturation is pointwise Nat generators, not typed-hole synthesis (Aleph.md §1) | Scope fence | REFUTE identification; DEFER |
+| P10 certified rewrite quotient / P16 partiality-quiescence lattice | PFP.Rewriting.newman; AlephIR.SymbolGame refusal | Confluence+preservation vs refusal semantics; implication lattice unformalized in target | Candidate | DEFER |
+| P11 boundary quotient repair (integer NF, residual minimization) | NormalForms BQNF/GBQNF; Cycle period | Overlaps NF audit decisions | — | DEFER vs NF audit |
+| P12 mixed obstruction join countermodel | One.Kernel.Joint/joint_least; Consolidation.joint | Join incompatibility vs least static refinement — different demand (stability) | Countermodel candidate | DEFER |
+| P13 evidence composition | Auth self-receipt; HostReplay.no_false_acceptance (ANA-051) | Trace/check/grant separation already owned | — | KEEP existing |
+| P14 Γ38 encoding (Dyck framing, unique decoding) | SymbolGame.Packets word_roundtrip (ANA-051) | Flat fragment already proved; DAG-sharing claim broader | — | KEEP existing; DEFER DAG part |
+| P15 minimal semantic alphabet / glyph≠generator | Aleph.Models.WordModel glyphCount, S_not_monotone | Parallel finite results in target | — | DEFER compare |
+| P17 obstruction-directed search | — | Heuristic, no owner | — | DEFER |
+| P18 repair vs extension capacity bounds | Aleph.Capacity counting_forces_minimal_lift; TwoRules.Extension (ANA-051) | Capacity necessity partly owned; minimal generator bound unformalized | Candidate | DEFER |
+| P19 canonicalization without global carrier (descent obstructions O0/O1/O2) | ComponentBoundary; One.LocalCuts reunion/gauge | Local-to-global gluing vs five-path boundary fixture | Candidate | DEFER |
+| P20 minimal generative calculus | Aleph.Algebra saturation | As P8 | — | DEFER |
+
+## E. gemini_alpha_ir.md
+
+| Candidate | Existing declaration | Relationship | Value | Action |
+|---|---|---|---|---|
+| "Pure lift/forget over rewrite fails" five proofs | AlephIR refusal/PartialSection; LocalCuts permission_matters | Critique consistent with existing refusal/permission terms | Boundary argument | KEEP as critique; REJECT as new theorem |
+| One/RewriteBoundary.lean (Refused.Reach persistence, split_mono, colliding writings) | AlephIR.SymbolGame.refusal_blocks_merge/decoder; Future.joint_future | Embedded sketch, uncompiled; persistence-under-reach not in target (target is one-step/future equivalence) | Candidate strengthening | DEFER (extract+compile) |
+| IR-1 sub-Mark local-cut VM (Rust skeleton) | One.LocalCuts; omega_engine_one_aleph_ir stages | Skeleton vs existing LocalCuts semantics; no equivalence shown | — | DEFER |
+| Four irreducible primitives below Mark | One.Fence Mark/Fieldless; ONE-MRK-08 | Conflicts with One refusal to derive Mark; design claim | — | REJECT as One consequence; DEFER as IR design |
+
+## F. merged_aleph_0_wtv4.lean
+
+| Candidate | Existing declaration | Relationship | Value | Action |
+|---|---|---|---|---|
+| Whole file as module | fm/lean/Aleph estate; ANA-051 lean | Concatenation: 2,245 imports, 36,823 decls, 2,836 duplicated names; invalid single module | Index/search corpus only | REJECT as source; KEEP as index |
+| Declared sorry/axiom freedom | census: hits are prose only | No code sorry/axiom found by shape scan; not elaboration | Weak positive | DEFER (segment + compile per owner) |
+| Overlap with target (Aleph.*, One.* names) | lean4/One/* (670 decls) | Same namespaces, provenance unestablished; equivalence unchecked | Duplicate-owner risk | DEFER segmentation vs fm/ANA-051/ANA-666 owners |
+
+## Top gaps (coordinator)
+
+1. No current build/axiom receipt: README vs changelog contradiction;
+   SG-AIR + combined package need pinned 4.33.0 replay.
+2. experiments/alephir removal orphaned Aleph.md/PFP016Audit/receipt;
+   paper link dangles; cross-owner agreements have no home.
+3. Ledger missing rows: finite-future front section, Part IV IDs,
+   NF audit decisions, no_largest/no_natural_representative countermodels;
+   AIR-C02 stale; ONE-* Rust evidence absent; ~30 stale links.
+4. gemini/fugu/alpha_ir embedded Lean (934 decl-shaped lines total)
+   unextracted/uncompiled — every INTEGRATE candidate there is DEFER
+   until standalone compile + statement compare vs owners.
+5. fm/lean/Aleph and ANA-051 bodies largely unfetched in this slice;
+   merged file segmentation owed before any duplicate-owner claim.

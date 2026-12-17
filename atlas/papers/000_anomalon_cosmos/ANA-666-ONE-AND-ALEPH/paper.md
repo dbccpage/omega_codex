@@ -1135,3 +1135,55 @@ For the present experiments the required goals are explicit semantics, faithful 
 ### Source and open questions
 
 The [review](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/001_review_and_disposition.md) and [126-row source map](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/005_provenance.tsv) preserve the earlier evidence. The [terms](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/RESEARCH_CONTRACT.md), [mathematical spine](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/000_mathematical_spine.md) and [counterexamples](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/002_obstructions.md) fix the original scope. The [twenty targets](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/003_frontier_dag.md) and [three assignments](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/004_next_three_prompts.md) record the research agenda at consolidation. T01 still needs explicit bounds on legal representatives and T02 still needs exhaustive ambient-size classifications. T03 above concerns only the five named paths.
+
+## Differential audit (2026-12-17)
+
+Independent review of Astra's reconstruction against nine supplied attachments
+(Aleph.md, Aleph.patch = PR #1499, receipt/Replay, PFP016Audit, gemini,
+gemini_alpha_ir, fugu, merged_aleph). Full ledger: `DIFFERENTIAL_AUDIT.md`.
+New verified Lean: `lean4/One/DifferentialAudit/` (standalone, core-only,
+Lean 4.33.0, no sorry/new axioms). PR #1499 is already merged; the patch was
+not re-applied. `experiments/alephir/` no longer exists on main, so the
+historical replay receipt is not authority for current source and paper links
+to it dangle.
+
+Dependency structure as verified:
+
+```text
+Witnessed distinction
+    +-- Report and protected demand
+    |       +-- Kernel inclusion / joint refinement
+    |       +-- Stable future kernel N_T(q)
+    |               +-- Finite normalization (bound d = |X| - |im q|;
+    |               |   strict refinements, detection iterate, and
+    |               |   distinguishing length are three distinct quantities)
+    |               +-- Shortest separating continuation (constructive,
+    |               |   minimality-certified; countdown sharpness at d)
+    |               +-- Joint composition N_T(q,p) = N_T(q) ∩ N_T(p);
+    |                   finite family needs the constant-demand kernel:
+    |                   N_T(jointList qs) = N_T(const) ∩ ⋂ N_T(q)
+    +-- Actual algebraic map (image obstruction, exact repair, residual)
+    +-- Admitted reconstruction (repair / lift / typed refusal / exhaustion)
+```
+
+What each level preserves: a canonical kernel is an observational quotient,
+not a reconstruction — identical kernels coexist with different values,
+operations, sum/product structure, literals, and authority. Realized-fiber
+adequacy, total decoding, and admitted decoding are three distinct levels;
+total does not imply admitted, admitted does not imply unique, uniqueness
+holds exactly on the realized image. Lift-and-forget alone does not force
+the four sub-Mark mechanisms (unary noPair is signature-bound); forced,
+sufficient, primitive, and host-supplied structure remain distinct.
+Colliding writing is not identification: collision plus demand is the
+obstruction, and typed erasure residuals can still forget which relation was
+erased. Zero budget is pending, not exhaustion; certified exhaustion is
+algebra-relative; refusal is not exhaustion; retraction does not imply
+dynamical commutation (with a sharp converse under image preservation).
+Fugu's "coarsest separating refinement" is refuted as greatest: incomparable
+maximal separating congruences exist. The gemini N1 RREF module does not
+elaborate on 4.33.0 (17 errors) and its shape admits ragged matrices;
+certificate structure is not an algorithm. Physics boundaries unchanged:
+CHSH ≤ 2 only under a positive joint law, PR box = 4, no Tsirelson/Hilbert
+derivation without added Terms. Open: fresh pinned combined build (README
+exit-0 claim contradicts ledger/changelog), RREF uniqueness/producer,
+per-mechanism sub-Mark independence models, stale links (~30).
