@@ -3,6 +3,7 @@ import One.Core
 import One.Aleph
 import One.AlephIR
 import One.Consolidation
+import One.Future
 
 set_option autoImplicit false
 
