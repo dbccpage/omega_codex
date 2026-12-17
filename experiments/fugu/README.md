@@ -2,6 +2,8 @@
 
 This is a research dispatch and validation seed, not a completed theory of everything or a set of model-certified proofs. AuthorityEffect: None.
 
+The [host-authored ten-round record](rounds.md) separates the exact Python replay, candidate Lean modules and open physical interpretations. It contains no external model receipts.
+
 From the repository root:
 
 ```powershell

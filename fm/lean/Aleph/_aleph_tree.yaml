@@ -18,11 +18,11 @@ rung_by_second_component:
   '8': R7
   '9': R7
 counts:
-  address_files: 895
+  address_files: 896
   address_nodes: 880
-  shared_addresses: 15
+  shared_addresses: 16
   non_address_lean_modules: 86
-  total_files: 1000
+  total_files: 1001
 tree:
   '0':
     children:
@@ -38,6 +38,8 @@ tree:
                     files:
                     - stem: Mark
                       file: fm/lean/Aleph/0.0.0.0.0.Mark.lean
+                    - stem: PreMark
+                      file: fm/lean/Aleph/0.0.0.0.0.PreMark.lean
                   '1':
                     address: 0.0.0.0.1
                     rung: R0
@@ -5919,6 +5921,7 @@ non_address_lean_modules:
 - fm/lean/Aleph/Woland/RetinueRun.lean
 file_inventory:
 - fm/lean/Aleph/0.0.0.0.0.Mark.lean
+- fm/lean/Aleph/0.0.0.0.0.PreMark.lean
 - fm/lean/Aleph/0.0.0.0.1.Relation.lean
 - fm/lean/Aleph/0.0.0.0.2.Reports.lean
 - fm/lean/Aleph/0.0.0.0.3.Obstruction.lean

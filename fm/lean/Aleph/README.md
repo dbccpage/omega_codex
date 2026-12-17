@@ -2,6 +2,10 @@
 
 Active modules are flat. Import a dotted stem as a single component, for example `import Aleph.«0.0.0.0.4.Refinement»`. The aggregate is `Aleph`. The 29 former Discovery implementations are the numbered owners in [the crosswalk](../verification/aleph_discovery_crosswalk.tsv). Declaration namespaces are unchanged. The forwarding directory has been removed. [check_aleph_preservation.py](../verification/check_aleph_preservation.py) checks owners, ledgers, and pinned blobs.
 
+## Before the named token
+
+[PreMark](0.0.0.0.0.PreMark.lean) and [Mark](0.0.0.0.0.Mark.lean) share the reading address `0.0.0.0.0`. Mark imports PreMark. The module name disambiguates the two sections while every existing filename stays stable. PreMark characterizes a natural reader by the input position it selects. Mark supplies the singleton instance. See the [finite controls](../../../experiments/fugu/rounds.md).
+
 ## Module graph
 
 Replay the retired controls from the repository root with assertions enabled. `python fm/lean/verification/check_aleph_preservation.py --check-history` checks the 29 owners, the 1,145 public theorem names, the ledgers, and the pinned blobs. `python fm/lean/verification/pfp/controls/validate_claim_ledger.py --self-test` is the negative fixture. The family scripts live in `fm/lean/verification/cogops/controls/`, `fm/lean/verification/projection_obstruction/controls/`, and `fm/lean/verification/pfp/controls/`.
