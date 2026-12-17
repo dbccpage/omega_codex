@@ -1,0 +1,53 @@
+# ANA-666-ONE
+
+**AuthorityEffect:** None.
+
+The working manuscript is [paper.md](paper.md), version v0.0.0.9. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, and AlephIR layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
+
+## Carried external statements
+
+The Lift. Forget. notes were copied into `paper.md`, section Carried external statements, and then removed. The copy lists 52 Lean declarations, all written with the keyword `theorem`, the prose headings that restate them, and two citations (Zorn's Lemma, Lambek's lemma). Status `UNCOMPILED_EXTERNAL`. They are not premises of the reading. The ledger is [paper_claim_ledger.md](paper_claim_ledger.md).
+
+A later query, [docs/fugu_one_residue_prompt.md](docs/fugu_one_residue_prompt.md), asked what remains of those seven shapes after every refused clause is deleted. The reply, [docs/fugu_one_residue_reply.md](docs/fugu_one_residue_reply.md), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
+
+`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration is [lean4/LaterDemand.lean](lean4/LaterDemand.lean). It is not a consequence of the saying, and it is not one of the twelve host readings.
+
+`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full [original research transcript](docs/one_ring_to_rule_them_all.md) (prompt, five model responses, and review) is preserved verbatim inside this package, relocated from the former `_ow/` path. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
+
+## Checks
+
+Lean, from `lean4/`, toolchain `leanprover/lean4:v4.33.0`:
+
+```text
+lake build One
+lake env lean -DwarningAsError=true One.lean
+```
+
+Both commands exit 0. The `#print axioms` census uses only Lean's standard `propext`, `Classical.choice`, and `Quot.sound`; no `sorryAx` or custom axioms were reported.
+
+Python finite checks, from the `code` directory:
+
+```text
+py -3.12 -m pytest tests\finite_models\test_aleph_finite_models.py -q --basetemp=scratch\pytest_tmp
+```
+
+The suite checks the twelve encoding exposure counts, Cosmos and history witnesses, and selected table, partition, and extension vectors recorded by `Aleph.Finite.replay`. It does not execute the full `n = 8` extension replay.
+
+## Python mirror scope
+
+- **Source:** the finite definitions and witnesses in `lean4/One/Core.lean` and `lean4/One/Aleph.lean`, especially `One.Fence`, `Aleph.Models`, and `Aleph.Finite`.
+- **Assumption:** the Python implementation is an executable finite-model mirror; Lean remains the source of universal proof claims.
+- **Intended result:** independently calculate selected finite examples and check them against the replay vectors declared in Lean.
+- **Checks:** focused Python tests and the Lean build/elaboration commands above.
+- **Unresolved:** the Python suite does not yet exercise every finite replay value or provide a general cross-language equivalence proof.
+
+## Claim hygiene
+
+1. **What it supports.** A host boundary: in a declared class of twelve encodings, each encoding uses a refused item; a fieldless carrier does not select the numeral 1, a report, an irreflexive pair, or a continuation to `Unit`; a type with no constructor has no consequence to offer.
+2. **What it does not support.** A reading of One as a number, a singleton, a totality, a substance, a state, an object, or a unity of parts. A derivation of `Aleph.Mark` from the saying. The carried Lift. Forget. statements as consequences of the saying, or as host checks.
+3. **Narrowest defensible claim.** On these terms the saying is not an encoding, and the checked host statements do not produce one.
+4. **Not done.** The Python mirror is not a proof translation, and its selected replay checks do not establish equivalence for all inputs.
+
+## Related experiment
+
+The [consolidated ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/README.md) investigates post-admission repair and normal forms. Its supplied-domain constructions do not add a consequence to the saying or change this paper's claim ledger.

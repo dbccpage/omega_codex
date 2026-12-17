@@ -1,7 +1,0 @@
-=== AlephSynthesis final build receipt ===
-Date: 2026-12-13T10:16:51Z
-Toolchain: Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
-Command: lake build (clean, no prior .lake)
-Result: exit 0; 78 declarations axiom-free; 26 with standard axioms only (propext, Quot.sound, Classical.choice); sorry count: 0
-Build completed successfully (17 jobs).
-Vendored core: 12 modules from dbccpage/omega_codex @ 44c8016b6aeeeac6b95c7d5e09e56a1899dc4950 (3 documented deviations in ALEPH_SYNTHESIS.md §0.1)
