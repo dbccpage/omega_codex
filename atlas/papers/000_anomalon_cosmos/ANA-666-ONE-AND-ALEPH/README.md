@@ -1,8 +1,8 @@
-# ANA-666-ONE
+# ANA-666 — One, Aleph, and Aleph IR
 
 **AuthorityEffect:** None.
 
-The working manuscript is [paper.md](paper.md), version v0.0.0.9. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, and AlephIR layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
+The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their three distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, and AlephIR layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
 
 ## Carried external statements
 
@@ -51,3 +51,7 @@ The suite checks the twelve encoding exposure counts, Cosmos and history witness
 ## Related experiment
 
 The [consolidated ONE / Aleph / two-rule experiment](../../../../experiments/900_one_aleph/README.md) investigates post-admission repair and normal forms. Its supplied-domain constructions do not add a consequence to the saying or change this paper's claim ledger.
+
+## Symbol Game interface
+
+The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/lean/GrammarRewriting.lean). The new declarations were checked using the locally available Lean 4.35.0; a pinned 4.33.0 check remains open.

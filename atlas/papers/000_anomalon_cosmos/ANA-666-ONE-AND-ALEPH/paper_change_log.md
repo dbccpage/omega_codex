@@ -1,4 +1,16 @@
-# ANA-666-ONE Change Log
+# ANA-666 — Unified change log
+
+**AuthorityEffect: None.**
+
+The three historical change streams are grouped by component; their original dates and sources are preserved.
+
+2026-12-16: Consolidated the three manuscripts, ledgers and change logs, and added the explicit partial-rewrite observation boundary.
+
+## Part I: One
+
+Historical source: `paper_change_log.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).
+
+### ANA-666-ONE Change Log
 
 **AuthorityEffect:** None.
 
@@ -21,3 +33,42 @@
 | `2026-12-14` | `v0.0.0.7`. Sentence D keeps the collision obstruction, the section-sufficiency direction, and the effective-epimorphism biconditional as separate carried formulations. None is identified with `induced_iff_factors`. No host theorem was added. | working manuscript |
 | `2026-12-15` | `v0.0.0.8`. Relocated the full original `_ow/one_ring_to_rule_them_all.md` transcript to `docs/one_ring_to_rule_them_all.md` without changing its Git blob (`2771226359b478b04dde948fd21dc12a8d2578f6`). The source was present again at the integration base; its old path is removed in the same commit. ONE-EXT-RING, the README and the ledger now point to the preserved transcript. No host theorem added; no new build receipt; `AuthorityEffect: None`. | manuscript consolidation |
 | `2026-12-15` | `v0.0.0.9`. Added `ONE-EXT-LATER` immediately after `ONE-EXT-RING`. On a supplied finite code, every binary demand factors through realized codes exactly when the code is injective. Elaborated `lean4/LaterDemand.lean` under Lean 4.33.0 with axioms `propext` and `Quot.sound`. The twelve-reading census and `code/one` are unchanged. The visible-bit counts \((1,0,0,1)\) and \((2,0,0,2)\) differ as values and share a numerical kernel. Not a consequence of the saying. The republication gate was not run. | Jeremy H. Carroll / Grok |
+
+## Part II: Aleph
+
+Historical source: `paper_aleph_change_log.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).
+
+### ANA-668-ALEPH Change Log
+
+**AuthorityEffect:** None.
+
+| Date | Change | Author / Source |
+| --- | --- | --- |
+| `2026-12-13` | Initialized `ANA-668-ALEPH` layout (`code/`, `code/tests/`, `docs/`, `lean4/`, `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`). | Antigravity |
+| `2026-12-13` | Moved the on-disk contents of `_ow/aleph` into `docs/`. Began `paper.md` at `v0.0.0.2` from a source reading of `fm/lean/Aleph` at `42607a7a8c6c53acd568642aa23d3c509e53c6df`: address tree, filename census, and twelve claims (`ALEPH-C01`–`ALEPH-C12`). No `lake build`. | Jeremy H. Carroll / Grok |
+| `2026-12-14` | `v0.0.0.3` at parent `a8a887c41cb19c5aa84b4ee763b4c85d0dbfa831`. Regenerated the address tree and `aleph_dag.json`. Stated the definitional, propositional, and separating descent relations. Added `ALEPH-C13`. Did not run `lake build`. | Jeremy H. Carroll / Grok |
+| `2026-12-14` | `v0.0.0.4`. Moved the two named statements into `TransformationDescent` and `CyclePeriod` and deleted `DescentRelation.lean`. Corrected the `Factors` boundary, the `Stable` conjunction, the census against the parent node list, and the family pass. Item 14.3 stays incomplete. The DAG content gate exits 1 while Mathlib and unresolved imports remain. Did not run `lake build`. | Jeremy H. Carroll / Grok |
+| `2026-12-14` | `v0.0.0.5`. `factors_empty_report_empty_demand` is the case where a total decoder exists. The separation is `fiberConstant_not_factors_empty_demand`. `adequate_iff_quotient` stays an endomorphism of `Image p`. The FiberWidth boundary is unchanged. | Jeremy H. Carroll / Grok |
+| `2026-12-15` | Ordered Fugu/OpenRouter debate retained at `docs/debate_20261215/`. Three usable model replies converged on the finite report/refusal boundary; provider failures remain explicit. Added and focused-checked `no_total_source_decoder_of_collision`, a source-recovery obstruction for equal reports of distinct points. No Ruliad, all-observer, or all-horizons claim was promoted. | Codex / Fugu and OpenRouter model replies |
+| `2026-12-15` | Corrected the debate synthesis: “One” is treated as internal ultimate compression, not absence of meaning, a container, or a view from nowhere. The source-recovery theorem remains a local report obstruction and is not a refutation of internal compression. | Jeremy H. Carroll correction |
+| `2026-12-15` | Added the host-ceiling statement: Lean formalizes selected shadows and constraints, not Aleph or One themselves. Host theorem success is not capture or completion of the source principle. | Jeremy H. Carroll correction |
+| `2026-12-15` | `v0.0.0.6`. Added `ALEPH-C14`: observational equivalence agrees with equality of constructive closures exactly when the closure of every finite family is the set of tests recoverable from it. Recorded the \(\mathbb N_0^3\) witness for \(U\), \(V\), and \(\{110,101\}\), and the capped decision procedure for \(S(A)\). The finite regression reports \(128\) families, \(16384\) ordered comparisons per readout, and box counts \(55,125,35\). No new declaration in `fm/lean/Aleph`. `factors_iff_recoverable_and_nonempty_of_nonempty_report` was not restated. No characteristic-wide canonicality dichotomy. The republication gate was not run. | Jeremy H. Carroll / Grok |
+
+## Part III: Aleph IR
+
+Historical source: `paper_aleph_ir_change_log.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).
+
+### ANA-667-ALEPH-IR Change Log
+
+**AuthorityEffect:** None.  
+**Disposition:** SLICE 0.
+
+| Date | Change | Author / Source |
+| --- | --- | --- |
+| `2026-12-13` | Initialized `ANA-667-ALEPH-IR` layout (`code/`, `code/tests/`, `docs/`, `lean4/`, `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`). | Antigravity |
+| `2026-12-13` | Replaced `paper.md` from `_ow/paper.md` (*When must Aleph remember a distinction? — Aleph IR research plan and decisions B1–B6*) and moved 8 supporting files (`ideas.md`, `ideas_prompts.md`, `ideas_review_plan.md`, `ir_0.md`, `ir_1.md`, `ir_2.md`, `MUSE-IR-005.md`, `MUSE_IR_005_oracle.py`) from `_ow/ir/` into `docs/`. | Antigravity |
+| `2026-12-13` | Aligned `paper_claim_ledger.md` (`AIR-C01`–`AIR-C06`) and `paper_change_log.md` to the moved `paper.md` and `docs/` contents. | Antigravity |
+| `2026-12-13` | Slice 0: five-path component boundary in `lean4/ComponentBoundary.lean`, `omega_engine_one_aleph_ir/aleph_ir/component_boundary.py`, and `src/aleph/ir`. `canon_module` is unchanged. The sealed answer key `docs/MUSE_IR_005_oracle.py` stays out of the commit. | Jeremy, via this session |
+| `2026-12-13` | Consolidated the five notes into [docs/aleph_ir_notes.md](docs/aleph_ir_notes.md). The former paths are sections: [ir_0.md](docs/aleph_ir_notes.md#source-ir-0), [ir_1.md](docs/aleph_ir_notes.md#source-ir-1), [ir_2.md](docs/aleph_ir_notes.md#source-ir-2), [ideas.md](docs/aleph_ir_notes.md#source-ideas), [MUSE-IR-005.md](docs/aleph_ir_notes.md#source-muse-ir-005). | Jeremy, via this session |
+| `2026-12-15` | Recorded the repaired-parser source inventory at `079cb43ad88` as `AIR-C07` and `AIR-C08`. Aleph: 920 files, 536 complete certificates. bignum-main: 42 files, 16 complete certificates. External `import all`: 218 lines in 127 files, text parse only. No elaboration and no External union rebuild. | this session |
+| `2026-12-15` | Elaborated the two size-2 pairs with Lean 4.33.0 (`d8b18978322de05a8f3dba51ef03cf5461676c17`) as `AIR-C09`. Four files, exit 0, `.olean` files outside the repository. `finite_nested_attains_infCriterion` and four bignum theorems depend on `propext`, `Classical.choice`, and `Quot.sound`. No `lake` build, no detect, no verify, no External union rebuild. | this session |

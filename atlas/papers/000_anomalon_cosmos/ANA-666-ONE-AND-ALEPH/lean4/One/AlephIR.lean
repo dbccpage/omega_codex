@@ -166,3 +166,75 @@ theorem cycle_exactness_absorbed (g : Cycle.C1) :
 end Bridges
 end AlephIR
 
+/-! ## 4. Symbol Game bridge: typed partial rewrites and observed refusal
+The Symbol Game's grammar only admits syntax. Its section down-map may
+refuse outside its image; representing refusal as an ordinary output
+would conflate distinct futures. Here the existing IR-3 criterion applies
+to a partial action by adjoining an explicit absorbing failure state.
+-/
+namespace AlephIR.SymbolGame
+
+variable {X Act Obs : Type}
+
+def partialAutomaton (step : X → Act → Option X) (q : X → Obs) :
+    IR3Automaton (Option X) Act (Option Obs) :=
+  ⟨fun x a => x.bind (fun t => step t a), Option.map q⟩
+
+theorem refusal_absorbing (step : X → Act → Option X) (q : X → Obs)
+    (a : Act) : (partialAutomaton step q).step none a = none := rfl
+
+theorem refusal_blocks_merge (step : X → Act → Option X) (q : X → Obs)
+    (x y z : X) (a : Act)
+    (hx : step x a = none) (hy : step y a = some z) :
+    ¬ (partialAutomaton step q).Equiv (some x) (some y) := by
+  intro h
+  have e := h [a]
+  change (step x a).map q = (step y a).map q at e
+  rw [hx, hy] at e
+  cases e
+
+/-- IR-1 exposition of the same one-step IR-3 obstruction: identical
+current reports but distinct demands (success vs. refusal). -/
+def continuationPacket (step : X → Act → Option X) (q : X → Obs)
+    (a : Act) : IR1Packet X Obs (Option Obs) :=
+  ⟨q, fun x => (step x a).map q⟩
+
+theorem refusal_obstruction (step : X → Act → Option X) (q : X → Obs)
+    (x y z : X) (a : Act) (same : q x = q y)
+    (hx : step x a = none) (hy : step y a = some z) :
+    (continuationPacket step q a).Obstructed x y := by
+  refine ⟨same, ?_⟩
+  change (step x a).map q ≠ (step y a).map q
+  rw [hx, hy]
+  intro e
+  cases e
+
+theorem refusal_blocks_decoder (step : X → Act → Option X) (q : X → Obs)
+    (x y z : X) (a : Act) (same : q x = q y)
+    (hx : step x a = none) (hy : step y a = some z) :
+    ¬ (continuationPacket step q a).Decodable :=
+  One.Kernel.O_blocks_factors (refusal_obstruction step q x y z a same hx hy)
+
+/-- Explicit typed section; neither an arbitrary total forget nor a
+license to descend through malformed syntax. -/
+structure PartialSection (A B : Type) where
+  up : A → B
+  down : B → Option A
+  image : ∀ a b, down b = some a ↔ up a = b
+
+theorem PartialSection.cancel {A B : Type} (s : PartialSection A B) (a : A) :
+    s.down (s.up a) = some a := (s.image _ _).mpr rfl
+
+theorem PartialSection.refuses_iff {A B : Type} (s : PartialSection A B) (b : B) :
+    s.down b = none ↔ ∀ a, s.up a ≠ b := by
+  constructor
+  · intro h a e
+    have k := (s.image a b).mpr e
+    rw [h] at k
+    cases k
+  · intro h
+    cases e : s.down b with
+    | none => rfl
+    | some a => exact False.elim (h a ((s.image a b).mp e))
+
+end AlephIR.SymbolGame

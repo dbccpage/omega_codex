@@ -37,6 +37,10 @@ set_option autoImplicit false
 #print axioms AlephIR.probe_obstruction_blocks_merge
 #print axioms AlephIR.future_congruence_preserves_demands
 
+#print axioms AlephIR.SymbolGame.refusal_blocks_merge
+#print axioms AlephIR.SymbolGame.refusal_blocks_decoder
+#print axioms AlephIR.SymbolGame.PartialSection.refuses_iff
+
 def main : IO Unit := do
   IO.println "=== OneAleph Unified Verification (AuthorityEffect: none) ==="
   Aleph.Finite.replay
