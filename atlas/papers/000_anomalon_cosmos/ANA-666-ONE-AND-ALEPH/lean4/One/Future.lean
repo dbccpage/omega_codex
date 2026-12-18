@@ -2257,6 +2257,199 @@ theorem mergeable_family_update_one {X A L : Type}
   rw [mergeable_family_append, mergeable_family_singleton]
 
 
+/-! ## 12. Final repair (PR #1509): greatest ≠ intersection closure;
+degenerate cases; canonical fm correspondence
+
+**Why the greatest stable kernel is not an intersection closure.**
+Three different intersections must not be conflated.
+
+1. *Intersection over demands* (joint law, §1/§6): adjoining a demand
+   intersects the normalizations, `N_T(q ⊔ p) = N_T(q) ∩ N_T(p)`.
+   This shrinks the relation; it says nothing about greatestness.
+2. *Intersection over candidate equivalences*: intersecting the
+   kernels of all stable refinements of `q` gives a relation
+   contained in every one of them — the finest end of the family, not
+   the greatest. (The identity report is always a stable refinement,
+   so that intersection is contained in equality.) Closing a family
+   of equivalences under intersection therefore cannot produce the
+   greatest stable equivalence; the order direction is wrong.
+3. *Intersection over observations* (the actual construction):
+   `futureReport T q` is one map, and its kernel is the intersection,
+   over all words `w`, of the pulled-back kernels of the readouts
+   `x ↦ profile T q x w` and `x ↦ labelProfile T x w`, together with
+   the current label. Greatestness is proved for that kernel
+   (`futureReport_greatest_five` below): every stable refinement's
+   kernel is contained in it, because stability propagates along
+   words (`stable_word_all`), and it is itself stable
+   (`futureReport_faithful`). The existential `Mergeable` is then
+   *equal* to this kernel (`mergeable_eq_futureReport`); transitivity
+   comes from the construction, not from pairing existential
+   witnesses and not from any closure operation on equivalences.
+
+**Greatest in a fixed kernel vs maximal separating pair.** The
+greatest element here is greatest *inside the fixed demand kernel*
+`K(q)` at a fixed table `T`, among stable refinements of `q`. That is
+a different poset from the separating family of DA-07
+(`One.DifferentialAudit.maximal_vs_greatest_contract`): maximal
+separating equivalences on three elements can be incomparable with
+no greatest separating element, because separation imposes a
+distinction that stability at a fixed table does not. Neither result
+contradicts the other; the demand differs.
+
+**Canonical `One.Future` ↔ fm correspondence.** This module is the
+canonical owner in this package. The fm owners
+(`Aleph.Discovery.Pfp`, `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`;
+`Aleph.Discovery.ObservationalAdequacy`,
+`fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`) are not
+importable here (zero-dependency lakefile), so the correspondence is
+shape-level and documented, not an import: `FutureTable`/`Stable`/
+`Faithful`/`runWord`/`wordCost`/`profile`/`HorizonEq`/`FutureEq`/
+`refineStep`/`refineIter`/`refineReport` mirror the Pfp shapes;
+`dedupList`/`classCount` mirror ObservationalAdequacy; `Mergeable`
+names the right-hand side of `Pfp.mergeable_iff` and is defined in no
+fm owner. In-package transports are proved in §10
+(`partialAutomaton_equiv_iff`: endpoint-report agreement only, no
+cost; `futureEq_iff_dynamics_future_of_total_zero`: total zero-cost
+case is `Aleph.Dynamics.Future`). Open obligation, unchanged: if
+`fm/lean` becomes a dependency, delete the local copies and alias the
+fm owners; no shim is to be left behind.
+
+**Collapse/persistence atom vs endpoints; no Genesis promotion.**
+The collapse/persistence atom (DA-08: unrestricted reachability
+collapses, persistence is bought by refusal terms,
+`One.DifferentialAudit.unrestricted_reach_iff`/`weakest_restriction`)
+and the endpoint readouts of this module (profile endpoint report,
+refusal, accumulated cost) are separate statements at separate
+layers. Neither is promoted to a Genesis claim: the origin of the
+first distinction or demand is not derived here.
+AuthorityEffect: None. Genesis: None. -/
+
+/-- **Greatest stable equivalence, five properties** (final-repair
+packaging of §7): the future-profile kernel (1) is an equivalence,
+(2) respects the observation kernel (report and label), (3) is
+stable, (4) respects enabledness and exact enabled costs, with
+successors again related or both refused, and (5) contains the
+kernel of every stable refinement of the demand. -/
+theorem futureReport_greatest_five {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W) :
+    Equivalence (fun x y => futureReport T q x = futureReport T q y) ∧
+    (∀ x y, futureReport T q x = futureReport T q y →
+      q x = q y ∧ T.label x = T.label y) ∧
+    Stable T (futureReport T q) ∧
+    (∀ x y, futureReport T q x = futureReport T q y → ∀ a,
+      (T.step a x).isSome = (T.step a y).isSome ∧
+      ((T.step a x).isSome → T.cost a x = T.cost a y) ∧
+      (T.step a x).map (futureReport T q) =
+        (T.step a y).map (futureReport T q)) ∧
+    (∀ (Z : Type) (s : X → Z), Faithful T q s →
+      ∀ x y, s x = s y → futureReport T q x = futureReport T q y) := by
+  have hf := futureReport_faithful T q
+  refine ⟨⟨fun _ => rfl, fun h => h.symm, fun h₁ h₂ => h₁.trans h₂⟩,
+    fun x y h => ⟨hf.1 x y h, (hf.2 x y h).1⟩, hf.2, ?_,
+    fun _ s hfs x y hxy => faithful_kernel_futureReport T q hfs hxy⟩
+  intro x y h a
+  obtain ⟨-, hsucc⟩ := hf.2 x y h
+  obtain ⟨hmap, hcost⟩ := hsucc a
+  refine ⟨?_, hcost, hmap⟩
+  cases hx : T.step a x <;> cases hy : T.step a y <;>
+    simp [hx, hy] at hmap ⊢
+
+/-- Degenerate: the empty word reads the current report at zero
+cost and never refuses. -/
+theorem empty_word_profile {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) (x : X) :
+    runWord T [] x = some x ∧ wordCost T [] x = some 0 ∧
+    profile T q x [] = (some (q x), some 0) ∧
+    labelProfile T x [] = some (T.label x) :=
+  ⟨rfl, rfl, rfl, rfl⟩
+
+/-- Degenerate: a disabled transition refuses at cost `none`,
+whatever cost value the table stores for it; the stored cost of a
+disabled transition is inert. -/
+theorem disabled_profile {X A L W : Type} (T : FutureTable X A L)
+    (q : X → W) {a : A} {x : X} (h : T.step a x = none) (w : List A) :
+    runWord T (a :: w) x = none ∧ wordCost T (a :: w) x = none ∧
+    profile T q x (a :: w) = (none, none) := by
+  refine ⟨by simp [runWord, h], by simp [wordCost, h], ?_⟩
+  simp [profile, runWord, wordCost, h]
+
+/-- Degenerate: zero costs everywhere make accumulated cost exactly
+the enabledness readout — `some 0` on success, `none` on refusal.
+Costs then separate nothing beyond refusal. -/
+theorem zero_costs_wordCost {X A L : Type} (T : FutureTable X A L)
+    (h0 : ∀ a x, T.cost a x = 0) (w : List A) (x : X) :
+    wordCost T w x = (runWord T w x).map (fun _ => 0) := by
+  induction w generalizing x with
+  | nil => rfl
+  | cons a w ih =>
+    cases hx : T.step a x with
+    | none => simp [runWord, wordCost, hx]
+    | some y =>
+      simp only [runWord, wordCost, hx, ih y, Option.map_map]
+      cases runWord T w y with
+      | none => rfl
+      | some _ => simp only [Option.map_some, Function.comp_apply, h0 a x, Rat.add_zero]
+
+/-- Degenerate: empty alphabet. The only word is `[]`, so the
+future-profile kernel is exactly current report-and-label equality;
+no continuation exists to refine it further. -/
+theorem empty_alphabet_futureReport_eq_iff {X L W : Type}
+    (T : FutureTable X Empty L) (q : X → W) (x y : X) :
+    futureReport T q x = futureReport T q y ↔
+      T.label x = T.label y ∧ q x = q y := by
+  constructor
+  · intro h
+    exact ⟨congrArg Prod.fst h,
+      (futureReport_faithful T q).1 x y h⟩
+  · rintro ⟨hlabel, hq⟩
+    have hword : ∀ w : List Empty, w = [] := by
+      intro w
+      cases w with
+      | nil => rfl
+      | cons a _ => exact a.elim
+    refine Prod.ext hlabel (Prod.ext ?_ ?_) <;>
+      funext w <;> rw [hword w] <;>
+      simp [futureReport, profile, labelProfile, runWord, wordCost,
+        hlabel, hq]
+
+/-- Degenerate: all transitions disabled. The future-profile kernel
+is again exactly current report-and-label equality, for any stored
+costs; disabled costs separate nothing. -/
+theorem all_disabled_futureReport_eq_iff {X A L W : Type}
+    (T : FutureTable X A L) (q : X → W)
+    (hdis : ∀ a x, T.step a x = none) (x y : X) :
+    futureReport T q x = futureReport T q y ↔
+      T.label x = T.label y ∧ q x = q y := by
+  constructor
+  · intro h
+    exact ⟨congrArg Prod.fst h,
+      (futureReport_faithful T q).1 x y h⟩
+  · rintro ⟨hlabel, hq⟩
+    refine Prod.ext hlabel (Prod.ext ?_ ?_) <;> funext w <;>
+      cases w with
+      | nil =>
+        simp [futureReport, profile, labelProfile, runWord, wordCost,
+          hlabel, hq]
+      | cons a w =>
+        simp [futureReport, profile, labelProfile,
+          (disabled_profile T q (hdis a x) w).1,
+          (disabled_profile T q (hdis a y) w).1,
+          (disabled_profile T q (hdis a x) w).2.1,
+          (disabled_profile T q (hdis a y) w).2.1]
+
+/-- Degenerate: constant observation. Constant label, constant
+report and all transitions disabled make every pair mergeable; the
+greatest stable kernel is total on those terms, and no distinction
+is manufactured from stored disabled costs. -/
+theorem constant_obs_all_disabled_mergeable {X A W : Type}
+    (T : FutureTable X A Unit) (q : X → W)
+    (hq : ∀ x y, q x = q y) (hdis : ∀ a x, T.step a x = none)
+    (x y : X) : Mergeable T q x y := by
+  rw [mergeable_eq_futureReport]
+  exact (all_disabled_futureReport_eq_iff T q hdis x y).mpr
+    ⟨Subsingleton.elim _ _, hq x y⟩
+
+
 end One.Future
 
 #print axioms One.Future.mergeable_family
@@ -2317,3 +2510,10 @@ end One.Future
 #print axioms One.Future.mergeable_update_self
 #print axioms One.Future.mergeable_family_update_one
 #print axioms One.Future.mergeable_empty_family_not_total
+#print axioms One.Future.futureReport_greatest_five
+#print axioms One.Future.empty_word_profile
+#print axioms One.Future.disabled_profile
+#print axioms One.Future.zero_costs_wordCost
+#print axioms One.Future.empty_alphabet_futureReport_eq_iff
+#print axioms One.Future.all_disabled_futureReport_eq_iff
+#print axioms One.Future.constant_obs_all_disabled_mergeable

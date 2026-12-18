@@ -143,12 +143,19 @@ set_option autoImplicit false
 #print axioms One.DifferentialAudit.weakest_restriction
 #print axioms One.DifferentialAudit.refusedReach_carries_apart
 #print axioms One.DifferentialAudit.receipt_never_authority
-#print axioms One.DifferentialAudit.kernel_agreement
+#print axioms One.DifferentialAudit.kernel_retains_no_obstruction
 #print axioms One.DifferentialAudit.no_largest
 #print axioms One.DifferentialAudit.no_natural_representative
 #print axioms One.DifferentialAudit.sep_no_common_upper_bound
 #print axioms One.DifferentialAudit.maximal_vs_greatest_contract
 #print axioms One.DifferentialAudit.verifyRREF_sound
+#print axioms One.Future.futureReport_greatest_five
+#print axioms One.Future.empty_alphabet_futureReport_eq_iff
+#print axioms One.Future.all_disabled_futureReport_eq_iff
+#print axioms One.Future.constant_obs_all_disabled_mergeable
+#print axioms One.Future.zero_costs_wordCost
+#print axioms One.DifferentialAudit.spanW_rowEquivalent
+#print axioms One.DifferentialAudit.rref_uniqueness_of_obligation
 #print axioms One.DifferentialAudit.rref_sep_uniqueness
 
 def main : IO Unit := do

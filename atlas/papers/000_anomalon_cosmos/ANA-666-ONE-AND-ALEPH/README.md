@@ -23,13 +23,12 @@ lake build One
 lake env lean -DwarningAsError=true One.lean
 ```
 
-Receipt (2026-12-17, local mirror of this package with the
-DifferentialAudit modules integrated into `One.lean`; not a repo CI run):
-`lake build One` exit 0 (16 jobs; 11 linter warnings in
-`One/DifferentialAudit/FutureKernel.lean`, no errors) and
-`lake env lean -DwarningAsError=true One.lean` exit 0. The 132
-`#print axioms` principals in `One.lean` depend only on subsets of
-`propext`, `Classical.choice`, and `Quot.sound`; no `sorryAx`. The earlier
+Final-repair receipt (2026-12-17, local mirror of this package with the
+staged modules overlaid; not a repo CI run, not pushed): `lake build One`
+exit 0 at pinned Lean 4.33.0 (12 linter warnings, 11 in `One/Future.lean`,
+no errors). The 139 `#print axioms` principals in `One.lean` depend only
+on subsets of `propext`, `Classical.choice`, and `Quot.sound`; no
+`sorryAx`. Supersedes the earlier 132-principal receipt. The earlier
 exit-0 claim remains a historical receipt for the earlier tree. Repo CI
 replay is separate; the `pr-fast` failure from stale
 `anomalon.omega_engine…pr_fast_gate` / `omega_engine/crates_rs` paths is
@@ -41,7 +40,7 @@ Python finite checks, from the `code` directory:
 py -3.12 -m pytest tests\finite_models\test_aleph_finite_models.py -q --basetemp=scratch\pytest_tmp
 ```
 
-Verified 2026-12-17 by running the 8 test functions directly (pytest was not installed in the checking environment): 8/8 pass. Note `docs/observation_construction.py` does not parse as committed (tests concatenated into the module); extracted, its 6 tests pass — splitting it is owed. The suite checks the twelve encoding exposure counts, Cosmos and history witnesses, and selected table, partition, and extension vectors recorded by `Aleph.Finite.replay`. It does not execute the full `n = 8` extension replay.
+Verified 2026-12-17 by running the 8 test functions directly (pytest was not installed in the checking environment): 8/8 pass. `docs/observation_construction.py` is split from `docs/test_observation_construction.py` (tests were concatenated into the module with a mid-file `__future__` import); `py_compile` exit 0 and its 9 tests pass run directly. The suite checks the twelve encoding exposure counts, Cosmos and history witnesses, and selected table, partition, and extension vectors recorded by `Aleph.Finite.replay`. It does not execute the full `n = 8` extension replay.
 
 ## Python mirror scope
 

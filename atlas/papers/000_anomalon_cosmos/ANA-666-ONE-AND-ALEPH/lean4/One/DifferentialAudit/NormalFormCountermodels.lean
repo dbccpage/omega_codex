@@ -1176,6 +1176,440 @@ theorem chsh_contract :
     ¬ (4 : Int) ≤ 2 :=
   ⟨chsh_deterministic_bound, pr_chsh_four, pr_no_signalling, by decide⟩
 
+/-! ## D1c. RREF uniqueness: row-space invariant proved; exact
+remaining obligation; five obligations kept separate
+
+Final repair (PR #1509). The five RREF obligations are distinct and
+none inherits another's evidence:
+
+1. **Soundness** of the checker: `verifyRREF_sound` (acceptance ⇒
+   well-formed + shape; not row-equivalence, not uniqueness).
+2. **Completeness** of the checker (`RREFCheckerComplete` below):
+   NOT proved. No theorem here says every well-formed shape matrix
+   is accepted by `verifyRREF`, and rejection is not non-existence
+   of a certificate (`verify_rejection_not_no_cert`).
+3. **Existence** of a certificate for every well-formed source
+   (`RREFExistence` below): NOT proved. `cert_iff_contract` only
+   repackages a supplied result; `rref_certs_to_algorithm` turns a
+   ∀∃ existence hypothesis into an algorithm by choice, it does not
+   supply the hypothesis.
+4. **Uniqueness** of the result under the full contract: reduced
+   below to one exact shape lemma (`RREFUniquenessObligation`),
+   still OPEN. The row-space invariant that was missing is now
+   proved (`spanW_rowEquivalent`): row-equivalent matrices whose
+   rows are all at least `width` long have the same span of
+   width-truncated rows. What remains is pure shape: two
+   `RREFShape` matrices, well-formed at one width, same row count,
+   same truncated span, are equal. That lemma is not proved here
+   and no compact core-Lean proof was available in this pass
+   (list-indexed pivot characterization); claiming uniqueness
+   without it would repeat the error §D1b fences.
+   `rref_conditional_uniqueness` remains conditional on an invariant
+   hypothesis at least as strong as the conclusion;
+   `rref_uniqueness_of_obligation` is conditional on the strictly
+   smaller shape obligation.
+5. **Production**: no algorithm in this module produces an RREF.
+   The Python `_rref` in `docs/observation_construction.py` computes
+   one over exact `Fraction`s and is regression-checked there, but
+   it is not verified against `RREFContract` here; production ≠
+   existence ≠ uniqueness.
+
+Truncation subtlety the invariant must survive: `addScaleRow`
+truncates via `zipWith`, and `RowEquivalent` is the symmetric
+closure, so a path may pass through ragged matrices with rows
+longer than `width`. It cannot pass through rows shorter than
+`width` when an endpoint is well-formed at `width`
+(`rowStep_length_ge` in both directions), and at width-truncation
+every step is an ordinary row operation — which is why the
+truncated span is invariant. The untruncated row space is not
+stated, and not claimed, to be invariant. -/
+
+/-- Checker completeness, stated exactly and NOT proved here. -/
+def RREFCheckerComplete : Prop :=
+  ∀ (M : Mat) (width : Nat), WellFormed M width → RREFShape M →
+    verifyRREF M width = true
+
+/-- Certificate existence for every well-formed source, stated
+exactly and NOT proved here. -/
+def RREFExistence : Prop :=
+  ∀ (M : Mat) (width : Nat), WellFormed M width →
+    Nonempty (RREFCert M width)
+
+/-- Span of the width-truncated rows, as an inductive closure. -/
+inductive SpanW (w : Nat) (M : Mat) : List ExactQ → Prop where
+  | zero : SpanW w M (List.replicate w 0)
+  | row {r : List ExactQ} (hr : r ∈ M) (hw : w ≤ r.length) :
+      SpanW w M (r.take w)
+  | add {u v : List ExactQ} (hu : SpanW w M u) (hv : SpanW w M v) :
+      SpanW w M (List.zipWith (· + ·) u v)
+  | smul (c : ExactQ) {u : List ExactQ} (hu : SpanW w M u) :
+      SpanW w M (u.map (c * ·))
+
+theorem spanW_length {w : Nat} {M : Mat} {v : List ExactQ}
+    (h : SpanW w M v) : v.length = w := by
+  induction h with
+  | zero => simp
+  | row hr hw => simp [List.length_take, hw]
+  | add hu hv ihu ihv => simp [List.length_zipWith, ihu, ihv]
+  | smul c hu ih => simp [ih]
+
+/-- Transfer: if every truncated row of `M` lies in the span of
+`N`, the whole span of `M` does. -/
+theorem spanW_transfer {w : Nat} {M N : Mat} {v : List ExactQ}
+    (hgen : ∀ r ∈ M, w ≤ r.length → SpanW w N (r.take w))
+    (h : SpanW w M v) : SpanW w N v := by
+  induction h with
+  | zero => exact SpanW.zero
+  | row hr hw => exact hgen _ hr hw
+  | add hu hv ihu ihv => exact SpanW.add ihu ihv
+  | smul c hu ih => exact SpanW.smul c ih
+
+theorem mem_set_or_eq {M : Mat} {i : Nat} (hi : i < M.length)
+    {s r : List ExactQ} (hr : r ∈ M) : r = M[i] ∨ r ∈ M.set i s := by
+  obtain ⟨k, hk, hkr⟩ := List.mem_iff_getElem.mp hr
+  by_cases hki : k = i
+  · subst hki; exact Or.inl hkr.symm
+  · refine Or.inr ?_
+    have hlen : k < (M.set i s).length := by
+      rw [List.length_set]; exact hk
+    have : (M.set i s)[k] = r := by
+      rw [List.getElem_set]
+      simp [Ne.symm hki, hkr]
+    rw [← this]
+    exact List.getElem_mem hlen
+
+theorem getElem_mem_set_of_ne {M : Mat} {i k : Nat}
+    (hk : k < M.length) (hki : k ≠ i) (s : List ExactQ) :
+    M[k] ∈ M.set i s := by
+  have hlen : k < (M.set i s).length := by
+    rw [List.length_set]; exact hk
+  have h : (M.set i s)[k] = M[k] := by
+    rw [List.getElem_set]
+    simp [Ne.symm hki]
+  rw [← h]
+  exact List.getElem_mem hlen
+
+theorem zipWith_add_smul_cancel {u v : List ExactQ}
+    (h : u.length = v.length) (c : ExactQ) :
+    List.zipWith (· + ·) (List.zipWith (fun x y => x + c * y) u v)
+      (v.map ((-c) * ·)) = u := by
+  induction u generalizing v with
+  | nil =>
+    cases v with
+    | nil => rfl
+    | cons b v => simp at h
+  | cons a u ih =>
+    cases v with
+    | nil => simp at h
+    | cons b v =>
+      simp only [List.zipWith_cons_cons, List.map_cons,
+        List.length_cons, Nat.succ.injEq] at h ⊢
+      rw [ih h]
+      congr 1
+      grind
+
+theorem mem_swapRows_iff {M : Mat} {i j : Nat} {r : List ExactQ} :
+    r ∈ swapRows M i j ↔ r ∈ M := by
+  unfold swapRows
+  split
+  · rename_i ri rj hi hj
+    have hii : i < M.length := by
+      by_cases hcon : i < M.length
+      · exact hcon
+      · rw [List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hcon)] at hi
+        cases hi
+    have hjj : j < M.length := by
+      by_cases hcon : j < M.length
+      · exact hcon
+      · rw [List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hcon)] at hj
+        cases hj
+    have hri : ri = M[i] := by
+      rw [List.getElem?_eq_getElem hii] at hi
+      exact (Option.some.inj hi).symm
+    have hrj : rj = M[j] := by
+      rw [List.getElem?_eq_getElem hjj] at hj
+      exact (Option.some.inj hj).symm
+    constructor
+    · intro hr
+      rcases List.mem_or_eq_of_mem_set hr with hr | rfl
+      · rcases List.mem_or_eq_of_mem_set hr with hr | rfl
+        · exact hr
+        · rw [hrj]; exact List.getElem_mem hjj
+      · rw [hri]; exact List.getElem_mem hii
+    · intro hr
+      obtain ⟨k, hk, hkr⟩ := List.mem_iff_getElem.mp hr
+      by_cases hki : k = i
+      · have hr_eq : r = ri := by
+          have h1 : M[k]? = some r := by
+            rw [List.getElem?_eq_getElem hk, hkr]
+          rw [hki, hi] at h1
+          exact (Option.some.inj h1).symm
+        rw [hr_eq]
+        exact List.mem_set (by simp [List.length_set, hjj]) _
+      · by_cases hkj : k = j
+        · have hr_eq : r = rj := by
+            have h1 : M[k]? = some r := by
+              rw [List.getElem?_eq_getElem hk, hkr]
+            rw [hkj, hj] at h1
+            exact (Option.some.inj h1).symm
+          rw [hr_eq]
+          by_cases hij : i = j
+          · have hrirj : ri = rj := by
+              rw [hij, hj] at hi
+              exact (Option.some.inj hi).symm
+            rw [← hrirj]
+            exact List.mem_set (by rw [List.length_set]; exact hjj) _
+          · have h1 : (M.set i rj)[i]'(by rw [List.length_set]; exact hii) = rj := by
+              rw [List.getElem_set]; simp
+            have h2 := getElem_mem_set_of_ne
+              (M := M.set i rj) (i := j) (k := i)
+              (by simp [List.length_set, hii]) hij ri
+            rw [h1] at h2
+            exact h2
+        · have h2 : (M.set i rj)[k]'(by rw [List.length_set]; exact hk) = r := by
+            rw [List.getElem_set, if_neg (Ne.symm hki), hkr]
+          have h3 := getElem_mem_set_of_ne
+            (M := M.set i rj) (i := j) (k := k)
+            (by rw [List.length_set]; exact hk) hkj ri
+          rwa [h2] at h3
+  · exact Iff.rfl
+
+/-- One row step preserves the row-length lower bound, in both
+directions. Forward: swap permutes, scale preserves length, add
+truncates to the minimum of two lengths already ≥ `w`. Backward:
+the truncated result row still has length ≥ `w`, so both of its
+inputs did too — a path between width-`w` endpoints never dips
+below width `w`, however ragged it gets above it. -/
+theorem rowStep_length_ge {w : Nat} {M N : Mat}
+    (h : RowStep M N) :
+    ((∀ r ∈ M, w ≤ r.length) → ∀ r ∈ N, w ≤ r.length) ∧
+    ((∀ r ∈ N, w ≤ r.length) → ∀ r ∈ M, w ≤ r.length) := by
+  cases h with
+  | swap i j =>
+    constructor <;> intro hlen r hr
+    · exact hlen r (mem_swapRows_iff.mp hr)
+    · exact hlen r (mem_swapRows_iff.mpr hr)
+  | scale i c hc =>
+    by_cases hii : i < M.length
+    · have hN : scaleRow M i c = M.set i (M[i].map (c * ·)) := by
+        unfold scaleRow
+        rw [List.getElem?_eq_getElem hii]
+      constructor
+      · intro hlen r hr
+        rw [hN] at hr
+        rcases List.mem_or_eq_of_mem_set hr with hr | rfl
+        · exact hlen r hr
+        · simp [hlen M[i] (List.getElem_mem hii)]
+      · intro hlen r hr
+        rcases mem_set_or_eq hii hr with rfl | hr
+        · have := hlen _ (by rw [hN]; exact List.mem_set hii _)
+          simpa using this
+        · exact hlen r (by rw [hN]; exact hr)
+    · have hN : scaleRow M i c = M := by
+        unfold scaleRow
+        rw [List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hii)]
+      rw [hN]
+      exact ⟨fun hlen => hlen, fun hlen => hlen⟩
+  | add i j c hij =>
+    by_cases hii : i < M.length
+    · by_cases hjj : j < M.length
+      · have hN : addScaleRow M i j c =
+            M.set i (List.zipWith (fun x y => x + c * y) M[i] M[j]) := by
+          unfold addScaleRow
+          rw [List.getElem?_eq_getElem hii,
+            List.getElem?_eq_getElem hjj]
+        constructor
+        · intro hlen r hr
+          rw [hN] at hr
+          rcases List.mem_or_eq_of_mem_set hr with hr | rfl
+          · exact hlen r hr
+          · simp only [List.length_zipWith]
+            exact Nat.le_min.mpr
+              ⟨hlen M[i] (List.getElem_mem hii),
+               hlen M[j] (List.getElem_mem hjj)⟩
+        · intro hlen r hr
+          rcases mem_set_or_eq hii hr with rfl | hr
+          · have hnew := hlen _ (by rw [hN]; exact List.mem_set hii _)
+            simp only [List.length_zipWith] at hnew
+            exact Nat.le_trans hnew (Nat.min_le_left _ _)
+          · exact hlen r (by rw [hN]; exact hr)
+      · have hN : addScaleRow M i j c = M := by
+          unfold addScaleRow
+          rw [List.getElem?_eq_getElem hii,
+            List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hjj)]
+        rw [hN]
+        exact ⟨fun hlen => hlen, fun hlen => hlen⟩
+    · have hN : addScaleRow M i j c = M := by
+        unfold addScaleRow
+        rw [List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hii)]
+      rw [hN]
+      exact ⟨fun hlen => hlen, fun hlen => hlen⟩
+
+/-- One row step preserves the truncated span, given the length
+lower bound on both sides. -/
+theorem spanW_rowStep {w : Nat} {M N : Mat} (h : RowStep M N)
+    (hM : ∀ r ∈ M, w ≤ r.length) (hN : ∀ r ∈ N, w ≤ r.length)
+    (v : List ExactQ) : SpanW w M v ↔ SpanW w N v := by
+  cases h with
+  | swap i j =>
+    constructor <;> apply spanW_transfer <;> intro r hr hrw
+    · exact SpanW.row (mem_swapRows_iff.mpr hr) hrw
+    · exact SpanW.row (mem_swapRows_iff.mp hr) hrw
+  | scale i c hc =>
+    by_cases hii : i < M.length
+    · have hNeq : scaleRow M i c = M.set i (M[i].map (c * ·)) := by
+        unfold scaleRow
+        rw [List.getElem?_eq_getElem hii]
+      constructor
+      · apply spanW_transfer
+        intro r hr hrw
+        rcases mem_set_or_eq hii hr with rfl | hr
+        · have hgen : SpanW w (scaleRow M i c)
+              ((M[i].map (c * ·)).take w) :=
+            SpanW.row (by rw [hNeq]; exact List.mem_set hii _)
+              (by simp [hM M[i] (List.getElem_mem hii)])
+          have hsmul := SpanW.smul c⁻¹ hgen
+          have heq : ((M[i].map (c * ·)).take w).map (c⁻¹ * ·) =
+              M[i].take w := by
+            rw [← List.map_take, List.map_map]
+            have : (fun x => c⁻¹ * (c * x)) = id := by
+              funext x
+              simp [← Rat.mul_assoc, Rat.inv_mul_cancel c hc]
+            simp [Function.comp_def, this]
+          rwa [heq] at hsmul
+        · exact SpanW.row (by rw [hNeq]; exact hr) hrw
+      · apply spanW_transfer
+        intro r hr hrw
+        rw [hNeq] at hr
+        rcases List.mem_or_eq_of_mem_set hr with hr | rfl
+        · exact SpanW.row hr hrw
+        · have hgen : SpanW w M (M[i].take w) :=
+            SpanW.row (List.getElem_mem hii)
+              (hM M[i] (List.getElem_mem hii))
+          have hsmul := SpanW.smul c hgen
+          rwa [List.map_take] at hsmul
+    · have hNeq : scaleRow M i c = M := by
+        unfold scaleRow
+        rw [List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hii)]
+      rw [hNeq]
+  | add i j c hij =>
+    by_cases hii : i < M.length
+    · by_cases hjj : j < M.length
+      · have hNeq : addScaleRow M i j c =
+            M.set i (List.zipWith (fun x y => x + c * y) M[i] M[j]) := by
+          unfold addScaleRow
+          rw [List.getElem?_eq_getElem hii,
+            List.getElem?_eq_getElem hjj]
+        have hlen_i : w ≤ M[i].length :=
+          hM M[i] (List.getElem_mem hii)
+        have hlen_j : w ≤ M[j].length :=
+          hM M[j] (List.getElem_mem hjj)
+        have htake_i : (M[i].take w).length = w := by
+          simp [List.length_take, hlen_i]
+        have htake_j : (M[j].take w).length = w := by
+          simp [List.length_take, hlen_j]
+        have hnew_mem : List.zipWith (fun x y => x + c * y) M[i] M[j] ∈
+            addScaleRow M i j c := by
+          rw [hNeq]; exact List.mem_set hii _
+        have hnew_len : w ≤ (List.zipWith (fun x y => x + c * y)
+            M[i] M[j]).length :=
+          hN _ hnew_mem
+        have hj_mem_N : M[j] ∈ addScaleRow M i j c := by
+          rw [hNeq]
+          exact getElem_mem_set_of_ne hjj (Ne.symm hij) _
+        constructor
+        · apply spanW_transfer
+          intro r hr hrw
+          rcases mem_set_or_eq hii hr with rfl | hr
+          · have hgen_new : SpanW w (addScaleRow M i j c)
+                ((List.zipWith (fun x y => x + c * y) M[i] M[j]).take w) :=
+              SpanW.row hnew_mem hnew_len
+            have hgen_j : SpanW w (addScaleRow M i j c) (M[j].take w) :=
+              SpanW.row hj_mem_N hlen_j
+            have hsum := SpanW.add hgen_new (SpanW.smul (-c) hgen_j)
+            have heq : List.zipWith (· + ·)
+                ((List.zipWith (fun x y => x + c * y) M[i] M[j]).take w)
+                ((M[j].take w).map ((-c) * ·)) = M[i].take w := by
+              rw [List.take_zipWith]
+              exact zipWith_add_smul_cancel
+                (by rw [htake_i, htake_j]) c
+            rwa [heq] at hsum
+          · exact SpanW.row (by rw [hNeq]; exact hr) hrw
+        · apply spanW_transfer
+          intro r hr hrw
+          rw [hNeq] at hr
+          rcases List.mem_or_eq_of_mem_set hr with hr | rfl
+          · exact SpanW.row hr hrw
+          · have hgen_i : SpanW w M (M[i].take w) :=
+              SpanW.row (List.getElem_mem hii) hlen_i
+            have hgen_j : SpanW w M (M[j].take w) :=
+              SpanW.row (List.getElem_mem hjj) hlen_j
+            have hsum := SpanW.add hgen_i (SpanW.smul c hgen_j)
+            have heq : List.zipWith (· + ·) (M[i].take w)
+                ((M[j].take w).map (c * ·)) =
+                (List.zipWith (fun x y => x + c * y) M[i] M[j]).take w := by
+              rw [List.zipWith_map_right, ← List.take_zipWith]
+            rwa [heq] at hsum
+      · have hNeq : addScaleRow M i j c = M := by
+          unfold addScaleRow
+          rw [List.getElem?_eq_getElem hii,
+            List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hjj)]
+        rw [hNeq]
+    · have hNeq : addScaleRow M i j c = M := by
+        unfold addScaleRow
+        rw [List.getElem?_eq_none_iff.mpr (Nat.le_of_not_lt hii)]
+      rw [hNeq]
+
+/-- **Row-space invariant**: row-equivalent matrices with all rows
+at least `w` long at the source have all rows at least `w` long at
+the target and the same truncated span. This is the invariant
+§D1b recorded as missing; it is proved here for the truncated
+span, which is the span the width-`width` contract can see. -/
+theorem spanW_rowEquivalent {w : Nat} {M N : Mat}
+    (h : RowEquivalent M N) (hM : ∀ r ∈ M, w ≤ r.length) :
+    (∀ r ∈ N, w ≤ r.length) ∧
+    ∀ v, SpanW w M v ↔ SpanW w N v := by
+  induction h with
+  | stay => exact ⟨hM, fun _ => Iff.rfl⟩
+  | step hpath hstep ih =>
+    obtain ⟨hlen_mid, hspan_mid⟩ := ih
+    cases hstep with
+    | inl hstep =>
+      have hlen := (rowStep_length_ge hstep).1 hlen_mid
+      exact ⟨hlen, fun v => (hspan_mid v).trans
+        (spanW_rowStep hstep hlen_mid hlen v)⟩
+    | inr hstep =>
+      have hlen := (rowStep_length_ge hstep).2 hlen_mid
+      exact ⟨hlen, fun v => (hspan_mid v).trans
+        (spanW_rowStep hstep hlen hlen_mid v).symm⟩
+
+/-- The exact remaining uniqueness obligation, pure shape: two
+RREF-shape matrices, well-formed at one width, same row count,
+same truncated span, are equal. OPEN — not proved in this module. -/
+def RREFUniquenessObligation : Prop :=
+  ∀ (width : Nat) (R S : Mat), RREFShape R → RREFShape S →
+    WellFormed R width → WellFormed S width →
+    R.length = S.length →
+    (∀ v, SpanW width R v ↔ SpanW width S v) → R = S
+
+/-- Uniqueness of the certificate result, conditional on exactly
+the shape obligation above. The invariant and row-count inputs
+are discharged here (`spanW_rowEquivalent`,
+`rowEquivalent_length`); nothing else is assumed. -/
+theorem rref_uniqueness_of_obligation
+    (hob : RREFUniquenessObligation)
+    {source : Mat} {width : Nat} (c₁ c₂ : RREFCert source width) :
+    c₁.result = c₂.result := by
+  have hderiv : RowEquivalent c₁.result c₂.result :=
+    rowEquivalent_trans (rowEquivalent_symm c₁.derivation)
+      c₂.derivation
+  have hlen₁ : ∀ r ∈ c₁.result, width ≤ r.length :=
+    fun r hr => Nat.le_of_eq (c₁.resultWidth r hr).symm
+  obtain ⟨-, hspan⟩ := spanW_rowEquivalent hderiv hlen₁
+  exact hob width c₁.result c₂.result c₁.shape c₂.shape
+    c₁.resultWidth c₂.resultWidth
+    (rowEquivalent_length hderiv).symm hspan
+
 end One.DifferentialAudit
 
 #print axioms One.DifferentialAudit.cert_iff_contract
@@ -1235,3 +1669,7 @@ end One.DifferentialAudit
 #print axioms One.DifferentialAudit.rref_conditional_uniqueness
 #print axioms One.DifferentialAudit.verify_rejection_not_no_cert
 #print axioms One.DifferentialAudit.word_norm_observational_vs_algebraic
+#print axioms One.DifferentialAudit.spanW_rowEquivalent
+#print axioms One.DifferentialAudit.rref_uniqueness_of_obligation
+#print axioms One.DifferentialAudit.spanW_rowStep
+#print axioms One.DifferentialAudit.rowStep_length_ge

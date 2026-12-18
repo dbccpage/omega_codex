@@ -152,21 +152,26 @@ ObservationalAdequacy shapes, not importable from this package (zero
 dependencies in `lakefile.toml`) — aliasing owed if fm/lean becomes a
 dependency. `lean4/One.lean` now imports all three modules plus 17 axiom
 principals. Receipt on a local mirror (package sources as fetched from
-main; not repo CI): `lake build One` exit 0, 16 jobs, 11 linter warnings
-all in FutureKernel, no errors; `lake env lean -DwarningAsError=true
-One.lean` exit 0; `--run` replay passes; 132 `#print axioms` principals
-only {propext, Classical.choice, Quot.sound}, no sorryAx. Before wiring,
+main; not repo CI): final-repair receipt 2026-12-17 supersedes —
+`lake build One` exit 0 at pinned 4.33.0, 12 linter warnings (11 in
+`One/Future.lean`), no errors; 139 `#print axioms` principals in
+`One.lean` only {propext, Classical.choice, Quot.sound}, no sorryAx;
+stale `kernel_agreement` principal repaired to
+`kernel_retains_no_obstruction`. Not pushed. Before wiring,
 `lake build One` built 13 jobs and produced no DifferentialAudit oleans —
 the aggregate import was the missing piece. SG-AIR-01/02 pinned 4.33.0
 replay discharged by this build (axiom-free); SG-AIR-03 remains
 4.35.0-only. DA-12 rehomed in RepairBoundaries. Python: finite-model
 tests 8/8 run directly (no pytest in environment);
-`docs/observation_construction.py` does not parse as committed (tests
-concatenated, mid-file `__future__`), extracted 6/6 — split owed, ALEPH-C14
-evidence downgraded until then. `pr-fast` stale paths
+`docs/observation_construction.py` split from
+`docs/test_observation_construction.py` in the final repair (tests were
+concatenated, mid-file `__future__`); `py_compile` exit 0, 9/9 direct. `pr-fast` stale paths
 (`anomalon.omega_engine…pr_fast_gate`, `omega_engine/crates_rs`) confirmed
 in the workflow text in the local mirror; absence on current main not
 re-verified this pass; pre-existing, unrelated. Still open: repo CI
-replay, SG-AIR-03, RREF full-contract uniqueness, fm aliasing,
-observation split, FutureKernel lints, MUSE_IR_005 custody, NF-audit
-rehoming (DA-11), embedded gemini/fugu/alpha_ir DEFER.
+replay, SG-AIR-03, RREF uniqueness shape obligation
+(`RREFUniquenessObligation`; truncated row-space invariant
+`spanW_rowEquivalent` now proved; checker completeness / certificate
+existence / production separate), fm aliasing, `One/Future.lean` lints,
+MUSE_IR_005 custody, NF-audit rehoming (DA-11), embedded
+gemini/fugu/alpha_ir DEFER.
