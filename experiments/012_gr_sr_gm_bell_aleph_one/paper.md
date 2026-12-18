@@ -1,6 +1,6 @@
 # Two Ships: Canonical Experimental Specification
 
-## Correction receipt — Track D R01–R07 (2026-12-18)
+## Correction receipt — Track D R01–R12 (2026-12-18)
 
 - **R01 T-P-02:** free action does not imply total pointwise order (lexicographic countermodel); uniform displacement / compatible bi-order now explicit before Hölder.
 - **R02 T-SR-03:** $F_{AB}$/$F_{BA}$ distinguished by domain/center; paired identity reproved, $F_{BA}\ne F_{AB}^{-1}$.
@@ -8,7 +8,11 @@
 - **R04 T-P-05:** $D_{ii}=0$, symmetry, units explicit; table reconstruction, PSD Gram, indefinite realization, minimal dimension separated.
 - **R05:** stationary $(R_{ij},S_{ij},W_{ij})$ separated from affine-frame/tube $(\alpha_v,\beta_v,\omega_e)$; nonzero round-trip delay vs identity affine holonomy distinguished.
 - **R06 EPS:** null compatibility alone does not pin Weyl $A$; non-null projective data do; log length transport fenced to non-null vectors; local closedness vs global exactness preserved.
-- **R07:** finite-test rule inserted; universals model-relative unless exhaustive/degree-rank/margin certificate.
+- **R07/R11:** finite-test rule separates universal certification, model-class exclusion (e.g. CHSH), and individual obstruction certificates (e.g. determinant/rank); a margin is robustness against the error budget, not a universal license. EXP-11 consolidated to one canonical record-level statement (scalar / directional / oriented-frame; two angular coordinates locally suffice; no unsupported minimality).
+- **R08 CM-P-03 / T-P-06 restored:** zero individual Schur residuals, joint residual $[[0,1],[1,0]]$ (det $-1$, spectrum $\{-1,1\}$), signature gains $(0,0)/(0,0)/(1,1)$; minimal Euclidean dimension $=\operatorname{rank}B$ (PSD) and minimal indefinite signature $(p,q)$, dimension $p+q$, for inertia $(p,q,r)$.
+- **R09 EPS III.7/III.8 restored:** Weyl connection and $(g,A)$ gauge displays, $dA=0$ local vs global exactness, period obstruction $[A]\in H^1_{\mathrm{dR}}(M)$, T-GR-05; null vectors have no intrinsic length and affine parametrization needs a normalization/reference. Placeholder displays removed.
+- **R10 OP-01:** affine frames/tube widths renamed throughout to $(\alpha_v,\beta_v,\omega_e)$; $(R_{ij},S_{ij},W_{ij})$ reserved pair-indexed stationary; invertible affine ($\alpha_v\ne0$) vs positive-slope clock ($\alpha_v>0$); no editorial reinterpretation or line-number references; OP-06 open.
+- **R12:** reproducible exact checker committed at `code/check_track_d_exact.py` (Fraction-only, fail-closed); executed, see receipt in final report. No Lean claim.
 - **Recalculated exactly (Python Fractions/SymPy, executed):** hidden null cross-residual det $=-1$, scalar inertial feasibility, flat second-difference $-3$, Bell negativity $1/2,1/4,1/10$, rational affine/Farkas certificates. No Lean machine verification claimed for this pass.
 - AuthorityEffect: None. GenesisEffect: None.
 
@@ -392,6 +396,9 @@ $$
 
 ## EXP-11 — Direction-dependent composition and attitude
 
+**Participants and operations.** Ships undergo ordered noncollinear
+preparations while camera and internal directional records are retained.
+
 **Stipulated observations and local records [M].** Two $90^\circ$ rotations
 about $x$ and $y$ act on $n_0=e_z$. Convention: active rotations,
 right-hand rule, column vectors, composition right-to-left ($P_yP_x$
@@ -414,36 +421,45 @@ different directions. (Under the opposite, passive sign convention the
 two outcomes are $+e_y$ and $-e_x$; the collision $c\cdot n=0$ is
 convention-independent, the signed outcomes are not.)
 
-**Admitted assumptions.** The stipulated rotation model and the convention
-above, for arithmetic. Minimality is level-dependent: one further scalar
-(e.g. $e_x\cdot n$, here $0$ versus $1$) separates these two outcomes; an
-arbitrary direction requires a vector record; transporting a laboratory
-requires an oriented attitude frame. These are rotations, not boosts:
-their noncommutation alone does not measure a physical Wigner rotation or
-Thomas precession, which would require boost compositions and an attitude
-observation.
+**Shared or exchanged records.** Ordered preparation labels, the
+directional or attitude records below, camera pose, and resulting
+internal directions.
 
-**Participants and operations.** Ships undergo ordered noncollinear preparations while camera and internal directional records are retained.
+**Experimental demand.** Determine which record level retains the
+order-dependent distinction. The levels are different demands, and no
+minimality over record types, encodings, or instruments is claimed:
 
-**Stipulated observations and local records [M].** Two $90^\circ$ rotations about $x$ and $y$ act on $n_0=e_z$:
+- **Scalar record:** one projection such as $c\cdot n$. It collides on
+  the two outcomes above ($0$ versus $0$). One further scalar, e.g.
+  $e_x\cdot n$ ($0$ versus $1$), separates these two named outcomes;
+  separating a named pair is not representing an arbitrary direction.
+- **Directional record:** a unit direction $n$ (a point of $S^2$).
+  Locally, two angular coordinates suffice, in a chart that excludes
+  its coordinate singularities (e.g. spherical angles away from the
+  poles); no single global angular chart and no minimality claim over
+  all encodings is asserted. A direction forgets roll about $n$.
+- **Oriented-frame record:** an attitude frame (ordered orthonormal
+  triad, equivalently a rotation matrix). Transporting a laboratory
+  needs this level, because the roll about any one direction is part
+  of the transported state.
 
-$$
-P_yP_xn_0=-e_y,\qquad P_xP_yn_0=e_x.
-$$
+**Information deliberately forgotten.** At the scalar level: direction
+and preparation order beyond the retained projection. At the
+directional level: roll about the retained direction. At every level
+here: any boost/Wigner content not supplied by the preparations.
 
-With camera reference $c=e_z$, both scalar projections $c\cdot n$ vanish.
+**Information unavailable.** A physical Wigner rotation or Thomas
+precession from matrix noncommutation alone, without boost
+compositions and an attitude observation. These are rotations, not
+boosts.
 
-**Shared or exchanged records.** Ordered preparation labels, directional vectors or attitude frames, camera pose, and resulting internal directions.
+**Admitted assumptions.** The stipulated rotation model and the
+convention above, for arithmetic; a declared angular chart wherever
+two angular coordinates are used for a direction.
 
-**Experimental demand.** Determine whether scalar comparison factors retain order-dependent directional distinctions and identify the minimal directional lift.
-
-**Information deliberately forgotten.** Vector attitude and preparation order in a scalar-only record.
-
-**Information unavailable.** A physical Wigner rotation or Thomas precession from matrix noncommutation alone, without an attitude observation.
-
-**Admitted assumptions.** The stipulated rotation or boost model for arithmetic. One direction requires a vector record; transport of a laboratory requires an oriented frame.
-
-**Alternative explanations.** Camera movement, hull rotation, coordinate-map noncommutation, or an actual measured attitude transport.
+**Alternative explanations.** Camera movement, hull rotation,
+coordinate-map noncommutation, or an actual measured attitude
+transport.
 
 ---
 
@@ -610,27 +626,51 @@ giving two entries $13/40$ and two entries $7/40$.
 > **Finite-test rule.** A finite test is a triple (finite record $r$,
 > model class $\mathcal M$, protocol/calibration assumptions $\mathcal P$).
 > *Pass* means: some $m\in\mathcal M$ extends $r$ under $\mathcal P$
-> (realizability). *Fail* means: no such $m$ exists, which falsifies the
-> conjunction $\mathcal M\wedge\mathcal P$ as applied to $r$ — not any one
-> conjunct in isolation (hidden forces, drift, pairing, channel, and
-> calibration alternatives remain, cf. T-GR-02). A pass licenses a
-> universal conclusion only when a stated reduction theorem turns the
-> universal into a finite certificate: exhaustive finite domain (16 Bell
-> assignments; fundamental cycles of a finite graph), degree/rank bound
-> (3 points determine a quadratic; rank-4 conic; 3 directions for a linear
-> response **after** linearity is assumed; 6 for a symmetric quadratic),
-> or an exact obstruction margin (determinant, second difference, CHSH,
-> holonomy, Farkas residual) exceeding the record's resolution. All
-> displayed equalities are noiseless/stipulated [S] or model-generated [M];
-> at finite resolution every "$=$" becomes interval feasibility and every
-> certificate needs its margin compared with the error budget. Continuum
-> universals (Hölder, Alexandrov, EPS, Minkowski reconstruction, Lovelock,
-> GNS) quantify over rich infinite families and are imported or
-> conditional; finite records neither prove nor refute them, they only
-> test specified instances. "Complete", "minimal", "unique", and "iff"
-> are always relative to the named model class, record types, and
-> admissible operations (T-P-07).
-
+> (realizability). *Fail* means: no such $m$ exists. Three different
+> conclusions must not be conflated:
+>
+> 1. **Universal certification.** A pass licenses a universal
+>    conclusion only when a stated reduction theorem turns the
+>    universal into a finite certificate: an exhaustive finite domain
+>    (e.g. the 16 Bell assignments; fundamental cycles of a finite
+>    graph) or a degree/rank bound whose hypotheses are themselves
+>    assumed or certified (3 points determine a quadratic; rank-4
+>    conic; 3 directions for a linear response **after** linearity is
+>    assumed; 6 for a symmetric quadratic). The certificate then
+>    covers exactly the domain and hypotheses of that reduction, no
+>    more.
+> 2. **Model-class exclusion.** A fail falsifies the conjunction
+>    $\mathcal M\wedge\mathcal P$ as applied to $r$ — not any one
+>    conjunct in isolation (hidden forces, drift, pairing, channel,
+>    and calibration alternatives remain, cf. T-GR-02). CHSH is the
+>    standing example: an exact $S>2$ excludes the positive-global-
+>    joint / local-assignment class under the stated protocol
+>    assumptions; it does not by itself certify a universal quantum
+>    law, identify which conjunct failed, or exclude classes outside
+>    $\mathcal M$.
+> 3. **Individual obstruction certificates.** A computed invariant of
+>    this record — a nonzero determinant or a rank deficiency of this
+>    finite matrix, a nonidentity cycle holonomy, a Farkas residual —
+>    certifies the stated property of this instance (full rank /
+>    degeneracy of this presentation; non-extendability of this
+>    record in $\mathcal M$). Its scope is the instance and the model
+>    class named in the certificate.
+>
+> An exact obstruction **margin** (CHSH excess, $|\det|$, second
+> difference, holonomy deviation, Farkas residual) compared with the
+> record's error budget decides whether an exclusion or an individual
+> obstruction survives finite resolution. Margin size is not a
+> universal license: however large, it does not upgrade a model-class
+> exclusion or an individual obstruction into universal certification.
+> All displayed equalities are noiseless/stipulated [S] or
+> model-generated [M]; at finite resolution every "$=$" becomes
+> interval feasibility. Continuum universals (Hölder, Alexandrov, EPS,
+> Minkowski reconstruction, Lovelock, GNS) quantify over rich infinite
+> families and are imported or conditional; finite records neither
+> prove nor refute them, they only test specified instances.
+> "Complete", "minimal", "unique", and "iff" are always relative to
+> the named model class, record types, and admissible operations
+> (T-P-07).
 
 This document combines and audits the mathematical content of the four historical records. It is organized by dependency, not by the order of discovery.
 
@@ -652,9 +692,10 @@ No claim is described as machine-checked. `CHECKED` refers only to arithmetic or
 - $\sigma_{i,X}$: repetition map for process $X$ on ship $i$.
 - $F_{ij}:T_i\to T_j$: directed physical signal map, with $i$ the emitter and $j$ the receiver. $F_{ji}$ is a different physical experiment, not generally $F_{ij}^{-1}$.
 - $K_{ij}=F'_{ij}$ where differentiable; $\bar K_{ij}$ is a finite interval ratio; $\rho_{ij}=1/K_{ij}$ is the received-to-emitted frequency ratio.
-- $R_i=F_{ji}\circ F_{ij}$: immediate-relay round-trip map.
+- $\mathcal E_i=F_{ji}\circ F_{ij}$: immediate-relay round-trip map.
 - $L(m)$: scalar round-trip delay at radar midpoint $m$, where that convention is admitted.
-- $R_{ij},S_{ij},W_{ij}$: multiplicative, symmetric, and antisymmetric stationary comparison readouts.
+- $R_{ij},S_{ij},W_{ij}$: multiplicative, symmetric, and antisymmetric stationary comparison readouts, pair-indexed only. They are not affine-frame coefficients or tube widths.
+- $A_v(t)=\alpha_vt+\beta_v$, $\omega_e\ge0$: affine frame and edge tube width in OP-01, disjoint from $(R_{ij},S_{ij},W_{ij})$. Invertible affine means $\alpha_v\ne0$; the positive-slope (orientation-preserving clock) class is $\alpha_v>0$.
 - $p_C$: nonnegative contextual observation table; $q$: signed global weights.
 - $N(q)=\sum_{q_\lambda<0}|q_\lambda|$ and $\|q\|_1=1+2N(q)$ for normalized $q$.
 - $S=E_{00}+E_{01}+E_{10}-E_{11}$: CHSH combination.
@@ -898,7 +939,7 @@ $$
 
 For EXP-04, $(e_1,e_2,e_3)=(2,4,6)$, so $|\Omega_{123}|\le2$. All four values $0,1,2,3$ have the same symmetric records but different relay interpretations. Degenerate symmetric comparison forces $\Omega=0$ under this extra demand; $\Omega=0$ does not imply degeneracy.
 
-**Calibration boundary.** Under independent affine rescalings $\phi_i(x)=\alpha_i x+\beta_i$, $S,\Omega$ and quadratic readouts survive up to scale, but $R_{ij}$ can be erased. Common calibration is therefore an independent experimental ingredient, not a consequence of composition.
+**Calibration boundary.** Under independent affine rescalings $\phi_i(x)=\alpha_i x+\beta_i$ (invertible: $\alpha_i\ne0$; orientation-preserving clock rescaling: $\alpha_i>0$), $S,\Omega$ and quadratic readouts survive up to scale, but $R_{ij}$ can be erased. Common calibration is therefore an independent experimental ingredient, not a consequence of composition.
 
 ## I.6 Quadratic reconstruction from symmetric records
 
@@ -950,6 +991,22 @@ Signature $(p,q)$ of $B$ likewise gives a realization in
 $\mathbb R^{p,q}$ with the difference-of-squares form, where the
 recovered quantities are squared indefinite norms, not a metric.
 
+**Minimal dimension.** If $B$ is positive semidefinite, the minimal
+Euclidean dimension of a sum-of-squares realization is exactly
+$\operatorname{rank}B$: factoring $B=V^{T}V$ with $V$ of size
+$\operatorname{rank}B\times(|I|-1)$ (columns the $x_i-x_o$, $x_o=0$)
+realizes $B$ in $\mathbb R^{\operatorname{rank}B}$, and any Euclidean
+realization has Gram matrix $B$ of rank at most its ambient dimension,
+so no smaller dimension suffices. Indefinitely, if symmetric $B$ has
+inertia $(p,q,r)$ ($p$ positive, $q$ negative, $r$ zero eigenvalues),
+Sylvester's law gives a realization in $\mathbb R^{p,q}$ of dimension
+$p+q$, and this signature is componentwise minimal: any realization
+$B=V^{T}J_{p',q'}V$ in a nondegenerate signature $(p',q')$ forces
+$p\le p'$ and $q\le q'$ (a $p$-dimensional $B$-positive subspace maps
+injectively into a $J_{p',q'}$-positive subspace, and likewise for
+$q$), hence $p'+q'\ge p+q$. The nullity $r$ contributes no ambient
+component.
+
 For three ships, with $a=D_{12}$, $b=D_{13}$, $c=D_{23}$ (no distinctness
 or positivity needed beyond $a,b,c\ge0$),
 
@@ -999,6 +1056,73 @@ only against the retained table, not joint redundancy with other deferred
 ships (CM-P-03). Example: for $B_A=\operatorname{diag}(9,16)$ and
 $u=(9,16)^T$, $u^TB_A^{-1}u=25$, so $B_{kk}=25,26,24$ give
 $\rho_k=0,1,-1$ respectively.
+
+**CM-P-03 — Hidden null obstruction. [CHECKED]**
+
+Use the base $(D_{12},D_{13},D_{23})=(3,4,5)$ with reference $o=1$, so
+the retained table on ships $2,3$ is
+$B_A=\operatorname{diag}(9,16)$, of signature $(2,0)$. Ships $4$ and $5$
+have
+
+$$
+(D_{14}^2,D_{24}^2,D_{34}^2)=(25,16,9),\qquad
+(D_{15}^2,D_{25}^2,D_{35}^2)=(25,16,73).
+$$
+
+Hence $B_{44}=B_{55}=25$ and the cross-vectors against $B_A$ are
+$u_4=(9,16)^T$ and $u_5=(9,-16)^T$ (e.g.
+$B_{34}=(D_{13}^2+D_{14}^2-D_{34}^2)/2=(16+25-9)/2=16$ and
+$B_{35}=(16+25-73)/2=-16$). Each ship separately has zero diagonal
+Schur residual:
+
+$$
+\rho_4=25-u_4^TB_A^{-1}u_4=25-\left(\frac{81}{9}+\frac{256}{16}\right)=0,
+\qquad
+\rho_5=25-u_5^TB_A^{-1}u_5=25-\left(\frac{81}{9}+\frac{256}{16}\right)=0.
+$$
+
+Jointly they are not redundant. The recorded $D_{45}^2=62$ gives
+$B_{45}=(D_{14}^2+D_{15}^2-D_{45}^2)/2=(25+25-62)/2=-6$, whereas joint
+redundancy against $B_A$ would predict
+$u_4^TB_A^{-1}u_5=81/9-256/16=-7$ (equivalently $D_{45}^2=64$). The
+cross-residual is therefore $\delta_{45}=B_{45}-u_4^TB_A^{-1}u_5=1$,
+and the joint Schur residual block for ships $\{4,5\}$ against $B_A$ is
+
+$$
+S=\begin{pmatrix}\rho_4&\delta_{45}\\\delta_{45}&\rho_5\end{pmatrix}
+=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+\qquad \det S=-1,\qquad \operatorname{spec}S=\{-1,1\}.
+$$
+
+By Schur-complement congruence the full table is congruent to
+$\operatorname{diag}(B_A,S)$, so signature gains over the retained
+$(2,0)$ add exactly as follows:
+
+| Admission | Schur residual block | det / spectrum | Signature gain | Total signature |
+|---|---|---|---|---|
+| ship $4$ alone | $[0]$ | $0$ / $\{0\}$ | $(0,0)$ | $(2,0)$ |
+| ship $5$ alone | $[0]$ | $0$ / $\{0\}$ | $(0,0)$ | $(2,0)$ |
+| ships $4,5$ jointly | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $-1$ / $\{-1,1\}$ | $(1,1)$ | $(3,1)$ |
+
+Independent redundancy does not imply joint redundancy: each deferred
+ship is separately redundant against the retained table (zero residual,
+singular extension, no new component), yet the pair jointly requires
+two further components, one positive and one negative. The obstruction
+is hidden in the cross-residual $\delta_{45}$, which no diagonal
+residual sees.
+
+**T-P-06 — Signature boundary. [CONDITIONAL]**
+
+Degeneracy-safe elimination must retain deferred configurations and
+cross-residuals. A zero diagonal residual alone does not certify
+permanent redundancy (CM-P-03: gains $(0,0)$ and $(0,0)$ separately,
+$(1,1)$ jointly). The final quadratic signature $(p,q)$ is independent
+of reference and admission order by Sylvester's law; the deferred set
+itself can be order-dependent. By the minimal-dimension statement in
+T-P-05, $(p,q)$ is also the minimal indefinite signature and $p+q$ the
+minimal ambient dimension (in the PSD case $q=0$ and $p=\operatorname{rank}B$).
+$(p,q)$ is a property of the flat quadratic representation, not a
+physical spacetime signature or curvature certificate.
 
 ## I.7 Recognition, projection fibers, and recoverability
 
@@ -1287,7 +1411,7 @@ $$
 
 where $J_{ik}$ includes resets or replenishment. Different histories can have the same endpoint factor and different accumulated increments. If only the final discrepancy is wanted, the smallest sufficient extra record is the cumulative signed increment for each process, including jumps. Prediction requires the relevant histories.
 
-Noncollinear preparations can be order-dependent. Scalar projections can collide: the two EXP-11 outcomes both have $c\cdot n=0$. One direction needs a vector; transporting a laboratory needs an attitude frame. Coordinate noncommutation alone does not measure a physical Wigner rotation.
+Noncollinear preparations can be order-dependent. Scalar projections can collide: the two EXP-11 outcomes both have $c\cdot n=0$. A direction is a directional (unit-vector) record, locally two angular coordinates in a chart away from its singularities; transporting a laboratory needs an oriented attitude frame, which also retains roll. No minimality over record types is claimed. Coordinate noncommutation alone does not measure a physical Wigner rotation.
 
 ## II.6 Minkowski reconstruction: finite versus continuum
 
@@ -1440,35 +1564,127 @@ Thus free-fall paths determine a projective class $[\nabla]$, not one affine con
 
 ## III.7 EPS compatibility and Weyl geometry
 
-> **III.7 EPS compatibility and Weyl geometry [CONDITIONAL, imported].**
-> Let a conformal structure $[g]$ (from light propagation) and a projective
-> structure $[\nabla]$ (from unparametrized free-fall paths) be given on a
-> smooth spacetime of dimension $\ge3$, with rich families of both null
-> and timelike curves. They are EPS-compatible when the null geodesics of
-> the projective structure are the null curves of $[g]$ and timelike
-> geodesics lie inside the cones. **Compatibility on the null sector
-> alone does not determine a Weyl connection:** for
-> $\Gamma=\{\,\}_g+\delta A+\delta A-gA^\sharp$, every $A$ gives the same
-> unparametrized null geodesics, since the $A$-dependent term
-> $2A(u)u-g(u,u)A^\sharp$ is tangential when $g(u,u)=0$; and timelike
-> geodesics remain inside the cones for every $A$. The Weyl 1-form is
-> pinned by the **non-null** projective data: two compatible Weyl
-> connections with the same timelike unparametrized geodesics in rich
-> directions differ by $a$ with $2a(u)u-g(u,u)a^\sharp\parallel u$ for all
-> timelike $u$ in the family, forcing $a=0$. Existence of the compatible
-> Weyl connection is the Ehlers–Pirani–Schild theorem, imported here as a
-> continuum result; no finite set of rays or free-fall paths establishes
-> EPS compatibility, it can only falsify a specified candidate
-> $([g],[\nabla],A)$ or bound residuals at stated resolution.
-> [Existing displays for $\nabla_ag_{bc}$, $\Gamma^a{}_{bc}$, and the
-> $(g,A)$ gauge action follow unchanged.]
->
-> **III.8 (first display, fenced).** For a parallel-transported
-> **non-null** vector $V$,
-> $\frac{d}{d\lambda}\log\sqrt{\lvert g(V,V)\rvert}=-A(\dot\gamma)$, so a
-> loop rescales its length by $\exp(-\oint_\gamma A)$. For null $V$ the
-> same factor rescales the affine parameter of the representative tangent;
-> null vectors have no length to rescale. [Remainder unchanged.]
+**[CONDITIONAL, imported.]** Let a conformal structure $[g]$ (from light
+propagation) and a projective structure $[\nabla]$ (from unparametrized
+free-fall paths) be given on a smooth spacetime of dimension $\ge3$,
+with rich families of both null and timelike curves. They are
+EPS-compatible when the null geodesics of the projective structure are
+the null curves of $[g]$ and timelike geodesics lie inside the cones.
+Under the standard Ehlers–Pirani–Schild compatibility demands—light
+rays are null geodesics of the free-fall projective structure and
+massive free fall remains inside the cones—the conformal and projective
+structures select a compatible Weyl connection. Relative to $g\in[g]$,
+
+$$
+\nabla_ag_{bc}=-2A_ag_{bc},
+$$
+
+with
+
+$$
+\Gamma^a{}_{bc}
+=
+\{^a{}_{bc}\}_g
++\delta^a_bA_c+\delta^a_cA_b-g_{bc}A^a.
+$$
+
+Under the gauge action
+
+$$
+g\mapsto e^{2\phi}g,\qquad A\mapsto A-d\phi,
+$$
+
+the Weyl connection is unchanged: the pair $(g,A)$ is a representative,
+and only its gauge class is geometric.
+
+**Compatibility on the null sector alone does not determine the Weyl
+1-form $A$.** For
+$\Gamma=\{\,\}_g+\delta A+\delta A-gA^\sharp$, every $A$ gives the same
+unparametrized null geodesics, since the $A$-dependent term
+$2A(u)u-g(u,u)A^\sharp$ is tangential when $g(u,u)=0$; and timelike
+geodesics remain inside the cones for every $A$. The Weyl 1-form is
+pinned by the **non-null** projective data: two compatible Weyl
+connections with the same timelike unparametrized geodesics in rich
+directions differ by $a$ with $2a(u)u-g(u,u)a^\sharp\parallel u$ for all
+timelike $u$ in the family, forcing $a=0$. Existence of the compatible
+Weyl connection is the Ehlers–Pirani–Schild theorem, imported here as a
+continuum result; no finite set of rays or free-fall paths establishes
+EPS compatibility, it can only falsify a specified candidate
+$([g],[\nabla],A)$ or bound residuals at stated resolution. These are
+conditional geometric reconstruction results, not finite operational
+theorems and not yet metric GR.
+
+## III.8 Clock integrability, closedness, and exactness
+
+For a parallel-transported **non-null** vector $V$ along $\gamma$,
+$\frac{d}{d\lambda}g(V,V)=(\nabla_{\dot\gamma}g)(V,V)=-2A(\dot\gamma)g(V,V)$,
+so
+
+$$
+\frac{d}{d\lambda}\log\sqrt{|g(V,V)|}=-A(\dot\gamma),
+$$
+
+and a loop rescales its length by
+
+$$
+\exp\!\left(-\oint_\gamma A\right).
+$$
+
+A null vector has no intrinsic length to rescale: $g(V,V)=0$
+identically, so the logarithmic display has no null analogue and no
+length-rescaling factor is defined for it. What a choice of
+representative tangent fixes is an affine parametrization of the null
+geodesic, and that choice is not intrinsic to the null direction:
+rescaling the representative tangent rescales the affine parameter.
+An affine parameter (equivalently a frequency or scale read-off along
+the ray) therefore needs an explicit normalization or reference—for
+example $g(k,u)=-1$ against a specified observer field $u$, or a
+reference clock or non-null vector—before any rescaling factor is a
+number. The connection alone supplies only the affine class
+$\lambda\mapsto a\lambda+b$, $a\ne0$.
+
+The local scale curvature is $F_A=dA$. Consequently:
+
+- $dA=0$ gives local integrability: on a contractible (e.g.
+  star-shaped) domain $A=d\phi$ for some $\phi$, and the gauge
+  $g\mapsto e^{2\phi}g$, $A\mapsto A-d\phi$ reaches $A'=0$ there;
+- a global metric gauge requires $A$ exact on the whole domain, not
+  merely closed;
+- given $dA=0$, exactness is equivalent to the vanishing of all
+  periods $\oint_\gamma A$ over closed loops $\gamma$; a single
+  nonzero period is a global obstruction that no local gauge choice
+  removes;
+- on a domain with $H^1_{\mathrm{dR}}=0$ (in particular a simply
+  connected domain), $dA=0$ suffices for exactness.
+
+If $A=d\phi$ globally, choose $g'=e^{2\phi}g$. Then $A'=0$ and
+$\nabla g'=0$. With torsion-freeness, $\nabla$ is the Levi-Civita
+connection of $g'$.
+
+The global obstruction is the de Rham class
+$[A]\in H^1_{\mathrm{dR}}(M)$. A closed but nonexact $A$ has zero local
+scale curvature ($dA=0$) but nontrivial global scale holonomy
+$\exp(-\oint_\gamma A)\ne1$ around some loop: clocks transported around
+that loop return rescaled although every local integrability test
+passes. Likewise, a flat connection can have $R=0$ and nontrivial
+global holonomy on a nonsimply connected manifold. Local closedness
+and global exactness are distinct demands, and only the second yields
+a global metric gauge.
+
+**T-GR-05 — Conditional geometric endpoint. [CONDITIONAL]**
+
+With rich causal data, free fall, EPS compatibility, torsion-freeness,
+and global clock integrability,
+
+$$
+(\ll,\mathcal N,\mathcal F,\tau)
+\Longrightarrow
+(M,g,\nabla^g)/\mathrm{Diff}(M),
+$$
+
+up to units. Without clock integrability the endpoint is Weyl
+geometry; without clocks or volume the conformal factor is unresolved;
+without parameterized free fall the connection remains projective.
 
 ## III.9 Curvature and geodesic deviation
 
@@ -2094,35 +2310,50 @@ No genuine joint obstruction and no exact backreaction law have been established
 
 ## G. Next five research targets
 
-> **Namespace rule (binding).** $(R_{ij},S_{ij},W_{ij})$ denote only the
-> stationary signal readouts of I.5: pair-indexed, $R_{ij}=a_j/a_i$,
-> $S_{ij}=S_{ji}$, $W_{ij}=-W_{ji}$ signed. The affine-frame/tube model of
-> OP-01 uses disjoint symbols: frame $A_v(t)=\alpha_vt+\beta_v$
-> ($\alpha_v\in\mathbb Q^\times$, $\beta_v\in\mathbb Q$) and edge width
+> **Namespace rule (binding).** $(R_{ij},S_{ij},W_{ij})$ denote only
+> the stationary signal readouts of I.5: pair-indexed,
+> $R_{ij}=a_j/a_i$, $S_{ij}=S_{ji}$, $W_{ij}=-W_{ji}$ signed. The
+> affine-frame/tube model of OP-01 uses disjoint symbols throughout
+> its mathematics: frame $A_v(t)=\alpha_vt+\beta_v$ and edge width
 > $\omega_e\in\mathbb Q_{\ge0}$, with $f_e=A_v\circ A_u^{-1}$, tube
 > $y\in a_ex+b_e+[-\omega_e,\omega_e]$, composition
 > $(a_2,b_2,\omega_2)\circ(a_1,b_1,\omega_1)=(a_2a_1,a_2b_1+b_2,\lvert a_2\rvert\omega_1+\omega_2)$,
-> inverse width $\omega_{\bar e}=\omega_e/\lvert a_e\rvert$, gauge
-> $\alpha_v\mapsto\alpha_v\gamma_c$, $\beta_v\mapsto\beta_v+\alpha_v\delta_c$,
-> $\omega_e\mapsto\omega_e$ per unanchored component. Every OP-01 formula
-> is read with $(R_v,S_v,W_e)\to(\alpha_v,\beta_v,\omega_e)$; its theorem is
-> then a theorem about $(\alpha,\beta,\omega)$-realizations and asserts
-> nothing about $(R_{ij},S_{ij},W_{ij})$. The bridge between the namespaces
-> is only this: stationary signal maps $F_{ij}$ are affine center maps, so
-> **if** their holonomy is trivial they admit frame potentials $A_v$ with
-> $F_{ij}=A_j\circ A_i^{-1}$; widths $\omega_e$ and the antisymmetric
-> offsets $W_{ij}$ remain independent additional data on either side.
-> Round-trip maps are written $\mathcal E_i=F_{ji}\circ F_{ij}$; the tidal
-> response is $\mathcal T$; $R$ alone is reserved for curvature.
+> inverse width $\omega_{\bar e}=\omega_e/\lvert a_e\rvert$, and gauge
+> $\alpha_v\mapsto\alpha_v\gamma_c$,
+> $\beta_v\mapsto\beta_v+\alpha_v\delta_c$,
+> $\omega_e\mapsto\omega_e$ per unanchored component. Two slope
+> classes are distinguished: *invertible affine*,
+> $\alpha_v\in\mathbb Q^\times$ (equivalently $a_e\ne0$), which
+> permits orientation-reversing frames; and the *positive-slope
+> clock* class, $\alpha_v>0$ for every frame (hence $a_e>0$ for
+> every edge between such frames), which is the class a
+> future-running clock frame belongs to. OP-01 is stated for the
+> invertible class, with the positive-slope class as the restricted
+> subcase wherever orientation is demanded. Its theorem is a theorem
+> about $(\alpha,\beta,\omega)$-realizations and asserts nothing
+> about $(R_{ij},S_{ij},W_{ij})$. The bridge between the namespaces
+> is only this: stationary signal maps $F_{ij}$ are affine center
+> maps, so **if** their holonomy is trivial they admit frame
+> potentials $A_v$ with $F_{ij}=A_j\circ A_i^{-1}$; widths
+> $\omega_e$ and the antisymmetric offsets $W_{ij}$ remain
+> independent additional data on either side. Round-trip maps are
+> $\mathcal E_i=F_{ji}\circ F_{ij}$; the tidal response is
+> $\mathcal T$; $R$ alone is reserved for curvature.
+>
+> OP-01 below is therefore the affine-tube theorem, not a closure of
+> the original stationary problem. **OP-06 remains open** as the
+> original stationary $(R_{ij},S_{ij},W_{ij})$ closure.
 
-With this patch OP-01's title must change to "Affine-tube realization
-(formerly mislabelled OP-01)" and OP-06 (L3664) remains the open original
-stationary closure. Its acceptance criterion (L3669, "The width-based
-$(R,S,W)$ substitution is not accepted") is then consistent with the body.
+### OP-01 — Affine-tube realization
 
-### OP-01 — Affine-tube realization (formerly mislabelled OP-01)
-
-The supporting documentation does not define T-P-03–T-P-06 or the meaning of \(W\). Therefore no definition-independent theorem is possible: an interval radius, variance, and additive cost have different relay laws. The following is a complete theorem under an explicit scalar affine-tube model; if \(W\) has another meaning, only the width/relay part must be replaced.
+This section does not close the stationary problem of T-P-03–T-P-06:
+an interval radius, a variance, and an additive cost have different
+relay laws, and none of them is the signed antisymmetric offset
+$W_{ij}$. What follows is a complete theorem under an explicit
+scalar affine-tube model, in which the width is $\omega_e$ as
+defined below; if a different width-like quantity is intended, only
+the width/relay part must be replaced, and the result still asserts
+nothing about $(R_{ij},S_{ij},W_{ij})$.
 
 ## 1. Explicit assumptions and model
 
@@ -2132,13 +2363,13 @@ Let \(G=(V,E)\) be a finite directed multigraph. All maps act on the whole real 
 f_e(x)=a_ex+b_e,\qquad a_e\in\mathbb Q^\times,\quad b_e\in\mathbb Q.
 \]
 
-A rational \((R,S,W)\)-realization consists of
+A rational \((\alpha,\beta,\omega)\)-realization consists of
 
 \[
-A_v(t)=R_vt+S_v,\qquad R_v\in\mathbb Q^\times,\ S_v\in\mathbb Q,
+A_v(t)=\alpha_vt+\beta_v,\qquad \alpha_v\in\mathbb Q^\times,\ \beta_v\in\mathbb Q,
 \]
 
-and edge widths \(W_e\in\mathbb Q_{\ge0}\), such that
+and edge widths \(\omega_e\in\mathbb Q_{\ge0}\), such that
 
 \[
 f_e=A_v\circ A_u^{-1}. \tag{1}
@@ -2147,51 +2378,51 @@ f_e=A_v\circ A_u^{-1}. \tag{1}
 Equivalently,
 
 \[
-R_v=a_eR_u,\qquad S_v=a_eS_u+b_e. \tag{2}
+\alpha_v=a_e\alpha_u,\qquad \beta_v=a_e\beta_u+b_e. \tag{2}
 \]
 
 Thus
 
 \[
-a_e=\frac{R_v}{R_u},\qquad
-b_e=S_v-\frac{R_v}{R_u}S_u. \tag{3}
+a_e=\frac{\alpha_v}{\alpha_u},\qquad
+b_e=\beta_v-\frac{\alpha_v}{\alpha_u}\beta_u. \tag{3}
 \]
 
-Here \(W_e\) is a symmetric worst-case error measured in the target coordinate:
+Here \(\omega_e\) is a symmetric worst-case error measured in the target coordinate:
 
 \[
-y\in a_ex+b_e+[-W_e,W_e]. \tag{4}
+y\in a_ex+b_e+[-\omega_e,\omega_e]. \tag{4}
 \]
 
 For two successive channels,
 
 \[
-(a_2,b_2,W_2)\circ(a_1,b_1,W_1)
+(a_2,b_2,\omega_2)\circ(a_1,b_1,\omega_1)
 =
-\bigl(a_2a_1,\ a_2b_1+b_2,\ |a_2|W_1+W_2\bigr). \tag{5}
+\bigl(a_2a_1,\ a_2b_1+b_2,\ |a_2|\omega_1+\omega_2\bigr). \tag{5}
 \]
 
 Consequently, for a directed relay path \(P=e_1\cdots e_k\),
 
 \[
-L_P(W)=
+L_P(\omega)=
 \sum_{i=1}^{k}
-\left(\prod_{j=i+1}^{k}|a_{e_j}|\right)W_{e_i}. \tag{6}
+\left(\prod_{j=i+1}^{k}|a_{e_j}|\right)\omega_{e_i}. \tag{6}
 \]
 
 A direct tube contains the relay tube precisely when
 
 \[
-W_d\ge L_P(W). \tag{7}
+\omega_d\ge L_P(\omega). \tag{7}
 \]
 
-If “dominance” means instead that the direct channel is more precise or cheaper, use \(W_d\le L_P(W)\). The theorem permits either inequality, equality, and finite rational bounds.
+If “dominance” means instead that the direct channel is more precise or cheaper, use \(\omega_d\le L_P(\omega)\). The theorem permits either inequality, equality, and finite rational bounds.
 
 Only directed physical paths are relays. Traversing an edge backwards below is an algebraic operation used for consistency checking; it does not assert that a physical reverse channel exists.
 
 ### Calibration encoding
 
-A full calibration \(A_v=C_v\) is encoded by adding a fixed virtual vertex \(0\), setting \(A_0=\mathrm{id}\), and adding a virtual edge \(0\to v\) labelled \(C_v\).
+A full calibration \(A_v=C_v\), with \(C_v\) in the same declared slope class (nonzero slope, or positive slope \(\alpha_v>0\) in the clock class), is encoded by adding a fixed virtual vertex \(0\), setting \(A_0=\mathrm{id}\), and adding a virtual edge \(0\to v\) labelled \(C_v\).
 
 A demand that a path \(P:u\leadsto v\) have prescribed center map \(h\) is encoded by adding a comparison edge \(u\to v\) labelled \(h\). The resulting cycle is consistent exactly when \(f_P=h\). Virtual edges have no width unless one is explicitly prescribed.
 
@@ -2213,45 +2444,45 @@ Affine composition and inversion are
 For a closed walk \(C\), replace a backwards-traversed edge by its inverse. If the resulting ordered labels are
 
 \[
-h_i(x)=\alpha_ix+\beta_i,\qquad i=1,\dots,k,
+h_i(x)=a_ix+b_i,\qquad i=1,\dots,k,
 \]
 
 then the holonomy \(h_k\circ\cdots\circ h_1\) is
 
 \[
-\alpha_C=\prod_{i=1}^k\alpha_i,
+a_C=\prod_{i=1}^ka_i,
 \qquad
-\beta_C=
+b_C=
 \sum_{i=1}^k
-\left(\prod_{j=i+1}^k\alpha_j\right)\beta_i. \tag{9}
+\left(\prod_{j=i+1}^ka_j\right)b_i. \tag{9}
 \]
 
 The exact cycle condition is
 
 \[
-(\alpha_C,\beta_C)=(1,0). \tag{10}
+(a_C,b_C)=(1,0). \tag{10}
 \]
 
-Thus checking only \(\prod\alpha_i=1\), or using an unweighted sum \(\sum\beta_i\), is insufficient.
+Thus checking only \(\prod a_i=1\), or using an unweighted sum \(\sum b_i\), is insufficient.
 
 ## 3. Necessary-and-sufficient theorem
 
 ### Affine-relay realization theorem
 
-Under the model above, with a finite list of non-strict rational width and relay demands, a rational \((R,S,W)\)-realization exists if and only if all three conditions hold:
+Under the model above, with a finite list of non-strict rational width and relay demands, a rational \((\alpha,\beta,\omega)\)-realization exists if and only if all three conditions hold:
 
-1. **Affine validity.** Every physical, calibration, and comparison map has nonzero slope. If orientation-preserving frames are required, every such slope is positive.
+1. **Affine validity, in the declared slope class.** Invertible-affine class: every frame slope satisfies \(\alpha_v\ne0\) and every physical, calibration, and comparison map has nonzero slope; orientation-reversing frames are admitted and are not clock frames. Positive-slope clock class: if orientation is demanded, every frame slope satisfies \(\alpha_v>0\), and every physical, calibration, and comparison map has positive slope. The two classes are not interchangeable: nonzero slope alone does not give a future-running clock.
 
 2. **Affine flatness.** Every closed walk in the augmented underlying graph has holonomy \((1,0)\). It is sufficient to check the fundamental cycles of any spanning forest.
 
 3. **Width feasibility.** The rational linear system containing
-   - \(W_e\ge0\);
+   - \(\omega_e\ge0\);
    - prescribed width values and bounds;
-   - relay rows \(W_d\mathrel{\bowtie}L_P(W)\), where \(\bowtie\in\{\le,=,\ge\}\);
-   - any cycle-width rows \(L_C(W)\mathrel{\bowtie}c_C\);
+   - relay rows \(\omega_d\mathrel{\bowtie}L_P(\omega)\), where \(\bowtie\in\{\le,=,\ge\}\);
+   - any cycle-width rows \(L_C(\omega)\mathrel{\bowtie}c_C\);
    - and, when two physical channels are required to be exact tube inverses,
      \[
-     W_{\bar e}=\frac{W_e}{|a_e|},
+     \omega_{\bar e}=\frac{\omega_e}{|a_e|},
      \]
    
    is feasible.
@@ -2274,7 +2505,7 @@ Conversely, choose a root in every augmented weak component. Use vertex \(0\) as
 f_e=P_v\circ P_u^{-1}
 \]
 
-for every edge. Choosing \(A_v=P_v\) and any feasible \(W\) yields a realization. A nonempty rational polyhedron always contains a rational point, so real and rational width feasibility coincide here.
+for every edge. Choosing \(A_v=P_v\) and any feasible width vector \(\omega=(\omega_e)\) yields a realization; in the positive-slope clock class every propagated slope is a product of positive edge/calibration slopes and their inverses, so \(\alpha_v>0\) as required, whereas in the invertible class only \(\alpha_v\ne0\) is obtained. A nonempty rational polyhedron always contains a rational point, so real and rational width feasibility coincide here.
 
 For a complete directed graph, flatness can equivalently be checked from one root \(r\):
 
@@ -2289,7 +2520,7 @@ or by all inverse two-cycle and triangle identities. For an incomplete graph, un
 The inverses are
 
 \[
-A_v^{-1}(x)=\frac{x-S_v}{R_v},
+A_v^{-1}(x)=\frac{x-\beta_v}{\alpha_v},
 \qquad
 f_e^{-1}(x)=\frac{x-b_e}{a_e}. \tag{11}
 \]
@@ -2298,7 +2529,7 @@ As an error relation, the inverse tube is
 
 \[
 f_e^{-1}(y)+
-\left[-\frac{W_e}{|a_e|},\frac{W_e}{|a_e|}\right]. \tag{12}
+\left[-\frac{\omega_e}{|a_e|},\frac{\omega_e}{|a_e|}\right]. \tag{12}
 \]
 
 Write a normalized potential as
@@ -2311,23 +2542,23 @@ In an unanchored component \(c\), every realization is
 
 \[
 A_v=P_v\circ B_c,\qquad
-B_c(t)=\alpha_ct+\beta_c,\quad \alpha_c\ne0,
+B_c(t)=\gamma_ct+\delta_c,\quad \gamma_c\ne0,
 \]
 
 so
 
 \[
-R_v=p_v\alpha_c,\qquad
-S_v=p_v\beta_c+q_v. \tag{13}
+\alpha_v=p_v\gamma_c,\qquad
+\beta_v=p_v\delta_c+q_v. \tag{13}
 \]
 
 Equivalently, the right gauge action \(A_v\mapsto A_v\circ C_c\), with
 \(C_c(t)=\gamma_ct+\delta_c\), is
 
 \[
-R_v\mapsto R_v\gamma_c,\qquad
-S_v\mapsto S_v+R_v\delta_c,\qquad
-W_e\mapsto W_e. \tag{14}
+\alpha_v\mapsto\alpha_v\gamma_c,\qquad
+\beta_v\mapsto\beta_v+\alpha_v\delta_c,\qquad
+\omega_e\mapsto\omega_e. \tag{14}
 \]
 
 For full calibrations, the residual gauge group is
@@ -2341,23 +2572,23 @@ For full calibrations, the residual gauge group is
 \bigl(\mathbb Q^\times\ltimes\mathbb Q\bigr). \tag{15}
 \]
 
-An anchored component has trivial gauge. For orientation-preserving frames, replace \(\mathbb Q^\times\) by \(\mathbb Q_{>0}\). Partial calibrations require substituting (13) into their constraints and computing the resulting stabilizer; the simple anchored/unanchored statement assumes full \(A_v=C_v\) calibrations.
+An anchored component has trivial gauge. In the positive-slope clock class (\(\alpha_v>0\)), the gauge slope satisfies \(\gamma_c>0\), so \(\operatorname{Aff}_1(\mathbb Q)\) is replaced by \(\operatorname{Aff}_1^+(\mathbb Q)=\mathbb Q_{>0}\ltimes\mathbb Q\). Partial calibrations require substituting (13) into their constraints and computing the resulting stabilizer; the simple anchored/unanchored statement assumes full \(A_v=C_v\) calibrations.
 
 ## 5. Finite exact algorithm and certificates
 
-1. Validate all slopes. A zero slope is a local invalid-map certificate.
+1. Validate all slopes against the declared class: a zero slope is a local invalid-map certificate in the invertible-affine class, and a nonpositive slope is one in the positive-slope clock class (\(\alpha_v>0\)).
 2. Add virtual calibration and path-comparison edges.
 3. Traverse a spanning forest and compute exact rational potentials \(P_v\).
 4. For each non-tree edge \(e:u\to v\), compare its label with
    \[
    P_v\circ P_u^{-1}.
    \]
-   A mismatch returns the corresponding simple fundamental cycle together with its exact nonidentity holonomy \((\alpha_C,\beta_C)\).
+   A mismatch returns the corresponding simple fundamental cycle together with its exact nonidentity holonomy \((a_C,b_C)\).
 5. Form the rational width LP and solve it exactly.
-6. If feasible, return \(P_v\), a rational feasible \(W\), the inverse formulas (11)–(12), and the gauge group (15).
+6. If feasible, return \(P_v\), a rational feasible width vector \(\omega\), the inverse formulas (11)–(12), and the gauge group (15).
 7. If infeasible, convert all rows to
    \[
-   CW\le d.
+   C\omega\le d.
    \]
    A rational Farkas certificate is
    \[
@@ -2399,7 +2630,7 @@ f_{23}(x)&=\frac32x-\frac52,
 Choose
 
 \[
-(W_{12},W_{21},W_{13},W_{31},W_{23},W_{32})
+(\omega_{12},\omega_{21},\omega_{13},\omega_{31},\omega_{23},\omega_{32})
 =
 \left(
 \frac14,\frac18,\frac34,\frac14,\frac13,\frac29
@@ -2420,21 +2651,21 @@ L_{1\to2\to3}
 \frac32\cdot\frac14+\frac13
 =
 \frac{17}{24}
-\le\frac34=W_{13}.
+\le\frac34=\omega_{13}.
 \]
 
 Without an absolute calibration, all frame realizations are
 
 \[
 \begin{aligned}
-A_1(t)&=\alpha t+\beta,\\
-A_2(t)&=2\alpha t+2\beta+1,\\
-A_3(t)&=3\alpha t+3\beta-1,
+A_1(t)&=\gamma t+\delta,\\
+A_2(t)&=2\gamma t+2\delta+1,\\
+A_3(t)&=3\gamma t+3\delta-1,
 \end{aligned}
-\qquad \alpha\in\mathbb Q^\times,\ \beta\in\mathbb Q.
+\qquad \gamma\in\mathbb Q^\times,\ \delta\in\mathbb Q.
 \]
 
-Anchoring \(A_1=\mathrm{id}\) fixes \((\alpha,\beta)=(1,0)\). The explicit inverse frames are
+Here \(\gamma\ne0\) is the invertible-affine gauge freedom; the positive-slope clock subfamily is \(\gamma>0\) (the three frame slopes \(\gamma,2\gamma,3\gamma\) are then all positive). Anchoring \(A_1=\mathrm{id}\) fixes \((\gamma,\delta)=(1,0)\). The explicit inverse frames are
 
 \[
 A_1^{-1}(x)=x,\qquad
@@ -2490,10 +2721,10 @@ f_{14}^{-1}\circ f_{34}\circ f_{23}\circ f_{12}
 Let
 
 \[
-W_{12}=\frac14,\qquad
-W_{23}=\frac13,\qquad
-W_{34}=\frac15,\qquad
-W_{14}=\frac13.
+\omega_{12}=\frac14,\qquad
+\omega_{23}=\frac13,\qquad
+\omega_{34}=\frac15,\qquad
+\omega_{14}=\frac13.
 \]
 
 Then
@@ -2505,7 +2736,7 @@ L_{1\to2\to3\to4}
 \frac16\left(\frac32\cdot\frac14+\frac13\right)+\frac15\\
 &=\frac{229}{720}
 \le\frac{240}{720}
-=\frac13=W_{14}.
+=\frac13=\omega_{14}.
 \end{aligned}
 \]
 
@@ -2547,9 +2778,9 @@ The underlying graph is exactly a four-cycle, so every proper edge subset is a f
 Keep the consistent affine centers of the complete example and prescribe
 
 \[
-x=W_{12}=\frac14,\qquad
-y=W_{23}=\frac13,\qquad
-z=W_{13}=\frac23.
+x=\omega_{12}=\frac14,\qquad
+y=\omega_{23}=\frac13,\qquad
+z=\omega_{13}=\frac23.
 \]
 
 Containment dominance requires
@@ -2592,7 +2823,7 @@ cancel all variables and give
 
 which is the desired rational relay certificate.
 
-If “dominance” instead means \(W_{13}\le L_{1\to2\to3}\), choose \(W_{13}=3/4\); the violation is then
+If “dominance” instead means \(\omega_{13}\le L_{1\to2\to3}\), choose \(\omega_{13}=3/4\); the violation is then
 
 \[
 \frac34-\frac{17}{24}=\frac1{24}.
@@ -2604,13 +2835,13 @@ Without the assumptions above, the requested realization-or-cycle/relay dichotom
 
 - A zero-slope edge on a tree cannot come from invertible frames, but produces no cycle or relay certificate.
 - An isolated vertex with contradictory calibrations \(A_v=x\) and \(A_v=x+1\) has no physical cycle. It becomes a two-edge inconsistency only when calibration-anchor edges are allowed in certificates.
-- Variances compose as \(a_2^2W_1+W_2\), while costs may compose additively; neither obeys (5).
+- A variance \(\nu_e\) would compose as \(a_2^2\nu_1+\nu_2\), while an additive cost composes additively; neither is the width \(\omega_e\) and neither obeys (5).
 - The relay list must be finite, or restricted to finitely enumerable simple paths. If all walks are included, a positive-width cycle may be repeated indefinitely.
 
 Thus, under the stated scalar rational tube model, the exact criterion is:
 
 \[
-\boxed{\text{invertible affine data}
+\boxed{\text{invertible affine data (positive-slope if clock orientation is demanded)}
 \;+\;
 \text{identity holonomy on every fundamental cycle}
 \;+\;
@@ -3439,7 +3670,7 @@ Therefore curvature is not inferred from nonaffinity or second differences. It i
 
 | Derivation | Audit verdict |
 |---|---|
-| **OP-01 — Stationary comparison closure** | **Correct as a new affine-tube theorem, but not as closure of the original OP-01.** It silently changes the original $(R,S,W)$: the original $R_{ij}$ are rate ratios, $S_{ij}$ symmetric comparisons, and $W_{ij}$ antisymmetric offsets; the derivation instead uses $R_v,S_v$ for affine frame coefficients and $W_e$ for channel width. The holonomy, linear-program, gauge, and Farkas-certificate arguments are otherwise sound. The original stationary $(R,S,W)$ closure remains open. |
+| **OP-01 — Affine-tube realization** | **Correct as an affine-tube theorem, but not as closure of the original stationary problem.** As supplied it reused the stationary letters for affine frame coefficients and channel width; the mathematics now uses $(\alpha_v,\beta_v,\omega_e)$ throughout, with $(R_{ij},S_{ij},W_{ij})$ reserved for the pair-indexed stationary readouts ($R_{ij}$ rate ratios, $S_{ij}$ symmetric comparisons, $W_{ij}$ antisymmetric offsets). The holonomy, linear-program, gauge, and Farkas-certificate arguments are otherwise sound. The original stationary closure remains open as OP-06. |
 | **OP-02 — Joint scalar inertial realizability** | **Substantially correct.** The common signal conic, future-branch inequalities, finite semialgebraic criterion, degenerate comoving stratum, and exact infeasibility examples are valid. One arithmetic correction is required in the noninertial interpolation. |
 | **OP-03 — Geometric tides versus flat force/clock models** | **Accepted with its stated qualifications.** It correctly identifies frame holonomy as the new distinction when flat transport is fixed, and exact record-equivalence when flat vector transport is freely adjustable. Its minimality is relative to the previously admitted record types and to the chosen marked-direction probe, not universal over every possible gauge charge or instrument. |
 
@@ -3877,12 +4108,14 @@ The coefficient $\delta$ is not representation-independent until the units and o
 - **Smallest general counterexample when only no-signaling is demanded:** the PR table, which is compatible with $\mathcal J_{\rm NS}$ but not $\mathcal J_Q$.
 - **Tidal-label residuals:** can obstruct $\mathcal J_0$ or a specified $\mathcal J_\delta$, but do not by themselves establish backreaction or quantized geometry.
 
-## OP-06 — Restore and close the original stationary $(R,S,W)$ problem
+## OP-06 — Restore and close the original stationary $(R,S,W)$ problem [OPEN]
+
+- **Status:** OPEN. OP-01 (affine-tube, $(\alpha_v,\beta_v,\omega_e)$) does not close this problem.
 
 - **Exact question:** For finite directed graphs of maps $F_{ij}(x)=R_{ij}x+b_{ij}$ with $R_{ij}=a_j/a_i$, what are necessary and sufficient conditions for an original $(R,S,W)$ realization, including origin gauge, slope holonomy, relay order, and quadratic-signature demands?
-- **Existing prerequisites:** Core Part I; the affine-cycle algorithm from the reviewed OP-01, used only as an algorithmic analogy.
+- **Existing prerequisites:** Core Part I; the affine-cycle algorithm from OP-01, used only as an algorithmic analogy — its widths $\omega_e$ are not the offsets $W_{ij}$.
 - **Desired theorem or counterexample:** A finite realization algorithm returning $(a_i,S_{ij},W_{ij})$, the complete gauge group, quadratic signature, or a minimal failure certificate.
-- **Acceptance criterion:** Exact examples covering a complete graph, an incomplete four-cycle, $R_{ij}R_{jk}R_{ki}\ne1$, a hidden-null quadratic obstruction, and a relay-order violation. The width-based $(R,S,W)$ substitution is not accepted.
+- **Acceptance criterion:** Exact examples covering a complete graph, an incomplete four-cycle, $R_{ij}R_{jk}R_{ki}\ne1$, a hidden-null quadratic obstruction, and a relay-order violation. The width-based substitution (using $\omega_e$ in place of $W_{ij}$) is not accepted.
 
 ## OP-07 — Minimal directional record separating inertial and twirled trajectories
 
