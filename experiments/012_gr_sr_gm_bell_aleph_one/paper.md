@@ -1,0 +1,2410 @@
+# Two Ships: Canonical Experimental Specification
+
+## 1. Purpose and evidential conventions
+
+This document specifies the experimental world used by `projection_obstruction_physics_core.md`. It is intended to be reproducible without the historical documents.
+
+Two record types are distinguished:
+
+- **[S] Stipulated record:** an exact finite observation or preparation stipulated for an experiment. It is not asserted to be laboratory data.
+- **[M] Model-generated record:** data calculated inside an explicitly admitted benchmark, such as flat Minkowski or Rindler geometry. A benchmark supplies countermodels, not premises for an operational reconstruction.
+
+No numerical table below is claimed to be an independently performed physical experiment.
+
+The following are never silently privileged:
+
+- a clock over the person or sandwich;
+- a ledger row index over physical time;
+- a camera-cell number over a calibrated angle;
+- a signal channel over a universal propagation law;
+- a radar midpoint over an observed simultaneity relation;
+- a mathematical coordinate over an external spacetime container.
+
+## 2. Participants, equipment, and common record format
+
+### 2.1 Ships and additional participants
+
+Ships $A$ and $B$ are present throughout. Ship $C$, a relay station, a material probe, or a paired-outcome source is introduced only when required. Repeated preparations of $A$ and $B$ may replace additional ships only under an explicit cross-run identification demand.
+
+Each ship carries:
+
+1. **Clock $C_X$:** produces distinguishable repeatable marks.
+2. **Person $P_X$:** supplies independently calibrated biological changes, such as heartbeats or aging stages.
+3. **Sandwich $S_X$:** supplies independently calibrated chemical changes, such as decay stages or consumption marks.
+4. **Cameras:** record images and detector-cell identities. Cell identity is hardware data, not an angle.
+5. **Transmitter, receiver, and reflector/transponder:** emit, receive, and return identifiable signals. A transponder may have a nonzero, possibly variable, programmed delay.
+6. **Ledger:** stores all records without requiring a global order.
+7. **Released test objects and contact sensors:** added when local forcing is tested.
+8. **Camera-mount encoders, hull fiducials, gyros, and internal opposite-loop signal circuits:** added only when camera motion or rotation must be distinguished.
+9. **Local calibrated baselines and crossing fiducials:** added for material-probe speed comparisons.
+10. **Paired-outcome apparatus:** added for setting/outcome experiments.
+11. **Two-path recombination and phase apparatus:** added for interference experiments.
+
+### 2.2 Local ledger rows
+
+A local row may contain
+
+$$
+(\text{run},\ \text{ship},\ \text{row},\ \text{preparation},\
+c,h,s,\ \text{camera records},\ \text{signal records},\
+\text{setting/outcome records}),
+$$
+
+where $c,h,s$ are clock, person, and sandwich marks. The row index is a bookkeeping device. A coincidence means occurrence in the same local row or at the same locally identified contact event; it is not global simultaneity.
+
+A signal identifier contains
+
+$$
+(\text{run},\ \text{channel},\ \text{emitter},\ \text{serial},\
+\text{emission row},\ \text{relay history}).
+$$
+
+A reception record must identify the received signal, the receiving row, and any known transponder delay. Multiple receptions of one emission are retained as a relation, not collapsed into a function.
+
+### 2.3 Information classes
+
+For each experiment, the following are separately listed:
+
+- local records available to each participant;
+- records exchanged or later shared;
+- information deliberately forgotten by a proposed compression;
+- information unavailable to each participant;
+- admitted operational and model assumptions;
+- alternative explanations compatible with the same records.
+
+---
+
+## EXP-01 — Local processes, coincidence, ordering, and repetition
+
+**Participants and operations.** $A$ and $B$ independently count clock, person, and sandwich repetitions. No cross-ship comparison is initially allowed.
+
+**Stipulated observations and local records [S].** One ledger on $A$ contains:
+
+| Row | Clock $c$ | Heartbeat $h$ | Sandwich stage $s$ |
+|---:|---:|---:|---|
+| 1 | 1 | 1 | fresh |
+| 2 | 2 | 2 | fresh |
+| 3 | 3 | 2 | stale |
+| 4 | 4 | 3 | eaten |
+
+A repetition protocol may compare operation words such as $\sigma_C^p$ and $\sigma_S^q$ at common local marks.
+
+**Shared or exchanged records.** None initially. Complete ledgers may later be compared without imposing a common time coordinate.
+
+**Experimental demand.** Preserve local coincidence, local record order, process ratios, and any disagreement among independently calibrated processes. Determine whether repetition comparisons support a common additive arithmetic.
+
+**Information deliberately forgotten.** Mechanisms of the three processes, absolute durations, and any proposed privileged “true time.”
+
+**Information unavailable.** The remote ship’s internal state, whether any process is intrinsically uniform, and exact real-valued ratios from finitely many comparisons.
+
+**Admitted assumptions.** Stable event identity, reliable inscription, well-defined local coincidence, and repeatable process steps where repetition is invoked. No-crossing and Archimedean demands are separate, explicitly tested idealizations, not finite-record theorems.
+
+**Alternative explanations.** Clock drift, sleep or tachycardia, nonuniform sandwich decay, different local units, or a common scaling of all local processes. Agreement between person and sandwich can isolate the clock as an outlier but does not identify a physical cause.
+
+---
+
+## EXP-02 — Emission, reception, reflection, identification, and reciprocal observation
+
+**Participants and operations.** $A$ emits $\alpha_1$; $B$ receives and either immediately reflects it or returns it after a declared transponder delay. Cameras on both ships retain their reciprocal image streams.
+
+**Stipulated observations and local records [S].**
+
+- $A$: emission $\alpha_1$ at $a_1=1$; return at $a_2=5$.
+- $B$: reception at $b_1=10$; immediate reflection at $b_1=10$ in the passive case, or retransmission at $b_2=11$ in the active-transponder case.
+- Signal arrows: $a_1\to b_1$ and $b_1\to a_2$, with the delayed case replacing $b_1$ by $b_2$ on the return arrow.
+
+**Shared or exchanged records.** Emission/reception matchings and later camera ledgers. No remote event between $a_1$ and $a_2$ is supplied to $A$.
+
+**Experimental demand.** Determine what a round trip establishes about remote ordering and what it does not establish about remote simultaneity.
+
+**Information deliberately forgotten.** External trajectories, propagation media, distances, and any externally supplied timing of $b_1$.
+
+**Information unavailable.** To $A$: which event on $B$, if any, should be called simultaneous with an intermediate row such as $a=3$. To $B$: $A$’s unshared intermediate rows.
+
+**Admitted assumptions.** Reliable signal identification, recorded emission before corresponding reception, and acyclicity if signal arrows are used to form a partial order. Immediate reflection is a separate protocol from transponder retransmission.
+
+**Alternative explanations.** Different remote process rates, transponder latency, propagation-channel delay, or alternative radar simultaneity conventions. The defensible echo bound is $a_1\prec b_1\prec a_2$ when the causal arrow assumptions are admitted; a unique remote simultaneity assignment is not observed.
+
+---
+
+## EXP-03 — Stationary and nonstationary comparison, calibration, and comparator disagreement
+
+**Participants and operations.** $A$ emits equally spaced pulses and records returns; $B$ performs the reciprocal protocol. Clock, person, and sandwich intervals are recorded at every emission and return.
+
+**Stipulated observations and local records [S].**
+
+Stable table:
+
+| $n$ | Emission $a_n$ | Return $a'_n$ | Delay $a'_n-a_n$ |
+|---:|---:|---:|---:|
+| 1 | 0 | 4 | 4 |
+| 2 | 2 | 6 | 4 |
+| 3 | 4 | 8 | 4 |
+| 4 | 6 | 10 | 4 |
+
+Nonstationary table:
+
+| $n$ | Emission $a_n$ | Return $a'_n$ | Delay $a'_n-a_n$ |
+|---:|---:|---:|---:|
+| 1 | 0 | 4 | 4 |
+| 2 | 2 | 8 | 6 |
+| 3 | 4 | 12 | 8 |
+| 4 | 6 | 16 | 10 |
+
+In a separate calibration example, unit emission intervals give $k_{AB}=3$ and $k_{BA}=2$. Another unit-choice example gives $k_{AB}=2$ and $k_{BA}=1/2$.
+
+**Shared or exchanged records.** Directed emission/reception maps, finite interval ratios, local process ratios, and reciprocal radar records.
+
+**Experimental demand.** Compare intervals, test stability, calibrate common units where justified, and preserve disagreements among comparators.
+
+**Information deliberately forgotten.** The remote clock unit and any decomposition of delay into distance, motion, channel latency, and transponder latency.
+
+**Information unavailable.** Whether $K=1$ by itself certifies stationarity, whether a channel is reciprocal, and whether all untested processes share a common rate.
+
+**Admitted assumptions.** Affine directed maps only over records where affinity has been tested. Common calibration only when the corresponding process-ratio identities hold. Radar midpoint coordinates, if used, are conventions.
+
+**Alternative explanations.** Receding or approaching motion, changing channel delay, active transponder programming, noninertial interpolation, local clock drift, or common scaling of all tested local processes.
+
+---
+
+## EXP-04 — Directed affine maps, reciprocal records, closed loops, and relays
+
+**Participants and operations.** $A$, $B$, and optionally $C$ or repeated preparations of $A,B$. Directed maps $F_{ij}$ are composed along actual signal paths and compared with direct paths.
+
+**Stipulated observations and local records [S].** In an affine single-channel model,
+
+$$
+F_{ij}(x)=R_{ij}x+b_{ij}.
+$$
+
+A three-configuration example uses symmetric records $S_{12}=3$, $S_{13}=4$, $S_{23}=5$, and alternative antisymmetric loop records
+
+$$
+\Omega_{123}\in\{0,1,2,3\}.
+$$
+
+Direct and relayed maps are retained separately. On an incomplete four-cycle, the quantity $W_{12}+W_{23}+W_{34}+W_{41}$ is retained even though no triangle exists.
+
+**Shared or exchanged records.** All directed maps used in a comparison, their domains, relay histories, loop compositions, and reciprocal delays.
+
+**Experimental demand.** Reconstruct symmetric and antisymmetric comparison readouts, test path dependence, and compare direct with relayed signals.
+
+**Information deliberately forgotten.** Intermediate comparisons in an endpoint-only compression, local clock origins, and channel identities when a single-channel model is imposed.
+
+**Information unavailable.** Whether an unrecorded relay exists, whether all cycles are triangle-generated, and whether relay dominance holds without being tested.
+
+**Admitted assumptions.** Exact slope consistency $R_{ij}R_{jk}=R_{ik}$ for the normalized affine model, common process calibration for numerical $R_{ij}$, and single-channel maps. The relay-dominance inequality is an additional experimental demand.
+
+**Alternative explanations.** Non-Archimedean process arithmetic, nonexact rate groupoids, multipath propagation, nonstationarity, channel-dependent maps, or pairwise back-reaction between preparations.
+
+---
+
+## EXP-05 — Cameras, detector cells, rotation, and directional observations
+
+**Participants and operations.** $A$ tracks $B$ while retaining camera identity, timestamp, detector cell $q$, and process mark. Optional camera-pose, hull-attitude, gyro, and opposite-loop records are added.
+
+**Stipulated observations and local records [S].** Four model classes can generate the same sequence $q_1,q_2,q_3$:
+
+1. transverse relative motion;
+2. ship rotation;
+3. camera-mount motion;
+4. subpixel motion that crosses, or fails to cross, a cell boundary.
+
+**Shared or exchanged records.** Image streams, cell identities, calibration tables, camera-to-hull pose, hull attitude, and range history when available.
+
+**Experimental demand.** Determine what follows from cell equality and inequality, and what additional records distinguish the four cases.
+
+**Information deliberately forgotten.** Pixel addresses in an earlier scalar compression, exact angular footprints, and unrecorded camera motion.
+
+**Information unavailable.** Exact directions, angular displacement from cell changes alone, absolute motion, and transverse speed from bearing change alone.
+
+**Admitted assumptions.** Stable detector hardware for cell-identity comparisons. Angular comparison requires optical calibration and camera orientation. Finite rotation and acceleration readings are resolution-bounded.
+
+**Alternative explanations.** Source motion, hull rotation, mount motion, calibration drift, or finite-resolution artifacts. Camera-to-hull pose distinguishes camera motion from hull rotation; hull attitude or internal loop records are then needed to distinguish rotation from source bearing change; range is additionally required for transverse speed.
+
+---
+
+## EXP-06 — Supported accelerated preparation and optical-delay distortion
+
+**Participants and operations.** Supported ships compare clocks, people, sandwiches, and signal delays. The numerical record is a Rindler benchmark, not an operational observation.
+
+**Stipulated observations and local records [M].** In the benchmark
+
+$$
+ds^2=-(1+gx)^2dt^2+dx^2,\qquad N(x)=1+gx,
+$$
+
+fixed-$x$ processes satisfy $d\tau_i=N_i\,dt$. With $x_A=0$, $x_B=L$,
+
+$$
+T(L)=\frac{2}{g}\ln(1+gL)
+=2L-gL^2+\frac{2}{3}g^2L^3+O(L^4).
+$$
+
+**Shared or exchanged records.** Affine clock-comparison maps, normalized delay tables, local proper delays $N_A T_{AB}$ and $N_B T_{AB}$, and ruler-separation records if admitted.
+
+**Experimental demand.** Reproduce unequal clock comparisons, local process agreement, stationary affine maps, a symmetric normalized delay table, and a negative quadratic residual without curvature.
+
+**Information deliberately forgotten.** The distinction between ruler distance and optical or normalized-delay distance.
+
+**Information unavailable.** Curvature, tidal deviation, or a unique physical interpretation of the residual.
+
+**Admitted assumptions.** Rindler geometry only as a flat countermodel, with $N_A=1$ for the displayed expansion. Raw local proper delays are not asserted to be symmetric.
+
+**Alternative explanations.** Flat acceleration, position-dependent lapse, optical distortion, ruler/optical conflation, or genuine curvature in a different model.
+
+---
+
+## EXP-07 — Release, local free fall, and transverse inertial flyby
+
+**Participants and operations.** Both ships release internal test objects and propulsion, then exchange signals and camera records.
+
+**Stipulated observations and local records [S,M].** Internal test objects remain at rest relative to the cabins to instrument resolution. In a flat benchmark, $A$ rests at the origin and $B$ moves on $(x,y)=(vt,b)$. The exact directed comparison is
+
+$$
+F(\tau)=\gamma\tau+\sqrt{\gamma^2v^2\tau^2+b^2}.
+$$
+
+For $v=3/5$, $\gamma=5/4$, $b=3$,
+
+$$
+F(\tau)=\frac54\tau+\frac34\sqrt{\tau^2+16},
+$$
+
+and at $\tau=-4,0,4$ the values are $-5+3\sqrt2$, $3$, and $5+3\sqrt2$.
+
+**Shared or exchanged records.** Full directed signal maps, round trips, camera cells, and local accelerometer records.
+
+**Experimental demand.** Test whether local unforcedness implies affine mutual comparison and determine what scalar round trips forget.
+
+**Information deliberately forgotten.** Arrival direction, handedness, image orientation, and trajectory components in a scalar-only compression.
+
+**Information unavailable.** Exact zero proper acceleration, absence of tides, and uniqueness of the trajectory from scalar delays.
+
+**Admitted assumptions.** Flat inertial geometry only for the numerical benchmark; finite accelerometer resolution for operational claims.
+
+**Alternative explanations.** Flat transverse motion, a forced radial trajectory with the same range history, rotation, or propagation-channel effects.
+
+---
+
+## EXP-08 — Separation, reunion, and unequal accumulated histories
+
+**Participants and operations.** Ships separate and reunite. Clocks, people, sandwiches, cameras, resets, replenishments, and preparation changes are inspected.
+
+**Stipulated observations and local records [S].** At reunion, $A$ records one year of internal changes and $B$ one hour: the occupant and sandwich records agree with each ship’s own clock. A second benchmark has two preparations with the same endpoint comparison factor $1$, but accumulated clock records $\tau_A=5$, $\tau_B=4$ in one preparation and equal accumulated records in the other.
+
+**Shared or exchanged records.** Both complete local histories, reciprocal camera streams, reunion coincidences, process interventions, and cumulative increments.
+
+**Experimental demand.** Reconcile unequal histories without an external time container, and determine whether endpoint directed factors determine reunion discrepancies.
+
+**Information deliberately forgotten.** The black-hole label, distances, trajectories, and all external geometric descriptions.
+
+**Information unavailable.** A privileged global duration, intermediate comparison maps from endpoint totals alone, and process rates from final preparations alone.
+
+**Admitted assumptions.** Stable process identities and calibrated local increments. Resets, replenishment, and other jumps must be retained when present.
+
+**Alternative explanations.** Different path histories, process-preparation histories, discrete interventions, or common local rescaling. Unequal path durations obstruct a single unit-speed endpoint potential, not the consistency of the records.
+
+---
+
+## EXP-09 — Initially comoving preparations and tidal comparisons
+
+**Participants and operations.** $A$ and $B$ are released with acceleration, rotation, and relative radial/transverse motion bounded by instrument resolution. Preparations are repeated at different separations and directions.
+
+**Stipulated observations and local records [S].** The illustrative response table is summarized by
+
+$$
+R(x,y,z)=(2x+y,\ x,\ -z).
+$$
+
+It includes
+
+$$
+R(1,0,0)=(2,1,0),\quad
+R(0,1,0)=(1,0,0),\quad
+R(0,0,1)=(0,0,-1),
+$$
+
+with sums, differences, and scalings used to test additivity. A separate scalar record gives squared separations $(q_0,q_1,q_2)=(4,4,1)$ at three equally spaced protocol times.
+
+**Shared or exchanged records.** Ranging, camera direction, local acceleration and rotation bounds, preparation labels, and all repeated response tables.
+
+**Experimental demand.** Test the flat initially comoving continuation, determine whether one scalar tidal comparison suffices, and construct finite flat-model obstructions.
+
+**Information deliberately forgotten.** Transverse response components in a scalar contraction, and unrecorded preparation or calibration differences.
+
+**Information unavailable.** Exact zero initial velocity, exact zero acceleration, a unique tidal interpretation, or the full curvature tensor.
+
+**Admitted assumptions.** A stated simultaneity/comparison protocol for $q$, common fixed calibration, and linear response only after sums and scalings have tested it. Three independent preparations determine a linear vector response; six are required for a general symmetric scalar quadratic response.
+
+**Alternative explanations.** Residual initial velocity, hidden force, noninertial timing, calibration drift, optical warping, or curvature. The displayed $q$ record has second difference $-3$ and rejects the stipulated flat inertial model, not every flat force/clock representation.
+
+---
+
+## EXP-10 — Large relative motion, material probes, and sequential relays
+
+**Participants and operations.** Ships measure one another and a material probe using local baselines $D$ and crossing timestamps. A third ship or repeatable preparation supplies sequential collinear comparisons.
+
+**Stipulated observations and local records [S,M].** A material-probe example uses
+
+$$
+v=\frac35,\qquad u=\frac35,\qquad w=\frac{15}{17},
+$$
+
+so ordinary addition predicts $6/5$, not $15/17$. In a reciprocal collinear signal example, $\beta=3/5$ gives $k=2$ in both directions. Two sequential preparations give
+
+$$
+k_{AB}=2,\qquad k_{BC}=2,\qquad k_{AC}=4,
+$$
+
+and hence
+
+$$
+\beta_{AC}=\frac{4^2-1}{4^2+1}=\frac{15}{17}.
+$$
+
+**Shared or exchanged records.** Local crossing timestamps, baseline calibrations, directed signal marks, and the distinction between an actual sequential relay and a direct $A\to C$ signal.
+
+**Experimental demand.** Defeat additive velocity comparison and identify the smallest composition readout that works for sequential relays.
+
+**Information deliberately forgotten.** Channel type, propagation medium, directional components, and any assumption that direct triangle comparisons equal relay products.
+
+**Information unavailable.** A universal propagation bound from finitely tested probes and channels.
+
+**Admitted assumptions.** Reciprocal collinear inertial preparations for the numerical signal example and channel independence only where tested. One-way speeds require a synchronization convention.
+
+**Alternative explanations.** Galilean composition, a bounded law restricted to one probe sector, channel-dependent propagation, preferred-frame models, or nonstandard synchronization.
+
+---
+
+## EXP-11 — Direction-dependent composition and attitude
+
+**Participants and operations.** Ships undergo ordered noncollinear preparations while camera and internal directional records are retained.
+
+**Stipulated observations and local records [M].** Two $90^\circ$ rotations about $x$ and $y$ act on $n_0=e_z$:
+
+$$
+P_yP_xn_0=-e_y,\qquad P_xP_yn_0=e_x.
+$$
+
+With camera reference $c=e_z$, both scalar projections $c\cdot n$ vanish.
+
+**Shared or exchanged records.** Ordered preparation labels, directional vectors or attitude frames, camera pose, and resulting internal directions.
+
+**Experimental demand.** Determine whether scalar comparison factors retain order-dependent directional distinctions and identify the minimal directional lift.
+
+**Information deliberately forgotten.** Vector attitude and preparation order in a scalar-only record.
+
+**Information unavailable.** A physical Wigner rotation or Thomas precession from matrix noncommutation alone, without an attitude observation.
+
+**Admitted assumptions.** The stipulated rotation or boost model for arithmetic. One direction requires a vector record; transport of a laboratory requires an oriented frame.
+
+**Alternative explanations.** Camera movement, hull rotation, coordinate-map noncommutation, or an actual measured attitude transport.
+
+---
+
+## EXP-12 — Bell settings, outcomes, and context-dependent finite tables
+
+**Participants and operations.** A source supplies paired carriers. $A$ independently selects $x\in\{0,1\}$ and $B$ selects $y\in\{0,1\}$. Outcomes $a,b\in\{0,1\}$ are recorded. Records are later joined by trial identity.
+
+**Stipulated observations and local records [S].** Local rows are $(k,\tau_{A,k},x_k,a_k)$ and $(k,\tau_{B,k},y_k,b_k)$. The shared count table is $N(x,y,a,b)$, with sixteen nonnegative integer entries.
+
+For each setting pair, PR-compatible pairs satisfy $a\oplus b=xy$. The isotropic family has probabilities
+
+$$
+p_\eta(a,b\mid x,y)=
+\begin{cases}
+(1+\eta)/4,&a\oplus b=xy,\\[2pt]
+(1-\eta)/4,&a\oplus b\ne xy.
+\end{cases}
+$$
+
+Thus $\eta=1$ is the PR table, $\eta=3/4$ gives full-support counts $(7,1,1,7)$ or $(1,7,7,1)$ out of $16$, and $\eta=3/5$ gives full-support counts $(4,1,1,4)$ or $(1,4,4,1)$ out of $10$. All one-party marginals are $1/2$.
+
+**Shared or exchanged records.** The reunited trial-paired table and any independently established spacelike-separation record.
+
+**Experimental demand.** Decide whether four locally consistent context tables are marginals of one common nonnegative assignment $(a_0,a_1,b_0,b_1)$.
+
+**Information deliberately forgotten.** Unchosen settings and all counterfactual outcomes in an ordinary empirical record.
+
+**Information unavailable.** A joint sample of all four settings on one trial, setting independence of any hidden variable, a physical mechanism, and a Hilbert-space representation.
+
+**Admitted assumptions.** Reliable trial pairing and setting/outcome identities. No-signaling is read from the tables. Setting independence and Bell-local factorization are additional assumptions for physical interpretation, not properties proved by the counts.
+
+**Alternative explanations.** Contextual assignments, setting-dependent models, nonlocal models, signed weights, generalized probabilistic models, or quantum-realizable models where applicable. The PR table itself is not quantum-realizable in standard finite-dimensional quantum mechanics.
+
+---
+
+## EXP-13 — Observation weights, normalization, square roots, and signed residuals
+
+**Participants and operations.** An analyst receives normalized and unnormalized observation weights and the full context tables of EXP-12.
+
+**Stipulated observations and local records [S].** A simple table is $p=(1/4,1/4,1/2)$, with root coordinates $(1/2,1/2,1/\sqrt2)$. Signed PR reconstructions use the sixteen deterministic assignments, classified by whether they satisfy $m=1$ or $m=3$ PR constraints, eight assignments of each kind.
+
+**Shared or exchanged records.** Complete weight tables, normalization conventions, and signed global tables where admitted.
+
+**Experimental demand.** Verify exact $L^1$-to-$L^2$ numerical identities, test alternative lifts, and quantify the minimum negativity required for exact signed reconstruction.
+
+**Information deliberately forgotten.** Signs, phases, contextual labels, and the distinction between positivity and linear marginal consistency.
+
+**Information unavailable.** A unique signed minimizer for arbitrary tables, a canonical physical negativity, or new experimental information from square roots alone.
+
+**Admitted assumptions.** The admissible class is normalized signed weights on the same sixteen assignments with exact contextual marginals.
+
+**Alternative explanations.** Positive context-split lifts, separate tables, alternative root lifts, or entirely different representation classes.
+
+---
+
+## EXP-14 — Independent and correlated composition and sequential operations
+
+**Participants and operations.** One lifted system is placed on each ship. Binary joint outcomes and sequential operations are recorded.
+
+**Stipulated observations and local records [S].** Three joint tables have the same uniform local marginals:
+
+- independent: every outcome has weight $1/4$;
+- correlated: $++$ and $--$ each have weight $1/2$;
+- anticorrelated: $+-$ and $-+$ each have weight $1/2$.
+
+On two states, reset maps satisfy $R_1R_0=R_1$ and $R_0R_1=R_0$. On three states, the permutations $(01)$ and $(12)$ have different compositions in the two orders.
+
+**Shared or exchanged records.** Full joint tables, operation words, preparations, and readouts.
+
+**Experimental demand.** Preserve correlations, distinguish independent from correlated composition, and represent order effects without assuming linearity or phases.
+
+**Information deliberately forgotten.** Joint correlations when only local marginals are retained, and intermediate operations in endpoint-only records.
+
+**Information unavailable.** Entanglement, a unique tensor-product theory, or complex amplitudes from noncommutation alone.
+
+**Admitted assumptions.** Bilinearity, product spanning, and local tomography only when a minimal tensor-product closure is claimed.
+
+**Alternative explanations.** Classical joint probability tables, generalized probabilistic composition, quantum tensor products, or noninvertible semigroup models.
+
+---
+
+## EXP-15 — Interference, signed alternatives, and phase-sensitive records
+
+**Participants and operations.** Two alternatives can be detected separately or recombined before detection with adjustable phase.
+
+**Stipulated observations and local records [S].**
+
+| Mode | Outcome weights |
+|---|---|
+| Separate | $P_A=1/2,\ P_B=1/2$ |
+| Combined, $\phi=0$ | $P_0=1,\ P_1=0$ |
+| Combined, $\phi=\pi$ | $P_0=0,\ P_1=1$ |
+| Combined, $\phi=\pi/2$ | $P_0=1/2,\ P_1=1/2$ |
+
+**Shared or exchanged records.** Preparation, path, recombiner, phase, and outcome tables.
+
+**Experimental demand.** Distinguish adding separate weights from combining alternatives before readout, and determine when signs or a second real component are required.
+
+**Information deliberately forgotten.** Sign or relative phase in the map $z\mapsto\|z\|^2$.
+
+**Information unavailable.** Unique amplitudes, an absolute global phase, or a mandatory complex scalar field.
+
+**Admitted assumptions.** Additive amplitude combination for the claimed model obstruction. Within that class, signed real amplitudes suffice for the $0,\pi$ rows, while the full table motivates a real two-component representation.
+
+**Alternative explanations.** Contextual readouts, nonlinear wave models, real-plane amplitudes, complex notation, or other coherent models. Numerical records are stipulated, not consequences of the representation.
+
+---
+
+## EXP-16 — Joint relativistic, tidal, and quantum records
+
+**Participants and operations.** Both ships carry the paired-outcome apparatus and undergo calibrated relative and tidal preparations. Local channels are tomographically calibrated in the model.
+
+**Stipulated observations and local records [M].** A background tidal record is $\mathcal E=\operatorname{diag}(2\kappa,-\kappa,-\kappa)$. Depolarizing parameters are $p_A=1/5$, $p_B=1/4$, so $s=(1-p_A)(1-p_B)=3/5$. With $\phi=\pi/3$,
+
+$$
+P(a,b\mid Z,Z)=\frac14(1+ab\,s),
+$$
+
+giving $(2/5,1/10,1/10,2/5)$, and
+
+$$
+P(a,b\mid X,X)=\frac14(1+ab\,s\cos\phi),
+$$
+
+giving two entries $13/40$ and two entries $7/40$.
+
+**Shared or exchanged records.** Proper-time and frame-transport records, tidal-preparation labels, local channel calibration, phase convention, and joint outcome tables.
+
+**Experimental demand.** Test whether the relativistic and quantum record classes can be preserved simultaneously. If compatible, identify the weakest additional cross-dependence that could discriminate joint models.
+
+**Information deliberately forgotten.** Tidal-preparation labels in an untagged quantum table, and all backreaction claims.
+
+**Information unavailable.** A quantum-gravity observation, a general joint obstruction, or an exact quantum-matter/geometric dynamics.
+
+**Admitted assumptions.** A classical relativistic background, valid local channels, and a shared phase calibration. A follow-up model may compare $M_0$: no residual tidal dependence after corrections, with $M_1$: $\phi_{\rm total}=\phi_{\rm SR}+\phi_{\rm frame}+\delta\kappa$.
+
+**Alternative explanations.** Calibration drift, a common cause correlated with $\kappa$, semiclassical backreaction, or a new coupling. A positive or null follow-up constrains only the stated model and resolution.
+
+---
+
+## 3. Coverage map
+
+- Local processes and ledgers: EXP-01–03.
+- Cameras and reciprocal observation: EXP-02, EXP-05.
+- Emission, reception, reflection, identification: EXP-02–04.
+- Coincidence, local ordering, intervals, calibration: EXP-01–04.
+- Stationary/nonstationary comparisons: EXP-03–07.
+- Reunion and unequal histories: EXP-08.
+- Direction and rotation: EXP-05, EXP-11.
+- Free fall, acceleration, and tides: EXP-06–09.
+- Multiple paths and additional participants: EXP-04, EXP-09–11.
+- Bell and finite weights: EXP-12–14.
+- Sequential operations, interference, and phase: EXP-14–15.
+- Joint realization: EXP-16.
+```
+
+`projection_obstruction_physics_core.md`
+
+```markdown
+# Projection Obstruction: Physics Core
+
+## 0. Status, notation, and reading rules
+
+This document combines and audits the mathematical content of the four historical records. It is organized by dependency, not by the order of discovery.
+
+Classifications:
+
+- **PROVED:** a complete argument is given here.
+- **CHECKED:** a finite calculation or explicit example is verified here.
+- **CONDITIONAL:** the conclusion holds under stated assumptions.
+- **ASSUMED:** an admitted operational or mathematical premise.
+- **CONJECTURE:** a precise unresolved proposition.
+- **REFUTED:** a counterexample defeats the stated claim.
+- **NOT DERIVED:** the desired conclusion has not been obtained.
+
+No claim is described as machine-checked. `CHECKED` refers only to arithmetic or finite enumeration displayed here.
+
+### Unified notation
+
+- $T_i$: ordered local mark set on ship $i$.
+- $\sigma_{i,X}$: repetition map for process $X$ on ship $i$.
+- $F_{ij}:T_i\to T_j$: directed physical signal map, with $i$ the emitter and $j$ the receiver. $F_{ji}$ is a different physical experiment, not generally $F_{ij}^{-1}$.
+- $K_{ij}=F'_{ij}$ where differentiable; $\bar K_{ij}$ is a finite interval ratio; $\rho_{ij}=1/K_{ij}$ is the received-to-emitted frequency ratio.
+- $R_i=F_{ji}\circ F_{ij}$: immediate-relay round-trip map.
+- $L(m)$: scalar round-trip delay at radar midpoint $m$, where that convention is admitted.
+- $R_{ij},S_{ij},W_{ij}$: multiplicative, symmetric, and antisymmetric stationary comparison readouts.
+- $p_C$: nonnegative contextual observation table; $q$: signed global weights.
+- $N(q)=\sum_{q_\lambda<0}|q_\lambda|$ and $\|q\|_1=1+2N(q)$ for normalized $q$.
+- $S=E_{00}+E_{01}+E_{10}-E_{11}$: CHSH combination.
+- GR metric signature is $(-,+,+,+)$. In the separate $1+1$ radar calculation, $Q=t^2-x^2$.
+- $\mathcal N(z)=\|z\|^2$: squared readout of an amplitude record.
+
+---
+
+# Part I — Primitive comparison
+
+## I.1 Records, witnessed distinction, coincidence, and ordering
+
+**T-P-01 — Non-privilege and echo bounds. [PROVED as record algebra]**
+
+A local ledger determines coincidences and a stipulated local record order; it does not select a privileged process. Two tables with the same row order can have different process increments, so order alone does not determine durations.
+
+For a signal chain $a\to b\to a'$, admitted causal ordering gives
+
+$$
+a\prec b\prec a'.
+$$
+
+It does not identify a unique event on $A$ simultaneous with $b$.
+
+**Admitted:** reliable event identity, local coincidence, signal identification, and acyclicity when a partial order is formed.
+
+**Not derived:** global simultaneity, an external time, a manifold, or metric durations.
+
+## I.2 Ordered repetitions and scalar arithmetic
+
+**T-P-02 — Archimedean ordered-repetition representation. [CONDITIONAL]**
+
+Let $G$ be a group of order-preserving bijections of a chain $(T,<)$. Demand:
+
+1. **No crossing/free action:** if $h(x)=x$ for one $x$, then $h=\mathrm{id}$.
+2. **Archimedean bound:** for $g,h>e$, there is $n\in\mathbb N$ with $g^n>h$.
+
+Order $g\ge h$ when $g(x)\ge h(x)$ for every $x$. These demands make $G$ an Archimedean bi-ordered group. Hölder’s theorem then gives an order-preserving group embedding
+
+$$
+c:G\hookrightarrow(\mathbb R,+),
+$$
+
+unique after choosing a positive unit. On an orbit, coordinates may be defined by $h(x_0)\mapsto c(h)$. Ratios are recovered by iteration cuts, for example
+
+$$
+\frac{c(g)}{c(h)}
+=
+\sup\left\{\frac pq:h^p(x)\le g^q(x),\ q>0\right\}.
+$$
+
+Commutation follows in this setting; it need not be postulated separately.
+
+**CM-P-01 — Non-Archimedean comparison group. [CHECKED]**
+
+On $\mathbb Z^2$ ordered lexicographically, take
+
+$$
+\sigma(m,n)=(m,n+1),\qquad P(m,n)=(m+1,n).
+$$
+
+These maps commute and satisfy no crossing, but $\sigma^k<P$ for every finite $k$. A representation with $c(\sigma)=1$ would require $k<c(P)$ for every $k$, impossible in $\mathbb R$. A two-component lexicographic representation is exact; forgetting a component destroys witnessed order.
+
+**Boundary.** Finite observations give only rational brackets and bounded no-crossing tests. Dense-orbit and completeness conditions are separate. Scalar arithmetic up to one unit choice is therefore a lift, not an observation of the continuum.
+
+## I.3 Calibration and comparator disagreement
+
+For process $X$ on two ships, define its cross-ship rate $R_{12}^{(X)}$ using the common ordered-repetition representation. Then
+
+$$
+\frac{R_{12}^{(X)}}{R_{12}^{(Y)}}
+=
+\frac{\rho_{XY}^{(1)}}{\rho_{XY}^{(2)}}.
+$$
+
+Consequently, one common cross-ship factor exists exactly when the corresponding internal process ratios agree on both ships. No clock needs to be privileged. Disagreement requires process-indexed rates rather than suppression of the discrepancy.
+
+**CM-P-02 — Common scaling. [CHECKED]**
+
+Uniformly rescaling every tested process on one ship leaves all internal ratios unchanged. Such scaling is invisible to the tested ensemble. It is not evidence for or against any particular physical cause.
+
+## I.4 Directed comparison, echo invariants, and relays
+
+**T-P-03 — Echo invariance and sequential composition. [PROVED]**
+
+For affine directed comparisons, let
+
+$$
+k_{AB}=\frac{\Delta b}{\Delta a},\qquad
+k_{BA}=\frac{\Delta a'}{\Delta b}.
+$$
+
+Under independent unit rescalings $a\mapsto\lambda a$, $b\mapsto\mu b$,
+
+$$
+k_{AB}\mapsto\frac\mu\lambda k_{AB},\qquad
+k_{BA}\mapsto\frac\lambda\mu k_{BA},
+$$
+
+so
+
+$$
+K=k_{AB}k_{BA}=\frac{\Delta a'}{\Delta a}
+$$
+
+is unit-invariant and measurable from the emitter’s ledger.
+
+Along an actual immediate sequential relay $A\to B\to C$,
+
+$$
+k_{AC}=k_{AB}k_{BC}.
+$$
+
+A direct $A\to C$ signal need not equal this product.
+
+**Audit boundaries.**
+
+- $F_{BA}\ne F_{AB}^{-1}$ in general; reciprocity is experimental.
+- $K=1$ implies stationarity only within the specified affine stationary model, not for arbitrary histories or transponders.
+- Statements such as $K>1$ meaning recession require the reciprocal collinear inertial model.
+
+## I.5 Complete stationary $(R,S,W)$ presentation
+
+Within a single-channel, exact-slope affine model,
+
+$$
+F_{ij}(x)=R_{ij}x+b_{ij},\qquad R_{ij}=\frac{a_j}{a_i}.
+$$
+
+Define
+
+$$
+d_{ij}=\frac{b_{ij}}{a_j},\qquad
+S_{ij}=\frac{d_{ij}+d_{ji}}2,\qquad
+W_{ij}=\frac{d_{ij}-d_{ji}}2.
+$$
+
+Then $S_{ij}=S_{ji}$, $W_{ij}=-W_{ji}$, and
+
+$$
+F_{ij}(x)=\frac{a_j}{a_i}x+a_j(S_{ij}+W_{ij}).
+$$
+
+Thus $(R,S,W)$ is lossless up to global scale and local clock origins. Origin shifts give
+
+$$
+W_{ij}\mapsto W_{ij}+h_j-h_i,
+$$
+
+while $R,S$ are unchanged. Cycle sums
+
+$$
+\Omega(\gamma)=\sum_{(i,j)\in\gamma}W_{ij}
+$$
+
+are origin-invariant. On a graph with $m$ edges, $n$ vertices, and $c$ components, $m-n+c$ independent cycle sums exhaust the origin-invariant $W$-content; triangles suffice only on triangle-generated graphs such as $K_n$.
+
+**T-P-04 — Loop readouts and relay coupling. [PROVED]**
+
+Reciprocal composition gives
+
+$$
+F_{ji}\circ F_{ij}(x)=x+2a_iS_{ij}.
+$$
+
+For a relay,
+
+$$
+E_{ijk}:=d_{ij}+d_{jk}-d_{ik}
+=\Delta^S_{ijk}+\Omega_{ijk},
+$$
+
+where
+
+$$
+\Delta^S_{ijk}=S_{ij}+S_{jk}-S_{ik}.
+$$
+
+If the additional experimental demand of relay dominance in both directions is imposed, then
+
+$$
+|\Omega_{ijk}|
+\le
+\min\{S_{ij}+S_{jk}-S_{ik},\
+S_{ij}+S_{ik}-S_{jk},\
+S_{jk}+S_{ik}-S_{ij}\}.
+$$
+
+For EXP-04, $(e_1,e_2,e_3)=(2,4,6)$, so $|\Omega_{123}|\le2$. All four values $0,1,2,3$ have the same symmetric records but different relay interpretations. Degenerate symmetric comparison forces $\Omega=0$ under this extra demand; $\Omega=0$ does not imply degeneracy.
+
+**Calibration boundary.** Under independent affine rescalings $\phi_i(x)=\alpha_i x+\beta_i$, $S,\Omega$ and quadratic readouts survive up to scale, but $R_{ij}$ can be erased. Common calibration is therefore an independent experimental ingredient, not a consequence of composition.
+
+## I.6 Quadratic reconstruction from symmetric records
+
+**T-P-05 — Exact bilinear lift. [PROVED]**
+
+Given nonnegative symmetric comparisons $D_{ij}$, choose a reference $o$ and define
+
+$$
+B^{(o)}_{ij}
+=
+\frac{D_{oi}^2+D_{oj}^2-D_{ij}^2}{2}.
+$$
+
+The exact inverse is
+
+$$
+D_{ij}^2=B_{ii}+B_{jj}-2B_{ij}.
+$$
+
+Changing reference changes $B$ by congruence but leaves every recovered $D_{ij}$ unchanged.
+
+For three distinct positive comparisons, the determinant has the exact factorization
+
+$$
+4\det B^{(1)}
+=
+(D_{12}+D_{13}+D_{23})
+(D_{12}+D_{13}-D_{23})
+(D_{12}+D_{23}-D_{13})
+(D_{13}+D_{23}-D_{12}).
+$$
+
+Hence:
+
+- $\det B=0$ corresponds to additive degeneracy;
+- $\det B>0$ corresponds to strict triangle inequalities and forces two components in a sum-of-squares realization;
+- $\det B<0$ obstructs every sum-of-squares realization, although a difference-of-squares realization may exist.
+
+The sign is reference- and common-unit-invariant. The determinant alone is lossy: it does not recover scale or configuration.
+
+### Incremental admission and degeneracy
+
+For a nonsingular retained table $B_A$, the residual for a new ship is
+
+$$
+\rho_k=B_{kk}-u_k^TB_A^{-1}u_k.
+$$
+
+Its sign determines whether the existing representation survives, gains a positive component, or gains a negative component. For $B_3=\operatorname{diag}(9,16)$ and $u=(9,16)^T$, the EXP-09-style examples give $\rho=0,1,-1$ respectively.
+
+**CM-P-03 — Hidden null obstruction. [CHECKED]**
+
+Use the base $(D_{12},D_{13},D_{23})=(3,4,5)$. Ships $4$ and $5$ have
+
+$$
+(D_{14}^2,D_{24}^2,D_{34}^2)=(25,16,9),
+$$
+
+$$
+(D_{15}^2,D_{25}^2,D_{35}^2)=(25,16,73).
+$$
+
+Each has zero diagonal residual against the base. Yet $D_{45}^2=62$ differs from the predicted $64$, giving cross-residual $\delta_{45}=1$ and a $2\times2$ residual block with determinant $-1$. Joint admission requires two further components, one positive and one negative. Independent redundancy does not imply joint redundancy.
+
+**T-P-06 — Signature boundary. [CONDITIONAL]**
+
+Degeneracy-safe elimination must retain deferred configurations and cross-residuals. A zero diagonal residual alone does not certify permanent redundancy. The final quadratic signature $(p,q)$ is independent of reference and admission order by Sylvester’s law; the deferred set itself can be order-dependent. $(p,q)$ is a property of the flat quadratic representation, not a physical spacetime signature or curvature certificate.
+
+## I.7 Recognition, projection fibers, and recoverability
+
+**T-P-07 — Recoverability criterion. [PROVED]**
+
+Let $R$ be retained records and $X$ a candidate object. $X$ is removable as an independent primitive exactly when there is a reconstruction map $F$ with
+
+$$
+X=F(R)
+$$
+
+for every admissible model. Equivalently, agreement on $R$ forces agreement on $X$. A collision consists of two admissible models with the same $R$ but different $X$; it proves that forgetting $X$ loses a distinction.
+
+Minimal adequate presentation is therefore relative to:
+
+1. the distinctions to be preserved;
+2. the admissible model class;
+3. the permitted reconstruction operations.
+
+Recognition and equivalence require explicit relabeling or gauge maps. Absence of a witnessed distinction does not establish identity.
+
+---
+
+# Part II — Special relativity
+
+## II.1 Finite operational results
+
+### Nonaffine comparisons of unforced ships
+
+**T-SR-01 — Transverse countermodel. [CHECKED; affine necessity REFUTED]**
+
+In a flat benchmark, $A$ rests at the origin and $B$ moves on $(x,y)=(vt,b)$. The exact directed comparison is
+
+$$
+F(\tau)=\gamma\tau+\sqrt{\gamma^2v^2\tau^2+b^2}.
+$$
+
+For $v=3/5$, $\gamma=5/4$, $b=3$, values at $\tau=-4,0,4$ are
+
+$$
+-5+3\sqrt2,\qquad 3,\qquad 5+3\sqrt2.
+$$
+
+The second difference is
+
+$$
+(5+3\sqrt2)-2(3)+(-5+3\sqrt2)
+=6(\sqrt2-1)\ne0.
+$$
+
+Thus two unforced ships can have nonaffine scalar signal comparisons in flat spacetime. Scalar round trips also forget bearing, handedness, image orientation, and force-versus-transverse distinctions.
+
+### Complete scalar inertial benchmark
+
+**T-SR-02 — Exact quadratic delay law and finite test. [CONDITIONAL on flat inertial model]**
+
+Let $b\ge0$ be the impact separation and $t_*$ the closest-approach time. Then
+
+$$
+L(m)=2\sqrt{b^2+v^2(m-t_*)^2},
+$$
+
+so
+
+$$
+Q(m):=\frac{L(m)^2}{4}
+=b^2+v^2(m-t_*)^2
+=Am^2+Bm+C.
+$$
+
+Three noiseless samples determine $A,B,C$. Additional samples must have zero third divided differences. Realizability by this $L$-record requires
+
+$$
+0\le A<1,
+$$
+
+and, if $A>0$,
+
+$$
+t_*=-\frac{B}{2A},\qquad
+b^2=C-\frac{B^2}{4A}\ge0.
+$$
+
+If $A=0$, then $B=0$ and $C=b^2\ge0$.
+
+For a centered transverse trajectory, the directed comparison can be written
+
+$$
+F(e)=\gamma e+\sqrt{\gamma^2v^2e^2+b^2},
+$$
+
+hence
+
+$$
+(F(e)-\gamma e)^2-\gamma^2v^2e^2=b^2.
+$$
+
+General directed and reciprocal records must satisfy shared-parameter hyperbolic constraints. Joint realizability is an algebraic feasibility problem, not merely a collection of local derivative identities.
+
+**Counterexamples.**
+
+- $Q(m)=1+4m^2$ is quadratic but has $A=4$, forcing $v=2$ outside the subluminal class.
+- A quadratic with positive sampled values but $C-B^2/(4A)<0$ has no real impact parameter.
+- Individually valid $L$ and $F$ records can require different closest-approach vertices, Lorentz factors, or clock offsets.
+
+**Boundary.** Finite realizability does not certify that the actual ships were unforced: noninertial worldlines can interpolate finitely many records.
+
+### Stationary-point identity and its replacement
+
+**T-SR-03 — Correctly paired identity. [PROVED within the centered model]**
+
+At $m=t_*$ with $b>0,v>0$,
+
+$$
+L(t_*)=2b,\qquad L''(t_*)=\frac{2v^2}{b},
+$$
+
+so $LL''=4v^2$. The paired emission is $e_*=t_*-b$, where $F'(e_*)=1/\gamma$. Therefore
+
+$$
+LL''=4\left(1-F'(e_*)^2\right).
+$$
+
+Evaluating $F'$ at $t_*$ instead is incorrect. The collinear cusp $b=0$ and trivial $v=0$ sector require separate treatment.
+
+Finite difference quotients for this identity are generally biased. The stronger algebraic quadratic/hyperbolic laws have exact finite counterparts and should replace, rather than discretize, the derivative identity.
+
+## II.2 Doppler, radar comparison, and composition
+
+For a constant reciprocal collinear comparison $k$, radar midpoint coordinates give
+
+$$
+\frac{\Delta T_A}{\Delta b}
+=\frac12(k+k^{-1})\ge1,
+$$
+
+with equality only at $k=1$. This is an identity of the convention under its assumptions, not a derivation of reciprocity.
+
+In the reciprocal collinear inertial model,
+
+$$
+k=\sqrt{\frac{1+\beta}{1-\beta}},\qquad
+\beta=\frac{k^2-1}{k^2+1},\qquad
+\gamma=\frac{k+k^{-1}}2.
+$$
+
+For $\beta=3/5$, $k=2$. Two actual sequential relays yield $k_{AC}=4$ and $\beta_{AC}=15/17$. Defining $\chi=\ln k$ gives additive composition $\chi_{AC}=\chi_{AB}+\chi_{BC}$. Only after this role is established need $\chi$ be called rapidity.
+
+## II.3 Conditional moving-comparison transformation
+
+**T-SR-04 — Transformation family. [CONDITIONAL]**
+
+Adopt:
+
+1. repetition/homogeneity sufficient to make comparison maps affine;
+2. standard configuration and common origin;
+3. reciprocity and spatial isotropy;
+4. composition closure;
+5. causal branch and standard normalization;
+6. where used, an invariant finite signal speed.
+
+Then
+
+$$
+x'=\gamma(v)(x-vt),\qquad
+t'=\gamma(v)(t-\kappa vx),\qquad
+\gamma(v)=\frac1{\sqrt{1-\kappa v^2}},
+$$
+
+and
+
+$$
+u'=\frac{u-v}{1-\kappa uv}.
+$$
+
+An invariant speed $c$ fixes $\kappa=1/c^2$, yielding the conventional Lorentz form.
+
+**Weakest retained caveat.** Preservation of straight lines alone does not force affinity: projective maps supply a counterexample. The repetition/homogeneity demand is essential.
+
+**Surviving alternatives and freedoms.**
+
+- $\kappa=0$: additive/Galilean comparisons;
+- $\kappa<0$: another algebraic branch, excluded only after causal demands;
+- origin and unit changes;
+- nonstandard synchronization;
+- preferred-frame representations compatible with two-way records;
+- channel-dependent propagation when universality is not stipulated;
+- conformal rescalings if only null directions are retained.
+
+## II.4 Quadratic invariant and its fiber
+
+In null coordinates $p=t+x$, $q=t-x$, a normalized boost gives
+
+$$
+p'=\lambda p,\qquad q'=\lambda^{-1}q.
+$$
+
+Thus $pq$ is invariant and
+
+$$
+Q=t^2-x^2
+$$
+
+is indefinite, with arbitrary overall normalization. It agrees with the radar product $du\,dv$ under the chosen convention.
+
+**CM-SR-01 — Invariant-only collision. [CHECKED]**
+
+The records $(t,x)=(4,0)$ and $(5,3)$ both have $Q=16$, but different $(p,q)$. Retaining only $Q$ therefore forgets signal records and boost/sector information. Null records make the loss even stronger.
+
+## II.5 Accumulated histories and direction
+
+Endpoint directed factors do not determine accumulated records. For a process $Q$,
+
+$$
+Q_i^R-Q_i^0
+=
+\int r_i(\text{state})\,d\tau_i+\sum_kJ_{ik},
+$$
+
+where $J_{ik}$ includes resets or replenishment. Different histories can have the same endpoint factor and different accumulated increments. If only the final discrepancy is wanted, the smallest sufficient extra record is the cumulative signed increment for each process, including jumps. Prediction requires the relevant histories.
+
+Noncollinear preparations can be order-dependent. Scalar projections can collide: the two EXP-11 outcomes both have $c\cdot n=0$. One direction needs a vector; transporting a laboratory needs an attitude frame. Coordinate noncommutation alone does not measure a physical Wigner rotation.
+
+## II.6 Minkowski reconstruction: finite versus continuum
+
+**T-SR-05 — Conditional reconstruction. [CONDITIONAL]**
+
+For real vector spaces of dimension at least three, nondegenerate Lorentzian forms with the same null cone are proportional. Identifying the timelike side fixes the sign of the proportionality. Thus light propagation determines a conformal class, not a scale.
+
+Calibrated clocks satisfying
+
+$$
+d\tau^2=-\frac1{c^2}\eta_{\mu\nu}dx^\mu dx^\nu
+$$
+
+on a sufficiently rich set of timelike directions determine the quadratic form and hence, by polarization,
+
+$$
+\eta(u,v)=\frac12\bigl(Q(u+v)-Q(u)-Q(v)\bigr).
+$$
+
+Affine inertial structure, light cones, and clocks therefore reconstruct $(\mathbb A^4,\eta,\nabla^\eta)$ up to Poincaré equivalence and units within the stated continuum model.
+
+**Scale collision.** $g$ and $4g$ have the same null cone and, in constant coordinates, the same flat connection, but different proper times.
+
+**Local/global boundary.** $R=0$ gives local flatness, not global Minkowski spacetime. Flat quotients can have nontrivial topology or holonomy, and flat incomplete open subsets exist. Connectedness, simple connectedness, and geodesic completeness form a sufficient global hypothesis for the standard flat developing-map conclusion.
+
+**Not derived.** Lorentzian geometry from two ships alone, universal signal behavior, global topology, or physical dynamics.
+
+---
+
+# Part III — General relativity
+
+## III.1 Five evidential levels
+
+| Level | Content retained here |
+|---|---|
+| 1. Observational data | Stipulated process, signal, camera, acceleration, rotation, and tidal records |
+| 2. Finite mathematical reconstruction | Echo invariants, $(R,S,W)$, quadratic signatures, scalar inertial feasibility, CHSH-type obstructions |
+| 3. Continuum assumptions | Smooth manifold, rich causal curves, differentiability, complete trajectory families |
+| 4. Geometric reconstruction | Conformal, projective, Weyl, metric-compatible, and Levi-Civita structures |
+| 5. Physical dynamics | Matter equations, source coupling, propagation laws, and Einstein’s equation |
+
+No argument is allowed to promote a result from one level to the next silently.
+
+## III.2 Acceleration and optical distortion are not curvature
+
+**T-GR-01 — Flat Rindler benchmark. [CHECKED]**
+
+For
+
+$$
+ds^2=-(1+gx)^2dt^2+dx^2,\qquad N(x)=1+gx,
+$$
+
+fixed-$x$ processes obey $d\tau_i=N_i\,dt$, giving unequal constant clock comparisons and exact affine stationary maps. For $x_A=0$, $x_B=L$,
+
+$$
+T(L)=\frac{2}{g}\ln(1+gL)
+=2L-gL^2+\frac23g^2L^3+O(L^4).
+$$
+
+The leading residual $T(L)-2L=-gL^2$ is negative although the benchmark is flat. Raw local proper delays are $N_A T_{AB}$ and $N_B T_{AB}$ and are not generally symmetric.
+
+The lost distinction is between ruler distance $d\ell=dx$ and optical normalized delay $dx/N(x)$. A lapse gradient can distort delay tables without tidal curvature. Clock-rate variation and acceleration are therefore not curvature witnesses.
+
+## III.3 Finite tidal responses and flat-model rejection
+
+The illustrative directional record satisfies
+
+$$
+R(x,y,z)=(2x+y,\ x,\ -z)
+=M
+\begin{pmatrix}x\\y\\z\end{pmatrix},
+\qquad
+M=
+\begin{pmatrix}
+2&1&0\\
+1&0&0\\
+0&0&-1
+\end{pmatrix}.
+$$
+
+The table supports additivity and scaling only on tested preparations. Three independent directions determine a linear vector response after linearity is checked. Six determine a general symmetric scalar quadratic response. A nonlinear term $(\varepsilon xy,0,0)$ is invisible on the axes but visible on mixed preparations.
+
+**T-GR-02 — One-sided finite flat-inertial obstruction. [PROVED]**
+
+In a flat inertial model,
+
+$$
+\mathbf r(t)=\mathbf a+\mathbf vt,\qquad q(t)=|\mathbf a+\mathbf vt|^2.
+$$
+
+For three equally spaced readings,
+
+$$
+q_2-2q_1+q_0=2h^2|\mathbf v|^2\ge0.
+$$
+
+The record $(4,4,1)$ has second difference $-3$ and is therefore unrealizable in that model. Four or more samples must also have zero third divided difference.
+
+The witness is stable under consistent detector relabeling, fixed common length calibration, and affine time rescaling. It is sensitive to preparation and physical event-pairing protocol. It can be obtained from two ships under the stated protocol.
+
+**It is not complete.** Passing does not prove flatness. Failing does not reconstruct curvature: hidden forces, noninertial timing, calibration drift, or alternative clock/propagation models remain possible.
+
+## III.4 Routes, loops, and invertibility
+
+**T-GR-03 — Route/loop equivalence exactly for invertible comparisons. [PROVED]**
+
+For invertible route maps $T_1,T_2$ between the same endpoints,
+
+$$
+D=T_2^{-1}T_1
+$$
+
+is the holonomy of $\gamma_2^{-1}\gamma_1$. Thus route discrepancy and loop discrepancy are the same obstruction in a groupoid.
+
+For noninvertible maps no such return route need exist. Identity followed by a constant map $Z_0$ differs from a constant map $Z_1$ followed by identity, but cannot be represented as the earlier loop holonomy. Route dependence can also arise from process history or dissipation, not only geometry.
+
+Forgetting intermediate comparisons loses route identity, local gauge checks, and the location of information loss.
+
+## III.5 Causal and conformal structure
+
+**T-GR-04 — Causal reconstruction. [CONDITIONAL]**
+
+Under the standard continuum assumptions—smooth time-oriented spacetime of dimension greater than two, suitable causal distinction and richness—a bijection preserving chronological order in both directions is a conformal diffeomorphism. Alexandrov sets generate the topology under strong causality. Hence
+
+$$
+\ll\quad\Longrightarrow\quad[g].
+$$
+
+The conformal factor remains undetermined. Clocks or a measured volume form can fix it; in four dimensions,
+
+$$
+dV_{\Omega^2g}=\Omega^4dV_g.
+$$
+
+No finite analogue of this reconstruction is established in the supplied records.
+
+## III.6 Free fall and projective structure
+
+For torsion-free connections, equality of all unparameterized geodesics is equivalent to a projective change
+
+$$
+\widehat\Gamma^a{}_{bc}
+=
+\Gamma^a{}_{bc}
++\delta^a_b\alpha_c+\delta^a_c\alpha_b.
+$$
+
+Thus free-fall paths determine a projective class $[\nabla]$, not one affine connection. Ordinary point-particle trajectories see only symmetric connection coefficients, so torsion must be excluded or measured separately. Affine parametrization and sufficiently rich trajectory families are additional data.
+
+## III.7 EPS compatibility and Weyl geometry
+
+Under the standard Ehlers–Pirani–Schild compatibility demands—light rays are null geodesics of the free-fall projective structure and massive free fall remains inside the cones—the conformal and projective structures select a compatible Weyl connection. Relative to $g\in[g]$,
+
+$$
+\nabla_ag_{bc}=-2A_ag_{bc},
+$$
+
+with
+
+$$
+\Gamma^a{}_{bc}
+=
+\{^a{}_{bc}\}_g
++\delta^a_bA_c+\delta^a_cA_b-g_{bc}A^a.
+$$
+
+Under
+
+$$
+g\mapsto e^{2\phi}g,\qquad A\mapsto A-d\phi,
+$$
+
+the Weyl connection is unchanged.
+
+These are conditional geometric reconstruction results, not finite operational theorems and not yet metric GR.
+
+## III.8 Clock integrability, closedness, and exactness
+
+For parallel transport of a vector $V$,
+
+$$
+\frac{d}{d\lambda}\log|V|=-A(\dot\gamma),
+$$
+
+so a loop changes its length by
+
+$$
+\exp\!\left(-\oint_\gamma A\right).
+$$
+
+The local scale curvature is $F_A=dA$. Consequently:
+
+- $F_A=0$ gives local integrability;
+- a global metric gauge requires $A$ exact;
+- after $dA=0$, all periods $\oint_\gamma A$ must vanish;
+- on a simply connected domain, $dA=0$ suffices.
+
+If $A=d\phi$, choose $g'=e^{2\phi}g$. Then $A'=0$ and $\nabla g'=0$. With torsion-freeness, $\nabla$ is the Levi-Civita connection of $g'$.
+
+The global obstruction is $[A]\in H^1_{\mathrm{dR}}(M)$. A closed but nonexact $A$ has zero local scale curvature but nontrivial global scale holonomy. Likewise, a flat connection can have $R=0$ and nontrivial global holonomy on a nonsimply connected manifold.
+
+**T-GR-05 — Conditional geometric endpoint. [CONDITIONAL]**
+
+With rich causal data, free fall, EPS compatibility, torsion-freeness, and global clock integrability,
+
+$$
+(\ll,\mathcal N,\mathcal F,\tau)
+\Longrightarrow
+(M,g,\nabla^g)/\mathrm{Diff}(M),
+$$
+
+up to units. Without clock integrability the endpoint is Weyl geometry; without clocks or volume the conformal factor is unresolved; without parameterized free fall the connection remains projective.
+
+## III.9 Curvature and geodesic deviation
+
+Around an infinitesimal contractible loop,
+
+$$
+P_{\partial\Sigma}
+=
+I+R(X,Y)\operatorname{Area}(\Sigma)
++o(\operatorname{Area}),
+$$
+
+up to sign convention. Geodesic deviation reads
+
+$$
+\frac{D^2\xi^a}{d\tau^2}
+=
+-R^a{}_{bcd}u^b\xi^c u^d.
+$$
+
+A sufficiently rich family of $u$ and $\xi$ can recover curvature. These formulas do not show that the supplied finite tidal tables recovered the full tensor. Curvature obstructs local path independence, not the existence of coherent path-indexed comparisons.
+
+## III.10 Dynamics and sources
+
+**T-GR-06 — Einstein dynamics is additional. [NOT DERIVED]**
+
+The kinematic reconstruction does not imply
+
+$$
+G_{ab}+\Lambda g_{ab}
+=
+\frac{8\pi G}{c^4}T_{ab}.
+$$
+
+Lovelock-type selection requires further assumptions: four dimensions, a pure metric local theory, diffeomorphism covariance, symmetry, divergence-freedom, and restricted second-order dependence. These assumptions do not determine the matter theory, couplings, or matter equations. Scalar-tensor, higher-curvature, torsional, nonmetric, and nonlocal alternatives are excluded only by hypothesis.
+
+The records contain no adequate source-variation experiment, no reconstruction of universal propagation, and no finite causal/EPS/Weyl reconstruction theorem. Geodesic motion constrains how matter moves in a geometry, not how matter generates geometry.
+
+---
+
+# Part IV — Quantum mechanics
+
+## IV.1 Finite observation weights and normalization
+
+Finite counts require no probability space. Proportions become useful only after explicit normalization and repetition conventions. A nonnegative table $w_i$ with $Z=\sum_iw_i>0$ gives $p_i=w_i/Z$.
+
+## IV.2 CHSH from finite assignments
+
+For $A_x,B_y\in\{\pm1\}$,
+
+$$
+S=A_0(B_0+B_1)+A_1(B_0-B_1).
+$$
+
+Exactly one parenthesis is nonzero, so each deterministic assignment has $S=\pm2$. Every nonnegative mixture therefore satisfies $|S|\le2$.
+
+**T-Q-01 — Positive joint obstruction. [PROVED]**
+
+The isotropic family in EXP-12 has
+
+$$
+E_{00}=E_{01}=E_{10}=\eta,\qquad E_{11}=-\eta,
+\qquad S=4\eta.
+$$
+
+For $\eta>1/2$ it violates CHSH and has no positive global joint assignment. For $\eta=1$, the zero entries yield the support contradiction
+
+$$
+a_0=b_0,\quad a_0=b_1,\quad a_1=b_0,
+\quad\text{but }a_1\ne b_1.
+$$
+
+For $1/2<\eta<1$, every local outcome has positive weight, so the obstruction is numerical convex infeasibility, not inconsistent support.
+
+**Distinctions.**
+
+- Local marginal consistency/no-signaling holds.
+- Positive joint reconstruction fails.
+- A distribution over context-independent deterministic assignments fails equivalently in this scenario.
+- Setting independence is an extra assumption about preparation, not a property of the conditional tables.
+- Bell factorization is stronger than observed no-signaling.
+- Violation does not imply physical signaling, negative observed probabilities, or Hilbert space.
+- The PR table has $S=4>2\sqrt2$ and is not a standard quantum record.
+
+## IV.3 Repairs and exact signed residuals
+
+| Repair | What is preserved | Demand changed |
+|---|---|---|
+| Retain setting labels | Every contextual table | One context-free assignment is abandoned |
+| Retain separate tables | All counts exactly | No global object is reconstructed |
+| Independent contextual blocks | Positive joint over duplicated variables | Overlap identities are abandoned |
+| Signed global weights | Original assignment space and marginals | Positivity is abandoned |
+| Additional residual records | Tables only with suitable decoding | A positive context-independent decoding would recreate the forbidden joint |
+
+**T-Q-02 — Exact residual for the PR/isotropic family. [PROVED and CHECKED]**
+
+For normalized signed $q$ on the sixteen assignments,
+
+$$
+|S|\le2\|q\|_1=2+4N(q),
+$$
+
+so
+
+$$
+N(q)\ge\frac{|S|-2}{4}.
+$$
+
+Each assignment satisfies $m=1$ or $m=3$ PR constraints, eight of each. Assign weights
+
+$$
+w_3=\frac{S+2}{32}\quad(m=3),\qquad
+w_1=\frac{2-S}{32}\quad(m=1).
+$$
+
+Direct summation shows normalization and exact reproduction of the isotropic tables. For $S=4\eta>2$,
+
+$$
+N^*(\eta)=\eta-\frac12=\frac{S-2}{4},
+\qquad
+\|q\|_1=1+2N^*=\frac S2.
+$$
+
+Thus:
+
+- PR, $\eta=1$: weights $3/16$ and $-1/16$, $N^*=1/2$, $\|q\|_1=2$.
+- Full-support $S=3$, $\eta=3/4$: weights $5/32$ and $-1/32$, $N^*=1/4$.
+- New $S=12/5$, $\eta=3/5$: weights $11/80$ and $-1/80$, $N^*=1/10$, $\|q\|_1=6/5$.
+
+For general tables, the residual is a separate linear program, not automatically a function of one CHSH value. The scalar optimum is defined relative to the admissible class; the minimizing table need not be unique. It is not an observed physical negativity.
+
+## IV.4 Square-root and exact $L^1\to L^2$ lifts
+
+**T-Q-03 — Finite square root. [PROVED]**
+
+For $p_i\ge0$, $\psi_i=\sqrt{p_i}$ gives
+
+$$
+\sum_i|\psi_i|^2=\sum_ip_i.
+$$
+
+The map is invertible on the nonnegative orthant, preserves support and ordering, and adds no experimental information. Signs, phases, and orthogonal rotations provide alternative lifts. Squares alone do not imply a Hilbert-space ontology.
+
+For densities, $J(p)=\sqrt p$ gives
+
+$$
+\langle J(p),J(q)\rangle=\int\sqrt{pq}\,d\mu,
+$$
+
+and
+
+$$
+\|J(p)-J(q)\|_2^2=2-2\int\sqrt{pq}\,d\mu.
+$$
+
+This is Hellinger/Bhattacharyya geometry. On a differentiable statistical model, the induced local metric is one quarter of Fisher information.
+
+**T-Q-04 — Layer-cake lift and the ordinary-$L^1$ obstruction. [PROVED]**
+
+For $p\ge0$, define
+
+$$
+\Phi(p)(\omega,t)=\mathbf1_{\{0<t<p(\omega)\}}.
+$$
+
+Then
+
+$$
+\|\Phi(p)\|_2^2=\|p\|_1,\qquad
+\|\Phi(p)-\Phi(q)\|_2^2=\|p-q\|_1.
+$$
+
+Thus $\sqrt{d_1}$ embeds isometrically in Hilbert space. For normalized densities,
+
+$$
+\langle\Phi(p),\Phi(q)\rangle
+=\int\min(p,q)\,d\mu
+=1-\operatorname{TV}(p,q).
+$$
+
+An oriented-interval version handles signed functions.
+
+By contrast, ordinary $L^1$ distance generally has no Hilbert isometry, even nonlinearly. For disjoint unit $f,g$, the four points $0,f,g,f+g$ have edge distances $1$ and diagonal distances $2$. Translating a purported Hilbert embedding gives $b=-a$, while the remaining distances contradict the parallelogram identity: the asserted sum is $2$, but the identity requires $10$.
+
+**Boundary.** These constructions do not quantize a classical theory. Square roots do not preserve mixtures, phases remain undetermined, multiplication observables commute, and classical Markov maps generally become nonlinear in root coordinates.
+
+## IV.5 Why nonnegative amplitudes do not repair Bell
+
+A common table $R(\lambda)\ge0$ read by $p(\lambda)=R(\lambda)^2$ and forgotten by summing squares is simply a common nonnegative probability table. Its marginals obey CHSH. Therefore ordinary forgetting cannot reproduce the violating tables.
+
+In the nonnegative orthant, orthogonal vectors have disjoint supports. Same-dimensional nonnegative linear norm preservers collapse to permutations. Contextual readouts, changed composition, or signed/coherent combination are genuinely different repairs.
+
+## IV.6 Interference, signs, and relative phase
+
+Within the stipulated additive model, separate nonnegative weights cannot produce the destructive row of EXP-15. Signed real amplitudes suffice for the $0,\pi$ rows. A real two-component amplitude $z=(x,y)$ with $\mathcal N(z)=x^2+y^2$ handles the full table:
+
+$$
+P_0(\phi)=\frac{1+\cos\phi}{2},\qquad
+P_1(\phi)=\frac{1-\cos\phi}{2}.
+$$
+
+Vector addition represents alternative combination; a real rotation represents phase shift. Complex notation $z=x+iy$ is convenient but not forced.
+
+Two readouts such as
+
+$$
+q_+=\frac{1+\cos\theta}{2},\qquad
+r_+=\frac{1-\sin\theta}{2}
+$$
+
+recover $\cos\theta$ and $\sin\theta$ in the two-component example. One readout leaves $\theta\leftrightarrow-\theta$ ambiguous. A common phase remains gauge.
+
+## IV.7 Polarization and positivity
+
+If $\mathcal N$ is quadratic and both combination signs are available, define
+
+$$
+B(x,y)=\frac14\left[\mathcal N(x+y)-\mathcal N(x-y)\right].
+$$
+
+If the parallelogram law holds, equivalently
+
+$$
+B(x,y)=\frac12\left[\mathcal N(x+y)-\mathcal N(x)-\mathcal N(y)\right].
+$$
+
+**CM-Q-01 — Polarization alone is insufficient. [CHECKED]**
+
+$\mathcal N(x)=x^4$ on $\mathbb R$ has sums and squares but fails the parallelogram law, and its polarization expression is not bilinear.
+
+Bilinearity therefore requires the quadratic/norm demands, not merely the availability of combined readouts. Positivity is a further requirement for probability or norm interpretations. The indefinite ship invariant cannot be imported without changing that interpretation.
+
+A linear map preserving total squared weight for every input satisfies $U^*U=I$ by polarization. This is a conditional algebraic result, not a derivation of quantum dynamics.
+
+## IV.8 Composition and noncommuting operations
+
+Independent, correlated, and anticorrelated tables in EXP-14 have identical local marginals. Products of local weights represent only independence.
+
+If joint records are bilinear in local effects and independently prepared product states span the local spaces, the smallest linear closure is $V_A\otimes V_B$, of dimension $d_Ad_B$. This minimality requires bilinearity, product spanning, linear faithfulness, and local tomography. Classical joint probability tables already satisfy the same product bookkeeping, so tensor notation alone is not quantum mechanics.
+
+Noncommutation requires no phase: reset maps on two states and permutations on three states provide finite real countermodels.
+
+## IV.9 Reconstruction boundary
+
+**T-Q-05 — What is not reconstructed. [NOT DERIVED]**
+
+The records do not uniquely supply:
+
+- a shared Hilbert state and Born rule;
+- positive state/effect cones and a full transformation class;
+- a privileged real or complex scalar field;
+- the physical tensor-product rule;
+- noncommuting observables with relativistic locality;
+- quantum dynamics.
+
+A real two-qubit representation with the $\Phi^+$ state and $X$–$Z$ plane measurements attains $S=2\sqrt2$, so Bell violation alone does not force complex numbers. Generalized no-signaling models can reach $S=4$, beyond standard quantum mechanics. Bell violation, square roots, and finite interference tables do not reconstruct finite quantum mechanics.
+
+---
+
+# Part V — Common obstruction calculus
+
+## V.1 Shared extension schema
+
+Many results have the form:
+
+> Given local records $s_b$ and restriction maps $\rho_b$, find a global object $G$ in an admissible class $\mathcal G$ such that $\rho_b(G)=s_b$ for every $b$.
+
+A projection fiber consists of all global objects with the same retained records. A witnessed collision shows that the forgotten structure changes a demanded distinction. Failure of recovery can be exact even though the local records are mutually consistent.
+
+## V.2 What is genuinely common
+
+| Obstruction | Failed demand | Certificate | Mathematical type |
+|---|---|---|---|
+| Unequal histories | One unit-speed endpoint potential | $\Delta_\tau=T_A-T_B\ne0$ | Additive cycle residual |
+| Nonexact rate comparison | Global normalization | $R_{ij}R_{jk}R_{ki}\ne1$ | Multiplicative cycle residual |
+| Directional loop comparison | Origin-independent triviality | $\Omega(\gamma)\ne0$ | Additive cycle/holonomy |
+| Route discrepancy | Endpoint-only comparison | $T_2^{-1}T_1\ne I$ | Groupoid holonomy |
+| Quadratic representation | Positive sum-of-squares lift | Negative Schur residual or determinant | Quadratic feasibility |
+| Bell | Positive global joint assignment | CHSH violation | Convex feasibility |
+| Signed Bell repair | Minimum negativity | $N^*$ for a stated class | Linear program |
+| Amplitude squaring | Recover sign/phase | Many-to-one modulus-square fiber | Nonlinear projection |
+| $L^1$ Hilbert isometry | Ordinary metric embedding | Four-point rectangle | Metric obstruction |
+| Global Minkowski form | Flatness alone suffices | Flat quotient/holonomy | Global topology |
+
+The common mathematical method is exact: **local-to-global extension, fibers, invariants, and collision countermodels.** This does not imply one common algebraic structure or physical mechanism.
+
+## V.3 Local-green/global-red distinctions
+
+Local records can be positive, normalized, and overlap-consistent while a stronger global demand fails:
+
+- CHSH tables are locally valid but globally nonextendable positively.
+- Ships can be locally unforced while failing a flat global comparison model.
+- A Weyl form can be closed locally but nonexact globally.
+- Two configurations can be individually redundant yet jointly obstructive.
+- A route can be invertible step by step while its loop holonomy is nontrivial.
+
+Local consistency is therefore not global reconstructability.
+
+## V.4 Non-equivalences
+
+1. **Additive cycles are not convex feasibility.** Duration residuals do not imply Bell violations.
+2. **General CHSH is not support holonomy.** The PR parity model resembles a $\mathbb Z_2$ loop, but full-support violations have no support contradiction.
+3. **Route dependence is loop holonomy only for invertible comparisons.**
+4. **Negative quadratic signature is not curvature.** Flat acceleration and optical distortion supply countermodels.
+5. **Nonaffine scalar comparison is not curvature.** Flat transverse flybys supply countermodels.
+6. **Indefinite causal quadratic forms are not positive probability norms.**
+7. **Signed weights are not phases.** They relax positivity, not add a coherent scalar algebra.
+
+## V.5 Independence countermodels
+
+**T-C-01 — Unequal histories and Bell infeasibility are independent. [CHECKED]**
+
+| Histories | Contextual records | Duration potential | Positive Bell joint |
+|---|---|---:|---:|
+| Equal | Independent fair outcomes, $S=0$ | Exists | Exists |
+| Unequal | Independent fair outcomes, $S=0$ | Fails | Exists |
+| Equal | Isotropic $S=3$ model | Exists | Fails |
+| Unequal | Isotropic $S=3$ model | Fails | Fails |
+
+Thus neither obstruction implies the other.
+
+---
+
+# Part VI — Joint realization
+
+## VI.1 SR and QM compatibility
+
+Local setting bits, outcome bits, trial identities, and local order “setting before outcome” survive relativistic record comparison. Coordinate timestamps and cross-ship order of spacelike events may change. Reading one reunited ledger before the other does not change the matched counts.
+
+The Bell obstruction is independent of record-processing order and does not imply signaling. Relativistic temporal ordering and Bell positive-extension failure coexist without an established interaction.
+
+## VI.2 GR and QM compatibility through local algebras
+
+Consider a Lorentzian background with local observable algebras $O\mapsto\mathcal A(O)$ satisfying microcausality:
+
+$$
+O_A\perp_g O_B
+\quad\Longrightarrow\quad
+[\mathcal A(O_A),\mathcal A(O_B)]=0.
+$$
+
+For $E_a^x\in\mathcal A(O_A)$ and $F_b^y\in\mathcal A(O_B)$, define
+
+$$
+p(a,b\mid x,y)=\omega(E_a^xF_b^y).
+$$
+
+Then
+
+$$
+\sum_b p(a,b\mid x,y)
+=
+\omega\!\left(E_a^x\sum_bF_b^y\right)
+=\omega(E_a^x),
+$$
+
+independent of $y$. Microcausal localization gives operational no-signaling while permitting entangled Bell violation. Bell factorization is stronger than microcausality.
+
+For any state on a $C^*$-algebra, the GNS construction supplies a Hilbert representation. On generic curved backgrounds there need be no preferred vacuum, particle definition, or canonical Fock representation. That noncanonicity is not an inconsistency.
+
+## VI.3 Explicit compatible realization
+
+EXP-16 gives a model with tidal background data, calibrated relative preparations, and valid probabilities:
+
+$$
+(P_{00},P_{01},P_{10},P_{11})_{ZZ}
+=
+\left(\frac25,\frac1{10},\frac1{10},\frac25\right),
+$$
+
+and two $XX$ entries $13/40$ and two entries $7/40$. All are nonnegative and normalized. Relativistic records supply event pairing, proper-time bookkeeping, and phase conventions; quantum records supply channels and outcome tables. No record must be altered.
+
+**T-J-01 — Joint obstruction status. [NOT DERIVED]**
+
+No genuine joint gravitational–quantum obstruction has been established. The example demonstrates compatibility for a stipulated classical-background model, not a universal compatibility theorem. Two independently difficult reconstruction problems do not themselves constitute a joint obstruction.
+
+A Lorentzian metric also cannot be made an ordinary positive Hilbert norm by injective linear assignment: nonzero vectors can have negative or zero $g(v,v)$. Standard models instead keep Lorentzian geometry on the tangent bundle and positive inner products on quantum-state spaces.
+
+## VI.4 Geometric and probabilistic comparison
+
+The shared structure is limited to:
+
+- typed records and comparison maps;
+- forgetful projections and collision tests;
+- extension feasibility;
+- quadratic polarization in appropriate settings;
+- representation-independent invariants.
+
+The forget operations differ: scalar radar forgets direction; cones forget scale; endpoints forget history; contextual projection demands a positive joint; squaring forgets phase; marginalization forgets correlations.
+
+## VI.5 Backreaction and remaining joint demand
+
+Exact quantum matter/geometric backreaction is not delivered. A semiclassical equation such as
+
+$$
+G_{ab}+\Lambda g_{ab}
+=
+\frac{8\pi G}{c^4}
+\langle T_{ab}\rangle_{\omega,\mathrm{ren}}
+$$
+
+is an additional model involving state selection, renormalization, fluctuations, and existence questions.
+
+A minimal discriminating experiment is to repeat coherent paired-outcome trials under at least two independently changed tidal preparations while holding local channels, relative-motion calibration, and ordinary phase corrections fixed. Retain the tidal label on every trial. Compare:
+
+- $M_0$: no residual conditional change after corrections;
+- $M_1$: a specified residual such as $\phi_{\rm total}=\phi_{\rm SR}+\phi_{\rm frame}+\delta\kappa$.
+
+A null result bounds only the stated $\delta$-model and resolution. A positive result would first establish a new coupling, not quantized geometry.
+
+---
+
+# Provenance and correction receipts
+
+## P.1 Source key
+
+- **SH:** `two_ships_one_comparison(3).md`, Prompt 1, its responses, and `ANOMALON TEAM'S DISCUSSION`.
+- **V0:** `projection_obstruction_research_v000.md`, Prompts 1–40 and the subsequent `KIMI review`.
+- **V1:** `projection_obstruction_research_v001.md`, Prompts 1–40 and `Kimi response — Integrated final result`.
+- **V3:** `projection_obstruction_research_v003.md`, opening long-horizon response and sections `1. Governing discipline`, `2. Closure standard`, and `3. Corrections already binding`.
+
+## P.2 Major-result provenance
+
+| Result | Historical source |
+|---|---|
+| T-P-01 | V0, Prompt 1, `Primitive Setting: The Two Ships and Local Record Ledgers`; SH, Prompt 1, `The unequal histories` |
+| T-P-02 and CM-P-01 | SH, `ANOMALON TEAM'S DISCUSSION`, `1. Local Repetitions Without Subtraction`, `2. Why Composition, Order, and Commutation Are Still Too Weak`, `2. The Archimedean obstruction`, and `1. Intra-Ship Arithmetic Without a Privileged Unit` |
+| T-P-03 | V0, Prompt 1, Steps 5–9; V3, `3. Corrections already binding`, §§2–4 |
+| T-P-04 | SH, `Exact decomposition of reciprocal records`, `The internal obstruction`, `Can two ships recover this witness?`, and `Summary of the Complete Stationary Core` |
+| T-P-05, T-P-06, CM-P-03 | SH, `The next question` concerning $\det B^{(1)}$, `2. The new obstruction`, `1. Two Distinct Kinds of Degeneracy`, and `2. An Exact 5-Ship Countermodel` |
+| T-SR-01 | V0, Prompt 4, `Release Both Ships`; V0, `KIMI review`, Prompt 4 |
+| T-SR-02, T-SR-03 | V0, Prompt 5, `The Complete Scalar Flat Benchmark`; V0, `KIMI review`, Prompt 5 |
+| T-SR-04 | V0, Prompt 15, `Derive the Moving Comparison Transformation`; V0, `KIMI review`, Prompt 15 |
+| Radar invariant and collision | V0, Prompt 16, `Find the Invariant`; V0, `KIMI review`, Prompt 16 |
+| T-SR-05 | V3, opening response, §2 `Special-relativistic reconstruction`; V0, Prompt 22, `The Minimal Relativistic Structure` |
+| T-GR-01 | V0, Prompt 3, `The Flat Accelerating Countermodel`; V0, `KIMI review`, Prompt 3 |
+| T-GR-02 | V0, Prompts 8–9, `Tidal Comparisons` and `The Minimal Curvature Witness` |
+| T-GR-03 | V0, Prompt 21, `Compare Two Routes`; V0, `KIMI review`, Prompt 21 |
+| T-GR-04 through T-GR-06 | V3, opening response, §3 `General-relativistic reconstruction` and §3.7 `Einstein dynamics is additional`; V0, Prompt 10, gravitational audit |
+| T-Q-01 | V0, Prompts 24–25, `Four Locally Consistent Tables` and `The Bell Obstruction`; SH, `The CHSH records` |
+| T-Q-02 | V0, Prompt 27 and `KIMI review`, Prompt 27; V1, `Integrated final result`, item on the new $S=12/5$ family |
+| T-Q-03, T-Q-04 | V0, Prompt 29; V3, opening response, §4 `Exact L1-to-L2 lifts` |
+| Interference and phase | V0, Prompts 30–33; SH, `Nonnegative weights and square roots` and `Phase-sensitive distinctions and reconstruction` |
+| Composition and noncommutation | V0, Prompt 34; SH, `Operations whose order matters` and `Independent composition and mixtures` |
+| T-C-01 | SH, `Relationship between the two obstructions`; V0, `KIMI review`, Prompt 36 |
+| T-J-01 | V0, Prompts 28 and 37–38; V3, opening response, §6 `Relativistic–quantum joint realization` |
+
+## P.3 Compact correction receipts
+
+| ID | Original claim and location | Defect | Corrected claim |
+|---|---|---|---|
+| CR-01 | $K=1$ proves mutual stationarity; V0, Prompt 1, Step 6 | Nonaffine histories and active transponders remain | It proves stationarity only inside the stipulated affine stationary class |
+| CR-02 | Reciprocity follows from invertibility; V0, Prompt 2, §6 | Reverse physical map need not be forward inverse | Reciprocity is experimental; stationary calibrated cases must be stated |
+| CR-03 | Null coordinates determine metric up to a constant; V0, Prompt 2, §5.1 | Only a conformal class is fixed; normalization on one worldline is local | $g=\Omega(u,v)\,du\,dv$; further scale data are required elsewhere |
+| CR-04 | Negative quadratic delay residual witnesses curvature; audited in V0, Prompt 3 | Flat Rindler benchmark produces the residual | Residual witnesses optical/lapse distortion, not curvature |
+| CR-05 | Unforced ships must have affine comparisons; V0, Prompt 4 | Exact transverse flyby has nonzero second difference | Unforcedness does not imply scalar affinity |
+| CR-06 | Stationary-point identity can be read at one argument and discretized exactly; V0, Prompt 5 | Wrong paired emission and finite-difference bias | Use paired emission $e_*=t_*-b$; use exact algebraic quadratic/hyperbolic tests |
+| CR-07 | Pixel equality gives angular equality; V0, Prompt 6 | Finite cells and camera/hull/source degeneracies | Only cell identity follows; calibration and pose/attitude are additional |
+| CR-08 | Tidal deviation uniquely reconstructs curvature; V0, Prompts 9–10 and 20 | Flat force/clock alternatives and noninertial interpolation | Only the specified flat-geodesic model is rejected |
+| CR-09 | Unsupported empirical source, propagation, and weak-field claims formed a frozen GR core; V0, Prompt 10 | Not obtained from the ship records | Remove from operational ledger; Einstein dynamics and source laws are not derived |
+| CR-10 | Straight-line preservation yields affinity; V0, Prompt 15 | Projective transformations also preserve lines | Add repetition/homogeneity and the other listed demands |
+| CR-11 | Lorentz reconstruction is unique; V0, Prompts 15 and 19 | Synchronization, preferred-frame, channel, and causal-branch freedoms | Normalized Lorentz form is conditional, not unique ontology |
+| CR-12 | Path discrepancy and loop holonomy are always identical; V0, Prompt 21 | Noninvertible routes lack inverses | Equivalence holds exactly in the invertible groupoid case |
+| CR-13 | PR signed residual calculation; V0, Prompt 27 | Confused negative mass and unsupported general formula | PR optimum is $1/2$; formula here is restricted to the explicit isotropic family |
+| CR-14 | Square-root coordinates motivate Hilbert-space quantum theory; V0, Prompts 29–30 | Invertible reparameterization adds no information | Hilbert structure requires separate demands |
+| CR-15 | Continuous phase forces complex scalars; V0, Prompt 32 | Real two-component vectors and rotations are equivalent | Complex notation is convenient, not forced |
+| CR-16 | Polarization alone forces an inner product; V0, Prompt 33 | $\mathcal N(x)=x^4$ defeats bilinearity | Add quadratic/parallelogram/norm demands and separate positivity |
+| CR-17 | Correlations force quantum tensor composition; V0, Prompt 34 and SH composition passages | Classical joint tables also compose | Tensor minimality is conditional on bilinearity, product spanning, and local tomography |
+| CR-18 | Path-dependent clock holonomy was an actual experimental outcome; V0, Prompt 20 | No such record was stipulated | Remove; only a specified flat model failure remains |
+| CR-19 | Free-fall nonaffinity witnesses curvature; SH, late `ANOMALON TEAM'S DISCUSSION` | Flat transverse motion also gives nonaffinity | Require initially comoving preparation, directional records, and model controls |
+| CR-20 | Later no-context responses implied prior results might be invalid; V0, Prompts 35, 38–39 and V1, integrated response | Missing-context caution cannot override supplied arithmetic | Recompute directly; retain compatibility and exact residuals, but no universal joint theorem |
+
+---
+
+# Final research ledger
+
+## A. Established mathematical results
+
+| ID | Result | Status |
+|---|---|---|
+| A-01 | Echo bounds and non-privileged local record structure | PROVED as record algebra |
+| A-02 | Archimedean/no-crossing repetition group embeds in $(\mathbb R,+)$ up to unit | CONDITIONAL |
+| A-03 | Unit invariance of echo product $K$ and multiplicativity on actual relays | PROVED |
+| A-04 | Lossless stationary $(R,S,W)$ presentation, origin-gauge cycle sums, and relay coupling | PROVED within affine model |
+| A-05 | Exact bilinear lift $B^{(o)}$ and three-ship determinant factorization | PROVED |
+| A-06 | Degeneracy-safe quadratic signature and hidden-null countermodel | CHECKED/CONDITIONAL |
+| A-07 | Recoverability criterion by reconstruction maps and fiber collisions | PROVED |
+| A-08 | Nonaffine unforced transverse comparison and scalar information loss | CHECKED |
+| A-09 | Flat inertial quadratic delay law and exact finite algebraic feasibility test | CONDITIONAL |
+| A-10 | Correctly paired stationary-point identity | PROVED within model |
+| A-11 | Conditional $\kappa$-transformation family and normalized Lorentz branch | CONDITIONAL |
+| A-12 | Indefinite invariant $Q$ and invariant-only collision | PROVED/CHECKED |
+| A-13 | Accumulated histories not fixed by endpoint factors | PROVED by countermodels |
+| A-14 | Minkowski reconstruction from affine inertia, cones, clocks, and global assumptions | CONDITIONAL |
+| A-15 | Rindler flat countermodel and ruler/optical distinction | CHECKED |
+| A-16 | Nonnegative second difference for flat inertial squared separation | PROVED |
+| A-17 | Route/loop equivalence exactly for invertible comparisons | PROVED |
+| A-18 | Causal $\to$ conformal, free fall $\to$ projective, EPS $\to$ Weyl | CONDITIONAL |
+| A-19 | Clock integrability requires exactness, not merely closedness | CONDITIONAL |
+| A-20 | CHSH bound and positive-joint obstruction | PROVED |
+| A-21 | Exact PR/isotropic signed residuals, including $N^*=1/2$ and $N^*=1/10$ | PROVED/CHECKED |
+| A-22 | Finite and measure-theoretic square-root identities | PROVED |
+| A-23 | Layer-cake $\sqrt{d_1}$ embedding and failure of ordinary $L^1$ Hilbert isometry | PROVED |
+| A-24 | Nonnegative squared-amplitude forgetting cannot repair CHSH | PROVED |
+| A-25 | Signed-real and real-plane interference representations | CHECKED within additive model |
+| A-26 | Conditional polarization and tensor-product closure | CONDITIONAL |
+| A-27 | Independence of unequal histories and Bell infeasibility | CHECKED |
+| A-28 | Microcausal local-algebra model gives no-signaling with Bell compatibility | CONDITIONAL |
+| A-29 | Explicit joint relativistic/quantum realization | CHECKED as model |
+| A-30 | Einstein dynamics, unique QM, and joint backreaction | NOT DERIVED |
+
+## B. Admitted assumptions and dependency ledger
+
+| Assumption | Where it enters |
+|---|---|
+| Reliable records, stable identities, local coincidence | Every experiment |
+| Local order and causal arrows | T-P-01 and all signal reconstructions |
+| No-crossing and Archimedean repetition | Scalar arithmetic, affine calibration |
+| Repeatable preparations and cross-run identification | Multi-configuration and two-ship descent |
+| Common process calibration | Numerical $R_{ij}$ and cross-ship comparisons |
+| Exact affine single-channel stationary maps | $(R,S,W)$ and stationary quadratic readouts |
+| Relay dominance | Symmetric/antisymmetric inequality |
+| Flat inertial model and radar conventions | Scalar benchmark, stationary identity, SR transformations |
+| Ideal clocks and synchronization choices | Metric scale, proper-time integrals |
+| Channel independence/universal limiting behavior | Strong SR propagation claims only |
+| Rich continuum, smoothness, completeness | Minkowski and GR reconstruction |
+| EPS compatibility and torsion-freeness | Weyl and Levi-Civita reconstruction |
+| Global clock integrability and topology | Exact metric gauge and global SR/GR |
+| Setting independence and Bell factorization | Physical Bell interpretation only, not finite extension algebra |
+| Additive amplitude combination | Interference obstructions |
+| Bilinearity, product spanning, local tomography | Tensor-product minimality |
+| Classical relativistic background and calibrated local quantum channels | Joint realization example |
+
+## C. Witnessed obstructions and certificates
+
+| Failed demand | Certificate |
+|---|---|
+| Privileged local process | Comparator drift with same ledger order |
+| One-ping remote simultaneity | Echo interval $a\prec b\prec a'$ |
+| Scalar representation of non-Archimedean records | Lexicographic $\sigma^k<P$ for all $k$ |
+| Metric scale from null directions | $g$ versus $\Omega^2g$ |
+| Curvature from delay residual | Flat Rindler expansion |
+| Affine comparison from unforcedness | Transverse flyby second difference |
+| Angle from cell identity | Rotation/mount/source/subpixel collisions |
+| Unique trajectory from scalar radar | Range-history and directional collisions |
+| Reunion aging from endpoint factors | Equal endpoint factor, different accumulated increments |
+| Flat inertial squared separation | $(4,4,1)$ gives second difference $-3$ |
+| Positive Euclidean quadratic lift | Negative determinant/Schur residual |
+| Permanent redundancy from zero diagonal residual | Hidden-null $\delta_{45}=1$ |
+| Positive global Bell assignment | CHSH $S>2$; support and full-support examples |
+| Nonnegative squared-amplitude repair | It is again a positive classical joint |
+| Phase from squared readouts | Modulus-square fiber |
+| Ordinary $L^1$ Hilbert isometry | Four-point parallelogram contradiction |
+| Global metric gauge from closed Weyl form | Nonexact de Rham class |
+| Global Minkowski from $R=0$ | Flat quotient/holonomy/topology |
+| Joint SR/GR–QM obstruction | None established; compatible models exist |
+
+## D. Lift and Forget inventory
+
+| Original presentation | Failed demand | Witnessed obstruction | Proposed lift | Forget operation | Preserved invariants | Reconstruction boundary |
+|---|---|---|---|---|---|---|
+| Raw process rows | Compare intervals and repetition | Poset has no duration information | Ordered repetition group and ratios | Discard numerical marks | Local order and ratios | Archimedean/continuum assumptions |
+| Directed signal arrows | Compare stable intervals | Causal graph is rate-blind | Directed tick-bearing maps | Retain only arrows | Echo $K$ and connectivity | Affine/reciprocity not automatic |
+| Affine stationary maps | Normalize origins and decompose records | Independent origin choices | $(R,S,W)$ | Origins and global scale | Cycle sums and symmetric data | Common calibration still needed |
+| Symmetric $D_{ij}$ | Discover minimal quadratic presentation | Negative residuals and hidden nulls | Bilinear $B^{(o)}$ and pivots | Recover pairwise $D^2$ | Signature $(p,q)$ | Not physical metric signature |
+| Scalar delay history | Retain direction and mechanism | Transverse/radial/rotational collisions | Camera cells, pose, attitude, range | Scalarize records | Cell identity and bounds | Calibration and resolution |
+| Endpoint process factors | Predict reunion discrepancy | Distinct histories share endpoints | Cumulative increments and jumps | Endpoint-only summary | Final discrepancy | Prediction needs histories |
+| Flat inertial records | Test realizability without derivatives | Biased difference quotients | Algebraic quadratic/hyperbolic feasibility | Continuum laws to finite constraints | Shared parameters | Noninertial interpolation survives |
+| Causal order/free fall | Determine geometry | Conformal/projective freedom | EPS/Weyl structure | Conformal/projective gauge | Compatible connection class | Continuum assumptions |
+| Weyl clock transport | Obtain metric geometry | Closed but nonexact scale form | Exact gauge $A=d\phi$ | Forget gauge representative | Levi-Civita compatibility | Global periods and topology |
+| Context tables | One positive joint | CHSH infeasibility | Context labels or signed weights | Context projection/marginalization | All observed tables | Positivity or assignment demand sacrificed |
+| Signed global Bell table | Quantify repair cost | Negative mass | $N(q)$ optimization | Ordinary marginalization | Exact contextual tables | Class-dependent, nonunique minimizer |
+| Nonnegative weights | Coherent cancellation | Destructive zero impossible | Signed real, then real-plane amplitudes | $\mathcal N(z)=\|z\|^2$ | Norm and relative inner products | Additive model only |
+| Separate local systems | Retain correlations | Local marginals collide | Joint table/conditional tensor closure | Marginalize | Correlation residual | Not necessarily quantum |
+| Two sector reconstructions | Joint physical theory | No witnessed incompatibility | Local-algebra joint model | Sector restrictions | No-signaling and shared calibration | No backreaction derived |
+
+## E. Research dependency DAG
+
+> Reliable records and repetitions  
+> $\rightarrow$ calibrated directed comparisons  
+> $\rightarrow$ stationary $(R,S,W)$ and quadratic signatures  
+> $\rightarrow$ flat inertial scalar benchmark  
+> $\rightarrow$ conditional SR.
+>
+> Directed comparisons + cameras + release preparations  
+> $\rightarrow$ finite tidal obstructions  
+> $\rightarrow$ continuum causal/projective data  
+> $\rightarrow$ Weyl geometry  
+> $\rightarrow$ clock-integrable metric kinematics.
+>
+> Finite contextual weights  
+> $\rightarrow$ Bell extension and signed residual.
+>
+> Coherent recombination  
+> $\rightarrow$ signed/real-plane amplitudes  
+> $\rightarrow$ conditional inner comparison and composition  
+> $\rightarrow$ candidate Hilbert models.
+>
+> SR + GR kinematics + quantum candidates  
+> $\rightarrow$ joint realizations, currently compatible.
+>
+> GR kinematics $\not\Rightarrow$ Einstein dynamics.  
+> Finite quantum records $\not\Rightarrow$ unique Hilbert theory.  
+> Joint compatibility $\not\Rightarrow$ backreaction or a common theory.
+
+## F. Remaining gaps
+
+### Assumption-free SR
+
+Finite records do not fix continuum interpolation, synchronization, universal channel behavior, global topology, or uniqueness against preferred-frame and noninertial alternatives. Null data lack scale until clocks are admitted. Thus no assumption-free reconstruction is available.
+
+### Assumption-free GR
+
+The records do not determine conformal scale, projective gauge, torsion, nonmetricity, EPS compatibility, clock integrability, or global topology. Flat force/clock and optical-distortion alternatives remain. Finite tidal responses do not reconstruct full curvature, sources, propagation, or dynamics.
+
+### Reconstruction of quantum mechanics
+
+The records do not force a shared positive operator representation, Born rule, full reversible transformation class, real versus complex scalars, physical tensor composition, or dynamics. Signed, contextual, real, complex, and generalized probabilistic models remain partially compatible.
+
+### A common physical theory
+
+No genuine joint obstruction and no exact backreaction law have been established. Independent reconstruction gaps are not themselves a joint no-go theorem. Quantum matter on a classical background remains an explicit countermodel to claimed necessity of unification.
+
+## G. Next five research targets
+
+### OP-01 — Complete finite stationary comparison closure
+
+The supporting documentation does not define T-P-03–T-P-06 or the meaning of \(W\). Therefore no definition-independent theorem is possible: an interval radius, variance, and additive cost have different relay laws. The following is a complete theorem under an explicit scalar affine-tube model; if \(W\) has another meaning, only the width/relay part must be replaced.
+
+## 1. Explicit assumptions and model
+
+Let \(G=(V,E)\) be a finite directed multigraph. All maps act on the whole real line and have rational coefficients. An edge \(e:u\to v\) is labelled
+
+\[
+f_e(x)=a_ex+b_e,\qquad a_e\in\mathbb Q^\times,\quad b_e\in\mathbb Q.
+\]
+
+A rational \((R,S,W)\)-realization consists of
+
+\[
+A_v(t)=R_vt+S_v,\qquad R_v\in\mathbb Q^\times,\ S_v\in\mathbb Q,
+\]
+
+and edge widths \(W_e\in\mathbb Q_{\ge0}\), such that
+
+\[
+f_e=A_v\circ A_u^{-1}. \tag{1}
+\]
+
+Equivalently,
+
+\[
+R_v=a_eR_u,\qquad S_v=a_eS_u+b_e. \tag{2}
+\]
+
+Thus
+
+\[
+a_e=\frac{R_v}{R_u},\qquad
+b_e=S_v-\frac{R_v}{R_u}S_u. \tag{3}
+\]
+
+Here \(W_e\) is a symmetric worst-case error measured in the target coordinate:
+
+\[
+y\in a_ex+b_e+[-W_e,W_e]. \tag{4}
+\]
+
+For two successive channels,
+
+\[
+(a_2,b_2,W_2)\circ(a_1,b_1,W_1)
+=
+\bigl(a_2a_1,\ a_2b_1+b_2,\ |a_2|W_1+W_2\bigr). \tag{5}
+\]
+
+Consequently, for a directed relay path \(P=e_1\cdots e_k\),
+
+\[
+L_P(W)=
+\sum_{i=1}^{k}
+\left(\prod_{j=i+1}^{k}|a_{e_j}|\right)W_{e_i}. \tag{6}
+\]
+
+A direct tube contains the relay tube precisely when
+
+\[
+W_d\ge L_P(W). \tag{7}
+\]
+
+If “dominance” means instead that the direct channel is more precise or cheaper, use \(W_d\le L_P(W)\). The theorem permits either inequality, equality, and finite rational bounds.
+
+Only directed physical paths are relays. Traversing an edge backwards below is an algebraic operation used for consistency checking; it does not assert that a physical reverse channel exists.
+
+### Calibration encoding
+
+A full calibration \(A_v=C_v\) is encoded by adding a fixed virtual vertex \(0\), setting \(A_0=\mathrm{id}\), and adding a virtual edge \(0\to v\) labelled \(C_v\).
+
+A demand that a path \(P:u\leadsto v\) have prescribed center map \(h\) is encoded by adding a comparison edge \(u\to v\) labelled \(h\). The resulting cycle is consistent exactly when \(f_P=h\). Virtual edges have no width unless one is explicitly prescribed.
+
+## 2. Affine cycle condition
+
+Affine composition and inversion are
+
+\[
+(a_2,b_2)\circ(a_1,b_1)
+=(a_2a_1,a_2b_1+b_2),
+\]
+
+\[
+(a,b)^{-1}
+=
+\left(\frac1a,-\frac ba\right). \tag{8}
+\]
+
+For a closed walk \(C\), replace a backwards-traversed edge by its inverse. If the resulting ordered labels are
+
+\[
+h_i(x)=\alpha_ix+\beta_i,\qquad i=1,\dots,k,
+\]
+
+then the holonomy \(h_k\circ\cdots\circ h_1\) is
+
+\[
+\alpha_C=\prod_{i=1}^k\alpha_i,
+\qquad
+\beta_C=
+\sum_{i=1}^k
+\left(\prod_{j=i+1}^k\alpha_j\right)\beta_i. \tag{9}
+\]
+
+The exact cycle condition is
+
+\[
+(\alpha_C,\beta_C)=(1,0). \tag{10}
+\]
+
+Thus checking only \(\prod\alpha_i=1\), or using an unweighted sum \(\sum\beta_i\), is insufficient.
+
+## 3. Necessary-and-sufficient theorem
+
+### Affine-relay realization theorem
+
+Under the model above, with a finite list of non-strict rational width and relay demands, a rational \((R,S,W)\)-realization exists if and only if all three conditions hold:
+
+1. **Affine validity.** Every physical, calibration, and comparison map has nonzero slope. If orientation-preserving frames are required, every such slope is positive.
+
+2. **Affine flatness.** Every closed walk in the augmented underlying graph has holonomy \((1,0)\). It is sufficient to check the fundamental cycles of any spanning forest.
+
+3. **Width feasibility.** The rational linear system containing
+   - \(W_e\ge0\);
+   - prescribed width values and bounds;
+   - relay rows \(W_d\mathrel{\bowtie}L_P(W)\), where \(\bowtie\in\{\le,=,\ge\}\);
+   - any cycle-width rows \(L_C(W)\mathrel{\bowtie}c_C\);
+   - and, when two physical channels are required to be exact tube inverses,
+     \[
+     W_{\bar e}=\frac{W_e}{|a_e|},
+     \]
+   
+   is feasible.
+
+Condition 3 is a rational linear program because all absolute values apply only to known rational slopes.
+
+### Proof
+
+If frames exist, every directed path telescopes:
+
+\[
+f_P=A_v\circ A_u^{-1}.
+\]
+
+For a closed walk this is the identity, proving flatness. Formula (5) gives the relay coupling (6), proving necessity of the width rows.
+
+Conversely, choose a root in every augmented weak component. Use vertex \(0\) as the root in anchored components, and set the root potential to the identity in unanchored components. Propagate affine potentials \(P_v\) along a spanning tree, using \(f_e\) or \(f_e^{-1}\) according to traversal direction. Flatness makes \(P_v\) path-independent and gives
+
+\[
+f_e=P_v\circ P_u^{-1}
+\]
+
+for every edge. Choosing \(A_v=P_v\) and any feasible \(W\) yields a realization. A nonempty rational polyhedron always contains a rational point, so real and rational width feasibility coincide here.
+
+For a complete directed graph, flatness can equivalently be checked from one root \(r\):
+
+\[
+f_{ij}=f_{rj}\circ f_{ri}^{-1},
+\]
+
+or by all inverse two-cycle and triangle identities. For an incomplete graph, underlying undirected fundamental cycles must be checked; directed cycles alone are not enough.
+
+## 4. Explicit inverse and gauge group
+
+The inverses are
+
+\[
+A_v^{-1}(x)=\frac{x-S_v}{R_v},
+\qquad
+f_e^{-1}(x)=\frac{x-b_e}{a_e}. \tag{11}
+\]
+
+As an error relation, the inverse tube is
+
+\[
+f_e^{-1}(y)+
+\left[-\frac{W_e}{|a_e|},\frac{W_e}{|a_e|}\right]. \tag{12}
+\]
+
+Write a normalized potential as
+
+\[
+P_v(t)=p_vt+q_v.
+\]
+
+In an unanchored component \(c\), every realization is
+
+\[
+A_v=P_v\circ B_c,\qquad
+B_c(t)=\alpha_ct+\beta_c,\quad \alpha_c\ne0,
+\]
+
+so
+
+\[
+R_v=p_v\alpha_c,\qquad
+S_v=p_v\beta_c+q_v. \tag{13}
+\]
+
+Equivalently, the right gauge action \(A_v\mapsto A_v\circ C_c\), with
+\(C_c(t)=\gamma_ct+\delta_c\), is
+
+\[
+R_v\mapsto R_v\gamma_c,\qquad
+S_v\mapsto S_v+R_v\delta_c,\qquad
+W_e\mapsto W_e. \tag{14}
+\]
+
+For full calibrations, the residual gauge group is
+
+\[
+\mathcal G=
+\prod_{c\text{ unanchored}}
+\operatorname{Aff}_1(\mathbb Q)
+=
+\prod_{c\text{ unanchored}}
+\bigl(\mathbb Q^\times\ltimes\mathbb Q\bigr). \tag{15}
+\]
+
+An anchored component has trivial gauge. For orientation-preserving frames, replace \(\mathbb Q^\times\) by \(\mathbb Q_{>0}\). Partial calibrations require substituting (13) into their constraints and computing the resulting stabilizer; the simple anchored/unanchored statement assumes full \(A_v=C_v\) calibrations.
+
+## 5. Finite exact algorithm and certificates
+
+1. Validate all slopes. A zero slope is a local invalid-map certificate.
+2. Add virtual calibration and path-comparison edges.
+3. Traverse a spanning forest and compute exact rational potentials \(P_v\).
+4. For each non-tree edge \(e:u\to v\), compare its label with
+   \[
+   P_v\circ P_u^{-1}.
+   \]
+   A mismatch returns the corresponding simple fundamental cycle together with its exact nonidentity holonomy \((\alpha_C,\beta_C)\).
+5. Form the rational width LP and solve it exactly.
+6. If feasible, return \(P_v\), a rational feasible \(W\), the inverse formulas (11)–(12), and the gauge group (15).
+7. If infeasible, convert all rows to
+   \[
+   CW\le d.
+   \]
+   A rational Farkas certificate is
+   \[
+   \lambda\ge0,\qquad
+   \lambda^TC=0,\qquad
+   \lambda^Td<0. \tag{16}
+   \]
+   Summing the rows with multipliers \(\lambda\) gives the checkable contradiction \(0\le\lambda^Td<0\).
+
+A returned simple nonidentity cycle is inclusion-minimal as an edge constraint set: every proper edge subset is a forest and is realizable. If “minimal” means globally shortest, enumerate simple cycles in increasing edge count; this is finite but potentially exponential.
+
+For relay constraints, repeatedly delete a row whenever the remaining system is still infeasible to obtain an inclusion-minimal infeasible subsystem. Enumerating row subsets in increasing cardinality gives a minimum-cardinality certificate.
+
+## 6. Exact rational examples
+
+### A. Complete directed graph
+
+Let
+
+\[
+A_1(t)=t,\qquad
+A_2(t)=2t+1,\qquad
+A_3(t)=3t-1.
+\]
+
+On the complete directed graph on three vertices,
+
+\[
+\begin{aligned}
+f_{12}(x)&=2x+1,
+&f_{21}(x)&=\frac{x-1}{2},\\
+f_{13}(x)&=3x-1,
+&f_{31}(x)&=\frac{x+1}{3},\\
+f_{23}(x)&=\frac32x-\frac52,
+&f_{32}(x)&=\frac23x+\frac53.
+\end{aligned}
+\]
+
+Choose
+
+\[
+(W_{12},W_{21},W_{13},W_{31},W_{23},W_{32})
+=
+\left(
+\frac14,\frac18,\frac34,\frac14,\frac13,\frac29
+\right).
+\]
+
+Opposite channels are exact tube inverses. Also,
+
+\[
+f_{23}\circ f_{12}=3x-1=f_{13},
+\]
+
+and for the specified relay \(1\to2\to3\),
+
+\[
+L_{1\to2\to3}
+=
+\frac32\cdot\frac14+\frac13
+=
+\frac{17}{24}
+\le\frac34=W_{13}.
+\]
+
+Without an absolute calibration, all frame realizations are
+
+\[
+\begin{aligned}
+A_1(t)&=\alpha t+\beta,\\
+A_2(t)&=2\alpha t+2\beta+1,\\
+A_3(t)&=3\alpha t+3\beta-1,
+\end{aligned}
+\qquad \alpha\in\mathbb Q^\times,\ \beta\in\mathbb Q.
+\]
+
+Anchoring \(A_1=\mathrm{id}\) fixes \((\alpha,\beta)=(1,0)\). The explicit inverse frames are
+
+\[
+A_1^{-1}(x)=x,\qquad
+A_2^{-1}(x)=\frac{x-1}{2},\qquad
+A_3^{-1}(x)=\frac{x+1}{3}.
+\]
+
+Only the displayed relay demand is imposed; graph completeness does not implicitly impose every possible relay inequality.
+
+### B. Incomplete graph with a coherent four-cycle
+
+Take
+
+\[
+A_1=t,\quad
+A_2=2t+1,\quad
+A_3=3t-1,\quad
+A_4=\frac12t+2,
+\]
+
+but retain only
+
+\[
+1\to2,\qquad2\to3,\qquad3\to4,\qquad1\to4.
+\]
+
+The maps are
+
+\[
+\begin{aligned}
+f_{12}(x)&=2x+1,\\
+f_{23}(x)&=\frac32x-\frac52,\\
+f_{34}(x)&=\frac16x+\frac{13}{6},\\
+f_{14}(x)&=\frac12x+2.
+\end{aligned}
+\]
+
+There is no directed cycle, but the underlying four-cycle is flat because
+
+\[
+f_{34}\circ f_{23}\circ f_{12}
+=
+\frac12x+2=f_{14}.
+\]
+
+Equivalently,
+
+\[
+f_{14}^{-1}\circ f_{34}\circ f_{23}\circ f_{12}
+=\mathrm{id}.
+\]
+
+Let
+
+\[
+W_{12}=\frac14,\qquad
+W_{23}=\frac13,\qquad
+W_{34}=\frac15,\qquad
+W_{14}=\frac13.
+\]
+
+Then
+
+\[
+\begin{aligned}
+L_{1\to2\to3\to4}
+&=
+\frac16\left(\frac32\cdot\frac14+\frac13\right)+\frac15\\
+&=\frac{229}{720}
+\le\frac{240}{720}
+=\frac13=W_{14}.
+\end{aligned}
+\]
+
+A missing center map is nevertheless determined within the connected component:
+
+\[
+f_{24}=A_4\circ A_2^{-1}
+=\frac14x+\frac74.
+\]
+
+A missing width is not determined without additional width constraints.
+
+### C. Minimal inconsistent four-cycle
+
+Replace only \(f_{14}\) by
+
+\[
+\widehat f_{14}(x)=\frac12x+\frac52.
+\]
+
+Then
+
+\[
+\widehat f_{14}^{-1}(x)=2x-5,
+\]
+
+and the four-cycle holonomy is
+
+\[
+\widehat f_{14}^{-1}
+\circ f_{34}\circ f_{23}\circ f_{12}(x)
+=x-1\ne x.
+\]
+
+The underlying graph is exactly a four-cycle, so every proper edge subset is a forest. This is therefore both an inclusion-minimal and a minimum-length four-edge affine inconsistency certificate. It also proves that checking only directed cycles is insufficient.
+
+### D. Relay-dominance violation
+
+Keep the consistent affine centers of the complete example and prescribe
+
+\[
+x=W_{12}=\frac14,\qquad
+y=W_{23}=\frac13,\qquad
+z=W_{13}=\frac23.
+\]
+
+Containment dominance requires
+
+\[
+z\ge\frac32x+y,
+\]
+
+but
+
+\[
+z-\left(\frac32x+y\right)
+=
+\frac23-\frac{17}{24}
+=-\frac1{24}.
+\]
+
+After substituting fixed widths, this residual is a one-row certificate. If the fixed values remain as LP rows, the following subsystem is infeasible:
+
+\[
+-x\le-\frac14,\qquad
+-y\le-\frac13,\qquad
+z\le\frac23,\qquad
+\frac32x+y-z\le0.
+\]
+
+The exact Farkas multipliers
+
+\[
+\lambda=\left(\frac32,1,1,1\right)
+\]
+
+cancel all variables and give
+
+\[
+0\le
+-\frac38-\frac13+\frac23
+=-\frac1{24},
+\]
+
+which is the desired rational relay certificate.
+
+If “dominance” instead means \(W_{13}\le L_{1\to2\to3}\), choose \(W_{13}=3/4\); the violation is then
+
+\[
+\frac34-\frac{17}{24}=\frac1{24}.
+\]
+
+## 7. Why the input contract is necessary
+
+Without the assumptions above, the requested realization-or-cycle/relay dichotomy is false:
+
+- A zero-slope edge on a tree cannot come from invertible frames, but produces no cycle or relay certificate.
+- An isolated vertex with contradictory calibrations \(A_v=x\) and \(A_v=x+1\) has no physical cycle. It becomes a two-edge inconsistency only when calibration-anchor edges are allowed in certificates.
+- Variances compose as \(a_2^2W_1+W_2\), while costs may compose additively; neither obeys (5).
+- The relay list must be finite, or restricted to finitely enumerable simple paths. If all walks are included, a positive-width cycle may be repeated indefinitely.
+
+Thus, under the stated scalar rational tube model, the exact criterion is:
+
+\[
+\boxed{\text{invertible affine data}
+\;+\;
+\text{identity holonomy on every fundamental cycle}
+\;+\;
+\text{feasible rational relay polyhedron}.}
+\]
+
+### OP-02 — Joint scalar flat-inertial realizability
+
+### OP-03 — Finite discriminator between geometric tides and flat force/clock models
+
+### OP-04 — Minimal finite phase-and-composition realization class
+
+### OP-05 — First genuine joint obstruction or a bounded compatibility theorem
