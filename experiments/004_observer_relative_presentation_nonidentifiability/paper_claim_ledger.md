@@ -27,3 +27,6 @@ Status labels: `PROVED` — kernel-checked; for imported owners the canonical st
 ## Boundary of the PROVED status
 
 Imported-owner rows: the canonical statement is kernel-checked in its own Aleph module at main `e47dfa4f`, and this experiment's artifact imports and exercises it (compile receipts in the change log). Bridge rows: kernel-checked inside `lean/ObserverNonidentifiability.lean` under `leanprover/lean4:v4.33.0`, axiom census `{propext, Quot.sound}` with `Classical.choice` only in the fenced subtype-decoder converse (matching its owner). The experiment file compiles against an assembled closure of 23 Aleph modules fetched at main `e47dfa4f`; wiring it into a Lake target remains open follow-up work.
+
+
+Correction (final repair): joint-report adequacy is constancy on joint fibers, strictly weaker than constancy on fibers of each report separately; `correction_after_obstruction` is trivial adjunction (demand as coordinate), not substantive repair.
