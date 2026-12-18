@@ -317,3 +317,98 @@ UNPORTED grouping (keyword heuristic, not semantic census): normal forms/protect
 Blocked sources: prior 429 discharged for 22/23 files. PFP002-PFP021: 223 decls, 205 #check pins to Aleph.Discovery.Pfp owners, 0 sorry; PFP016/PFP017 retain as distinct theory, rest partial/retain, none deletable. normal_forms/AlephIR.lean: 66 decls specification/catalog owner, retain. pfp/mergedlean.lean (2.1MB) still UNVERIFIED (connector display limit), blocks pfp/ deletion claims.
 
 Verification: 10 reconstructed modules integrated compile exit 0 Lean 4.33.0; exhaustive axiom audit 1260 theorems, axioms subset {propext, Quot.sound, Classical.choice}, no sorryAx. pr-fast failure pre-existing stale anomalon workflow paths, separate repair, no weakening. Downstream PFP016Replay binds restored originals; port-or-retire is Jeremy's call, no shim.
+
+
+## Final-repair addendum (PR #1508 slice A, 2026-12-17)
+
+AuthorityEffect: None. GenesisEffect: None. Staged locally, not pushed;
+merge and the five-file deletion remain Jeremy's.
+
+### Custody defect repaired
+
+`RecoveredMechanisms.lean` §4 `verifyToken` checked task+epoch only and
+ignored `t.digest` while claiming exact equality on all three — a
+substituted digest verified. Repair: limited predicate renamed
+`verifyTaskEpoch` (countermodel `verifyTaskEpoch_ignores_digest` pins the
+defect); `verifyToken` now takes an independently supplied expected
+digest and checks all three fields. Proved: `verifyToken_iff`,
+`verifyToken_accepts_exact` (accepts iff token is exactly the expected
+token), `verifyToken_refuses_of_ne`, wrong-task/epoch/digest refusals
+(`replay_other_task_refuses`, `stale_epoch_refuses`,
+`substituted_digest_refuses`), `verifyToken_self_digest_vacuous`
+(self-supplied expectation verifies nothing), `verifyPayload_iff`,
+`digest_collision_not_payload_identity` (colliding payloads both verify;
+acceptance gives digest equality, never payload identity),
+`verification_not_authority` / `verified_token_grants_nothing`
+(authority effect `none` by construction; definitional, labelled as
+such). Owner: `Aleph.TaskBoundReplay` is present in local merged Aleph
+source and is stronger (recomputes `r = executeRecord t r.selected`
+against the caller-supplied typed task); it imports Aleph owners and is
+not importable into this core-only module, so §4 is a shadow — transport
+from Aleph where importable, do not adopt §4 as canonical custody.
+
+### Vacuous-inflation audit of the 38 theorems
+
+Demoted to `example` (not counted): MSS-0 cycle/node facts, refusal
+distinctness, outcome disjointness, `runFuel` zero, `runStages` nil.
+Vacuous `graft_preserves_colour` (hypothesis = conclusion) deleted and
+replaced by coloured-tree contexts: `plug_preserves_wellColoured`,
+`plug_comp`, `plug_colour_mismatch_obstruction` + countermodel.
+Unproved comment claim (fuel monotonicity) now proved: `runFuel_mono`.
+Distinctions made explicit with countermodels: certificate presence ≠
+validity (`cert_presence_not_validity`), signature strings ≠ independent
+witnesses (`signature_strings_not_independent_witnesses`;
+`dual_witness_distinct` renamed `dual_signature_strings_distinct`),
+boolean gate ≠ authorization (`reentry_gate_not_authorization`), local ≠
+compositional repair (`allOk_iff_leaves_and_comps`,
+`leaves_ok_not_sufficient`, `composition_ok_not_sufficient`,
+`repair_composes`).
+Honest count after repair: 64 theorem declarations = 29 substantive
+mechanism theorems + 12 countermodels/refutations + 23 elementary,
+definitional, or corollary facts (projections, group basics, refusal
+corollaries of the iff, etc.), plus 5 demoted `example`s. The headline
+number is 29, not 64 and not the earlier undifferentiated 38.
+
+### Nonabelian holonomy converse
+
+§3 now proves both directions. Converse
+(`Group'.gauge_of_trivial_closed_holonomy`): finite edge list, invertible
+(group) transports, reverse-edge compatibility as data (`rev` in `E`,
+endpoints swapped, transport inverted), componentwise rooted paths with
+edges staying in-component, trivial holonomy on every closed walk ⇒
+gauge `α v = holonomy (path v)` on all of `E`. Connected case
+`gauge_of_connected` extracts rooted paths from reachability by choice
+(Classical.choice; no spanning-forest acyclicity claimed or needed —
+existence of a spanning forest is not proved). Also
+`holonomy_append`, `holonomy_revWalk`, `isWalk_append`,
+`isWalk_revWalk`, `holonomy_path_independent`, obstruction certificate
+`HolonomyObstruction` with `obstruction_excludes_gauge`, and classical
+dichotomy `gauge_or_obstruction` (gauge or explicit failing closed
+walk). Forward direction (`walk_holonomy`,
+`loop_holonomy_obstruction`) unchanged.
+
+### Duplicate orphans / inventory honesty
+
+Five orphan modules under `lean/` (DiscreteStructures, Examples,
+Frontier, NormalForms, ProjectionFidelity) still require deletion;
+connector cannot delete. Exact paths, expected blob SHAs at head
+`fb9ea955`, and `git rm` commands: `reconstructed/duplicate_deletion_runbook.md`
+(updated for the 11-module reconstructed list; deletion set unchanged).
+Inventory: 6,907 UNPORTED − 18 statement-level reclassified = **6,889
+still UNPORTED as stated**. This is mechanism recovery, **not lossless
+compression**; source retirement remains blocked. `pfp/mergedlean.lean`
+remains UNVERIFIED (connector size limit) per the addendum above.
+
+### Verification
+
+All 11 reconstructed modules compile integrated, Lean 4.33.0 core-only,
+each exit 0 with empty log (`LEAN_PATH=<build> lean -o <M>.olean <M>.lean`
+in dependency order, `RecoveredMechanisms` standalone root). No
+`sorry`/`admit`/new `axiom` declarations (grep hits are comments and
+`admitAll`/`admitted`). `#print axioms` on 16 principals: subset of
+{propext, Quot.sound, Classical.choice}, no `sorryAx`;
+`gauge_of_trivial_closed_holonomy` uses propext only,
+`gauge_of_connected`/`gauge_or_obstruction` add Classical.choice
+(path extraction / dichotomy), custody and graft principals as listed in
+the slice report. Not merge-ready until: five orphans deleted in a real
+checkout, PR head re-pinned (main moves), and Jeremy's merge decision.

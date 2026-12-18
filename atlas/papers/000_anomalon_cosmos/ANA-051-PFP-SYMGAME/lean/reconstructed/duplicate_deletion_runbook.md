@@ -61,8 +61,9 @@ git status --short   # exactly 5 deletions, nothing else
 ## Post-deletion verification
 
 1. PR diff in `lean/` is now exactly: `PFPCompressionReview.md` modified +
-   `reconstructed/` added (10 `.lean` + `declaration_inventory.tsv` +
-   `sorry_draft_ledger.tsv`). No deletions vs main, no other modifications:
+   `reconstructed/` added (11 `.lean` incl. `RecoveredMechanisms.lean` +
+   `declaration_inventory.tsv` + `sorry_draft_ledger.tsv` +
+   `mechanism_grouping.tsv` + this runbook). No deletions vs main, no other modifications:
    `git diff origin/main --stat -- atlas/papers/000_anomalon_cosmos/ANA-051-PFP-SYMGAME/lean`
 2. Reconstructed kernel still compiles integrated, root at `reconstructed/`
    only (bare imports must not bind to `lean/` originals — see REPORT.md
@@ -72,8 +73,9 @@ git status --short   # exactly 5 deletions, nothing else
    cd atlas/papers/000_anomalon_cosmos/ANA-051-PFP-SYMGAME/lean/reconstructed
    export PATH="$HOME/.elan/bin:$PATH"
    rm -f *.olean
-   for f in DiscreteStructures PFP SymbolGame NormalForms GrammarRewriting \
-            ProjectionFidelity OmegaEngine Frontier Examples Recovered; do
+   for f in DiscreteStructures PFP Recovered RecoveredMechanisms SymbolGame \
+            NormalForms GrammarRewriting ProjectionFidelity OmegaEngine \
+            Frontier Examples; do
      LEAN_PATH=. elan run leanprover/lean4:v4.33.0 lean -o $f.olean $f.lean || break
    done
    rm -f *.olean   # do not commit oleans
@@ -99,3 +101,8 @@ Recompute branch-minus-base for `lean/` (base listing:
 valid only if it is still exactly the five files above with the blob SHAs
 above; any new branch-only file or changed orphan blob needs its own
 canonical-owner determination before deletion.
+
+Final-repair note (slice A): deletion set and blob SHAs unchanged; only
+the reconstructed file list above grew (`RecoveredMechanisms.lean` final
+repair). Connector deletion remains blocked — execution is Jeremy's in a
+real checkout; nothing here was pushed or deleted by the agent.
