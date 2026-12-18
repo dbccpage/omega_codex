@@ -1,12 +1,70 @@
 """Separate cost fields for a candidate consolidation.
 
-Costs are the declared per-unit prices below. A missing proof body does
-not become a proof-cost of zero, and a smaller statement tree is not
+Costs are the declared per-unit prices below (``encoding_cost_basis``
+is ``declared-not-measured``): they are a declared accounting
+convention, not a measurement.  A missing proof body does not become
+a proof-cost of zero, a measured zero stays distinct from
+missing/unmeasured (``None``), and a smaller statement tree is not
 proof compression.
+
+Replay authority (``AuthorityEffect: None``).  Four things are
+distinguished and never conflated:
+
+1. *Payload integrity* -- a certificate ``digest`` equal to the
+   SHA-256 of its ``payload`` proves only that those bytes hash to
+   that digest.  It proves nothing about replay or the relation.
+2. *Historical checker result* -- ``AssertedReplayBinding`` (alias
+   ``ReplayBinding``) is a caller-asserted claim that a replay once
+   happened, in some environment, under some toolchain, with some
+   result.  Every field is caller-supplied, so however complete and
+   consistent the claim, it is diagnostics only: it can be refused
+   by name (stale, mismatched, forbidden axioms, conflicting claims,
+   ...) but can never authorize ``verified-relation`` or a ratio.
+3. *Current-environment applicability* -- whether a historical
+   result applies to the environment in force now.  Caller-supplied
+   ``expected_*`` values cannot establish this: comparing one caller
+   string against another caller string is not independent evidence.
+   This module therefore accepts no ``expected_*`` parameters and
+   assesses no current-environment applicability.  A manifest digest
+   or toolchain on a certificate that disagrees with the asserted
+   binding is still refused as a mismatch between the two claims.
+4. *Verified relation* -- unreachable in this tree, unconditionally.
+   There is no checker-validated evidence type, no seal, and no
+   minting path to delete-or-dormant: that machinery was removed
+   rather than left executable behind a private name.  The sole
+   producer seam, ``checker_validate_replay``, always refuses with
+   ``CheckerValidationUnavailable`` because no checker here replays
+   certificate payloads (``verify.verify_pairs`` checks declaration
+   pairs, does not replay payloads, and its ``env_digest`` is a
+   partial replay fingerprint prohibited as a provenance binding).
+   A future real checker must introduce its own evidence type minted
+   from the checker side -- replaying the exact payload bytes for
+   the claimed relation, recording a full-environment manifest
+   digest, toolchain, and checker identity/version from the checker,
+   auditing axioms, and minting only on a passed result.  Until
+   then ``verified_mathematical_consolidation`` is always ``None``
+   and the consolidation ratio is always withheld.
+
+Malformed-input taxonomy: shape errors in account arguments
+(non-string ``relation``, a non-iterable or string evidence
+container, non-iterable tree collections, negative/boolean/float
+costs) raise ``ValueError``.  Defects in certificate or evidence
+content refuse by status (``bogus-certificate``,
+``invalid-digest``, ``malformed-replay-evidence``,
+``conflicting-replay-evidence``, ...) with the ratio withheld.
+Evidence selection is order-independent: all applicable asserted
+records (payload digest and relation both matching, dict-addressed
+records only under their own digest key) are considered, hard
+defects refuse by a fixed precedence, and disagreeing claims about
+the same payload and relation refuse as conflicting rather than
+letting the first record win.  ``replay_evidence_class`` is derived
+only from evidence applicable to a certificate payload and the
+account relation; unrelated evidence leaves it ``"none"``.
 """
 from __future__ import annotations
 
 import hashlib
+from dataclasses import dataclass, field
 
 from .ir import CHILD_POS
 
@@ -18,6 +76,26 @@ DECLARED_ENCODING_COSTS = {
     "certificate_byte": 1,
 }
 
+FULL_ENVIRONMENT_KIND = "full-environment-manifest"
+
+CHECKER_RESULT_PASSED = "passed"
+CHECKER_RESULT_FAILED = "failed"
+
+# Axiom markers that disqualify a replay.  ``sorryAx`` is an admitted
+# proof; ``Lean.ofReduceBool`` is the axiom ``native_decide`` depends
+# on, which the verifier's fragment gate already bans.  Standard
+# axioms recorded by the verifier (``propext``, ``Classical.choice``,
+# ``Quot.sound``) are not forbidden here.
+FORBIDDEN_AXIOM_MARKERS = ("sorryAx", "Lean.ofReduceBool")
+
+CHECKER_VALIDATION_UNAVAILABLE_REASON = (
+    "no certificate-payload checker is available: verify.verify_pairs "
+    "checks declaration pairs and does not replay certificate "
+    "payloads, and its env_digest is a partial replay fingerprint "
+    "prohibited as a provenance binding, so checker-validated replay "
+    "evidence cannot be produced in this tree"
+)
+
 VERIFIED_CONSOLIDATION_RELATIONS = frozenset({
     "exact structural agreement",
     "definitional equality",
@@ -25,15 +103,210 @@ VERIFIED_CONSOLIDATION_RELATIONS = frozenset({
     "logical equivalence",
 })
 
+# Fixed refusal precedence, most severe first.  Aggregation across
+# records and certificates picks the earliest status in this list,
+# so the reported refusal never depends on input order.
+_REFUSAL_PRECEDENCE = (
+    "sorryAx",
+    "forbidden-axiom",
+    "stale-certificate",
+    "failed-rfl",
+    "malformed-replay-evidence",
+    "conflicting-replay-evidence",
+    "bogus-certificate",
+    "invalid-digest",
+    "unrelated-certificate",
+    "checker-evidence-missing",
+    "environment-mismatch",
+    "toolchain-mismatch",
+    "replay-evidence-unbound",
+    "caller-asserted-replay",
+)
+_REFUSAL_RANK = {status: rank
+                 for rank, status in enumerate(_REFUSAL_PRECEDENCE)}
+_HARD_REFUSALS = frozenset(_REFUSAL_PRECEDENCE[:4])
+
+_HEX_DIGITS = frozenset("0123456789abcdef")
+_STRING_FIELDS = (
+    "payload_digest", "relation", "checker_result", "environment_kind",
+    "environment_manifest_digest", "toolchain", "checker_id",
+    "checker_version",
+)
+_CLAIM_FIELDS = _STRING_FIELDS + ("axioms", "stale")
+_MISSING = object()
+
+
+class CheckerValidationUnavailable(RuntimeError):
+    """Raised when checker-validated replay evidence cannot be minted."""
+
+
+def _encodable_str(value) -> bool:
+    if not isinstance(value, str):
+        return False
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError:
+        return False
+    return True
+
+
+def _is_digest(value) -> bool:
+    """A SHA-256 hex digest: 64 lowercase hex characters."""
+    return (isinstance(value, str) and len(value) == 64
+            and all(char in _HEX_DIGITS for char in value))
+
+
+def _normalize_axioms(axioms):
+    """Freeze axioms to a tuple of strings, or return ``None``.
+
+    ``None`` means malformed: a non-iterable, a bytes/dict/set
+    container, or a non-string / non-encodable item.  A bare string
+    is one axiom, never an iterable of characters (so a certificate
+    with ``axioms="sorryAx"`` is refused, not waved through).
+    One-shot iterables are materialized exactly once.
+    """
+    if axioms is None:
+        return ()
+    if isinstance(axioms, str):
+        axioms = (axioms,)
+    elif isinstance(axioms, (bytes, dict, set, frozenset)):
+        return None
+    try:
+        items = tuple(axioms)
+    except TypeError:
+        return None
+    if not all(_encodable_str(item) for item in items):
+        return None
+    return items
+
+
+@dataclass(frozen=True)
+class AssertedReplayBinding:
+    """Caller-asserted replay claim.  Never authorizes verification.
+
+    Every field is caller-supplied, including ``checker_result``,
+    ``checker_id``/``checker_version``, ``toolchain``, and
+    ``environment_manifest_digest``.  ``compression_account`` checks
+    the claim for named defects and then refuses it as
+    ``caller-asserted-replay`` even when every field is present and
+    consistent.  ``replay_passed`` is a deprecated alias input for
+    ``checker_result`` (``True`` -> ``"passed"``, ``False`` ->
+    ``"failed"``); after construction it mirrors the result.
+    Construction validates field shapes (encodable strings, boolean
+    ``stale``, iterable-of-strings ``axioms``) and raises
+    ``ValueError`` otherwise; digest *format* is left to the account,
+    which refuses a malformed digest by name so the defective claim
+    remains representable as diagnostics.
+    """
+
+    payload_digest: str
+    relation: str
+    checker_result: str = ""
+    environment_kind: str = ""
+    environment_manifest_digest: str = ""
+    toolchain: str = ""
+    checker_id: str = ""
+    checker_version: str = ""
+    axioms: tuple = ()
+    stale: bool = False
+    replay_passed: bool | None = field(default=None, repr=False)
+
+    def __post_init__(self):
+        if isinstance(self.checker_result, bool):
+            # Legacy positional/keyword spelling: True meant passed.
+            object.__setattr__(
+                self, "checker_result",
+                CHECKER_RESULT_PASSED if self.checker_result
+                else CHECKER_RESULT_FAILED)
+        if self.replay_passed is not None:
+            if not isinstance(self.replay_passed, bool):
+                raise ValueError("replay_passed must be a bool or None")
+            derived = (CHECKER_RESULT_PASSED if self.replay_passed
+                       else CHECKER_RESULT_FAILED)
+            if self.checker_result and self.checker_result != derived:
+                raise ValueError(
+                    "replay_passed and checker_result disagree: "
+                    f"{self.replay_passed!r} vs {self.checker_result!r}")
+            object.__setattr__(self, "checker_result", derived)
+        for name in _STRING_FIELDS:
+            if not _encodable_str(getattr(self, name)):
+                raise ValueError(f"{name} must be an encodable string")
+        if not isinstance(self.stale, bool):
+            raise ValueError("stale must be a bool")
+        axioms = _normalize_axioms(self.axioms)
+        if axioms is None:
+            raise ValueError("axioms must be an iterable of strings")
+        object.__setattr__(self, "axioms", axioms)
+        object.__setattr__(
+            self, "replay_passed",
+            self.checker_result == CHECKER_RESULT_PASSED)
+
+
+# Backwards-compatible name.  It is, and always was, caller-asserted;
+# the old behaviour of letting it authorize ``verified-relation`` was
+# the self-authorization defect this module now refuses.
+ReplayBinding = AssertedReplayBinding
+
+
+def checker_validate_replay(payload, relation):
+    """Replay ``payload`` for ``relation`` in a checker.
+
+    The sole producer seam for checker-validated evidence.  It
+    currently always refuses with ``CheckerValidationUnavailable``:
+    no checker in this tree replays certificate payloads in a full
+    environment (see module docstring), and simulating one -- or
+    trusting caller-supplied checker/toolchain/manifest strings --
+    would recreate the self-authorization defect.  Malformed
+    ``payload``/``relation`` raise ``ValueError`` before the refusal,
+    so a defective request is not masked as mere unavailability.
+    """
+    if not _encodable_str(payload) or not payload:
+        raise ValueError("payload must be a non-empty encodable string")
+    if not _encodable_str(relation) \
+            or relation not in VERIFIED_CONSOLIDATION_RELATIONS:
+        raise ValueError(f"not a verifiable relation: {relation!r}")
+    raise CheckerValidationUnavailable(
+        CHECKER_VALIDATION_UNAVAILABLE_REASON)
+
 
 def node_count(tree) -> int:
-    if not isinstance(tree, list) or not tree:
-        return 0
-    total = 1
-    for index in CHILD_POS.get(tree[0], ()):
-        if index < len(tree):
-            total += node_count(tree[index])
+    """Count statement/expression nodes; malformed trees count 0.
+
+    Iterative with an ancestor set, so deep trees do not exhaust the
+    recursion limit and a cyclic tree terminates (the cycle edge
+    counts nothing) while a shared subtree counts at each use.
+    """
+    total = 0
+    path = set()
+    stack = [(tree, False)]
+    while stack:
+        node, exiting = stack.pop()
+        if exiting:
+            path.discard(id(node))
+            continue
+        if not isinstance(node, list) or not node \
+                or not isinstance(node[0], str) or id(node) in path:
+            continue
+        total += 1
+        path.add(id(node))
+        stack.append((node, True))
+        for index in reversed(CHILD_POS.get(node[0], ())):
+            if index < len(node):
+                stack.append((node[index], False))
     return total
+
+
+def _materialize_trees(name, trees):
+    """Materialize a tree collection once; ``None`` stays unmeasured."""
+    if trees is None:
+        return None
+    if isinstance(trees, (str, bytes, dict)):
+        raise ValueError(f"{name} must be an iterable of trees or None")
+    try:
+        return tuple(trees)
+    except TypeError:
+        raise ValueError(
+            f"{name} must be an iterable of trees or None") from None
 
 
 def _nodes(trees):
@@ -42,50 +315,334 @@ def _nodes(trees):
     return sum(node_count(tree) for tree in trees)
 
 
+def _nonnegative_int(value):
+    return isinstance(value, int) and not isinstance(value, bool) \
+        and value >= 0
+
+
 def _positive_int(value):
-    return isinstance(value, int) and not isinstance(value, bool) and value > 0
+    return isinstance(value, int) and not isinstance(value, bool) \
+        and value > 0
 
 
-def _certificate_refusal(item, relation):
-    """Refuse a certificate that is not a checked payload for ``relation``."""
-    if not isinstance(item, dict):
-        return "bogus-certificate"
-    if item.get("stale") is True:
-        return "stale-certificate"
-    axioms = item.get("axioms") or []
-    if any("sorryAx" in str(axiom) for axiom in axioms):
+def _validate_cost(name, value):
+    """A declared cost: ``None`` (missing/unmeasured) or an int >= 0.
+
+    Zero is a measured/declared zero and stays distinct from
+    ``None``; booleans, floats, strings, and negatives are shape
+    errors, not costs.
+    """
+    if value is not None and not _nonnegative_int(value):
+        raise ValueError(f"{name} must be a nonnegative int or None")
+    return value
+
+
+def _exact_ratio(collection_cost, denominator):
+    """Exact integer ratio ``[collection, denominator]`` or ``None``.
+
+    Retained as an independently tested utility for a future
+    verified path; never reported for unverified accounts.  The
+    denominator must be a positive integer; a zero collection cost
+    is a real zero (``[0, denominator]``), distinct from a missing
+    cost (``None`` -> ``None``).  Integers only -- no float enters
+    the exact pair.
+    """
+    if _nonnegative_int(collection_cost) and _positive_int(denominator):
+        return [collection_cost, denominator]
+    return None
+
+
+def _forbidden_axiom(axioms):
+    """Refusal status for a forbidden axiom, else ``None``.
+
+    ``sorryAx`` outranks other forbidden markers regardless of the
+    order axioms are listed in.
+    """
+    if any("sorryAx" in axiom for axiom in axioms):
         return "sorryAx"
-    if item.get("relation") != relation:
-        return "unrelated-certificate"
-    if item.get("replay") == "failed-rfl":
+    if any(marker in axiom for axiom in axioms
+           for marker in FORBIDDEN_AXIOM_MARKERS):
+        return "forbidden-axiom"
+    return None
+
+
+def _normalize_evidence(replay_evidence):
+    """Materialize evidence once as ``(address, item)`` entries.
+
+    ``address`` is the dict key a record was filed under, or ``None``
+    for unaddressed records.  A dict-addressed record is applicable
+    only under its own payload digest; filing a record under a
+    different key does not make it evidence for that key.  A single
+    record, an iterable of records (one-shot generators included,
+    consumed exactly once), a dict keyed by payload digest, and
+    ``None`` are accepted; a string/bytes or non-iterable container
+    is a shape error.  Items that are not ``AssertedReplayBinding``
+    (plain dicts, lists, ...) are preserved as non-evidence: they
+    cannot verify anything and leave the account unbound.
+    """
+    if replay_evidence is None:
+        return ()
+    if isinstance(replay_evidence, AssertedReplayBinding):
+        return ((None, replay_evidence),)
+    if isinstance(replay_evidence, dict):
+        entries = tuple(replay_evidence.items())
+        for address, _item in entries:
+            if not _encodable_str(address):
+                raise ValueError(
+                    "replay evidence dict keys must be digest strings")
+        return entries
+    if isinstance(replay_evidence, (str, bytes)):
+        raise ValueError(
+            "replay evidence must be a record, an iterable of "
+            "records, a dict keyed by payload digest, or None")
+    try:
+        items = tuple(replay_evidence)
+    except TypeError:
+        raise ValueError(
+            "replay evidence must be a record, an iterable of "
+            "records, a dict keyed by payload digest, or None") from None
+    return tuple((None, item) for item in items)
+
+
+def _binding_well_formed(item) -> bool:
+    """All bound fields present and correctly shaped.
+
+    Catches partially initialized objects (``object.__new__`` without
+    ``__init__``) and post-construction tampering, which bypass the
+    constructor's validation.  Unset defaulted fields read as the
+    dataclass defaults, which is exactly the equivalent sparse
+    claim, so those refuse on their (missing) merits instead.
+    """
+    for name in _STRING_FIELDS:
+        if not _encodable_str(getattr(item, name, _MISSING)):
+            return False
+    axioms = getattr(item, "axioms", _MISSING)
+    if not isinstance(axioms, tuple) \
+            or not all(_encodable_str(axiom) for axiom in axioms):
+        return False
+    return isinstance(getattr(item, "stale", _MISSING), bool)
+
+
+def _bound_tuple(item):
+    return tuple(getattr(item, name) for name in _CLAIM_FIELDS)
+
+
+def _evidence_candidates(entries, digest):
+    """Well-formed asserted records bound to ``digest``, any relation."""
+    return tuple(
+        item for address, item in entries
+        if address in (None, digest)
+        and isinstance(item, AssertedReplayBinding)
+        and _binding_well_formed(item)
+        and item.payload_digest == digest)
+
+
+def _evidence_for(entries, digest, relation):
+    """Applicable evidence: well-formed, digest and relation matching."""
+    return tuple(item for item in _evidence_candidates(entries, digest)
+                 if item.relation == relation)
+
+
+def _evidence_class(applicable):
+    """Class of the applicable evidence only; unrelated is ``none``."""
+    return "caller-asserted" if applicable else "none"
+
+
+def _record_refusal(item, certificate):
+    """Diagnostic refusal for one applicable asserted record.
+
+    Always a refusal: the best a caller-asserted claim can reach is
+    ``caller-asserted-replay``.  Manifest/toolchain disagreement is
+    between the certificate's claim and the binding's claim; neither
+    side is independent evidence of the current environment.
+    """
+    if item.stale:
+        return "stale-certificate"
+    refusal = _forbidden_axiom(item.axioms)
+    if refusal:
+        return refusal
+    if item.checker_result == CHECKER_RESULT_FAILED:
         return "failed-rfl"
+    if item.checker_result != CHECKER_RESULT_PASSED \
+            or not item.checker_id or not item.checker_version \
+            or not item.environment_manifest_digest \
+            or not item.toolchain:
+        return "checker-evidence-missing"
+    if not _is_digest(item.environment_manifest_digest):
+        return "invalid-digest"
+    if item.environment_kind != FULL_ENVIRONMENT_KIND:
+        return "environment-mismatch"
+    if "environment_manifest_digest" in certificate \
+            and certificate["environment_manifest_digest"] \
+            != item.environment_manifest_digest:
+        return "environment-mismatch"
+    if "toolchain" in certificate \
+            and certificate["toolchain"] != item.toolchain:
+        return "toolchain-mismatch"
+    return "caller-asserted-replay"
+
+
+def _evidence_refusal(entries, digest, relation, certificate):
+    """Order-independent refusal from all evidence for one payload."""
+    applicable = _evidence_for(entries, digest, relation)
+    malformed_applicable = any(
+        address in (None, digest)
+        and isinstance(item, AssertedReplayBinding)
+        and not _binding_well_formed(item)
+        and getattr(item, "payload_digest", None) == digest
+        and getattr(item, "relation", None) == relation
+        for address, item in entries)
+    if applicable:
+        statuses = [_record_refusal(item, certificate)
+                    for item in applicable]
+        if malformed_applicable:
+            statuses.append("malformed-replay-evidence")
+        distinct_claims = {_bound_tuple(item) for item in applicable}
+        if len(distinct_claims) > 1 \
+                and not _HARD_REFUSALS.intersection(statuses):
+            # Disagreeing claims about the same payload and relation
+            # are a conflict, not a race the first record wins.
+            # Identical duplicates are one claim repeated.
+            statuses.append("conflicting-replay-evidence")
+        return min(statuses, key=_REFUSAL_RANK.__getitem__)
+    statuses = []
+    if malformed_applicable:
+        statuses.append("malformed-replay-evidence")
+    for address, item in entries:
+        if address not in (None, digest) \
+                or not isinstance(item, AssertedReplayBinding):
+            continue
+        if not _binding_well_formed(item):
+            # A malformed record filed for this payload, or one too
+            # partial to establish what it binds, is named as such
+            # rather than silently ignored.
+            if getattr(item, "payload_digest", None) == digest \
+                    or not _encodable_str(
+                        getattr(item, "payload_digest", _MISSING)):
+                statuses.append("malformed-replay-evidence")
+            continue
+        if item.payload_digest == digest:
+            # Well-formed, this payload, a different relation.
+            statuses.append("unrelated-certificate")
+        elif not _is_digest(item.payload_digest):
+            statuses.append("invalid-digest")
+    if not statuses:
+        return "replay-evidence-unbound"
+    return min(statuses, key=_REFUSAL_RANK.__getitem__)
+
+
+def _certificate_refusal(item, relation, entries):
+    """``(refusal_status, applicable_evidence)`` for one certificate.
+
+    Every certificate refuses: payload integrity plus a
+    caller-asserted claim cannot reach ``verified-relation``.
+    Applicable evidence is reported for the evidence class even when
+    the certificate itself is stale or forbidden, provided the
+    payload integrity check passes; a tampered payload makes no
+    evidence applicable to it.
+    """
+    if not isinstance(item, dict):
+        return "bogus-certificate", ()
     payload = item.get("payload")
     digest = item.get("digest")
-    if not isinstance(payload, str) or not isinstance(digest, str):
-        return "bogus-certificate"
-    actual = hashlib.sha256(payload.encode("utf-8")).hexdigest()
-    if actual != digest:
-        return "bogus-certificate"
-    # A self-supplied digest proves byte integrity, not replay provenance.
-    return "replay-evidence-unbound"
+    integrity_ok = _encodable_str(payload) and bool(payload) \
+        and _is_digest(digest) \
+        and hashlib.sha256(payload.encode("utf-8")).hexdigest() == digest
+    applicable = _evidence_for(entries, digest, relation) \
+        if integrity_ok else ()
+    stale = item.get("stale", False)
+    if not isinstance(stale, bool):
+        return "bogus-certificate", applicable
+    if stale:
+        return "stale-certificate", applicable
+    axioms = _normalize_axioms(item.get("axioms"))
+    if axioms is None:
+        return "bogus-certificate", applicable
+    refusal = _forbidden_axiom(axioms)
+    if refusal:
+        return refusal, applicable
+    if item.get("relation") != relation:
+        return "unrelated-certificate", applicable
+    if item.get("replay") == "failed-rfl":
+        return "failed-rfl", applicable
+    if not _encodable_str(payload) or not payload:
+        return "bogus-certificate", applicable
+    if not _is_digest(digest):
+        return "invalid-digest", applicable
+    if not integrity_ok:
+        # Changed payload (or a digest copied from another payload).
+        return "bogus-certificate", applicable
+    return _evidence_refusal(entries, digest, relation, item), applicable
+
+
+def _normalize_certificates(certificates):
+    """Materialize certificates once.
+
+    Returns ``(tuple, malformed_container)``.  ``None`` and an empty
+    iterable mean absent; a bare string/dict or a non-iterable is a
+    malformed container and refuses as ``bogus-certificate`` rather
+    than being iterated character-by-character or key-by-key.
+    """
+    if certificates is None:
+        return (), False
+    if isinstance(certificates, (str, bytes, dict)):
+        return (), True
+    try:
+        return tuple(certificates), False
+    except TypeError:
+        return (), True
 
 
 def compression_account(*, source_bytes, expressions, statements, proofs,
                         certificates, relation, statements_before=None,
                         collection_cost=None, generator_cost=None,
                         substitution_cost=None, adapter_cost=None,
-                        residual_cost=None, replay_cost=None):
+                        residual_cost=None, replay_cost=None,
+                        replay_bindings=None, replay_evidence=None):
     """Report one account. ``kolmogorov_claimed`` stays false.
 
     ``proofs is None`` means the bodies were not extracted, so proof
-    savings stay unmeasured. A bare string is not a certificate. A
-    numeric consolidation ratio is ``collection / (generator +
-    substitutions + adapters + certificate + residual)`` and is reported
-    only when each of those costs is a positive integer on a checked
-    certificate. This entry point has no authenticated replay binding and
-    therefore cannot promote a self-hashed payload. ``replay_cost`` is recorded separately and is not folded
-    into that ratio.
+    savings stay unmeasured; ``proofs=[]`` is a measured zero, and
+    the two stay distinct, as do zero and missing (``None``) costs.
+    Encoding costs are declared, not measured.  A bare string is
+    not a certificate.  ``replay_evidence`` (alias
+    ``replay_bindings``; pass only one) may be a single asserted
+    record, an iterable of records, or a dict keyed by payload
+    digest.  No ``expected_*`` environment parameters are accepted:
+    caller-supplied expected values are not independent evidence of
+    the current environment and must not enable verification (see
+    module docstring).  ``verified_mathematical_consolidation`` is
+    always ``None``, ``consolidation_ratio`` is ``None`` for a
+    non-verifiable relation and ``"unmeasured"`` otherwise, and
+    ``consolidation_ratio_exact`` is always ``None``: an unverified
+    ratio is withheld, however complete the asserted claim and
+    however positive the would-be denominator.  ``replay_cost`` is
+    recorded separately and is not folded into any ratio.
     """
+    if not _encodable_str(relation):
+        raise ValueError("relation must be a string")
+    if replay_bindings is not None and replay_evidence is not None:
+        raise ValueError(
+            "pass only one of replay_bindings / replay_evidence")
+    if replay_evidence is None:
+        replay_evidence = replay_bindings
+    entries = _normalize_evidence(replay_evidence)
+    source_bytes = _validate_cost("source_bytes", source_bytes)
+    collection_cost = _validate_cost("collection_cost", collection_cost)
+    generator_cost = _validate_cost("generator_cost", generator_cost)
+    substitution_cost = _validate_cost(
+        "substitution_cost", substitution_cost)
+    adapter_cost = _validate_cost("adapter_cost", adapter_cost)
+    residual_cost = _validate_cost("residual_cost", residual_cost)
+    replay_cost = _validate_cost("replay_cost", replay_cost)
+    expressions = _materialize_trees("expressions", expressions)
+    statements = _materialize_trees("statements", statements)
+    statements_before = _materialize_trees(
+        "statements_before", statements_before)
+    proofs = _materialize_trees("proofs", proofs)
+    certificates, malformed_certificates = _normalize_certificates(
+        certificates)
+
     costs = dict(DECLARED_ENCODING_COSTS)
     source_cost = None if source_bytes is None else (
         source_bytes * costs["source_byte"])
@@ -96,56 +653,32 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         statement_nodes * costs["statement_node"])
     statement_cost_before = None if statement_nodes_before is None else (
         statement_nodes_before * costs["statement_node"])
-    if proofs is None:
-        proof_nodes = None
-        proof_cost = None
-    else:
-        proof_nodes = _nodes(proofs)
-        proof_cost = proof_nodes * costs["proof_node"]
+    proof_nodes = _nodes(proofs)
+    proof_cost = None if proof_nodes is None else (
+        proof_nodes * costs["proof_node"])
     # A cost is not a compression ratio. This function has no before/after
     # proof-body pair, so the ratio stays unmeasured.
     proof_compression = "unmeasured"
+
+    applicable = ()
     if relation not in VERIFIED_CONSOLIDATION_RELATIONS:
-        consolidation = None
         consolidation_ratio = None
         consolidation_status = "not-verified-mathematical-consolidation"
-        certificate_cost = None
+    elif malformed_certificates:
+        consolidation_ratio = "unmeasured"
+        consolidation_status = "bogus-certificate"
     elif not certificates:
-        consolidation = None
         consolidation_ratio = "unmeasured"
         consolidation_status = "certificates-absent"
-        certificate_cost = None
     else:
-        refusals = [_certificate_refusal(item, relation) for item in certificates]
-        refusal = next((item for item in refusals if item), None)
-        if refusal is not None:
-            consolidation = None
-            consolidation_ratio = "unmeasured"
-            consolidation_status = refusal
-            certificate_cost = None
-        else:
-            certificate_cost = sum(
-                len(item["payload"].encode("utf-8")) * costs["certificate_byte"]
-                for item in certificates)
-            parts = (collection_cost, generator_cost, substitution_cost,
-                     adapter_cost, residual_cost)
-            if (certificate_cost and all(_positive_int(part) for part in parts)):
-                denominator = (generator_cost + substitution_cost + adapter_cost
-                               + certificate_cost + residual_cost)
-                consolidation_ratio = collection_cost / denominator
-            else:
-                consolidation_ratio = "unmeasured"
-            consolidation = {
-                "certificate_cost": certificate_cost,
-                "statement_cost": statement_cost,
-                "relation": relation,
-                "collection_cost": collection_cost,
-                "generator_cost": generator_cost,
-                "substitution_cost": substitution_cost,
-                "adapter_cost": adapter_cost,
-                "residual_cost": residual_cost,
-            }
-            consolidation_status = "verified-relation"
+        results = [_certificate_refusal(item, relation, entries)
+                   for item in certificates]
+        consolidation_status = min(
+            (status for status, _applicable in results),
+            key=_REFUSAL_RANK.__getitem__)
+        consolidation_ratio = "unmeasured"
+        applicable = tuple(
+            item for _status, items in results for item in items)
     return {
         "source_bytes": source_bytes,
         "source_cost": source_cost,
@@ -157,11 +690,14 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         "proof_nodes": proof_nodes,
         "proof_cost": proof_cost,
         "proof_compression": proof_compression,
-        "verified_mathematical_consolidation": consolidation,
+        "verified_mathematical_consolidation": None,
         "consolidation_ratio": consolidation_ratio,
+        "consolidation_ratio_exact": None,
         "consolidation_status": consolidation_status,
-        "certificate_cost": certificate_cost,
+        "replay_evidence_class": _evidence_class(applicable),
+        "certificate_cost": None,
         "encoding_costs": costs,
+        "encoding_cost_basis": "declared-not-measured",
         "relation": relation,
         "collection_cost": collection_cost,
         "generator_cost": generator_cost,

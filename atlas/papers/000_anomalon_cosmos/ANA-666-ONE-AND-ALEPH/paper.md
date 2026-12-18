@@ -24,6 +24,47 @@ rewrites are semantically complete. See
 - [Aleph IR](#part-iii-aleph-ir): demand-sensitive normalization and evidence.
 - [Recovery, construction and stable use](#part-iv-recovery-construction-and-stable-use) covers the consolidated experiments.
 
+## Finite future kernels and normal-form results
+
+For a fixed finite deterministic partial action table, protect the state label,
+a report, refusal, and the exact rational costs of enabled actions. Starting
+from the report, successive signatures retain the previous signature and the
+observable outcome of each action. If the carrier has m states and the
+initial report has c realized classes, the existing PFP finite refinement
+algorithm stabilizes by m − c. Its decided relation is the coarsest stable
+kernel refining the report. The `mergeable_iff` theorem states the precise
+existence condition for a faithful report merging a given pair. Equality of
+all future word readouts characterizes this relation when the initial report
+determines the state label.
+
+The joint-demand theorem `sameFuture_joint` says that, with the same table,
+normalizing a paired demand gives the intersection of the separately
+normalized kernels. Neither demand needs to determine the label for that law.
+The independent ONE bridge [Future.lean](lean4/One/Future.lean) proves the
+corresponding all-word intersection law for the existing partial-action
+interface. It protects success and refusal. Rational cost and finite
+termination are additional terms of the PFP algorithm, whose owner is
+[PFP016FutureFaithfulness.lean](../ANA-051-PFP-SYMGAME/lean/PFP016FutureFaithfulness.lean).
+The ONE bridge does not import or independently reprove that algorithm.
+
+The finite transition-quotient contract strengthens the existing proposed
+TQNF. The GBQNF theorem characterizes repair routing for a supplied witness
+and nonzero defect. The DHNF theorem proves uniqueness of the three components
+when the decompositions and Hodge hypotheses are supplied. Neither theorem
+establishes existence of a repair or decomposition. Their existing owner is
+[NormalForms.lean](../ANA-051-PFP-SYMGAME/lean/normal_forms/NormalForms.lean).
+The Symbol Game word adapter proves its round trip for the admitted flat
+Γ38 fragment, and the Omega replay gate checks a supplied distinguishing
+word. The action table, recognition, interpretation and authority remain
+explicit inputs.
+
+A three-state involution shows that resolving a current collision can break
+stability of a previously retained operation. The finite procedure does not
+imply termination for unrestricted engine evolution, least-cost repair, or a
+universal IR. The [experiment ledger and receipt](../../../../experiments/alephir/Aleph.md)
+record the other normal-form decisions, counterexamples and verification.
+
+
 ## Part I: One
 
 Historical source: `paper.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).

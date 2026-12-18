@@ -12974,3 +12974,49 @@ example : ANA000000009.MasterExtension.G38.encodeString "lv1" = none := by decid
 #print axioms LAWVERE.FiniteOracle.receipt_counts_exact_0_to_3
 #print axioms LAWVERE.AdmissionBoundary.diagonal_no_old_row
 end
+
+namespace SymbolGame.Packets
+
+/-- One flat action word. The empty action list is the ground packet. -/
+def wordWire : List Payload → String
+  | [] => render (encode .ground)
+  | a :: w => render (encode (.atom a w))
+
+def readDigit (g : Glyph) : Option Payload :=
+  let i := glyphUniverse.idxOf g
+  if h : i < 36 then some ⟨i,h⟩ else none
+
+theorem readDigit_payload : ∀ a : Payload, readDigit (payloadGlyph a) = some a := by
+  decide +kernel
+
+def readWord (s : String) : Option (List Payload) := do
+  let .leftAngle :: tail ← parse s | none
+  let .rightAngle :: rev := tail.reverse | none
+  rev.reverse.mapM readDigit
+
+theorem word_roundtrip (w : List Payload) : readWord (wordWire w) = some w := by
+  have digits (xs : List Payload) : (xs.map payloadGlyph).mapM readDigit = some xs := by
+    induction xs with
+    | nil => rfl
+    | cons a t ih => rw [List.map_cons, List.mapM_cons, readDigit_payload, ih]; rfl
+  cases w with
+  | nil => rfl
+  | cons a w =>
+    unfold readWord wordWire
+    rw [parse_render]
+    simp [encode, List.mapM_cons, readDigit_payload, digits]
+
+theorem word_preserves {B : Type} (readout : List Payload → B) (w : List Payload) :
+    (readWord (wordWire w)).map readout = some (readout w) := by
+  rw [word_roundtrip]; rfl
+
+theorem word_controls :
+    readWord "<>" = some [] ∧ readWord "<0Z>" = some [0,35] ∧
+    readWord "<" = none ∧ readWord "<<>>" = none ∧ readWord "<a>" = none := by
+  decide +kernel
+
+end SymbolGame.Packets
+#print axioms SymbolGame.Packets.readDigit_payload
+#print axioms SymbolGame.Packets.word_roundtrip
+#print axioms SymbolGame.Packets.word_preserves
+#print axioms SymbolGame.Packets.word_controls

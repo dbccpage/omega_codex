@@ -503,7 +503,13 @@ class TestGeneralize(unittest.TestCase):
         let_left = ["let", False, _const("Nat"), _const("a"), ["v", 0]]
         let_right = ["let", False, _const("Nat"), _const("b"), ["v", 0]]
         fragment = anti_unify(let_left, let_right)
-        self.assertEqual(fragment["refusal"], "unsupported-fragment")
+        self.assertEqual(fragment["status"], "proposed")
+        self.assertEqual(
+            substitute(fragment["template"], fragment["substitutions"][0]),
+            let_left)
+        self.assertEqual(
+            substitute(fragment["template"], fragment["substitutions"][1]),
+            let_right)
 
     def test_supplied_generator_is_not_discovered(self):
         left = _app(_const("mul"), _const("a"))
@@ -968,9 +974,17 @@ class TestRepairs(unittest.TestCase):
         self.assertEqual(incompatible["refusal"], "incompatible-types")
         self.assertIsNone(incompatible["template"])
 
-        inconsistent = anti_unify(
+        # f a a vs f b c is a specialization by default (two holes);
+        # only the strict bijective guard refuses it.
+        specialized = anti_unify(
             _app(_app(_const("f"), _const("a")), _const("a")),
             _app(_app(_const("f"), _const("b")), _const("c")))
+        self.assertEqual(specialized["status"], "proposed")
+        self.assertEqual(len(specialized["holes"]), 2)
+        inconsistent = anti_unify(
+            _app(_app(_const("f"), _const("a")), _const("a")),
+            _app(_app(_const("f"), _const("b")), _const("c")),
+            bijective_holes=True)
         self.assertEqual(inconsistent["refusal"], "inconsistent-substitution")
 
     def test_cap_equal_to_eligible_stays_exhaustive(self):
