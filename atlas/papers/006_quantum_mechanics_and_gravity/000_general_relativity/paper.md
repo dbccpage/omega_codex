@@ -4,7 +4,8 @@
 
 **Jeremy H. Carroll**  
 **Standalone working edition — 10 December 2026**  
-**Companion:** [claim ledger and standalone checks](paper_claim_ledger.md)
+**Companion:** [claim ledger and standalone checks](paper_claim_ledger.md)  
+**GR090 integration addendum (§12):** PO-035 R01–R04 integrated at `REQUIRES_CORRECTION`, twelve source papers dispositioned, Slice B finite mechanisms mechanized; P01–P29 and O01–O08 unchanged. **AuthorityEffect: None.**
 
 ## Abstract
 
@@ -829,6 +830,158 @@ d(x\otimes y)=dx\otimes y+(-1)^{\deg x}x\otimes dy.
 \]
 
 The sign cancels the cross terms in \(d^2\). Omitting it gives \(2d_1\otimes d_2\), which need not vanish in characteristic zero. Characteristic-two examples can conceal this error. These facts do not select a spacetime supersymmetry, particle spectrum, or energy scale.
+
+## 12. GR090 integration: the PO-035 package and the twelve source papers
+
+### 12.1 Scope and epistemic fence
+
+This section integrates, into this canonical manuscript and its
+[claim ledger](paper_claim_ledger.md), the package
+`090_zero_container_relational_spacetime_and_witness_holonomy/` (PO-035,
+v0.1.0, 2026-10-11) and the twelve named source papers listed in §12.3.
+It changes no statement or status in P01–P29 and closes none of
+O01–O08. It is not a derivation of general relativity, of Lorentz
+invariance, of a continuum limit, or of Einstein dynamics, and it adds
+no physical identification. Finite mechanisms are labelled by the
+evidence that actually carries them — manuscript proof, imported
+theorem, exact finite check, kernel-checked Lean declaration, reported
+earlier computation, open bridge, retired-as-stated inference, or
+`REQUIRES_CORRECTION` — and a label earned at finite scope is never
+inherited by a continuum or physical reading. **AuthorityEffect:
+None.**
+
+### 12.2 PO-035 rows R01–R04: integrated, not promoted
+
+The four PO-035 master rows are carried in ledger §10 exactly at their
+source status. All four remain **`REQUIRES_CORRECTION`**; none is
+promoted into P01–P29, and the finite mechanisms in §12.4 do not
+discharge their release-blocking obligations at master-row scope.
+
+| Row | Source claim (kept, not endorsed) | Status | Relation to this paper | What remains owed |
+|---|---|---|---|---|
+| R01-EMERGENT-CAUSALITY | Duhamel/Lieb–Robinson envelope converges under refinement to the sharp Minkowski cone; defect 4-current conservation \(\partial_\mu J^\mu=\mathcal O(a^2)\to0\). | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Finite propagation and anisotropy are P26/P27; the continuum/isotropic bridge is O04, term selection O07. | OBL-R01-01 metric scale/dilation non-invariance; OBL-R01-02 lattice-to-continuum velocity scaling; OBL-R01-03 null-boundary prefactor; OBL-R01-04 non-manufactured current conservation. |
+| R02-RELATIONAL-SPINE | Eight-stage vocabulary Presentation → Family → Representation → Fiber Bundle → Fact → Compression → Obstruction → Relational Regge Curvature, without ambient containers. | REQUIRES_CORRECTION (proof status: FORMAL SPECIFICATION) | Supplied terms and repair data are P01; closure/growth distinctions are P05–P09. A vocabulary is not a functorial construction. | OBL-R02-01 identity-transport zero control; OBL-R02-02 cross-fiber transport / covariant coboundary; OBL-R02-03 categorical functoriality; validation of the spine stages as constructions rather than names. |
+| R03-REGGE-HOLONOMY | Regge deficit \(\epsilon_h=2\pi-\sum\theta\) is identical to irreducible cochain quotient holonomy \(\Gamma_2=d^1\delta\bmod \operatorname{im}d^0\), with \(d^1\circ d^0\equiv0\). | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Action/curvature/stationarity are distinguished in P19; scalar closure is refuted in P20; ordered transported Bianchi is IMPORTED in P21, general integration O02. | OBL-R03-01 the deficit/holonomy identification itself; OBL-R03-02 signed-cosine-law correction (Thm 6.1 as printed returns deficit \(2\pi\) on the exact hexagonal-star control and is not a flatness proof); OBL-R03-03 geometric hypotheses for any bridge. \(d^1\circ d^0=0\) alone identifies nothing metric. |
+| R04-OPERATIONAL-STICKINESS | \(\inf_\alpha\|\delta-d^0\alpha\|_1>0\) halts fluent continuation, certified by a dual witness \(y\in\ker((d^0)^T)\), \(\|y\|_\infty\le1\), \(y^T\delta>0\). | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Exact primal–dual certification is P03 and the weighted triangle P04; a certificate is not a descent or halting dynamics (P15, §5). | OBL-R04-01 exact (non-float) dual certificates at the claimed generality; OBL-R04-02 gauge friction vs dynamical halting; OBL-R04-03 an operational measure of the alleged halting. The triangle mechanism in §12.4 supplies the finite certificate pattern, not the operational claim. |
+
+The source package's Python counts (README: 59 cases claimed; ledger
+mapping rows 33/10/26/26 with shared suites) are **REPORTED** here, not
+rerun in this integration, and by the source ledger's own fence a
+Python `PASS` does not discharge a `REQUIRES_CORRECTION` row. The
+090 code is a float/numpy/scipy stack, unlike the exact-rational
+mechanisms of §12.4; it is therefore unported in this slice (see the
+crosswalk), neither deleted nor silently endorsed.
+
+### 12.3 The twelve source papers: disposition
+
+Substantive content already consolidated into §§1–11 keeps the status
+the ledger §2/§4 assigned it; this integration adds no new status.
+Historical/process documents are evidence about earlier versions, not
+current-status authority: their paths, branch pins, and test counts are
+stale where they name `experiments/general_relativity/` or superseded
+trees. Byte-identical archival copies of all twelve are staged under
+`docs/historical/` (see `docs/historical/README.md`); original-path
+deletion is Jeremy's later decision, listed in ledger §13. No shim or
+forwarding stub replaces any of them.
+
+| Source paper | Epistemic label | Integrated content / disposition |
+|---|---|---|
+| `constraint_closure_and_the_l1structure_of_physical_law.md` | Superseded consolidation source; Class-A finite content retained, high-energy material quarantined/RETIRED AS STATED | ℓ¹ residuals, exact strong duality, Regge examples → P02–P04, P12, P19, P28; finite constraint-closure mechanism → §12.4. Not a derivation of physical law. |
+| `big_bang_and_the_gtoc_universe.md` | RELEASED v1.0 narrative (2026-07-29); finite algebra retained, cosmological reading OPEN/not established | Difference→succession→ℓ¹→cochain→Regge ascent → P02, P05–P13 via ledger §4.3. Physical/cosmological identification is not added. |
+| `scaling_limits_on_l1_causal_lattice.md` | RECONSTRUCTED DRAFT v3.1; finite results retained, continuum claim OPEN | Finite propagation, Regge bookkeeping, lossy coarse-graining, scaling constants as interface parameters → P26/P27, O04; ℓ¹ causal-lattice counting/order/dilation → §12.4. Einstein equations are not proved there or here. |
+| `spectral_sequences_growth_filtration.md` | Class-A finite note; convergence IMPORTED (P09), scalar-residual→permanent-class bridge OPEN | Growth filtrations, \(E_r\) page, LES/loss accounting, restriction contractivity → P06, P09–P11; graded tensor sign → P29 and §12.4. Repair interpretation corrected by GR_REVIEW; no particles/gauge/continuum derived. |
+| `REGGE_WALK.md` | Executable-fixture walk, REPORTED replay (Rust binary outside this slice); TFQ-1137 OPEN | Pair→hinge rungs: transport return/sign, spin lifts, non-abelian DFM, horizon read-back, dual-cell word, Kasner, null-cone clock → P13/P14, P17/P18, P21, O02. Finite fixtures on supplied terms; 2026-10-21 DFM errata fence retained. |
+| `regge_wall_alpha_conjecture.md` | [CONJECTURE, MOTIF]; flat-wall mechanism and 137 numerics RETIRED AS STATED (2026-11-26) | Only the open scaling question survives, fenced until its F2–F4 checks are green; no α value is claimed. Code counterpart remains labelled post-hoc in the crosswalk. |
+| `GR_REVIEW_2026-11-26.md` | Historical/process: adversarial review of earlier versions | Corrections (scalar Bianchi closure fails linearized; spectral-sequence repair reading invalid) already reflected in P20/P21/P09; retire/keep-open list is provenance, not current authority. → `docs/historical/` |
+| `SOURCE_TRIAGE_2026-11-28.md` | Historical/process: source triage register, historical pins | Direct/indirect/out-of-scope source map and TFQ-1135/1136/1137 errata retained as provenance. → `docs/historical/` |
+| `panep_math_phys_review.md` | Historical/process: multi-lens audit, stale paths, REPORTED counts | KWIK/KWIO findings are evidence about the audited tree only; counts are not rerun here. → `docs/historical/` |
+| `gr_py_refactor.md` | Historical/process: design blueprint, no files modified by it | Target layout that `code/python/` now largely realizes; tester receipts REPORTED. → `docs/historical/` |
+| `progressive_prompt_sequences.md` | Historical/process: dispatch protocol, no claims of its own | Ten prompt sequences retained as process evidence under the AuthorityEffect: None ceiling. → `docs/historical/` |
+| `salvage_assessment_20260802.md` | Historical/process: salvage map | Class A safe / B analogy / C quarantined split and self-falsification diagnostics retained; Class-A constraint closure → §12.4, Class C stays quarantined. → `docs/historical/` |
+
+### 12.4 Finite mechanisms mechanized in this integration (Slice B)
+
+The following finite mechanisms — and only these — are newly
+mechanized, in core-only Lean 4 (toolchain v4.33.0, exact `Rat`, no
+Mathlib) under `lean4/GR090/` and in exact `Fraction` Python at
+`code/python/gr090_mechanisms.py` with tests at
+`code/tests/test_gr090_mechanisms.py`. They formalize the finite
+content underneath R02–R04, the scaling/spectral notes, and Class-A
+constraint closure, with the ledger fences applied: additive cochain
+curvature is **decoupled** from metric Regge deficit, and float LP
+certificates are replaced by checkable exact rational dual witnesses.
+They do not prove R01–R04, do not close O01–O08, and derive no GR,
+Lorentz, continuum, or dynamical-halting statement. Ledger §11 records
+holds-on terms and non-conclusions per mechanism group.
+
+Lean declarations (31 theorems, exact names):
+
+| Namespace | Theorems |
+|---|---|
+| `GR090.CochainHolonomy` | `d1_d0_zero`, `holonomy_gauge_invariant`, `exact_holonomy_zero`, `zero_holonomy_exact`, `ker_d0T_triangle`, `dual_witness_bound`, `dual_bound_zero_on_exact`, `triangle_stickiness_witness` |
+| `GR090.ReggeGaussBonnet` | `flat_vertex_deficit_zero`, `six_equilateral_flat`, `total_deficit_eq`, `gauss_bonnet_counting`, `tetrahedron_total`, `octahedron_total`, `icosahedron_total`, `curvature_deficit_decoupled` |
+| `GR090.L1CausalLattice` | `causal_refl`, `causal_antisymm`, `causal_trans`, `dilate_preserves`, `diamondCount_succ`, `diamond_ratio_bounds` |
+| `GR090.ConstraintClosure` | `self_bracket_zero_of_antisymm`, `closure_under_combination`, `dirac_1x1_singular`, `dirac_3x3_det_zero`, `dirac_pair_invertible`, `antisymm_not_jacobi_witness` |
+| `GR090.TensorSign` | `graded_d_squared_zero`, `unsigned_d_squared_two`, `unsigned_not_nilpotent` |
+
+In words: `GR090.CochainHolonomy` proves \(d^1\circ d^0=0\) and
+gauge invariance of additive holonomy on the oriented triangle, exactness
+iff zero holonomy there, and the exact dual-witness bound
+\(y\cdot\delta\le\|\delta-d^0\alpha\|_1\) for
+\(y\in\ker((d^0)^T)\), \(\|y\|_\infty\le1\), including the
+\(\delta=(1,1,1)\), \(y=(1/3,1/3,1/3)\) stickiness witness
+(cost \(\ge1\)) and zero bound on exact data.
+`GR090.ReggeGaussBonnet` proves deficit bookkeeping in exact
+coefficients of \(\pi\) from declared angles and the closed-surface
+counting identity \(\sum_v\mathrm{deficit}_v=2\chi\) from
+\(3F=2E\), plus the decoupling witness: additive curvature \(1\)
+with declared-angle deficit \(0\) — different data, so R03's identity
+needs extra geometric hypotheses that are not supplied.
+`GR090.L1CausalLattice` proves the ℓ¹ causal order on \(\mathbb Z^2\)
+is a partial order, positive dilation preserves it, and the diamond
+count \(2n^2+2n+1\) recurrence with exact ratio bounds
+\(2n^2<\mathrm{count}(n)\le2n^2+3n\); a counting ratio, not a
+scaling-limit theorem. `GR090.ConstraintClosure` proves antisymmetry
+forces self-brackets to vanish, first-class closure is preserved under
+linear combinations given bilinearity, Dirac-matrix parity instances
+(odd antisymmetric singular; second-class pair invertible), and that
+antisymmetry without Jacobi occurs. `GR090.TensorSign` proves the
+graded sign gives \(D^2\) coefficient \(0\) and the unsigned sign
+\(2\ne0\) in characteristic zero (cf. P29).
+
+Python exact tests (10): `test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`. They check, with `Fraction` only:
+exhaustive small \(d^1d^0=0\), gauge invariance on random rational
+data, exactness iff spanning-tree residuals vanish, dual-witness
+certification against integer brute force (invalid certificates
+refused, exact data bound \(0\)), nonabelian holonomy conjugation
+under gauge, Regge deficit/Gauss–Bonnet counting and the R03
+decoupling witness, ℓ¹ causal-lattice scaling/propagation/order
+properties, constraint-closure examples and a non-Jacobi
+counterexample, Dirac parity, and the graded-vs-unsigned tensor sign.
+
+### 12.5 Crosswalk, deletion disposition, and provenance
+
+Every fetched source file (225) is classified integrated / docs /
+unported in `docs/gr090_source_crosswalk.md`, with a deletion
+disposition per file. Nothing is deleted by this integration and no
+forwarding shim is created; the six pre-existing single-import Lean
+shims under `lean4/` are listed there as deletion candidates only
+after importer rewiring, which this slice does not perform. Existing
+`code/python/`, `lean4/GR002/`, `lean4/WitnessedDifference/`, and
+`docs/null_cone_*.md` are untouched except for the `GR090` library
+registration in `lean4/lakefile.toml`. Unported means exactly that:
+not merged, not staged, not endorsed, and not deleted — notably the
+090 float code/tests/scripts and the bulk Python/Lean estates, whose
+per-module exactness and duplicate-owner census remain separate work.
+
+Provenance: sources fetched from `dbccpage/omega_codex` at observed
+main `f05817c5271fe97bb1194ed270530eccadcab4c8`; per-file blob SHAs are
+in the crosswalk. Licenses differ per tree and are preserved with the
+archival copies: PO-035 text/ledgers CC-BY-4.0 and code/tests
+Apache-2.0 (its `pyproject.toml` declares only Apache-2.0 — reconcile
+before reuse/redistribution), `lean4/` Apache-2.0, big-bang paper
+CC-BY-4.0. A source hash identifies bytes reviewed; it certifies no
+mathematics.
 
 ## References
 
