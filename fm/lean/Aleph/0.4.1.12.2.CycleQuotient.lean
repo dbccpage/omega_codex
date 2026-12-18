@@ -227,6 +227,48 @@ theorem weighted_cycle_quotient {n : Nat}
   rw [← hη]
   exact weighted_cycle_lower_bound w eMin η hmin
 
+
+/-! ## Wave 2 (paper 040): cycle quotient boundary cases
+
+AuthorityEffect: None.  The weighted quotient formula
+`weighted_cycle_quotient` is a greatest-lower-bound statement; its
+faithfulness reading needs a positive minimum weight and a nonempty
+cycle.  Both hypotheses are load-bearing, by the countermodels
+below.  Circulation itself remains the complete invariant of the
+anchored coset (`0.4.1.12.5.AnchoredCycle`). -/
+
+/-- Zero minimum weight collapses the quotient cost: a nonzero
+circulation is attained at cost `0`, so the quotient gauge is not
+faithful without positivity of the weights (040 Lemma 5.1 /
+weighted refinement hypotheses). -/
+theorem weighted_cycle_zero_weight_not_faithful {n : Nat} (e0 : Fin n)
+    (S : Int) (hS : S ≠ 0) :
+    finSum (singleEdge e0 S) = S ∧
+    weightedCost (fun _ => 0) (singleEdge e0 S) = 0 ∧ S ≠ 0 := by
+  refine ⟨finSum_singleEdge e0 S, ?_, hS⟩
+  rw [weightedCost_singleEdge]; simp
+
+/-- Empty cycle: the only circulation is `0`; a nonzero circulation
+class is unattainable, so `normalized_cycle_quotient` needs its
+`e0 : Fin n` (nonemptiness) hypothesis. -/
+theorem empty_cycle_circulation_zero (η : Fin 0 → Int) :
+    finSum η = 0 ∧ ¬ finSum η = 1 :=
+  ⟨rfl, by simp [finSum]⟩
+
+/-- Positivity is necessary for faithfulness of the weighted
+quotient value: if `w eMin * |S|` is positive for some nonzero
+circulation `S`, then the minimum weight is positive. -/
+theorem weighted_quotient_faithful_needs_positive {n : Nat}
+    (w : Fin n → Nat) (eMin : Fin n) (S : Int) (hS : S ≠ 0)
+    (hpos : 0 < w eMin * S.natAbs) : 0 < w eMin := by
+  cases hw : w eMin with
+  | zero => simp [hw] at hpos
+  | succ k => exact Nat.succ_pos k
+
+#print axioms weighted_cycle_zero_weight_not_faithful
+#print axioms empty_cycle_circulation_zero
+#print axioms weighted_quotient_faithful_needs_positive
+
 #print axioms finSum_singleEdge
 #print axioms same_cycle_circulation_iff_zero_difference
 #print axioms normalized_cycle_quotient

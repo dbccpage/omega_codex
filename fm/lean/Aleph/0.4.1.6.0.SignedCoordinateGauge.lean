@@ -347,6 +347,84 @@ theorem cap_not_abs_homogeneous :
   have h' := h 2 1
   simp [capGauge, cap1] at h'
 
+
+/-! ## Wave 2 (papers 020/030): weight uniqueness (gauge freedom)
+
+AuthorityEffect: None.  `coord_int_l1_weighted` represents a signed
+coordinate gauge by its basis weights; the representation is unique,
+so the only gauge freedom in the coordinate classification is the
+weight profile itself (and, under swap invariance, its common scalar
+by `coord_int_l1_scalar_of_swaps`). -/
+
+theorem coordWeighted_eq_zero_of_forall_zero {n : Nat} (w : Fin n → Nat)
+    (x : Fin n → Int) (hx : ∀ i, x i = 0) : coordWeighted w x = 0 := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    show w (Fin.last n) * (x (Fin.last n)).natAbs +
+        coordWeighted (fun i => w (Fin.castSucc i))
+          (fun i => x (Fin.castSucc i)) = 0
+    rw [hx (Fin.last n),
+      ih (fun i => w (Fin.castSucc i)) (fun i => x (Fin.castSucc i))
+        (fun i => hx (Fin.castSucc i))]
+    simp
+
+theorem coordWeighted_basis {n : Nat} (w : Fin n → Nat) (i : Fin n) :
+    coordWeighted w (basis i) = w i := by
+  induction n with
+  | zero => exact i.elim0
+  | succ n ih =>
+    by_cases hi : i = Fin.last n
+    · subst hi
+      have hrest : coordWeighted (fun i => w (Fin.castSucc i))
+          (fun i => basis (Fin.last n) (Fin.castSucc i)) = 0 := by
+        apply coordWeighted_eq_zero_of_forall_zero
+        intro j
+        have hne : Fin.castSucc j ≠ Fin.last n := by
+          intro h
+          have hv := congrArg Fin.val h
+          simp [Fin.last] at hv
+          omega
+        simp [basis, ray, hne]
+      show w (Fin.last n) * (basis (Fin.last n) (Fin.last n)).natAbs +
+          coordWeighted (fun i => w (Fin.castSucc i))
+            (fun i => basis (Fin.last n) (Fin.castSucc i)) = w (Fin.last n)
+      rw [hrest]
+      simp [basis, ray]
+    · obtain ⟨j, hj⟩ : ∃ j : Fin n, Fin.castSucc j = i := by
+        have hne : i.val ≠ n := by
+          intro hv; apply hi; apply Fin.ext; simp [Fin.last, hv]
+        have hlt : i.val < n := by omega
+        exact ⟨⟨i.val, hlt⟩, Fin.ext rfl⟩
+      subst hj
+      have hlast : basis (Fin.castSucc j) (Fin.last n) = 0 := by
+        have hne : Fin.last n ≠ Fin.castSucc j := by
+          intro h
+          have hv := congrArg Fin.val h
+          simp [Fin.last] at hv
+          omega
+        simp [basis, ray, hne]
+      have hrest : (fun i => basis (Fin.castSucc j) (Fin.castSucc i)) =
+          basis j := by
+        funext k
+        by_cases hk : k = j
+        · subst hk; simp [basis, ray]
+        · have hne : Fin.castSucc k ≠ Fin.castSucc j := by
+            intro h; apply hk; exact Fin.ext (congrArg (fun i : Fin (n + 1) => i.val) h)
+          simp [basis, ray, hk, hne]
+      simp [coordWeighted, hlast, hrest, ih]
+
+/-- Weight-profile uniqueness: equal signed coordinate gauges have
+equal weights at every coordinate. -/
+theorem coordWeighted_weights_unique {n : Nat} {w w' : Fin n → Nat}
+    (h : ∀ x : Fin n → Int, coordWeighted w x = coordWeighted w' x)
+    (i : Fin n) : w i = w' i := by
+  have hi := h (basis i)
+  rwa [coordWeighted_basis, coordWeighted_basis] at hi
+
+#print axioms coordWeighted_basis
+#print axioms coordWeighted_weights_unique
+
 #print axioms coord_int_l1_weighted
 #print axioms coord_int_l1_scalar_of_swaps
 #print axioms swap_weights_equal
