@@ -2403,8 +2403,1297 @@ Thus, under the stated scalar rational tube model, the exact criterion is:
 
 ### OP-02 — Joint scalar flat-inertial realizability
 
+
+Assume \(1+3\)-dimensional Minkowski spacetime, \(c=1\), future-running ideal proper clocks, and:
+
+- \(L(t)\): separation simultaneous in ship 1’s rest frame;
+- \(L_2(\tau)\): separation simultaneous in ship 2’s rest frame;
+- \(F_{12}(t)\): ship-2 clock at reception of light emitted by ship 1 at \(t\);
+- \(F_{21}(\tau)\): ship-1 clock at reception of light emitted by ship 2 at \(\tau\).
+
+## 1. Canonical inertial model
+
+Fix ship 1 by Poincaré gauge:
+\[
+X_1(t)=(t,\mathbf 0).
+\]
+Every inertial ship-2 worldline has the form
+\[
+\mathbf x_2(q)=\mathbf b+\mathbf v(q-t_*),
+\qquad \mathbf b\cdot\mathbf v=0,
+\]
+with clock
+\[
+\tau(q)=c_2+\frac{q-t_*}{\gamma},
+\qquad
+\gamma=(1-v^2)^{-1/2}.
+\]
+Set
+\[
+A=v^2,\qquad \beta=b^2,\qquad
+X=t-t_*,\qquad Y=\tau-c_2.
+\]
+
+The four observables are then
+\[
+L(t)^2=\beta+A(t-t_*)^2,
+\]
+\[
+L_2(\tau)^2=\beta+A(\tau-c_2)^2,
+\]
+and the two signal directions lie on the same centered conic
+\[
+\boxed{X^2-2\gamma XY+Y^2=\beta.}
+\]
+Explicitly,
+\[
+F_{12}(t)
+=c_2+\gamma X+\sqrt{(\gamma^2-1)X^2+\beta},
+\]
+\[
+F_{21}(\tau)
+=t_*+\gamma Y+\sqrt{(\gamma^2-1)Y^2+\beta}.
+\]
+
+Thus \(L^2\) and \(L_2^2\) have the same quadratic coefficient \(A\) and the same vertex value \(\beta\), while their vertex abscissas are the center coordinates \(t_*,c_2\) of the signal conic.
+
+---
+
+## 2. Complete finite semialgebraic criterion
+
+Let the finite data be
+\[
+L(t_i)=\ell_i,\qquad
+F_{12}(t_j)=f_j,\qquad
+F_{21}(\tau_k)=g_k,\qquad
+L_2(\tau_n)=\lambda_n.
+\]
+
+After rejecting conflicting outputs at repeated input nodes, the data admit one flat inertial realization if and only if there exist
+\[
+\boxed{\gamma\ge1,\qquad \beta\ge0,\qquad t_*,c_2\in\mathbb R}
+\]
+satisfying the following finite polynomial system.
+
+### Distance channels
+Require \(\ell_i,\lambda_n\ge0\) and
+\[
+\boxed{
+\gamma^2(\ell_i^2-\beta)
+=(\gamma^2-1)(t_i-t_*)^2
+}
+\qquad\forall i,
+\]
+\[
+\boxed{
+\gamma^2(\lambda_n^2-\beta)
+=(\gamma^2-1)(\tau_n-c_2)^2
+}
+\qquad\forall n.
+\]
+
+### Ship \(1\to2\) signals
+For every \(j\),
+\[
+\boxed{
+(t_j-t_*)^2
+-2\gamma(t_j-t_*)(f_j-c_2)
++(f_j-c_2)^2
+=\beta,
+}
+\]
+together with the future-directed condition
+\[
+\boxed{
+\gamma(f_j-c_2)-(t_j-t_*)\ge0.
+}
+\]
+
+### Ship \(2\to1\) signals
+For every \(k\),
+\[
+\boxed{
+(g_k-t_*)^2
+-2\gamma(g_k-t_*)(\tau_k-c_2)
++(\tau_k-c_2)^2
+=\beta,
+}
+\]
+and
+\[
+\boxed{
+(g_k-t_*)-\gamma(\tau_k-c_2)\ge0.
+}
+\]
+
+The inequalities select reception on the future light cone rather than the advanced intersection.
+
+This is a finite existential semialgebraic criterion. For every fixed sampling pattern, Tarski–Seidenberg or CAD eliminates \((\gamma,\beta,t_*,c_2)\) to give a quantifier-free Boolean combination of polynomial conditions in the samples.
+
+### Reconstruction from any feasible witness
+
+Set
+\[
+\boxed{
+v=\sqrt{1-\gamma^{-2}},\qquad b=\sqrt{\beta}.
+}
+\]
+Choose, for example,
+\[
+\mathbf v=(v,0,0),\qquad \mathbf b=(0,b,0),
+\]
+and define
+\[
+\mathbf x_2(q)=\mathbf b+\mathbf v(q-t_*),
+\qquad
+\tau(q)=c_2+\frac{q-t_*}{\gamma}.
+\]
+The equations reproduce all distance samples, and the branch inequalities ensure that every signal sample is the correct future reception. Hence the criterion is both necessary and sufficient.
+
+---
+
+## 3. Eliminated form when the distance data identify the parameters
+
+Suppose there are at least three distinct \(L\)-nodes, at least two distinct \(L_2\)-nodes, and \(v>0\). Put
+\[
+y_i=\ell_i^2,\qquad z_n=\lambda_n^2.
+\]
+
+The criterion becomes:
+
+1. All \(y_i\) lie on one quadratic
+   \[
+   y=At^2+pt+q.
+   \]
+
+2. All \(z_n\) lie on
+   \[
+   z=A\tau^2+p_\tau\tau+q_\tau
+   \]
+   with the same leading coefficient \(A\).
+
+3. Strict timelikeness:
+   \[
+   \boxed{0<A<1.}
+   \]
+
+4. The vertex values are equal and nonnegative:
+   \[
+   \boxed{
+   4Aq-p^2
+   =4Aq_\tau-p_\tau^2
+   \ge0.
+   }
+   \]
+
+5. With
+   \[
+   t_*=-\frac{p}{2A},\qquad
+   c_2=-\frac{p_\tau}{2A},
+   \]
+   \[
+   \beta=q-\frac{p^2}{4A}
+        =q_\tau-\frac{p_\tau^2}{4A},
+   \qquad
+   \gamma=(1-A)^{-1/2},
+   \]
+   every signal sample satisfies its conic equation and future-branch inequality from Section 2.
+
+Given three distinct \(L\)-nodes,
+\[
+A=
+\frac{
+\dfrac{y_3-y_2}{t_3-t_2}
+-\dfrac{y_2-y_1}{t_2-t_1}
+}{t_3-t_1}.
+\]
+Convenient reconstruction formulas are
+\[
+t_*=
+\frac{t_1+t_2}{2}
+-\frac{y_1-y_2}{2A(t_1-t_2)},
+\]
+\[
+c_2=
+\frac{\tau_1+\tau_2}{2}
+-\frac{z_1-z_2}{2A(\tau_1-\tau_2)},
+\]
+\[
+\boxed{
+v=\sqrt A,\qquad
+b=\sqrt{y_1-A(t_1-t_*)^2}.
+}
+\]
+
+All additional quadraticity tests can be written as vanishing \(4\times4\) determinants with rows \((1,t_i,t_i^2,y_i)\), and similarly for \(L_2\).
+
+### Signal-only reconstruction
+
+Use \((x,y)=(t_j,f_j)\) for \(F_{12}\), and transpose \(F_{21}\) samples:
+\[
+(x,y)=(g_k,\tau_k).
+\]
+The raw conic is
+\[
+x^2+y^2-2\gamma xy+\alpha x+\delta y+\epsilon=0.
+\]
+Therefore every signal point gives the linear equation
+\[
+(-2xy,\ x,\ y,\ 1)
+\begin{pmatrix}
+\gamma\\ \alpha\\ \delta\\ \epsilon
+\end{pmatrix}
+=-(x^2+y^2).
+\]
+If four such rows have rank \(4\), then for \(\gamma>1\),
+\[
+t_*=\frac{\alpha+\gamma\delta}{2(\gamma^2-1)},
+\qquad
+c_2=\frac{\gamma\alpha+\delta}{2(\gamma^2-1)},
+\]
+\[
+\beta=
+-\epsilon-
+\frac{\alpha^2+2\gamma\alpha\delta+\delta^2}
+     {4(\gamma^2-1)}.
+\]
+
+The center must agree with the distance quadratics:
+\[
+\boxed{
+\alpha+\gamma\delta=-\gamma^2p,
+\qquad
+\gamma\alpha+\delta=-\gamma^2p_\tau.
+}
+\]
+
+---
+
+## 4. Comoving stratum \(v=0\)
+
+When \(\gamma=1\), only
+\[
+\kappa:=c_2-t_*
+\]
+is identifiable. The exact condition is that there exist \(b\ge0\) and \(\kappa\in\mathbb R\) such that
+\[
+\ell_i=b,\qquad \lambda_n=b,
+\]
+\[
+f_j-t_j=b+\kappa,
+\qquad
+g_k-\tau_k=b-\kappa
+\]
+for every available sample. Missing channels simply impose no equation.
+
+The transformation
+\[
+(t_*,c_2)\longmapsto(t_*+h,c_2+h)
+\]
+does not change the observables.
+
+Sparse nonnegative data are not automatically feasible. For example,
+\[
+L(0)=L_2(0)=0,\qquad
+F_{12}(0)=F_{21}(0)=1
+\]
+has no realization: \(v>0\) forces \(\beta=t_*=c_2=0\), contradicting the signal conic, while \(v=0\) would require both \(\kappa=1\) and \(-\kappa=1\).
+
+---
+
+## 5. Residual rotational freedom
+
+For a fixed scalar witness \((v,b,t_*,c_2)\), the spatial realizations are
+\[
+\mathcal O_{v,b}
+=
+\left\{
+(\mathbf v,\mathbf b):
+|\mathbf v|=v,\ |\mathbf b|=b,\ 
+\mathbf v\cdot\mathbf b=0
+\right\}.
+\]
+This is one orbit of the residual \(SO(3)\) gauge:
+
+| Regime | Orbit | \(SO(3)\) stabilizer |
+|---|---:|---:|
+| \(v>0,\ b>0\) | \(SO(3)\) | trivial |
+| \(v>0,\ b=0\) | \(S^2\) | \(SO(2)\) |
+| \(v=0,\ b>0\) | \(S^2\) | \(SO(2)\) |
+| \(v=0,\ b=0\) | point | \(SO(3)\) |
+
+If improper rotations are admitted, the corresponding stabilizers are
+\[
+\mathbb Z_2,\quad O(2),\quad O(2),\quad O(3).
+\]
+
+For data-poor samples there may be several scalar witnesses; the full realization set is then a union of these rotational orbits.
+
+---
+
+## 6. Exact realization certificate
+
+Take
+\[
+v=\frac35,\qquad b=4,\qquad
+t_*=c_2=0,\qquad
+\gamma=\frac54.
+\]
+One realization is
+\[
+\mathbf x_2(q)=\left(\frac35q,4,0\right),
+\qquad
+\tau(q)=\frac45q.
+\]
+
+Use the samples
+\[
+L,\ L_2:
+\quad
+(0,4),\quad
+(5,5),\quad
+\left(\frac{25}{2},\frac{17}{2}\right),
+\]
+where the first coordinate is \(t\) for \(L\) and \(\tau\) for \(L_2\), and
+\[
+F_{12}:
+(-4,0),\ (0,4),\ (4,10),\ (10,21),
+\]
+\[
+F_{21}:
+(-4,0),\ (0,4),\ (4,10),\ (10,21),
+\]
+where \(F_{21}\) pairs are \((\tau,g)\).
+
+Indeed,
+\[
+L(s)^2=L_2(s)^2=16+\frac9{25}s^2,
+\]
+and
+\[
+F_{12}(s)=F_{21}(s)
+=\frac54s+\sqrt{\frac9{16}s^2+16}.
+\]
+The signal points, with the \(F_{21}\) pairs transposed, satisfy
+\[
+x^2-\frac52xy+y^2=16
+\]
+on the correct future-directed branches. Thus the exact reconstructed tuple is
+\[
+\boxed{(v,b,t_*,c_2)=\left(\frac35,4,0,0\right).}
+\]
+
+---
+
+## 7. Exact infeasibility certificates
+
+Unlisted channels may be taken empty.
+
+### (a) Superluminal \(A\)
+
+Take
+\[
+L:(0,1),\ (1,\sqrt5),\ (2,\sqrt{17}).
+\]
+The unique quadratic through \(L^2\) is
+\[
+L(t)^2=1+4t^2,
+\]
+so its second divided difference is
+\[
+A=4.
+\]
+Every timelike realization requires \(A=v^2<1\). Hence the data are infeasible.
+
+### (b) Negative \(b^2\)
+
+Take
+\[
+L:(4,\sqrt3),\ (6,2\sqrt2),\ (8,\sqrt{15}).
+\]
+The fitted quadratic is
+\[
+L(t)^2=\frac14t^2-1.
+\]
+Thus \(A=\frac14,p=0,q=-1\), and every realization would satisfy
+\[
+4A\beta=4Aq-p^2=-1.
+\]
+This contradicts \(\beta=b^2\ge0\).
+
+### (c) Vertex mismatch
+
+Take
+\[
+L:(0,1),\ (2,\sqrt2),\ (4,\sqrt5),
+\]
+\[
+L_2:(0,2),\ (2,\sqrt5),\ (4,2\sqrt2).
+\]
+Then
+\[
+L(t)^2=1+\frac14t^2,
+\qquad
+L_2(\tau)^2=4+\frac14\tau^2.
+\]
+Both demand \(A=\frac14\), but their vertex values demand respectively
+\[
+b^2=1,\qquad b^2=4.
+\]
+Equivalently,
+\[
+(4Aq-p^2)-(4Aq_\tau-p_\tau^2)=1-4=-3\ne0.
+\]
+
+### (d) Clock-offset conflict
+
+Keep the exact \(L,L_2\) samples from Section 6, which uniquely give
+\[
+A=\frac9{25},\quad
+\gamma=\frac54,\quad
+t_*=c_2=0,\quad
+\beta=16.
+\]
+Replace the \(F_{12}\) samples by
+\[
+(-4,1),\quad(0,5),\quad(4,11),\quad(10,22).
+\]
+Their signal matrix has determinant \(1120\), and the unique fitted conic coefficients are
+\[
+(\gamma,\alpha,\delta,\epsilon)
+=
+\left(\frac54,\frac52,-2,-15\right).
+\]
+Signal-only reconstruction therefore gives
+\[
+t_*=0,\qquad c_2=1,\qquad \beta=16,
+\]
+whereas \(L_2\) requires \(c_2=0\).
+
+Since \(p_\tau=0\), the exact cross-channel residual is
+\[
+\gamma\alpha+\delta+\gamma^2p_\tau
+=
+\frac54\frac52-2
+=
+\frac98\ne0.
+\]
+Thus the obstruction is precisely the shared clock-offset condition.
+
+---
+
+## 8. Explicit noninertial interpolation
+
+The criterion proves inertial realizability; it cannot certify that the actual ship is inertial.
+
+For an arbitrary timelike ship-2 trajectory \(\mathbf x(t)\), let
+\[
+r(t)=|\mathbf x(t)|
+\]
+and let \(\tau(t)\) be its proper clock. Then
+\[
+L(t)=r(t),
+\]
+and the instantaneous-rest-frame separation satisfies
+\[
+L_2(\tau(t))^2
+=r(t)^2-\bigl(\mathbf x(t)\cdot\dot{\mathbf x}(t)\bigr)^2
+=r(t)^2\bigl(1-\dot r(t)^2\bigr).
+\]
+Moreover,
+\[
+F_{12}(t_e)=\tau(q)
+\quad\text{where}\quad q-r(q)=t_e,
+\]
+and
+\[
+F_{21}(\tau(q))=q+r(q).
+\]
+Hence all four channels depend only on \(r(t)\) and \(\tau(t)\).
+
+Start with an inertial realization having \(b>0,v>0\):
+\[
+r(t)=\sqrt{b^2+v^2(t-t_*)^2},
+\qquad
+s(t)=\arctan\!\frac{v(t-t_*)}{b}.
+\]
+For \(0<\theta<\pi\), \(\theta\ne\pi/2\), define the unit-speed small circle
+\[
+\widehat{\mathbf n}_\theta(s)=
+\left(
+\sin\theta\cos\frac{s}{\sin\theta},
+\sin\theta\sin\frac{s}{\sin\theta},
+\cos\theta
+\right)
+\]
+and the accelerated trajectory
+\[
+\boxed{
+\mathbf x_{\rm tw}(t)
+=r(t)\widehat{\mathbf n}_\theta(s(t)).
+}
+\]
+Since
+\[
+\left|\frac{d\widehat{\mathbf n}_\theta}{ds}\right|=1,
+\qquad
+\dot s=\frac{bv}{r^2},
+\]
+one obtains
+\[
+|\dot{\mathbf x}_{\rm tw}|^2
+=\dot r^2+r^2\dot s^2=v^2.
+\]
+Thus it has exactly the same \(r(t)\) and proper clock
+\[
+\tau(t)=c_2+\frac{t-t_*}{\gamma},
+\]
+so all four complete observable functions are unchanged. Nevertheless,
+\[
+\left|\ddot{\mathbf x}_{\rm tw}(t_*)\right|
+=\frac{v^2}{b}|\cot\theta|>0,
+\]
+so the trajectory is not inertial.
+
+For the realization certificate, take
+\[
+r(t)=\sqrt{16+\frac9{25}t^2},
+\qquad
+s(t)=\arctan\frac{3t}{20},
+\qquad
+\theta=\frac{\pi}{3}.
+\]
+This accelerated ship reproduces not only the finite samples but the entire four-channel history exactly.
+
+Therefore the criterion characterizes **inertial realizability**, not actual inertial motion; angular/bearing information or further dynamical assumptions are needed for the stronger conclusion.
+
 ### OP-03 — Finite discriminator between geometric tides and flat force/clock models
 
-### OP-04 — Minimal finite phase-and-composition realization class
 
-### OP-05 — First genuine joint obstruction or a bounded compatibility theorem
+The answer is conditional because a universal force law, clock law, and propagation law do **not** determine how spin, polarization, or frames are transported.
+
+- If the flat theory fixes a no-anomalous-transport law, the smallest additional record is **one closed two-path comparison of a transported direction**. In a suitable example, the entire obstruction is one nonzero relative angle at reunion.
+- If the flat theory may independently choose its vector-transport law, the classes are exactly record-equivalent; no finite or infinite record distinguishes them.
+
+## 1. Two explicit model classes
+
+Let \(U\) be a contractible spacetime region.
+
+### Metric class \(\mathsf M\)
+
+A model is a smooth Lorentzian metric \(g\), with:
+
+\[
+\nabla^g_u u=0,
+\qquad
+\tau[\gamma]=\int_\gamma \sqrt{-g(u,u)}\,d\lambda ,
+\]
+
+light generated by
+
+\[
+H_g(x,p)=\tfrac12 g^{ab}p_ap_b=0,
+\]
+
+and an ideal marked connection frame transported by
+
+\[
+\nabla^g_u E_A=0.
+\]
+
+At a piecewise-geodesic corner, the frame is copied at the coincidence event. This is an ideal connection probe; the ordinary-gyroscope variant is treated below.
+
+### Flat, fixed-transport class \(\mathsf F_0\)
+
+A model is
+
+\[
+(\eta,C,L,H),
+\]
+
+where:
+
+- \(\eta\) is a prescribed flat Lorentz metric;
+- \(C^a{}_{bc}=C^a{}_{cb}\) is a universal velocity-quadratic force;
+- \(L(x,u)\) is a positive degree-one clock functional;
+- \(H(x,p)\) is the optical Hamiltonian.
+
+The laws are
+
+\[
+\nabla^\eta_u u+C(u,u)=0,\qquad
+\tau[\gamma]=\int_\gamma L(x,u)\,d\lambda ,
+\]
+
+with rays generated by \(H=0\), while marked frames obey the fixed no-anomalous rule
+
+\[
+\nabla^\eta_u E_A=0.
+\]
+
+Frame comparisons at a common event are faithful: identical vectors give zero mismatch.
+
+## 2. Exact equivalence of all existing trajectory/clock/ray records
+
+Given any \(g\) and the prescribed flat \(\eta\), define the connection-difference tensor
+
+\[
+D(X,Y)=\nabla^g_XY-\nabla^\eta_XY.
+\]
+
+Choose in \(\mathsf F_0\)
+
+\[
+C=D,\qquad
+L(x,u)=\sqrt{-g(u,u)},\qquad
+H(x,p)=\tfrac12 g^{ab}p_ap_b .
+\]
+
+Then
+
+\[
+\nabla^\eta_u u+D(u,u)=0
+\quad\Longleftrightarrow\quad
+\nabla^g_u u=0.
+\]
+
+Thus the massive-trajectory differential equations are identical. Their complete variational equations are therefore identical as well, so directional-response and second-difference tables agree to every finite order. Clock readings and light rays also agree exactly.
+
+Consequently, the Rindler countermodel, nonaffinity data, tidal response tables, clock cycles, and propagation records cannot distinguish these classes. This is an exact redescription, not merely finite-data fitting.
+
+## 3. The finite additional record
+
+Choose two recorded paths
+
+\[
+\alpha,\beta:p\longrightarrow q.
+\]
+
+Align two marked frames at \(p\), transport one along each path, and compare them at \(q\). Define the relative transporter
+
+\[
+K_{\alpha\beta}
+   =(P_\beta)^{-1}P_\alpha:T_pU\to T_pU .
+\]
+
+Under a change of frame at \(p\), \(K\) is conjugated, so the statement \(K=I\) or \(K\neq I\) is representation-independent.
+
+For \(\mathsf F_0\), flatness and contractibility imply path-independent parallel transport:
+
+\[
+K_{\alpha\beta}^{\mathsf F_0}=I.
+\]
+
+For \(\mathsf M\),
+
+\[
+K_{\alpha\beta}^{\mathsf M}
+  =(P^g_\beta)^{-1}P^g_\alpha
+  =\operatorname{Hol}_g(\alpha\beta^{-1}),
+\]
+
+which may be nonidentity.
+
+Hence, if \(\mathcal B_g\) is any finite record containing only the pre-existing trajectory, clock, ray, and response operations, then
+
+\[
+\boxed{
+\mathcal B_g\cup\{K_{\alpha\beta}\}
+\text{ is realizable in }\mathsf F_0
+\iff
+K_{\alpha\beta}=I .
+}
+\]
+
+The reverse implication uses the construction \(C=D,\ L=L_g,\ H=H_g\); the forward implication follows from flat holonomy.
+
+If \(R^g\neq0\) at a point, there are \(X,Y,V\) and sufficiently small loops such that
+
+\[
+K V
+ =V+\varepsilon^2R^g(X,Y)V+O(\varepsilon^3)\neq V.
+\]
+
+Thus nonzero curvature guarantees the existence of a finite obstructing loop, although not every chosen loop must detect it.
+
+## 4. One exact finite example
+
+On a contractible patch take
+
+\[
+g=-dt^2+dz^2+
+R^2\left(d\theta^2+\sin^2\theta\,d\phi^2\right).
+\]
+
+Choose three events \(p,r,q\) so that:
+
+- one future-timelike route is \(p\to r\to q\);
+- a second future-timelike route is \(p\to q\);
+- their spatial projections are the three geodesic sides of a spherical triangle of area \(A\).
+
+Choose the time separations large enough that every segment is timelike. Align two sphere-tangent marked directions at \(p\), transport one along each route, and compare them at \(q\). Gauss–Bonnet gives the exact relative angle
+
+\[
+\theta=\frac{A}{R^2}\pmod{2\pi}.
+\]
+
+Choose \(0<A<2\pi R^2\). The finite record is then
+
+\[
+\{p,r,q;\ \text{three segments};\ \text{initial alignment};\
+\theta=A/R^2\}.
+\]
+
+All trajectory, clock, ray, and response entries are reproduced in \(\mathsf F_0\) using \(C=D\), \(L=L_g\), and \(H=H_g\), but flat parallel transport predicts \(\theta=0\). Therefore this record is exactly nonrealizable in \(\mathsf F_0\).
+
+## 5. Minimality
+
+This is a structural minimum:
+
+1. **No old-type record suffices.** The construction above matches all trajectory, clock, propagation, and response records exactly, including scalar records around cycles.
+2. **A tree has no frame-invariant transport defect.** If an edge transporter transforms as
+   \[
+   T_e\mapsto G_{t(e)}T_eG_{s(e)}^{-1},
+   \]
+   then on a tree the vertex frames \(G_v\) can be chosen recursively so every \(T_e=I\).
+3. **The first invariant is a cycle product.** Thus the graph must change from \(b_1=0\) to \(b_1=1\).
+4. **The transported object must transform nontrivially.** Ordinary scalar clocks do not register Lorentz-connection holonomy.
+
+For the spherical example, one marked direction and one relative angle suffice. For an unknown general Lorentz holonomy, a full tetrad comparison is the robust one-cycle test: a chosen vector might lie on a fixed axis, and the holonomy might be a boost rather than a spatial rotation.
+
+## 6. Ordinary gyroscopes
+
+A torque-free gyro in the flat theory generally follows \(\eta\)-Fermi–Walker transport, not \(\eta\)-parallel transport. Accelerated flat-space paths can then acquire Thomas–Wigner rotation. In that version the flat prediction is
+
+\[
+K_{\mathsf F}
+ =
+\bigl(P^{\eta,\mathrm{FW}}_\beta\bigr)^{-1}
+P^{\eta,\mathrm{FW}}_\alpha,
+\]
+
+and the exact obstruction is
+
+\[
+\boxed{K_{\rm observed}\neq K_{\mathsf F}.}
+\]
+
+It is not simply “nonzero rotation.” The background \(\eta\) and the gyro law must be fixed well enough to calculate the Thomas–Wigner contribution.
+
+## 7. Exact record-equivalence counterexample
+
+If the flat class is enlarged to allow an arbitrary universal vector-transport tensor \(Q\),
+
+\[
+\nabla^\eta_uV+Q(u,V)=0,
+\]
+
+choose
+
+\[
+Q=D=\nabla^g-\nabla^\eta.
+\]
+
+Then
+
+\[
+\nabla^\eta_uV+D(u,V)=0
+\quad\Longleftrightarrow\quad
+\nabla^g_uV=0.
+\]
+
+Together with \(C=D\), \(L=L_g\), and \(H=H_g\), every trajectory, clock, ray, response table, and frame holonomy agrees exactly. The two descriptions are then record-equivalent for all finite and infinite records; the flat background is empirically idle.
+
+## Verdict
+
+\[
+\boxed{\text{Fixed flat transport: one cycle carrying one direction is minimal.}}
+\]
+
+A single nonzero relative angle can be an exact finite obstruction.
+
+\[
+\boxed{\text{Freely adjustable vector transport: no obstruction exists.}}
+\]
+
+Therefore curvature is not inferred from nonaffinity or second differences. It is tested here through a closed-path transport commutator, and only after the competing theory’s transport law has been explicitly fixed. Narrower flat classes—such as those allowing only a scalar clock factor, isotropic refractive index, or restricted force potential—may already fail earlier; that depends on their precise restrictions.
+
+
+# 1. Review of the three supplied derivations
+
+| Derivation | Audit verdict |
+|---|---|
+| **OP-01 — Stationary comparison closure** | **Correct as a new affine-tube theorem, but not as closure of the original OP-01.** It silently changes the original $(R,S,W)$: the original $R_{ij}$ are rate ratios, $S_{ij}$ symmetric comparisons, and $W_{ij}$ antisymmetric offsets; the derivation instead uses $R_v,S_v$ for affine frame coefficients and $W_e$ for channel width. The holonomy, linear-program, gauge, and Farkas-certificate arguments are otherwise sound. The original stationary $(R,S,W)$ closure remains open. |
+| **OP-02 — Joint scalar inertial realizability** | **Substantially correct.** The common signal conic, future-branch inequalities, finite semialgebraic criterion, degenerate comoving stratum, and exact infeasibility examples are valid. One arithmetic correction is required in the noninertial interpolation. |
+| **OP-03 — Geometric tides versus flat force/clock models** | **Accepted with its stated qualifications.** It correctly identifies frame holonomy as the new distinction when flat transport is fixed, and exact record-equivalence when flat vector transport is freely adjustable. Its minimality is relative to the previously admitted record types and to the chosen marked-direction probe, not universal over every possible gauge charge or instrument. |
+
+## Required correction to OP-02
+
+The twirled-trajectory construction remains valid, but its acceleration was evaluated incorrectly. At $t=t_*$, write
+
+$$
+\mathbf n_0=\widehat{\mathbf n}_\theta(0)=(0,0,\cos\theta),
+\qquad
+\mathbf n_0''=\left(0,-\frac1{\sin\theta},0\right).
+$$
+
+Since $r(t_*)=b$, $\dot r(t_*)=0$, $\ddot r(t_*)=v^2/b$, $\dot s(t_*)=v/b$, and $\ddot s(t_*)=0$,
+
+$$
+\ddot{\mathbf x}_{\rm tw}(t_*)
+=
+\frac{v^2}{b}\left(\mathbf n_0+\mathbf n_0''\right).
+$$
+
+Therefore
+
+$$
+\boxed{
+\left|\ddot{\mathbf x}_{\rm tw}(t_*)\right|^2
+=
+\frac{v^4}{b^2}
+\left(\cos^2\theta+\frac1{\sin^2\theta}\right).
+}
+$$
+
+This is nonzero for every admitted $\theta$, so the trajectory is genuinely noninertial. The central conclusion—identical scalar channels despite acceleration—survives.
+
+For the displayed parameters $v=3/5$, $b=4$, $\theta=\pi/3$,
+
+$$
+\left|\ddot{\mathbf x}_{\rm tw}(0)\right|
+=
+\frac9{100}\sqrt{\frac{19}{12}},
+$$
+
+not $\frac9{100}|\cot(\pi/3)|$.
+
+---
+
+# 2. OP-04 — Minimal finite phase-and-composition realization class
+
+## 2.1 Result
+
+The EXP-12–15 records admit a precise realization hierarchy, but **not a unique Hilbert-space reconstruction**:
+
+1. **A minimal operational GPT exists** exactly when the finite tables are nonnegative, normalized, and compatible with the declared operational equivalences.
+2. **Real and complex two-level quantum models are distinguishable only after adding further state, measurement, or composition demands.** Bell violation and the present interference tables do not distinguish them.
+3. **The isotropic CHSH family has an exact three-way classification:**
+   \[
+   \begin{array}{c|c}
+   \text{Realization class}&\text{Admitted }\eta\\ \hline
+   \text{Positive classical joint}&0\le\eta\le\frac12\\[2pt]
+   \text{Real or complex quantum model}&0\le\eta\le\frac1{\sqrt2}\\[2pt]
+   \text{General no-signaling GPT}&0\le\eta\le1
+   \end{array}
+   \]
+4. **Local tomography is necessary for ordinary complex-qubit tensor composition but fails in real quantum mechanics.** It still does not, by itself, force complex quantum mechanics: general no-signaling theories also use product-statistics completion.
+5. A unique complex Hilbert realization therefore remains **NOT DERIVED** without an explicit target-geometry or Born-rule certificate.
+
+## 2.2 Operational equivalences and the free GPT construction
+
+Let the record contain preparations $p$, measurements $m$, and outcome probabilities
+
+$$
+P(o\mid p,m).
+$$
+
+The required operational equivalences are:
+
+$$
+p\sim p'
+\iff
+P(o\mid p,m)=P(o\mid p',m)
+\quad\forall m,o,
+$$
+
+$$
+m\sim m'
+\iff
+P(o\mid p,m)=P(o\mid p,m')
+\quad\forall p,o.
+$$
+
+For sequential operations $w,w'$, require
+
+$$
+w\sim w'
+\iff
+P(o\mid w(p),m)=P(o\mid w'(p),m)
+$$
+
+for every preparation $p$, subsequent measurement $m$, and outcome $o$.
+
+A repeated label such as $A_0$ in two Bell contexts must denote the **same operational effect**. Replacing it by two unrelated context-indexed effects changes the reconstruction problem.
+
+### Theorem OP-04-A — Minimal operational GPT realization [PROVED]
+
+Nonnegative, normalized finite records consistent with these equivalences always have a convex operational realization:
+
+1. Map each preparation class $[p]$ to its vector of outcome probabilities.
+2. Let the state cone $K$ be the convex hull of these vectors, closed under the recorded mixtures and coarse-grainings.
+3. Map each measurement-outcome class $[m,o]$ to the corresponding affine evaluation functional on $K$.
+4. Let the order unit $u$ be the certain-outcome functional, with $u(\rho)=1$ for normalized $\rho$.
+5. Let effects be generated by the recorded outcome functionals, complements, and coarse-grainings.
+
+All recorded probabilities are recovered affinely. State/effect positivity holds by construction. Preparation and measurement labels are forgotten exactly when the procedures are operationally indistinguishable.
+
+**Boundary.** Unmeasured preparations, effects, and compositions remain underdetermined. Sequential operations become affine state transformations only if preservation of all recorded convex mixtures is independently demanded.
+
+## 2.3 Hilbert specialization
+
+A finite-dimensional quantum certificate must supply:
+
+- a density operator $\rho\succeq0$ with $\operatorname{Tr}\rho=1$;
+- effects $0\preceq E_o\preceq I$ with $\sum_oE_o=I$;
+- the Born identity
+  \[
+  P(o)=\operatorname{Tr}(\rho E_o);
+  \]
+- the allowed state preparation, transformation, and composition rules.
+
+For **real quantum mechanics**, $\rho$ and $E_o$ are real symmetric. For **complex quantum mechanics**, they are Hermitian. A global unitary change of basis is representation gauge. Squaring amplitudes forgets phase; restricting to local product statistics can forget additional nonlocal state information.
+
+## 2.4 Exact CHSH classification
+
+Take
+
+$$
+\rho_v=
+v|\Phi^+\rangle\langle\Phi^+|
++(1-v)\frac{I_4}{4},
+\qquad
+|\Phi^+\rangle=\frac{|00\rangle+|11\rangle}{\sqrt2},
+$$
+
+with settings
+
+$$
+A_0=Z,\qquad A_1=X,
+$$
+
+$$
+B_0=\frac{Z+X}{\sqrt2},\qquad
+B_1=\frac{Z-X}{\sqrt2}.
+$$
+
+These operators and $\rho_v$ may all be chosen real. Direct evaluation gives
+
+$$
+E_{00}=E_{01}=E_{10}=\frac{v}{\sqrt2},
+\qquad
+E_{11}=-\frac{v}{\sqrt2}.
+$$
+
+Setting $v=\sqrt2\eta$ reproduces the entire isotropic family in EXP-12 whenever $\eta\le1/\sqrt2$.
+
+If $\eta>1/\sqrt2$, then $S=4\eta>2\sqrt2$. For any $\pm1$-valued quantum observables, the CHSH operator satisfies
+
+$$
+\mathcal B^2
+=
+4I-[A_0,A_1]\otimes[B_0,B_1],
+\qquad
+\|\mathcal B\|\le2\sqrt2,
+$$
+
+so no real- or complex-Hilbert realization exists. The PR point $\eta=1$ is nevertheless a valid no-signaling GPT behavior.
+
+This proves the displayed classification and shows that the records do **not** identify real versus complex quantum theory.
+
+## 2.5 Additional single-system demand: three mutually unbiased bases
+
+Add three preparations $Z_+,X_+,Y_+$ and three sharp measurements $Z,X,Y$, with
+
+$$
+P(+\mid i\text{ prepared},j\text{ measured})
+=
+\begin{cases}
+1,&i=j,\\[2pt]
+\frac12,&i\ne j.
+\end{cases}
+$$
+
+Complex qubit realizations are
+
+$$
+|0\rangle,\qquad
+\frac{|0\rangle+|1\rangle}{\sqrt2},\qquad
+\frac{|0\rangle+i|1\rangle}{\sqrt2}.
+$$
+
+A rebit has only real state vectors on a circle. Pairwise overlap $1/2$ requires direction differences $\pi/4$ modulo $\pi/2$. No three real directions satisfy this pairwise condition. Thus this finite table is:
+
+- realizable in the complex qubit;
+- **not realizable in the two-dimensional rebit**.
+
+It does not rule out real quantum mechanics in higher Hilbert dimensions.
+
+## 2.6 Additional composition demand: local tomography
+
+Real quantum composition fails local tomography. Define
+
+$$
+\rho_0=\frac{I\otimes I}{4},
+\qquad
+\rho_1=\frac{I\otimes I+Y\otimes Y}{4}.
+$$
+
+Both are real symmetric positive states. Every local real-symmetric effect is a linear combination of $I,X,Z$. Since
+
+$$
+\operatorname{Tr}(YI)=\operatorname{Tr}(YX)=\operatorname{Tr}(YZ)=0,
+$$
+
+all product-local measurement statistics of $\rho_0$ and $\rho_1$ coincide. Yet
+
+$$
+\operatorname{Tr}\!\left[\rho_0(Y\otimes Y)\right]=0,
+\qquad
+\operatorname{Tr}\!\left[\rho_1(Y\otimes Y)\right]=1.
+$$
+
+Thus a nonlocal $Y\otimes Y$ record distinguishes them although no product-local record does.
+
+Complex two-qubit quantum mechanics has local tomography: the fifteen coefficients in the Pauli expansion of a joint state are fixed by product-local Pauli measurements.
+
+**Audit boundary.** Local tomography separates ordinary complex-qubit composition from real-qubit composition, but does not separate complex quantum mechanics from every GPT. A no-signaling GPT is also completed by its product-setting statistics and can contain PR behavior.
+
+## 2.7 OP-04 closure certificate
+
+| Demand | Operational role | What it selects or excludes |
+|---|---|---|
+| Nonnegative normalized tables and operational equivalences | Minimal state/effect consistency | Free operational GPT |
+| Mixture-affine sequential operations | Affine state transformations | Excludes arbitrary nonlinear root-coordinate dynamics |
+| Additive coherent alternatives and quadratic readout | Interference representation | Signed or real-plane amplitude calculus |
+| Parallelogram law and positivity | Bilinear positive inner comparison | Required for Hilbert norm interpretation |
+| Three MUB preparations and measurements | Third independent two-level coordinate | Excludes the rebit, not higher-dimensional real QM |
+| Local tomography for every bipartite composition | Product-local reconstruction | Excludes real quantum composition, not arbitrary GPTs |
+| Explicit $\rho,E_o$ and all probability identities | Born-rule certificate | Required for a claimed specific quantum realization |
+| No-signaling composition only | Generalized probabilistic composition | Permits PR behavior |
+
+**Final status:** record-class closure is achieved, but **no unique real, complex, or GPT theory is forced**. The smallest additional distinctions are the third-MUB record for the local two-level geometry and the $Y\otimes Y$ witness for composition.
+
+---
+
+# 3. OP-05 — Bounded joint compatibility theorem and conditional obstructions
+
+## 3.1 Explicit joint record and model classes
+
+Let $\Pi$ be a finite set of preparation labels. A label may contain
+
+$$
+\pi=(\kappa,r,\text{calibration and relative-preparation data}),
+$$
+
+where $\kappa$ is the tidal-preparation record and $r$ is the run identifier.
+
+For each $\pi$, the record is
+
+$$
+p_\pi(a,b\mid x,y).
+$$
+
+Consider three increasingly restrictive classes:
+
+1. **$\mathcal J_{\rm NS}$:** arbitrary no-signaling operational systems on a classical Lorentzian background, with preparation-dependent models allowed.
+2. **$\mathcal J_Q$:** finite-dimensional complex quantum systems on a classical Lorentzian background, with arbitrary preparation-dependent states and local POVMs.
+3. **$\mathcal J_0\subset\mathcal J_Q$:** after declared relativistic and frame corrections, the calibrated quantum model is independent of the tidal label $\kappa$.
+
+A further class $\mathcal J_\delta$ replaces $\mathcal J_0$ by the specified law
+
+$$
+\phi_\pi^{\rm corr}
+=
+\phi_\pi^{\rm obs}
+-\phi_\pi^{\rm SR}
+-\phi_\pi^{\rm frame}
+=
+\phi_0+\delta\kappa_\pi .
+$$
+
+## 3.2 Bounded compatibility theorem [PROVED]
+
+### For $\mathcal J_Q$
+
+A finite family $\{p_\pi\}_{\pi\in\Pi}$ is realizable exactly when **each $p_\pi$ is quantum-realizable**. No additional cross-preparation compatibility equation is required.
+
+### Construction
+
+For each $\pi$, choose a quantum realization on
+
+$$
+\mathcal H_\pi
+=
+\mathcal H_{A,\pi}\otimes\mathcal H_{B,\pi},
+$$
+
+with state $\rho_\pi$ and local effects $E_{\pi,a}^x,F_{\pi,b}^y$. Form the block space
+
+$$
+\mathcal H=\bigoplus_{\pi\in\Pi}\mathcal H_\pi
+$$
+
+and, for positive weights $\lambda_\pi$ summing to $1$, define
+
+$$
+\rho=\bigoplus_{\pi\in\Pi}\lambda_\pi\rho_\pi .
+$$
+
+For each setting, define blockwise measurements
+
+$$
+\mathcal E_a^x=\bigoplus_\pi
+\left(E_{\pi,a}^x\otimes I_{B,\pi}\right),
+$$
+
+$$
+\mathcal F_b^y=\bigoplus_\pi
+\left(I_{A,\pi}\otimes F_{\pi,b}^y\right).
+$$
+
+They commute:
+
+$$
+[\mathcal E_a^x,\mathcal F_b^y]=0.
+$$
+
+Conditioning on block $\pi$ returns $p_\pi$ exactly. The block label is the retained preparation record. Coordinate changes on the classical background and unitary changes within each block leave all records invariant.
+
+No-signaling follows within every realized preparation:
+
+$$
+\sum_b p_\pi(a,b\mid x,y)
+=
+\operatorname{Tr}\!\left[
+\rho_\pi
+\left(E_{\pi,a}^x\sum_bF_{\pi,b}^y\right)
+\right]
+=
+\operatorname{Tr}(\rho_\pi E_{\pi,a}^x),
+$$
+
+which is independent of $y$.
+
+### For $\mathcal J_{\rm NS}$
+
+The corresponding realization condition is precisely nonnegativity, normalization, and the no-signaling equations for each $p_\pi$.
+
+### Immediate quantum counterexample
+
+The PR table satisfies every $\mathcal J_{\rm NS}$ condition but has $S=4>2\sqrt2$. Hence it has no $\mathcal J_Q$ realization. Therefore **no-signaling alone is not a sufficient compatibility condition for local quantum operations**.
+
+## 3.3 Conditional tidal-label obstruction
+
+For a calibrated binary phase readout, take
+
+$$
+P_\pm(\pi)
+=
+\frac{1\pm V\cos\phi_\pi^{\rm corr}}2,
+\qquad V>0.
+$$
+
+### Against $\mathcal J_0$
+
+Set $V=1$ and $\phi_0=0$. Then $\mathcal J_0$ predicts $P_+=1$ for every $\kappa$. The two-record family
+
+$$
+P_+(\kappa=0)=1,\qquad
+P_+(\kappa=1)=\frac12
+$$
+
+is therefore exactly incompatible with $\mathcal J_0$.
+
+This is an obstruction to **tidal independence after calibration**, not to joint Lorentzian/quantum compatibility in general.
+
+### Against a specified $\mathcal J_\delta$
+
+The same second record requires
+
+$$
+\cos\delta=0.
+$$
+
+Add a third record
+
+$$
+P_+(\kappa=2)=\frac12.
+$$
+
+The law $\phi=\delta\kappa$ instead predicts
+
+$$
+P_+(\kappa=2)
+=
+\frac{1+\cos(2\delta)}2
+=0.
+$$
+
+Thus the three-point family excludes that exact phase law.
+
+## 3.4 Calibration drift and backreaction
+
+Let $\phi_r^{\rm drift}$ be an unrestricted run-dependent phase. It can reproduce the same tables without any tidal backreaction. Consequently:
+
+- a nonzero residual cross-dependence can falsify a **fixed, drift-free** model;
+- it does not by itself identify backreaction;
+- unrestricted drift makes every phase record compatible with a no-backreaction alternative.
+
+A backreaction attribution additionally requires:
+
+1. independently calibrated tidal interventions;
+2. a fixed phase reference and tidal-label calibration;
+3. an explicitly bounded drift model;
+4. randomized preparation order and null runs;
+5. a pre-registered residual law.
+
+The coefficient $\delta$ is not representation-independent until the units and origin of $\kappa$ and the phase reference are fixed.
+
+---
+
+# 4. Next five research targets
+
+## OP-3.5 — Close OP-05
+
+- **General joint gravitational–quantum obstruction:** **NOT DERIVED.**
+- **Bounded compatibility theorem:** proved for $\mathcal J_Q$ and $\mathcal J_{\rm NS}$ under their exact membership conditions.
+- **Smallest general counterexample when only no-signaling is demanded:** the PR table, which is compatible with $\mathcal J_{\rm NS}$ but not $\mathcal J_Q$.
+- **Tidal-label residuals:** can obstruct $\mathcal J_0$ or a specified $\mathcal J_\delta$, but do not by themselves establish backreaction or quantized geometry.
+
+## OP-06 — Restore and close the original stationary $(R,S,W)$ problem
+
+- **Exact question:** For finite directed graphs of maps $F_{ij}(x)=R_{ij}x+b_{ij}$ with $R_{ij}=a_j/a_i$, what are necessary and sufficient conditions for an original $(R,S,W)$ realization, including origin gauge, slope holonomy, relay order, and quadratic-signature demands?
+- **Existing prerequisites:** Core Part I; the affine-cycle algorithm from the reviewed OP-01, used only as an algorithmic analogy.
+- **Desired theorem or counterexample:** A finite realization algorithm returning $(a_i,S_{ij},W_{ij})$, the complete gauge group, quadratic signature, or a minimal failure certificate.
+- **Acceptance criterion:** Exact examples covering a complete graph, an incomplete four-cycle, $R_{ij}R_{jk}R_{ki}\ne1$, a hidden-null quadratic obstruction, and a relay-order violation. The width-based $(R,S,W)$ substitution is not accepted.
+
+## OP-07 — Minimal directional record separating inertial and twirled trajectories
+
+- **Exact question:** What smallest camera/bearing record distinguishes the inertial realization of OP-02 from its twirled noninertial interpolation with identical $r(t)$ and $\tau(t)$?
+- **Existing prerequisites:** OP-02 and the corrected acceleration formula above.
+- **Desired theorem or counterexample:** A finite directional certificate or a proof that only a particular class of continuous bearing data suffices.
+- **Acceptance criterion:** An explicit bearing sequence $\widehat{\mathbf n}_\theta(s(t))$ contrasted with the inertial bearing, including the exact sampling points and a proof that all four scalar channels remain unchanged. Any acceleration computation must use the corrected formula.
+
+## OP-08 — Minimum-cardinality real/complex/GPT discrimination experiment
+
+- **Exact question:** What is the smallest total number of preparation, measurement, and composition procedures needed to distinguish rebit, complex-qubit, and general no-signaling realizations?
+- **Existing prerequisites:** OP-04, the three-MUB table, and the states $\rho_0,\rho_1$ witnessing failure of real-quantum local tomography.
+- **Desired theorem or counterexample:** Minimum procedure counts for each separation, with explicit finite tables and realizations or impossibility proofs.
+- **Acceptance criterion:** Separate certificates for local two-level geometry and for composition. The solution must state explicitly that local tomography alone does not force complex quantum mechanics.
+
+## OP-09 — Calibration-invariant residual for tidal-tagged coherent trials
+
+- **Exact question:** Which residual computed from at least three tidal preparations is invariant under the admitted phase and tidal-label reparametrizations and identifies cross-dependence within a stated bounded-drift class?
+- **Existing prerequisites:** OP-05, calibrated $\phi_\pi^{\rm corr}$, and the exact $\mathcal J_0/\mathcal J_\delta$ obstructions.
+- **Desired theorem or counterexample:** A gauge-invariant residual with an identifiability theorem, or a proof that no such residual exists without further calibration.
+- **Acceptance criterion:** An explicit formula, its transformation law, and exact models showing when drift can and cannot be excluded. Unbounded drift must remain a countermodel to mechanism identification.
+
+## OP-10 — One-loop transport/phase joint discriminator
+
+- **Exact question:** On one closed two-path loop, what is the smallest joint record consisting of a transported-direction mismatch and a coherent-phase table that distinguishes metric transport from fixed flat transport and from arbitrary channel drift?
+- **Existing prerequisites:** OP-03’s holonomy criterion and OP-05’s calibrated phase records.
+- **Desired theorem or counterexample:** A joint prediction linking the transport commutator to a phase residual, or a record-equivalence model reproducing both records with a flat background and adjustable transport/channel laws.
+- **Acceptance criterion:** One explicit loop with $K_{\alpha\beta}\ne I$, fixed quantum channel, and exact phase predictions, together with the flat fixed-transport and adjustable-transport alternatives. The result must state whether anything beyond kinematic compatibility—and in particular backreaction—has actually been identified.
+
+---
