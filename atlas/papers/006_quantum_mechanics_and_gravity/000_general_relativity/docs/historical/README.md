@@ -10,3 +10,16 @@ are historical. Licenses travel with the copies (PO-035 dual
 CC-BY-4.0/Apache-2.0 in `090_po035/LICENSE`; big-bang CC-BY-4.0).
 **AuthorityEffect: None.** No shim points here; inbound-link checking
 precedes any original-path deletion (ledger §13).
+
+Corrections marked, copies unedited: the PO-035 copies contain the
+ill-typed quotient expression `Γ_2 = d^1δ mod im(d^0)` /
+`C^2(K)/im(d^0)`. It is archival only; the corrected typing
+(`C^1/im(d^0)`, `d^1δ ∈ C^2`, induced map with
+`ker = ker(d^1)/im(d^0) = H^1`, `im = im(d^1)`) is paper §12.4.1 /
+ledger §10, and R01–R04 remain `REQUIRES_CORRECTION` with GR,
+Lorentz, and halting bridges OPEN. Archive receipt: all 22 archival
+copies match their crosswalk git blob SHA-1s and byte counts
+(22/22). The archived `090_po035/SHA256SUMS` does **not** verify
+this archive (mismatches on `README.md`, `claim_ledger.md`, and the
+manuscript; 11 listed unported files absent) — stale/incomplete
+provenance only, not a custody receipt.

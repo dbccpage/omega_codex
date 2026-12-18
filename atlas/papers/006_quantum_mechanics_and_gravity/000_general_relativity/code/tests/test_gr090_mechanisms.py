@@ -69,8 +69,8 @@ def test_dual_witness_certifies_l1_lower_bound():
 def test_nonabelian_holonomy_conjugates_under_gauge():
     rng = random.Random(35)
     perms = [tuple(rng.sample(range(4), 4)) for _ in range(8)]
-    transports, gauges = perms[:3], perms[3:7]
-    gauges = gauges + [gauges[0]]  # closed loop: g3 = g0
+    transports, gauges = perms[:3], perms[3:6]
+    gauges = gauges + [gauges[0]]  # closed loop: g3 = g0 (4 gauges, 3 edges)
     h = m.loop_holonomy(transports)
     h2 = m.loop_holonomy(m.gauge_transform_loop(transports, gauges))
     conj = m.perm_compose(gauges[0], m.perm_compose(h, m.perm_inverse(gauges[0])))
@@ -148,3 +148,174 @@ def test_dirac_matrix_parity():
 def test_tensor_sign_graded_vs_unsigned():
     assert m.tensor_d_squared_entry(graded=True) == 0
     assert m.tensor_d_squared_entry(graded=False) == 2
+
+
+# ------------------------------------------- adversarial validation (Slice A)
+def _rejected(fn):
+    try:
+        fn()
+    except m.InvalidExactInput:
+        return
+    raise AssertionError("invalid input was accepted")
+
+
+def test_dimension_mismatch_never_silently_truncates():
+    delta = (F(1), F(1), F(1))
+    alpha = {0: F(0), 1: F(0), 2: F(0)}
+    short, long = (F(1), F(1)), (F(1), F(1), F(1), F(1))
+    # every former zip site: gauge, spanning residuals, dual balance/dot,
+    # primal cost, brute-force cost -- short AND long must both refuse
+    for bad in (short, long):
+        _rejected(lambda b=bad: m.gauge_transform(TRI_EDGES, b, alpha))
+        _rejected(lambda b=bad: m.spanning_tree_potentials(range(3), TRI_EDGES, b, 0))
+        _rejected(lambda b=bad: m.check_dual_witness(TRI_EDGES, b, delta))
+        _rejected(lambda b=bad: m.check_dual_witness(TRI_EDGES, delta, b))
+        _rejected(lambda b=bad: m.check_l1_certificate(TRI_EDGES, b, alpha, delta))
+        _rejected(lambda b=bad: m.check_l1_certificate(TRI_EDGES, delta, alpha, b))
+        _rejected(lambda b=bad: m.l1_repair_cost_bruteforce(TRI_EDGES, range(3), b, 2))
+        _rejected(lambda b=bad: m.d1_triangle(TRI_EDGES, b, (0, 1, 2)))
+        _rejected(lambda b=bad: m.cycle_holonomy(TRI_EDGES, b, (0, 1, 2)))
+        _rejected(lambda b=bad: m.triangle_l1_min_cost(b))
+        _rejected(lambda b=bad: m.check_triangle_l1_certificate(b, alpha, delta))
+        _rejected(lambda b=bad: m.check_triangle_l1_certificate(delta, b, delta))
+        _rejected(lambda b=bad: m.check_triangle_l1_certificate(delta, alpha, b))
+    # tensor / matrix / permutation dimension mismatches
+    f = m.su2_structure()
+    _rejected(lambda: m.bracket(f, (F(1), F(0)), (F(1), F(0), F(0))))
+    _rejected(lambda: m.bracket(f, (F(1), F(0), F(0)), (F(1), F(0))))
+    ragged_f = [[[F(0)] * 3 for _ in range(3)] for _ in range(3)]
+    ragged_f[1][2] = [F(0)] * 2
+    _rejected(lambda: m.is_antisymmetric(ragged_f))
+    _rejected(lambda: m.satisfies_jacobi(ragged_f))
+    _rejected(lambda: m.exact_det([[F(1), F(0)], [F(0)]]))          # ragged
+    _rejected(lambda: m.exact_det([[F(1), F(0), F(0)], [F(0), F(1), F(0)]]))
+    _rejected(lambda: m.dirac_matrix([[F(0), F(1)], [F(-1)]]))
+    _rejected(lambda: m.perm_compose((0, 1), (0, 1, 2)))
+    _rejected(lambda: m.loop_holonomy([(0, 1), (0, 1, 2)]))
+    _rejected(lambda: m.gauge_transform_loop([(0, 1)], [(0, 1)]))            # short
+    _rejected(lambda: m.gauge_transform_loop([(0, 1)], [(0, 1)] * 3))        # long
+
+
+def test_duplicate_oriented_edges_and_vertices_rejected():
+    dup = [(0, 1), (1, 2), (2, 0), (0, 1)]  # dict index would collapse these
+    delta4 = (F(1),) * 4
+    alpha = {0: F(0), 1: F(0), 2: F(0)}
+    _rejected(lambda: m.d0(dup, alpha))
+    _rejected(lambda: m.d1_triangle(dup, delta4, (0, 1, 2)))
+    _rejected(lambda: m.cycle_holonomy(dup, delta4, (0, 1, 2)))
+    _rejected(lambda: m.gauge_transform(dup, delta4, alpha))
+    _rejected(lambda: m.check_dual_witness(dup, delta4, delta4))
+    _rejected(lambda: m.spanning_tree_potentials(range(3), dup, delta4, 0))
+    _rejected(lambda: m.l1_repair_cost_bruteforce(dup, range(3), delta4, 2))
+    # reverse edge is a distinct oriented edge, not a duplicate
+    assert m.d0([(0, 1), (1, 0)], {0: F(1), 1: F(4)}) == (F(3), F(-3))
+    # duplicate vertices would collapse adj/alpha dicts
+    _rejected(lambda: m.spanning_tree_potentials([0, 1, 2, 2], TRI_EDGES, (F(1),) * 3, 0))
+    _rejected(lambda: m.l1_repair_cost_bruteforce(TRI_EDGES, [0, 1, 1], (F(1),) * 3, 2))
+    _rejected(lambda: m.d1_triangle(TRI_EDGES, (F(1),) * 3, (0, 1, 1)))
+
+
+def test_invalid_vertex_references_rejected():
+    delta = (F(1), F(1), F(1))
+    _rejected(lambda: m.d0(TRI_EDGES, {0: F(0), 1: F(0)}))                 # missing 2
+    _rejected(lambda: m.gauge_transform(TRI_EDGES, delta, {0: F(0), 1: F(0)}))
+    _rejected(lambda: m.spanning_tree_potentials(range(3), [(0, 1), (1, 9)], (F(1), F(1)), 0))
+    _rejected(lambda: m.spanning_tree_potentials(range(3), TRI_EDGES, delta, 9))
+    _rejected(lambda: m.l1_repair_cost_bruteforce([(0, 9)], range(3), (F(1),), 2))
+    _rejected(lambda: m.d1_triangle([(0, 1), (1, 2)], (F(1), F(1)), (0, 1, 2)))
+    _rejected(lambda: m.d1_triangle(TRI_EDGES, delta, (0, 1, 9)))
+    _rejected(lambda: m.cycle_holonomy(TRI_EDGES, delta, (0, 1, 9)))
+    _rejected(lambda: m.cycle_holonomy(TRI_EDGES, delta, ()))
+    _rejected(lambda: m.cycle_holonomy(TRI_EDGES, delta, (0,)))
+    _rejected(lambda: m.d0([(0, 1, 2)], {0: F(0), 1: F(0), 2: F(0)}))      # edge arity
+    _rejected(lambda: m.d0([(0,)], {0: F(0)}))
+    _rejected(lambda: m.d0([(0.0, 1)], {0: F(0), 1: F(0)}))                # float vertex
+    _rejected(lambda: m.d0([(True, 1)], {0: F(0), 1: F(0)}))               # bool vertex
+    # triangle alpha: missing and stray keys both refuse
+    _rejected(lambda: m.check_triangle_l1_certificate(delta, {0: 0, 1: 0}, delta))
+    _rejected(lambda: m.check_triangle_l1_certificate(
+        delta, {0: 0, 1: 0, 2: 0, 3: 0}, delta))
+
+
+def test_invalid_permutation_transports_rejected():
+    for bad in [(0, 0), (1, 1), (0, 2), (0, -1), (0, 1.0), (0, True),
+                (0, "1"), (), (0, 1, 1), (2, 0, 3)]:
+        _rejected(lambda b=bad: m.perm_inverse(b))
+        _rejected(lambda b=bad: m.perm_compose(b, b))
+        _rejected(lambda b=bad: m.loop_holonomy([b]))
+    _rejected(lambda: m.loop_holonomy([]))
+    _rejected(lambda: m.gauge_transform_loop([], [(0,)]))
+    # gauges must share the transports' n and close the loop g_k == g_0
+    _rejected(lambda: m.gauge_transform_loop([(0, 1)], [(0, 1, 2), (0, 1, 2)]))
+    _rejected(lambda: m.gauge_transform_loop([(1, 0)], [(0, 1), (1, 0)]))
+    _rejected(lambda: m.perm_identity(2.0))
+    _rejected(lambda: m.perm_identity(True))
+    _rejected(lambda: m.perm_identity(-1))
+    # positive controls still compose/invert exactly
+    assert m.perm_compose((1, 0), (1, 0)) == (0, 1)
+    assert m.loop_holonomy([(1, 2, 0), (1, 0, 2)]) == (0, 2, 1)
+
+
+def test_float_and_bool_rejected_by_exact_checkers():
+    delta = (F(1), F(1), F(1))
+    alpha = {0: F(0), 1: F(0), 2: F(0)}
+    for bad in (1.0, 0.5, True, False, "1", None):
+        _rejected(lambda b=bad: m.check_dual_witness(TRI_EDGES, (b, 1, 1), delta))
+        _rejected(lambda b=bad: m.check_dual_witness(TRI_EDGES, delta, (b, 1, 1)))
+        _rejected(lambda b=bad: m.d0(TRI_EDGES, {0: b, 1: 0, 2: 0}))
+        _rejected(lambda b=bad: m.gauge_transform(TRI_EDGES, (b, 1, 1), alpha))
+        _rejected(lambda b=bad: m.spanning_tree_potentials(
+            range(3), TRI_EDGES, (b, 1, 1), 0))
+        _rejected(lambda b=bad: m.triangle_l1_min_cost((b, 1, 1)))
+        _rejected(lambda b=bad: m.check_triangle_l1_certificate((b, 1, 1), alpha, delta))
+        _rejected(lambda b=bad: m.check_triangle_l1_certificate(delta, (b, 0, 0), delta))
+        _rejected(lambda b=bad: m.check_triangle_l1_certificate(delta, alpha, (b, 1, 1)))
+        _rejected(lambda b=bad: m.deficit_coeff([b]))
+        _rejected(lambda b=bad: m.exact_det([[b]]))
+        _rejected(lambda b=bad: m.bracket(m.su2_structure(), (b, 0, 0), (1, 0, 0)))
+        _rejected(lambda b=bad: m.diamond_count_formula(b))
+        _rejected(lambda b=bad: m.causal_leq((b, 0), (1, 0)))
+    _rejected(lambda: m.tensor_d_squared_entry(graded=1))
+    _rejected(lambda: m.tensor_d_squared_entry(graded=0.0))
+    # int and Fraction are accepted, mixed, with exact results
+    assert m.check_dual_witness(TRI_EDGES, (1, F(1), 1), (1, F(1), 1)) == F(3)
+    assert m.d0(TRI_EDGES, {0: 0, 1: F(3, 2), 2: 2}) == (F(3, 2), F(1, 2), F(-2))
+    # the rejection type is catchable as either ValueError or TypeError
+    assert issubclass(m.InvalidExactInput, ValueError)
+    assert issubclass(m.InvalidExactInput, TypeError)
+
+
+def test_triangle_l1_exact_min_is_abs_sum():
+    # headline certificate: delta=(1,1,1), alpha=0, y=(1,1,1), cost 3.
+    # (y=(1/3,1/3,1/3) only certifies 1; it is valid dual, not optimal.)
+    assert m.triangle_l1_min_cost((1, 1, 1)) == F(3)
+    assert m.check_triangle_l1_certificate(
+        (1, 1, 1), {0: 0, 1: 0, 2: 0}, (1, 1, 1)) == (F(3), F(3))
+    assert m.check_triangle_l1_certificate(
+        (F(1), F(1), F(1)), (0, 0, 0), (F(1), F(1), F(1))) == (F(3), F(3))
+    assert m.check_dual_witness(TRI_EDGES, (1, 1, 1), (1, 1, 1)) == F(3)
+    _rejected(lambda: m.check_triangle_l1_certificate(
+        (1, 1, 1), (0, 0, 0), (F(1, 3), F(1, 3), F(1, 3))))
+    # exhaustive integer deltas: constructed primal/dual pair attains
+    # |sum delta|, and integer brute force (bound 4 covers a shifted
+    # optimum) agrees -- so min_alpha ||delta - d0 alpha||_1 = |sum delta|
+    for vals in product(range(-2, 3), repeat=3):
+        delta = tuple(F(v) for v in vals)
+        expected = abs(sum(delta, F(0)))
+        assert m.triangle_l1_min_cost(delta) == expected
+        alpha, y, cost = m.triangle_l1_certificate(delta)
+        assert cost == expected
+        assert m.check_triangle_l1_certificate(delta, alpha, y) == (expected, expected)
+        assert m.l1_repair_cost_bruteforce(TRI_EDGES, range(3), delta, 4) == expected
+    # exact rational deltas, including negative/zero sums
+    for delta in [(F(1, 2), F(-1, 3), F(2)), (F(-1), F(-2), F(0)),
+                  (F(3, 4), F(-3, 4), F(0)), (F(0), F(0), F(0)),
+                  (F(-5, 2), F(1, 2), F(1, 2))]:
+        expected = abs(sum(delta, F(0)))
+        alpha, y, cost = m.triangle_l1_certificate(delta)
+        assert cost == m.triangle_l1_min_cost(delta) == expected
+        assert m.check_triangle_l1_certificate(delta, alpha, y) == (expected, expected)
+        # residuals really are (S, 0, 0): primal cost recomputed from d0
+        g = m.d0(TRI_EDGES, alpha)
+        residuals = tuple(d - x for d, x in zip(delta, g, strict=True))
+        assert residuals == (sum(delta, F(0)), F(0), F(0))

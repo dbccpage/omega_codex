@@ -109,4 +109,205 @@ theorem triangle_stickiness_witness (α : Nat → Rat) :
     ⟨rfl, rfl⟩ ⟨by rw [Rat.abs_of_nonneg (by grind)]; grind, by rw [Rat.abs_of_nonneg (by grind)]; grind, by rw [Rat.abs_of_nonneg (by grind)]; grind⟩
   grind
 
+/-! ### Exact triangle repair cost: `min_α ‖δ - d0 α‖₁ = |δ 0 + δ 1 + δ 2|`
+
+Over `Rat`, constructively, with no infimum/minimum operator invoked:
+the identity is the conjunction of a universal lower bound (every `α`)
+and an explicit attaining potential.  The lower bound is the sharp dual
+certificate `y = ±(1,1,1) ∈ ker (d0)ᵀ`, `‖y‖∞ = 1` (sign chosen by the
+sign of the holonomy), via `dual_witness_bound`; this sharpens the
+`y = (1/3,1/3,1/3)` witness above, which certifies only `≥ 1` for
+`δ = (1,1,1)`.  Attainment concentrates the whole residual on edge `0`:
+`δ - d0 α = (δ 0 + δ 1 + δ 2, 0, 0)` on the triangle coordinates. -/
+
+/-- Universal lower bound: `|holonomy δ| ≤ ‖δ - d0 α‖₁` for every `α`. -/
+theorem repair_cost_lower_bound (δ α : Nat → Rat) :
+    Rat.abs (holonomy δ) ≤ l1 (fun e => δ e - d0 α e) := by
+  have hpos := dual_witness_bound δ (fun _ => 1) α ⟨rfl, rfl⟩
+    ⟨by decide, by decide, by decide⟩
+  have hneg := dual_witness_bound δ (fun _ => -1) α ⟨rfl, rfl⟩
+    ⟨by decide, by decide, by decide⟩
+  dsimp [holonomy] at *
+  by_cases h : 0 ≤ δ 0 + δ 1 + δ 2
+  · rw [Rat.abs_of_nonneg h]; grind
+  · have h' : δ 0 + δ 1 + δ 2 ≤ 0 := by grind
+    rw [Rat.abs_of_nonpos h']; grind
+
+/-- Attainment: the explicit potential `α = (0, -(δ 1 + δ 2), -δ 2)`
+leaves residual `(holonomy δ, 0, 0)`, so the bound is achieved. -/
+theorem repair_cost_attained (δ : Nat → Rat) :
+    ∃ α : Nat → Rat, l1 (fun e => δ e - d0 α e) = Rat.abs (holonomy δ) := by
+  refine ⟨fun v => if v = 0 then 0 else if v = 1 then -(δ 1 + δ 2) else -δ 2, ?_⟩
+  dsimp [l1, holonomy, d0]
+  grind
+
+/-- Exact repair-cost identity, as lower-bound-plus-attainment:
+`min_α ‖δ - d0 α‖₁ = |δ 0 + δ 1 + δ 2|` over `Rat`. -/
+theorem triangle_repair_cost_exact (δ : Nat → Rat) :
+    (∀ α : Nat → Rat, Rat.abs (holonomy δ) ≤ l1 (fun e => δ e - d0 α e)) ∧
+    ∃ α : Nat → Rat, l1 (fun e => δ e - d0 α e) = Rat.abs (holonomy δ) :=
+  ⟨fun α => repair_cost_lower_bound δ α, repair_cost_attained δ⟩
+
+/-- `δ = (1,1,1)`: primal cost `3` (attained at `α = 0`) equals the dual
+certificate `y = (1,1,1)`, `y·δ = 3`, `‖y‖∞ = 1`.  Agrees with
+`|1 + 1 + 1| = 3` from `triangle_repair_cost_exact`. -/
+theorem triangle_ones_repair_cost_three :
+    (∀ α : Nat → Rat, (3 : Rat) ≤ l1 (fun e => (1 : Rat) - d0 α e)) ∧
+    ∃ α : Nat → Rat, l1 (fun e => (1 : Rat) - d0 α e) = 3 := by
+  constructor
+  · intro α
+    have h := dual_witness_bound (fun _ => 1) (fun _ => 1) α ⟨rfl, rfl⟩
+      ⟨by decide, by decide, by decide⟩
+    grind
+  · refine ⟨fun _ => 0, ?_⟩
+    have h1 : Rat.abs (1 : Rat) = 1 := by decide
+    dsimp [l1, d0]
+    grind
+
+/-! ### Quotient `C¹ / im d0`, curvature `C²`, and `ker d1 / im d0`
+
+Three distinct objects on the triangle, not to be conflated:
+
+* `C¹ / im d0`: edge data `δ` (presented as `Nat → Rat`, only the
+  triangle coordinates `0, 1, 2` are inspected, as in
+  `zero_holonomy_exact`) modulo gauge shifts `δ ↦ δ + d0 α`.
+  Formalized as `Quotient gaugeSetoid`.
+* Curvature `C² ≅ Rat` (single face): the map `d1` is the existing
+  `holonomy` (no alias is introduced); `curvatureBar` is the induced
+  map `d1̄ : C¹ / im d0 → C²`, well-defined by representative
+  independence (`holonomy_eq_of_gaugeEquiv`, resting on `d1_d0_zero`
+  via `holonomy_gauge_invariant`).
+* `ker d1 / im d0`: flat classes.  This quotient is trivial on the
+  triangle (`isFlat_iff_gaugeEquiv_zero`: flat iff the zero class),
+  while `C¹ / im d0` itself is not zero — `curvatureBar` is a bijection
+  onto `Rat` (`curvatureBar_bijective`). -/
+
+/-- Gauge equivalence on the triangle coordinates: `δ'` differs from `δ`
+by a coboundary `d0 α` on edges `0, 1, 2`. -/
+def GaugeEquiv (δ δ' : Nat → Rat) : Prop :=
+  ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2], δ' e = δ e + d0 α e
+
+theorem gaugeEquiv_refl (δ : Nat → Rat) : GaugeEquiv δ δ := by
+  refine ⟨fun _ => 0, fun e he => ?_⟩
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at he
+  rcases he with rfl | rfl | rfl <;> dsimp [d0] <;> grind
+
+theorem gaugeEquiv_symm {δ δ' : Nat → Rat} (h : GaugeEquiv δ δ') :
+    GaugeEquiv δ' δ := by
+  obtain ⟨α, hα⟩ := h
+  refine ⟨fun v => -α v, fun e he => ?_⟩
+  have h' := hα e he
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at he
+  rcases he with rfl | rfl | rfl <;> dsimp [d0] at * <;> grind
+
+theorem gaugeEquiv_trans {δ δ' δ'' : Nat → Rat}
+    (h : GaugeEquiv δ δ') (h' : GaugeEquiv δ' δ'') : GaugeEquiv δ δ'' := by
+  obtain ⟨α, hα⟩ := h
+  obtain ⟨β, hβ⟩ := h'
+  refine ⟨fun v => α v + β v, fun e he => ?_⟩
+  have h1 := hα e he
+  have h2 := hβ e he
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at he
+  rcases he with rfl | rfl | rfl <;> dsimp [d0] at * <;> grind
+
+/-- The gauge setoid presenting `C¹ / im d0`.  A plain `def`, not an
+instance, so no `Setoid (Nat → Rat)` is imposed on downstream modules. -/
+def gaugeSetoid : Setoid (Nat → Rat) where
+  r := GaugeEquiv
+  iseqv := ⟨gaugeEquiv_refl, gaugeEquiv_symm, gaugeEquiv_trans⟩
+
+/-- Representative independence of curvature: gauge-equivalent edge data
+have equal holonomy.  (Pointwise-everywhere form: `holonomy_gauge_invariant`.) -/
+theorem holonomy_eq_of_gaugeEquiv {δ δ' : Nat → Rat} (h : GaugeEquiv δ δ') :
+    holonomy δ' = holonomy δ := by
+  obtain ⟨α, hα⟩ := h
+  have h0 := hα 0 (by decide)
+  have h1 := hα 1 (by decide)
+  have h2 := hα 2 (by decide)
+  dsimp [holonomy, d0] at *
+  grind
+
+/-- The induced curvature map `d1̄ : C¹ / im d0 → C² = Rat`. -/
+def curvatureBar : Quotient gaugeSetoid → Rat :=
+  Quotient.lift holonomy
+    (fun _ _ h => (holonomy_eq_of_gaugeEquiv h).symm)
+
+theorem curvatureBar_mk (δ : Nat → Rat) :
+    curvatureBar (Quotient.mk gaugeSetoid δ) = holonomy δ := rfl
+
+/-- Flat edge data: `δ ∈ ker d1`. -/
+def IsFlat (δ : Nat → Rat) : Prop := holonomy δ = 0
+
+/-- Flatness is a property of the gauge class, not the representative. -/
+theorem isFlat_iff_of_gaugeEquiv {δ δ' : Nat → Rat} (h : GaugeEquiv δ δ') :
+    IsFlat δ ↔ IsFlat δ' := by
+  dsimp [IsFlat]
+  rw [holonomy_eq_of_gaugeEquiv h]
+
+/-- On the triangle, `ker d1 = im d0` (on coordinates `0, 1, 2`):
+flat iff exact.  Forward is `zero_holonomy_exact`. -/
+theorem isFlat_iff_exact (δ : Nat → Rat) :
+    IsFlat δ ↔ ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2], δ e = d0 α e := by
+  constructor
+  · intro h; exact zero_holonomy_exact δ h
+  · rintro ⟨α, hα⟩
+    have h0 := hα 0 (by decide)
+    have h1 := hα 1 (by decide)
+    have h2 := hα 2 (by decide)
+    dsimp [IsFlat, holonomy, d0] at *
+    grind
+
+/-- `ker d1 / im d0 = 0` on the triangle: a flat class is the zero class. -/
+theorem isFlat_iff_gaugeEquiv_zero (δ : Nat → Rat) :
+    IsFlat δ ↔ GaugeEquiv δ (fun _ => 0) := by
+  constructor
+  · intro h
+    obtain ⟨α, hα⟩ := (isFlat_iff_exact δ).mp h
+    refine ⟨fun v => -α v, fun e he => ?_⟩
+    have h' := hα e he
+    simp only [List.mem_cons, List.not_mem_nil, or_false] at he
+    rcases he with rfl | rfl | rfl <;> dsimp [d0] at * <;> grind
+  · intro h
+    have h' := holonomy_eq_of_gaugeEquiv h
+    dsimp [IsFlat, holonomy] at *
+    grind
+
+/-- Equal curvature implies gauge equivalence (the difference is flat,
+hence exact): curvature separates gauge classes. -/
+theorem gaugeEquiv_of_holonomy_eq {δ δ' : Nat → Rat}
+    (h : holonomy δ' = holonomy δ) : GaugeEquiv δ δ' := by
+  have hflat : holonomy (fun e => δ' e - δ e) = 0 := by
+    dsimp [holonomy] at *; grind
+  obtain ⟨α, hα⟩ := zero_holonomy_exact _ hflat
+  refine ⟨α, fun e he => ?_⟩
+  have h' := hα e he
+  grind
+
+/-- `d1̄` is injective: `C¹ / im d0` is no larger than `C²`. -/
+theorem curvatureBar_injective : Function.Injective curvatureBar := by
+  intro q q' h
+  obtain ⟨δ, rfl⟩ := Quotient.exists_rep q
+  obtain ⟨δ', rfl⟩ := Quotient.exists_rep q'
+  rw [curvatureBar_mk, curvatureBar_mk] at h
+  exact Quotient.sound (gaugeEquiv_of_holonomy_eq h.symm)
+
+/-- `d1̄` is surjective: every curvature value `c` occurs, e.g. at
+`δ = (c, 0, 0)`. -/
+theorem curvatureBar_surjective : Function.Surjective curvatureBar := by
+  intro c
+  exact ⟨Quotient.mk gaugeSetoid (fun e => if e = 0 then c else 0), by
+    rw [curvatureBar_mk]; dsimp [holonomy]; grind⟩
+
+/-- `C¹ / im d0 ≅ C² = Rat` via induced curvature — in particular the
+quotient is not trivial; only `ker d1 / im d0` vanishes (above). -/
+theorem curvatureBar_bijective :
+    Function.Injective curvatureBar ∧ Function.Surjective curvatureBar :=
+  ⟨curvatureBar_injective, curvatureBar_surjective⟩
+
+/-- The exact repair cost `|holonomy δ|` depends only on the gauge class. -/
+theorem repair_cost_gauge_invariant {δ δ' : Nat → Rat}
+    (h : GaugeEquiv δ δ') :
+    Rat.abs (holonomy δ') = Rat.abs (holonomy δ) := by
+  rw [holonomy_eq_of_gaugeEquiv h]
+
 end GR090.CochainHolonomy

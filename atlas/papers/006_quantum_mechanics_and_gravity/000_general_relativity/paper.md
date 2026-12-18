@@ -5,7 +5,7 @@
 **Jeremy H. Carroll**  
 **Standalone working edition — 10 December 2026**  
 **Companion:** [claim ledger and standalone checks](paper_claim_ledger.md)  
-**GR090 integration addendum (§12):** PO-035 R01–R04 integrated at `REQUIRES_CORRECTION`, twelve source papers dispositioned, Slice B finite mechanisms mechanized; P01–P29 and O01–O08 unchanged. **AuthorityEffect: None.**
+**GR090 integration addendum (§12):** PO-035 R01–R04 integrated at `REQUIRES_CORRECTION`, twelve source papers dispositioned, Slice B finite mechanisms mechanized at the tightened scope of §12.4.1; P01–P29 and O01–O08 unchanged. No derivation of GR, Lorentz invariance, a continuum limit, or dynamical halting is claimed; those bridges remain **OPEN**. **AuthorityEffect: None.**
 
 ## Abstract
 
@@ -847,8 +847,11 @@ evidence that actually carries them — manuscript proof, imported
 theorem, exact finite check, kernel-checked Lean declaration, reported
 earlier computation, open bridge, retired-as-stated inference, or
 `REQUIRES_CORRECTION` — and a label earned at finite scope is never
-inherited by a continuum or physical reading. **AuthorityEffect:
-None.**
+inherited by a continuum or physical reading. In particular the
+emergence of general relativity, of Lorentz invariance, and of any
+dynamical halting/stickiness behaviour is **OPEN** (O01–O08,
+OBL-R01-01…04, OBL-R04-02/03), not a consequence of any finite
+mechanism below. **AuthorityEffect: None.**
 
 ### 12.2 PO-035 rows R01–R04: integrated, not promoted
 
@@ -861,8 +864,8 @@ discharge their release-blocking obligations at master-row scope.
 |---|---|---|---|---|
 | R01-EMERGENT-CAUSALITY | Duhamel/Lieb–Robinson envelope converges under refinement to the sharp Minkowski cone; defect 4-current conservation \(\partial_\mu J^\mu=\mathcal O(a^2)\to0\). | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Finite propagation and anisotropy are P26/P27; the continuum/isotropic bridge is O04, term selection O07. | OBL-R01-01 metric scale/dilation non-invariance; OBL-R01-02 lattice-to-continuum velocity scaling; OBL-R01-03 null-boundary prefactor; OBL-R01-04 non-manufactured current conservation. |
 | R02-RELATIONAL-SPINE | Eight-stage vocabulary Presentation → Family → Representation → Fiber Bundle → Fact → Compression → Obstruction → Relational Regge Curvature, without ambient containers. | REQUIRES_CORRECTION (proof status: FORMAL SPECIFICATION) | Supplied terms and repair data are P01; closure/growth distinctions are P05–P09. A vocabulary is not a functorial construction. | OBL-R02-01 identity-transport zero control; OBL-R02-02 cross-fiber transport / covariant coboundary; OBL-R02-03 categorical functoriality; validation of the spine stages as constructions rather than names. |
-| R03-REGGE-HOLONOMY | Regge deficit \(\epsilon_h=2\pi-\sum\theta\) is identical to irreducible cochain quotient holonomy \(\Gamma_2=d^1\delta\bmod \operatorname{im}d^0\), with \(d^1\circ d^0\equiv0\). | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Action/curvature/stationarity are distinguished in P19; scalar closure is refuted in P20; ordered transported Bianchi is IMPORTED in P21, general integration O02. | OBL-R03-01 the deficit/holonomy identification itself; OBL-R03-02 signed-cosine-law correction (Thm 6.1 as printed returns deficit \(2\pi\) on the exact hexagonal-star control and is not a flatness proof); OBL-R03-03 geometric hypotheses for any bridge. \(d^1\circ d^0=0\) alone identifies nothing metric. |
-| R04-OPERATIONAL-STICKINESS | \(\inf_\alpha\|\delta-d^0\alpha\|_1>0\) halts fluent continuation, certified by a dual witness \(y\in\ker((d^0)^T)\), \(\|y\|_\infty\le1\), \(y^T\delta>0\). | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Exact primal–dual certification is P03 and the weighted triangle P04; a certificate is not a descent or halting dynamics (P15, §5). | OBL-R04-01 exact (non-float) dual certificates at the claimed generality; OBL-R04-02 gauge friction vs dynamical halting; OBL-R04-03 an operational measure of the alleged halting. The triangle mechanism in §12.4 supplies the finite certificate pattern, not the operational claim. |
+| R03-REGGE-HOLONOMY | Regge deficit \(\epsilon_h=2\pi-\sum\theta\) is identical to irreducible cochain quotient holonomy \(\Gamma_2=d^1\delta\bmod \operatorname{im}d^0\), with \(d^1\circ d^0\equiv0\). **[Correction: the displayed quotient is ill-typed — see §12.4.1; the expression is retained only as the historical/archival source claim, not as a usable definition.]** | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Action/curvature/stationarity are distinguished in P19; scalar closure is refuted in P20; ordered transported Bianchi is IMPORTED in P21, general integration O02. | OBL-R03-01 the deficit/holonomy identification itself; OBL-R03-02 signed-cosine-law correction (Thm 6.1 as printed returns deficit \(2\pi\) on the exact hexagonal-star control and is not a flatness proof); OBL-R03-03 geometric hypotheses for any bridge. \(d^1\circ d^0=0\) alone identifies nothing metric. |
+| R04-OPERATIONAL-STICKINESS | \(\inf_\alpha\|\delta-d^0\alpha\|_1>0\) halts fluent continuation, certified by a dual witness \(y\in\ker((d^0)^T)\), \(\|y\|_\infty\le1\), \(y^T\delta>0\). **[Scope: a supplied witness can be *checked* exactly; checking validity is not *discovering* the witness or the optimum, and neither is a halting dynamics — halting remains OPEN.]** | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Exact primal–dual certification is P03 and the weighted triangle P04; a certificate is not a descent or halting dynamics (P15, §5). | OBL-R04-01 exact (non-float) dual certificates at the claimed generality; OBL-R04-02 gauge friction vs dynamical halting; OBL-R04-03 an operational measure of the alleged halting. The triangle mechanism in §12.4 supplies the finite certificate pattern, not the operational claim. |
 
 The source package's Python counts (README: 59 cases claimed; ledger
 mapping rows 33/10/26/26 with shared suites) are **REPORTED** here, not
@@ -910,15 +913,18 @@ content underneath R02–R04, the scaling/spectral notes, and Class-A
 constraint closure, with the ledger fences applied: additive cochain
 curvature is **decoupled** from metric Regge deficit, and float LP
 certificates are replaced by checkable exact rational dual witnesses.
-They do not prove R01–R04, do not close O01–O08, and derive no GR,
-Lorentz, continuum, or dynamical-halting statement. Ledger §11 records
-holds-on terms and non-conclusions per mechanism group.
+They do not prove R01–R04 (all four remain `REQUIRES_CORRECTION`), do
+not close O01–O08, and derive no GR, Lorentz, continuum, or
+dynamical-halting statement; each of those bridges is **OPEN**.
+Ledger §11 records holds-on terms and non-conclusions per mechanism
+group, and §12.4.1 below fixes the exact scope of each mechanism so
+that no finite instance is read as the general theorem it instances.
 
-Lean declarations (31 theorems, exact names):
+Lean declarations (48 theorems, exact names; axiom audit covers all 48 plus `gaugeSetoid`/`curvatureBar`):
 
 | Namespace | Theorems |
 |---|---|
-| `GR090.CochainHolonomy` | `d1_d0_zero`, `holonomy_gauge_invariant`, `exact_holonomy_zero`, `zero_holonomy_exact`, `ker_d0T_triangle`, `dual_witness_bound`, `dual_bound_zero_on_exact`, `triangle_stickiness_witness` |
+| `GR090.CochainHolonomy` | `d1_d0_zero`, `holonomy_gauge_invariant`, `exact_holonomy_zero`, `zero_holonomy_exact`, `ker_d0T_triangle`, `dual_witness_bound`, `dual_bound_zero_on_exact`, `triangle_stickiness_witness`, `repair_cost_lower_bound`, `repair_cost_attained`, `triangle_repair_cost_exact`, `triangle_ones_repair_cost_three`, `gaugeEquiv_refl`, `gaugeEquiv_symm`, `gaugeEquiv_trans`, `holonomy_eq_of_gaugeEquiv`, `curvatureBar_mk`, `isFlat_iff_of_gaugeEquiv`, `isFlat_iff_exact`, `isFlat_iff_gaugeEquiv_zero`, `gaugeEquiv_of_holonomy_eq`, `curvatureBar_injective`, `curvatureBar_surjective`, `curvatureBar_bijective`, `repair_cost_gauge_invariant` |
 | `GR090.ReggeGaussBonnet` | `flat_vertex_deficit_zero`, `six_equilateral_flat`, `total_deficit_eq`, `gauss_bonnet_counting`, `tetrahedron_total`, `octahedron_total`, `icosahedron_total`, `curvature_deficit_decoupled` |
 | `GR090.L1CausalLattice` | `causal_refl`, `causal_antisymm`, `causal_trans`, `dilate_preserves`, `diamondCount_succ`, `diamond_ratio_bounds` |
 | `GR090.ConstraintClosure` | `self_bracket_zero_of_antisymm`, `closure_under_combination`, `dirac_1x1_singular`, `dirac_3x3_det_zero`, `dirac_pair_invertible`, `antisymm_not_jacobi_witness` |
@@ -929,8 +935,15 @@ gauge invariance of additive holonomy on the oriented triangle, exactness
 iff zero holonomy there, and the exact dual-witness bound
 \(y\cdot\delta\le\|\delta-d^0\alpha\|_1\) for
 \(y\in\ker((d^0)^T)\), \(\|y\|_\infty\le1\), including the
-\(\delta=(1,1,1)\), \(y=(1/3,1/3,1/3)\) stickiness witness
-(cost \(\ge1\)) and zero bound on exact data.
+\(\delta=(1,1,1)\) witness. The earlier
+\(y=(1/3,1/3,1/3)\) bound (cost \(\ge1\)) is valid but **not
+sharp** and is superseded as an optimality statement by the exact
+triangle optimum of §12.4.1 (cost \(=3\)); the zero bound on exact
+data is unchanged. A dual witness alone certifies a lower bound;
+optimality additionally requires a primal repair attaining it, and
+*checking* a supplied certificate discovers neither the witness, the
+repair, nor the optimum (general existence/discovery is P03 /
+`GR002.StrongLPDuality`, not this triangle instance).
 `GR090.ReggeGaussBonnet` proves deficit bookkeeping in exact
 coefficients of \(\pi\) from declared angles and the closed-surface
 counting identity \(\sum_v\mathrm{deficit}_v=2\chi\) from
@@ -938,26 +951,157 @@ counting identity \(\sum_v\mathrm{deficit}_v=2\chi\) from
 with declared-angle deficit \(0\) — different data, so R03's identity
 needs extra geometric hypotheses that are not supplied.
 `GR090.L1CausalLattice` proves the ℓ¹ causal order on \(\mathbb Z^2\)
-is a partial order, positive dilation preserves it, and the diamond
-count \(2n^2+2n+1\) recurrence with exact ratio bounds
-\(2n^2<\mathrm{count}(n)\le2n^2+3n\); a counting ratio, not a
-scaling-limit theorem. `GR090.ConstraintClosure` proves antisymmetry
-forces self-brackets to vanish, first-class closure is preserved under
-linear combinations given bilinearity, Dirac-matrix parity instances
-(odd antisymmetric singular; second-class pair invertible), and that
-antisymmetry without Jacobi occurs. `GR090.TensorSign` proves the
-graded sign gives \(D^2\) coefficient \(0\) and the unsigned sign
-\(2\ne0\) in characteristic zero (cf. P29).
+is a partial order and positive dilation preserves it. For the
+diamond, Lean proves only the **recurrence arithmetic** of the
+*defined* function `diamondCount n = 2n^2+2n+1`
+(`diamondCount_succ`: each step adds \(4(n+1)\)) and its exact ratio
+bounds \(2n^2<\mathrm{diamondCount}(n)\le2n^2+3n\); Lean does
+**not** prove that this defined function equals the cardinality of
+the enumerated diamond \(\{(t,x):|t|+|x|\le n\}\). That
+enumeration equality is checked in Python by brute force for
+\(n=0,\dots,8\) only (`diamond_count_bruteforce` vs
+`diamond_count_formula`). Recurrence, finite enumeration, and a
+scaling-limit theorem are three different claims; only the first
+(Lean, all \(n\)) and the second (Python, \(n\le8\)) are held, and
+neither is a continuum/Lorentz statement. `GR090.ConstraintClosure` proves antisymmetry
+forces self-brackets to vanish (in the written-out 3-coordinate
+bracket), first-class closure is preserved under linear combinations
+given bilinearity as an explicit hypothesis, and that antisymmetry
+without Jacobi occurs. Its Dirac-parity content is **only** the
+dimension-1 instance (a \(1\times1\) antisymmetric entry is \(0\):
+`dirac_1x1_singular`) and the dimension-3 instance (the written-out
+\(3\times3\) antisymmetric determinant expression is \(0\):
+`dirac_3x3_det_zero`), plus the invertible second-class pair
+\(\det[[0,1],[-1,0]]=1\). No general theorem "every odd-dimensional
+antisymmetric matrix is singular" is proved in Lean here; Python
+additionally checks exact determinants \(=0\) on seeded rational
+instances in dimensions \(1,3,5\) (`test_dirac_matrix_parity`),
+which is finite instance checking, not the general parity theorem.
+`GR090.TensorSign` proves only the **specific coefficient** in the
+two-step tensor square: for \(D=d\otimes I+s\,I\otimes d\) the
+\(e_1\otimes e_1\) coefficient of \(D^2(e_0\otimes e_0)\) is
+\(1+s\), i.e. \(0\) for the graded sign \(s=-1\) and \(2\ne0\)
+for the unsigned sign \(s=+1\) in characteristic zero. It does not
+prove nilpotency \(D^2=0\) of a general tensor-product differential
+(that is the manuscript statement P29, at manuscript scope), nor any
+spectral-sequence or monoidal claim.
 
 Python exact tests (10): `test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`. They check, with `Fraction` only:
 exhaustive small \(d^1d^0=0\), gauge invariance on random rational
 data, exactness iff spanning-tree residuals vanish, dual-witness
 certification against integer brute force (invalid certificates
 refused, exact data bound \(0\)), nonabelian holonomy conjugation
-under gauge, Regge deficit/Gauss–Bonnet counting and the R03
+under gauge **as a finite Python instance only** (one seeded triple of
+permutation transports in \(S_4\), `random.Random(35)`, plus the flat
+identity loop; no universal nonabelian gauge theorem is proved by
+this test — the general Lean owner in this estate is
+`WitnessedDifference.NonabelianCurvatureShadow`
+(`walkBij_gauge_covariant`, `walkBij_closed_loop_conjugacy`), beside
+which the Python check is a regression instance, not a second
+framework), Regge deficit/Gauss–Bonnet counting and the R03
 decoupling witness, ℓ¹ causal-lattice scaling/propagation/order
 properties, constraint-closure examples and a non-Jacobi
 counterexample, Dirac parity, and the graded-vs-unsigned tensor sign.
+
+#### 12.4.1 Scope corrections: quotient type, certificate validity, exact triangle optimum
+
+**Quotient type correction (R03 / OBL-R03-02).** Let
+\(C^0\xrightarrow{d^0}C^1\xrightarrow{d^1}C^2\) with
+\(d^1\circ d^0=0\) and \(\delta\in C^1\). The repair quotient is
+
+\[
+C^1/\operatorname{im}(d^0),
+\]
+
+because \(\operatorname{im}(d^0)\subseteq C^1\). The curvature
+\(d^1\delta\) lies in \(C^2\); it cannot be taken
+"\(\bmod \operatorname{im}(d^0)\)", since \(\operatorname{im}(d^0)\)
+is not a subspace of \(C^2\). The historical PO-035 expression
+\(\Gamma_2=d^1\delta\bmod\operatorname{im}(d^0)\) (and
+\(\Gamma_2\in C^2(K)/\operatorname{im}(d^0)\)) is therefore
+**ill-typed as written and is retained only in the archival copies**
+under `docs/historical/090_po035/`, marked here and in ledger §10 as
+requiring correction; it is not a definition used anywhere in
+§§1–12. The correctly typed objects are the induced map
+
+\[
+\overline{d^1}:C^1/\operatorname{im}(d^0)\longrightarrow C^2,
+\qquad \overline{d^1}[\delta]=d^1\delta,
+\]
+
+well-defined exactly because \(d^1\circ d^0=0\), with
+
+\[
+\operatorname{im}\overline{d^1}=\operatorname{im}(d^1),
+\qquad
+\ker\overline{d^1}=\ker(d^1)/\operatorname{im}(d^0)=H^1,
+\]
+
+i.e. the short exact sequence
+\(0\to H^1\to C^1/\operatorname{im}(d^0)\xrightarrow{\overline{d^1}}
+\operatorname{im}(d^1)\to0\) of P05 at degrees \(0,1,2\). In
+particular a nonzero class in \(C^1/\operatorname{im}(d^0)\) may be
+nonclosed (\(d^1\delta\ne0\)) rather than a cohomology class, and
+neither object is thereby identified with a metric Regge deficit:
+that identification remains OBL-R03-01/03, and R03 remains
+`REQUIRES_CORRECTION`.
+
+**Certificate validity versus discovery (R04 / OBL-R04-01).** The
+exact checkers here validate a *supplied* certificate: given
+\(\delta\), a repair \(\alpha\), and a witness
+\(y\in\ker((d^0)^T)\) with \(\|y\|_\infty\le1\), exact rational
+arithmetic verifies \(y\cdot\delta\le\|\delta-d^0\alpha\|_1\), and
+equality of the two sides certifies optimality of that pair.
+Validity checking does not *discover* \(y\), \(\alpha\), or the
+optimum, does not solve an LP, and does not establish existence of
+an optimal certificate at any generality beyond the stated instance
+(existence in general is P03, via imported finite LP duality, with
+the general rational Lean owner `GR002.StrongLPDuality`). An invalid
+certificate is refused; a valid non-sharp certificate (e.g.
+\(y=(1/3,1/3,1/3)\) for \(\delta=(1,1,1)\)) certifies only its own
+weaker bound. No halting, friction, or continuation dynamics follows:
+OBL-R04-02/03 remain open and R04 remains `REQUIRES_CORRECTION`.
+
+**Exact triangle optimum (theorem claim).** On the oriented triangle
+with edges \(01,12,20\) and unit weights, for every
+\(\delta\in\mathbb Q^3\) (coordinate form),
+
+\[
+\boxed{\;
+\min_{\alpha\in\mathbb Q^3}\sum_{e=0}^{2}
+\bigl|\delta_e-(d^0\alpha)_e\bigr|
+=\bigl|\delta_0+\delta_1+\delta_2\bigr|\;}
+\]
+
+the unit-weight case of P04. In particular for
+\(\delta=(1,1,1)\) the exact optimum is \(3\), attained at
+\(\alpha=0\) and certified by the admissible witness
+\(y=(1,1,1)\in\ker((d^0)^T)\); the earlier bound \(\ge1\) from
+\(y=(1/3,1/3,1/3)\) is true but not sharp and must not be quoted as
+the repair cost. This statement is recorded here as the theorem
+claim to be carried by the mechanized slices; its manuscript proof
+is P04.
+
+**Ownership and compatibility.** The GR090 modules are finite
+instances beside existing canonical owners in this estate, not a new
+framework and not a replacement owner: general cochain/cohomology
+(`GR002.SimplicialComplex`: `delta_sq`, `class_eq_iff`), general
+quotient/dual-certificate theory (`GR002.QuotientL1Duality`,
+`GR002.StrongLPDuality`), and general nonabelian gauge covariance
+(`WitnessedDifference.NonabelianCurvatureShadow`) already live
+there, with Python counterparts under `code/python/domain/cochain/`
+(`holonomy.py`, `dual_certificate.py`, `nonabelian_dfm.py`) whose
+per-module exactness is a separate census. `lean4/GR090/` imports
+none of these and is imported by none of them; no shim, alias, or
+forwarding layer is created, and no declaration is moved. Any future
+consolidation must rewire importers to the canonical owner and delete
+the duplicate instance, per the no-shims rule; until then GR090
+claims are cited only at the finite scope above. Aleph-side owners
+for the same concepts exist independently (e.g. certified
+holonomy/cochain-boundary and finite-obstruction modules) and DDA
+equivalents were not verified from a local mirror in this repair;
+no cross-estate identification, import, or compatibility is asserted
+here — that census remains a fence, recorded in the crosswalk.
 
 ### 12.5 Crosswalk, deletion disposition, and provenance
 
@@ -981,7 +1125,20 @@ archival copies: PO-035 text/ledgers CC-BY-4.0 and code/tests
 Apache-2.0 (its `pyproject.toml` declares only Apache-2.0 — reconcile
 before reuse/redistribution), `lean4/` Apache-2.0, big-bang paper
 CC-BY-4.0. A source hash identifies bytes reviewed; it certifies no
-mathematics.
+mathematics. Archive receipt for this repair: all 22 archival copies
+under `docs/historical/` named in the crosswalk were recomputed
+locally as git blob SHA-1 (`blob <bytes>\0` + content) and match
+their crosswalk blob SHAs and byte counts exactly (22/22, no
+mismatch, none missing; `docs/historical/README.md` is the only
+historical file that is not itself an archival copy). This does
+**not** verify PO-035 deposit custody: the archived
+`090_po035/SHA256SUMS` manifest is stale/incomplete against the
+archived tree — it does not match the archived `README.md`,
+`claim_ledger.md`, or manuscript, and it lists 11 files (the unported
+code/tests/scripts, `pyproject.toml`, `.gitignore`) that are not in
+the archive. The manifest is retained as historical provenance only;
+regenerating it, or deleting originals on its basis, is not done
+here.
 
 ## References
 

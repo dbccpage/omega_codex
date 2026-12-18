@@ -54,6 +54,30 @@ Exact declaration and test names are listed in paper §12.4 / ledger
 §11. Aggregate `lake build` of the whole existing estate and the 090
 float test suite were **not** run.
 
+Archive verification (PR1529 repair, Slice C): every archival copy
+named below (22 files under `docs/historical/`, including
+`docs/historical/090_po035/`) was recomputed locally as a git blob
+SHA-1 (`sha1("blob <bytes>\0" + content)`) and compared with the
+Blob SHA-1 and Bytes columns of its crosswalk row: **22/22 match,
+0 mismatches, 0 missing**. The only file under `docs/historical/`
+that is not a crosswalk archival destination is
+`docs/historical/README.md` (the archive's own index, staged new).
+This verifies byte-identity with the fetched source blobs only. It
+does **not** verify PO-035 deposit custody: the archived
+`090_po035/SHA256SUMS` is a stale/incomplete manifest against the
+archived tree — SHA-256 mismatches on the archived `README.md`,
+`claim_ledger.md`, and
+`zero_container_relational_spacetime_and_witness_holonomy.md`
+(3 of the 6 archived files it lists match: `LICENSE`,
+`claim_ledger.yaml`, `release_identity.json`), and 11 listed paths
+are absent from the archive (`.gitignore`, `pyproject.toml`,
+`verify_deposit.py`, the two `code/*.py`, four `code/tests/*.py`,
+three `scripts/*.py` — the unported code estate). `SHA256SUMS`
+itself is unlisted, as usual. Retain it as historical provenance;
+do not regenerate it silently, and do not delete originals or claim
+release custody on its basis. Regeneration/reconciliation is a
+separate Jeremy decision alongside the PO-035 folder disposition.
+
 ## Per-file crosswalk (225)
 
 | Source path (rel. base) | Class | Bytes | Blob SHA-1 | Staged destination / note | Deletion disposition |
@@ -298,3 +322,45 @@ float test suite were **not** run.
 - Licenses are per-tree (PO-035 CC-BY-4.0 text / Apache-2.0 code,
   with its `pyproject.toml` declaring only Apache-2.0; `lean4/`
   Apache-2.0; big-bang CC-BY-4.0) and travel with archival copies.
+- Scope fences (PR1529 repair): R01–R04 remain
+  `REQUIRES_CORRECTION`; GR emergence, Lorentz emergence, continuum
+  limit, and dynamical halting remain OPEN. Odd-antisymmetric Dirac
+  parity is Lean dimensions 1 and 3 only (Python seeded instances
+  1/3/5); the diamond result is Lean recurrence arithmetic for the
+  defined `diamondCount` plus Python enumeration for `n ≤ 8`, not a
+  Lean enumeration-cardinality theorem; tensor sign is the specific
+  two-step coefficient `1+s`, not general nilpotency; nonabelian
+  gauge conjugation is a finite seeded Python permutation instance,
+  not a universal theorem. The historical quotient expression
+  `d^1δ mod im(d^0)` is ill-typed (paper §12.4.1: `C^1/im(d^0)`,
+  `d^1δ ∈ C^2`, `ker/im` of the induced map) and survives only in
+  archival copies, marked as requiring correction. Exact triangle
+  optimum: `min_α Σ_e|δ_e-(d^0α)_e| = |δ_0+δ_1+δ_2|` (cost `3` at
+  `δ=(1,1,1)`); the `≥1` witness bound is not sharp. Certificate
+  checking validates supplied data; it discovers no witness, repair,
+  or optimum.
+- Canonical ownership / compatibility: GR090 is a finite-instance
+  layer beside existing owners in this estate, not a new framework
+  and not a replacement. General cochain/cohomology:
+  `lean4/GR002/SimplicialComplex.lean` (`delta_sq`, `class_eq_iff`);
+  quotient/dual certificates: `lean4/GR002/QuotientL1Duality.lean`
+  (`weak_lp_duality`, `weighted_weak_lp_duality`, …) and
+  `lean4/GR002/StrongLPDuality.lean`
+  (`weighted_l1_strong_duality_exists`, …); nonabelian gauge:
+  `lean4/WitnessedDifference/NonabelianCurvatureShadow.lean`
+  (`gaugeTransform`, `walkBij_gauge_covariant`,
+  `walkBij_closed_loop_conjugacy`, `flat_iff_closed_loops_id`);
+  Python: `code/python/domain/cochain/{holonomy,dual_certificate,nonabelian_dfm}.py`
+  (mixed float/exact; per-module exactness census still owed).
+  `lean4/GR090/` imports only its own modules and is imported by
+  none of the above; `code/python/gr090_mechanisms.py` imports only
+  the standard library. No shim/alias/forwarding layer is created
+  and nothing is moved; future consolidation rewires importers to
+  the canonical owner and deletes the duplicate instance.
+  Aleph-side equivalents were identified only at module-owner level
+  from a local owner map (certified-holonomy, cochain-boundary,
+  finite-obstruction, gauge modules) without a local declaration
+  mirror to verify against, and no DDA mirror was available locally
+  in this repair: **no Aleph/DDA equivalence, import, or
+  compatibility is asserted** — that declaration-level census is an
+  open fence, not a settled negative.
