@@ -63,9 +63,69 @@ arrows are marked as such and do not count as exercised.
 [input] PresIso / WPath ──► O-pair transport, allAlong transport, faithful onPath
 [input] Joint pi need (demand admitted as coordinate) ──► Factors (Joint pi need) need
 [input] budget < needed ──► refusedBudget [verdict]        (no info about target)
+[input] declared repair pool, every member agrees on O-pair ──► no pool member repairs [Prop, pool-relative]
+                                                              ──✗──► no repair exists / ¬ Factors in general
 [input] ProofCertificate ──► checkProof/replay [computation] ──► Derivable [Prop]
                                                               ──✗──► authorization
 ```
+
+## Seven distinctions, kept separate
+
+1. **Independently declared protected demand [input].** `need` is supplied
+   alongside `pi`; which demand is protected (announced, task-bound) is further
+   supplied structure. No arrow derives it from the kernel, report, or a
+   presentation, and there is no canonical protected demand (kernel →
+   canonical demand: UNSUPPORTED).
+2. **Retained distinctions.** Three different notions, not one: a *witnessed*
+   distinction (`O pi need a b` at supplied `a b`, arrow 6), a *separating*
+   report (demand constant on its fibers / `Factors`, arrows 3–5), and
+   *faithful* record-level injectivity on `WPath` arrows (arrow 12). Retention
+   under change is conditional: `O`-pairs and fiber-universal predicates
+   transport only along invertible commuting `PresIso`/`WPath` (arrow 11), and
+   criterion retention needs exact roundtrip `dec ∘ enc = id` (arrow 16);
+   collapsing maps lose the distinction. Invariance alone separates nothing.
+3. **Descent obstruction [Prop].** `¬ FiberConstant`, a witnessed `O` pair,
+   and `¬ Factors pi need` are related but not identical nodes (arrows 3, 6, 7):
+   an `O` pair blocks realized, subtype, and total decoders for *this* `pi`,
+   budget-independently; failure of total decoding alone is not an obstruction
+   (empty-source boundary, arrow 5).
+4. **Admissible repair.** Repair changes the report (arrow 9): a side record
+   `m` — or, trivially, the demand itself — is *admitted* as a coordinate of
+   `Joint pi m`. Adjoining the demand always factors (`Prod.snd`) and is
+   vacuous as repair evidence; a substantive repair needs a side record
+   distinct from the demand plus an admissibility/cost decision, and no owner
+   in this graph decides admissibility or cost. "Admissible" is therefore a
+   supplied hypothesis, not a conclusion of `joint_adequate`. No
+   refinement-or-refusal dichotomy is stated.
+5. **Exhaustion of a declared repair pool [pool-relative Prop].** If every
+   member of a declared pool agrees on the witnessed pair, no pool member
+   repairs it (standalone reference-model control
+   `exhausted_pool_no_repair`/`pool_no_repair` in
+   `common_core_controls/AdversarialControls.lean`, which does not exercise a
+   canonical Aleph owner; `TaskBoundReplay.checked_pool_refusal` is
+   owner-referenced only and concludes no affordable cover relative to the
+   announced pool). Pool exhaustion does not conclude that no repair exists
+   outside the pool, nor `¬ Factors` for a changed report: a separating record
+   outside the pool repairs the computed instance.
+6. **Budget refusal [verdict].** `budget < needed` yields `refusedBudget`
+   regardless of whether the target holds (arrow 13): it carries no
+   information about the target and is distinct from `refuted`, `supported`,
+   pool exhaustion/`poolRefused`, and impossibility (`¬ Factors`).
+7. **Certificate replay [computation].** A supplied `ProofCertificate` is
+   checked by `checkProof`/`replay`, concluding `Derivable` (arrow 14).
+   `Obstruction.Cert`, `CheckedTrace` (Prop), and `ProofCertificate` (data)
+   are distinct objects; no arrow produces a certificate from refinement or
+   refusal, and independent replay by another checker is UNSUPPORTED.
+
+Two cross-cutting separations: **classical existence ≠ executable
+extraction** — subtype/total decoder existence uses `Classical.choose` and
+`[Nonempty Q]` (arrows 4–5; the realized-fiber decoder of arrow 3 is the
+choice-free exception, via `Quotient.lift`), and descent failure yields an
+obstruction pair only classically or via a finite Bool checker with Prop
+soundness (arrows 7–8); no owner extracts the pair, a `Cert`, or a decoder as
+data from the existential. **Replay ≠ authority** — replay soundness
+concludes derivability only; replay/checked verdict → authorization is
+UNSUPPORTED (arrow 15). `AuthorityEffect: None` throughout.
 
 ## Arrow table
 

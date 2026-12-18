@@ -16,12 +16,30 @@ case "$version" in
   *"version 4.33.0"*) ;;
   *) echo "WRONG_LEAN_VERSION"; exit 1 ;;
 esac
+echo "== control files present and non-empty =="
+for f in AdversarialControls.lean controls.py; do
+  if [ ! -s "$f" ]; then echo "MISSING_OR_EMPTY $f"; fail=1; fi
+done
 echo "== forbidden proof declarations in AdversarialControls.lean =="
-if grep -nwE 'sorry|admit|native_decide' AdversarialControls.lean \
+if grep -nwE 'sorry|admit|native_decide|sorryAx|ofReduceBool' AdversarialControls.lean \
    || grep -nE '^[[:space:]]*axiom[[:space:]]' AdversarialControls.lean; then
   echo "FORBIDDEN_TOKEN_FOUND"; fail=1
 else
   echo "no forbidden proof declarations"
+fi
+# Every theorem declaration must be auditable below: only column-0
+# `theorem NAME` declarations are extracted for #print axioms, so any
+# private/protected/indented/attribute-prefixed theorem (which would
+# evade the audit) fails closed, as does a file with no theorems.
+theorem_count="$(grep -cE '^theorem [A-Za-z0-9_]+' AdversarialControls.lean 2>/dev/null || true)"
+theorem_decl_count="$(grep -cE '^[[:space:]]*(private[[:space:]]+|protected[[:space:]]+)?theorem[[:space:]]' AdversarialControls.lean 2>/dev/null || true)"
+attr_theorem_count="$(grep -cE '^@\[.*\][[:space:]]+(private[[:space:]]+|protected[[:space:]]+)?theorem[[:space:]]' AdversarialControls.lean 2>/dev/null || true)"
+theorem_count="${theorem_count:-0}"; theorem_decl_count="${theorem_decl_count:-0}"
+attr_theorem_count="${attr_theorem_count:-0}"
+echo "THEOREM_COUNT auditable=$theorem_count declared=$theorem_decl_count attr_prefixed=$attr_theorem_count"
+if [ "$theorem_count" -eq 0 ] || [ "$theorem_count" -ne "$theorem_decl_count" ] \
+   || [ "$attr_theorem_count" -ne 0 ]; then
+  echo "UNAUDITED_THEOREM_DECLARATION"; fail=1
 fi
 echo "== AdversarialControls.lean (core-only, no imports) =="
 "$LEAN" AdversarialControls.lean > lean_output.txt 2>&1; lean_exit=$?
@@ -38,8 +56,14 @@ grep -oE '^theorem [A-Za-z0-9_]+' AdversarialControls.lean \
 cat axiom_output.txt; echo "AXIOM_AUDIT_EXIT=$audit_exit"
 [ "$audit_exit" -ne 0 ] && fail=1
 if grep -q 'sorryAx' axiom_output.txt; then echo "SORRY_AX_FOUND"; fail=1; fi
+# Parse each bracketed axiom list into names and reject any name outside
+# the allowed set, in any position. (The previous line-filter removed
+# every fragment containing ']' or 'depends on axioms:', so an
+# unauthorized axiom fired only in a middle list position.)
 if grep -oE 'depends on axioms: \[[^]]*\]' axiom_output.txt \
-   | tr ',' '\n' | grep -vE 'depends on axioms:|propext|Quot\.sound|Classical\.choice|\]' \
+   | sed -E 's/.*\[//; s/\].*//' | tr ',' '\n' \
+   | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//' \
+   | grep -vE '^(propext|Quot\.sound|Classical\.choice)$' \
    | grep -q '[A-Za-z]'; then
   echo "UNAUTHORIZED_AXIOM_FOUND"; fail=1
 fi
@@ -47,5 +71,10 @@ echo "== controls.py (exact exhaustive reference model) =="
 python3 controls.py > python_output.txt 2>&1; py_exit=$?
 cat python_output.txt; echo "PYTHON_EXIT=$py_exit"
 [ "$py_exit" -ne 0 ] && fail=1
+# Exit 0 alone does not establish the controls ran (an empty/truncated
+# controls.py exits 0); require the success marker it prints last.
+if ! grep -q '^ALL PYTHON CONTROLS PASSED$' python_output.txt; then
+  echo "PYTHON_MARKER_MISSING"; fail=1
+fi
 if [ "$fail" -ne 0 ]; then echo "CONTROLS FAILED"; exit 1; fi
 echo "ALL CONTROLS PASSED"
