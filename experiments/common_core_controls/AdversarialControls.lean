@@ -1,6 +1,9 @@
 /-
 Slice C adversarial controls for PR #1513 (experiments 003/004/005).
-Standalone Lean 4.33.0, core only: no imports, no Mathlib, no forbidden proof tokens.
+STANDALONE REFERENCE MODELS ONLY: these restated definitions do NOT
+exercise canonical Aleph implementations. Import-based owner controls are
+in AlephOwnerControls.lean (requires the fm/lean Aleph closure).
+Standalone Lean 4.33.0, core only: no imports, no Mathlib.
 
 Design rule: no verdict is hardcoded. Every finite verdict below is either
 (a) a generic theorem quantified over all carriers/reports/decoders, or
@@ -373,11 +376,14 @@ theorem invalid_certs_rejected :
 generated and checked; none is accepted in the empty theory, and at least
 one is accepted in the genuine theory. -/
 def tracesUpTo2 : List (List Nat) :=
-  [0, 1, 2].flatMap fun a =>
-    [a] :: ([0, 1, 2].map fun b => [a, b])
+  [] :: ([0, 1, 2].flatMap fun a =>
+    [a] :: ([0, 1, 2].map fun b => [a, b]))
 
 theorem exhaustive_empty_theory_no_cert :
     tracesUpTo2.all (fun cert => !replayCert [] [] 1 cert) = true := by decide
+
+theorem tracesUpTo2_includes_empty_and_count :
+    ([] : List Nat) ∈ tracesUpTo2 ∧ tracesUpTo2.length = 13 := by decide
 
 theorem exhaustive_genuine_theory_has_cert :
     tracesUpTo2.any (fun cert => replayCert [0] [([0], 1)] 1 cert) = true := by decide

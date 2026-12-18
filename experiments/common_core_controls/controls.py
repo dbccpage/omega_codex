@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Exact exhaustive cross-checks for Slice C controls (PR #1513).
 
+STANDALONE REFERENCE MODELS ONLY: independent Python models; they do
+not exercise canonical Aleph implementations.
+
 No verdict is hardcoded: every check enumerates all functions/tables/traces
 on a small finite carrier and compares two independently computed
 characterizations (decoder existence by table search vs fiber constancy;
@@ -69,7 +72,7 @@ joint = {p: (parity[p], p[1]) for p in pairs}
 dup = {p: (p[0], p[0]) for p in pairs}
 assert not decoder_exists(parity, fst, pairs, cod, cod)
 assert not decoder_exists(snd, fst, pairs, cod, cod)
-assert decoder_exists(joint, fst, pairs, (0, 1, 2, 3)[:0] or list(itertools.product(cod, cod)), cod)
+assert decoder_exists(joint, fst, pairs, list(itertools.product(cod, cod)), cod)
 assert not decoder_exists(dup, snd, pairs, list(itertools.product(cod, cod)), cod)
 # Joint-with-demand always factors (vacuity control), for every q, f on pairs->cod.
 for q in all_funcs(pairs, cod):
