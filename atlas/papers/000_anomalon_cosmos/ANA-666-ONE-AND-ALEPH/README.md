@@ -63,4 +63,32 @@ Verified 2026-12-17 by running the 8 test functions directly (pytest was not ins
 
 ## Symbol Game interface
 
-The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) remains Lean 4.35.0-only; do not cite it as 4.33.0 evidence.
+The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
+
+
+## Closure census (2026-12-18, HEAD c51b680f)
+
+Source identity verified byte-for-byte against HEAD blobs; base `a66b2e00`.
+Fresh pinned Lean 4.33.0 `lake build One` exit 0. The original
+"135 new theorems" claim was off by one (comment-line grep artifact):
+audit stage 134 theorems; HEAD modules Future/RepairBoundaries/
+NormalFormCountermodels contain 344 theorems / 481 declarations, of which
+343 theorems / 480 declarations are introduced vs base (106 defs, 12
+structures, 12 inductives, 7 abbrevs; aliases are only the 7 abbrevs).
+133 FutureKernel declarations relocated into `One.Future`; the orphan
+`One/DifferentialAudit/FutureKernel.lean` still exists at HEAD unimported
+and deletion is owed (connector cannot delete). 139 axiom principals in
+`One.lean` verified. Full axiom audit of all 343 introduced theorems:
+94 axiom-free, 114 depend on Classical.choice, sorryAx 0, no other axioms.
+Decoder uniqueness closed: `One.Future.total_unique_iff_surjective_or_subsingleton`.
+Adversarial controls in `One/DifferentialAudit/RegressionControls.lean`
+(27 theorems, 21 guards) + `docs/test_regression_controls.py` (6/6).
+Receipt-vs-authority remains convention, not typed: claimed-effect receipts
+construct; no gate rejects them. RREF soundness/completeness/existence/
+uniqueness/production remain separate; uniqueness conditional on
+`RREFUniquenessObligation`. SG-AIR-03 replayed CHECKED at 4.33.0
+(182/0). Oracle custody tombstone in change log; key treated exposed,
+rotation owner's call. NF provenance DA-11 adopted historical (BQNF–MFNF,
+B rejected, C deferred; no promotion). fm/lean local copies are
+shape-verbatim, non-importable zero-dependency boundary; aliasing owed if
+fm becomes a dependency, statement similarity is not definitional equality.

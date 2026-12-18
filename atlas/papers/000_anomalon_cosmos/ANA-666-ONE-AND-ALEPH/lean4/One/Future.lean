@@ -770,14 +770,258 @@ theorem total_unique_of_surjective {X R Q : Type} {π : X → R} {ν : X → Q}
   exact total_unique_on_image h₁ h₂ a
 
 /-- Off-image freedom: with an off-image report value and two answer
-values, two total decoders differ. Uniqueness is exactly an
-on-image/surjectivity statement. -/
+values, two total decoders differ. Uniqueness is exactly
+surjectivity or a subsingleton answer type, given an existing total
+decoder (`total_unique_iff_surjective_or_subsingleton` below). -/
 theorem total_not_unique_off_image :
     ∃ (d₁ d₂ : Bool → Bool),
       (∀ a : Unit, d₁ ((fun _ : Unit => true) a) = true) ∧
       (∀ a : Unit, d₂ ((fun _ : Unit => true) a) = true) ∧ d₁ ≠ d₂ :=
   ⟨fun _ => true, id, fun _ => rfl, fun _ => rfl,
    fun h => by have := congrFun h false; simp at this⟩
+
+/-- Uniqueness of total decoders of `f` through the report `q`: any two
+total decoders `d : Y → Z` with `d ∘ q = f` are equal. Note this is
+vacuously true when no total decoder exists
+(`total_unique_control_no_decoder`); the characterization below
+therefore takes an existing decoder as a hypothesis. This predicate
+says nothing about admission (policy) or reconstruction (dictionary). -/
+def UniqueTotalDecoder {X Y Z : Type} (q : X → Y) (f : X → Z) : Prop :=
+  ∀ d₁ d₂ : Y → Z, d₁ ∘ q = f → d₂ ∘ q = f → d₁ = d₂
+
+/-- Kernel level, one direction only: an existing total decoder forces
+fiber constancy of the demand over the report (the shape of
+`One.Kernel.FiberConstant q f`). The converse — fiber constancy gives a
+realized decoder, and a total one only with off-image data — is the
+existing `realized_fiber_decode_iff` / `total_factorization`, not this
+lemma. -/
+theorem total_decoder_fiberConstant {X Y Z : Type} {q : X → Y} {f : X → Z}
+    {d : Y → Z} (hd : d ∘ q = f) :
+    ∀ a b : X, q a = q b → f a = f b := by
+  intro a b hab
+  have ha : d (q a) = f a := congrFun hd a
+  have hb : d (q b) = f b := congrFun hd b
+  rw [hab] at ha
+  exact ha.symm.trans hb
+
+/-- Constructive direction: surjectivity of the report, or a
+subsingleton answer type, makes any total decoders agree everywhere.
+Surjectivity is the existing `total_unique_of_surjective` mechanism
+(on-image uniqueness, `total_unique_on_image`, promoted); the
+subsingleton case needs no on-image argument at all — there is only
+one possible value at every report, realized or not. No existing
+decoder is needed for this direction. -/
+theorem total_unique_of_surjective_or_subsingleton {X Y Z : Type}
+    {q : X → Y} {f : X → Z}
+    (h : Function.Surjective q ∨ Subsingleton Z) :
+    UniqueTotalDecoder q f := by
+  intro d₁ d₂ h₁ h₂
+  funext y
+  cases h with
+  | inl hsurj =>
+    obtain ⟨x, rfl⟩ := hsurj y
+    have e₁ : d₁ (q x) = f x := congrFun h₁ x
+    have e₂ : d₂ (q x) = f x := congrFun h₂ x
+    exact e₁.trans e₂.symm
+  | inr hsub =>
+    letI := hsub
+    exact Subsingleton.elim (d₁ y) (d₂ y)
+
+/-- Classical direction: given an existing total decoder `d`, if total
+decoders are unique then the report is surjective or the answer type
+is a subsingleton. Proof: if `q` is not surjective, classical logic
+gives an off-image report `y₀`; uniqueness against the decoder that
+agrees with `d` except possibly at `y₀` then forces every answer to
+equal `d y₀`. The existing decoder is essential: without it uniqueness
+can hold vacuously with neither disjunct
+(`total_unique_control_no_decoder`). -/
+theorem surjective_or_subsingleton_of_total_unique {X Y Z : Type}
+    {q : X → Y} {f : X → Z} {d : Y → Z} (hd : d ∘ q = f)
+    (huniq : UniqueTotalDecoder q f) :
+    Function.Surjective q ∨ Subsingleton Z := by
+  classical
+  by_cases hsurj : Function.Surjective q
+  · exact Or.inl hsurj
+  · refine Or.inr ⟨fun a b => ?_⟩
+    -- Off-image point, extracted classically from non-surjectivity.
+    obtain ⟨y₀, hy₀⟩ : ∃ y : Y, ∀ x : X, q x ≠ y :=
+      Classical.byContradiction fun hc =>
+        hsurj fun y =>
+          Classical.byContradiction fun hx =>
+            hc ⟨y, fun x hqx => hx ⟨x, hqx⟩⟩
+    -- Two distinct answers would give a value `z' ≠ d y₀`.
+    refine Classical.byContradiction fun hab => ?_
+    obtain ⟨z', hz'⟩ : ∃ z : Z, z ≠ d y₀ := by
+      by_cases ha : a = d y₀
+      · exact ⟨b, fun hb => hab (ha.trans hb.symm)⟩
+      · exact ⟨a, ha⟩
+    -- Vary `d` only at the off-image point: still a total decoder.
+    let d' : Y → Z := fun y => if y = y₀ then z' else d y
+    have hd' : d' ∘ q = f := by
+      funext x
+      show d' (q x) = f x
+      simp only [d', if_neg (hy₀ x)]
+      exact congrFun hd x
+    have heq : d' = d := huniq d' d hd' hd
+    have hval : d' y₀ = d y₀ := congrFun heq y₀
+    simp only [d', if_pos rfl] at hval
+    exact hz' hval
+
+/-- **Exact uniqueness characterization for total decoders.** Given
+`q : X → Y`, `f : X → Z`, and an existing total decoder `d : Y → Z`
+with `d ∘ q = f`, total decoders of `f` through `q` are unique iff
+`q` is surjective or `Z` is a subsingleton.
+
+This closes the gap fenced in ledger DA-03 and corrects the
+`total_not_unique_off_image` doc comment: off-image freedom destroys
+uniqueness only when the answer type has two values to exercise it
+with. It is a statement about the total level only: it neither
+produces a decoder (existence is the hypothesis `hd`), nor an admitted
+decoder (policy is separate data), nor a reconstruction (dictionary /
+literals are separate data). Classical in the `→` direction only; see
+`surjective_or_subsingleton_of_total_unique`. -/
+theorem total_unique_iff_surjective_or_subsingleton {X Y Z : Type}
+    {q : X → Y} {f : X → Z} {d : Y → Z} (hd : d ∘ q = f) :
+    UniqueTotalDecoder q f ↔
+      Function.Surjective q ∨ Subsingleton Z :=
+  ⟨surjective_or_subsingleton_of_total_unique hd,
+   total_unique_of_surjective_or_subsingleton⟩
+
+/-- Same characterization with existence packaged as a hypothesis
+instead of a named decoder. In owner terms the hypothesis is
+`One.Kernel.Factors q f` up to the pointwise/`∘` spelling (next
+theorem); the named-witness form above is the one to use when the
+decoder itself is data downstream. -/
+theorem total_unique_iff_surjective_or_subsingleton_of_exists
+    {X Y Z : Type} {q : X → Y} {f : X → Z}
+    (hex : ∃ d : Y → Z, d ∘ q = f) :
+    UniqueTotalDecoder q f ↔
+      Function.Surjective q ∨ Subsingleton Z := by
+  obtain ⟨d, hd⟩ := hex
+  exact total_unique_iff_surjective_or_subsingleton hd
+
+/-- Pointwise spelling, matching `One.Kernel.Factors π ν`
+(`∃ d, ∀ a, d (π a) = ν a`) and the neighbouring §4 theorems
+`total_unique_on_image` / `total_unique_of_surjective` /
+`total_not_unique_off_image`: with an existing decoder `d`, pointwise
+total decoders are unique iff `π` is surjective or `Z` is a
+subsingleton. -/
+theorem total_unique_iff_surjective_or_subsingleton_pointwise
+    {X Y Z : Type} {π : X → Y} {ν : X → Z} {d : Y → Z}
+    (hd : ∀ a, d (π a) = ν a) :
+    (∀ d₁ d₂ : Y → Z, (∀ a, d₁ (π a) = ν a) →
+      (∀ a, d₂ (π a) = ν a) → d₁ = d₂) ↔
+      Function.Surjective π ∨ Subsingleton Z := by
+  have hd' : d ∘ π = ν := funext hd
+  constructor
+  · intro huniq
+    exact (total_unique_iff_surjective_or_subsingleton hd').mp
+      (fun d₁ d₂ h₁ h₂ =>
+        huniq d₁ d₂ (fun a => congrFun h₁ a) (fun a => congrFun h₂ a))
+  · intro h d₁ d₂ h₁ h₂
+    exact (total_unique_iff_surjective_or_subsingleton hd').mpr h
+      d₁ d₂ (funext h₁) (funext h₂)
+
+/-! ## Finite controls
+
+Four finite models separating the disjuncts and the existence
+hypothesis. Each is checked directly (the constructive direction where
+uniqueness is claimed), so the finite controls carry no classical
+axioms; the `↔` itself is the general theorem above. -/
+
+/-- `Bool` is not a subsingleton: the two answer values that
+off-image freedom needs. -/
+theorem not_subsingleton_bool : ¬ Subsingleton Bool := by
+  intro h
+  letI := h
+  have e : (true : Bool) = false := Subsingleton.elim true false
+  cases e
+
+/-- Control 1 (surjective): `q = id` on `Bool`, `f = not`. Unique via
+surjectivity alone; the answer type is not a subsingleton. -/
+theorem total_unique_control_surjective :
+    Function.Surjective (fun b : Bool => b) ∧
+    ¬ Subsingleton Bool ∧
+    (∃ d : Bool → Bool, d ∘ (fun b : Bool => b) = Bool.not) ∧
+    UniqueTotalDecoder (fun b : Bool => b) Bool.not := by
+  refine ⟨fun b => ⟨b, rfl⟩, not_subsingleton_bool, ⟨Bool.not, rfl⟩, ?_⟩
+  exact total_unique_of_surjective_or_subsingleton
+    (Or.inl fun b => ⟨b, rfl⟩)
+
+/-- Control 2 (nonsurjective, `Bool` answers): constant report
+`Unit → Bool` at `true`, constant demand `true`. A total decoder
+exists, the report misses `false`, and the two answer values give two
+total decoders (`fun _ => true` and `id`, as in
+`total_not_unique_off_image`): uniqueness fails, and neither disjunct
+holds. -/
+theorem total_unique_control_nonsurjective_bool :
+    ¬ Function.Surjective (fun _ : Unit => true) ∧
+    ¬ Subsingleton Bool ∧
+    (∃ d : Bool → Bool,
+      d ∘ (fun _ : Unit => true) = (fun _ : Unit => true)) ∧
+    ¬ UniqueTotalDecoder (fun _ : Unit => true)
+      (fun _ : Unit => true) := by
+  have hnsurj : ¬ Function.Surjective (fun _ : Unit => true) := by
+    intro h
+    obtain ⟨x, hx⟩ := h false
+    cases x
+    cases hx
+  refine ⟨hnsurj, not_subsingleton_bool, ⟨fun _ => true, rfl⟩, ?_⟩
+  intro huniq
+  have heq := huniq (fun _ => true) id rfl rfl
+  have hval : (fun _ : Bool => true) false = id false := congrFun heq false
+  cases hval
+
+/-- Control 3 (nonsurjective, `Unit` answers): the same constant
+report `Unit → Bool` at `true`, but the demand lands in `Unit`. The
+report still misses `false`, yet the total decoder is unique — the
+subsingleton disjunct doing the work that surjectivity cannot. This
+is the case the staged §4 doc comment and ledger DA-03 fence as
+missing. -/
+theorem total_unique_control_nonsurjective_unit :
+    ¬ Function.Surjective (fun _ : Unit => true) ∧
+    Subsingleton Unit ∧
+    (∃ d : Bool → Unit,
+      d ∘ (fun _ : Unit => true) = (fun _ : Unit => ())) ∧
+    UniqueTotalDecoder (fun _ : Unit => true)
+      (fun _ : Unit => ()) := by
+  have hnsurj : ¬ Function.Surjective (fun _ : Unit => true) := by
+    intro h
+    obtain ⟨x, hx⟩ := h false
+    cases x
+    cases hx
+  refine ⟨hnsurj, inferInstance, ⟨fun _ => (), rfl⟩, ?_⟩
+  exact total_unique_of_surjective_or_subsingleton (Or.inr inferInstance)
+
+/-- Control 4 (no existing decoder): constant report `Bool → Bool` at
+`true`, demand `id`. The kernel obstruction is present (`false` and
+`true` share a report, demands differ), so no total decoder exists —
+and uniqueness holds vacuously while neither disjunct does. Hence the
+existing-decoder hypothesis in
+`total_unique_iff_surjective_or_subsingleton` cannot be dropped, and
+vacuous uniqueness must not be read as existence, admission, or
+reconstruction. -/
+theorem total_unique_control_no_decoder :
+    (fun _ : Bool => true) false = (fun _ : Bool => true) true ∧
+    id false ≠ id true ∧
+    (¬ ∃ d : Bool → Bool, d ∘ (fun _ : Bool => true) = id) ∧
+    UniqueTotalDecoder (fun _ : Bool => true) id ∧
+    ¬ Function.Surjective (fun _ : Bool => true) ∧
+    ¬ Subsingleton Bool := by
+  have hnone : ¬ ∃ d : Bool → Bool,
+      d ∘ (fun _ : Bool => true) = id := by
+    rintro ⟨d, hd⟩
+    have hf : d true = false := congrFun hd false
+    have ht : d true = true := congrFun hd true
+    rw [hf] at ht
+    cases ht
+  have hnsurj : ¬ Function.Surjective (fun _ : Bool => true) := by
+    intro h
+    obtain ⟨x, hx⟩ := h false
+    cases hx
+  refine ⟨rfl, by decide, hnone, ?_, hnsurj, not_subsingleton_bool⟩
+  intro d₁ _ h₁ _
+  exact absurd ⟨d₁, h₁⟩ hnone
 
 /-- Admitted decoding: a policy on decoders. Existence of a total
 decoder does not imply existence of an admitted one, and admitted
@@ -2496,6 +2740,17 @@ end One.Future
 #print axioms One.Future.total_factorization_owner
 #print axioms One.Future.admitted_id_iff_paid
 #print axioms One.Future.total_not_admitted
+#print axioms One.Future.total_decoder_fiberConstant
+#print axioms One.Future.total_unique_of_surjective_or_subsingleton
+#print axioms One.Future.surjective_or_subsingleton_of_total_unique
+#print axioms One.Future.total_unique_iff_surjective_or_subsingleton
+#print axioms One.Future.total_unique_iff_surjective_or_subsingleton_of_exists
+#print axioms One.Future.total_unique_iff_surjective_or_subsingleton_pointwise
+#print axioms One.Future.not_subsingleton_bool
+#print axioms One.Future.total_unique_control_surjective
+#print axioms One.Future.total_unique_control_nonsurjective_bool
+#print axioms One.Future.total_unique_control_nonsurjective_unit
+#print axioms One.Future.total_unique_control_no_decoder
 #print axioms One.Future.profile_joint_eq_iff
 #print axioms One.Future.partialAutomaton_equiv_iff
 #print axioms One.Future.partialAutomaton_equiv_not_profile

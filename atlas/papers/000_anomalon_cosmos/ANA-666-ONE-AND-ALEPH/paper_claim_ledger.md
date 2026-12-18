@@ -191,7 +191,7 @@ The [joint ONE / Aleph / two-rule experiment](https://github.com/dbccpage/omega_
 | --- | --- | --- | --- | --- |
 | SG-AIR-01 | A partial step that refuses on one state and succeeds on another separates their IR-3 futures. Equal current reports then give an IR-1 decoder obstruction. | ELABORATED (Lean 4.33.0, integrated build 2026-12-17; formerly 4.35.0 only) | `AlephIR.SymbolGame.refusal_blocks_merge`, `refusal_blocks_decoder`; axiom-free in `One.lean` census | — |
 | SG-AIR-02 | Typed partial section descent refuses exactly outside the section image. | ELABORATED (Lean 4.33.0, integrated build 2026-12-17; formerly 4.35.0 only) | `AlephIR.SymbolGame.PartialSection.refuses_iff`; axiom-free in `One.lean` census | Bind concrete cross-package carriers |
-| SG-AIR-03 | The Symbol Game's 182 original grammar examples retain their expected answers under an explicit bounded recognizer. | CHECKED (Lean 4.35.0 only; package pin is 4.33.0) | `SymbolGame.Grammar.cases`, `mismatches`, guards in `GrammarRewriting.lean` | Pinned toolchain replay; completeness and a sufficient fuel bound for all inputs |
+| SG-AIR-03 | The Symbol Game's 182 original grammar examples retain their expected answers under an explicit bounded recognizer. | CHECKED (Lean 4.33.0 replay 2026-12-18, source sha256 8aed499b…061; also 4.35.0) | `SymbolGame.Grammar.cases`, `mismatches`, guards in `GrammarRewriting.lean` | Completeness and a sufficient fuel bound for all inputs |
 
 
 ## Part IV. Recovery and repair
@@ -222,7 +222,7 @@ The [joint ONE / Aleph / two-rule experiment](https://github.com/dbccpage/omega_
 | --- | --- | --- | --- | --- |
 | DA-01 | Finite-family joint law incl. heterogeneous demands with computed joint codomain (no Nat encoding, no universe bump): `mergeable_family`, `mergeable_family_empty` (empty = constant-demand kernel, not total), `mergeable_hetFamily`, `mergeable_hetFamily_cons`; unconditional greatest stable kernel via label-augmented `futureReport`: `exists_coarsestWitness`, `mergeable_greatest`, `mergeable_trans`; final repair adds `futureReport_greatest_five` (equivalence / observation kernel / stability / enabledness+costs / contains all stable refinements; greatest is the future-profile kernel, not an intersection closure over candidate equivalences, and not the DA-07 maximal-separating poset) and degenerate cases (`empty_word_profile`, `disabled_profile`, `zero_costs_wordCost`, `empty_alphabet_futureReport_eq_iff`, `all_disabled_futureReport_eq_iff`, `constant_obs_all_disabled_mergeable`). | PROVED (4.33.0, integrated) | `lean4/One/Future.lean` (`One.Future`, canonical owner; fm Pfp/ObservationalAdequacy correspondence shape-level, §12) | fm/lean Pfp owner aliasing if it becomes a package dependency (local copies shaped to survive aliasing) |
 | DA-02 | Shortest separating word: `extractSep_sound`, `extractSep_minimal`, `extractSep_complete`, `extractSep_none_iff_horizon`; three quantities distinct and sharp on countdown at d=m−1: `countdown_three_quantities`, `countdown_refineReport_strict_step`, `strict_chain_not_distinguishing_length`. Uniform bound d=m−classCount is the fm owner's counting argument, cited not reproved. | PROVED (4.33.0, integrated) | `lean4/One/Future.lean` | Exponential search; owner bound not reproved here |
-| DA-03 | Five decoding levels distinct: kernel inclusion, realized-image, total, admitted, reconstruction/lift. Factorization determines a decoder exactly on the realized image; off-image freedom is codomain-dependent, so a total decoder is unique iff report surjective or answer type subsingleton (Unit→Bool/Unit counterexample to unconditional off-image non-uniqueness). Admitted-at-identity = paid: `admitted_id_iff_paid` (axiom-free). | PROVED (4.33.0) + paper qualification | `lean4/One/Future.lean` `total_unique_on_image`, `total_not_unique_off_image`, `total_not_admitted`, `admitted_not_unique`, `admitted_id_iff_paid`; paper.md ALEPH-C04/D01 | Subsingleton case is a paper-level consequence of factorization, not a separate Lean declaration |
+| DA-03 | Five decoding levels distinct: kernel inclusion, realized-image, total, admitted, reconstruction/lift. Factorization determines a decoder exactly on the realized image; off-image freedom is codomain-dependent, so a total decoder is unique iff report surjective or answer type subsingleton (Unit→Bool/Unit counterexample to unconditional off-image non-uniqueness). Admitted-at-identity = paid: `admitted_id_iff_paid` (axiom-free). | PROVED (4.33.0) + paper qualification | `lean4/One/Future.lean` `total_unique_on_image`, `total_not_unique_off_image`, `total_not_admitted`, `admitted_not_unique`, `admitted_id_iff_paid`; paper.md ALEPH-C04/D01 | Closed 2026-12-18: One.Future.total_unique_iff_surjective_or_subsingleton + controls |
 | DA-04 | RREF: shape admits ragged matrices; six separations (well-formed/shape/row-equivalence/uniqueness/algorithm/verification) under one contract `cert_iff_contract`; `verifyRREF_sound` (acceptance ⇒ WF+shape, not row-equivalence, not uniqueness); gemini N1 module has 17 elaboration errors on 4.33.0; certificate ≠ algorithm (`rref_algorithm_to_cert`, `rref_certs_to_algorithm` via choice). Final repair: truncated row-space invariant proved (`spanW_rowEquivalent`, `rowStep_length_ge` both directions — paths between width endpoints never dip below width, however ragged above it); uniqueness reduced to exact pure-shape obligation `RREFUniquenessObligation` via `rref_uniqueness_of_obligation`. Soundness (`verifyRREF_sound`) / completeness (`RREFCheckerComplete`, unproved) / existence (`RREFExistence`, unproved) / uniqueness (obligation open) / production (Python `_rref`, not verified against contract) kept separate. | REFUTED/PROVED + invariant PROVED (4.33.0, integrated) | `NormalFormCountermodels.lean` (`One.DifferentialAudit`) §D1c | `RREFUniquenessObligation` shape lemma; checker completeness; certificate existence |
 | DA-05 | Saturation clipping min(t,0·t)=0, all tops incl. t=0; boundary targets uncertifiable; owner transport `cap_eq_min_succ`, `clip_not_injective_at_top`. | PROVED (4.33.0, integrated) | NormalFormCountermodels.lean | Negative-cert completeness |
 | DA-06 | Unary noPair does not establish four-mechanism independence; apartness axioms independent (finite models, owner predicates `One.Kernel.Irrefl/Symm`). | REFUTED/PROVED | NormalFormCountermodels.lean | Per-mechanism models |
@@ -232,3 +232,31 @@ The [joint ONE / Aleph / two-rule experiment](https://github.com/dbccpage/omega_
 | DA-10 | Historical replay receipt is not authority for current source; `experiments/alephir` absent on main `a66b2e00` (pinned historical ref: PR #1499 head `5434b4cd`). Superseded in part 2026-12-17: fresh pinned combined build on local mirror; final-repair receipt 2026-12-17 supersedes: `lake build One` exit 0 at 4.33.0 (12 linter warnings, 11 in `One/Future.lean`), 139 axiom principals in `One.lean` ⊆ {propext, Classical.choice, Quot.sound}, no sorryAx, stale `kernel_agreement` principal repaired to `kernel_retains_no_obstruction`; SG-AIR-01/02 thereby replayed at 4.33.0. Not pushed by the repair pass. | VERIFIED (local mirror); historical receipt still downgraded | DIFFERENTIAL_AUDIT.md; README.md Checks | Repo CI replay; SG-AIR-03 (ANA-051) pinned replay; pr-fast stale-path failure pre-existing, unrelated |
 | DA-11 | Normal-form audit decisions (BQNF…MFNF; B rejected, C deferred) survive only in the historical Aleph.md at `5434b4cd`; no current-tree owner. | HISTORICAL (downgraded) | DIFFERENTIAL_AUDIT.md §A | Adopt into target docs or retire explicitly |
 | DA-12 | No greatest safe quotient for a bare prohibition; no equivariant representative — now rehomed and proved in-tree: `One.DifferentialAudit.no_largest`, `no_natural_representative`, plus owner-used `kernel_retains_no_obstruction` (Retains/Refines are `FiberConstant` abbrevs in `One.Core`; agreement definitional, not reproved as a wrapper). Fixed-table largest stable quotient is a different demand and stands (`mergeable_greatest`). | PROVED (4.33.0, integrated) | `RepairBoundaries.lean` | Historical PFP016Audit owner absent on main; statements re-proved, not imported |
+
+
+## Closure census (2026-12-18, HEAD c51b680f)
+
+Source identity verified byte-for-byte against HEAD blobs; base `a66b2e00`.
+Fresh pinned Lean 4.33.0 `lake build One` exit 0. The original
+"135 new theorems" claim was off by one (comment-line grep artifact):
+audit stage 134 theorems; HEAD modules Future/RepairBoundaries/
+NormalFormCountermodels contain 344 theorems / 481 declarations, of which
+343 theorems / 480 declarations are introduced vs base (106 defs, 12
+structures, 12 inductives, 7 abbrevs; aliases are only the 7 abbrevs).
+133 FutureKernel declarations relocated into `One.Future`; the orphan
+`One/DifferentialAudit/FutureKernel.lean` still exists at HEAD unimported
+and deletion is owed (connector cannot delete). 139 axiom principals in
+`One.lean` verified. Full axiom audit of all 343 introduced theorems:
+94 axiom-free, 114 depend on Classical.choice, sorryAx 0, no other axioms.
+Decoder uniqueness closed: `One.Future.total_unique_iff_surjective_or_subsingleton`.
+Adversarial controls in `One/DifferentialAudit/RegressionControls.lean`
+(27 theorems, 21 guards) + `docs/test_regression_controls.py` (6/6).
+Receipt-vs-authority remains convention, not typed: claimed-effect receipts
+construct; no gate rejects them. RREF soundness/completeness/existence/
+uniqueness/production remain separate; uniqueness conditional on
+`RREFUniquenessObligation`. SG-AIR-03 replayed CHECKED at 4.33.0
+(182/0). Oracle custody tombstone in change log; key treated exposed,
+rotation owner's call. NF provenance DA-11 adopted historical (BQNF–MFNF,
+B rejected, C deferred; no promotion). fm/lean local copies are
+shape-verbatim, non-importable zero-dependency boundary; aliasing owed if
+fm becomes a dependency, statement similarity is not definitional equality.
