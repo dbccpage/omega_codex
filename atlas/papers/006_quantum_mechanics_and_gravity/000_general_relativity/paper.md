@@ -864,7 +864,7 @@ discharge their release-blocking obligations at master-row scope.
 |---|---|---|---|---|
 | R01-EMERGENT-CAUSALITY | Duhamel/Lieb–Robinson envelope converges under refinement to the sharp Minkowski cone; defect 4-current conservation \(\partial_\mu J^\mu=\mathcal O(a^2)\to0\). | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Finite propagation and anisotropy are P26/P27; the continuum/isotropic bridge is O04, term selection O07. | OBL-R01-01 metric scale/dilation non-invariance; OBL-R01-02 lattice-to-continuum velocity scaling; OBL-R01-03 null-boundary prefactor; OBL-R01-04 non-manufactured current conservation. |
 | R02-RELATIONAL-SPINE | Eight-stage vocabulary Presentation → Family → Representation → Fiber Bundle → Fact → Compression → Obstruction → Relational Regge Curvature, without ambient containers. | REQUIRES_CORRECTION (proof status: FORMAL SPECIFICATION) | Supplied terms and repair data are P01; closure/growth distinctions are P05–P09. A vocabulary is not a functorial construction. | OBL-R02-01 identity-transport zero control; OBL-R02-02 cross-fiber transport / covariant coboundary; OBL-R02-03 categorical functoriality; validation of the spine stages as constructions rather than names. |
-| R03-REGGE-HOLONOMY | Regge deficit \(\epsilon_h=2\pi-\sum\theta\) is identical to irreducible cochain quotient holonomy \(\Gamma_2=d^1\delta\bmod \operatorname{im}d^0\), with \(d^1\circ d^0\equiv0\). **[Correction: the displayed quotient is ill-typed — see §12.4.1; the expression is retained only as the historical/archival source claim, not as a usable definition.]** | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Action/curvature/stationarity are distinguished in P19; scalar closure is refuted in P20; ordered transported Bianchi is IMPORTED in P21, general integration O02. | OBL-R03-01 the deficit/holonomy identification itself; OBL-R03-02 signed-cosine-law correction (Thm 6.1 as printed returns deficit \(2\pi\) on the exact hexagonal-star control and is not a flatness proof); OBL-R03-03 geometric hypotheses for any bridge. \(d^1\circ d^0=0\) alone identifies nothing metric. |
+| R03-REGGE-HOLONOMY | Regge deficit \(\epsilon_h=2\pi-\sum\theta\) is identical to irreducible cochain quotient holonomy, with \(d^1\circ d^0\equiv0\). **[Correction: as originally displayed the quotient was ill-typed — see §12.4.1. The correctly typed objects are the class \([\delta]\in C^1/\operatorname{im}(d^0)\), the curvature \(d^1\delta\in C^2\), and the induced map \(\overline{d^1}:C^1/\operatorname{im}(d^0)\to C^2\); the original expression is retained only in the archival/historical copies under `docs/historical/090_po035/`, marked there as requiring correction, and is not a usable definition.]** | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Action/curvature/stationarity are distinguished in P19; scalar closure is refuted in P20; ordered transported Bianchi is IMPORTED in P21, general integration O02. | OBL-R03-01 the deficit/holonomy identification itself; OBL-R03-02 signed-cosine-law correction (Thm 6.1 as printed returns deficit \(2\pi\) on the exact hexagonal-star control and is not a flatness proof); OBL-R03-03 geometric hypotheses for any bridge. \(d^1\circ d^0=0\) alone identifies nothing metric. |
 | R04-OPERATIONAL-STICKINESS | \(\inf_\alpha\|\delta-d^0\alpha\|_1>0\) halts fluent continuation, certified by a dual witness \(y\in\ker((d^0)^T)\), \(\|y\|_\infty\le1\), \(y^T\delta>0\). **[Scope: a supplied witness can be *checked* exactly; checking validity is not *discovering* the witness or the optimum, and neither is a halting dynamics — halting remains OPEN.]** | REQUIRES_CORRECTION (proof status: WRITTEN PROOF) | Exact primal–dual certification is P03 and the weighted triangle P04; a certificate is not a descent or halting dynamics (P15, §5). | OBL-R04-01 exact (non-float) dual certificates at the claimed generality; OBL-R04-02 gauge friction vs dynamical halting; OBL-R04-03 an operational measure of the alleged halting. The triangle mechanism in §12.4 supplies the finite certificate pattern, not the operational claim. |
 
 The source package's Python counts (README: 59 cases claimed; ledger
@@ -920,11 +920,11 @@ Ledger §11 records holds-on terms and non-conclusions per mechanism
 group, and §12.4.1 below fixes the exact scope of each mechanism so
 that no finite instance is read as the general theorem it instances.
 
-Lean declarations (48 theorems, exact names; axiom audit covers all 48 plus `gaugeSetoid`/`curvatureBar`):
+Lean declarations (61 theorems, exact names; axiom audit covers all 61 plus `gaugeSetoid`/`curvatureBar`/`gaugeSetoidCycle`/`curvatureBarCycle`):
 
 | Namespace | Theorems |
 |---|---|
-| `GR090.CochainHolonomy` | `d1_d0_zero`, `holonomy_gauge_invariant`, `exact_holonomy_zero`, `zero_holonomy_exact`, `ker_d0T_triangle`, `dual_witness_bound`, `dual_bound_zero_on_exact`, `triangle_stickiness_witness`, `repair_cost_lower_bound`, `repair_cost_attained`, `triangle_repair_cost_exact`, `triangle_ones_repair_cost_three`, `gaugeEquiv_refl`, `gaugeEquiv_symm`, `gaugeEquiv_trans`, `holonomy_eq_of_gaugeEquiv`, `curvatureBar_mk`, `isFlat_iff_of_gaugeEquiv`, `isFlat_iff_exact`, `isFlat_iff_gaugeEquiv_zero`, `gaugeEquiv_of_holonomy_eq`, `curvatureBar_injective`, `curvatureBar_surjective`, `curvatureBar_bijective`, `repair_cost_gauge_invariant` |
+| `GR090.CochainHolonomy` | `d1_d0_zero`, `holonomy_gauge_invariant`, `exact_holonomy_zero`, `zero_holonomy_exact`, `ker_d0T_triangle`, `dual_witness_bound`, `dual_bound_zero_on_exact`, `triangle_stickiness_witness`, `repair_cost_lower_bound`, `repair_cost_attained`, `triangle_repair_cost_exact`, `triangle_ones_repair_cost_three`, `gaugeEquiv_refl`, `gaugeEquiv_symm`, `gaugeEquiv_trans`, `holonomy_eq_of_gaugeEquiv`, `curvatureBar_mk`, `isFlat_iff_of_gaugeEquiv`, `isFlat_iff_exact`, `isFlat_iff_gaugeEquiv_zero`, `gaugeEquiv_of_holonomy_eq`, `curvatureBar_injective`, `curvatureBar_surjective`, `curvatureBar_bijective`, `repair_cost_gauge_invariant`, `curvatureBar_eq_zero_iff`, `d0Cycle_cycleSum_zero`, `gaugeEquivCycle_refl`, `gaugeEquivCycle_symm`, `gaugeEquivCycle_trans`, `cycleSum_eq_of_gaugeEquivCycle`, `curvatureBarCycle_mk`, `curvatureBarCycle_eq_zero`, `exact_isFlatCycle`, `cycleWitness_flat`, `cycleWitness_not_exact`, `cycleWitness_class_ne_zero`, `flat_not_exact_unfilled_cycle` |
 | `GR090.ReggeGaussBonnet` | `flat_vertex_deficit_zero`, `six_equilateral_flat`, `total_deficit_eq`, `gauss_bonnet_counting`, `tetrahedron_total`, `octahedron_total`, `icosahedron_total`, `curvature_deficit_decoupled` |
 | `GR090.L1CausalLattice` | `causal_refl`, `causal_antisymm`, `causal_trans`, `dilate_preserves`, `diamondCount_succ`, `diamond_ratio_bounds` |
 | `GR090.ConstraintClosure` | `self_bracket_zero_of_antisymm`, `closure_under_combination`, `dirac_1x1_singular`, `dirac_3x3_det_zero`, `dirac_pair_invertible`, `antisymm_not_jacobi_witness` |
@@ -944,7 +944,21 @@ optimality additionally requires a primal repair attaining it, and
 *checking* a supplied certificate discovers neither the witness, the
 repair, nor the optimum (general existence/discovery is P03 /
 `GR002.StrongLPDuality`, not this triangle instance).
-`GR090.ReggeGaussBonnet` proves deficit bookkeeping in exact
+Curvature descends through the gauge quotient
+\(C^1/\operatorname{im}(d^0)\) (`curvatureBar`, well-defined by
+`holonomy_eq_of_gaugeEquiv`), exact data is flat
+(`exact_holonomy_zero`), and the kernel of the descended map is
+\(H^1=\ker(d^1)/\operatorname{im}(d^0)\): trivial on the filled
+triangle (`curvatureBar_eq_zero_iff`: kernel is exactly the zero
+class). The negative control is the **unfilled 4-edge cycle**
+\(01,12,23,30\) with no 2-cell, so \(C^2=0\), \(d^1=0\), every
+1-cochain is flat, the descended kernel is the whole quotient
+(`curvatureBarCycle_eq_zero`), and \(\delta=(1,0,0,0)\) is flat but
+**not exact** (`flat_not_exact_unfilled_cycle`,
+`cycleWitness_class_ne_zero`): exact data has cycle sum \(0\), the
+witness has cycle sum \(1\). Flat \(\Rightarrow\) exact therefore
+needs the filling 2-cell; exact \(\Rightarrow\) flat holds on both
+complexes. `GR090.ReggeGaussBonnet` proves deficit bookkeeping in exact
 coefficients of \(\pi\) from declared angles and the closed-surface
 counting identity \(\sum_v\mathrm{deficit}_v=2\chi\) from
 \(3F=2E\), plus the decoupling witness: additive curvature \(1\)
@@ -986,9 +1000,9 @@ prove nilpotency \(D^2=0\) of a general tensor-product differential
 (that is the manuscript statement P29, at manuscript scope), nor any
 spectral-sequence or monoidal claim.
 
-Python exact tests (10): `test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`. They check, with `Fraction` only:
+Python exact tests (11 named mechanism tests; 23 total with adversarial validation, triangle-exact and unfilled-cycle tests): `test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`, `test_flat_not_exact_unfilled_four_cycle`. They check, with `Fraction` only:
 exhaustive small \(d^1d^0=0\), gauge invariance on random rational
-data, exactness iff spanning-tree residuals vanish, dual-witness
+data, exactness iff spanning-tree residuals vanish, flat-but-not-exact \(\delta=(1,0,0,0)\) on the unfilled 4-edge cycle (cycle sum \(1\), nonzero residual), dual-witness
 certification against integer brute force (invalid certificates
 refused, exact data bound \(0\)), nonabelian holonomy conjugation
 under gauge **as a finite Python instance only** (one seeded triple of
@@ -1014,15 +1028,16 @@ C^1/\operatorname{im}(d^0),
 \]
 
 because \(\operatorname{im}(d^0)\subseteq C^1\). The curvature
-\(d^1\delta\) lies in \(C^2\); it cannot be taken
-"\(\bmod \operatorname{im}(d^0)\)", since \(\operatorname{im}(d^0)\)
-is not a subspace of \(C^2\). The historical PO-035 expression
-\(\Gamma_2=d^1\delta\bmod\operatorname{im}(d^0)\) (and
-\(\Gamma_2\in C^2(K)/\operatorname{im}(d^0)\)) is therefore
+\(d^1\delta\) lies in \(C^2\); it cannot be reduced modulo
+\(\operatorname{im}(d^0)\), since \(\operatorname{im}(d^0)\)
+is not a subspace of \(C^2\). The historical PO-035 display that did
+so (placing the curvature itself in a quotient by
+\(\operatorname{im}(d^0)\)) is therefore
 **ill-typed as written and is retained only in the archival copies**
-under `docs/historical/090_po035/`, marked here and in ledger §10 as
+under `docs/historical/090_po035/`, marked there and in ledger §10 as
 requiring correction; it is not a definition used anywhere in
-§§1–12. The correctly typed objects are the induced map
+§§1–12, and the active paper/ledger use only
+\(C^1/\operatorname{im}(d^0)\) below. The correctly typed objects are the induced map
 
 \[
 \overline{d^1}:C^1/\operatorname{im}(d^0)\longrightarrow C^2,
@@ -1044,7 +1059,21 @@ particular a nonzero class in \(C^1/\operatorname{im}(d^0)\) may be
 nonclosed (\(d^1\delta\ne0\)) rather than a cohomology class, and
 neither object is thereby identified with a metric Regge deficit:
 that identification remains OBL-R03-01/03, and R03 remains
-`REQUIRES_CORRECTION`.
+`REQUIRES_CORRECTION`. Mechanized instances
+(`GR090.CochainHolonomy`): on the filled triangle curvature descends
+to `curvatureBar` on the quotient, exact \(\Rightarrow\) flat
+(`exact_holonomy_zero`), and \(\ker\overline{d^1}=H^1\) is trivial
+(`curvatureBar_eq_zero_iff`); on the unfilled 4-edge cycle
+(\(C^2=0\), \(d^1=0\)) the descended kernel is the whole quotient
+\(H^1=C^1/\operatorname{im}(d^0)\) (`curvatureBarCycle_eq_zero`),
+exact \(\Rightarrow\) flat (`exact_isFlatCycle`), but flat
+\(\not\Rightarrow\) exact: \(\delta=(1,0,0,0)\) is flat, not exact,
+and a nonzero class (`flat_not_exact_unfilled_cycle`,
+`cycleWitness_class_ne_zero`; Python
+`test_flat_not_exact_unfilled_four_cycle`). The general
+hollow/filled \(H^1\) owner remains `GR002.SimplicialComplex`
+(`ring3_h1_nontrivial`, `tri3_h1_trivial`, ledger P07); these are
+rational coordinate instances beside it, not a parallel framework.
 
 **Certificate validity versus discovery (R04 / OBL-R04-01).** The
 exact checkers here validate a *supplied* certificate: given
@@ -1085,7 +1114,7 @@ is P04.
 **Ownership and compatibility.** The GR090 modules are finite
 instances beside existing canonical owners in this estate, not a new
 framework and not a replacement owner: general cochain/cohomology
-(`GR002.SimplicialComplex`: `delta_sq`, `class_eq_iff`), general
+(`GR002.SimplicialComplex`: `delta_sq`, `class_eq_iff`, `ring3_h1_nontrivial`, `tri3_h1_trivial`), general
 quotient/dual-certificate theory (`GR002.QuotientL1Duality`,
 `GR002.StrongLPDuality`), and general nonabelian gauge covariance
 (`WitnessedDifference.NonabelianCurvatureShadow`) already live

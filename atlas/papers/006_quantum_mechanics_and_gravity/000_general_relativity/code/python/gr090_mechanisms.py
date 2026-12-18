@@ -23,15 +23,21 @@ validates dimensions *before* combining sequences, so no ``zip`` can
 silently truncate a mismatched edge/cochain/certificate input (all
 remaining ``zip`` calls use ``strict=True`` as a second line of defence).
 Duplicate oriented edges and duplicate vertices are rejected rather than
-collapsed by a dict; vertex references must resolve; permutation
-transports must be genuine permutations of one common ``range(n)``; and
-exact numeric inputs must be ``int`` or ``Fraction`` -- ``float`` and
-``bool`` are rejected, never coerced.  Violations raise
-``InvalidExactInput`` (both a ``ValueError`` and a ``TypeError``).
+collapsed by a dict; vertex references must resolve (and bool/float/
+complex/``Decimal`` labels, which alias int vertices, are refused);
+a spanning-tree root must reach every vertex; permutation transports
+must be genuine permutations of one common nonempty ``range(n)`` and a
+loop gauge must close (``gauges[-1] == gauges[0]``); lattice radii, step
+counts and other counts must be nonnegative ints (dilation/ratio
+strictly positive); determinant/Dirac inputs must be square; and exact
+numeric inputs must be ``int`` or ``Fraction`` -- ``float`` and ``bool``
+are rejected, never coerced.  Violations raise ``InvalidExactInput``
+(both a ``ValueError`` and a ``TypeError``).
 """
 from __future__ import annotations
 
 from collections.abc import Mapping
+from decimal import Decimal
 from fractions import Fraction
 from itertools import product
 
@@ -79,7 +85,11 @@ def _int(value, name, minimum=None):
 
 
 def _vertex(value, name):
-    if isinstance(value, (bool, float)):
+    # bool/float/complex/Decimal labels alias int vertices (True == 1,
+    # 1.0 == 1, 1+0j == 1, Decimal(1) == 1) and would silently collapse
+    # into them in dicts/sets; exact labels are int/Fraction or any other
+    # hashable non-numeric label (str, tuple, ...).
+    if isinstance(value, (bool, float, complex, Decimal)):
         raise InvalidExactInput(f"{name} is not a valid vertex reference: {value!r}")
     try:
         hash(value)
@@ -242,7 +252,10 @@ def spanning_tree_potentials(vertices, edges, delta, root):
                 alpha[v] = alpha[u] + s * delta[i]
                 stack.append(v)
     if len(alpha) != len(vertices):
-        raise ValueError("graph not connected")
+        unreachable = [v for v in vertices if v not in alpha]
+        raise InvalidExactInput(
+            f"graph not connected: vertices unreachable from root "
+            f"{root!r}: {unreachable!r}")
     g = d0(edges, alpha)
     residuals = tuple(d - x for d, x in zip(delta, g, strict=True))
     return alpha, residuals
@@ -404,7 +417,9 @@ def perm_inverse(p):
 
 
 def perm_identity(n):
-    n = _int(n, "n", minimum=0)
+    # Same nonempty range(n) domain _perm enforces: identity(0) would
+    # produce () which perm_inverse/perm_compose/loop_holonomy reject.
+    n = _int(n, "n", minimum=1)
     return tuple(range(n))
 
 

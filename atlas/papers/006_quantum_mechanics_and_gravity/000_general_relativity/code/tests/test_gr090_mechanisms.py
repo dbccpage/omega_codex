@@ -319,3 +319,201 @@ def test_triangle_l1_exact_min_is_abs_sum():
         g = m.d0(TRI_EDGES, alpha)
         residuals = tuple(d - x for d, x in zip(delta, g, strict=True))
         assert residuals == (sum(delta, F(0)), F(0), F(0))
+
+
+# ------------------------- adversarial validation (Slice B, PR1529)
+def test_negative_lattice_radii_step_and_count_inputs_rejected():
+    # radii / step counts / counts: negative refused at every entry point
+    _rejected(lambda: m.diamond_count_bruteforce(-1))
+    _rejected(lambda: m.diamond_count_formula(-1))
+    _rejected(lambda: m.diamond_ratio_bounds(-1))
+    _rejected(lambda: m.diamond_ratio_bounds(0))       # ratio needs n >= 1
+    _rejected(lambda: m.propagate_support({0}, -1))
+    _rejected(lambda: m.dilate((1, 1), 0))             # dilation k >= 1
+    _rejected(lambda: m.dilate((1, 1), -2))
+    _rejected(lambda: m.l1_repair_cost_bruteforce(TRI_EDGES, range(3), (1, 1, 1), -1))
+    _rejected(lambda: m.regular_triangulation_deficit_total(-1, 6))
+    _rejected(lambda: m.regular_triangulation_deficit_total(4, -1))
+    _rejected(lambda: m.gauss_bonnet_coeff(-1, 0, 0))
+    _rejected(lambda: m.gauss_bonnet_coeff(0, -1, 0))
+    _rejected(lambda: m.gauss_bonnet_coeff(0, 0, -1))
+    _rejected(lambda: m.perm_identity(0))              # nonempty range(n)
+    _rejected(lambda: m.perm_identity(-3))
+    # float/bool counts are not coerced either
+    for bad in (1.0, True, "1", None):
+        _rejected(lambda b=bad: m.diamond_count_bruteforce(b))
+        _rejected(lambda b=bad: m.diamond_ratio_bounds(b))
+        _rejected(lambda b=bad: m.propagate_support({0}, b))
+        _rejected(lambda b=bad: m.propagate_support({b}, 1))
+        _rejected(lambda b=bad: m.dilate((1, 1), b))
+        _rejected(lambda b=bad: m.dilate((b, 1), 2))
+        _rejected(lambda b=bad: m.causal_leq((0, 0), (b, 0)))
+        _rejected(lambda b=bad: m.l1_repair_cost_bruteforce(
+            TRI_EDGES, range(3), (1, 1, 1), b))
+        _rejected(lambda b=bad: m.regular_triangulation_deficit_total(b, 6))
+        _rejected(lambda b=bad: m.regular_triangulation_deficit_total(4, b))
+        _rejected(lambda b=bad: m.gauss_bonnet_coeff(b, 0, 0))
+    # point arity and support type
+    _rejected(lambda: m.causal_leq((0,), (1, 0)))
+    _rejected(lambda: m.causal_leq((0, 0, 0), (1, 0)))
+    _rejected(lambda: m.dilate((1, 1, 1), 2))
+    _rejected(lambda: m.propagate_support("0", 1))
+    # positive controls at the boundary values themselves
+    assert m.diamond_count_formula(0) == m.diamond_count_bruteforce(0) == 1
+    assert m.propagate_support({0}, 0) == {0}
+    assert m.dilate((1, -1), 1) == (1, -1)
+    assert m.perm_identity(1) == (0,)
+
+
+def test_nonsquare_determinant_and_dirac_inputs_rejected():
+    nonsquare = [
+        [[F(1), F(2)]],                                # 1x2
+        [[F(1)], [F(2)]],                              # 2x1
+        [[F(1), F(0), F(0)], [F(0), F(1), F(0)]],      # 2x3
+        [[F(1), F(0)], [F(0), F(1)], [F(0), F(0)]],   # 3x2
+        [[F(1), F(0)], [F(0), F(1), F(0)]],            # ragged long row
+        [[F(1)], [F(0), F(1)]],                        # ragged short row
+        [[]],                                           # 1x0
+        [[], []],                                       # 2x0
+        ["12", "34"],                                   # string rows
+        [F(1), F(2)],                                   # scalar rows
+        "12",                                           # string matrix
+        {0: [F(1)]},                                    # mapping matrix
+    ]
+    for bad in nonsquare:
+        _rejected(lambda b=bad: m.exact_det(b))
+        _rejected(lambda b=bad: m.dirac_matrix(b))
+    # square exact inputs still accepted; 0x0 det is the empty product 1
+    assert m.exact_det([]) == F(1)
+    assert m.dirac_matrix([]) == []
+    assert m.exact_det([[F(2)]]) == F(2)
+    assert m.dirac_matrix([[0, 1], [-1, 0]]) == [[F(0), F(1)], [F(-1), F(0)]]
+
+
+def test_loop_gauge_endpoints_and_transport_dimensions_rejected():
+    ident, swap = (0, 1), (1, 0)
+    # inconsistent closed-loop endpoints, one and several transports
+    _rejected(lambda: m.gauge_transform_loop([swap], [ident, swap]))
+    _rejected(lambda: m.gauge_transform_loop(
+        [swap, ident], [ident, swap, swap]))
+    _rejected(lambda: m.gauge_transform_loop(
+        [swap, ident], [swap, ident, ident]))
+    # invalid permutations in transport or gauge position, not just loop
+    _rejected(lambda: m.gauge_transform_loop([(0, 0)], [ident, ident]))
+    _rejected(lambda: m.gauge_transform_loop([swap], [(0, 0), (0, 0)]))
+    _rejected(lambda: m.gauge_transform_loop([swap], [ident, (0, 0)]))
+    _rejected(lambda: m.loop_holonomy([swap, (0, 0)]))     # later transport
+    _rejected(lambda: m.perm_compose((0, 0), swap))        # second invalid
+    _rejected(lambda: m.perm_compose(swap, (0, 0)))        # first invalid
+    # dimension disagreement between transports and gauges
+    _rejected(lambda: m.gauge_transform_loop([swap, (0, 1, 2)],
+                                             [ident, ident, ident]))
+    _rejected(lambda: m.gauge_transform_loop([swap], [(0, 1, 2), (0, 1, 2)]))
+    _rejected(lambda: m.gauge_transform_loop([swap, swap], [ident, ident]))
+    _rejected(lambda: m.gauge_transform_loop([swap], [ident, ident, ident]))
+    # consistent endpoints still accepted and conjugate as claimed
+    out = m.gauge_transform_loop([swap], [swap, swap])
+    assert m.loop_holonomy(out) == swap
+
+
+def test_missing_vertices_invalid_roots_and_disconnected_rejected():
+    from decimal import Decimal
+    delta = (F(1), F(1), F(1))
+    # disconnected spanning graph: InvalidExactInput, not plain ValueError
+    _rejected(lambda: m.spanning_tree_potentials([0, 1, 2], [(0, 1)], (F(1),), 0))
+    _rejected(lambda: m.spanning_tree_potentials([0, 1], [], (), 0))
+    _rejected(lambda: m.spanning_tree_potentials([], [], (), 0))
+    # invalid roots: absent, and aliasing/non-exact label types
+    for bad_root in (9, True, 0.0, Decimal(0), 0j, "0", None, [0]):
+        _rejected(lambda r=bad_root: m.spanning_tree_potentials(
+            range(3), TRI_EDGES, delta, r))
+    # aliasing vertex labels refused wherever vertices are named
+    for bad_v in (True, 0.0, Decimal(0), 0j):
+        _rejected(lambda v=bad_v: m.d0([(v, 1)], {0: 0, 1: 0}))
+        _rejected(lambda v=bad_v: m.d0(TRI_EDGES, {v: 0, 1: 0, 2: 0}))
+        _rejected(lambda v=bad_v: m.cycle_holonomy(TRI_EDGES, delta, (v, 1, 2)))
+        _rejected(lambda v=bad_v: m.d1_triangle(TRI_EDGES, delta, (v, 1, 2)))
+    # missing alpha vertex in the primal/dual certificate checker
+    _rejected(lambda: m.check_l1_certificate(
+        TRI_EDGES, delta, {0: 0, 1: 0}, delta))
+    _rejected(lambda: m.check_l1_certificate(
+        [(0, 1), (1, 2), (2, 0), (0, 1)], (F(1),) * 4,
+        {0: 0, 1: 0, 2: 0}, (F(1),) * 4))              # duplicate edge
+    # cochain containers of the wrong kind are not sequences/mappings
+    _rejected(lambda: m.d0(TRI_EDGES, (0, 0, 0)))       # alpha not a mapping
+    _rejected(lambda: m.triangle_l1_min_cost({0: 1, 1: 1, 2: 1}))
+    _rejected(lambda: m.triangle_l1_min_cost("111"))
+    _rejected(lambda: m.triangle_l1_certificate((1, 1)))       # short delta
+    _rejected(lambda: m.triangle_l1_certificate((1, 1, 1, 1)))  # long delta
+    # positive controls: single-vertex spanning tree, string labels
+    alpha, res = m.spanning_tree_potentials([0], [], (), 0)
+    assert alpha == {0: F(0)} and res == ()
+    assert m.d0([("a", "b")], {"a": 1, "b": 4}) == (F(3),)
+
+
+def test_exact_rational_only_at_remaining_entry_points():
+    from decimal import Decimal
+    delta = (F(1), F(1), F(1))
+    alpha = {0: F(0), 1: F(0), 2: F(0)}
+    f = m.su2_structure()
+    for bad in (1.0, True, Decimal(1), 1 + 0j, "1", None):
+        _rejected(lambda b=bad: m.d1_triangle(TRI_EDGES, (b, 1, 1), (0, 1, 2)))
+        _rejected(lambda b=bad: m.cycle_holonomy(TRI_EDGES, (b, 1, 1), (0, 1, 2)))
+        _rejected(lambda b=bad: m.check_l1_certificate(
+            TRI_EDGES, delta, {0: b, 1: 0, 2: 0}, delta))
+        _rejected(lambda b=bad: m.l1_repair_cost_bruteforce(
+            TRI_EDGES, range(3), (b, 1, 1), 2))
+        _rejected(lambda b=bad: m.triangle_l1_certificate((b, 1, 1)))
+        _rejected(lambda b=bad: m.bracket(f, (1, 0, 0), (b, 0, 0)))
+        _rejected(lambda b=bad: m.is_antisymmetric([[[b]]]))
+        _rejected(lambda b=bad: m.satisfies_jacobi([[[b]]]))
+        _rejected(lambda b=bad: m.jacobi_defects([[[b]]]))
+        _rejected(lambda b=bad: m.dirac_matrix([[b]]))
+        _rejected(lambda b=bad: m.deficit_coeff([F(1, 3), b]))
+    # structure-tensor dimension must match the bracket vectors
+    _rejected(lambda: m.bracket(f, (1, 0), (0, 1)))            # f is 3^3
+    _rejected(lambda: m.bracket([[[F(0)]]], (1, 0, 0), (0, 1, 0)))
+    _rejected(lambda: m.bracket(f, (), ()))                    # empty vectors
+    _rejected(lambda: m.is_antisymmetric([]))                  # empty tensor
+    _rejected(lambda: m.satisfies_jacobi([]))
+    # int/Fraction mixtures remain exact at those same entry points
+    assert m.bracket(f, (1, 0, 0), (0, F(1, 2), 0)) == (F(0), F(0), F(1, 2))
+    assert m.deficit_coeff([F(1, 3)] * 6) == 0
+
+
+def test_zip_calls_in_module_are_strict():
+    # Regression guard: no zip in the mechanism module may truncate.
+    import ast
+    with open(m.__file__, encoding="utf-8") as fh:
+        tree = ast.parse(fh.read())
+    zips = [node for node in ast.walk(tree)
+            if isinstance(node, ast.Call)
+            and isinstance(node.func, ast.Name) and node.func.id == "zip"]
+    assert zips, "expected zip call sites to audit"
+    for node in zips:
+        strict = [kw for kw in node.keywords if kw.arg == "strict"]
+        assert strict and isinstance(strict[0].value, ast.Constant) \
+            and strict[0].value.value is True, \
+            f"zip at line {node.lineno} lacks strict=True"
+
+
+def test_flat_not_exact_unfilled_four_cycle():
+    # Negative control: 4-edge cycle 01,12,23,30 with NO 2-cell attached,
+    # so C^2 = 0, d1 is the zero map, and every 1-cochain is flat.
+    # delta = (1,0,0,0) is therefore flat but not exact: exact data has
+    # cycle sum 0, the witness has cycle sum 1 (gauge-invariant), and its
+    # spanning-tree residuals do not all vanish.  Contrast the filled
+    # triangle, where flat (zero holonomy) iff exact.
+    cycle_edges = [(0, 1), (1, 2), (2, 3), (3, 0)]
+    delta = (F(1), F(0), F(0), F(0))
+    assert m.cycle_holonomy(cycle_edges, delta, (0, 1, 2, 3)) == F(1)
+    # exact => cycle sum 0, for a concrete potential and under gauge shifts
+    alpha = {0: F(2), 1: F(-1), 2: F(3), 3: F(5)}
+    exact = m.d0(cycle_edges, alpha)
+    assert m.cycle_holonomy(cycle_edges, exact, (0, 1, 2, 3)) == 0
+    shifted = m.gauge_transform(cycle_edges, delta, alpha)
+    assert m.cycle_holonomy(cycle_edges, shifted, (0, 1, 2, 3)) == F(1)
+    # not exact: residuals against spanning-tree potentials are nonzero
+    # (the single non-tree edge carries the cycle sum, here edge 12)
+    _, res = m.spanning_tree_potentials(range(4), cycle_edges, delta, 0)
+    assert res == (F(0), F(1), F(0), F(0))

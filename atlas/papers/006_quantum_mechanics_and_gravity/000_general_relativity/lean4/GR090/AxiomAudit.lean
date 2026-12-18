@@ -9,7 +9,7 @@ quotient/curvature definitions.  Expected: no axioms, or only the
 standard `propext` / `Classical.choice` / `Quot.sound` where the
 Quotient API introduces them. -/
 
--- GR090.CochainHolonomy: 25 theorems
+-- GR090.CochainHolonomy: 38 theorems
 #print axioms GR090.CochainHolonomy.d1_d0_zero
 #print axioms GR090.CochainHolonomy.holonomy_gauge_invariant
 #print axioms GR090.CochainHolonomy.exact_holonomy_zero
@@ -35,8 +35,23 @@ Quotient API introduces them. -/
 #print axioms GR090.CochainHolonomy.curvatureBar_surjective
 #print axioms GR090.CochainHolonomy.curvatureBar_bijective
 #print axioms GR090.CochainHolonomy.repair_cost_gauge_invariant
+#print axioms GR090.CochainHolonomy.curvatureBar_eq_zero_iff
+#print axioms GR090.CochainHolonomy.d0Cycle_cycleSum_zero
+#print axioms GR090.CochainHolonomy.gaugeEquivCycle_refl
+#print axioms GR090.CochainHolonomy.gaugeEquivCycle_symm
+#print axioms GR090.CochainHolonomy.gaugeEquivCycle_trans
+#print axioms GR090.CochainHolonomy.cycleSum_eq_of_gaugeEquivCycle
+#print axioms GR090.CochainHolonomy.curvatureBarCycle_mk
+#print axioms GR090.CochainHolonomy.curvatureBarCycle_eq_zero
+#print axioms GR090.CochainHolonomy.exact_isFlatCycle
+#print axioms GR090.CochainHolonomy.cycleWitness_flat
+#print axioms GR090.CochainHolonomy.cycleWitness_not_exact
+#print axioms GR090.CochainHolonomy.cycleWitness_class_ne_zero
+#print axioms GR090.CochainHolonomy.flat_not_exact_unfilled_cycle
 #print axioms GR090.CochainHolonomy.gaugeSetoid
 #print axioms GR090.CochainHolonomy.curvatureBar
+#print axioms GR090.CochainHolonomy.gaugeSetoidCycle
+#print axioms GR090.CochainHolonomy.curvatureBarCycle
 
 -- GR090.ReggeGaussBonnet: 8 theorems
 #print axioms GR090.ReggeGaussBonnet.flat_vertex_deficit_zero

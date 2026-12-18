@@ -310,4 +310,171 @@ theorem repair_cost_gauge_invariant {δ δ' : Nat → Rat}
     Rat.abs (holonomy δ') = Rat.abs (holonomy δ) := by
   rw [holonomy_eq_of_gaugeEquiv h]
 
+/-- Kernel of the descended curvature on the filled triangle is exactly
+`H¹ = ker d1 / im d0`, and it is trivial: `curvatureBar q = 0` iff `q`
+is the zero class.  (Exact ⇒ flat is `exact_holonomy_zero` /
+`isFlat_iff_exact` above; on this filled complex flat ⇒ exact too.) -/
+theorem curvatureBar_eq_zero_iff (q : Quotient gaugeSetoid) :
+    curvatureBar q = 0 ↔ q = Quotient.mk gaugeSetoid (fun _ => 0) := by
+  obtain ⟨δ, rfl⟩ := Quotient.exists_rep q
+  rw [curvatureBar_mk]
+  constructor
+  · intro h
+    exact Quotient.sound ((isFlat_iff_gaugeEquiv_zero δ).mp h)
+  · intro h
+    have h' : GaugeEquiv δ (fun _ => 0) := Quotient.exact h
+    exact (isFlat_iff_gaugeEquiv_zero δ).mpr h'
+
+/-! ### Negative control: the unfilled 4-edge cycle
+
+Vertices `0,1,2,3`, edges `01,12,23,30`, and **no 2-cell attached**.
+Hence `C² = 0`, the curvature map `d1` is the zero map, and every
+1-cochain is flat (`ker d1 = C¹`) — flatness is vacuous here, not a
+statement about a face.  The descended map
+`d1̄ : C¹ / im d0 → C²` is therefore zero, so its kernel is the whole
+quotient `H¹ = ker d1 / im d0 = C¹ / im d0`, which is nontrivial:
+`δ = (1,0,0,0)` is flat but not exact, since every exact cochain has
+cycle sum `0` while `δ` has cycle sum `1`.  This is the control the
+filled triangle cannot supply (there flat ⇒ exact).  Attaching a
+2-cell filling the cycle would change `d1` to the cycle sum and `δ`
+would cease to be flat; that filled statement is not asserted here.
+
+Ownership fence: the general hollow/filled `H¹` owner in this estate
+is `GR002.SimplicialComplex` (`ring3_h1_nontrivial`,
+`tri3_h1_trivial`, ledger P07) and general cochain theory is
+`GR002.SimplicialComplex` (`delta_sq`, `class_eq_iff`).  The rational
+coordinate instance below sits beside that owner for the
+quotient/curvature-descent statement; it imports none of it, moves no
+declaration, and is not a parallel general framework. -/
+
+/-- Coboundary on the unfilled 4-edge cycle `01, 12, 23, 30`. -/
+def d0Cycle (α : Nat → Rat) : Nat → Rat
+  | 0 => α 1 - α 0
+  | 1 => α 2 - α 1
+  | 2 => α 3 - α 2
+  | _ => α 0 - α 3
+
+/-- Sum around the 4-cycle: the obstruction to exactness (not a
+curvature — there is no 2-cell for it to be the curvature of). -/
+def cycleSum (δ : Nat → Rat) : Rat := δ 0 + δ 1 + δ 2 + δ 3
+
+/-- Exact cycle data has zero cycle sum. -/
+theorem d0Cycle_cycleSum_zero (α : Nat → Rat) : cycleSum (d0Cycle α) = 0 := by
+  dsimp [cycleSum, d0Cycle]
+  grind
+
+/-- Gauge equivalence on the cycle coordinates `0, 1, 2, 3`. -/
+def GaugeEquivCycle (δ δ' : Nat → Rat) : Prop :=
+  ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2, 3], δ' e = δ e + d0Cycle α e
+
+theorem gaugeEquivCycle_refl (δ : Nat → Rat) : GaugeEquivCycle δ δ := by
+  refine ⟨fun _ => 0, fun e he => ?_⟩
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at he
+  rcases he with rfl | rfl | rfl | rfl <;> dsimp [d0Cycle] <;> grind
+
+theorem gaugeEquivCycle_symm {δ δ' : Nat → Rat} (h : GaugeEquivCycle δ δ') :
+    GaugeEquivCycle δ' δ := by
+  obtain ⟨α, hα⟩ := h
+  refine ⟨fun v => -α v, fun e he => ?_⟩
+  have h' := hα e he
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at he
+  rcases he with rfl | rfl | rfl | rfl <;> dsimp [d0Cycle] at * <;> grind
+
+theorem gaugeEquivCycle_trans {δ δ' δ'' : Nat → Rat}
+    (h : GaugeEquivCycle δ δ') (h' : GaugeEquivCycle δ' δ'') :
+    GaugeEquivCycle δ δ'' := by
+  obtain ⟨α, hα⟩ := h
+  obtain ⟨β, hβ⟩ := h'
+  refine ⟨fun v => α v + β v, fun e he => ?_⟩
+  have h1 := hα e he
+  have h2 := hβ e he
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at he
+  rcases he with rfl | rfl | rfl | rfl <;> dsimp [d0Cycle] at * <;> grind
+
+/-- The cycle gauge setoid presenting `C¹ / im d0` for the unfilled
+cycle.  A plain `def`, not an instance, as with `gaugeSetoid`. -/
+def gaugeSetoidCycle : Setoid (Nat → Rat) where
+  r := GaugeEquivCycle
+  iseqv := ⟨gaugeEquivCycle_refl, gaugeEquivCycle_symm, gaugeEquivCycle_trans⟩
+
+/-- The cycle sum is a property of the gauge class: it descends to
+`C¹ / im d0` (this is what makes it an `H¹` obstruction). -/
+theorem cycleSum_eq_of_gaugeEquivCycle {δ δ' : Nat → Rat}
+    (h : GaugeEquivCycle δ δ') : cycleSum δ' = cycleSum δ := by
+  obtain ⟨α, hα⟩ := h
+  have h0 := hα 0 (by decide)
+  have h1 := hα 1 (by decide)
+  have h2 := hα 2 (by decide)
+  have h3 := hα 3 (by decide)
+  dsimp [cycleSum, d0Cycle] at *
+  grind
+
+/-- Curvature on the unfilled cycle: `C² = 0` (no 2-cell), so `d1`
+is the zero map, represented by the constant `0 : Rat`. -/
+def curvatureCycle (_δ : Nat → Rat) : Rat := 0
+
+/-- Flat cycle data: `δ ∈ ker d1`, vacuous when `C² = 0`. -/
+def IsFlatCycle (δ : Nat → Rat) : Prop := curvatureCycle δ = 0
+
+/-- The descended curvature `d1̄ : C¹ / im d0 → C²` on the unfilled
+cycle.  Well-defined (representative-independent) because `d1` is
+zero; contrast the filled triangle, where well-definedness rests on
+`d1_d0_zero`. -/
+def curvatureBarCycle : Quotient gaugeSetoidCycle → Rat :=
+  Quotient.lift curvatureCycle (fun _ _ _ => rfl)
+
+theorem curvatureBarCycle_mk (δ : Nat → Rat) :
+    curvatureBarCycle (Quotient.mk gaugeSetoidCycle δ) = curvatureCycle δ := rfl
+
+/-- Kernel of the descended curvature on the unfilled cycle is the
+whole quotient: `ker d1̄ = C¹ / im d0 = H¹` (since `ker d1 = C¹`). -/
+theorem curvatureBarCycle_eq_zero (q : Quotient gaugeSetoidCycle) :
+    curvatureBarCycle q = 0 := by
+  obtain ⟨δ, rfl⟩ := Quotient.exists_rep q
+  rfl
+
+/-- Exact ⇒ flat on the unfilled cycle (as on any complex with
+`d1 ∘ d0 = 0`; here `d1` is zero outright). -/
+theorem exact_isFlatCycle {δ : Nat → Rat}
+    (_h : ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2, 3], δ e = d0Cycle α e) :
+    IsFlatCycle δ := rfl
+
+/-- The negative-control witness `δ = (1, 0, 0, 0)`. -/
+def cycleWitness : Nat → Rat := fun e => if e = 0 then 1 else 0
+
+theorem cycleWitness_flat : IsFlatCycle cycleWitness := rfl
+
+/-- `δ = (1,0,0,0)` is not exact: exact data has cycle sum `0`
+(`d0Cycle_cycleSum_zero`), the witness has cycle sum `1`. -/
+theorem cycleWitness_not_exact :
+    ¬ ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2, 3], cycleWitness e = d0Cycle α e := by
+  rintro ⟨α, hα⟩
+  have h0 := hα 0 (by decide)
+  have h1 := hα 1 (by decide)
+  have h2 := hα 2 (by decide)
+  have h3 := hα 3 (by decide)
+  dsimp [cycleWitness, d0Cycle] at *
+  grind
+
+/-- The witness class is nonzero in `C¹ / im d0`: `H¹` of the unfilled
+cycle is nontrivial, and this nonzero class lies in `ker d1̄`
+(`curvatureBarCycle_eq_zero`). -/
+theorem cycleWitness_class_ne_zero :
+    Quotient.mk gaugeSetoidCycle cycleWitness ≠
+      Quotient.mk gaugeSetoidCycle (fun _ => 0) := by
+  intro h
+  have h' : GaugeEquivCycle cycleWitness (fun _ => 0) := Quotient.exact h
+  have hsum := cycleSum_eq_of_gaugeEquivCycle h'
+  dsimp [cycleSum, cycleWitness] at hsum
+  grind
+
+/-- Flat does **not** imply exact in general: on the unfilled 4-edge
+cycle, `δ = (1,0,0,0)` is flat (`C² = 0`) and not exact.  Exact ⇒
+flat holds (`exact_isFlatCycle`); the converse needs the filling
+2-cell, as on the triangle (`isFlat_iff_exact`). -/
+theorem flat_not_exact_unfilled_cycle :
+    IsFlatCycle cycleWitness ∧
+    ¬ ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2, 3], cycleWitness e = d0Cycle α e :=
+  ⟨cycleWitness_flat, cycleWitness_not_exact⟩
+
 end GR090.CochainHolonomy
