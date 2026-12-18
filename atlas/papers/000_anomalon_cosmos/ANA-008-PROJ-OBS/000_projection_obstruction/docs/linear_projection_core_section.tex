@@ -1,0 +1,144 @@
+% Slice A addendum snippet for PO-000 (coordinator integration; do not
+% overwrite projection_obstruction.tex).  Assumes theorem/proposition/
+% example environments exist; define them if the preamble lacks them.
+% Companion: docs/linear_projection_core_section.md (full text + proofs),
+% lean4/LinearProjectionCore.lean, code/linear_projection_core.py.
+
+\section{The linear projection core: fixed subspace, leakage, and descent}
+\label{sec:lpc}
+
+The main text studies a nonlinear product retraction $\Pi$ with
+state-dependent tangent/normal splitting $P_e$, $Q_e=I-P_e$ and first-order
+leakage rate $\nu_e=\|Q_e\dot\rho_e(0)\|_1$.  This section isolates the
+linear, fixed-projector core.  The projected-propagator defect below is
+\emph{second} order in $t$ (the first-order term is retained exactly),
+unlike the first-order correlation defect $D_e(t)$; constants do not
+transfer.  Nor do the identities apply to a moving $P_e(t)$ without the
+$D\Pi$ terms of the main text.  What transfers is the algebra, applied to
+$L=-i[H,\cdot]$ (skew-adjoint for the Hilbert--Schmidt inner product).
+
+\paragraph{Setup.} $\mathcal H$ finite-dimensional, $P^*=P=P^2$, $Q=I-P$,
+$H^*=H$, blocks $A=PHP$, $B=PHQ$, $B^*=QHP$, $C=QHQ$, leakage
+$\ell=\|QHP\|$ (operator; $\ell^2$ = largest squared singular value of
+$B=PHQ$), $\ell_{\mathrm{HS}}=\|QHP\|_{\mathrm{HS}}$
+($\ell_{\mathrm{HS}}^2=\operatorname{tr}(BB^*)$ = sum of squared singular
+values; equality $\ell_{\mathrm{HS}}=\ell$ iff leakage rank $\le1$),
+$h=\|H\|$.  Lean proves the Gram star identity $PHQHP=(QHP)^*(QHP)$ only;
+positivity/norm identities are written analytic facts.
+
+\begin{theorem}[LPC-1: blocks, invariance, commutation]
+$H=A+B+B^*+C$; $(PHQ)^*=QHP$; $[P,H]=PHQ-QHP$ (the last for arbitrary $P$,
+$Q:=I-P$).  Equivalent: $QHP=0$ ($\operatorname{ran}P$ invariant);
+$PHQ=0$ ($\operatorname{ran}Q$ invariant); $[P,H]=0$.
+\end{theorem}
+\noindent\emph{Boundary.} Without $H^*=H$ ($H=E_{12}$,
+$P=\operatorname{diag}(1,0)$: $QHP=0$, $PHQ=E_{12}$) or without $P^*=P$
+(oblique idempotent $\bigl(\begin{smallmatrix}1&1\\0&0\end{smallmatrix}\bigr)$,
+same $H$) the two invariances are independent.  [Lean:
+\texttt{LinearProjectionCore.lean}; exact checker:
+\texttt{code/linear\_projection\_core.py}.]
+
+\begin{theorem}[LPC-2: second-order defect]
+$D(t):=Pe^{-itH}P-e^{-itPHP}P=-\frac{t^2}{2}PHQHP+R(t)$ with
+$\|R(t)\|\le \ell^2(\|A\|+\|C\|+h)|t|^3/6\le\ell^2h|t|^3/2$,
+$\|R(t)\|_1\le\ell_{\mathrm{HS}}^2(\|A\|+\|C\|+h)|t|^3/6$,
+$\|R(t)\|_{\mathrm{HS}}\le\ell\ell_{\mathrm{HS}}(\|A\|+\|C\|+h)|t|^3/6$;
+$PHQHP=BB^*\succeq0$,
+$\|PHQHP\|=\ell^2$, $\operatorname{tr}(PHQHP)=\ell_{\mathrm{HS}}^2$.
+Hence
+\[
+\tfrac{\ell^2t^2}{2}(1-h|t|)\le\|D(t)\|\le\min(2,\tfrac{\ell^2t^2}{2}),\qquad
+\tfrac{\ell_{\mathrm{HS}}^2t^2}{2}(1-h|t|)\le\|D(t)\|_1
+\le\tfrac{\ell_{\mathrm{HS}}^2t^2}{2},\qquad
+\|D(t)\|_{\mathrm{HS}}\le\tfrac{\ell\ell_{\mathrm{HS}}t^2}{2}.
+\]
+The $t^3$ coefficient is $\frac{i}{6}(ABB^*+BB^*A+BCB^*)$.
+\end{theorem}
+\noindent\emph{Proof sketch.} Coefficient identity
+$PH^2P=(PHP)^2+PHQHP$ (insert $I=P+Q$); bounds from
+$D(t)\psi=-\int_0^t\!\!\int_0^s e^{-i(t-s)A}Be^{-i(s-r)C}B^*Pe^{-irH}\psi
+\,dr\,ds$ ($\psi\in\operatorname{ran}P$), telescoping the integrand
+against $BB^*\psi$ in each norm (trace via
+$\|BX\|_1\le\|B\|_{\mathrm{HS}}\|X\|_{\mathrm{HS}}$, HS via
+$\|BX\|_{\mathrm{HS}}\le\|B\|\|X\|_{\mathrm{HS}}$); no
+$\ell\ell_{\mathrm{HS}}$ HS lower bound (leading HS term is
+$\frac{t^2}{2}\|BB^*\|_{\mathrm{HS}}$); $\min(2,\cdot)$ is
+operator-norm-specific.  Analytic bounds are written, not Lean-mechanized;
+Python checks coefficients/examples exactly.  Upper bounds are
+universal; lower bounds are short-time only (no positive lower bound in
+terms of $(\ell,t)$ at large $t$: Example LPC-3 has $D(2\pi)=0$,
+$\ell=1$).  $\ell=0\iff D\equiv0\iff[P,H]=0$.
+
+\begin{example}[LPC-3: sharpness]
+$H=X$, $P=\operatorname{diag}(1,0)$: $\ell=\ell_{\mathrm{HS}}=h=1$,
+$D(t)=(\cos t-1)P$, leakage probability $\sin^2t$.  The constant
+$\frac12$ in LPC-2 is sharp in operator, trace, and HS norm (coinciding
+here only by rank one).  The $t^3$ remainder bound is not attained on
+$H=\bigl(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\bigr)$ ($t^3$
+coefficient exactly $\frac{i}{3}E_{11}$, bound $\ell^2h/2>4/5$); global
+optimality of the remainder constant is open.
+\end{example}
+
+\begin{proposition}[LPC-4: leakage and repeated projection]
+Unit $\psi\in\operatorname{ran}P$:
+$p(t)=\|Qe^{-itH}\psi\|^2\le\min(1,\ell^2t^2)$,
+$|p(t)-t^2\|QHP\psi\|^2|\le2\ell^2h|t|^3+\ell^2h^2t^4$,
+$\|Qe^{-itH}\psi\|\ge|t|\|QHP\psi\|-\min(\ell h,\frac12h^2)t^2$.
+Repeated projection ($n\ge1$): $\|(Pe^{-i\tau H}P)^n-e^{-itPHP}P\|\le\ell^2t^2/(2n)$,
+$\tau=t/n$ ($Y^n=e^{-itA}P$ since $P$ commutes with $A$), sharp by Example
+LPC-3 ($1-\cos(t/n)^n\sim t^2/(2n)$ as $n\to\infty$, written limit; exact
+finite-$n$ series checks in Python); no
+lower bound in terms of $(\ell,t,n)$ alone ($t=n\pi$, $n$ even: defect
+$0$, $\ell=1$).
+\end{proposition}
+
+\begin{proposition}[LPC-5: tensor products]
+$P=P_1\otimes P_2$ ($P_1,P_2$ nonzero for the operator formula),
+$H=H_1\otimes I+I\otimes H_2$:
+$QHP=Q_1H_1P_1\otimes P_2+P_1\otimes Q_2H_2P_2$,
+$BB^*=B_1B_1^*\otimes P_2+P_1\otimes B_2B_2^*$,
+$\ell^2=\ell_1^2+\ell_2^2$,
+$\ell_{\mathrm{HS}}^2=\ell_{1,\mathrm{HS}}^2\operatorname{rank}P_2
++\operatorname{rank}P_1\,\ell_{2,\mathrm{HS}}^2$ (operator quadrature vs
+HS rank weights: not interchangeable); unit product-state leakage norms
+squared add.  Edge $P_1=0$: $\ell=0$ even if $\ell_2>0$, quadrature needs
+nonzero factors (HS/$BB^*$ formulae survive).  For $P=P_1\otimes I$,
+$H=H_1\otimes H_2$: $QHP=(Q_1H_1P_1)\otimes H_2$, $\ell=\ell_1\|H_2\|$,
+$\ell_{\mathrm{HS}}=\ell_{1,\mathrm{HS}}\|H_2\|_{\mathrm{HS}}$.
+Written + exact identities; not Lean.
+Interacting $H$ across the cut admits no factor formula.
+\end{proposition}
+
+\begin{theorem}[LPC-6: descent]
+$f$ descends through $q:X\to Y$ iff $f$ respects the fibres of $q$
+(unique on $\operatorname{im}q$; quotient form needs no choice, $Y$ form
+needs a section).  Linearly: iff $\ker q\subseteq\ker f$.  For algebra
+maps ($q$ surjective): iff $\ker q\subseteq\ker f$, and then $g$ is
+automatically multiplicative; merely linear $f$ can descend to a
+non-multiplicative $g$.  Graded: homogeneous descent needs homogeneous
+preimages (automatic for graded $q$ with direct-sum grading; false for
+degree-mixing $q$).  Partial dynamics $\alpha$ descends iff
+$\operatorname{dom}\alpha$ is fibre-saturated \emph{and} $q\circ\alpha$
+respects fibres where defined; the conditions are independent.  Total
+dynamics $T$ descends iff $q\circ T$ respects fibres, strictly weaker
+than $T$ respecting fibres; linearly iff $T(\ker q)\subseteq\ker q$
+(kernel invariance), not $\ker q\subseteq\ker T$.
+\end{theorem}
+\noindent\emph{Corollary.} For $q=P:\mathcal H\to\operatorname{ran}P$:
+$H$ descends to the quotient iff $PHQ=0$; $H$ restricts to
+$\operatorname{ran}P$ iff $QHP=0$; self-adjointness identifies them
+(LPC-1), which is why $\ell$ is one number and $D(t)$ is second order.
+
+\paragraph{Joint reports (Aleph IR interface).} $f$ descends through
+$(q_1,\dots,q_k)$ iff it respects $\bigcap_i\ker q_i$ (linear case);
+strictly weaker than through one factor.  This is the set/linear form of
+the joint law $\mathrm{Joint}\,\pi\,\mathrm{need}=(\pi,\mathrm{need})$
+(ANA-666, cited not reproved).  Shortest separating families are
+set-cover optima: greedy fails ($A=\{1,2,3,4\}$, $B=\{1,2,5\}$,
+$C=\{3,4,6\}$: greedy $3$, optimum $\{B,C\}$ $2$).
+
+\paragraph{Scope.} Finite-dimensional, fixed $P$, self-adjoint except
+stated counterexamples.  No infinite-dimensional/unbounded version, no
+moving-$P_e(t)$ bounds, no optimality of the $t^3$ constant, no
+polynomial shortest-separating guarantee, no constant transfer to
+$D_e(t)$ is established.
