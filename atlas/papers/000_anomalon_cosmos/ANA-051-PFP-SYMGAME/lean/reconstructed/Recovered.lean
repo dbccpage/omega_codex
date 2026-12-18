@@ -1,10 +1,10 @@
 /-!
-# ANA-051 Slice C: Recovered mathematics not in the 164-theorem kernel
+# ANA-051 Slice C: Recovered mathematics outside the kernel modules
 AuthorityEffect: None. Lean core only (no imports), exact Int/Nat/Bool.
 Every section header cites its source declarations. DRAFT-commented source
 proofs activated here are marked ACTIVATED-DRAFT: they were inactive in the
 source and are only now kernel-checked. Nothing here duplicates a kernel
-theorem by statement; reuse candidates for Aleph `fm/` are noted in REPORT_C.md.
+theorem by statement; the canonical report is `../PFPCompressionReview.md`.
 -/
 namespace Ana051.Recovered
 
@@ -15,7 +15,7 @@ cycle_lower_bound, hornFaces/boundarySimplex. ACTIVATED-DRAFT:
 cycleDiff_optPot, cycleCost_optPot, optDual_mul_eq, cycle_strong_duality,
 coeff_scaleChain, coeff_consChain_*, coeff_boundary_*,
 boundary_boundary_simplex_zero, boundary_boundary_zero (all `-- DRAFT |`
-in source). Q21 fixture + RatVal triangle checks omitted (see REPORT_C). -/
+in source). Q21 fixture + RatVal triangle checks omitted (see review). -/
 namespace Capstones
 /-! ## 1. Shared Order, Exact Integer, and Pigeonhole Lemmas -/
 
@@ -2183,11 +2183,11 @@ theorem cycle_product_of_vertex_signs (sa sb sc : Int)
     rcases hc with rfl | rfl <;> rfl
 end Signed
 
-/-! ## 9. Nonabelian holonomy (theme formalization; source module unfetched)
-PFP010NonabelianHolonomy.lean could not be fetched (429 hard stop,
-REPORT_C); OmegaEngine.lean:2702 registers only the theme name
-"nonabelian_lattice_holonomy". The following is a NEW core-only
-formalization of that named theme, not a port of source declarations:
+/-! ## 9. Nonabelian holonomy (theme formalization, not a port)
+OmegaEngine.lean:2702 registers the theme name
+"nonabelian_lattice_holonomy"; no statement equivalence with
+PFP010NonabelianHolonomy.lean is claimed here. The following is a NEW
+core-only formalization of that named theme, not a port:
 holonomy as ordered product in an arbitrary monoid, where order matters
 (unlike kernel Discrete.holonomy, an Int sum). -/
 namespace Holonomy

@@ -295,8 +295,10 @@ descent, MSS tower diagonal.
 
 ### Fences / unresolved
 
-- 429 hard stop fetching `normal_forms/AlephIR.lean`: AlephIR, PFP002–021,
-  and `pfp/mergedlean.lean` remain UNVERIFIED/UNPORTED.
+- `pfp/mergedlean.lean` remains UNVERIFIED (connector size/display
+  limit). The AlephIR / PFP002–021 fetch fence recorded in an earlier
+  draft of this addendum was discharged in the second-review addendum
+  below and is not a remaining fence.
 - Downstream: `lean/PFP016Replay.lean` imports SymbolGame+OmegaEngine and
   opens `SymbolGame.Packets`; restored originals keep it intact. Port-or-
   retire before any future replacement is Jeremy's call; no shim.
@@ -314,7 +316,7 @@ Parallel reconstructed modules: canonical owner is `lean/reconstructed/`. Five o
 
 UNPORTED grouping (keyword heuristic, not semantic census): normal forms/protected 561, admitted/refusal 322, operadic repair 303, custody/replay 293, workflow/obstruction 188, MSS/contextual 173, holonomy/gauge 71, reentry 27, residual schema/record/example 4969; total 6907. `reconstructed/mechanism_grouping.tsv` has one row per declaration. `reconstructed/RecoveredMechanisms.lean` (438 lines, 38 theorems, core-only, compiles 4.33.0) recovers mechanism-level results across all eight priority families; statement-level reclassification earned: 18. Remaining UNPORTED 6889, mostly concrete schemas/computations needing porting or Aleph transport (Aleph.TaskBoundReplay stronger for custody; MSS-0 genuinely ANA-051-distinct). Not lossless; retirement blocked.
 
-Blocked sources: prior 429 discharged for 22/23 files. PFP002-PFP021: 223 decls, 205 #check pins to Aleph.Discovery.Pfp owners, 0 sorry; PFP016/PFP017 retain as distinct theory, rest partial/retain, none deletable. normal_forms/AlephIR.lean: 66 decls specification/catalog owner, retain. pfp/mergedlean.lean (2.1MB) still UNVERIFIED (connector display limit), blocks pfp/ deletion claims.
+Blocked sources: the earlier fetch fence is discharged for 22/23 files. PFP002-PFP021: 223 decls, 205 #check pins to Aleph.Discovery.Pfp owners, 0 sorry; PFP016/PFP017 retain as distinct theory, rest partial/retain, none deletable. normal_forms/AlephIR.lean: 66 decls specification/catalog owner, retain. pfp/mergedlean.lean (2.1MB) still UNVERIFIED (connector display limit), blocks pfp/ deletion claims.
 
 Verification: 10 reconstructed modules integrated compile exit 0 Lean 4.33.0; exhaustive axiom audit 1260 theorems, axioms subset {propext, Quot.sound, Classical.choice}, no sorryAx. pr-fast failure pre-existing stale anomalon workflow paths, separate repair, no weakening. Downstream PFP016Replay binds restored originals; port-or-retire is Jeremy's call, no shim.
 
@@ -412,3 +414,115 @@ in dependency order, `RecoveredMechanisms` standalone root). No
 (path extraction / dichotomy), custody and graft principals as listed in
 the slice report. Not merge-ready until: five orphans deleted in a real
 checkout, PR head re-pinned (main moves), and Jeremy's merge decision.
+
+## Closure addendum (PR #1508 slice A, mechanically generated census)
+
+AuthorityEffect: None. GenesisEffect: None. This addendum supersedes
+every earlier headline count in this file where they disagree. The
+canonical report for the reconstruction is this file
+(`PFPCompressionReview.md`); all former report references in the
+reconstructed modules and the deletion runbook now redirect here, and
+no such dangling reference remains.
+
+### Census (R2)
+
+`reconstructed/census.py` (stdlib only, deterministic) generates
+`reconstructed/census.md`; `python3 census.py --check` fails on any
+disagreement between the modules, the TSVs, this review, and the
+generated census. Method: physical lines are newline-terminated lines;
+declarations are keywords at line start in code with nested block
+comments, line comments, and string literals blanked out, so comment
+occurrences of `theorem` are not counted. Definitions =
+def + structure + inductive + abbrev + class + instance, with the
+per-keyword breakdown in `census.md`.
+
+Headline, mechanically counted: 11 modules, 5,740 physical lines,
+352 definitions (def 229 + structure 60 + inductive 47 + abbrev 14 +
+class 1 + instance 1), 426 theorem/lemma declarations (theorem 426,
+lemma 0), 58 examples, 0 axiom declarations, and 0 `sorry` / `admit`
+tokens in reconstructed code.
+
+Theorem classification: the only honest classification on record is
+the final-repair audit of `RecoveredMechanisms.lean` above —
+29 substantive + 12 countermodels/refutations + 23 elementary =
+its 64 theorems, checked by the census script against the mechanical
+count. The other 362 theorems are UNCLASSIFIED: no
+substantive/countermodel/elementary classification is on record for
+them and none is inferred from names or proof shape. The 58 examples
+are not theorems and are not classified either. In particular
+`RecoveredMechanisms.lean` has 6 examples (all labelled elementary /
+demoted in the source), not the 5 stated in the final-repair addendum.
+
+Reconciliation of earlier numbers in this file:
+
+- "10 modules, 4,757 lines, 364 theorems" was the subset excluding
+  `RecoveredMechanisms.lean`; that subset is 10 modules, 4,757 lines,
+  362 theorems — the 364 included two comment occurrences of the word
+  "theorem" (`Frontier.lean`, `ProjectionFidelity.lean`).
+- "`RecoveredMechanisms.lean` (438 lines, 38 theorems)" is superseded:
+  it is now 983 lines, 64 theorems, 6 examples, after the final repair.
+- "exhaustive axiom audit 1260 theorems" is not a reconstructed-module
+  theorem count and must not be quoted as one; the reconstructed total
+  is 426 theorem/lemma declarations. The 16-principal `#print axioms`
+  audit in the final-repair addendum stands as stated there.
+- Exact ratio vs the 5-attachment corpus, with the earlier supplied
+  denominators fenced as supplied: lines 5,740 : 59,651, theorems
+  426 : 3,114. This is an extracted spine plus recovered mathematics,
+  **not** lossless compression, and source retirement remains blocked.
+
+### Inventory / grouping / report agreement
+
+`declaration_inventory.tsv`: 9,351 attachment declarations =
+6,907 UNPORTED + 2,147 EXACT_DUPLICATE + 180 OPEN + 89 DISTINCT +
+25 PRESERVED + 3 INVALID. `mechanism_grouping.tsv` is exactly the
+6,907 UNPORTED rows (same multiset of source/decl, checked by the
+census script), grouped by keyword heuristic — residual 4,969, normal
+forms/protected 561, admitted/refusal 322, operadic repair 303,
+custody/replay 293, workflow/obstruction 188, MSS/contextual 173,
+holonomy/gauge 71, reentry 27; total 6,907. It is a keyword heuristic,
+not a semantic census. `sorry_draft_ledger.tsv`: 861 rows = 270 code
+`sorry` + 591 DRAFT declarations in the source attachments.
+
+The "18 statement-level reclassified / 6,889 still UNPORTED" claim in
+the second-review and final-repair addenda does not change any
+inventory disposition and no list of 18 rows was ever recorded, so it
+is not subtracted here: **6,907 UNPORTED** is the inventory count, in
+the TSV, in the grouping, and in this report. Mechanism-level recovery
+in `RecoveredMechanisms.lean` earns no disposition change by itself.
+
+Unverified sources: exactly one fence remains —
+`lean/pfp/mergedlean.lean` is UNVERIFIED (connector size/display
+limit) and blocks any `pfp/` deletion claim. The earlier fetch fences
+for `normal_forms/AlephIR.lean` and PFP002–PFP021 were discharged in
+the second-review addendum; the obsolete rate-limit claims have been
+removed from this review and from `Recovered.lean` §9, which is a new
+theme formalization claiming no statement equivalence with
+`PFP010NonabelianHolonomy.lean`.
+
+### Custody owner (R5)
+
+`Aleph.TaskBoundReplay` is the stronger owner of task-bound replay
+custody: its `check` recomputes `r = executeRecord t r.selected`
+against the caller-supplied typed task. The core-only custody in
+`RecoveredMechanisms.lean` §4 only compares task/epoch/digest against
+independently supplied expectations, so it is labelled in the module
+as a **restricted shadow** of that custody — not canonical, not a
+second owner. Where Aleph is importable, transport from
+`Aleph.TaskBoundReplay`; do not adopt §4 as canonical custody, and
+verification there grants no authority (`AuthorityEffect: None`).
+
+### Remaining blockers (unchanged)
+
+Not merge-ready until: the five orphan modules under `lean/` are
+deleted in a real checkout per
+`reconstructed/duplicate_deletion_runbook.md`, the PR head is
+re-pinned against current main, `pfp/mergedlean.lean` is verified or
+its fence is explicitly accepted, and Jeremy makes the merge
+decision. No source deletion is proposed by this addendum.
+
+Verification of this closure pass: `python3 census.py --check` passes
+against the assembled 11-module tree, and all 11 reconstructed modules
+compile integrated under Lean 4.33.0 core-only, each exit 0 with an
+empty log (the only module edits in this pass are comments: report
+redirects, the removed rate-limit claim, and the restricted-shadow
+label). Nothing was pushed; merge and deletion remain Jeremy's.

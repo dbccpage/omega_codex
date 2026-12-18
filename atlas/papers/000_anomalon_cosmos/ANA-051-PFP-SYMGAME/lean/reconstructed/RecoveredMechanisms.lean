@@ -3,8 +3,8 @@
 
 Distinct mechanisms recovered from the 6,907 UNPORTED declarations, stated
 generally where originals were section-local records or `sorry` theorems.
-Statement equivalence with originals is claimed only where `REPORT.md`'s
-crosswalk says so.  No `sorry`/`axiom`/`admit`; exact Nat/Int only;
+Statement equivalence with originals is claimed only where the canonical
+report `../PFPCompressionReview.md` says so.  No `sorry`/`axiom`/`admit`; exact Nat/Int only;
 nothing here authorizes a state change (`AuthorityEffect: None`).
 
 Final-repair addendum (PR #1508 slice A): custody verification now checks
@@ -17,8 +17,8 @@ elementary corollaries and are not counted as mechanism theorems (audit
 table in `PFPCompressionReview.md`); §3 gains the holonomy converse
 (trivial closed-walk holonomy + rooted paths + reverse-edge compatibility
 ⇒ gauge, with obstruction certificate otherwise).  Inventory honesty:
-6,889 declarations remain UNPORTED as stated; this module is mechanism
-recovery, not lossless compression, and blocks source retirement.
+6,907 declarations remain UNPORTED in the inventory; this module is
+mechanism recovery, not lossless compression, and blocks retirement.
 -/
 
 namespace Ana051B
@@ -475,13 +475,14 @@ theorem holonomy_order_matters :
     bearing: passing `t.digest` as the expectation verifies nothing
     (`verifyToken_self_digest_vacuous` below).
 
-    Owner note: `Aleph.TaskBoundReplay` (locally present in the merged
-    Aleph source) is stronger — its `check` recomputes
-    `r = executeRecord t r.selected` against the caller-supplied typed
-    task rather than comparing a digest.  It is not importable into this
-    core-only standalone module (it imports Aleph owners), so §4 remains
-    a shadow; where Aleph is importable, transport from there instead of
-    adopting this section. -/
+    RESTRICTED SHADOW (core-only custody): `Aleph.TaskBoundReplay`
+    (locally present in the merged Aleph source) is the stronger owner —
+    its `check` recomputes `r = executeRecord t r.selected` against the
+    caller-supplied typed task rather than comparing a digest.  It is
+    not importable into this core-only standalone module (it imports
+    Aleph owners), so §4 is only a restricted shadow of that custody;
+    where Aleph is importable, transport from there instead of adopting
+    this section as canonical custody. -/
 structure CustodyToken where
   task : Nat
   epoch : Nat
