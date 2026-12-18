@@ -2,17 +2,17 @@
 
 **AuthorityEffect:** None.
 
-The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their three distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, and AlephIR layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
+The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their three distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, AlephIR, and DifferentialAudit layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
 
 ## Carried external statements
 
 The Lift. Forget. notes were copied into `paper.md`, section Carried external statements, and then removed. The copy lists 52 Lean declarations, all written with the keyword `theorem`, the prose headings that restate them, and two citations (Zorn's Lemma, Lambek's lemma). Status `UNCOMPILED_EXTERNAL`. They are not premises of the reading. The ledger is [paper_claim_ledger.md](paper_claim_ledger.md).
 
-A later query, [docs/fugu_one_residue_prompt.md](docs/fugu_one_residue_prompt.md), asked what remains of those seven shapes after every refused clause is deleted. The reply, [docs/fugu_one_residue_reply.md](docs/fugu_one_residue_reply.md), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
+A later query, `docs/fugu_one_residue_prompt.md` (historical; not in the current tree), asked what remains of those seven shapes after every refused clause is deleted. The reply, `docs/fugu_one_residue_reply.md` (historical; not in the current tree), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
 
-`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration is [lean4/LaterDemand.lean](lean4/LaterDemand.lean). It is not a consequence of the saying, and it is not one of the twelve host readings.
+`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration now lives in [lean4/One/Core.lean](lean4/One/Core.lean) as `One.Kernel.every_binary_demand_factors_iff_injective` (absorbed from the former standalone `lean4/LaterDemand.lean`). It is not a consequence of the saying, and it is not one of the twelve host readings.
 
-`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full [original research transcript](docs/one_ring_to_rule_them_all.md) (prompt, five model responses, and review) is preserved verbatim inside this package, relocated from the former `_ow/` path. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
+`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full original research transcript (historical `docs/one_ring_to_rule_them_all.md`, blob `2771226359b478b04dde948fd21dc12a8d2578f6`; not in the current tree) (prompt, five model responses, and review) was preserved verbatim, relocated from the former `_ow/` path; it is not in the current tree and its evidence status is downgraded accordingly. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
 
 ## Checks
 
@@ -23,7 +23,16 @@ lake build One
 lake env lean -DwarningAsError=true One.lean
 ```
 
-Both commands exit 0. The `#print axioms` census uses only Lean's standard `propext`, `Classical.choice`, and `Quot.sound`; no `sorryAx` or custom axioms were reported.
+Final-repair receipt (2026-12-17, local mirror of this package with the
+staged modules overlaid; not a repo CI run, not pushed): `lake build One`
+exit 0 at pinned Lean 4.33.0 (12 linter warnings, 11 in `One/Future.lean`,
+no errors). The 139 `#print axioms` principals in `One.lean` depend only
+on subsets of `propext`, `Classical.choice`, and `Quot.sound`; no
+`sorryAx`. Supersedes the earlier 132-principal receipt. The earlier
+exit-0 claim remains a historical receipt for the earlier tree. Repo CI
+replay is separate; the `pr-fast` failure from stale
+`anomalon.omega_engine…pr_fast_gate` / `omega_engine/crates_rs` paths is
+pre-existing and unrelated to this package.
 
 Python finite checks, from the `code` directory:
 
@@ -31,7 +40,7 @@ Python finite checks, from the `code` directory:
 py -3.12 -m pytest tests\finite_models\test_aleph_finite_models.py -q --basetemp=scratch\pytest_tmp
 ```
 
-The suite checks the twelve encoding exposure counts, Cosmos and history witnesses, and selected table, partition, and extension vectors recorded by `Aleph.Finite.replay`. It does not execute the full `n = 8` extension replay.
+Verified 2026-12-17 by running the 8 test functions directly (pytest was not installed in the checking environment): 8/8 pass. `docs/observation_construction.py` is split from `docs/test_observation_construction.py` (tests were concatenated into the module with a mid-file `__future__` import); `py_compile` exit 0 and its 9 tests pass run directly. The suite checks the twelve encoding exposure counts, Cosmos and history witnesses, and selected table, partition, and extension vectors recorded by `Aleph.Finite.replay`. It does not execute the full `n = 8` extension replay.
 
 ## Python mirror scope
 
@@ -54,4 +63,32 @@ The suite checks the twelve encoding exposure counts, Cosmos and history witness
 
 ## Symbol Game interface
 
-The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/lean/GrammarRewriting.lean). The new declarations were checked using the locally available Lean 4.35.0; a pinned 4.33.0 check remains open.
+The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
+
+
+## Closure census (2026-12-18, HEAD c51b680f)
+
+Source identity verified byte-for-byte against HEAD blobs; base `a66b2e00`.
+Fresh pinned Lean 4.33.0 `lake build One` exit 0. The original
+"135 new theorems" claim was off by one (comment-line grep artifact):
+audit stage 134 theorems; HEAD modules Future/RepairBoundaries/
+NormalFormCountermodels contain 344 theorems / 481 declarations, of which
+343 theorems / 480 declarations are introduced vs base (106 defs, 12
+structures, 12 inductives, 7 abbrevs; aliases are only the 7 abbrevs).
+133 FutureKernel declarations relocated into `One.Future`; the orphan
+`One/DifferentialAudit/FutureKernel.lean` still exists at HEAD unimported
+and deletion is owed (connector cannot delete). 139 axiom principals in
+`One.lean` verified. Full axiom audit of all 343 introduced theorems:
+94 axiom-free, 114 depend on Classical.choice, sorryAx 0, no other axioms.
+Decoder uniqueness closed: `One.Future.total_unique_iff_surjective_or_subsingleton`.
+Adversarial controls in `One/DifferentialAudit/RegressionControls.lean`
+(27 theorems, 21 guards) + `docs/test_regression_controls.py` (6/6).
+Receipt-vs-authority remains convention, not typed: claimed-effect receipts
+construct; no gate rejects them. RREF soundness/completeness/existence/
+uniqueness/production remain separate; uniqueness conditional on
+`RREFUniquenessObligation`. SG-AIR-03 replayed CHECKED at 4.33.0
+(182/0). Oracle custody tombstone in change log; key treated exposed,
+rotation owner's call. NF provenance DA-11 adopted historical (BQNF–MFNF,
+B rejected, C deferred; no promotion). fm/lean local copies are
+shape-verbatim, non-importable zero-dependency boundary; aliasing owed if
+fm becomes a dependency, statement similarity is not definitional equality.

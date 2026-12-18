@@ -17,7 +17,7 @@ on the other separates their futures. Typed sections must reject outside
 their image. These are interface laws, not a claim that all grammars or
 rewrites are semantically complete. See
 [`lean4/One/AlephIR.lean`](lean4/One/AlephIR.lean) and
-[`GrammarRewriting.lean`](../ANA-051-PFP-SYMGAME/lean/lean/GrammarRewriting.lean).
+[`GrammarRewriting.lean`](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean).
 
 - [One](#part-i-one): no consequences without an entered witness.
 - [Aleph](#part-ii-aleph): mathematical kernels, witnesses and development claims.
@@ -47,11 +47,36 @@ termination are additional terms of the PFP algorithm, whose owner is
 [PFP016FutureFaithfulness.lean](../ANA-051-PFP-SYMGAME/lean/PFP016FutureFaithfulness.lean).
 The ONE bridge does not import or independently reprove that algorithm.
 
+The greatest stable kernel is not an intersection closure. Intersecting
+over demands is the joint law above and shrinks the relation;
+intersecting the kernels of all stable refinements lands at the finest
+end of that family (the identity report is always one of them), not the
+greatest. The construction is a single map, the label-augmented future
+profile `futureReport T q` in [Future.lean](lean4/One/Future.lean) §7/§12:
+its kernel is the intersection over all words of the pulled-back readout
+kernels, and `futureReport_greatest_five` checks the five properties —
+equivalence, respect for the report-and-label kernel, stability,
+enabledness and exact enabled costs, and containment of every stable
+refinement's kernel. Greatest here means greatest inside the fixed
+demand kernel at a fixed table; maximal separating equivalences
+(DA-07) are a different poset with a different demand and can be
+incomparable with no greatest element. Degenerate cases are checked in
+the same section: empty alphabet and all-disabled transitions reduce
+the kernel to current report-and-label equality, zero costs reduce
+accumulated cost to the enabledness readout, and constant observation
+with all transitions disabled is total. The collapse/persistence atom
+(DA-08) and these endpoint readouts are separate layers; neither is
+promoted to a Genesis claim. AuthorityEffect: None. Genesis: None.
+
 The finite transition-quotient contract strengthens the existing proposed
 TQNF. The GBQNF theorem characterizes repair routing for a supplied witness
 and nonzero defect. The DHNF theorem proves uniqueness of the three components
 when the decompositions and Hodge hypotheses are supplied. Neither theorem
-establishes existence of a repair or decomposition. Their existing owner is
+establishes existence of a repair or decomposition: conditional uniqueness
+and routing are not existence, and maximality is not greatestness —
+incomparable maximal separating congruences exist with no greatest one
+(DA-07), so a normal form's existence, its maximality, and its uniqueness
+are three separate obligations. Their existing owner is
 [NormalForms.lean](../ANA-051-PFP-SYMGAME/lean/normal_forms/NormalForms.lean).
 The Symbol Game word adapter proves its round trip for the admitted flat
 Γ38 fragment, and the Omega replay gate checks a supplied distinguishing
@@ -61,9 +86,23 @@ explicit inputs.
 A three-state involution shows that resolving a current collision can break
 stability of a previously retained operation. The finite procedure does not
 imply termination for unrestricted engine evolution, least-cost repair, or a
-universal IR. The [experiment ledger and receipt](../../../../experiments/alephir/Aleph.md)
-record the other normal-form decisions, counterexamples and verification.
+universal IR. The experiment ledger and receipt are historical only:
+[`experiments/alephir/Aleph.md` at PR #1499 head `5434b4cd`](https://github.com/dbccpage/omega_codex/blob/5434b4cd1576633b26e2153c81ae2a30368a07de/experiments/alephir/Aleph.md)
+recorded the other normal-form decisions, counterexamples and verification.
+That directory is absent from main `a66b2e00`; the receipt is not authority
+for current source (see the differential audit section).
 
+
+**Spine.** The parts below are one chain, each link with its own terms and
+evidence: a *witnessed distinction* (equal report, unequal demand) forces a
+*kernel* inclusion question; protecting continuations refines it to the
+*stable future kernel*, whose finite *normalization* is decided by
+*separating* words; what survives normalization still needs *admitted
+reconstruction* (a decoder, repair, or lift that a stated policy accepts),
+failing which the honest outcome is typed *refusal* or certified exhaustion
+relative to a declared algebra. No link inherits the previous link's
+evidence: a kernel is not a decoder, a decoder is not admitted, and
+admission is not authority.
 
 ## Part I: One
 
@@ -116,7 +155,7 @@ Four layers stay separate.
 
 1. **Formal distinction.** Inside the host, listed encodings are separated by the refused items they use, and the fieldless carrier is separated from the empty type and from the numeral 1.
 2. **Structural obstruction.** A positive consequence would be a constructor. None is entered. An irreflexive relation on the fieldless carrier has no related pair.
-3. **Operational specification.** [`lean4/One.lean`](lean4/One.lean) and [`code/one`](code/one) are the checks. They are not the saying.
+3. **Operational specification.** [`lean4/One.lean`](lean4/One.lean) and the historical Rust crate `code/one` (not in the current tree; see Checks) are the checks. They are not the saying.
 4. **Performed witnessing.** The elaboration and the Rust tests in the last section were run. Their output is the receipt of those host statements.
 
 #### Rereading the start of Aleph
@@ -342,7 +381,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 #### Carried external statements
 
-The two Lift. Forget. notes are not premises of the saying. Their theorem-shaped names, the steps the notes call lemma-shaped, the prose headings, and the two citations are indexed in [paper_claim_ledger.md](paper_claim_ledger.md). That index stays `UNCOMPILED_EXTERNAL`. None of those names is elaborated in [`lean4/One.lean`](lean4/One.lean) or in [`code/one`](code/one). None follows from the saying. `AuthorityEffect` stays None.
+The two Lift. Forget. notes are not premises of the saying. Their theorem-shaped names, the steps the notes call lemma-shaped, the prose headings, and the two citations are indexed in [paper_claim_ledger.md](paper_claim_ledger.md). That index stays `UNCOMPILED_EXTERNAL`. None of those names is elaborated in [`lean4/One.lean`](lean4/One.lean) or in the historical Rust crate `code/one` (not in the current tree). None follows from the saying. `AuthorityEffect` stays None.
 
 The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carries the collision obstruction, a section-sufficiency direction, and an effective-epimorphism biconditional on the kernel pair. Ledger row `ONE-C03` keeps those formulations apart: they disagree on the codomain, and the Lean collision obstruction and section sufficiency are not that biconditional. None of those formulations is identified with `induced_iff_factors`. Sentence G is not `Recoverable` if and only if `FiberConstant`. Sentence Q is not `adequate_iff_quotient`. Sentence N states several separations. They are not one Aleph theorem. Where a note and an Aleph file use similar words, the correspondence is unresolved until both sides are elaborated. This paper does not supply that elaboration.
 
@@ -360,7 +399,7 @@ The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carrie
 
 ### ONE-EXT-RES: The model reply leaves no remainder
 
-**Statement.** The reply in [`docs/fugu_one_residue_reply.md`](docs/fugu_one_residue_reply.md) states that each of S, D, I, A, G, Q, and N leaves `EMPTY`, that none of those remainders follows from the saying, and that the common remainder is `EMPTY`.
+**Statement.** The reply in `docs/fugu_one_residue_reply.md` (historical; not in the current tree, evidence downgraded to the call record below) states that each of S, D, I, A, G, Q, and N leaves `EMPTY`, that none of those remainders follows from the saying, and that the common remainder is `EMPTY`.
 
 **Holds On (Terms).** The prompt file and that reply. Not the saying by itself, and not a host derivation.
 
@@ -372,7 +411,7 @@ The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carrie
 
 ### ONE-EXT-RING: The prompt's question and the review's dispute
 
-**Statement.** The prompt's obstruction list, the review's three formulations, and the open problems remain `UNCOMPILED_EXTERNAL` on the ledger. The full [One Rule for the Universe research transcript](docs/one_ring_to_rule_them_all.md) is retained here as external evidence: the original prompt, responses from DeepSeek V4, DeepSeek V4.1 Flash, Muse Ember 1.1, Gemini 4 Neon High and Sakana Fugu Ultra V2, and the DeepSeek V4 review. They are not the saying.
+**Statement.** The prompt's obstruction list, the review's three formulations, and the open problems remain `UNCOMPILED_EXTERNAL` on the ledger. The full One Rule for the Universe research transcript (historical `docs/one_ring_to_rule_them_all.md`, blob `2771226359b478b04dde948fd21dc12a8d2578f6` per the change log; not in the current tree) was retained as external evidence: the original prompt, responses from DeepSeek V4, DeepSeek V4.1 Flash, Muse Ember 1.1, Gemini 4 Neon High and Sakana Fugu Ultra V2, and the DeepSeek V4 review. They are not the saying.
 
 The transcript investigates stable observational refinement, descent, universal admissible repair, congruence closure, and refusal relative to supplied commitments. Its selection principle does not establish that the commitments themselves arise from One. The physical distinction between representation, derivation, prediction, and empirical law remains; the proposed IR experiments are not performed receipts. The review compares three formulations, not all five responses. In particular, the Gemini response is present and contains mathematical claims and Lean sketches. The transcript is preserved verbatim, including disputed statements; its presence does not certify them.
 
@@ -382,19 +421,28 @@ The transcript investigates stable observational refinement, descent, universal 
 
 **Counterexamples / Excluded Scope.** obstructs: using the review's verdict as a host theorem. The review's claim that the Gemini section is empty is false of the copied source and is not used.
 
-**Lean / Rust / Receipt Pointers.** [Original research transcript](docs/one_ring_to_rule_them_all.md), ledger rows `ONE-EXT-RING` and `ONE-C01` through `ONE-C05`. No new Lean or Rust receipt.
+**Lean / Rust / Receipt Pointers.** Original research transcript (historical, as above; not in the current tree), ledger rows `ONE-EXT-RING` and `ONE-C01` through `ONE-C05`. No new Lean or Rust receipt.
 
 ### ONE-EXT-LATER: What a later demand can distinguish
 
-**Statement.** Let \(c:X\to C\) be a code for a supplied finite presentation, and require a decoder only on realized codes. Every binary demand \(d:X\to\{0,1\}\) factors through \(c\) if and only if \(c\) is injective. If \(c(x)=c(y)\) for distinct \(x\) and \(y\), the indicator of \(\{x\}\) separates them, so that demand does not factor. If \(c\) is injective, each realized code names its source, and the scan in [`lean4/LaterDemand.lean`](lean4/LaterDemand.lean) returns the demand at that source. Every genuine merge therefore has an explicit separating demand. Whether that demand is admitted is a further commitment. The saying supplies neither \(X\) nor a family of demands. This is a boundary inside a supplied host. It is not a denotation of the saying.
+**Statement.** Let \(c:X\to C\) be a code for a supplied finite presentation, and require a decoder only on realized codes. Every binary demand \(d:X\to\{0,1\}\) factors through \(c\) if and only if \(c\) is injective. If \(c(x)=c(y)\) for distinct \(x\) and \(y\), the indicator of \(\{x\}\) separates them, so that demand does not factor. If \(c\) is injective, each realized code names its source, and the scan in [`lean4/One/Core.lean`](lean4/One/Core.lean) (`One.Kernel.every_binary_demand_factors_iff_injective`) returns the demand at that source. Every genuine merge therefore has an explicit separating demand. Whether that demand is admitted is a further commitment. The saying supplies neither \(X\) nor a family of demands. This is a boundary inside a supplied host. It is not a denotation of the saying.
 
 **Holds On (Terms).** A supplied finite source `Fin n`, a supplied code into a type with decidable equality, and an arbitrary function from that source to `Bool`. Decoding is equality of the decoder with the demand on realized codes. Unrealized codes are not constrained.
 
-**Discharges / Extends.** Discharges nothing of the saying. It does not discharge ONE-SAY-01. It answers, inside the supplied host, which later demands still see a merge. The [last-compression note](../ANA-668-ALEPH/docs/debate_20261215/last_compression.md) records the coarsest code for one fixed list of demands. The quantifier here is over demands that are allowed to arrive later.
+**Discharges / Extends.** Discharges nothing of the saying. It does not discharge ONE-SAY-01. It answers, inside the supplied host, which later demands still see a merge. The last-compression note (historical ANA-668 debate record; that directory is not in the current tree) records the coarsest code for one fixed list of demands. The quantifier here is over demands that are allowed to arrive later.
 
 **Counterexamples / Excluded Scope.** countermodel: equality of two visible bits has boundary counts \((1,0,0,1)\) in the order \(00,01,10,11\). One free hidden bit doubles the realized states and the counts become \((2,0,0,2)\). Every visible feasibility bit survives, because a count is positive in the same four positions. An exact counting demand sees \(1\) become \(2\) and detects the erasure. Scaling the count vector by two changes those numerical values and does not change its equivalence kernel on the four visible inputs, since multiplication by two is injective on the nonnegative integers. [`_ow/one/gemini_03.md`](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/one/gemini_03.md) marks this pair `Obs_N = NO` because the tuples differ. The kernel does not differ. obstructs: reading the indicator separation as a consequence of the saying, and reading a change of numerical values as a change of kernel.
 
-**Lean / Rust / Receipt Pointers.** [`lean4/LaterDemand.lean`](lean4/LaterDemand.lean), theorem `every_binary_demand_factors_iff_injective`. Elaborated with `lean -DwarningAsError=true` on `leanprover/lean4:v4.33.0`. `#print axioms` reports `propext` and `Quot.sound`. No `sorry`. No `Classical.choice`. The file is not imported by [`lean4/One.lean`](lean4/One.lean), and the twelve-reading census is unchanged. The count pair and the scaled kernel are checked in [ANA-668-ALEPH/code/test_observation_construction.py](../ANA-668-ALEPH/code/test_observation_construction.py), test `test_hidden_bit_changes_counts_and_preserves_the_kernel`. The saying crate `code/one` was not extended.
+**Lean / Rust / Receipt Pointers.** Current owner:
+[`lean4/One/Core.lean`](lean4/One/Core.lean),
+`One.Kernel.every_binary_demand_factors_iff_injective` (the former standalone
+`lean4/LaterDemand.lean` was absorbed; `AlephIR.later_demand_absorbed` is the
+bridge). The historical standalone elaboration on `leanprover/lean4:v4.33.0`
+reported axioms `propext` and `Quot.sound`, no `sorry`, no
+`Classical.choice`; that receipt is not re-run here. The count pair and the
+scaled kernel are checked by the embedded test
+`test_hidden_bit_changes_counts_and_preserves_the_kernel` in
+[docs/observation_construction.py](docs/observation_construction.py).
 
 #### Assumptions that enter
 
@@ -428,23 +476,18 @@ lake env lean -DwarningAsError=true One.lean
 
 Exit 0. For each theorem in the `#print axioms` census — `nothing_follows`, `exposure_at_least`, `exposure_attained`, `fieldless_unique`, `fieldless_no_two_cases`, `fieldless_not_empty`, `fieldless_roundtrip`, `unit_roundtrip`, `numerals_not_fixed`, `reports_not_fixed`, `fieldless_no_irrefl_witness`, `continuation_not_fixed`, `host_check_selects_neither`, `fieldless_ledger_still_selects_neither`, `HostMark.token_unique`, `HostMark.no_two_cases`, `HostMark.presentation_not_empty` — the elaborator reported that the theorem does not depend on any axioms. No `sorry`. The list equalities are `rfl` in the same file. The names in Carried external statements are not in that census. `ONE-EXT-LATER` is not in it either.
 
-A separate file, from `lean4/`:
-
-```text
-lean -DwarningAsError=true LaterDemand.lean
-```
-
-Exit 0, with `-DwarningAsError=true`, on the same toolchain. `every_binary_demand_factors_iff_injective` and `scanFrom_found` depend on `propext` and `Quot.sound`. They do not depend on `Classical.choice`. No `sorry`. This file was not added to the saying census, and `One.lean` does not import it.
+Historical receipt (standalone file since absorbed into
+`lean4/One/Core.lean`): `lean -DwarningAsError=true LaterDemand.lean` exited 0
+on the same toolchain, with `every_binary_demand_factors_iff_injective` and
+`scanFrom_found` depending on `propext` and `Quot.sound` only. Not re-run
+against the current combined tree.
 
 No Lean or Cargo process was running before these checks. The package has no Lake dependencies (`lake-manifest.json` lists none). Aleph was not built.
 
-Rust, from the repository root:
-
-```text
-cargo test --offline --manifest-path atlas/papers/000_anomalon_cosmos/ANA-666-ONE/code/one/Cargo.toml
-```
-
-Exit 0. Crate `one_reading` 0.1.0, no dependencies. Seven library tests and one integration test passed. Zero failed.
+Historical Rust receipt (crate not in the current tree; downgraded, not
+current evidence): `cargo test --offline` on the former
+`ANA-666-ONE/code/one/Cargo.toml` exited 0; crate `one_reading` 0.1.0, no
+dependencies, seven library tests and one integration test passed.
 
 The Rust tests check the table, the grammar list, equality of fieldless values, the split between the constant numerals 0 and 1, the split between the two reports, rejection of an irreflexive pair, the split between staying and continuing, the ledger switches, and the existence of a function on `Consequence` that cannot be called.
 
@@ -470,13 +513,13 @@ authority_effect: "None"
 
 **Claim ledger:** [paper_claim_ledger.md](paper_claim_ledger.md).  
 **Change log:** [paper_change_log.md](paper_change_log.md).  
-**Development record:** [docs/](docs/).  
+**Development record:** `docs/` (historical contents largely retired; current tree keeps `observation_construction.py`, `merged_final.md`, and the oracle file whose custody is flagged in the audit).  
 **Library:** [`fm/lean/Aleph`](../../../../fm/lean/Aleph/README.md).  
 **Alignment register for ANA-000 through ANA-003:** [CANONICAL_ALEPH_ALIGNMENT.md](../CANONICAL_ALEPH_ALIGNMENT.md).
 
 Aleph, in this paper, is the Lean layer. The reusable mathematics for the cosmos papers lives in `fm/lean/Aleph`, and the aggregate import is `fm/lean/Aleph.lean`. This manuscript explains that layer. It does not own a second cosmos. Reading order is not a proof dependency. The earlier papers remain the accounts of their own bands: [cosmos index](../README.md).
 
-Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat is [ANA-667-ALEPH-IR](../ANA-667-ALEPH-IR/paper.md), the Python package `omega_engine_one_aleph_ir`, and the Rust package `src/aleph/ir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
+Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat was ANA-667-ALEPH-IR (consolidated into Part III of this paper; no such directory in the current tree), the Python package `omega_engine_one_aleph_ir`, and the Rust package `src/aleph/ir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
 
 #### 1. How this draft was checked
 
@@ -608,7 +651,7 @@ Each claim below uses the five fields of an active claim. Status names in the le
 1. **Statement.** `realized_fiber_decode_iff` says a demand factors through the quotient of source elements identified by `pi` if and only if `pi a = pi b` implies `need a = need b`. The decoder in that statement has type `RealizedReportFiber pi → Q`. `Factors` asks for a map `R → Q`.
 2. **Holds On (Terms).** The report kernel whose relation is `pi a = pi b`, and the positive fiber-constancy hypothesis.
 3. **Discharges / Extends.** ALEPH-C03. The positive half is `demand_descends_to_realized_fibers`, by `Quotient.lift`.
-4. **Counterexamples / Excluded Scope.** `countermodel:` a value of `R` that is not `pi a` for any `a` is outside that quotient, so fiber constancy does not choose it. A paper reading of the definition, not a named library theorem: absence of an `O` pair is `pi a = pi b → ¬¬ (need a = need b)`. The biconditional that was opened uses the positive implication. `obstructs:` promoting fiber constancy to a total decoder on all of `R`, and promoting the double-negation reading to a compiled theorem.
+4. **Counterexamples / Excluded Scope.** `countermodel:` a value of `R` that is not `pi a` for any `a` is outside that quotient, so fiber constancy does not choose it. Uniqueness is exactly as strong as the factorization equation: any two total decoders agree on the realized image `im pi`, and off-image values are free subject to the codomain — extensions correspond to arbitrary maps `R \ im pi → Q`. So a total decoder (when one exists) is unique iff `pi` is surjective **or** `Q` is a subsingleton: with `pi : Unit → Bool` constant `true` and `Q = Unit`, the total decoder is unique despite the unrealized report `false`. Off-image freedom implies non-uniqueness only when some off-image value exists and `Q` has two distinct elements. A paper reading of the definition, not a named library theorem: absence of an `O` pair is `pi a = pi b → ¬¬ (need a = need b)`. The biconditional that was opened uses the positive implication. `obstructs:` promoting fiber constancy to a total decoder on all of `R`, and promoting the double-negation reading to a compiled theorem.
 5. **Lean / Rust / Receipt Pointers.** Same file, `demand_descends_to_realized_fibers` and `realized_fiber_decode_iff`. No Lake replay.
 
 ##### ALEPH-C05. The joint report separates what it retains
@@ -649,7 +692,7 @@ Each claim below uses the five fields of an active claim. Status names in the le
 2. **Holds On (Terms).** The oriented edges, `d0`, `period`, and cochain equality, as the file header states.
 3. **Discharges / Extends.** The library README's sentence that this file does not state an H¹ class.
 4. **Counterexamples / Excluded Scope.** `countermodel:` the README records `nonzero_period_not_exact` for `twistedOneCochain`, a cochain of nonzero period that is not exact. `obstructs:` reading period zero on this one cycle as a cohomology class, or as exactness for a longer cycle. The moved note's argument that an oriented cycle of length `n ≥ 1` is exact exactly when its period is zero stays a note argument. Exactness past one cycle stays open there.
-5. **Lean / Rust / Receipt Pointers.** `fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean`, `exact_iff_period_zero`. The note is [docs/aleph_developed.md](docs/aleph_developed.md) §10 and §14.
+5. **Lean / Rust / Receipt Pointers.** `fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean`, `exact_iff_period_zero`. The note was `docs/aleph_developed.md` §10 and §14 (historical; not in the current tree).
 
 ##### ALEPH-C10. One deletion is an obstruction for the scalar maximum
 
@@ -669,7 +712,7 @@ Each claim below uses the five fields of an active claim. Status names in the le
 2. **Holds On (Terms).** A supplied set of inputs, a supplied answer of a test at an input, and a closure operator generated by \(\Omega\). The witness fixes the inputs as \(\mathbb N_0^3\). The constructors are \(0\), \(1=(1,1,1)\), componentwise addition, and componentwise multiplication. The numerical answer is \(N_r(f)=f\cdot r\). The existence answer is \(B_r(f)=[f\cdot r>0]\).
 3. **Discharges / Extends.** ALEPH-C04 asks when a demand decodes from a report. This claim asks when that success is the same fact as an admitted construction of the test. `factors_iff_recoverable_and_nonempty_of_nonempty_report` stays the `Factors` boundary in `FiberWidth`. It is not restated, and it is not counted again.
 4. **Counterexamples / Excluded Scope.** The witness below separates the two inclusions. `obstructs:` reading a rational decoder, or a Boolean function of existence bits, as a construction from \(0,1,+,\odot\). This pass does not add a characteristic-wide canonicality dichotomy. It does not give the odd switching class on the four-cycle a dihedrally invariant representative, and it does not change `fm/lean/NormalForms/SwitchingNormalForm.lean`, whose normalizer takes a supplied forest. Subtraction is not an admitted constructor. A cap need not preserve it: truncating at \(2\) sends both \(2\) and \(3\) to \(2\), while \(2-1\) and \(3-1\) truncate to different values. A Hermite normal form for a language that admits subtraction is a separate extension.
-5. **Lean / Rust / Receipt Pointers.** No new declaration in `fm/lean/Aleph`. `lake build` of the library was not run. The finite procedure and the witness are [code/observation_construction.py](code/observation_construction.py), checked by [code/test_observation_construction.py](code/test_observation_construction.py).
+5. **Lean / Rust / Receipt Pointers.** No new declaration in `fm/lean/Aleph`. `lake build` of the library was not run. The finite procedure and the witness are [docs/observation_construction.py](docs/observation_construction.py), checked by [docs/test_observation_construction.py](docs/test_observation_construction.py). The six original `test_*` functions were concatenated into the module file, which therefore did not parse as committed (mid-file `__future__` import, self-import); the final repair splits implementation and tests, removes the misplaced `__future__`/self-import, and adds three degenerate tests (empty/zero RREF, empty width, constant readouts): 9/9 pass run directly, `py_compile` exit 0 (pytest not installed in the checking environment).
 
 On \(\mathbb N_0^3\), numerical recovery and existence recovery have exact descriptions. The numerical answer to \(r\) is a function of the numerical answers to \(A\) exactly when \(r\) lies in the rational span of \(A\). If it does, each coordinate of the answer is a rational combination of those readings. If it does not, some integer vector is orthogonal to every test in \(A\) and not to \(r\), and the positive and negative parts of that vector are two inputs in \(\mathbb N_0^3\). The existence answer to \(r\) is a function of the existence answers to \(A\) exactly when the support of \(r\) is a union of supports of tests in \(A\), allowing the empty union. A nonnegative vector meets a coordinate set exactly by meeting its members, and the standard basis vector of one coordinate separates distinct supports.
 
@@ -707,15 +750,15 @@ Acceptance item 14.3 is not complete. ALEPH-C14 is not an identification of the 
 
 #### 6. The moved development record
 
-The contents of `_ow/aleph` now live in [docs/](docs/). The empty directory `_ow/aleph` was left in place. Relative links of the form `archive/...` still resolve beside `aleph_developed.md`.
+The contents of `_ow/aleph` were moved into `docs/`; most of that record has since been retired from the current tree, so the table below is a historical inventory, not live links.
 
 | File | Role |
 | --- | --- |
-| [docs/aleph_developed.md](docs/aleph_developed.md) | §§1–16. Woland solutions, GLM synthesis, criterion algebra read once, responses, and the discipline rule. |
-| [docs/glm_developed.md](docs/glm_developed.md) | GLM-only pass. |
-| [docs/aleph_prompts.md](docs/aleph_prompts.md), [docs/glm_prompts.md](docs/glm_prompts.md) | Retired prompt ledgers. One prompt still asks for the text of `canonicalLabels_eq_iff`. |
-| [docs/responses_aleph.md](docs/responses_aleph.md), [docs/responses_glm.md](docs/responses_glm.md) | Source responses. They were not compiled here. |
-| [docs/archive/](docs/archive/) | Manifests, transcripts, the criterion algebra, Lean witnesses, the GLM package, and the historical GLM lake receipt. |
+| `docs/aleph_developed.md` (historical; not in the current tree) | §§1–16. Woland solutions, GLM synthesis, criterion algebra read once, responses, and the discipline rule. |
+| `docs/glm_developed.md` (historical; not in the current tree) | GLM-only pass. |
+| `docs/aleph_prompts.md` (historical; not in the current tree), `docs/glm_prompts.md` (historical; not in the current tree) | Retired prompt ledgers. One prompt still asks for the text of `canonicalLabels_eq_iff`. |
+| `docs/responses_aleph.md` (historical; not in the current tree), `docs/responses_glm.md` (historical; not in the current tree) | Source responses. They were not compiled here. |
+| `docs/archive/` (historical; not in the current tree) | Manifests, transcripts, the criterion algebra, Lean witnesses, the GLM package, and the historical GLM lake receipt. |
 
 Evidence labels inside those notes stay as written. Excerpt means archived Lean whose build was not rerun. Receipt means the GLM lake receipt text, not a rerun. Argument means a proof written in the note. Supplied means uncompiled text. Cited means an owner that is not in the vendored package. Open stays open.
 
@@ -725,7 +768,7 @@ Evidence labels inside those notes stay as written. Excerpt means archived Lean 
 2. **Holds On (Terms).** The predicates as named in `docs/archive/archive_aleph/src-20261213-015-wit-aleph-canonical.lean`, and the frames those predicates quantify over.
 3. **Discharges / Extends.** Nothing in the Aleph aggregate. A search of `fm/lean/Aleph` for `orderRespecting` found no match.
 4. **Counterexamples / Excluded Scope.** `countermodel:` `directedR` satisfies K1 and K3 and fails K2. `nontransR` satisfies K1 and K2 and fails K3. The coarsest reading satisfies K1–K3 and fails K4a. `obstructs:` treating K7 as mere order preservation, treating the seven rows as independent, and promoting the archived witness to a theorem of `fm/lean/Aleph.lean`.
-5. **Lean / Rust / Receipt Pointers.** [docs/aleph_developed.md](docs/aleph_developed.md) §2, label Argument for the collapse and Excerpt for the named countermodels. The witness file was not typechecked in this pass.
+5. **Lean / Rust / Receipt Pointers.** `docs/aleph_developed.md` (historical; not in the current tree) §2, label Argument for the collapse and Excerpt for the named countermodels. The witness file was not typechecked in this pass.
 
 ##### ALEPH-C12. Rows the alignment register leaves open stay open
 
@@ -764,7 +807,7 @@ The decisions below specify the design. Slice 0, the five-path component boundar
 
 Take two module paths, one with components `[A, "B.C"]` and one with components `[A, B, C]`. Flattening components with a dot displays both as `A.B.C`. Now ask for the displayed name of the parent. The first yields `A` and the second yields `A.B`. Any function of the flattened string alone must return the same answer on both. That proves a component boundary matters to this consumer.
 
-The five-state fixture adds the empty path, `[A]` and `[A,B]`, with parent fixing the empty path. Flattening initially gives four classes. The two paths above constitute the sole ambiguous pair. Splitting it leaves five singleton classes, so parent descends and no further split is possible. This is a proof on five inputs. Moving to a Lean module resolver requires a separate check of quoted components, package identity, search paths and ambiguous imports. The supplied [ir_2.md](docs/aleph_ir_notes.md#source-ir-2) reports the finite checker result. A later slice should replay it and exhibit a real resolution or invalidation decision repaired by preserving that boundary.
+The five-state fixture adds the empty path, `[A]` and `[A,B]`, with parent fixing the empty path. Flattening initially gives four classes. The two paths above constitute the sole ambiguous pair. Splitting it leaves five singleton classes, so parent descends and no further split is possible. This is a proof on five inputs. Moving to a Lean module resolver requires a separate check of quoted components, package identity, search paths and ambiguous imports. The supplied `ir_2.md` (historical IR notes; not in the current tree) reports the finite checker result. A later slice should replay it and exhibit a real resolution or invalidation decision repaired by preserving that boundary.
 
 **Theorem on fixed terms (paper proof).** Give one participant a carrier $X$, an observation $O$ comprising the report and protected readouts, and admitted deterministic total operations $G$ on that carrier. Include the empty word. Define
 
@@ -779,7 +822,7 @@ Keep types, observers and equality conventions in the terms. For partial operati
 
 #### B1. Preserve the paste as a sketch
 
-Choose the rewrite path. Keep the pasted crate in [ideas.md](docs/aleph_ir_notes.md#source-ideas) as design history. A future implementation can reuse an algorithm or a test vector after checking it against B2 and B5. Compiling an unchanged copy first adds no evidence about the chosen contract. The verification notice records an arithmetic check of logarithm constants and no executed `cargo test`. The pilot's Lean results belong to a different artifact. The first Rust test claim must name the actual revision, command, toolchain, tests discovered, exit and failures of the rewritten crate.
+Choose the rewrite path. Keep the pasted crate in `ideas.md` (historical IR notes; not in the current tree) as design history. A future implementation can reuse an algorithm or a test vector after checking it against B2 and B5. Compiling an unchanged copy first adds no evidence about the chosen contract. The verification notice records an arithmetic check of logarithm constants and no executed `cargo test`. The pilot's Lean results belong to a different artifact. The first Rust test claim must name the actual revision, command, toolchain, tests discovered, exit and failures of the rewritten crate.
 
 #### B2. One versioned wire contract
 
@@ -884,11 +927,11 @@ Record each import leaving the shard, including bare `Mathlib` and every `Mathli
 | 6. Scale by evidence depth | Start with one complete declaration, then a representative 500-source shard, accessible Aleph families and disjoint Math families as their roots become available. Reconcile tracked paths, blobs, modules, declarations and missing bytes. Count every declaration independently at inventoried, dependency-resolved, typed, recognized, verified, absorbed and reused depth. Record the denominator and remainder at each depth. |
 | 7. Freeze for prospective intake | Before the next 20,000 files, freeze engine, schemas, root and split manifests, budgets, baselines and metrics. Rehearse interruption, rollback, no-op replay, renamed or changed dependencies and adding a root. Compare incremental output to a clean run. Score the new families before adaptation. Report verified reuse, false promotions, abstentions, misses, elapsed time, peak memory, persistent bytes and cost per checked reuse. |
 
-The existing pilot in [ir_0.md](docs/aleph_ir_notes.md#source-ir-0) reports 32 Aleph and seven Math files, 2,415 declarations and 29 candidate pairs. Twelve pairs were definitionally equal, one more logically equivalent, one separated by counterexample, and 15 remained unresolved. Seven of the twelve definitional equalities had different expression trees. Those are historical pilot measurements. The review's 190,791 tracked Math source paths at the reference revision are a tree count. Neither supplies a training-node count or an observed savings rate.
+The existing pilot in `ir_0.md` (historical IR notes; not in the current tree) reports 32 Aleph and seven Math files, 2,415 declarations and 29 candidate pairs. Twelve pairs were definitionally equal, one more logically equivalent, one separated by counterexample, and 15 remained unresolved. Seven of the twelve definitional equalities had different expression trees. Those are historical pilot measurements. The review's 190,791 tracked Math source paths at the reference revision are a tree count. Neither supplies a training-node count or an observed savings rate.
 
 **Four discovery experiments.** A recovers known append and marked-partition results and checks a separator visible only after composition. B is guided Hadamard transfer. An independent entrant freezes symbolic derivation, competing candidates, all predicted fibres for moduli 2–12, revision and digest before any exhaustive comparison or access to the answer key. Compare fibres modulo relabelling and keep every surprise. **Provenance disclosure:** the authoring session opened the supplied oracle before a prediction freeze. It produced no predictions and did not execute the oracle. Exclude this session from blind discovery credit; give a fresh entrant only the public problem and inputs. C freezes a selection rule and search budget, mines an unnamed consumer, records a baseline miss and checked repair, and tests reuse on an independent family. D attacks the construction rule. For lawful answer sets `{p}, {p,q}, {q}`, the middle state may join either end; the two coarsenings are incomparable. For `{p,q}, {q,r}, {r,p}`, every pair admits a common answer and the triple admits none. Deterministic continuation equivalence and lawful selection have different hypotheses.
 
-The proposed **Mathlib ablation suites** are a separate future benchmark: A for Galois and closure structures, B for the algebraic hierarchy, C for filters across domains and D for obstruction and refusal controls. Their labels are independent of the four discovery experiments. Pin the supplied root, align gold labels, specify observable traces and budget, audit leakage and count the shard before scoring. The resource estimates and pass bars in [ideas.md](docs/aleph_ir_notes.md#source-ideas) remain forecasts.
+The proposed **Mathlib ablation suites** are a separate future benchmark: A for Galois and closure structures, B for the algebraic hierarchy, C for filters across domains and D for obstruction and refusal controls. Their labels are independent of the four discovery experiments. Pin the supplied root, align gold labels, specify observable traces and budget, audit leakage and count the shard before scoring. The resource estimates and pass bars in `ideas.md` (historical IR notes; not in the current tree) remain forecasts.
 
 **Receipt for a substantive result.** Give the revision and environment, source declaration and typed demand, original report, separating inputs and continuation, replay command and exit, repair and old-report decoder, attempted erasures, remaining merges, second consumer, source remainder and measured cost. Distinguish PROVED, FINITELY CHECKED, MEASURED, CONJECTURED, REFUTED and OPEN. Distinguish verified transport from independent reconstruction by auditing transitive dependencies, and record axiom dependencies for Lean claims. At a checkpoint record the last completed shard, first open obligation and exact resume command.
 
@@ -993,7 +1036,7 @@ obstructs: These four `.olean` files obstruct a claim about the other Aleph Lean
 
 **Result.** These are three distinct checks. For instance, on three coordinates the doubled basis recovers numerical profiles but cannot generate the middle unit vector with constants, addition and multiplication. On component paths, the same printed name can have two different printed parents. A successful repair needs a term in the specified language or a permitted extension together with its witness.
 
-**Evidence.** [Core](lean4/One/Core.lean) covers report kernels and unary words. [Aleph](lean4/One/Aleph.lean) covers future agreement, parity, capped construction, chains and enumeration. [Consolidation](lean4/One/Consolidation.lean) supplies the remaining proofs and the tests below. [One.lean](lean4/One.lean) imports them and requests the axiom dependencies. The original [replay record](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/README.md) applies to the six standalone sources. The combined build awaits Lean 4.33.0 verification.
+**Evidence.** [Core](lean4/One/Core.lean) covers report kernels and unary words. [Aleph](lean4/One/Aleph.lean) covers future agreement, parity, capped construction, chains and enumeration. [Consolidation](lean4/One/Consolidation.lean) supplies the remaining proofs and the tests below. [One.lean](lean4/One.lean) imports them and requests the axiom dependencies. The original [replay record](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/README.md) applies to the six standalone sources. The combined build was verified 2026-12-17 on a local mirror of the package (see Differential audit); repo CI replay remains separate.
 
 **Limit.** Proof sketches below retain the source identifiers. Only named Lean declarations specify the formal scope. A finite replay checks its listed inputs. It does not prove an enumeration formula for all sizes or derive a carrier from One.
 
@@ -1016,9 +1059,9 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 #### Recovery
 
-**D01 Proof** (ANA-668 C03–05). For functions p,q on X, q decodes on im p iff ker p ⊆ ker q. Necessity is substitution, sufficiency assigns the unique answer on each realized fiber. In classical sets a total decoder additionally needs surjectivity or an inhabited answer type (use a default, or evaluate an existing decoder off-image). Empty → Unit with answer Empty separates them. The joint report has the greatest kernel retaining both. [LaterDemand](lean4/One/Core.lean) treats finite codes and Boolean demands. Every such demand factors exactly for injective codes, since a singleton indicator exposes any collision. For finite nonempty X, supplementing p to recover x needs exactly max fiber size many auxiliary labels among fixed-alphabet side channels, by injectivity per fiber and reuse across fibers.
+**D01 Proof** (ANA-668 C03–05). For functions p,q on X, q decodes on im p iff ker p ⊆ ker q. Necessity is substitution, sufficiency assigns the unique answer on each realized fiber. In classical sets a total decoder additionally needs surjectivity or an inhabited answer type (use a default, or evaluate an existing decoder off-image). Empty → Unit with answer Empty separates them. Uniqueness: factorization determines a decoder exactly on `im p`; off-image it is arbitrary subject to the answer type, so (given existence) the total decoder is unique iff `p` is surjective or the answer type is a subsingleton — e.g. constant `true : Unit → Bool` with answer `Unit` has a unique total decoder although `false` is unrealized. Five levels stay distinct: (1) kernel inclusion / fiber constancy, (2) realized-image decoder (existence equivalent to (1), but a function on the quotient, unique outright), (3) total decoder on all reports, (4) admitted decoder (a total decoder a stated policy accepts), (5) reconstruction/lift (recovering source or literals, e.g. a section — strictly more than answering one demand). Separations: (2)≠(3) by Empty→Unit/Empty, (3)≠(4) and (4)≠unique by policy countermodels (DA-03), (3)≠(5) since answering a demand need not recover the source. The joint report has the greatest kernel retaining both. [LaterDemand](lean4/One/Core.lean) treats finite codes and Boolean demands. Every such demand factors exactly for injective codes, since a singleton indicator exposes any collision. For finite nonempty X, supplementing p to recover x needs exactly max fiber size many auxiliary labels among fixed-alphabet side channels, by injectivity per fiber and reuse across fibers.
 
-**D02 Proof** (CMP-008, [criterion and mergeFeasible](lean4/One/Aleph.lean) for totalized steps). For deterministic partial actions with visible failure, extend by an absorbing failure with a distinct label. Intersect kernels of all protected readouts after all words including empty. Prefixing gives stability. Induction puts every stable refinement inside this relation. On finite X split first by outputs then successor blocks until stationary. Each strict round adds a block, and induction identifies round k with words through length k. The limit is independent of splitting order if every outstanding split is eventually made. Required mergers must lie inside the limit and a cap on realized labels must cover its index. These conditions suffice when arbitrary class coding is allowed. The five [IR paths](lean4/ComponentBoundary.lean) have four displays and five stable classes. Parent distinguishes [A,"B.C"] from [A,B,C]. No claim about all resolvers.
+**D02 Proof** (CMP-008, [criterion and mergeFeasible](lean4/One/Aleph.lean) for totalized steps). For deterministic partial actions with visible failure, extend by an absorbing failure with a distinct label. Intersect kernels of all protected readouts after all words including empty — an intersection over observations, i.e. the kernel of the future-profile map, not an intersection over candidate stable equivalences, which would give the finest rather than the greatest relation (see the finite-future-kernels section and `One.Future.futureReport_greatest_five`). Prefixing gives stability. Induction puts every stable refinement inside this relation. On finite X split first by outputs then successor blocks until stationary. Each strict round adds a block, and induction identifies round k with words through length k. The limit is independent of splitting order if every outstanding split is eventually made. Required mergers must lie inside the limit and a cap on realized labels must cover its index. These conditions suffice when arbitrary class coding is allowed. The five [IR paths](lean4/ComponentBoundary.lean) have four displays and five stable classes. Parent distinguishes [A,"B.C"] from [A,B,C]. No claim about all resolvers.
 
 **D03 Proof.** For finite moves preserving evaluation, the invariant distinguishes undirected components iff the number of realized outputs equals the component count (surjection of finite sets). Linear evaluation modulo translations by im d needs kernel exactly im d, equivalently vanishing there and rank equal to codimension. Neither test chooses an equivariant representative or proves directed termination. A stable report admits a quotient action by applying each update to any representative. Agreement of raw reports alone fails this check.
 
@@ -1135,3 +1178,95 @@ For the present experiments the required goals are explicit semantics, faithful 
 ### Source and open questions
 
 The [review](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/001_review_and_disposition.md) and [126-row source map](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/005_provenance.tsv) preserve the earlier evidence. The [terms](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/RESEARCH_CONTRACT.md), [mathematical spine](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/000_mathematical_spine.md) and [counterexamples](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/002_obstructions.md) fix the original scope. The [twenty targets](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/003_frontier_dag.md) and [three assignments](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/004_next_three_prompts.md) record the research agenda at consolidation. T01 still needs explicit bounds on legal representatives and T02 still needs exhaustive ambient-size classifications. T03 above concerns only the five named paths.
+
+## Differential audit (2026-12-17)
+
+Independent review of Astra's reconstruction against nine supplied attachments
+(Aleph.md, Aleph.patch = PR #1499, receipt/Replay, PFP016Audit, gemini,
+gemini_alpha_ir, fugu, merged_aleph). Full ledger: `DIFFERENTIAL_AUDIT.md`.
+New verified Lean: `lean4/One/DifferentialAudit/` (core-only, Lean 4.33.0,
+no sorry/new axioms; imports the `One.Core`/`One.Aleph`/`One.Future`/
+`One.LocalCuts` owners rather than duplicating them, and is imported by
+`lean4/One.lean`). Final-repair receipt (2026-12-17, local mirror of the package with the
+staged modules overlaid; not a repo CI run, not pushed): `lake build One`
+exit 0 at pinned Lean 4.33.0 (12 linter warnings, 11 in `One/Future.lean`,
+no errors), 139 `#print axioms` principals in `One.lean` depend only on
+subsets of {propext, Classical.choice, Quot.sound}, no `sorryAx`. This
+supersedes the earlier 132-principal receipt; the stale
+`kernel_agreement` principal (theorem re-owned as
+`kernel_retains_no_obstruction`) is repaired in the same pass. This also discharges
+the pinned 4.33.0 replay for SG-AIR-01/02 (`AlephIR.SymbolGame.*`, axiom-free);
+SG-AIR-03 (ANA-051 `GrammarRewriting.lean`, outside this package) remains
+4.35.0-only. Python: finite-model tests pass 8/8 (run directly; pytest not
+installed in the checking environment); `docs/observation_construction.py`
+is split from `docs/test_observation_construction.py` and its 9 tests
+pass run directly (see ALEPH-C14). PR #1499 is already merged; the patch was
+not re-applied. `experiments/alephir/` is absent from main `a66b2e00`, so its
+receipt (pinned at PR #1499 head `5434b4cd`) is historical provenance, not
+authority for current source.
+
+The audit results sit on the spine stated at the front of this paper:
+
+```text
+Witnessed distinction (equal report, unequal demand)
+  -> Demand fixed -> Kernel inclusion / joint refinement
+  -> Stable future kernel N_T(q)   [label, report, refusal, exact cost]
+  -> Normalization (finite bound d = |X| - |im q|; strict refinements,
+  |   detection iterate, distinguishing length are distinct quantities)
+  -> Separating continuation (shortest, minimality-certified;
+  |   countdown sharpness at d, none at d-1;
+  |   joint law N_T(jointList qs) = N_T(const) ∩ ⋂ N_T(q), empty family
+  |   is the constant-demand kernel, not total)
+  -> Admitted reconstruction (realized / total / admitted decoding are
+  |   distinct levels; uniqueness holds on the realized image, off-image
+  |   freedom is codomain-dependent — a subsingleton answer type makes a
+  |   total decoder unique even with unrealized reports)
+  -> Lift or typed refusal (repair / certified exhaustion relative to a
+      declared algebra / refusal; zero budget is pending, not exhaustion;
+      a receipt is never authority)
+```
+
+Two boundaries guard the ends of the chain. Beside lift/forget:
+unrestricted rewriting reachability collapses — with removal and
+identification admitted, any nonempty state reaches any nonempty state, so
+no obstruction persists; persistence is bought by refusal/permission terms,
+not by lift-and-forget alone, and colliding writing is not identification.
+Beside normal-form existence: maximal is not greatest (incomparable maximal
+separating congruences, DA-07), conditional uniqueness/routing (GBQNF/DHNF)
+is not existence, and the gemini N1 RREF module neither elaborates on
+4.33.0 (17 errors) nor excludes ragged matrices — certificate structure is
+not an algorithm. A canonical kernel remains an observational quotient, not
+a reconstruction: identical kernels coexist with different values,
+operations, sum/product structure, literals, and authority. Physics
+boundaries unchanged: CHSH ≤ 2 only under a positive joint law, PR box = 4,
+no Tsirelson/Hilbert derivation without added Terms. Strongest results, and what they buy an IR below Lean: (1) unconditional
+greatest stable kernel and heterogeneous joint law
+(`One.Future.mergeable_greatest`, `futureReport_greatest_five`, `exists_coarsestWitness`,
+`mergeable_hetFamily`) — a canonical quotient for a demand family with no
+encoding into a common codomain; (2) shortest separating word with
+minimality certificate and three distinct sharp quantities
+(`extractSep_minimal`, `countdown_three_quantities`) — minimal witnesses,
+with splitting steps, detection horizon, and distinguishing length not
+conflated; (3) reachability collapse versus the weakest persistence
+restriction (`unrestricted_reach_iff`, `weakest_restriction`,
+`refusedReach_carries_apart`) — refusal terms are load-bearing and the
+maximal permissive restriction is characterized, not guessed; (4) maximal
+is not greatest and no equivariant representative exists
+(`sep_no_common_upper_bound`, `maximal_vs_greatest_contract`, `no_largest`,
+`no_natural_representative`) — canonicalization needs a stated demand and
+family, it is not free; (5) certificate, admission, and authority are
+separate layers (`verifyRREF_sound`, `admitted_id_iff_paid`,
+`receipt_never_authority`) — a checker accepting a shape establishes neither
+uniqueness, nor admission, nor authority. Open: repo CI replay of the
+combined build (the receipt above is a local mirror; `pr-fast` failure from
+stale `anomalon.omega_engine…pr_fast_gate` / `omega_engine/crates_rs` paths
+is pre-existing and unrelated; verified only from workflow text in the
+local mirror, absence on current main not re-verified), SG-AIR-03 pinned
+replay, RREF uniqueness under the full contract — the truncated
+row-space invariant is now proved (`spanW_rowEquivalent`); the exact
+remaining obligation is the pure shape lemma
+`RREFUniquenessObligation`, and checker completeness, certificate
+existence and production remain separate unproved obligations —
+fm/lean owner aliasing if that package becomes a dependency, the
+11 `One/Future.lean` linter warnings,
+per-mechanism sub-Mark independence models.
