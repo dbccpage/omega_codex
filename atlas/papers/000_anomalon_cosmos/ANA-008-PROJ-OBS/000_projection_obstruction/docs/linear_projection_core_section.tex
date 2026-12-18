@@ -19,7 +19,12 @@ $L=-i[H,\cdot]$ (skew-adjoint for the Hilbert--Schmidt inner product).
 
 \paragraph{Setup.} $\mathcal H$ finite-dimensional, $P^*=P=P^2$, $Q=I-P$,
 $H^*=H$, blocks $A=PHP$, $B=PHQ$, $B^*=QHP$, $C=QHQ$, leakage
-$\ell=\|QHP\|$, $\ell_{\mathrm{HS}}=\|QHP\|_{\mathrm{HS}}$, $h=\|H\|$.
+$\ell=\|QHP\|$ (operator; $\ell^2$ = largest squared singular value of
+$B=PHQ$), $\ell_{\mathrm{HS}}=\|QHP\|_{\mathrm{HS}}$
+($\ell_{\mathrm{HS}}^2=\operatorname{tr}(BB^*)$ = sum of squared singular
+values; equality $\ell_{\mathrm{HS}}=\ell$ iff leakage rank $\le1$),
+$h=\|H\|$.  Lean proves the Gram star identity $PHQHP=(QHP)^*(QHP)$ only;
+positivity/norm identities are written analytic facts.
 
 \begin{theorem}[LPC-1: blocks, invariance, commutation]
 $H=A+B+B^*+C$; $(PHQ)^*=QHP$; $[P,H]=PHQ-QHP$ (the last for arbitrary $P$,
@@ -35,7 +40,10 @@ same $H$) the two invariances are independent.  [Lean:
 
 \begin{theorem}[LPC-2: second-order defect]
 $D(t):=Pe^{-itH}P-e^{-itPHP}P=-\frac{t^2}{2}PHQHP+R(t)$ with
-$\|R(t)\|\le \ell^2h|t|^3/2$; $PHQHP=BB^*\succeq0$,
+$\|R(t)\|\le \ell^2(\|A\|+\|C\|+h)|t|^3/6\le\ell^2h|t|^3/2$,
+$\|R(t)\|_1\le\ell_{\mathrm{HS}}^2(\|A\|+\|C\|+h)|t|^3/6$,
+$\|R(t)\|_{\mathrm{HS}}\le\ell\ell_{\mathrm{HS}}(\|A\|+\|C\|+h)|t|^3/6$;
+$PHQHP=BB^*\succeq0$,
 $\|PHQHP\|=\ell^2$, $\operatorname{tr}(PHQHP)=\ell_{\mathrm{HS}}^2$.
 Hence
 \[
@@ -50,8 +58,13 @@ The $t^3$ coefficient is $\frac{i}{6}(ABB^*+BB^*A+BCB^*)$.
 $PH^2P=(PHP)^2+PHQHP$ (insert $I=P+Q$); bounds from
 $D(t)\psi=-\int_0^t\!\!\int_0^s e^{-i(t-s)A}Be^{-i(s-r)C}B^*Pe^{-irH}\psi
 \,dr\,ds$ ($\psi\in\operatorname{ran}P$), telescoping the integrand
-against $BB^*\psi$; trace norm via
-$\|BX\|_1\le\|B\|_{\mathrm{HS}}\|X\|_{\mathrm{HS}}$.  Upper bounds are
+against $BB^*\psi$ in each norm (trace via
+$\|BX\|_1\le\|B\|_{\mathrm{HS}}\|X\|_{\mathrm{HS}}$, HS via
+$\|BX\|_{\mathrm{HS}}\le\|B\|\|X\|_{\mathrm{HS}}$); no
+$\ell\ell_{\mathrm{HS}}$ HS lower bound (leading HS term is
+$\frac{t^2}{2}\|BB^*\|_{\mathrm{HS}}$); $\min(2,\cdot)$ is
+operator-norm-specific.  Analytic bounds are written, not Lean-mechanized;
+Python checks coefficients/examples exactly.  Upper bounds are
 universal; lower bounds are short-time only (no positive lower bound in
 terms of $(\ell,t)$ at large $t$: Example LPC-3 has $D(2\pi)=0$,
 $\ell=1$).  $\ell=0\iff D\equiv0\iff[P,H]=0$.
@@ -59,10 +72,11 @@ $\ell=1$).  $\ell=0\iff D\equiv0\iff[P,H]=0$.
 \begin{example}[LPC-3: sharpness]
 $H=X$, $P=\operatorname{diag}(1,0)$: $\ell=\ell_{\mathrm{HS}}=h=1$,
 $D(t)=(\cos t-1)P$, leakage probability $\sin^2t$.  The constant
-$\frac12$ in LPC-2 is sharp in operator, trace, and HS norm.  The $t^3$
-remainder constant is not sharp in general
-($H=\bigl(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\bigr)$: $t^3$
-coefficient exactly $\frac{i}{3}E_{11}$, bound $\ell^2h/2>4/5$).
+$\frac12$ in LPC-2 is sharp in operator, trace, and HS norm (coinciding
+here only by rank one).  The $t^3$ remainder bound is not attained on
+$H=\bigl(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\bigr)$ ($t^3$
+coefficient exactly $\frac{i}{3}E_{11}$, bound $\ell^2h/2>4/5$); global
+optimality of the remainder constant is open.
 \end{example}
 
 \begin{proposition}[LPC-4: leakage and repeated projection]
@@ -70,21 +84,28 @@ Unit $\psi\in\operatorname{ran}P$:
 $p(t)=\|Qe^{-itH}\psi\|^2\le\min(1,\ell^2t^2)$,
 $|p(t)-t^2\|QHP\psi\|^2|\le2\ell^2h|t|^3+\ell^2h^2t^4$,
 $\|Qe^{-itH}\psi\|\ge|t|\|QHP\psi\|-\min(\ell h,\frac12h^2)t^2$.
-Repeated projection: $\|(Pe^{-i\tau H}P)^n-e^{-itPHP}P\|\le\ell^2t^2/(2n)$,
-$\tau=t/n$, sharp by Example LPC-3 ($1-\cos(t/n)^n\sim t^2/(2n)$); no
+Repeated projection ($n\ge1$): $\|(Pe^{-i\tau H}P)^n-e^{-itPHP}P\|\le\ell^2t^2/(2n)$,
+$\tau=t/n$ ($Y^n=e^{-itA}P$ since $P$ commutes with $A$), sharp by Example
+LPC-3 ($1-\cos(t/n)^n\sim t^2/(2n)$ as $n\to\infty$, written limit; exact
+finite-$n$ series checks in Python); no
 lower bound in terms of $(\ell,t,n)$ alone ($t=n\pi$, $n$ even: defect
 $0$, $\ell=1$).
 \end{proposition}
 
 \begin{proposition}[LPC-5: tensor products]
-$P=P_1\otimes P_2$, $H=H_1\otimes I+I\otimes H_2$:
+$P=P_1\otimes P_2$ ($P_1,P_2$ nonzero for the operator formula),
+$H=H_1\otimes I+I\otimes H_2$:
 $QHP=Q_1H_1P_1\otimes P_2+P_1\otimes Q_2H_2P_2$,
 $BB^*=B_1B_1^*\otimes P_2+P_1\otimes B_2B_2^*$,
 $\ell^2=\ell_1^2+\ell_2^2$,
 $\ell_{\mathrm{HS}}^2=\ell_{1,\mathrm{HS}}^2\operatorname{rank}P_2
-+\operatorname{rank}P_1\,\ell_{2,\mathrm{HS}}^2$; product-state leakage
-norms squared add.  For $P=P_1\otimes I$, $H=H_1\otimes H_2$:
-$QHP=(Q_1H_1P_1)\otimes H_2$, $\ell=\ell_1\|H_2\|$.
++\operatorname{rank}P_1\,\ell_{2,\mathrm{HS}}^2$ (operator quadrature vs
+HS rank weights: not interchangeable); unit product-state leakage norms
+squared add.  Edge $P_1=0$: $\ell=0$ even if $\ell_2>0$, quadrature needs
+nonzero factors (HS/$BB^*$ formulae survive).  For $P=P_1\otimes I$,
+$H=H_1\otimes H_2$: $QHP=(Q_1H_1P_1)\otimes H_2$, $\ell=\ell_1\|H_2\|$,
+$\ell_{\mathrm{HS}}=\ell_{1,\mathrm{HS}}\|H_2\|_{\mathrm{HS}}$.
+Written + exact identities; not Lean.
 Interacting $H$ across the cut admits no factor formula.
 \end{proposition}
 

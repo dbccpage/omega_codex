@@ -36,7 +36,17 @@ are independently constructed. Licences noted for any future reuse.
 | LeanQuantum (inQWIRE) | Quantumlib, QC library | 007 gates/circuits reference | Mathlib host |
 | physlib | Physlib/{Relativity,SpaceAndTime,Cosmology,QFT,QuantumMechanics,LatticeQFT,…}, QuantumInfo/{States,Channels,Measurements,Entropy,Operators,…} | 000: Lorentz/tensor/variational infrastructure to *state* GR-adjacent claims rigorously; QI: density/channel vocabulary | **No GR derivation exists there or here.** Listing-level only; Einstein-equation content unverified in this slice |
 
-## Local-descent failure taxonomy (each mode = distinct obstruction; none implies another)
+## Local-descent failure modes — observed witnesses, not a classification
+
+The list below is a set of **observed finite witnesses**, each establishing
+the named failure on its named carrier. It is not a classification: it does
+not prove the modes are exhaustive, minimal, mutually exclusive, or that
+none implies another in general. One concrete failure can exhibit several
+modes at once (e.g. modes 2 and 3 are both visible on a signed triangle;
+mode 7 contains mode 2/6 structure with positivity added, as noted), and
+non-implications are claimed only where a separation witness is cited.
+Mode 8 is open and unconstructed. Repairs listed per mode are the repair
+for that witness, not a proof that no other repair exists.
 1. **Incompatible kernels** — report fibers collide where protected question separates
    (observer-qm s3 pair). Descent fails at one map, before any cover.
 2. **Pairwise compatible, no global section** — triangle parity x=y, y=z, x≠z:
@@ -48,9 +58,17 @@ are independently constructed. Licences noted for any future reuse.
    a presheaf with noncommuting restriction maps is not a presheaf. AQFT analogue:
    spacelike commutativity is exactly the axiom that forbids this; dropping it is a
    different theory, not a small perturbation.
-5. **Graded sign** — graded swap² = −id vs plain swap² = +id (`graded_swap_sq`).
-   Fermionic locality is graded commutativity; ungraded descent silently flips signs
-   (cf. LocalityLean `Core/Graded`, 004 sign problem).
+5. **Graded sign (PR1512 corrected)** — Koszul swap
+   τ(v⊗w) = (−1)^{|v||w|}(w⊗v) satisfies **τ² = id always**, including
+   odd–odd (sign paid twice; Lean `graded_swap_sq`). The genuine discrepancy
+   is relative: odd–odd τ = −(plain swap) (`graded_swap_odd_odd_ne_plain`),
+   even-involved τ = plain swap. Dropping the Koszul sign therefore flips
+   odd–odd exchange terms — fermionic locality is graded commutativity;
+   ungraded descent silently flips those signs (cf. LocalityLean
+   `Core/Graded`, 004 sign problem). The formerly staged map
+   J(x,y) = (−y,x) with J² = −id is the rotation/complex structure on one
+   space, **not** τ (no tensor factors, no parity); retained only as
+   `rotationJ_sq` to fence the error.
 6. **Missing joint witness despite all local data** — Bell density vs classically
    correlated mixture: both one-party reductions = I/2 on *both* sides, globals differ
    (off-diagonal 1/2 vs 0). Lean `bell/mix_reduction_is_half_identity`, `global_states_differ`.
@@ -68,15 +86,39 @@ are independently constructed. Licences noted for any future reuse.
    **Not constructed in this slice — open, do not claim.**
 
 Adversarial note: modes 2,3,6,7 are routinely conflated as "nonlocality/contextuality".
-They have different repairs: refine cover (2), twist by cocycle (3), add joint witness/
-entanglement resource (6), add positivity+ℓ² (7). A manuscript claim naming only
-"descent fails" without the mode is under-specified.
+Their witnesses differ and their repairs differ: refine cover (2), twist by
+cocycle (3), add joint witness/entanglement resource (6), add positivity+ℓ²
+(7). That is a statement about these witnesses, not a classification of all
+descent failures. A manuscript claim naming only "descent fails" without
+naming the witness/mode and carrier is under-specified. Likewise a search
+or normalizer failing to find a section/seed/normal form is not a
+nonexistence proof (cf. MUB(6) below); nonexistence requires a complete
+argument over the stated class.
 
-## Finite QM: Born redundancy — sharpened to a counterexample
-Claim tested: post-mixing proportion distance bounded by pre-mixing proportion distance
-(any finite Lipschitz constant). **Refuted exactly.** Amplitudes (3/5, ±4/5): identical
-proportions (9/25,16/25), pre TV = 0; after mixing (a+b,a−b), normalised proportions
-(49/50,1/50) vs (1/50,49/50), TV = 24/25. No finite C with TV_post ≤ C·TV_pre.
+## Finite QM: Born fiber preservation — monomial criterion, Hadamard counterexample
+**Criterion (written proof; Lean/Python exact positive + negative witnesses).**
+A unitary U maps every Born fiber (fixed proportions w_i = |c_i|², phases free)
+into a Born fiber iff U is **monomial**: permutation ∘ diagonal phases.
+Indeed |(Uc)_i|² = Σ_j |U_ij|²|c_j|² + cross terms
+2Re[U_ij conj(U_ik) c_j conj(c_k)] (j≠k); independence of relative phases for
+all c forces U_ij·conj(U_ik) = 0, so each row has ≤1 nonzero entry; unitarity
+then forces exactly one entry of modulus 1 per row/column. Conversely:
+identity and diagonal phases leave proportions exactly unchanged, a
+permutation permutes them (TV preserved) — Lean
+`born_identity/diagonal_phase/permutation/monomial_preserves`, Python
+`born_identity_diagonal_phase_preserve`, `born_permutation_monomial_preserve`.
+Finite row necessity: row (a,b), ab≠0, separates (1,1) from (1,−1) by 4ab
+(Lean `born_row_two_nonzero_separates`).
+**Negative (Hadamard).** Claim tested: post-mixing proportion distance bounded
+by pre-mixing proportion distance (any finite Lipschitz constant).
+**Refuted exactly.** Amplitudes (3/5, ±4/5): identical proportions
+(9/25,16/25), pre TV = 0; after Hadamard mixing (a+b,a−b) (unnormalised;
+unitary Hadamard gives same normalised proportions), proportions
+(49/50,1/50) vs (1/50,49/50), TV = 24/25 (Lean `born_tv_counterexample`,
+Python `born_hadamard_tv_24_25`). No finite C with TV_post ≤ C·TV_pre.
+**Static QM-020 intact:** the fixed-basis static proportion statement is
+unchanged and unrefuted; preservation fails only under non-monomial
+mixing/dynamics.
 Phase family (3/5, (4/5)e^{iθ}), rational circle points: proportions fixed for all θ,
 post-mixing proportions sweep (49/50,1/50) → (1/2,1/2) at θ=π/2 → (29/250,221/250) at
 tan(θ/2)=3 (Python exact table). Valid direction only: proportions are Lipschitz image
@@ -100,6 +142,9 @@ Contextuality: CHSH + PR box exact; Mermin–Peres/Cabello remain supplied (obse
   bounded-height algebraic seeds, at d=6 leaves MUB(6) open (observer-qm Terms; 006_mub
   estate). Any 006_mub claim must state the seed class excluded. External orthogonality
   results (Hadamard equivalence classes) transfer only with the equivalence relation priced.
+  Same distinction as normalizer failure: a seed search/normalizer failing
+  over a class proves nonexistence only if the search is complete over
+  exactly that class, and then only for that class.
 
 ## Gravity / physlib boundary
 Rigorous opportunities: state Lorentz/causal/tensor claims in physlib vocabulary;
@@ -110,8 +155,10 @@ locality is established by anything in this slice or seen in physlib listings.
 Descent ⟺ manifold-like already REFUTED as stated in 011 CROSSWALK; do not revive via AQFT.
 
 ## Deliverables (stage/)
-- `LocalDescentBorn.lean` — core-only, 17 theorems, compiles Lean 4.33.0, standard axioms only
+- `LocalDescentBorn.lean` — core-only, 26 theorems, compiles Lean 4.33.0, standard axioms only
   (propext/Classical.choice/Quot.sound on Rat lemmas; several axiom-free). No sorry/admit.
-- `checks.py` — 17 exact checks (Fractions, ℚ(ω)), all pass, no floats.
+- `checks.py` — 24 exact checks (property=1, fixture=21, control=2, external=0) (Fractions, ℚ(ω)), counted
+  property/fixture/control separately with external=0, all pass, no floats,
+  no vacuous checks, fail-closed on malformed input.
 - `snippets.md` — per-paper manuscript/ledger snippets (010, 011, 006_mub, 000, 001, 007).
 - `ledger.tsv` — claim rows with holds_on / evidence class / boundary.

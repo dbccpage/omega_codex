@@ -35,11 +35,20 @@ $H^* = H$. Blocks
 $$A = PHP,\qquad B = PHQ,\qquad B^* = QHP,\qquad C = QHQ,$$
 leakage $\ell = \|QHP\| = \|PHQ\|$ (operator norm),
 $\ell_{\mathrm{HS}} = \|QHP\|_{\mathrm{HS}}$, $h = \|H\|$.
+**Operator vs HS (do not conflate):** if $B = PHQ$ has singular values
+$s_1 \ge s_2 \ge \cdots$, then $\ell^2 = s_1^2$ (largest) while
+$\ell_{\mathrm{HS}}^2 = \sum_i s_i^2 = \operatorname{tr}(BB^*)$ (sum);
+$\ell_{\mathrm{HS}} \ge \ell$ with equality iff leakage rank $\le 1$.
+The Gram operator $BB^* = PHQHP \succeq 0$ has operator norm $\ell^2$ and
+trace $\ell_{\mathrm{HS}}^2$. Lean proves only the star-form identity
+$PHQHP = (QHP)^*(QHP)$ **[Lean: `phqhp_star_form`]**; positivity and both
+norm identities are analytic **[Written]**, with exact diagonal witnesses
+**[Exact: `test_norm_distinction`, singular values $1, \tfrac12$]**.
 Evidence classes: **[Lean]** = proved in `lean4/LinearProjectionCore.lean`
 (Init-only, no `sorry`, no declared axioms; `#print axioms` reports no axioms
 for the block/descent theorems and `propext` only for partial dynamics);
 **[Exact]** = verified by `code/linear_projection_core.py` in exact Gaussian
-rationals (679 checks, no floats); **[Written]** = analytic proof below, not
+rationals (710 checks, no floats, no vacuous checks, no slack constants); **[Written]** = analytic proof below, not
 mechanized.
 
 ### LPC.1 Blocks, invariance, commutation
@@ -77,7 +86,8 @@ about unbounded $H$, infinite-dimensional $\mathcal H$, or moving $P_e$.
 **Theorem LPC-2 [Lean for the coefficient identity; Written for analysis].**
 *Let $D(t) = P e^{-itH} P - e^{-itPHP} P$. Then*
 $$D(t) = -\frac{t^2}{2}\,PHQHP + R(t),\qquad
-\|R(t)\| \le \frac{\ell^2 h\,|t|^3}{2},$$
+\|R(t)\| \le \frac{\ell^2(\|A\|+\|C\|+h)\,|t|^3}{6}
+\le \frac{\ell^2 h\,|t|^3}{2},$$
 *and $PHQHP = BB^* = (QHP)^*(QHP) \succeq 0$ with
 $\|PHQHP\| = \ell^2$, $\operatorname{tr}(PHQHP) = \ell_{\mathrm{HS}}^2$.
 Consequently*
@@ -104,11 +114,22 @@ $\|Qe^{-isH}\psi\| \le \ell|s|\,\|\psi\|$ and
 $\|D(t)\psi\| \le \int_0^{|t|}\ell\cdot\ell s\,ds\,\|\psi\|$.
 For the remainder, telescope the integrand against $BB^*\psi$: the three
 errors are bounded by $(t-s)\|A\|\ell^2$, $(s-r)\|C\|\ell^2$, $r h\ell^2$,
-summing to $\ell^2 h t$ on the triangle of area $t^2/2$. The trace-norm
-statements use $\|BX\|_1 \le \|B\|_{\mathrm{HS}}\|X\|_{\mathrm{HS}}$ in place
-of operator-norm submultiplicativity, and
-$\|{-\frac{t^2}{2}BB^*}\|_1 = \frac{t^2}{2}\operatorname{tr}(BB^*)$ since
-$BB^* \succeq 0$. $\square$
+summing to $\ell^2 h t$ on the triangle of area $t^2/2$. The same telescoping in trace and HS norm (using
+$\|BX\|_1 \le \|B\|_{\mathrm{HS}}\|X\|_{\mathrm{HS}}$,
+$\|BX\|_{\mathrm{HS}} \le \|B\|\,\|X\|_{\mathrm{HS}}$, unitary invariance on
+each block, and $\|(e^{-i\theta A}-I)B\|_{\mathrm{HS}} \le |\theta|\,\|A\|\ell_{\mathrm{HS}}$
+etc.) gives
+$\|R(t)\|_1 \le \ell_{\mathrm{HS}}^2(\|A\|+\|C\|+h)|t|^3/6$ and
+$\|R(t)\|_{\mathrm{HS}} \le \ell\ell_{\mathrm{HS}}(\|A\|+\|C\|+h)|t|^3/6$,
+hence the trace lower bound via
+$\|{-\frac{t^2}{2}BB^*}\|_1 = \frac{t^2}{2}\operatorname{tr}(BB^*)$
+($BB^* \succeq 0$). No $\ell\ell_{\mathrm{HS}}$ lower bound is claimed:
+the HS leading term is $\frac{t^2}{2}\|BB^*\|_{\mathrm{HS}}$, strictly
+smaller in general. The cap $\min(2, \cdot)$ is operator-norm-specific
+(difference of two contractions); it does not transfer to trace/HS norm.
+All bounds in this theorem are **[Written]** analytic; Lean proves the
+$t^2$ coefficient identity only, Python checks coefficients through $t^4$
+and exact examples. $\square$
 
 **Lower versus upper.** The upper bounds are universal in $t$. The lower
 bounds are genuinely short-time: they are vacuous for $h|t| \ge 1$, and no
@@ -131,12 +152,15 @@ $D(t) = (\cos t - 1)P$, $\|D(t)\| = 1 - \cos t$. Hence
 $\|D(t)\|/(\ell^2t^2/2) \to 1$ as $t \to 0$: the constant $\tfrac12$ in
 Theorem LPC-2 is sharp, in operator, trace, and HS norm simultaneously.
 Leakage probability for $\psi = e_0$ is $\sin^2 t$, saturating
-$p(t) \le \ell^2t^2$ to leading order. The $t^3$ remainder constant is
-*not* sharp in general: for $H = \bigl(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\bigr)$,
-$P = \operatorname{diag}(1,0)$, the $t^3$ coefficient is exactly
+$p(t) \le \ell^2t^2$ to leading order. (Operator, trace, and HS norms of
+$D(t)$ coincide here only because $P$ has rank one.) The $t^3$ remainder
+bound is *not attained* on $H = \bigl(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\bigr)$,
+$P = \operatorname{diag}(1,0)$: the $t^3$ coefficient is exactly
 $\frac{i}{3}E_{11}$ **[Exact]**, while $\ell^2h/2 = h/2 > \tfrac45$
 ($h = (1+\sqrt5)/2$); the loss is in bounding $\|A\|, \|C\| \le h$
-simultaneously, which self-adjointness forbids saturating when $\ell > 0$.
+simultaneously (sharper form: $(\|A\|+\|C\|+h)/6$). This example does
+**not** prove the global optimal remainder constant is smaller than
+$\ell^2h/2$; optimality is **open**.
 
 **Proposition LPC-4 [Written + Exact].** *For unit $\psi \in
 \operatorname{ran} P$, leakage probability
@@ -144,7 +168,7 @@ $p(t) = \|Qe^{-itH}\psi\|^2$ satisfies*
 $$p(t) \le \min(1, \ell^2t^2),\qquad
 \bigl|p(t) - t^2\|QHP\psi\|^2\bigr| \le 2\ell^2h|t|^3 + \ell^2h^2t^4,$$
 $$\|Qe^{-itH}\psi\| \ge |t|\,\|QHP\psi\| - \min(\ell h, \tfrac12 h^2)\,t^2.$$
-*Repeated projection (Zeno): with $\tau = t/n$,*
+*Repeated projection (Zeno): with $n \ge 1$ integer, $\tau = t/n$,*
 $$\bigl\|(Pe^{-i\tau H}P)^n - e^{-itPHP}P\bigr\| \le \frac{\ell^2t^2}{2n},$$
 *and the rate and constant are sharp (Example LPC-3:
 $1 - \cos(t/n)^n \sim t^2/(2n)$ as $n\to\infty$, verified by exact
@@ -157,20 +181,33 @@ with $\ell = 1$.*
 representation with remainder $\le \ell h t^2$ (resp. Taylor remainder
 $h^2t^2/2$). Repeated projection: telescope
 $X^n - Y^n$, $X = Pe^{-i\tau H}P$, $Y = e^{-i\tau A}P$, both contractions,
-$\|X - Y\| \le \ell^2\tau^2/2$ by Theorem LPC-2. $\square$
+$\|X - Y\| \le \ell^2\tau^2/2$ by Theorem LPC-2, so
+$\|X^n - Y^n\| \le n\|X-Y\|$. Note $Y^n = e^{-itA}P$ because $P$ commutes
+with $A = PHP$. Sharpness is the $n \to \infty$ ratio limit in Example
+LPC-3 **[Written]**; Python checks exact finite-$n$ series bounds for
+$n = 1,2,3,5,10,40$ at $t=1$, no slack. $\square$
 
 ### LPC.4 Tensor products
 
-**Proposition LPC-5 [Written + Exact].** *Let $P = P_1 \otimes P_2$,
-$H = H_1\otimes I + I\otimes H_2$ with factor leakages $\ell_1, \ell_2$.
-Then*
+**Proposition LPC-5 [Written + Exact; not Lean].** *Let $P = P_1 \otimes P_2$
+with $P_1, P_2$ both nonzero (needed for the operator-norm formula; see
+edge below), $H = H_1\otimes I + I\otimes H_2$ with factor leakages
+$\ell_1, \ell_2$. Then*
 $$QHP = Q_1H_1P_1\otimes P_2 + P_1\otimes Q_2H_2P_2,\qquad
 BB^* = B_1B_1^*\otimes P_2 + P_1\otimes B_2B_2^*,$$
 $$\ell^2 = \ell_1^2 + \ell_2^2,\qquad
 \ell_{\mathrm{HS}}^2 = \ell_{1,\mathrm{HS}}^2\operatorname{rank}P_2
 + \operatorname{rank}P_1\,\ell_{2,\mathrm{HS}}^2,$$
-*and for product $\psi = \psi_1\otimes\psi_2$,
-$\|QHP\psi\|^2 = \|Q_1H_1\psi_1\|^2 + \|Q_2H_2\psi_2\|^2$.
+*and for product $\psi = \psi_1\otimes\psi_2$ with unit
+$\psi_i \in \operatorname{ran}P_i$,
+$\|QHP\psi\|^2 = \|Q_1H_1\psi_1\|^2 + \|Q_2H_2\psi_2\|^2$
+(for general $\psi_i$ the terms carry weights $\|P_{3-i}\psi_{3-i}\|^2$).
+Operator leakage adds in quadrature ($\ell^2 = \ell_1^2 + \ell_2^2$,
+largest Gram eigenvalue) while HS leakage adds with rank weights
+(sum of squared singular values) — the two formulae are not interchangeable.
+Edge: if $P_1 = 0$ then $P = 0$ and $\ell = 0$ even if $\ell_2 > 0$, so
+quadrature fails without the nonzero hypothesis **[Exact:
+`test_tensor_operator_and_edge`]**; the $BB^*$ and HS formulae remain valid.*
 For $P = P_1\otimes I$, $H = H_1\otimes H_2$:
 $QHP = (Q_1H_1P_1)\otimes H_2$, $\ell = \ell_1\|H_2\|$,
 $\ell_{\mathrm{HS}} = \ell_{1,\mathrm{HS}}\|H_2\|_{\mathrm{HS}}$.*
@@ -178,8 +215,10 @@ $\ell_{\mathrm{HS}} = \ell_{1,\mathrm{HS}}\|H_2\|_{\mathrm{HS}}$.*
 *Proof.* $Q = Q_1\otimes P_2 + P_1\otimes Q_2 + Q_1\otimes Q_2$ and the
 $Q_1\otimes Q_2$ block of $H$ against $P$ vanishes for a sum Hamiltonian;
 the two summands of $BB^*$ are commuting positive operators on
-$\operatorname{ran}P_1\otimes\operatorname{ran}P_2$, so the top eigenvalue
-adds. **[Exact]** for all identities. *Does not establish:* interacting
+$\operatorname{ran}P_1\otimes\operatorname{ran}P_2$, so (both factors
+nonzero) the top eigenvalue adds: $\ell^2 = \ell_1^2 + \ell_2^2$.
+**[Exact]** for the $QHP$/$BB^*$/HS identities and a rank-one quadrature
+witness; the general operator-norm formula is **[Written]**, not Lean. *Does not establish:* interacting
 $H$ across the cut — then $\ell$ is a property of the full $QHP$ and no
 factor formula applies; this is precisely the regime of the main text's
 incident-norm bounds. $\square$

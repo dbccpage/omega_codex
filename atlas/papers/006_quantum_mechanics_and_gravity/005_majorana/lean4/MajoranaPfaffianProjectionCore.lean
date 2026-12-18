@@ -80,14 +80,20 @@ def gamma1 : Mat2 := ⟨g 0 0, g 1 0, g 1 0, g 0 0⟩
 def gamma2 : Mat2 := ⟨g 0 0, g 0 (-1), g 0 1, g 0 0⟩
 /-- Fermion parity `P = 1 - 2c†c = diag(1,-1)`. -/
 def parityOp : Mat2 := ⟨g 1 0, g 0 0, g 0 0, g (-1) 0⟩
-/-- Twice the even-parity projector, cleared of denominators: `2Π₊ = I + P`. -/
+/-- The actual even-parity projector `Π₊ = diag(1,0) = (I+P)/2`. Entries
+are Gaussian rationals, so no clearing is needed and idempotence is
+stated for `Π₊` itself, not for a scalar multiple. -/
+def projPlus : Mat2 := ⟨g 1 0, g 0 0, g 0 0, g 0 0⟩
+/-- Twice the projector, `2Π₊ = I + P`, retained only as the cleared
+identity; `projPlus2` is NOT idempotent and must not be cited as the
+projector in compression statements. -/
 def projPlus2 : Mat2 := ⟨g 2 0, g 0 0, g 0 0, g 0 0⟩
 /-- Twice the quadratic Hamiltonian `(i/2)γ₁γ₂`, cleared: `iγ₁γ₂ = diag(-1,1)`. -/
 def quadH2 : Mat2 := ⟨g (-1) 0, g 0 0, g 0 0, g 1 0⟩
 
 /-- Cleared-denominator concrete proof: unfold, push `Int` casts outward,
 then decide the resulting integer identities componentwise. -/
-macro "gq_decide" : tactic => `(tactic| (simp only [Mat2.mul, Mat2.add, Mat2.sub, Mat2.adj, Mat2.smul, gamma1, gamma2, cOp, cDag, parityOp, projPlus2, quadH2, eye2, zero2, GQ.add, GQ.sub, GQ.mul, GQ.neg, GQ.conj, GQ.iUnit, g, GQ.ofIntPair, Rat.sub_eq_add_neg, ← Rat.intCast_neg, ← Rat.intCast_add, ← Rat.intCast_mul, Mat2.mk.injEq, GQ.mk.injEq]; refine ⟨?_, ?_, ?_, ?_⟩ <;> first | trivial | exact congrArg (fun n : Int => (n : Rat)) (by decide) | (refine ⟨?_, ?_⟩ <;> first | trivial | exact congrArg (fun n : Int => (n : Rat)) (by decide))))
+macro "gq_decide" : tactic => `(tactic| (simp only [Mat2.mul, Mat2.add, Mat2.sub, Mat2.adj, Mat2.smul, gamma1, gamma2, cOp, cDag, parityOp, projPlus, projPlus2, quadH2, eye2, zero2, GQ.add, GQ.sub, GQ.mul, GQ.neg, GQ.conj, GQ.iUnit, g, GQ.ofIntPair, Rat.sub_eq_add_neg, ← Rat.intCast_neg, ← Rat.intCast_add, ← Rat.intCast_mul, Mat2.mk.injEq, GQ.mk.injEq]; refine ⟨?_, ?_, ?_, ?_⟩ <;> first | trivial | exact congrArg (fun n : Int => (n : Rat)) (by decide) | (refine ⟨?_, ?_⟩ <;> first | trivial | exact congrArg (fun n : Int => (n : Rat)) (by decide))))
 
 theorem gamma1_eq_c_add_cDag : gamma1 = Mat2.add cOp cDag := by gq_decide
 theorem gamma2_eq_neg_i_c_sub_cDag :
@@ -120,29 +126,52 @@ theorem quadH2_eq_i_gamma_prod :
 theorem quadH2_commutes_parity :
     Mat2.mul quadH2 parityOp = Mat2.mul parityOp quadH2 := by gq_decide
 theorem projPlus2_eq_eye_add_parity : projPlus2 = Mat2.add eye2 parityOp := by gq_decide
+/-- `Π₊ = diag(1,0)` is a projector: idempotent and self-adjoint, and
+`2Π₊ = I + P` at cleared scale. -/
+theorem projPlus_idempotent : Mat2.mul projPlus projPlus = projPlus := by gq_decide
+theorem projPlus_self_adjoint : Mat2.adj projPlus = projPlus := by gq_decide
+theorem two_projPlus_eq_eye_add_parity :
+    Mat2.smul (g 2 0) projPlus = Mat2.add eye2 parityOp := by gq_decide
+theorem projPlus2_not_idempotent : Mat2.mul projPlus2 projPlus2 ≠ projPlus2 := by
+  intro h
+  have ha := congrArg (fun m : Mat2 => m.a.re) h
+  simp only [Mat2.mul, projPlus2, GQ.add, GQ.mul, g, GQ.ofIntPair,
+    Rat.sub_eq_add_neg, ← Rat.intCast_neg, ← Rat.intCast_add, ← Rat.intCast_mul] at ha
+  rw [Rat.intCast_inj] at ha
+  exact (by decide : ¬ ((2 * 2 + -(0 * 0) + (0 * 0 + -(0 * 0))) = 2)) ha
 
-/-! ### Projection distinctions, smallest counterexamples (one mode, cleared)
+/-! ### Projection distinctions, smallest counterexamples (one mode)
 
-Compression to a parity sector is not restriction to a subalgebra and is not
-multiplicative: the odd operator compresses to zero while its square does
-not. A subalgebra restriction would preserve products by definition. -/
+Compression by the actual projector `Π₊ = diag(1,0)` is not restriction
+to a subalgebra and is not multiplicative: the odd operator compresses
+to zero while its square compresses to `Π₊` itself. A subalgebra
+restriction would preserve products by definition. The cleared
+`projPlus2 = 2Π₊` versions are corollaries at scale 2/4 and are named
+as such; they are not the compression statement. -/
 
 theorem compression_odd_vanishes :
-    Mat2.mul (Mat2.mul projPlus2 gamma1) projPlus2 = zero2 := by gq_decide
+    Mat2.mul (Mat2.mul projPlus gamma1) projPlus = zero2 := by gq_decide
 theorem compression_square_survives :
-    Mat2.mul (Mat2.mul projPlus2 (Mat2.mul gamma1 gamma1)) projPlus2 =
-      ⟨g 4 0, g 0 0, g 0 0, g 0 0⟩ := by gq_decide
+    Mat2.mul (Mat2.mul projPlus (Mat2.mul gamma1 gamma1)) projPlus = projPlus := by
+  gq_decide
 theorem compression_not_multiplicative :
-    Mat2.mul (Mat2.mul (Mat2.mul projPlus2 gamma1) projPlus2)
-             (Mat2.mul (Mat2.mul projPlus2 gamma1) projPlus2) ≠
-    Mat2.mul (Mat2.mul projPlus2 (Mat2.mul gamma1 gamma1)) projPlus2 := by
+    Mat2.mul (Mat2.mul (Mat2.mul projPlus gamma1) projPlus)
+             (Mat2.mul (Mat2.mul projPlus gamma1) projPlus) ≠
+    Mat2.mul (Mat2.mul projPlus (Mat2.mul gamma1 gamma1)) projPlus := by
   rw [compression_odd_vanishes, compression_square_survives]
   intro h
   have ha := congrArg (fun m : Mat2 => m.a.re) h
-  simp only [Mat2.mul, zero2, GQ.add, GQ.mul, g, GQ.ofIntPair,
+  simp only [Mat2.mul, zero2, projPlus, GQ.add, GQ.mul, g, GQ.ofIntPair,
     Rat.sub_eq_add_neg, ← Rat.intCast_neg, ← Rat.intCast_add, ← Rat.intCast_mul] at ha
   rw [Rat.intCast_inj] at ha
-  exact (by decide : ¬ ((0 * 0 + -(0 * 0) + (0 * 0 + -(0 * 0))) = 4)) ha
+  exact (by decide : ¬ ((0 * 0 + -(0 * 0) + (0 * 0 + -(0 * 0))) = 1)) ha
+/-- Cleared-scale corollary only: `(2Π₊)γ₁(2Π₊) = 0`. -/
+theorem compression_odd_vanishes_cleared :
+    Mat2.mul (Mat2.mul projPlus2 gamma1) projPlus2 = zero2 := by gq_decide
+/-- Cleared-scale corollary only: `(2Π₊)γ₁²(2Π₊) = diag(4,0) = 4Π₊`. -/
+theorem compression_square_survives_cleared :
+    Mat2.mul (Mat2.mul projPlus2 (Mat2.mul gamma1 gamma1)) projPlus2 =
+      ⟨g 4 0, g 0 0, g 0 0, g 0 0⟩ := by gq_decide
 
 /-! ## Integer matrices: parity-preserving criterion, covariance family -/
 
@@ -257,6 +286,33 @@ theorem pf4_swap_first_two_flips (a01 a02 a03 a12 a13 a23 : Int) :
     pf4 (-a01) a12 a13 a02 a03 a23 = -pf4 a01 a02 a03 a12 a13 a23 := by
   simp only [pf4, Int.sub_eq_add_neg, Int.neg_mul, Int.mul_neg, Int.neg_neg, Int.neg_add]
   simp only [Int.mul_comm, Int.mul_left_comm] <;> omega
+
+/-- Orientation vs invariant, exact scope. Under a label swap (odd
+permutation) `Pf` flips sign, so `Pf` itself is ordering-dependent;
+`Pf^2` is invariant. Under general congruence `Pf` scales by `det B`
+(`pf4_congruence`), so `|Pf|` is invariant only when `|det B| = 1`
+(e.g. orthogonal `B`), not in general: `B = 2I` scales `Pf` by `16`
+at 4x4. A relative sign is invariant only as a product/ratio under the
+SAME transform applied to both, and only has sign content when both
+Pfaffians are nonzero. -/
+theorem pf4_swap_sq_invariant (a01 a02 a03 a12 a13 a23 : Int) :
+    pf4 (-a01) a12 a13 a02 a03 a23 * pf4 (-a01) a12 a13 a02 a03 a23 =
+      pf4 a01 a02 a03 a12 a13 a23 * pf4 a01 a02 a03 a12 a13 a23 := by
+  rw [pf4_swap_first_two_flips]
+  simp only [Int.neg_mul, Int.mul_neg, Int.neg_neg]
+theorem pf4_relative_product_swap_invariant
+    (a01 a02 a03 a12 a13 a23 c01 c02 c03 c12 c13 c23 : Int) :
+    pf4 (-a01) a12 a13 a02 a03 a23 * pf4 (-c01) c12 c13 c02 c03 c23 =
+      pf4 a01 a02 a03 a12 a13 a23 * pf4 c01 c02 c03 c12 c13 c23 := by
+  rw [pf4_swap_first_two_flips, pf4_swap_first_two_flips]
+  simp only [Int.neg_mul, Int.mul_neg, Int.neg_neg]
+/-- Scaling counterexample to `|Pf|` invariance under general
+congruence: `B = 2I` has `det B = 16`, so `Pf(BABᵀ) = 16 Pf(A)`. -/
+theorem pf4_scaling_not_invariant (a01 a02 a03 a12 a13 a23 : Int) :
+    pf4 (4 * a01) (4 * a02) (4 * a03) (4 * a12) (4 * a13) (4 * a23) =
+      16 * pf4 a01 a02 a03 a12 a13 a23 := by
+  unfold pf4
+  grind
 
 /-- Determinant of a general 4x4 integer matrix (signed permutation sum). -/
 def det4 (b00 b01 b02 b03 b10 b11 b12 b13 b20 b21 b22 b23 b30 b31 b32 b33 : Int) : Int :=
@@ -473,7 +529,10 @@ theorem jw1_jw4_anticomm :
 end MajoranaPfaffianProjectionCore
 
 #print axioms MajoranaPfaffianProjectionCore.gamma_anticomm
+#print axioms MajoranaPfaffianProjectionCore.projPlus_idempotent
 #print axioms MajoranaPfaffianProjectionCore.compression_not_multiplicative
+#print axioms MajoranaPfaffianProjectionCore.pf4_swap_sq_invariant
+#print axioms MajoranaPfaffianProjectionCore.pf4_scaling_not_invariant
 #print axioms MajoranaPfaffianProjectionCore.commutes_parity_iff
 #print axioms MajoranaPfaffianProjectionCore.covGamma_sq
 #print axioms MajoranaPfaffianProjectionCore.pf2_congruence

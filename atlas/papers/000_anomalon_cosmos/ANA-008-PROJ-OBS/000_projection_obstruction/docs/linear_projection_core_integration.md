@@ -31,9 +31,10 @@ recompiled).
 Verify:
 ```
 lean4:  ~/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean lean4/LinearProjectionCore.lean
-        # exit 0; #print axioms: none / propext only (partial_descends_iff)
+        # exit 0; #print axioms: none / propext only (partial_descends_iff);
+        # analytic norm/bound/sharpness/repeated/tensor facts are written+exact, not Lean
 code:   python3 code/linear_projection_core.py
-        # linear_projection_core: all 679 exact checks passed
+        # linear_projection_core: all 710 exact checks passed (no vacuous/slack)
         python3 code/tests/test_linear_projection_core.py   # OK (direct file run;
         # `python3 -m unittest code.tests...` needs package init, not added)
 ```

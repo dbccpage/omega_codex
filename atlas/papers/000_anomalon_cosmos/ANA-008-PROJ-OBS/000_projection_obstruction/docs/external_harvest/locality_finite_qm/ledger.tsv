@@ -2,13 +2,19 @@ id	destination	claim	holds_on	evidence	boundary
 D-01	010/011	triangle pairwise-compatible no global section	Bool windows x=y,y=z,x!=z	Lean triangle_no_global + Python 0/8	not AQFT continuum
 D-02	011	sign cocycle product -1 no trivialisation	Int signs	Lean sign_cocycle_no_trivialisation	H1 mode only
 D-03	010/011	noncommuting restrictions	Bool pairs	Lean restrictions_noncommute	finite analogue of spacelike commutativity failure
-D-04	004/010	graded swap squares to -id	Int pairs	Lean graded_swap_sq	sign discipline only
+D-04	004/010	Koszul tau^2=id; odd-odd tau=-plain swap (J=(-y,x), J^2=-id, is not tau)	graded tensors (coeff,parities)	Lean graded_swap_sq/odd_odd + Python koszul_*	relative sign only; no tau^2=-id claim
 D-05	010	deterministic CHSH |S|<=2	16 assignments	Lean chsh_deterministic_bound	no quantum value proved
 D-06	010	PR box S=4 no-signalling	exact Fractions	Python pr_box	non-quantum ceiling
-D-07	010/001	Born proportion TV no finite Lipschitz bound	(3/5,+-4/5) mixing	Lean born_* + Python family	refutes sharpening; Born not derived
+D-07	010/001	Born fiber preserved iff monomial (identity/diag phase/permutation positive); Hadamard TV 24/25, no finite Lipschitz bound; static QM-020 intact	(3/5,+-4/5) Hadamard mixing; general iff written	Lean born_* + Python born_*	Born not derived; static statement unrefuted
 D-08	010/011	Bell vs mixture same reductions I/2 both sides	4x4 Rat matrices	Lean ptrace theorems + Python	CPTP is Term
 D-09	007	dephasing Bell=mixture reductions preserved	exact matrices	Lean + Python	channel status Term
 D-10	006_mub	d=2 3 MUBs, d=3 4 MUBs exact	Gaussian pairs, Q(w)	Python mub_d2/mub_d3	seed constructions only
 D-11	006_mub	MUB(6) open; seed exclusion != nonexistence	d=6 not prime power	Python + observer-qm Terms	no nonexistence claim
 D-12	000	no GR derivation from locality/descent	listing-level external	REPORT boundary	physlib/LinearAQFT listings only
 D-13	010/011	finite net isotony+locality with duality failure	-	OPEN not constructed	do not claim
+D-14	011/010	descent failure list is observed witnesses not classification (no exhaustiveness/minimality/mutual-exclusion claim)	finite carriers per mode	REPORT taxonomy scope note + per-mode witnesses	non-implications only where separation witness cited
+D-15	ANA-080-DDC/011	Hodge direct sum triangle+face dims 2/1/0	Q only	unification models.py 6c rank/ker (recomputed)	metric/delta choice is a Term; no Z/F2 transfer
+D-16	ANA-080-DDC	Z Hodge fails by torsion (d0=[2]) and separately by lattice index 3 with H1=0 (triangle+face)	Z vs Q	models.py 6a/6a2 + Lean torsion_*/z_triangle_not_representable (recomputed)	two distinct failures; DDA Z decomposition false as stated
+D-17	ANA-080-DDC	F2 segment exact=coexact=harmonic triple overlap; F2 triangle+face decomposes	F2	models.py 6b + Lean f2_* map-defined (recomputed)	arbitrary segment only; not F2 Hodge always fails
+D-18	ANA-080-DDC/004	binary F2 class is not rational harmonic component ((1,1,0) F2-exact, lift harmonic coef 2/3; (2,2,2) harmonic, 0 mod 2)	F2 vs Q	models.py 6b2 + Lean binary_exact_rational_harmonic_nonzero (recomputed)	no H1(F2)=rational harmonic identification
+D-19	ANA-080-DDC	DDA paper Z decomposition and code F2 phi/gamma diagnostics provenance	Z paper / F2 code	INVENTORY.md local stage read directly (supplied/sampled, not recomputed here)	no Hodge decomposition implemented in code; relationship != verification

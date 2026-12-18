@@ -12,9 +12,14 @@ Contents
    invariance/commutation equivalence, block decomposition, and the exact
    second-order defect coefficient identity
    `P H² P = (P H P)² + (P H Q)(Q H P)`.
-   Analytic facts (exponential, norms, bounds) are NOT formalized here;
-   they are proved in the manuscript section and checked exactly in
-   `code/linear_projection_core.py`.  This module proves only the algebra.
+   Analytic facts (exponential, operator/trace/HS norms, bounds,
+   sharpness limits, repeated-projection and tensor norm formulae) are
+   NOT formalized here; they are proved (written) in the manuscript
+   section and checked exactly, at coefficient/example level, in
+   `code/linear_projection_core.py`.  This module proves only the algebra
+   (plus concrete integer block/Gram/HS-sum witnesses in §4).  In
+   particular `‖PHQHP‖ = ℓ²` (operator) and `tr(PHQHP) = ℓ_HS²` are
+   analytic/concrete-norm facts, not Lean theorems here.
 2. Descent through a quotient map `q`: sets (via an explicit section, so no
    choice principle is smuggled in), linear maps over `ℚ` (kernel criterion),
    algebra maps, graded maps, partial dynamics (domain saturation is an
@@ -233,7 +238,8 @@ theorem block_decomp :
 /-- Exact second-order defect coefficient identity:
 `P H² P = (P H P)² + (P H Q)(Q H P)`.  Hence the `t²` coefficient of
 `P e^{-itH} P - e^{-it P H P} P` is `-(1/2)(P H Q)(Q H P)` once the
-exponential series is supplied (manuscript, Theorem LPC-3). -/
+exponential series is supplied (manuscript, Theorem LPC-2; the series
+step is analytic, not in this module). -/
 theorem ph_sq_p (hPidem : R.mul P P = P) :
     R.mul (R.mul P (R.mul H H)) P
       = R.add (R.mul (R.mul (R.mul P H) P) (R.mul (R.mul P H) P))
@@ -270,10 +276,13 @@ theorem ph_sq_p (hPidem : R.mul P P = P) :
           (R.mul (R.mul (R.mul P H) (R.Q P)) (R.mul (R.mul (R.Q P) H) P)) := by
         rw [term1, term2]
 
-/-- The leakage Gram form: `(P H Q)(Q H P) = (Q H P)* (Q H P)`.
-In a concrete `C*`-algebra this is positive semidefinite with operator norm
-`‖Q H P‖²` and trace `‖Q H P‖²_HS`; those norm facts are analytic, not
-proved here. -/
+/-- The leakage Gram form: `(P H Q)(Q H P) = (Q H P)* (Q H P)`, i.e.
+`B B*` for `B = P H Q`, `B* = Q H P`.  In a concrete `C*`-algebra this
+is positive semidefinite with OPERATOR norm `‖Q H P‖² = ℓ²` (largest
+squared singular value) and TRACE `‖Q H P‖²_HS = ℓ_HS²` (sum of squared
+singular values) — distinct quantities unless leakage rank `≤ 1`.
+Positivity and both norm identities are analytic, not proved here;
+Lean proves only this star-form identity. -/
 theorem phqhp_star_form (hP : R.star P = P) (hH : R.star H = H) :
     R.mul (R.mul (R.mul P H) (R.Q P)) (R.mul (R.mul (R.Q P) H) P)
       = R.mul (R.star (R.mul (R.mul (R.Q P) H) P)) (R.mul (R.mul (R.Q P) H) P) := by
@@ -633,15 +642,29 @@ def one : Mat2 := ⟨1, 0, 0, 1⟩
 def P : Mat2 := ⟨1, 0, 0, 0⟩
 def Q : Mat2 := sub one P
 
-/-- Sharp example `H = X`: `P H P = 0`, `P H Q = E₁₂`, `Q H P = E₂₁`,
-`P H Q H P = P`.  Hence `D(t) = (cos t - 1) P` and `‖D(t)‖ = 1 - cos t`
-(manuscript Theorem LPC-4; the cosine identity is analytic, checked by exact
-series in the Python checker). -/
+/-- Sharp example blocks, `H = X`: `P H P = 0`, `P H Q = E₁₂`,
+`Q H P = E₂₁`, Gram `(P H Q)(Q H P) = P`.  The analytic consequences
+`D(t) = (cos t - 1) P`, `‖D(t)‖ = 1 - cos t` in operator, trace, and HS
+norm (rank-one `P`, so all three coincide here — not in general), and
+sharpness of the constant `1/2` are manuscript Example LPC-3 /
+Proposition LPC-4, checked by exact series in Python, NOT proved here. -/
 theorem sharp_example :
     mul (mul P ⟨0, 1, 1, 0⟩) P = zero
     ∧ mul (mul P ⟨0, 1, 1, 0⟩) Q = ⟨0, 1, 0, 0⟩
     ∧ mul (mul Q ⟨0, 1, 1, 0⟩) P = ⟨0, 0, 1, 0⟩
     ∧ mul (mul (mul P ⟨0, 1, 1, 0⟩) Q) (mul (mul Q ⟨0, 1, 1, 0⟩) P) = P := by
+  decide
+
+/-- Sum of squared entries (`‖·‖²_HS` for integer matrices). -/
+def hs2 (X : Mat2) : Int := X.a * X.a + X.b * X.b + X.c * X.c + X.d * X.d
+def trace (X : Mat2) : Int := X.a + X.d
+
+/-- Sharp example Gram/HS witness: `tr((PHQ)(QHP)) = ‖QHP‖²_HS = 1 = ℓ²`
+(rank one, so operator and HS leakage coincide in this example only). -/
+theorem sharp_example_gram_hs :
+    trace (mul (mul (mul P ⟨0, 1, 1, 0⟩) Q) (mul (mul Q ⟨0, 1, 1, 0⟩) P)) = 1
+    ∧ hs2 (mul (mul Q ⟨0, 1, 1, 0⟩) P) = 1
+    ∧ hs2 (mul (mul P ⟨0, 1, 1, 0⟩) Q) = 1 := by
   decide
 
 /-- Without self-adjointness of `H`, invariance of `ran P` does not imply
@@ -671,3 +694,4 @@ end Mat2
 #print axioms LinMap.linear_descends
 #print axioms LinMap.operator_descends_iff
 #print axioms algebra_descends
+#print axioms Mat2.sharp_example_gram_hs

@@ -2,8 +2,10 @@
 """Exact checker for the linear projection core (Slice A, PO-000 addendum).
 
 All arithmetic is exact: Gaussian rationals (pairs of `Fraction`).  No floats
-are used anywhere.  Analytic statements (exponential bounds, operator norms)
-are proved in the manuscript section; this checker verifies, exactly,
+are used anywhere.  Analytic statements (exponential bounds, operator/trace/HS norms,
+sharpness limits, repeated-projection and tensor norm formulae) are
+proved in the manuscript section and are NOT Lean theorems; this checker
+verifies, exactly (no vacuous checks, no slack constants),
 
   * block identities for rational orthogonal projections and Hermitian H,
   * Taylor coefficients of D(t) = P exp(-itH) P - exp(-it PHP) P through t^4,
@@ -15,6 +17,12 @@ are proved in the manuscript section; this checker verifies, exactly,
   * negative controls: non-self-adjoint H, oblique P, non-respecting f.
 
 Run:  python3 linear_projection_core.py     (exit 0 iff all checks pass)
+
+Counts are reported separately by kind: `property` (seeded/exhaustive
+instances of a universally quantified identity), `fixture` (one explicit
+witness/counterexample), `control` (negative/malformed-input controls).
+External/Lean results are never counted here: `external` stays 0 and
+attempting to register one as a Python check fails closed.
 """
 from fractions import Fraction
 from itertools import combinations
@@ -24,13 +32,20 @@ import sys
 F = Fraction
 
 
+def _exact_scalar(x, what="scalar"):
+    """Only int/Fraction (never bool/float/str) enter exact arithmetic."""
+    if isinstance(x, bool) or not isinstance(x, (int, F)):
+        raise TypeError(f"{what} must be int or Fraction, got {type(x).__name__}")
+    return F(x)
+
+
 class G:
     """Gaussian rational."""
     __slots__ = ("re", "im")
 
     def __init__(self, re=0, im=0):
-        self.re = F(re)
-        self.im = F(im)
+        self.re = _exact_scalar(re, "real part")
+        self.im = _exact_scalar(im, "imaginary part")
 
     def __add__(self, o):
         o = o if isinstance(o, G) else G(o)
@@ -58,85 +73,199 @@ class G:
         return self.re * self.re + self.im * self.im
 
     def __eq__(self, o):
-        o = o if isinstance(o, G) else G(o)
-        return self.re == o.re and self.im == o.im
+        if isinstance(o, G):
+            return self.re == o.re and self.im == o.im
+        if isinstance(o, bool) or not isinstance(o, (int, F)):
+            return NotImplemented
+        return self.re == o and self.im == 0
 
     def __repr__(self):
-        return f"({self.re}{self.im:+}i)"
+        # Fraction has no '+' format spec; repr must stay exact and
+        # round-trippable: G(Fraction(1, 2), Fraction(-3, 4)).
+        return f"G({self.re!r}, {self.im!r})"
+
+    def __str__(self):
+        sign = "+" if self.im >= 0 else "-"
+        return f"({self.re}{sign}{abs(self.im)}i)"
 
 
 ZERO, ONE, I = G(0), G(1), G(0, 1)
 
 
+def shape(A, what="matrix"):
+    """(rows, cols) of a nonempty rectangular matrix of G entries.
+
+    Ragged, empty, or non-G input is malformed and raises; nothing is
+    silently zip-truncated to a smaller dimension."""
+    if not isinstance(A, (list, tuple)) or len(A) == 0:
+        raise ValueError(f"{what}: empty or not a list of rows")
+    cols = None
+    for row in A:
+        if not isinstance(row, (list, tuple)) or len(row) == 0:
+            raise ValueError(f"{what}: empty or non-list row")
+        if cols is None:
+            cols = len(row)
+        elif len(row) != cols:
+            raise ValueError(f"{what}: ragged rows {cols} vs {len(row)}")
+        for x in row:
+            if not isinstance(x, G):
+                raise TypeError(f"{what}: entry {x!r} is not G")
+    return len(A), cols
+
+
+def _same_shape(A, B, what):
+    sa, sb = shape(A, what + " left"), shape(B, what + " right")
+    if sa != sb:
+        raise ValueError(f"{what}: dimension mismatch {sa} vs {sb}")
+    return sa
+
+
 def mat(rows):
-    return [[x if isinstance(x, G) else G(x) for x in row] for row in rows]
+    if not isinstance(rows, (list, tuple)) or len(rows) == 0:
+        raise ValueError("mat: empty or not a list of rows")
+    out = []
+    cols = None
+    for row in rows:
+        if not isinstance(row, (list, tuple)) or len(row) == 0:
+            raise ValueError("mat: empty or non-list row")
+        if cols is None:
+            cols = len(row)
+        elif len(row) != cols:
+            raise ValueError(f"mat: ragged rows {cols} vs {len(row)}")
+        out.append([x if isinstance(x, G) else G(x) for x in row])
+    return out
+
+
+def _pos_int(n, what):
+    if isinstance(n, bool) or not isinstance(n, int) or n <= 0:
+        raise ValueError(f"{what} must be a positive int, got {n!r}")
+    return n
 
 
 def eye(n):
+    _pos_int(n, "eye dimension")
     return mat([[1 if i == j else 0 for j in range(n)] for i in range(n)])
 
 
 def zeros(n, m=None):
-    return mat([[0] * (m or n) for _ in range(n)])
+    _pos_int(n, "zeros rows")
+    if m is not None:
+        _pos_int(m, "zeros cols")
+    return mat([[0] * (n if m is None else m) for _ in range(n)])
 
 
 def madd(A, B):
+    _same_shape(A, B, "madd")
     return [[a + b for a, b in zip(ra, rb)] for ra, rb in zip(A, B)]
 
 
 def msub(A, B):
+    _same_shape(A, B, "msub")
     return [[a - b for a, b in zip(ra, rb)] for ra, rb in zip(A, B)]
 
 
 def mscale(c, A):
+    shape(A, "mscale")
+    c = c if isinstance(c, G) else G(c)
     return [[c * a for a in row] for row in A]
 
 
 def mmul(A, B):
-    n, k, m = len(A), len(B), len(B[0])
+    n, k = shape(A, "mmul left")
+    k2, m = shape(B, "mmul right")
+    if k != k2:
+        raise ValueError(f"mmul: dimension mismatch {(n, k)} vs {(k2, m)}")
     return [[sum((A[i][t] * B[t][j] for t in range(k)), ZERO)
              for j in range(m)] for i in range(n)]
 
 
 def dagger(A):
-    return [[A[j][i].conj() for j in range(len(A))] for i in range(len(A[0]))]
+    n, m = shape(A, "dagger")
+    return [[A[j][i].conj() for j in range(n)] for i in range(m)]
 
 
 def mtrace(A):
-    return sum((A[i][i] for i in range(len(A))), ZERO)
+    n, m = shape(A, "mtrace")
+    if n != m:
+        raise ValueError(f"mtrace: not square {(n, m)}")
+    return sum((A[i][i] for i in range(n)), ZERO)
 
 
 def hs2(A):
     """Squared Hilbert-Schmidt norm, exact Fraction."""
+    shape(A, "hs2")
     return sum((a.abs2() for row in A for a in row), F(0))
 
 
 def kron(A, B):
+    shape(A, "kron left")
+    shape(B, "kron right")
     return [[A[i][j] * B[p][q] for j in range(len(A[0])) for q in range(len(B[0]))]
             for i in range(len(A)) for p in range(len(B))]
 
 
 def matvec(A, v):
-    return [sum((A[i][j] * v[j] for j in range(len(v))), ZERO)
-            for i in range(len(A))]
+    n, m = shape(A, "matvec")
+    if not isinstance(v, (list, tuple)) or len(v) != m:
+        raise ValueError(f"matvec: vector length {len(v) if hasattr(v, '__len__') else '?'} != {m}")
+    for x in v:
+        if not isinstance(x, G):
+            raise TypeError(f"matvec: entry {x!r} is not G")
+    return [sum((A[i][j] * v[j] for j in range(m)), ZERO) for i in range(n)]
 
 
 def vec_norm2(v):
+    if not isinstance(v, (list, tuple)) or len(v) == 0:
+        raise ValueError("vec_norm2: empty vector")
+    for x in v:
+        if not isinstance(x, G):
+            raise TypeError(f"vec_norm2: entry {x!r} is not G")
     return sum((x.abs2() for x in v), F(0))
 
 
 def is_zero(A):
+    shape(A, "is_zero")
     return all(a == ZERO for row in A for a in row)
 
 
-CHECKS = 0
+COUNTS = {"property": 0, "fixture": 0, "control": 0, "external": 0}
+_CURRENT_KIND = "fixture"
 
 
-def check(cond, msg):
-    global CHECKS
-    CHECKS += 1
+def _set_kind(kind):
+    global _CURRENT_KIND
+    if kind not in ("property", "fixture", "control"):
+        raise ValueError(f"unknown check kind {kind!r}")
+    _CURRENT_KIND = kind
+
+
+def check(cond, msg, kind=None):
+    """Register one executed exact check. Fail closed: a non-bool
+    condition (truthy matrix/list/number) or an `external` registration
+    (a Lean/external result is not a Python check) raises instead of
+    counting as a pass."""
+    kind = _CURRENT_KIND if kind is None else kind
+    if kind == "external":
+        raise ValueError("external/Lean results are not Python checks: " + msg)
+    if kind not in COUNTS:
+        raise ValueError(f"unknown check kind {kind!r}")
+    if type(cond) is not bool:
+        raise TypeError(f"check condition must be bool, got {type(cond).__name__}: {msg}")
+    COUNTS[kind] += 1
     if not cond:
         raise AssertionError(msg)
+
+
+def expect_raises(exc_types, fn, msg):
+    """Negative control: passes (kind=control) iff fn() raises exc_types."""
+    try:
+        fn()
+    except exc_types:
+        COUNTS["control"] += 1  # counted only because the raise occurred
+        return
+    except Exception as e:  # wrong failure mode is a failure, not a pass
+        raise AssertionError(f"{msg}: raised {type(e).__name__}, expected {exc_types}") from e
+    raise AssertionError(f"{msg}: malformed input was accepted")
 
 
 def rand_hermitian(rng, n):
@@ -167,6 +296,7 @@ def blocks(P, H):
 
 
 def test_block_identities():
+    _set_kind("property")
     rng = random.Random(20261217)
     for trial in range(40):
         n = 2 + trial % 3
@@ -228,8 +358,23 @@ def test_block_identities():
         check(coeff(4) == mscale(G(F(1, 24)), s4), "t^4 coefficient block paths")
 
 
+def _series_arg(t, terms):
+    t = _exact_scalar(t, "series argument")
+    if not (0 <= t <= 1):
+        raise ValueError(f"alternating bounds stated for 0<=t<=1, got {t}")
+    if isinstance(terms, bool) or not isinstance(terms, int) or terms < 2:
+        raise ValueError(f"terms must be an int >= 2, got {terms!r}")
+    return t
+
+
 def cos_bounds(t, terms=12):
-    """Rational alternating-series bounds for cos t, 0 <= t <= 1."""
+    """Rational alternating-series bounds for cos t, 0 <= t <= 1.
+    Term magnitudes decrease (ratio t^2/((2k+1)(2k+2)) <= 1/2), so the
+    last two partial sums bracket cos t; decreasing magnitudes are also
+    checked exactly below."""
+    t = _series_arg(t, terms)
+    mags = [t ** (2 * k) / _fact(2 * k) for k in range(terms)]
+    assert all(mags[k] >= mags[k + 1] for k in range(terms - 1))
     s = F(0)
     partials = []
     for k in range(terms):
@@ -243,7 +388,19 @@ def cos_bounds(t, terms=12):
     return lo, hi
 
 
+def _fact(n):
+    r = 1
+    for j in range(2, n + 1):
+        r *= j
+    return r
+
+
 def sin_bounds(t, terms=12):
+    """As cos_bounds; term ratio t^2/((2k+2)(2k+3)) <= 1/6 for t<=1;
+    decreasing magnitudes checked exactly below."""
+    t = _series_arg(t, terms)
+    mags = [t ** (2 * k + 1) / _fact(2 * k + 1) for k in range(terms)]
+    assert all(mags[k] >= mags[k + 1] for k in range(terms - 1))
     s = F(0)
     partials = []
     for k in range(terms):
@@ -256,6 +413,7 @@ def sin_bounds(t, terms=12):
 
 
 def test_sharp_example():
+    _set_kind("fixture")
     P = mat([[1, 0], [0, 0]])
     H = mat([[0, 1], [1, 0]])
     Q, A, B, Bd, C = blocks(P, H)
@@ -268,36 +426,70 @@ def test_sharp_example():
     for t in [F(1, 2), F(1, 4), F(1, 10)]:
         lo, hi = cos_bounds(t)
         check(1 - hi >= t * t / 2 - t ** 4 / 24, "defect lower (series) bound")
-        check(1 - lo <= t * t / 2 + t ** 6 / 720, "defect upper near t^2/2")
+        check(1 - lo <= t * t / 2, "defect upper <= t^2/2 (series lo bound, no slack)")
         check(1 - hi > 0, "defect positive for t>0 small")
         slo, shi = sin_bounds(t)
         # leakage probability sin^2 t <= t^2, >= (t - t^3/6)^2
-        check(shi * shi <= t * t + t ** 6, "leakage prob <= ell^2 t^2 (series)")
+        check(F(0) <= shi <= t and shi * shi <= t * t,
+              "leakage prob <= ell^2 t^2 (series upper bound <= t, no slack)")
         check(slo >= t - t ** 3 / 6, "leakage amplitude lower bound")
-    # Repeated projection: (cos(t/n))^n, t = 1.  Defect <= 1/(2n) and
-    # >= u n/(1+u n) with u = 1/(2n^2) - 1/(24 n^4) (manuscript LPC-5),
-    # so the 1/n rate and constant 1/2 are sharp.
-    for n in [2, 3, 5, 10, 40]:
+    # Repeated projection: (cos(t/n))^n, t = 1, n >= 1.  Defect <= 1/(2n)
+    # and >= u n/(1+u n) with u = 1/(2n^2) - 1/(24 n^4) (manuscript
+    # LPC-4), so the 1/n rate and constant 1/2 are sharp as n -> infinity
+    # (limit is analytic/written; these are exact finite-n bounds, no slack).
+    for n in [1, 2, 3, 5, 10, 40]:
         lo, hi = cos_bounds(F(1, n))
         defect_lo = 1 - hi ** n
         defect_hi = 1 - lo ** n
-        check(defect_hi <= F(1, 2 * n) + F(1, 10 ** 12),
+        check(defect_hi <= F(1, 2 * n),
               f"repeated defect <= t^2/(2n), n={n}")
         u = F(1, 2 * n * n) - F(1, 24 * n ** 4)
-        check(defect_lo >= n * u / (1 + n * u) - F(1, 10 ** 12),
+        check(defect_lo >= n * u / (1 + n * u),
               f"repeated defect lower bound, n={n}")
-    # Non-sharpness of the t^3 remainder constant on H = [[1,1],[1,0]]:
-    # c3 = (i/3) E11 exactly, while ell^2 h/2 with h = (1+sqrt5)/2 > 4/5.
+    # t^3 remainder bound not attained on H = [[1,1],[1,0]] (this does
+    # NOT prove the global optimal remainder constant is smaller; that
+    # is open): c3 = (i/3) E11 exactly, while ell^2 h/2, h=(1+sqrt5)/2, > 4/5.
     H2 = mat([[1, 1], [1, 0]])
     _, A2, B2, Bd2, C2 = blocks(P, H2)
     c3 = mscale(G(0, F(1, 6)),
                 madd(madd(mmul(mmul(A2, B2), Bd2), mmul(mmul(B2, Bd2), A2)),
                      mmul(mmul(B2, C2), Bd2)))
     check(c3 == mat([[G(0, F(1, 3)), 0], [0, 0]]), "c3 = (i/3) E11")
-    check(F(11, 5) ** 2 < 5, "sqrt5 > 11/5, so h > 8/5 and ell^2 h/2 > 4/5 > 1/3")
+    # ell^2 = ||PHQ||_HS^2 computed, not assumed; the sqrt5 step is the
+    # rational implication (11/5)^2 < 5 => sqrt5 > 11/5 (real sqrt is a
+    # manuscript Term), giving ell^2*h/2 > 4/5 with h=(1+sqrt5)/2, while
+    # |c3| = 1/3 computed from the matrix: remainder constant not sharp.
+    check(hs2(B2) == 1 and c3[0][0].abs2() == F(1, 9)
+          and F(11, 5) ** 2 < 5 and F(1, 3) < F(4, 5) == (1 + F(11, 5)) / 4,
+          "ell=1, |c3|=1/3 < 4/5 < ell^2 h/2 (strict via (11/5)^2<5): t^3 constant not attained")
+
+
+def test_norm_distinction():
+    _set_kind("fixture")  # explicit norm witness
+    # Operator vs HS vs trace, exact: P=diag(1,1,0,0), B=PHQ=diag(1,1/2)
+    # embedded off-diagonal.  Singular values 1, 1/2: ell^2=1 (max),
+    # ell_HS^2=tr(BB^d)=5/4 (sum), ||BB^d||_HS^2=17/16 < (ell*ell_HS)^2=5/4.
+    # So HS upper bound ell*ell_HS*t^2/2 is not the leading term; trace
+    # leading term is ell_HS^2*t^2/2, operator leading term ell^2*t^2/2.
+    P = mat([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+    H = mat([[0, 0, 1, 0], [0, 0, 0, F(1, 2)],
+             [1, 0, 0, 0], [0, F(1, 2), 0, 0]])
+    Q, A, B, Bd, C = blocks(P, H)
+    check(B == mat([[0, 0, 1, 0], [0, 0, 0, F(1, 2)],
+                    [0, 0, 0, 0], [0, 0, 0, 0]]), "norm example B=diag(1,1/2) block")
+    gram = mmul(B, Bd)
+    check(gram == mat([[1, 0, 0, 0], [0, F(1, 4), 0, 0],
+                       [0, 0, 0, 0], [0, 0, 0, 0]]), "Gram BB^d=diag(1,1/4,0,0)")
+    check(mtrace(gram) == G(F(5, 4)) and hs2(Bd) == F(5, 4),
+          "tr(Gram)=ell_HS^2=5/4 (sum of squared singular values)")
+    check(hs2(gram) == F(17, 16) and hs2(gram) < F(5, 4),
+          "||Gram||_HS^2=17/16 < (ell*ell_HS)^2=5/4: HS bound not leading term")
+    check(max(gram[i][i].re for i in range(4)) == 1,
+          "ell^2=1=max Gram eigenvalue (operator norm, diagonal witness)")
 
 
 def test_tensor():
+    _set_kind("property")  # seeded random H1,H2 instances
     rng = random.Random(7)
     H1, H2 = rand_hermitian(rng, 2), rand_hermitian(rng, 3)
     P1 = mat([[1, 0], [0, 0]])
@@ -330,8 +522,33 @@ def test_tensor():
     check(hs2(Bdp) == hs2(Bd1) * hs2(H2), "product H: HS leakage multiplies")
 
 
+def test_tensor_operator_and_edge():
+    _set_kind("fixture")  # explicit quadrature/edge witnesses
+    # Operator quadrature exact witness: H_i=[[0,a_i],[a_i,0]], P_i=diag(1,0),
+    # ell_i=|a_i|, ran P 1-dimensional, Gram entry = a_1^2+a_2^2 = ell^2.
+    a1, a2 = F(3, 5), F(4, 5)
+    P1 = mat([[1, 0], [0, 0]])
+    H1 = mat([[0, a1], [a1, 0]])
+    H2 = mat([[0, a2], [a2, 0]])
+    H = madd(kron(H1, eye(2)), kron(eye(2), H2))
+    P = kron(P1, P1)
+    Q, A, B, Bd, C = blocks(P, H)
+    gram = mmul(B, Bd)
+    check(gram[0][0] == G(a1 * a1 + a2 * a2) and hs2(Bd) == a1 * a1 + a2 * a2,
+          "tensor operator quadrature ell^2=ell_1^2+ell_2^2 (rank-1 witness)")
+    # Edge: P_1=0 => P=0, ell=0 although ell_2>0.  Operator quadrature
+    # formula needs P_1,P_2 nonzero; HS rank-weighted formula still holds.
+    Z = zeros(2)
+    Pz = kron(Z, P1)
+    _, _, Bz, Bdz, _ = blocks(Pz, H)
+    _, _, _, Bd2, _ = blocks(P1, H2)
+    check(is_zero(Bdz) and hs2(Bd2) == a2 * a2 and hs2(Bdz) == 0,
+          "tensor edge P_1=0: ell=0 != ell_2; quadrature needs P_i nonzero")
+
+
 def test_descent_finite():
-    # Sets: brute force small case, respects iff descends.
+    # Sets: exhaustive over all 16 f (property), respects iff descends.
+    _set_kind("property")
     X = range(4)
     q = {0: "a", 1: "a", 2: "b", 3: "b"}
     import itertools
@@ -342,12 +559,42 @@ def test_descent_finite():
                        for g in (dict(zip("ab", gv))
                                  for gv in itertools.product(range(2), repeat=2)))
         check(respects == descends, "set descent iff fibre-respecting")
-    # Joint strictly weaker; dynamics weaker (Bool examples in Lean).
-    check(True, "joint/dynamics finite examples are in Lean module")
+    _set_kind("fixture")
+    # Joint report strictly stronger than either report alone (computed,
+    # not deferred to Lean): X = Bool^2, q1/q2 the coordinates,
+    # f = xor. f factors through (q1,q2) but through neither alone:
+    # brute-force every candidate decoder for each report.
+    pts = [(a, b) for a in (0, 1) for b in (0, 1)]
+    f = {pt: pt[0] ^ pt[1] for pt in pts}
+    def factors(report):
+        keys = sorted({report(pt) for pt in pts})
+        return any(all(f[pt] == g[report(pt)] for pt in pts)
+                   for g in (dict(zip(keys, gv)) for gv in
+                             itertools.product(range(2), repeat=len(keys))))
+    check(factors(lambda pt: pt) and not factors(lambda pt: pt[0])
+          and not factors(lambda pt: pt[1]),
+          "joint report descends, neither coordinate report alone does")
+    # Dynamics strictly weaker than fibre-respecting is computed in
+    # test_descent_counterexamples (quotient dynamics witness).
+    # Joint strictly weaker: snd descends through (fst,snd), not fst.
+    pairs = [(a, b) for a in (0, 1) for b in (0, 1)]
+    check(any(all(p[1] == g[p] for p in pairs)
+              for g in [dict(zip(pairs, vals))
+                        for vals in __import__("itertools").product((0, 1), repeat=4)]),
+          "snd descends through joint report (fst,snd)")
+    check(not any(all(p[1] == g[p[0]] for p in pairs)
+                  for g in [dict(zip((0, 1), vals))
+                            for vals in __import__("itertools").product((0, 1), repeat=2)]),
+          "snd does not descend through fst alone")
+    # Dynamics weaker: T flips second coordinate, q=fst: q o T=q descends,
+    # T does not respect q-fibres.
+    T = {(a, b): (a, 1 - b) for a in (0, 1) for b in (0, 1)}
+    check(all(T[p][0] == p[0] for p in pairs)
+          and T[(0, 0)] != T[(0, 1)],
+          "quotient dynamics descends, T not fibre-respecting")
     # Greedy vs shortest separating family: reports cover pairs {1..6}.
     reports = {"A": {1, 2, 3, 4}, "B": {1, 2, 5}, "C": {3, 4, 6}}
     universe = {1, 2, 3, 4, 5, 6}
-    # greedy by coverage
     uncovered, greedy = set(universe), []
     while uncovered:
         best = max(reports, key=lambda r: len(reports[r] & uncovered))
@@ -356,49 +603,103 @@ def test_descent_finite():
     optimum = min(k for k in range(4)
                   for combo in combinations(reports, k)
                   if set().union(*(reports[r] for r in combo)) == universe)
-    check(len(greedy) == 3 and optimum == 2,
+    check(greedy == ["A", "B", "C"] and optimum == 2
+          and reports["B"] | reports["C"] == universe,
           "greedy separating family (3) is not shortest (2)")
 
 
 def test_descent_counterexamples():
-    # Linear: q: Q^2 -> Q, q(x,y)=x.  f(x,y)=y does not descend (ker not subset).
-    # f(x,y)=2x descends to g(x)=2x.  Exact rational evaluation.
-    def q(v):
-        return v[0]
-    check(q((F(0), F(1))) == 0 and F(1) != 0,
+    _set_kind("fixture")
+    # Linear: q(x,y)=x (row [1,0]). f(x,y)=y (row [0,1]) does not descend:
+    # ker q is spanned by (0,1), on which f is 1 != 0 (basis computation,
+    # not sample points). f(x,y)=2x descends: its row is 2 * q's row.
+    qrow, fy, f2x = (F(1), F(0)), (F(0), F(1)), (F(2), F(0))
+    ker_vec = (F(0), F(1))
+    dot = lambda r, v: r[0] * v[0] + r[1] * v[1]
+    check(dot(qrow, ker_vec) == 0 and dot(fy, ker_vec) == 1,
           "ker q not subset ker f for f(x,y)=y: no descent")
-    check(all(2 * x == 2 * q((x, y)) for x, y in [(F(1, 2), F(3)), (F(-2), F(0))]),
-          "f(x,y)=2x descends")
-    # Algebra: A = Q^2 pointwise, q = id, f(a,b) = (a+b, 0) linear, not mult.
+    check(f2x == tuple(2 * c for c in qrow), "f(x,y)=2x = 2*q descends")
+    # Algebra: A = Q^2 pointwise, q = id, f(a,b) = (a+b, 0): linear
+    # (checked on basis pairs + scalars) but not multiplicative, so the
+    # descended map (g = f, q = id) is not an algebra map. Set/linear
+    # descent does not imply algebra descent.
     def fmul(v, w):
         return (v[0] * w[0], v[1] * w[1])
     def f(v):
         return (v[0] + v[1], F(0))
-    check(f(fmul((F(1), F(0)), (F(0), F(1)))) != fmul(f((F(1), F(0))), f((F(0), F(1)))),
+    basis = [(F(1), F(0)), (F(0), F(1))]
+    check(all(f((a[0] + b[0], a[1] + b[1]))
+              == (f(a)[0] + f(b)[0], f(a)[1] + f(b)[1])
+              for a in basis for b in basis)
+          and all(f((c * a[0], c * a[1])) == (c * f(a)[0], c * f(a)[1])
+                  for a in basis for c in (F(2), F(-1, 3))),
+          "f linear on basis/scalars")
+    check(f(fmul(basis[0], basis[1]))
+          != fmul(f(basis[0]), f(basis[1])),
           "linear non-multiplicative f descends (q=id) to non-algebra map")
+    # Graded: degrees are data, mismatch computed from them. X={a} deg 0,
+    # Y={y} deg 1, Z={z} deg 0; q(a)=y, f(a)=z homogeneous of degree 0,
+    # forced g(y)=z has degree degZ-degY = -1 != 0: not homogeneous.
+    deg = {"a": 0, "y": 1, "z": 0}
+    check(deg["z"] - deg["a"] == 0 and deg["z"] - deg["y"] != 0,
+          "degree-mixing q: descended map not homogeneous")
+    # Partial dynamics, both failure modes by exhausting every candidate
+    # beta (nonexistence here is proved by the finite enumeration, not
+    # by a normalizer failing to find one).
+    # (i) domain not saturated: q const a, alpha(0)=0, alpha(1)=undefined.
+    # A descended beta(a) would need to be both defined (from 0) and
+    # undefined (from 1): no beta in {0,1,None} works.
+    alpha = {0: 0, 1: None}
+    def beta_works_i(beta):
+        return all((alpha[x] is None) == (beta is None)
+                   and (alpha[x] is None or beta == 0) for x in (0, 1))
+    check(not any(beta_works_i(b) for b in (0, 1, None)),
+          "partial: domain not saturated, no descended beta exists")
+    # (ii) domain saturated, values do not respect fibres:
+    # q: 0,1->a; 2->b; 3->c; alpha(0)=2, alpha(1)=3. Every beta(a) in
+    # {b,c} contradicts one of the two values.
+    qq = {0: "a", 1: "a", 2: "b", 3: "c"}
+    alpha2 = {0: 2, 1: 3, 2: 2, 3: 3}
+    check(not any(all(beta == qq[alpha2[x]] for x in (0, 1))
+                  for beta in ("b", "c")),
+          "partial: saturated domain, no descended beta exists")
+    # Dynamics weaker: T swaps fibre, q o T descends (fibre-constant on
+    # all pairs, computed), T itself does not respect fibres.
     # Graded: q mixes degree; homogeneous preimage fails.
     # X = {a}, degX a = 0; Y = {y}, degY y = 1; f(a) = z, degZ z = 0.
     # f homogeneous degree 0 and respects fibres, g(y)=z has degree 0 != 1+0.
-    check(0 != 1 + 0, "degree-mixing q: descended map not homogeneous")
+    degX, degY, degZ = {"a": 0}, {"y": 1}, {"z": 0}
+    qq2, ff = {"a": "y"}, {"a": "z"}
+    g_desc = {qq2[x]: ff[x] for x in qq2}
+    check(degZ[ff["a"]] == degX["a"] + 0
+          and degZ[g_desc["y"]] != degY["y"] + 0,
+          "degree-mixing q: f homogeneous deg 0, descended g not homogeneous")
     # Partial dynamics: domain not saturated.
     # X={0,1}, q const, alpha(0)=0, alpha(1)=undefined: no beta.
     alpha = {0: 0, 1: None}
-    check(alpha[0] is not None and alpha[1] is None,
-          "partial: domain not saturated, values condition vacuous")
+    # q constant to "a": beta("a") in {"a", None}; neither matches both.
+    check(not any(all((None if alpha[x] is None else "a") == beta
+                      for x in (0, 1)) for beta in ("a", None)),
+          "partial: domain not saturated, no descended beta (brute force)")
     # Partial dynamics: domain saturated, values do not respect.
     # X={0,1,2,3}, q: 0,1->a; 2->b; 3->c; alpha(0)=2, alpha(1)=3.
     qq = {0: "a", 1: "a", 2: "b", 3: "c"}
     alpha2 = {0: 2, 1: 3, 2: 2, 3: 3}
-    check(qq[alpha2[0]] != qq[alpha2[1]],
-          "partial: saturated domain, q o alpha does not respect fibres")
+    check(qq[0] == qq[1] and qq[alpha2[0]] != qq[alpha2[1]]
+          and not any(all(qq[alpha2[x]] == beta[qq[x]] for x in alpha2)
+                      for beta in [dict(zip("abc", vals)) for vals in
+                                   __import__("itertools").product("abc", repeat=3)]),
+          "partial: saturated domain, values do not respect, no beta (brute force)")
     # Dynamics weaker: T swaps fibre, q o T descends, T does not respect.
     T = {0: 1, 1: 0, 2: 2}
     q3 = {0: "a", 1: "a", 2: "b"}
-    check(T[0] != T[1] and q3[T[0]] == q3[T[1]],
+    check(T[0] != T[1]
+          and all(q3[T[x]] == q3[T[y]] for x in T for y in T if q3[x] == q3[y]),
           "quotient dynamics strictly weaker than fibre-respecting")
 
 
 def test_controls():
+    _set_kind("control")
     P = mat([[1, 0], [0, 0]])
     Q = mat([[0, 0], [0, 1]])
     # Non-self-adjoint H = E12: QHP = 0 but PHQ != 0, [P,H] != 0.
@@ -428,19 +729,79 @@ def test_controls():
     Hx = mat([[0, 1], [1, 0]])
     check(mmul(P2, P2) != P2, "control: P not idempotent")
     check(not is_zero(mmul(mmul(P2, Hx), Q2)), "control: PHQ != 0 (non-idempotent)")
+    # Malformed / dimensional / contamination controls: each must raise,
+    # never silently truncate, coerce a float, or count as a pass.
+    expect_raises((ValueError, TypeError), lambda: mat([[1, 2], [3]]),
+                  "control: ragged matrix rejected")
+    expect_raises((ValueError, TypeError), lambda: mat([]),
+                  "control: empty matrix rejected")
+    expect_raises((ValueError, TypeError), lambda: mat([[1.0]]),
+                  "control: float entry rejected (no float contamination)")
+    expect_raises((ValueError, TypeError), lambda: G(True),
+                  "control: bool entry rejected")
+    expect_raises(ValueError, lambda: madd(eye(2), eye(3)),
+                  "control: madd dimension mismatch rejected")
+    expect_raises(ValueError, lambda: mmul(eye(2), eye(3)),
+                  "control: mmul dimension mismatch rejected")
+    expect_raises(ValueError, lambda: matvec(eye(2), [G(1)]),
+                  "control: matvec length mismatch rejected")
+    expect_raises(ValueError, lambda: mtrace(mat([[1, 2, 3], [4, 5, 6]])),
+                  "control: mtrace non-square rejected")
+    expect_raises(ValueError, lambda: zeros(2, 0),
+                  "control: zeros(2,0) rejected, not read as zeros(2)")
+    expect_raises(ValueError, lambda: eye(0),
+                  "control: eye(0) rejected")
+    expect_raises((ValueError, TypeError), lambda: cos_bounds(F(2)),
+                  "control: cos_bounds outside [0,1] rejected")
+    expect_raises((ValueError, TypeError), lambda: sin_bounds(0.5),
+                  "control: sin_bounds float argument rejected")
+    expect_raises(TypeError, lambda: check(1, "non-bool condition"),
+                  "control: truthy non-bool check condition rejected")
+    expect_raises(ValueError,
+                  lambda: check(bool(1), "lean result", kind="external"),
+                  "control: external result cannot register as Python check")
+    # Fraction repr: exact, no '+'-format crash, round-trips.
+    gval = G(F(1, 2), F(-3, 4))
+    check(repr(gval) == "G(Fraction(1, 2), Fraction(-3, 4))"
+          and eval(repr(gval), {"G": G, "Fraction": F}) == gval
+          and str(gval) == "(1/2-3/4i)",
+          "control: G repr exact and round-trippable")
+
+
+_TESTS = (test_block_identities, test_sharp_example, test_norm_distinction,
+          test_tensor, test_tensor_operator_and_edge, test_descent_finite,
+          test_descent_counterexamples, test_controls)
 
 
 def run_all():
-    test_block_identities()
-    test_sharp_example()
-    test_tensor()
-    test_descent_finite()
-    test_descent_counterexamples()
-    test_controls()
-    return CHECKS
+    """Run every test; return counts by kind. Fail closed: a test that
+    did not run to completion, an empty kind, or a nonzero external
+    count is an error, not a pass with a smaller total."""
+    for k in COUNTS:
+        COUNTS[k] = 0
+    completed = []
+    for fn in _TESTS:
+        fn()
+        completed.append(fn.__name__)
+    if completed != [fn.__name__ for fn in _TESTS]:
+        raise AssertionError(f"incomplete run: {completed}")
+    if COUNTS["external"] != 0:
+        raise AssertionError("external results counted as Python checks")
+    for kind in ("property", "fixture", "control"):
+        if COUNTS[kind] == 0:
+            raise AssertionError(f"no {kind} checks executed")
+    return dict(COUNTS)
 
 
 if __name__ == "__main__":
-    n = run_all()
-    print(f"linear_projection_core: all {n} exact checks passed")
+    try:
+        counts = run_all()
+    except Exception as e:
+        print(f"linear_projection_core: FAILED: {type(e).__name__}: {e}",
+              file=sys.stderr)
+        sys.exit(1)
+    total = sum(counts.values())
+    print(f"linear_projection_core: {total} exact checks passed "
+          f"(property={counts['property']}, fixture={counts['fixture']}, "
+          f"control={counts['control']}, external={counts['external']})")
     sys.exit(0)

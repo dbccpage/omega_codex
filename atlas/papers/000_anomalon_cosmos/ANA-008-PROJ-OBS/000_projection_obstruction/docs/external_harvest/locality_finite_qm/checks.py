@@ -1,10 +1,28 @@
 #!/usr/bin/env python3
-"""Slice D exact checks. Fractions / algebraic pairs only, no floats."""
+"""Slice D exact checks (PR1512 repair). Fractions / algebraic pairs only, no floats.
+
+Observed witnesses, not a classification: each check refutes/establishes
+the named statement on the named carrier. Counts separated by kind
+(property=exhaustive/seeded instances, fixture=explicit witness,
+control=malformed rejection; external/Lean never counted). Fail-closed:
+non-bool condition or empty kind exits nonzero.
+Koszul tau^2=id (odd-odd tau=-plain swap; J=(-y,x), J^2=-id, is not tau).
+Born fibers preserved by monomial maps only; Hadamard TV 24/25; static
+fixed-basis proportions (QM-020) intact."""
 from fractions import Fraction as F
 from itertools import product
+import sys
+COUNTS={"property":0,"fixture":0,"control":0,"external":0}
 ok=[]
-def chk(name,cond,detail=""):
-    assert cond,(name,detail); ok.append((name,detail)); print("PASS",name,detail)
+def chk(name,cond,detail="",kind="fixture"):
+    if kind=="external":
+        raise ValueError("external/Lean results are not Python checks: "+name)
+    if type(cond) is not bool:
+        raise TypeError(f"check condition must be bool, got {type(cond).__name__}: {name}")
+    COUNTS[kind]+=1
+    if not cond:
+        raise AssertionError((name,detail))
+    ok.append((name,detail)); print("PASS",name,detail)
 
 # 1 triangle parity: pairwise windows satisfiable, global 0/8
 wins=[lambda x,y,z:x==y,lambda x,y,z:y==z,lambda x,y,z:x!=z]
@@ -12,16 +30,36 @@ glob=[t for t in product([0,1],repeat=3) if all(w(*t) for w in wins)]
 chk("triangle_no_global",glob==[],"0/8 global; each pair of windows satisfiable: "+
     str([any(w1(*t) and w2(*t) for t in product([0,1],repeat=3)) for w1,w2 in [(wins[0],wins[1]),(wins[1],wins[2]),(wins[0],wins[2])]]))
 # cocycle product
-chk("sign_cocycle",1*1*(-1)==-1,"transition product -1 != +1 required for trivialisation")
+transitions=[1,1,-1]
+prod=1
+for t in transitions: prod*=t
+chk("sign_cocycle",prod==-1 and all(t*t==1 for t in transitions)
+    and not any(s0==s1 and s1==s2 and s0==-s2
+                for s0,s1,s2 in product([1,-1],repeat=3)),
+    "transition product -1 != +1 required for trivialisation (computed); "
+    "no local signs s0=s1=s2=-s0 in {+-1}^3")
 # noncommuting restrictions
 f=lambda p:(1-p[0],p[1]); g=lambda p:(p[0],p[0])
 chk("restrictions_noncommute",f(g((0,0)))!=g(f((0,0))),f"{f(g((0,0)))} vs {g(f((0,0)))}")
-# graded swap
-gs=lambda p:(-p[1],p[0]); ps=lambda p:(p[1],p[0])
-chk("graded_sign",gs(gs((3,5)))==(-3,-5) and ps(ps((3,5)))==(3,5))
+# Koszul graded swap tau(v (x) w)=(-1)^{pq}(w (x) v): tau^2=id always.
+# Encoded homogeneous tensor (coeff, parity1, parity2).  Odd-odd: tau=-plain.
+def tau(t):
+    a,p,q=t; return ((-1 if p and q else 1)*a,q,p)
+def plain(t):
+    a,p,q=t; return (a,q,p)
+chk("koszul_tau_sq_id",all(tau(tau(t))==t and plain(plain(t))==t
+    for t in [(a,p,q) for a in (-3,0,5) for p in (0,1) for q in (0,1)]),
+    "tau^2=id and plain^2=id on all 12 parity/coeff cases incl odd-odd")
+chk("koszul_odd_odd_minus_plain",tau((5,1,1))==(-5,1,1) and plain((5,1,1))==(5,1,1)
+    and all(tau((5,p,q))==plain((5,p,q)) for p,q in [(0,0),(0,1),(1,0)]),
+    "genuine discrepancy is relative sign on odd-odd, not tau^2")
+# Former staged map J(x,y)=(-y,x) is rotation/complex structure, not tau.
+J=lambda p:(-p[1],p[0])
+chk("rotationJ_not_tau",J(J((3,5)))==(-3,-5) and tau((3,1,1))==(-3,1,1),
+    "J^2=-id for J only; J swaps no tensor factors, carries no parity")
 # CHSH deterministic max + PR box
 vals=[a0*b0+a0*b1+a1*b0-a1*b1 for a0,a1,b0,b1 in product([1,-1],repeat=4)]
-chk("chsh_det_bound",max(vals)==2 and min(vals)==-2,f"range [{min(vals)},{max(vals)}] over 16")
+chk("chsh_det_bound",max(vals)==2 and min(vals)==-2,f"range [{min(vals)},{max(vals)}] over 16",kind="property")
 # PR box: P(a,b|x,y)=1/2 if a xor b = x&y else 0 ; correlators (1,1,1,-1), S=4, no-signalling marginals 1/2
 def pr(a,b,x,y): return F(1,2) if (a^b)==(x&y) else F(0)
 corr={(x,y):sum((1 if a==b else -1)*pr(a,b,x,y) for a in(0,1) for b in(0,1)) for x in(0,1) for y in(0,1)}
@@ -45,8 +83,29 @@ for t in [F(0),F(1,2),F(1),F(2),F(3)]:
     assert pre==base
 chk("born_phase_fiber_family",rows[0][3]=="0" and rows[2][2]==['1/2','1/2'],
     "pre proportions fixed (9/25,16/25) for all t; post varies: "+str(rows))
-chk("born_tv_no_lipschitz",F(24,25)>0,
-    "sign pair: pre TV=0, post TV=24/25 => no finite C with TV_post<=C*TV_pre; proportions do not determine post-mixing proportions")
+def tv(p,q): return sum(abs(a-b) for a,b in zip(p,q))/2
+pre_plus=props([(F(3,5),F(0)),(F(4,5),F(0))]); pre_minus=props([(F(3,5),F(0)),(F(-4,5),F(0))])
+post_plus=props([(F(7,5),F(0)),(F(-1,5),F(0))]); post_minus=props([(F(-1,5),F(0)),(F(7,5),F(0))])
+chk("born_hadamard_tv_24_25",tv(pre_plus,pre_minus)==0 and tv(post_plus,post_minus)==F(24,25)
+    and post_plus==[F(49,50),F(1,50)] and post_minus==[F(1,50),F(49,50)],
+    "Hadamard mixing (a+b,a-b): pre TV=0, post TV=24/25 => no finite C, fiber not preserved")
+# Positive criterion: identity / diagonal phase / permutation / monomial preserve.
+def cmul(u,z): return (u[0]*z[0]-u[1]*z[1],u[0]*z[1]+u[1]*z[0])
+amps=[[(F(3,5),F(0)),(F(4,5),F(0))],[(F(3,5),F(0)),(F(-4,5),F(0))],
+      [(F(1,2),F(1,3)),(F(-2,7),F(5,11))]]
+phases=[(F(3,5),F(4,5)),(F(-5,13),F(12,13))]
+assert all(u[0]**2+u[1]**2==1 for u in phases)
+chk("born_identity_diagonal_phase_preserve",
+    all(props([cmul(phases[0],c[0]),cmul(phases[1],c[1])])==props(c) for c in amps),
+    "diagonal unit phases (incl identity case) leave proportions exactly unchanged")
+chk("born_permutation_monomial_preserve",
+    all(props([cmul(phases[1],c[1]),cmul(phases[0],c[0])])==props(c)[::-1] for c in amps)
+    and tv(props(amps[0])[::-1],props(amps[1])[::-1])==tv(props(amps[0]),props(amps[1])),
+    "permutation (x diagonal phase = monomial) permutes proportions, TV preserved")
+chk("born_row_two_nonzero_separates",
+    all((a+b)**2!=(a-b)**2 and (a+b)**2-(a-b)**2==4*a*b
+        for a,b in [(F(1),F(1)),(F(3,5),F(-4,5)),(F(2),F(1,7))]),
+    "row (a,b), ab!=0: (1,1) vs (1,-1) same weights, outputs differ by 4ab; monomial rows necessary")
 # density / partial trace Bell vs mixture, dephasing
 def mat(entries):
     m=[[F(0)]*4 for _ in range(4)]
@@ -90,13 +149,19 @@ for n in (2,4,8):
         for i in range(n) for j in range(n)),"HH^T=nI exact")
 # MUB d=3 in Q(w), w^2+w+1=0, element a+bw; conj: w->w^2=-1-w
 class W:
-    def __init__(s,a,b=0): s.a,s.b=F(a),F(b)
+    def __init__(s,a,b=0):
+        for x in (a,b):
+            if isinstance(x,bool) or not isinstance(x,(int,F)):
+                raise TypeError(f"W entry must be int/Fraction, got {type(x).__name__}")
+        s.a,s.b=F(a),F(b)
     def __add__(s,o): return W(s.a+o.a,s.b+o.b)
     def __mul__(s,o): return W(s.a*o.a-s.b*o.b, s.a*o.b+s.b*o.a-s.b*o.b)
     def conj(s): return W(s.a-s.b,-s.b)  # a+b w^2 = (a-b)-b w
     def nsq(s):
         z=s.conj()*s; assert z.b==0; return z.a
-    def __eq__(s,o): return s.a==o.a and s.b==o.b
+    def __eq__(s,o):
+        if not isinstance(o,W): return NotImplemented
+        return s.a==o.a and s.b==o.b
     def __repr__(s): return f"({s.a}+{s.b}w)"
 w=W(0,1); one,zero=W(1),W(0)
 assert w*w+w+one==zero
@@ -127,6 +192,24 @@ for i in range(4):
     good &= o.nsq()/(nu*nv)==F(1,3)
 chk("mub_d3_finite_field",good,"4=d+1 bases in Q(w); cross ratio 1/3 exact; construction uses F_3 slopes a=0,1,2")
 # d=6 fence arithmetic: 6 not prime power; factorisation only
-chk("d6_not_prime_power",all(6!=p**k for p in (2,3,5) for k in range(1,4)),
-    "finite-field/Hadamard seed constructions do not apply at d=6; exclusion of seeds != nonexistence (MUB(6) open)")
-print(f"\n{len(ok)} exact checks passed")
+# Complete: a prime power p^k=6 needs prime p<=6 and k with p^k<=6< p^(k+1)
+# checked exhaustively; equivalently 6=2*3 has two distinct prime factors.
+prime_powers={p**k for p in (2,3,5) for k in range(1,4) if p**k<=36}
+chk("d6_not_prime_power",6 not in prime_powers and 6==2*3,
+    "6 is not a prime power (exhaustive p^k, p prime <=6); finite-field/Hadamard seed constructions do not apply at d=6; seed exclusion != nonexistence (MUB(6) open). A normalizer/seed search failing is not a nonexistence proof")
+# malformed controls
+for name,fn in [("W rejects float",lambda: W(0.5)),("W rejects bool",lambda: W(True))]:
+    try:
+        fn()
+    except TypeError:
+        COUNTS["control"]+=1; print("PASS",name)
+    else:
+        raise AssertionError(name+": malformed input accepted")
+if COUNTS["external"]!=0:
+    print("FAIL: external counted",file=sys.stderr); sys.exit(1)
+for kind in ("fixture","control"):
+    if COUNTS[kind]==0:
+        print(f"FAIL: no {kind} checks executed",file=sys.stderr); sys.exit(1)
+print(f"\n{sum(COUNTS.values())} exact checks passed "
+      f"(property={COUNTS['property']}, fixture={COUNTS['fixture']}, "
+      f"control={COUNTS['control']}, external={COUNTS['external']})")

@@ -3,9 +3,13 @@
 ## Proposer claims (as staged)
 
 1. Fixed-$P$ linear core: invariance $\iff$ commutation $\iff$ vanishing
-   leakage; $D(t)$ second order with sharp constant $\ell^2/2$ (op),
-   $\ell_{\mathrm{HS}}^2/2$ (trace); repeated projection $\ell^2t^2/(2n)$
-   sharp; tensor leakage adds in quadrature.
+   leakage; Gram $PHQHP=BB^*\succeq0$, $\|BB^*\|=\ell^2$ (op, largest
+   squared singular value), $\operatorname{tr}(BB^*)=\ell_{\mathrm{HS}}^2$
+   (sum); $D(t)$ second order with sharp constant $\ell^2/2$ (op),
+   $\ell_{\mathrm{HS}}^2/2$ (trace), HS upper $\ell\ell_{\mathrm{HS}}/2$
+   not leading term; repeated projection $\ell^2t^2/(2n)$ sharp
+   ($n\ge1$); tensor operator leakage adds in quadrature (nonzero
+   factors), HS leakage rank-weighted.
 2. Descent is always a kernel condition, with the condition depending on
    structure (observable / dynamics / partial / graded / algebra).
 3. Joint-report descent = intersection of kernels; shortest separating
@@ -26,10 +30,12 @@
 - **"Upper bound $\ell^2t^2/2$ must be lossy; Taylor remainder is
   $O(t^3h^3)$."** Adversary wrong on the upper bound: double-integral
   representation gives $\ell^2t^2/2$ exactly, saturated by $H=X$.
-  Adversary right that the $t^3$ remainder constant $\ell^2h/2$ is not
-  sharp ($H=[[1,1],[1,0]]$: exact $1/3$ vs bound $>4/5$). *Decider:
-  leading constant sharp, remainder constant explicitly not claimed sharp;
-  optimal remainder constant OPEN.*
+  Adversary right that the $t^3$ remainder bound $\ell^2h/2$ is not
+  attained on $H=[[1,1],[1,0]]$ (exact $1/3$ vs bound $>4/5$; sharper
+  form $\ell^2(\|A\|+\|C\|+h)/6$). *Decider: leading constant sharp;
+  remainder bound not attained in that example, but global optimal
+  remainder constant OPEN — do not restate as "constant not sharp" in
+  the optimality sense.*
 - **"Lower bounds should hold for all $t$."** Refuted: $D(2\pi)=0$,
   $\ell=1$; repeated projection defect $0$ at $t=n\pi$, $n$ even.
   *Decider: lower bounds short-time only, as staged.*
@@ -51,9 +57,23 @@
 - **"Tensor formula for interacting $H$."** Refuted in scope: factor
   formulas only for sum/product $H$; interacting case is main-text regime.
   *Decider: fence stands.*
+- **"Tensor quadrature $\ell^2=\ell_1^2+\ell_2^2$ unconditionally."**
+  Refuted at the edge: $P_1=0 \Rightarrow P=0, \ell=0$ even if
+  $\ell_2>0$ (exact Python witness). *Decider: operator formula requires
+  $P_1,P_2$ nonzero; $BB^*$/HS rank-weighted formulae survive the edge.
+  Product-state additivity needs unit $\psi_i\in\operatorname{ran}P_i$.*
+- **"Operator and HS leakage are the same number / $\min(2,\cdot)$ cap
+  transfers."** Refuted: singular values $1,\tfrac12$ give
+  $\ell^2=1$, $\ell_{\mathrm{HS}}^2=5/4$, $\|BB^*\|_{\mathrm{HS}}^2=17/16$
+  (exact); $\min(2,\cdot)$ is operator-only. *Decider: norm named at
+  every bound; no HS lower bound in $\ell\ell_{\mathrm{HS}}$.*
 - **Evidence inflation check.** Analytic bounds (exponential, norms) are
   written proofs + exact coefficient/sharpness checks, NOT Lean theorems.
-  Lean proves algebra + descent only. ANA-666 joint law cited from local
+  Lean proves algebra + descent + concrete Gram/HS-sum witness only;
+  Gram positivity, $\|BB^*\|=\ell^2$, $\operatorname{tr}=\ell_{\mathrm{HS}}^2$,
+  sharpness limits, repeated/tensor norm formulae are written analytic
+  facts with exact Python coefficient/example checks (710 checks, no
+  vacuous/slack checks). ANA-666 joint law cited from local
   mirror, not recompiled. External `fm/lean/External` libraries not
   fetched in this slice; no attribution/license inference from names.
   *Decider: ledger evidence classes as staged; coordinator must not

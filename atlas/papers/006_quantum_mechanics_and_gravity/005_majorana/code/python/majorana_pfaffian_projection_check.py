@@ -9,6 +9,10 @@ No experimental or thermodynamic-limit claim is made.
 
 Run: python3 majorana_pfaffian_projection_check.py
 Exit 0 iff every check and every mutation control behaves as required.
+Counts are separated: property (seeded/exhaustive instances), fixture
+(explicit witness), control (mutation/malformed rejection). External/
+Lean results are not counted (external stays 0). Fail-closed: a
+non-bool condition, an empty kind, or a malformed matrix raises.
 """
 from fractions import Fraction as F
 import itertools
@@ -17,6 +21,9 @@ import sys
 
 # ---------- Gaussian rationals as pairs ----------
 def gq(a, b=0):
+    for x in (a, b):
+        if isinstance(x, bool) or not isinstance(x, (int, F)):
+            raise TypeError(f"gq entry must be int/Fraction, got {type(x).__name__}")
     return (F(a), F(b))
 def gadd(x, y): return (x[0] + y[0], x[1] + y[1])
 def gsub(x, y): return (x[0] - y[0], x[1] - y[1])
@@ -26,9 +33,17 @@ def gscale(s, x): return (s * x[0], s * x[1])
 G0, G1, GI = gq(0), gq(1), gq(0, 1)
 
 # ---------- matrices over GQ / Fraction (generic via entry ops) ----------
+def _shape(A, what):
+    if not A or not A[0] or any(len(r) != len(A[0]) for r in A):
+        raise ValueError(f"{what}: empty or ragged matrix")
+    return len(A), len(A[0])
+
+
 def mat_mul(A, B, add, mul, zero):
-    n, m, p = len(A), len(B), len(B[0])
-    assert all(len(r) == m for r in A) and all(len(r) == p for r in B)
+    n, m = _shape(A, "mat_mul left")
+    m2, p = _shape(B, "mat_mul right")
+    if m != m2:
+        raise ValueError(f"mat_mul: dimension mismatch {(n, m)} vs {(m2, p)}")
     return [[__import__("functools").reduce(add, (mul(A[i][k], B[k][j]) for k in range(m)), zero)
              for j in range(p)] for i in range(n)]
 def gmat_mul(A, B): return mat_mul(A, B, gadd, gmul, G0)
@@ -47,8 +62,9 @@ def fmat_mul(A, B):
 def transpose(A): return [list(r) for r in zip(*A)]
 def det_frac(A):
     """Exact determinant by Gaussian elimination over Fraction (n <= 6)."""
-    n = len(A)
-    assert all(len(r) == n for r in A)
+    n, m = _shape(A, "det_frac")
+    if n != m:
+        raise ValueError(f"det_frac: not square {(n, m)}")
     M = [row[:] for row in A]
     det = F(1)
     for col in range(n):
@@ -91,13 +107,36 @@ def pfaffian(A):
         return total
     return rec(list(range(n)))
 
-CHECKS = 0
-def check(name, cond):
-    global CHECKS
-    CHECKS += 1
+COUNTS = {"property": 0, "fixture": 0, "control": 0, "external": 0}
+_KIND = "fixture"
+
+
+def _set_kind(kind):
+    global _KIND
+    if kind not in ("property", "fixture", "control"):
+        raise ValueError(f"unknown check kind {kind!r}")
+    _KIND = kind
+
+
+def check(name, cond, kind=None):
+    kind = _KIND if kind is None else kind
+    if kind == "external":
+        raise ValueError("external/Lean results are not Python checks: " + name)
+    if type(cond) is not bool:
+        raise TypeError(f"check condition must be bool, got {type(cond).__name__}: {name}")
+    COUNTS[kind] += 1
     if not cond:
         raise AssertionError(f"FAILED: {name}")
     return True
+
+
+def expect_raises(name, fn):
+    try:
+        fn()
+    except (ValueError, TypeError):
+        COUNTS["control"] += 1
+        return
+    raise AssertionError(f"FAILED: {name}: malformed input accepted")
 
 # ---------- 1. One mode: gamma from c, self-adjoint, Clifford, parity ----------
 def one_mode():
@@ -224,8 +263,14 @@ def pfaffian_checks(rng):
         Cp = [[C[perm[i]][perm[j]] for j in range(4)] for i in range(4)]
         check("swap flips pf", pfaffian(Ap) == -pfaffian(A))
         check("swap preserves pf^2", pfaffian(Ap) ** 2 == pfaffian(A) ** 2)
-        check("relative sign invariant",
+        # relative PRODUCT invariant under the same permutation; it is a
+        # relative sign only when both Pfaffians are nonzero.
+        check("relative product invariant",
               pfaffian(Ap) * pfaffian(Cp) == pfaffian(A) * pfaffian(C))
+        if pfaffian(A) != 0 and pfaffian(C) != 0:
+            check("relative sign invariant (both nonzero)",
+                  (pfaffian(Ap) * pfaffian(Cp) > 0)
+                  == (pfaffian(A) * pfaffian(C) > 0))
     # orthogonal transforms: rational Householder reflection (det -1) and
     # product of two reflections (det +1); Pf scales by det exactly.
     for _ in range(30):
@@ -246,14 +291,23 @@ def pfaffian_checks(rng):
         check("rotation det +1 preserves pf",
               det_frac(R2) == 1 and
               pfaffian(fmat_mul(fmat_mul(R2, A), transpose(R2))) == pfaffian(A))
-    # rejection controls
+    # |Pf| is NOT invariant under general congruence: B=2I scales Pf by
+    # det(2I)=16 at n=4. Invariance holds only for |det B|=1.
+    for _ in range(10):
+        A = rand_antisym(rng, 4)
+        B = [[F(2) if i == j else F(0) for j in range(4)] for i in range(4)]
+        check("scaling B=2I: Pf scales by 16, |Pf| not invariant",
+              pfaffian(fmat_mul(fmat_mul(B, A), transpose(B))) == 16 * pfaffian(A))
+    # rejection controls (counted only when the raise actually occurs)
     for bad, why in [([[F(0), F(1)], [F(1), F(0)]], "non-antisymmetric"),
-                     ([[F(0)] * 3 for _ in range(3)], "odd dimension")]:
-        try:
-            pfaffian(bad)
-            check(f"pf rejects {why}", False)
-        except ValueError:
-            check(f"pf rejects {why}", True)
+                     ([[F(0)] * 3 for _ in range(3)], "odd dimension"),
+                     ([[F(0), F(1)], [F(-1)]], "ragged")]:
+        expect_raises(f"pf rejects {why}", lambda bad=bad: pfaffian(bad))
+    expect_raises("det rejects non-square",
+                  lambda: det_frac([[F(1), F(2), F(3)], [F(4), F(5), F(6)]]))
+    expect_raises("gq rejects float", lambda: gq(0.5))
+    expect_raises("mat_mul rejects dimension mismatch",
+                  lambda: gmat_mul(geye(2), geye(3)))
 
 # ---------- 4. Gaussian covariance ----------
 def covariance_checks(rng):
@@ -284,7 +338,9 @@ def covariance_checks(rng):
 # ---------- 5. Projection distinctions ----------
 def projection_checks():
     gamma1, gamma2, parity = one_mode()
-    proj = [[G1, G0], [G0, G0]]  # even sector
+    proj = [[G1, G0], [G0, G0]]  # actual projector diag(1,0), even sector
+    check("projPlus idempotent and self-adjoint",
+          gmat_mul(proj, proj) == proj and gmat_adj(proj) == proj)
     def comp(X): return gmat_mul(gmat_mul(proj, X), proj)
     check("compression odd vanishes", comp(gamma1) == gzero(2))
     check("compression square survives", comp(gmat_mul(gamma1, gamma1)) == proj)
@@ -292,10 +348,12 @@ def projection_checks():
           gmat_mul(comp(gamma1), comp(gamma1)) != comp(gmat_mul(gamma1, gamma1)))
     # parity-preserving criterion on rational 2x2: [M,P]=0 iff off-diagonal 0
     rng = random.Random(7)
+    _set_kind("property")  # seeded random rational instances
     for _ in range(60):
         M = [[gq(F(rng.randint(-3, 3), 2)) for _ in range(2)] for _ in range(2)]
         commutes = gmat_mul(M, parity) == gmat_mul(parity, M)
         check("parity criterion", commutes == (M[0][1] == G0 and M[1][0] == G0))
+    _set_kind("fixture")
     # rank-one projection onto (|0>+|1>)/sqrt2, cleared: [[1,1],[1,1]]/2
     plus = gmat_scale(F(1, 2), [[G1, G1], [G1, G1]])
     check("plus proj idempotent", gmat_mul(plus, plus) == plus)
@@ -307,9 +365,14 @@ def projection_checks():
     pt = [[rho[0][0] + rho[1][1], rho[0][2] + rho[1][3]],
           [rho[2][0] + rho[3][1], rho[2][2] + rho[3][3]]]
     check("ptrace parity state = I/2", pt == [[F(1, 2), F(0)], [F(0), F(1, 2)]])
-    check("ptrace loses purity (tr rho^2: 1/2 -> 1/2 of 2x2 max mixed)",
+    # tr(rho^2)=1/2 (not pure) and tr(pt^2)=1/2, the 2x2 maximally mixed
+    # value: the reduction is maximally mixed while the global state is
+    # not. (Equal numbers, different dimensions: no purity claim beyond
+    # maximal mixedness of the reduction.)
+    check("ptrace maximally mixed, global not pure",
           sum(rho[i][j] ** 2 for i in range(4) for j in range(4)) == F(1, 2) and
-          sum(pt[i][j] ** 2 for i in range(2) for j in range(2)) == F(1, 2))
+          sum(pt[i][j] ** 2 for i in range(2) for j in range(2)) == F(1, 2) and
+          pt == [[F(1, 2), F(0)], [F(0), F(1, 2)]])
     parity_proj = [F(1), F(0), F(0), F(1)]
     ground_proj = [F(0), F(1), F(1), F(0)]  # ground sector of diag(1,0,0,1)
     check("energy sector != parity sector", parity_proj != ground_proj)
@@ -378,32 +441,48 @@ def mutation_controls(rng):
     if pfaffian(A) == 0 or det_frac(B) == 0:
         A[0][1] += 1; A[1][0] -= 1; B[0][0] += 1
     lhs = pfaffian(fmat_mul(fmat_mul(B, A), transpose(B)))
+    # Precondition made explicit: with Pf(A) and det(B) nonzero (forced
+    # above if needed), lhs != 0, so the wrong-sign value differs.
+    check("mutation precondition lhs nonzero", lhs != 0, kind="control")
     check("mutation: wrong-sign congruence detected",
-          lhs != -det_frac(B) * pfaffian(A) or lhs == 0)
+          lhs != -det_frac(B) * pfaffian(A), kind="control")
     # duplicate gamma fails Clifford
     gamma1, _, _ = one_mode()
     ac = gmat_add(gmat_mul(gamma1, gamma1), gmat_mul(gamma1, gamma1))
-    check("mutation: duplicate gamma detected", ac != gzero(2))
+    check("mutation: duplicate gamma detected", ac != gzero(2), kind="control")
     # compression-as-homomorphism claim fails (already a check; restate as control)
     proj = [[G1, G0], [G0, G0]]
     comp = lambda X: gmat_mul(gmat_mul(proj, X), proj)
     check("mutation: compression homomorphism detected false",
-          gmat_mul(comp(gamma1), comp(gamma1)) != comp(gmat_mul(gamma1, gamma1)))
+          gmat_mul(comp(gamma1), comp(gamma1)) != comp(gmat_mul(gamma1, gamma1)),
+          kind="control")
     # float contamination guard: all entries are Fraction pairs
     check("exactness: entries are Fraction",
-          all(isinstance(x, F) for row in A for x in row))
+          all(isinstance(x, F) for row in A for x in row), kind="control")
 
 def main():
     rng = random.Random(20261217)
-    one_mode()
-    jw_checks(rng)
-    pfaffian_checks(rng)
-    covariance_checks(rng)
-    projection_checks()
-    kitaev_checks()
-    mutation_controls(rng)
-    print(f"OK {CHECKS} exact checks passed (EXACT_FINITE_CHECK, no floats)")
+    _set_kind("fixture"); one_mode()
+    _set_kind("property"); jw_checks(rng)
+    _set_kind("property"); pfaffian_checks(rng)
+    _set_kind("property"); covariance_checks(rng)
+    _set_kind("fixture"); projection_checks()
+    _set_kind("fixture"); kitaev_checks()
+    _set_kind("control"); mutation_controls(rng)
+    if COUNTS["external"] != 0:
+        raise AssertionError("external results counted as Python checks")
+    for kind in ("property", "fixture", "control"):
+        if COUNTS[kind] == 0:
+            raise AssertionError(f"no {kind} checks executed")
+    total = sum(COUNTS.values())
+    print(f"OK {total} exact checks passed (property={COUNTS['property']}, "
+          f"fixture={COUNTS['fixture']}, control={COUNTS['control']}, "
+          f"external={COUNTS['external']}; EXACT_FINITE_CHECK, no floats)")
     return 0
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as e:
+        print(f"majorana check: FAILED: {type(e).__name__}: {e}", file=sys.stderr)
+        sys.exit(1)
