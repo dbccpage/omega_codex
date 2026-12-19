@@ -700,7 +700,44 @@ def check_affine_farkas():
           "feasible side: z=3/4 satisfies containment (margin 1/24)")
 
 
-# ------------------------------------------- 8. helper boundary positives
+# --------------------------- 8. det margin / PSD zero-diagonal boundary
+def check_margin_and_psd_boundary():
+    section("det margin diag(N,1/N) / PSD zero-diagonal boundary")
+    # |det| = 1 is not a robustness margin: diag(N, 1/N) has det 1 for
+    # every N, yet subtracting 1/N from the (2,2) entry -- a
+    # perturbation shrinking as N grows -- makes it singular.
+    for n in (2, 10, 100, 1000):
+        a = mat([[n, 0], [0, F(1, n)]])
+        eq(det(a), F(1), f"det diag({n},1/{n}) = 1")
+        eq(inverse(a), mat([[F(1, n), 0], [0, n]]),
+           f"inverse diag({n},1/{n}) = diag(1/{n},{n})")
+        perturbed = mat([[n, 0], [0, F(1, n) - F(1, n)]])
+        eq(det(perturbed), F(0),
+           f"diag({n},1/{n}) minus 1/{n} at (2,2) is singular")
+    check(F(1, 1000) < F(1, 100) < F(1, 10) < F(1, 2),
+          "singularizing perturbation 1/N shrinks as N grows")
+    # Zero diagonal does not certify PSD: [[0,1],[1,0]] is indefinite.
+    resid = mat([[0, 1], [1, 0]])
+    eq(quad(resid, (F(1), F(-1))), F(-2),
+       "zero-diag [[0,1],[1,0]] quad (1,-1) = -2")
+    eq(quad(resid, (F(1), F(1))), F(2),
+       "zero-diag [[0,1],[1,0]] quad (1,1) = +2")
+    check(quad(resid, (F(1), F(-1))) < 0 < quad(resid, (F(1), F(1))),
+          "zero-diag [[0,1],[1,0]] takes both signs, not PSD")
+    # With a zero diagonal entry, PSD forces the cross entry to 0
+    # (instance): [[0,c],[c,1]] with c != 0 has quad(-1/c, 1) = -1,
+    # while c = 0 gives quad(x,y) = y^2 on the sampled vectors.
+    for c in (F(1), F(1, 2), F(-1, 3)):
+        eq(quad(mat([[0, c], [c, 1]]), (F(-1) / c, F(1))), F(-1),
+           f"[[0,{c}],[{c},1]] quad (-1/c,1) = -1, not PSD")
+    psd0 = mat([[0, 0], [0, 1]])
+    eq(det(psd0), F(0), "det [[0,0],[0,1]] = 0")
+    for v in ((F(1), F(0)), (F(1), F(1)), (F(-3), F(2)), (F(5), F(-1))):
+        eq(quad(psd0, v), v[1] * v[1],
+           f"[[0,0],[0,1]] quad {v} = y^2 >= 0")
+
+
+# ------------------------------------------- 9. helper boundary positives
 def _is_detected(result):
     """Detection means exactly False; True/None/0/objects do not count."""
     return result is False
@@ -782,6 +819,17 @@ def check_mutations():
     expect_detected("joint residual [[0,1],[1,0]] is PSD",
                     lambda: quad(mat([[0, 1], [1, 0]]),
                                  (F(1), F(-1))) >= 0)
+    # Det margin / PSD zero-diagonal boundary mutations.
+    expect_detected("det diag(10,1/10) = 10",
+                    lambda: det(mat([[10, 0], [0, F(1, 10)]])) == F(10))
+    expect_detected("perturbed diag(10,0) inverts",
+                    lambda: inverse(mat([[10, 0], [0, 0]])) is not None)
+    expect_detected("[[0,1/2],[1/2,1]] is PSD",
+                    lambda: quad(mat([[0, F(1, 2)], [F(1, 2), 1]]),
+                                 (F(-2), F(1))) >= 0)
+    expect_detected("[[0,0],[0,1]] quad (1,1) = 0",
+                    lambda: quad(mat([[0, 0], [0, 1]]),
+                                 (F(1), F(1))) == F(0))
     # Gram congruence with a wrong M (sign flip) must not reproduce B^(1).
     sq = mat([[0, 9, 16], [9, 0, 25], [16, 25, 0]])
     expect_detected("wrong-sign M still gives B^(1)",
@@ -1158,6 +1206,7 @@ def main(argv):
         check_signal_maps()
         check_bell()
         check_affine_farkas()
+        check_margin_and_psd_boundary()
         check_helper_boundaries()
         check_mutations()
     except CheckFailure as exc:

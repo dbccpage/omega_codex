@@ -8,12 +8,12 @@
 - **R04 T-P-05:** $D_{ii}=0$, symmetry, units explicit; table reconstruction, PSD Gram, indefinite realization, minimal dimension separated.
 - **R05:** stationary $(R_{ij},S_{ij},W_{ij})$ separated from affine-frame/tube $(\alpha_v,\beta_v,\omega_e)$; nonzero round-trip delay vs identity affine holonomy distinguished.
 - **R06 EPS:** null compatibility alone does not pin Weyl $A$; non-null projective data do; log length transport fenced to non-null vectors; local closedness vs global exactness preserved.
-- **R07/R11:** finite-test rule separates universal certification, model-class exclusion (e.g. CHSH), and individual obstruction certificates (e.g. determinant/rank); a margin is robustness against the error budget, not a universal license. EXP-11 consolidated to one canonical record-level statement (scalar / directional / oriented-frame; two angular coordinates locally suffice; no unsupported minimality).
-- **R08 CM-P-03 / T-P-06 restored:** zero individual Schur residuals, joint residual $[[0,1],[1,0]]$ (det $-1$, spectrum $\{-1,1\}$), signature gains $(0,0)/(0,0)/(1,1)$; minimal Euclidean dimension $=\operatorname{rank}B$ (PSD) and minimal indefinite signature $(p,q)$, dimension $p+q$, for inertia $(p,q,r)$.
+- **R07/R11:** finite-test rule separates universal certification, model-class exclusion (e.g. CHSH), and individual obstruction certificates (e.g. determinant/rank); a margin is an obstruction value, not by itself robustness or a universal license: robustness requires a certified bound on the margin's variation under admissible perturbations, compared with the error budget (see the $\operatorname{diag}(N,1/N)$ counterexample in the finite-test rule). EXP-11 consolidated to one canonical record-level statement (scalar / directional / oriented-frame; two angular coordinates locally suffice; no unsupported minimality).
+- **R08 CM-P-03 / T-P-06 restored:** zero individual Schur residuals, joint residual $[[0,1],[1,0]]$ (det $-1$, spectrum $\{-1,1\}$), signature gains $(0,0)/(0,0)/(1,1)$; minimal Euclidean dimension $=\operatorname{rank}B$ (PSD) and minimal indefinite signature $(p,q)$, dimension $p+q$, for inertia $(p,q,r)$. PSD companion: a PSD residual with $R_{ii}=0$ forces $R_{ij}=0$ for all $j$, so CM-P-03 is separate admissibility without joint Euclidean admissibility, not two redundant vectors inside an already valid Euclidean Gram realization.
 - **R09 EPS III.7/III.8 restored:** Weyl connection and $(g,A)$ gauge displays, $dA=0$ local vs global exactness, period obstruction $[A]\in H^1_{\mathrm{dR}}(M)$, T-GR-05; null vectors have no intrinsic length and affine parametrization needs a normalization/reference. Placeholder displays removed.
 - **R10 OP-01:** affine frames/tube widths renamed throughout to $(\alpha_v,\beta_v,\omega_e)$; $(R_{ij},S_{ij},W_{ij})$ reserved pair-indexed stationary; invertible affine ($\alpha_v\ne0$) vs positive-slope clock ($\alpha_v>0$); no editorial reinterpretation or line-number references; OP-06 open.
-- **R12:** reproducible exact checker committed at `code/check_track_d_exact.py` (Fraction-only, fail-closed); executed, see receipt in final report. No Lean claim.
-- **Recalculated exactly (Python Fractions/SymPy, executed):** hidden null cross-residual det $=-1$, scalar inertial feasibility, flat second-difference $-3$, Bell negativity $1/2,1/4,1/10$, rational affine/Farkas certificates. No Lean machine verification claimed for this pass.
+- **R12:** reproducible exact checker committed at `code/check_track_d_exact.py` (Fraction-only, fail-closed); executed, see receipt in final report. Lean declarations are supplied in `fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean` (joint Schur scalar obstruction `joint_schur_residual_zero_diag_obstruction`, CM-P-03 witness `cm_p_03_joint_schur_residual`, PSD companion `psd_zero_diag_forces_zero_cross`), compiled against its import closure with the pinned Lean v4.33.0 core-only toolchain per receipts (42 public theorems, axiom audit captured); no aggregate Aleph build is claimed.
+- **Recalculated exactly (Python Fractions/SymPy, executed):** hidden null cross-residual det $=-1$, scalar inertial feasibility, flat second-difference $-3$, Bell negativity $1/2,1/4,1/10$, rational affine/Farkas certificates. The Python recalculation does not itself verify the Lean declarations; their status is as stated in R12.
 - AuthorityEffect: None. GenesisEffect: None.
 
 
@@ -352,7 +352,7 @@ with sums, differences, and scalings used to test additivity. A separate scalar 
 
 **Information unavailable.** Exact zero initial velocity, exact zero acceleration, a unique tidal interpretation, or the full curvature tensor.
 
-**Admitted assumptions.** A stated simultaneity/comparison protocol for $q$, common fixed calibration, and linear response only after sums and scalings have tested it. Three preparations determine a linear vector response only if their direction vectors have rank $3$ (are linearly independent), and six scalar evaluations determine a general symmetric quadratic response (a $6$-dimensional space) only if their evaluation functionals have rank $6$; mere counts of preparations do not suffice.
+**Admitted assumptions.** A stated simultaneity/comparison protocol for $q$, common fixed calibration, and linear response only as an explicitly assumed model class: finite sums and scalings can test compatibility with linearity on the tested preparations, but no finite set of such passes proves universal linearity. Within the assumed linear class, three preparations determine a linear vector response only if their direction vectors have rank $3$ (are linearly independent); within the assumed symmetric-quadratic class, six scalar evaluations determine a general symmetric quadratic response (a $6$-dimensional space) only if their evaluation functionals have rank $6$. These rank conditions determine a member of the assumed model class only; mere counts of preparations do not suffice, and neither rank condition certifies that the underlying response is linear or quadratic outside the tested record.
 
 **Alternative explanations.** Residual initial velocity, hidden force, noninertial timing, calibration drift, optical warping, or curvature. The displayed $q$ record has second difference $-3$ and rejects the stipulated flat inertial model, not every flat force/clock representation.
 
@@ -635,8 +635,11 @@ giving two entries $13/40$ and two entries $7/40$.
 >    (e.g. the 16 Bell assignments; fundamental cycles of a finite
 >    graph) or a degree/rank bound whose hypotheses are themselves
 >    assumed or certified (3 points determine a quadratic; rank-4
->    conic; 3 directions for a linear response **after** linearity is
->    assumed; 6 for a symmetric quadratic). The certificate then
+>    conic; 3 independent directions for a linear response **after**
+>    linearity is assumed; 6 rank-$6$ functionals for a symmetric
+>    quadratic **after** that class is assumed). Finite compatibility
+>    with linearity is never universal linearity: the rank conditions
+>    determine a member of the assumed model class only. The certificate then
 >    covers exactly the domain and hypotheses of that reduction, no
 >    more.
 > 2. **Model-class exclusion.** A fail falsifies the conjunction
@@ -657,11 +660,26 @@ giving two entries $13/40$ and two entries $7/40$.
 >    class named in the certificate.
 >
 > An exact obstruction **margin** (CHSH excess, $|\det|$, second
-> difference, holonomy deviation, Farkas residual) compared with the
-> record's error budget decides whether an exclusion or an individual
-> obstruction survives finite resolution. Margin size is not a
+> difference, holonomy deviation, Farkas residual) is an obstruction
+> value at this record, not by itself a robustness certificate. A
+> nonzero determinant or margin does not establish robustness without
+> a certified bound on how much that value can vary under the
+> admissible perturbations, compared with the record's error budget:
+> robustness is the comparison of the margin against that certified
+> variation bound, not the margin's size alone. Exact counterexample:
+> for every positive integer $N$, $\operatorname{diag}(N,1/N)$ has
+> determinant $1$, yet subtracting $1/N$ from the bottom-right entry
+> gives the singular $\operatorname{diag}(N,0)$; the perturbation has
+> size $1/N\to0$, so the distance to singularity tends to $0$ while
+> the determinant margin stays $1$. Margin size is also not a
 > universal license: however large, it does not upgrade a model-class
 > exclusion or an individual obstruction into universal certification.
+> Checker correspondence: the exact checker verifies the
+> $\operatorname{diag}(N,1/N)$ instances $N\in\{2,10,100,1000\}$
+> (determinant $1$, singularizing perturbation) and the PSD-boundary
+> instances; the general robustness claim for all $N$ and all
+> admissible perturbations rests on the displayed exact argument,
+> not on checker verification.
 > All displayed equalities are noiseless/stipulated [S] or
 > model-generated [M]; at finite resolution every "$=$" becomes
 > interval feasibility. Continuum universals (Hölder, Alexandrov, EPS,
@@ -684,10 +702,10 @@ Classifications:
 - **REFUTED:** a counterexample defeats the stated claim.
 - **NOT DERIVED:** the desired conclusion has not been obtained.
 
-No claim is described as machine-checked. `CHECKED` refers only to arithmetic or finite enumeration displayed here.
+Machine-checked scope is limited to the Lean declarations named in R12, supplied in `fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean` and compiled against its import closure with the pinned Lean v4.33.0 core-only toolchain per receipts (aggregate Aleph build not claimed); they formalize the scalar joint-Schur obstruction, the CM-P-03 entries, and the PSD companion, not the general Schur/Sylvester/signature theory. Elsewhere `CHECKED` refers only to arithmetic or finite enumeration displayed here.
 
 **Paper/checker correspondence** (`code/check_track_d_exact.py`, Fraction-only,
-299 checks + 28 mutation controls at the base inspected for this pass). The
+346 exact checks + 245 mutation/negative controls, executed normally and with `python3 -O`, both exit 0). The
 checker verifies displayed rational instances, never the general or continuum
 theorem named beside them:
 
@@ -699,9 +717,10 @@ theorem named beside them:
 | reciprocal vs inverse signal maps | T-SR-03; II.2/EXP-10 (partial) | $v=3/5,b=3$: paired identity $36/25$, $F_{BA}(0)\ne F_{AB}^{-1}(0)$, relay vs inverse; $k=2,4$, $\beta_{AC}=15/17$ |
 | Bell negativity | T-Q-02; T-Q-01/EXP-12 (partial) | 16 assignments, $S=\pm2$; $\eta=1,3/4,3/5$ signed tables, marginals, $N=1/2,1/4,1/10$ |
 | affine/Farkas certificates | OP-01 Examples A--D only | displayed frames, widths, holonomies, Farkas vector; not OP-01's general theorem or algorithm |
+| margin/PSD boundary | finite-test rule; CM-P-03 PSD companion (instances) | $\operatorname{diag}(N,1/N)$ det $1$ + singularizing perturbation, $N\in\{2,10,100,1000\}$; $[[0,1],[1,0]]$ indefinite witnesses; $[[0,c],[c,1]]$ non-PSD witnesses |
 | mutation controls; source scan | no paper ID | mutated claims detected; no floats/`assert`/stray imports in checker |
 
-**Uncovered by the checker:** EXP-01--09, EXP-13--16 (EXP-10/EXP-12 only as
+**Uncovered by the checker:** the general (all-$N$, all-perturbations) robustness claim above — only the displayed instances are checked; EXP-01--09, EXP-13--16 (EXP-10/EXP-12 only as
 above); T-P-01--04, T-P-07, CM-P-01, CM-P-02; T-SR-01, T-SR-02, T-SR-04,
 T-SR-05, CM-SR-01; T-GR-01--06 (incl. EPS/Weyl); T-Q-03--05, CM-Q-01;
 T-C-01; T-J-01; OP-02--OP-05 and the open OP-06--OP-10 targets. Their status
@@ -1171,12 +1190,27 @@ $(2,0)$ add exactly as follows:
 | ship $5$ alone | $[0]$ | $0$ / $\{0\}$ | $(0,0)$ | $(2,0)$ |
 | ships $4,5$ jointly | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $-1$ / $\{-1,1\}$ | $(1,1)$ | $(3,1)$ |
 
-Independent redundancy does not imply joint redundancy: each deferred
-ship is separately redundant against the retained table (zero residual,
+Separate admissibility does not imply joint admissibility: each deferred
+ship is separately admissible against the retained table (zero residual,
 singular extension, no new component), yet the pair jointly requires
-two further components, one positive and one negative. The obstruction
-is hidden in the cross-residual $\delta_{45}$, which no diagonal
-residual sees.
+two further components, one positive and one negative in the indefinite
+presentation. The obstruction is hidden in the cross-residual
+$\delta_{45}$, which no diagonal residual sees.
+
+**PSD companion / qualification.** For a positive semidefinite residual
+$R$, $R_{ii}=0$ forces $R_{ij}=0$ for every $j$, since the $2\times2$
+principal minor gives $|R_{ij}|^2\le R_{ii}R_{jj}=0$ (Lean companion:
+`psd_zero_diag_forces_zero_cross` in
+`fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`). CM-P-03 therefore does
+**not** exhibit two individually redundant vectors inside an already
+valid Euclidean Gram realization: its joint residual
+$[[0,1],[1,0]]$ is indefinite, not positive semidefinite. What it
+exhibits is two individually admissible extensions that are not jointly
+realizable in the stipulated Euclidean model. In general, zero
+individual residuals with a nonzero cross-residual $\delta$ give joint
+determinant $-\delta^2<0$, so the joint residual is indefinite and
+there is no joint Euclidean (PSD Gram) realization, however admissible
+each extension is separately.
 
 **T-P-06 — Signature boundary. [CONDITIONAL]**
 
@@ -1581,8 +1615,10 @@ M=
 \end{pmatrix}.
 $$
 
-The table supports additivity and scaling only on tested preparations.
-**Rank audit:** after linearity is assumed/checked, a linear map
+The table supports additivity and scaling only on tested preparations;
+finite compatibility of this kind never proves universal linearity.
+**Rank audit:** after linearity is assumed (finite passes test
+compatibility only), a linear map
 $\mathbb R^3\to\mathbb R^3$ (9 parameters, no symmetry assumed) is
 determined by three vector responses iff the three preparation directions
 form a rank-$3$ (invertible) direction matrix; three collinear or coplanar
@@ -1590,7 +1626,7 @@ preparations leave a nontrivial kernel undetermined. A symmetric scalar
 quadratic form has $6$ parameters and is determined by six evaluations iff
 the evaluation functionals have rank $6$ (e.g. three axes plus three mixed
 diagonals); the three axes alone have rank $3$ and leave all cross terms
-free. A nonlinear term $(\varepsilon xy,0,0)$ is likewise invisible on the
+free. Both rank conditions determine a member of the assumed model class only. A nonlinear term $(\varepsilon xy,0,0)$ is likewise invisible on the
 axes but visible on mixed preparations.
 
 **T-GR-02 — One-sided finite flat-inertial obstruction. [PROVED]**
