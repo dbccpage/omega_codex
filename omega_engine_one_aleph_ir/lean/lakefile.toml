@@ -9,3 +9,4 @@ roots = ["DemandCheck"]
 [[lean_exe]]
 name = "aleph-demand-check"
 root = "DemandCheck"
+

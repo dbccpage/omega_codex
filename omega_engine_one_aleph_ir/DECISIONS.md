@@ -10,7 +10,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D002 — Extend `src/aleph/ir`; keep `code/rust/checks/normal_forms` separate
 - **Decision:** Grow `src/aleph/ir` (`aleph-ir`) as the single Aleph IR computational engine. Do not create a parallel crate.
 - **Context:** `code/rust/checks/normal_forms` is a separate Rust port of the `simplex-normal-forms` (`smplx.nf.contract.v0`) contract checker reading `dag/derivations/10_snf_retirement/contracts_json/` (present on disk). It validates YAML/JSON normal-form contracts, cochain/BQNF rules, and `NFKernelSpec` — not Lean `ExportIR` expression DAGs.
-- **Follow-up:** Keep a thin contract bridge (as proposed in `ALEPH_IR_004_IMPLEMENTATION_ROADMAP.md` Slice 5) rather than merging the two crates prematurely.
+- **Follow-up:** Keep a thin contract bridge (as proposed in `aleph_ir_004_implementation_roadmap.md` Slice 5) rather than merging the two crates prematurely.
 
 ## D003 — Separate `MathematicalOutcome<T>` from `EngineError`
 - **Decision:** Adopt `Result<MathematicalOutcome<T>, EngineError>` with five mathematical outcomes: `Accepted`, `Obstructed`, `Refused`, `Unresolved`, `BudgetExhausted` (CLI exits `0, 10, 11, 12, 13`; `EngineError` exits `2`).

@@ -52,3 +52,4 @@ theorem residual_of_cocycle : residual 1 1 (-2) = 0 := by
 #print axioms residual_of_cocycle
 
 end Aleph.Discovery.FiniteLiftObstruction
+

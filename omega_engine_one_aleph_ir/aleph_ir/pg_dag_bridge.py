@@ -141,3 +141,4 @@ def assert_zero_nulls(bundle: dict[str, Any]) -> None:
             for k, v in rec.items():
                 if v is None:
                     raise ValueError(f"NULL value in {section}[{idx}].{k}")
+

@@ -1,6 +1,6 @@
 # aleph_ir — typed declaration IR and normal-form detector
 
-Start with [One ingestion and reversible rewriting](ONE.md) for the Math
+Start with [One ingestion and reversible rewriting](one.md) for the Math
 inventory, bounded source builds, Mathlib artifacts and lossless grammar.
 
 Implementation of Astra's `Aleph_IR_NF.md` design (MUSE-IR-001).
@@ -125,7 +125,7 @@ python ballc.py resume --repo <checkout> --root fm/lean/Aleph --module-root fm/l
 
 Pilot reproduction (39 files) uses `pilot/sources.json` and the design
 note `pilot/Aleph_IR_NF.md`. Frozen receipts are in `pilot/evidence/`.
-See IMPLEMENTATION_STATUS.md for measured results and the exact
+See implementation_status.md for measured results and the exact
 reproduction record. `pilot/CUSTODY.md` names the prototype runners
 that this package replaced.
 

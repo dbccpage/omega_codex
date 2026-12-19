@@ -8,7 +8,7 @@ vs Astra's 4.33.0 pilot unless stated.
 Final review adds exported structural comparison independent of caller
 hints, schema-v4 audit-qualified edge identity, and superseded-evidence
 query/deduplication checks. The 196-test suite has 193 passes and three
-explicit missing-pilot skips. See REMEDIATION_LOG.md for reproduced
+explicit missing-pilot skips. See remediation_log.md for reproduced
 failures, repairs, and the inherited hosted-CI failures.
 
 | # | Claim | Class | Evidence | Does not establish |
@@ -37,7 +37,7 @@ independent pilot replay, complete environment binding, checked_edge
 axiom-audit identity. CI failures on PR #1273 appear unrelated
 (missing TypeScript/Rust paths; PR touches only omega_engine_one_aleph_ir/) but base
 equivalence is unestablished — not claimed. See
-IMPLEMENTATION_STATUS.md and REMEDIATION_LOG.md.
+implementation_status.md and remediation_log.md.
 
 ## MUSE-IR-003 (second review, head 4b578929)
 
@@ -47,7 +47,7 @@ IMPLEMENTATION_STATUS.md and REMEDIATION_LOG.md.
 | IR-18 | Inventory: complete-snapshot deletion reconciliation without `expected`; invalidation unbounded + immediate (all resume-key mismatches stale at batch=1, reprocessing bounded); incomplete discovery deletes nothing, including a walk that yields one file and then raises | executable tests | tests/test_ir003_inventory.py (15) | Atomic snapshot under concurrent mutation; one DB per root |
 | IR-19 | Index schema v3: content-addressed checked-edge identity incl. proposition/contract/scope/hypotheses/substitution/proof artifact/env manifest (theorem name attribute only; two check0 propositions distinct; proposition-less = incomplete, unpromotable); FK + transactional Active(e)⇒Active(src)∧Active(dst), stale/nonexistent insertion rejected; DAG resolve verifies child keys/lengths/cycles; module_build immutable attempts | executable tests | tests/test_ir003_index.py (23) | v2 DB migration (refused, re-ingest); environment-compatible requires full-manifest kind (partial fingerprint never reaches it) |
 | IR-20 | Evidence levels historical/toolchain-compatible/environment-compatible/current-replay; recorded-evidence (was lean-replay, alias retained); same version + changed environment or equal partial fingerprint ⇒ no current promotion when expected_environment supplied | executable tests | test_ir003_index.py; strict regression 27/27 | Fresh replay (current-replay requires caller-asserted replay) |
-| IR-21 | PR #1274 six-pair corpus: Joint/joint(recon) + FiberConstant/Refines(recon) declaration-wide definitional; fin_pigeonhole + joint_eq_iff Eq full-domain; Factors/Recoverable conditional only (unconditional attempt failed, not merged); RealizedReportFiber/Image Eq proved-propositional | kernel-checked (extracted Discovery decls; staged FiberDescent failed compile at line 243 during concurrent remediation — fence) | tests/pr1274_corpus_eval.py; PR1274_EVALUATION.md | Detector recall on full Discovery corpus; staged-module import path |
+| IR-21 | PR #1274 six-pair corpus: Joint/joint(recon) + FiberConstant/Refines(recon) declaration-wide definitional; fin_pigeonhole + joint_eq_iff Eq full-domain; Factors/Recoverable conditional only (unconditional attempt failed, not merged); RealizedReportFiber/Image Eq proved-propositional | kernel-checked (extracted Discovery decls; staged FiberDescent failed compile at line 243 during concurrent remediation — fence) | tests/pr1274_corpus_eval.py; pr1274_evaluation.md | Detector recall on full Discovery corpus; staged-module import path |
 
 Review repair: a matching certificate hash alone is not replay evidence, so
 mathematical consolidation stays unmeasured. Ball checks the fixed workload
