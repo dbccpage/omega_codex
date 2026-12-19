@@ -1,0 +1,21 @@
+OK   1. deterministic CHSH values = {2, -2}
+OK   2. convex CHSH |S| <= 2 over 65535 vertex mixtures (worst 2)
+OK   3. E values
+OK   3. S = 14/5
+OK   4. table non-negative and normalized
+OK   4. table no-signaling (uniform marginals 1/2)
+OK   4. expectations recovered; S from table = 14/5
+OK   5. contexts orthogonal
+OK   5. every ray in exactly 2 contexts
+OK   5. incidence count 36
+OK   5. no valuation (9 odd vs 2M even)
+OK   5a. odd square (rows even, last col odd): UNSAT
+OK   5b. all-even square: SAT
+OK   5c. exactly-one-odd among all 6 contexts: all UNSAT
+OK   5d. dropping any one context of the odd square: all SAT
+OK   6. weights all (1,1)
+OK   6. readouts 4, 2, 0
+OK   7. least phase order = 2k-2 (k=1..12)
+
+ALL CHECKS PASSED
+CHECKS_OK
