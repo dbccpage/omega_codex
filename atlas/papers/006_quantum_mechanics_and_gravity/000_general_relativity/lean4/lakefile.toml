@@ -8,6 +8,7 @@ defaultTargets = [
   "PonzanoRegge6j",
   "ReggeDeficit",
   "TopDimensionVanishing",
+  "GR090",
 ]
 
 [[lean_lib]]
@@ -70,3 +71,11 @@ srcDir = "."
 [[lean_lib]]
 name = "Monograph"
 globs = ["Monograph", "Monograph.+", "WitnessedDifference.+", "Reasoning.+"]
+
+[[lean_lib]]
+name = "GR090"
+srcDir = "."
+roots = [
+  "GR090",
+  "GR090.AxiomAudit",
+]
