@@ -278,7 +278,9 @@ class TestAdversarialLean(unittest.TestCase):
         self.assertEqual(left["type"], right["type"])
         self.assertEqual(left["body"], right["body"])
         self.assertIn("Adv.ToolchainMismatch.bridge", self.ir)
-        self.assertIn("4.35.0", self.version)
+        actual_version = subprocess.check_output(
+            [self.lean, "--version"], text=True).strip().splitlines()[0]
+        self.assertEqual(self.version, actual_version)
 
     def test_wrapper_obscured_equality(self):
         fibre = self.row("Adv.WrapperObscured.FibreConstant")

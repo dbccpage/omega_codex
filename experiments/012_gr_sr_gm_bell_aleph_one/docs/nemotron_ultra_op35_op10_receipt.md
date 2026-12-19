@@ -1,7 +1,7 @@
 # Nemotron Ultra OP-3.5 & OP-06–OP-10 Integration Receipt
 
 **AuthorityEffect:** None.
-**Source file:** [nemotron_ultra_output.md](../../fugu/kimi/nemotron_ultra_output.md)
+**Source file:** [nemotron_ultra_output.md](../../nvidia/nemotron_ultra_output.md)
 **Model:** `nvidia/nemotron-3-ultra-550b-a55b` (NVIDIA Integrate, free tier)
 **Response ID:** `chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`
 **Finish reason:** `stop` (`SSE done: True`)

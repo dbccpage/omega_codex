@@ -1,0 +1,1417 @@
+#![allow(unsafe_code)] // Minimal RAII wrapper over bundled libsqlite3-sys C FFI.
+
+//! Persistent SQLite store (`SCHEMA_VERSION = 4` compatible with `aleph_ir/index.py`).
+//!
+//! AuthorityEffect: None.
+//!
+//! Uses `libsqlite3-sys` (bundled C SQLite 3.x) directly via a minimal RAII wrapper
+//! because `rusqlite` is not present in the local offline Cargo cache. Domain types
+//! in `expr.rs` and `outcome.rs` remain strictly safe and independent of SQLite.
+//!
+//! Version separation:
+//! - Storage schema version: `PRAGMA user_version = 4` (`SCHEMA_VERSION`).
+//! - Expression representation version: `expr-node-v2` (`REPRESENTATION_VERSION`).
+//! - Corpus contract version: `export-ir-v1` (`CORPUS_CONTRACT_VERSION`).
+//!
+//! Safety invariants for `unsafe` inside this module:
+//! - Connection ownership: `SqliteDb` owns a single non-null `sqlite3*` (closed once
+//!   in `Drop`). It contains a raw pointer, so it is neither `Send` nor `Sync`.
+//! - Statement ownership & lifetime: `Stmt<'a>` borrows `&'a SqliteDb`, guaranteeing
+//!   `sqlite3_finalize` runs before `sqlite3_close` even on early `?` returns or panics.
+//! - Bound string lifetime: `bind_text` checks `i32::try_from(val.len())` and passes
+//!   `SQLITE_TRANSIENT` so SQLite copies the buffer immediately.
+//! - Null/UTF-8 handling: column getters check `sqlite3_column_type` / null pointers
+//!   and decode text with `from_utf8_lossy`.
+//! - Transaction cleanup: `TxGuard<'a>` rolls back any active transaction in `Drop`
+//!   unless `commit()` succeeded.
+//! - Threading: single-threaded synchronous access per `SqliteDb` handle.
+//!
+//! Invariants:
+//! - WAL mode + foreign keys ON + `busy_timeout=5000` + explicit transactions.
+//! - Refuses pre-existing databases with `PRAGMA user_version != 4` (never migrates in place).
+//! - Immutable `expr_node` rows: `INSERT OR IGNORE` + full structural check on key match.
+//! - `exact_key`, `type_key`, `skeleton_key`, and `head_constant` match `aleph_ir/ir.py`.
+//! - Safe interruption/restart: batched commits + idempotent active declaration uniqueness.
+
+use crate::expr::{
+    canonical_json, read_bounded_line, Budget, ExprInterner, InternStop, LineRead,
+};
+use crate::outcome::{
+    EngineError, EngineResult, MathematicalOutcome, PartialReceipt, RefusalReason,
+};
+use libsqlite3_sys as ffi;
+use serde::{Deserialize, Serialize};
+use serde_json::{json, Value};
+use sha2::{Digest, Sha256};
+use std::ffi::{CStr, CString};
+use std::io::BufRead;
+use std::os::raw::{c_char, c_int};
+use std::path::Path;
+use std::ptr;
+use std::time::Instant;
+
+pub const SCHEMA_VERSION: i32 = 4;
+pub const CORPUS_CONTRACT_VERSION: &str = "export-ir-v1";
+
+const SCHEMA_SQL: &str = r#"
+CREATE TABLE IF NOT EXISTS inventory(
+  id INTEGER PRIMARY KEY, path TEXT, sha256 TEXT, git_blob TEXT,
+  repo_revision TEXT, package TEXT, module TEXT,
+  pinned_toolchain TEXT, checked_toolchain TEXT,
+  classification TEXT, record_json TEXT,
+  evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
+  UNIQUE(path, sha256, evidence_version));
+CREATE TABLE IF NOT EXISTS module_build(
+  id INTEGER PRIMARY KEY, module TEXT NOT NULL, package TEXT NOT NULL DEFAULT '',
+  source_sha256 TEXT NOT NULL DEFAULT '',
+  import_closure_digest TEXT NOT NULL DEFAULT '',
+  pinned_toolchain TEXT, checked_toolchain TEXT NOT NULL DEFAULT '',
+  compile_status TEXT NOT NULL DEFAULT 'not_attempted',
+  extraction_status TEXT NOT NULL DEFAULT 'not_attempted',
+  attempt_seq INTEGER NOT NULL DEFAULT 1,
+  evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
+  UNIQUE(module, package, source_sha256, import_closure_digest,
+         checked_toolchain, evidence_version, attempt_seq));
+CREATE TABLE IF NOT EXISTS expr_node(
+  id INTEGER PRIMARY KEY, node_key TEXT NOT NULL UNIQUE,
+  tag TEXT, scalars_json TEXT, child_ids_json TEXT,
+  child_keys_json TEXT, child_pos_json TEXT);
+CREATE TABLE IF NOT EXISTS declaration(
+  id INTEGER PRIMARY KEY, module TEXT NOT NULL, name TEXT NOT NULL,
+  kind TEXT, owner TEXT NOT NULL DEFAULT '',
+  universe_count INTEGER, level_params_json TEXT,
+  exact_key TEXT, type_key TEXT, skeleton_key TEXT, head_constant TEXT,
+  type_root INTEGER REFERENCES expr_node(id),
+  body_root INTEGER REFERENCES expr_node(id),
+  record_json TEXT, module_build_id INTEGER REFERENCES module_build(id),
+  evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
+  stale INTEGER NOT NULL DEFAULT 0);
+CREATE UNIQUE INDEX IF NOT EXISTS decl_identity_active ON declaration(
+  module, name, owner, exact_key, COALESCE(module_build_id, 0),
+  evidence_version) WHERE stale=0 AND superseded_by IS NULL;
+CREATE INDEX IF NOT EXISTS decl_type_key ON declaration(type_key, id);
+CREATE INDEX IF NOT EXISTS decl_skel ON declaration(skeleton_key, id);
+CREATE INDEX IF NOT EXISTS decl_module ON declaration(module, id);
+CREATE TABLE IF NOT EXISTS law_candidate(
+  id INTEGER PRIMARY KEY,
+  decl_id INTEGER NOT NULL REFERENCES declaration(id),
+  law_kind TEXT, detail_json TEXT, owner TEXT NOT NULL DEFAULT '',
+  evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
+  stale INTEGER NOT NULL DEFAULT 0,
+  UNIQUE(decl_id, law_kind, detail_json, owner, evidence_version));
+CREATE TABLE IF NOT EXISTS checked_edge(
+  id INTEGER PRIMARY KEY,
+  src_decl INTEGER NOT NULL REFERENCES declaration(id),
+  dst_decl INTEGER NOT NULL REFERENCES declaration(id),
+  relation TEXT, theorem_name TEXT NOT NULL DEFAULT '',
+  environment TEXT NOT NULL DEFAULT '',
+  proposition_json TEXT, contract_json TEXT, scope_json TEXT,
+  hypotheses_json TEXT, substitution_json TEXT, proof_artifact_json TEXT,
+  env_manifest_json TEXT, environment_kind TEXT,
+  evidence_key TEXT NOT NULL UNIQUE,
+  evidence_complete INTEGER NOT NULL DEFAULT 0,
+  incomplete_reasons_json TEXT NOT NULL DEFAULT '[]',
+  axiom_audit_json TEXT, owner TEXT NOT NULL DEFAULT '',
+  evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
+  stale INTEGER NOT NULL DEFAULT 0);
+CREATE INDEX IF NOT EXISTS checked_edge_pair
+  ON checked_edge(src_decl, dst_decl, id);
+CREATE TABLE IF NOT EXISTS counterexample(
+  id INTEGER PRIMARY KEY,
+  src_decl INTEGER NOT NULL REFERENCES declaration(id),
+  dst_decl INTEGER NOT NULL REFERENCES declaration(id),
+  witness_json TEXT, scope TEXT NOT NULL DEFAULT '',
+  owner TEXT NOT NULL DEFAULT '',
+  evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
+  stale INTEGER NOT NULL DEFAULT 0,
+  UNIQUE(src_decl, dst_decl, witness_json, scope, owner, evidence_version));
+CREATE TABLE IF NOT EXISTS corpus_snapshot(
+  id INTEGER PRIMARY KEY,
+  snapshot_digest TEXT NOT NULL,
+  compiler_identity TEXT NOT NULL DEFAULT '',
+  exporter_identity TEXT NOT NULL DEFAULT '',
+  representation_version TEXT NOT NULL DEFAULT 'expr-node-v2',
+  corpus_contract_version TEXT NOT NULL DEFAULT 'export-ir-v1',
+  proof_body_policy TEXT NOT NULL DEFAULT 'unknown',
+  source_manifest_json TEXT NOT NULL DEFAULT '{}',
+  records_seen INTEGER NOT NULL DEFAULT 0,
+  records_inserted INTEGER NOT NULL DEFAULT 0,
+  status TEXT NOT NULL DEFAULT 'complete',
+  UNIQUE(snapshot_digest, compiler_identity, exporter_identity));
+"#;
+
+fn sha256_hex(bytes: &[u8]) -> String {
+    let digest = Sha256::digest(bytes);
+    let mut out = String::with_capacity(64);
+    for byte in digest {
+        use std::fmt::Write;
+        let _ = write!(&mut out, "{byte:02x}");
+    }
+    out
+}
+
+fn sha_value(v: &Value) -> String {
+    sha256_hex(canonical_json(v).as_bytes())
+}
+
+/// Match `aleph_ir.ir._name_str`.
+pub fn name_str(comps: &Value) -> String {
+    match comps {
+        Value::Null => String::new(),
+        Value::Array(arr) if arr.len() == 2 => {
+            let p = name_str(&arr[0]);
+            let leaf = match &arr[1] {
+                Value::String(s) => s.clone(),
+                other => other.to_string(),
+            };
+            if p.is_empty() {
+                leaf
+            } else {
+                format!("{p}.{leaf}")
+            }
+        }
+        Value::String(s) => s.clone(),
+        other => other.to_string(),
+    }
+}
+
+/// Match `aleph_ir.ir.skeleton`.
+pub fn skeleton(tree: &Value) -> Value {
+    let Some(arr) = tree.as_array() else {
+        return json!(["invalid"]);
+    };
+    let Some(tag) = arr.first().and_then(Value::as_str) else {
+        return json!(["invalid"]);
+    };
+    match tag {
+        "c" if arr.len() >= 2 => json!(["c", name_str(&arr[1])]),
+        "@" if arr.len() >= 3 => json!(["@", skeleton(&arr[1]), skeleton(&arr[2])]),
+        "lam" | "pi" if arr.len() >= 4 => {
+            json!([tag, arr[1], skeleton(&arr[2]), skeleton(&arr[3])])
+        }
+        "let" if arr.len() >= 5 => {
+            json!(["let", skeleton(&arr[2]), skeleton(&arr[3]), skeleton(&arr[4])])
+        }
+        "proj" if arr.len() >= 4 => json!(["proj", name_str(&arr[1]), arr[2], skeleton(&arr[3])]),
+        "v" if arr.len() >= 2 => json!(["v", arr[1]]),
+        "sort" => json!(["sort"]),
+        "nat" | "str" => json!([tag]),
+        other => json!([other]),
+    }
+}
+
+/// Match `aleph_ir.ir.head_constant`.
+pub fn head_constant(mut tree: &Value) -> Option<String> {
+    loop {
+        let arr = tree.as_array()?;
+        match arr.first().and_then(Value::as_str)? {
+            "@" if arr.len() >= 2 => tree = &arr[1],
+            "c" if arr.len() >= 2 => return Some(name_str(&arr[1])),
+            _ => return None,
+        }
+    }
+}
+
+/// Match `aleph_ir.ir.exact_key`.
+pub fn exact_key(universe_count: i64, type_tree: &Value, body_tree: Option<&Value>) -> String {
+    let body = body_tree.cloned().unwrap_or(Value::Null);
+    sha_value(&json!([universe_count, type_tree, body]))
+}
+
+/// Match `aleph_ir.ir.type_key`.
+pub fn type_key(universe_count: i64, type_tree: &Value) -> String {
+    sha_value(&json!([universe_count, type_tree]))
+}
+
+/// Match `aleph_ir.ir.skeleton_key`.
+pub fn skeleton_key(universe_count: i64, type_tree: &Value) -> String {
+    sha_value(&json!([universe_count, skeleton(type_tree)]))
+}
+
+// --- Minimal RAII SQLite wrapper -------------------------------------------
+
+struct SqliteDb {
+    raw: *mut ffi::sqlite3,
+}
+
+impl Drop for SqliteDb {
+    fn drop(&mut self) {
+        if !self.raw.is_null() {
+            unsafe {
+                ffi::sqlite3_close(self.raw);
+            }
+            self.raw = ptr::null_mut();
+        }
+    }
+}
+
+impl SqliteDb {
+    fn open(path: &Path) -> Result<Self, EngineError> {
+        let c_path = CString::new(path.to_string_lossy().as_bytes())
+            .map_err(|_| EngineError::new("invalid-db-path", "path contains NUL byte"))?;
+        let mut raw: *mut ffi::sqlite3 = ptr::null_mut();
+        let rc = unsafe { ffi::sqlite3_open(c_path.as_ptr(), &mut raw) };
+        if rc != ffi::SQLITE_OK {
+            let msg = if raw.is_null() {
+                format!("sqlite3_open rc={rc}")
+            } else {
+                let err = unsafe {
+                    CStr::from_ptr(ffi::sqlite3_errmsg(raw))
+                        .to_string_lossy()
+                        .into_owned()
+                };
+                unsafe {
+                    ffi::sqlite3_close(raw);
+                }
+                err
+            };
+            return Err(EngineError::new("sqlite-open-error", msg));
+        }
+        let db = Self { raw };
+        db.exec("PRAGMA journal_mode=WAL;")?;
+        db.exec("PRAGMA foreign_keys=ON;")?;
+        db.exec("PRAGMA busy_timeout=5000;")?;
+        Ok(db)
+    }
+
+    fn errmsg(&self) -> String {
+        unsafe {
+            CStr::from_ptr(ffi::sqlite3_errmsg(self.raw))
+                .to_string_lossy()
+                .into_owned()
+        }
+    }
+
+    fn exec(&self, sql: &str) -> Result<(), EngineError> {
+        let c_sql = CString::new(sql)
+            .map_err(|_| EngineError::new("sqlite-error", "SQL contains NUL byte"))?;
+        let mut err_ptr: *mut c_char = ptr::null_mut();
+        let rc = unsafe { ffi::sqlite3_exec(self.raw, c_sql.as_ptr(), None, ptr::null_mut(), &mut err_ptr) };
+        if rc != ffi::SQLITE_OK {
+            let msg = if !err_ptr.is_null() {
+                let s = unsafe { CStr::from_ptr(err_ptr).to_string_lossy().into_owned() };
+                unsafe { ffi::sqlite3_free(err_ptr as *mut _) };
+                s
+            } else {
+                self.errmsg()
+            };
+            return Err(EngineError::new("sqlite-exec-error", msg));
+        }
+        Ok(())
+    }
+
+    fn prepare(&self, sql: &str) -> Result<Stmt<'_>, EngineError> {
+        let c_sql = CString::new(sql)
+            .map_err(|_| EngineError::new("sqlite-error", "SQL contains NUL byte"))?;
+        let mut stmt: *mut ffi::sqlite3_stmt = ptr::null_mut();
+        let rc = unsafe { ffi::sqlite3_prepare_v2(self.raw, c_sql.as_ptr(), -1, &mut stmt, ptr::null_mut()) };
+        if rc != ffi::SQLITE_OK {
+            return Err(EngineError::new("sqlite-prepare-error", self.errmsg()));
+        }
+        Ok(Stmt { raw: stmt, db: self })
+    }
+
+    fn init_schema(&self) -> Result<(), RefusalOrError> {
+        let has_core = {
+            let mut st = self
+                .prepare("SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name IN ('expr_node','declaration','module_build')")
+                .map_err(RefusalOrError::Err)?;
+            match st.step().map_err(RefusalOrError::Err)? {
+                true => st.col_i64(0) > 0,
+                false => false,
+            }
+        };
+        let version = {
+            let mut st = self.prepare("PRAGMA user_version").map_err(RefusalOrError::Err)?;
+            match st.step().map_err(RefusalOrError::Err)? {
+                true => st.col_i64(0) as i32,
+                false => 0,
+            }
+        };
+        if has_core && version != SCHEMA_VERSION {
+            return Err(RefusalOrError::Refused(RefusalReason {
+                code: "incompatible-schema-version".to_owned(),
+                detail: format!(
+                    "database user_version {version} != required {SCHEMA_VERSION}; refusing in-place migration"
+                ),
+            }));
+        }
+        self.exec(SCHEMA_SQL).map_err(RefusalOrError::Err)?;
+        // Safe additive upgrade for corpus_snapshot tables created before version columns existed.
+        self.ensure_snapshot_column(
+            "representation_version",
+            "TEXT NOT NULL DEFAULT 'expr-node-v2'",
+        )
+        .map_err(RefusalOrError::Err)?;
+        self.ensure_snapshot_column(
+            "corpus_contract_version",
+            "TEXT NOT NULL DEFAULT 'export-ir-v1'",
+        )
+        .map_err(RefusalOrError::Err)?;
+        self.exec(&format!("PRAGMA user_version={SCHEMA_VERSION};"))
+            .map_err(RefusalOrError::Err)?;
+        Ok(())
+    }
+
+    fn ensure_snapshot_column(&self, col_name: &str, col_def: &str) -> Result<(), EngineError> {
+        let mut st = self.prepare("PRAGMA table_info(corpus_snapshot)")?;
+        while st.step()? {
+            if st.col_text(1) == col_name {
+                return Ok(());
+            }
+        }
+        drop(st);
+        self.exec(&format!(
+            "ALTER TABLE corpus_snapshot ADD COLUMN {col_name} {col_def};"
+        ))
+    }
+
+    fn begin_immediate(&self) -> Result<TxGuard<'_>, EngineError> {
+        self.exec("BEGIN IMMEDIATE;")?;
+        Ok(TxGuard {
+            db: self,
+            active: true,
+        })
+    }
+
+    fn changes(&self) -> i32 {
+        unsafe { ffi::sqlite3_changes(self.raw) }
+    }
+}
+
+struct TxGuard<'a> {
+    db: &'a SqliteDb,
+    active: bool,
+}
+
+impl<'a> TxGuard<'a> {
+    fn commit(mut self) -> Result<(), EngineError> {
+        self.db.exec("COMMIT;")?;
+        self.active = false;
+        Ok(())
+    }
+}
+
+impl<'a> Drop for TxGuard<'a> {
+    fn drop(&mut self) {
+        if self.active {
+            let _ = self.db.exec("ROLLBACK;");
+            self.active = false;
+        }
+    }
+}
+
+enum RefusalOrError {
+    Refused(RefusalReason),
+    Err(EngineError),
+}
+
+struct Stmt<'a> {
+    raw: *mut ffi::sqlite3_stmt,
+    db: &'a SqliteDb,
+}
+
+impl<'a> Drop for Stmt<'a> {
+    fn drop(&mut self) {
+        if !self.raw.is_null() {
+            unsafe {
+                ffi::sqlite3_finalize(self.raw);
+            }
+            self.raw = ptr::null_mut();
+        }
+    }
+}
+
+impl<'a> Stmt<'a> {
+    fn reset(&mut self) -> Result<(), EngineError> {
+        let rc = unsafe { ffi::sqlite3_reset(self.raw) };
+        if rc != ffi::SQLITE_OK {
+            return Err(EngineError::new("sqlite-reset-error", self.db.errmsg()));
+        }
+        let rc = unsafe { ffi::sqlite3_clear_bindings(self.raw) };
+        if rc != ffi::SQLITE_OK {
+            return Err(EngineError::new("sqlite-clear-error", self.db.errmsg()));
+        }
+        Ok(())
+    }
+
+    fn bind_text(&mut self, idx: c_int, val: &str) -> Result<(), EngineError> {
+        let len = i32::try_from(val.len()).map_err(|_| {
+            EngineError::new("sqlite-bind-error", "text length exceeds i32::MAX")
+        })?;
+        let transient = unsafe { std::mem::transmute::<isize, ffi::sqlite3_destructor_type>(-1) };
+        let rc = unsafe {
+            ffi::sqlite3_bind_text(
+                self.raw,
+                idx,
+                val.as_ptr() as *const c_char,
+                len,
+                transient,
+            )
+        };
+        if rc != ffi::SQLITE_OK {
+            return Err(EngineError::new("sqlite-bind-error", self.db.errmsg()));
+        }
+        Ok(())
+    }
+
+    fn bind_opt_text(&mut self, idx: c_int, val: Option<&str>) -> Result<(), EngineError> {
+        match val {
+            Some(s) => self.bind_text(idx, s),
+            None => self.bind_null(idx),
+        }
+    }
+
+    fn bind_i64(&mut self, idx: c_int, val: i64) -> Result<(), EngineError> {
+        let rc = unsafe { ffi::sqlite3_bind_int64(self.raw, idx, val) };
+        if rc != ffi::SQLITE_OK {
+            return Err(EngineError::new("sqlite-bind-error", self.db.errmsg()));
+        }
+        Ok(())
+    }
+
+    fn bind_opt_i64(&mut self, idx: c_int, val: Option<i64>) -> Result<(), EngineError> {
+        match val {
+            Some(v) => self.bind_i64(idx, v),
+            None => self.bind_null(idx),
+        }
+    }
+
+    fn bind_null(&mut self, idx: c_int) -> Result<(), EngineError> {
+        let rc = unsafe { ffi::sqlite3_bind_null(self.raw, idx) };
+        if rc != ffi::SQLITE_OK {
+            return Err(EngineError::new("sqlite-bind-error", self.db.errmsg()));
+        }
+        Ok(())
+    }
+
+    fn step(&mut self) -> Result<bool, EngineError> {
+        let rc = unsafe { ffi::sqlite3_step(self.raw) };
+        if rc == ffi::SQLITE_ROW {
+            Ok(true)
+        } else if rc == ffi::SQLITE_DONE {
+            Ok(false)
+        } else {
+            Err(EngineError::new("sqlite-step-error", self.db.errmsg()))
+        }
+    }
+
+    fn col_i64(&self, col: c_int) -> i64 {
+        unsafe { ffi::sqlite3_column_int64(self.raw, col) }
+    }
+
+    fn col_opt_i64(&self, col: c_int) -> Option<i64> {
+        if unsafe { ffi::sqlite3_column_type(self.raw, col) } == ffi::SQLITE_NULL {
+            None
+        } else {
+            Some(self.col_i64(col))
+        }
+    }
+
+    fn col_text(&self, col: c_int) -> String {
+        let ptr = unsafe { ffi::sqlite3_column_text(self.raw, col) };
+        if ptr.is_null() {
+            return String::new();
+        }
+        let len = unsafe { ffi::sqlite3_column_bytes(self.raw, col) } as usize;
+        let slice = unsafe { std::slice::from_raw_parts(ptr, len) };
+        String::from_utf8_lossy(slice).into_owned()
+    }
+
+    fn col_opt_text(&self, col: c_int) -> Option<String> {
+        if unsafe { ffi::sqlite3_column_type(self.raw, col) } == ffi::SQLITE_NULL {
+            None
+        } else {
+            Some(self.col_text(col))
+        }
+    }
+}
+
+// --- Public request/report types -------------------------------------------
+
+#[derive(Clone, Debug)]
+pub struct IngestConfig {
+    pub db_path: std::path::PathBuf,
+    pub compiler_identity: String,
+    pub exporter_identity: String,
+    pub proof_body_policy: String,
+    pub package: String,
+    pub source_sha256: String,
+    pub owner: String,
+    pub batch_size: usize,
+    pub resume: bool,
+    pub budget: Budget,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct IngestReport {
+    pub db_path: String,
+    pub schema_version: i32,
+    pub representation_version: String,
+    pub corpus_contract_version: String,
+    pub snapshot_digest: String,
+    pub compiler_identity: String,
+    pub exporter_identity: String,
+    pub declarations_seen: usize,
+    pub declarations_inserted: usize,
+    pub declarations_duplicate: usize,
+    pub transactions_committed: usize,
+    pub unique_dag_nodes_in_run: usize,
+    pub total_expr_visits_in_run: usize,
+    pub elapsed_us: u128,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct QueryFilter {
+    pub name: Option<String>,
+    pub module: Option<String>,
+    pub contains: Option<String>,
+    pub exact_key: Option<String>,
+    pub type_key: Option<String>,
+    pub kind: Option<String>,
+    pub limit: usize,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DeclarationSummary {
+    pub id: i64,
+    pub module: String,
+    pub name: String,
+    pub kind: String,
+    pub owner: String,
+    pub universe_count: i64,
+    pub exact_key: String,
+    pub type_key: String,
+    pub skeleton_key: String,
+    pub head_constant: Option<String>,
+    pub checked_toolchain: String,
+    pub package: String,
+    pub source_sha256: String,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DeclarationDetail {
+    pub summary: DeclarationSummary,
+    pub level_params: Vec<String>,
+    pub type_tree: Value,
+    pub body_tree: Option<Value>,
+    pub record_json: String,
+    pub verified_round_trip: bool,
+}
+
+fn ensure_module_build(
+    db: &SqliteDb,
+    module: &str,
+    package: &str,
+    source_sha256: &str,
+    checked_toolchain: &str,
+) -> Result<i64, EngineError> {
+    {
+        let mut sel = db.prepare(
+            "SELECT id FROM module_build WHERE module=? AND package=? AND source_sha256=? AND import_closure_digest='' AND checked_toolchain=? AND evidence_version=1 ORDER BY attempt_seq DESC LIMIT 1",
+        )?;
+        sel.bind_text(1, module)?;
+        sel.bind_text(2, package)?;
+        sel.bind_text(3, source_sha256)?;
+        sel.bind_text(4, checked_toolchain)?;
+        if sel.step()? {
+            return Ok(sel.col_i64(0));
+        }
+    }
+    let mut ins = db.prepare(
+        "INSERT INTO module_build(module,package,source_sha256,import_closure_digest,checked_toolchain,compile_status,extraction_status,attempt_seq,evidence_version) VALUES(?,?,?,'',?,'assumed_present','extracted',1,1)",
+    )?;
+    ins.bind_text(1, module)?;
+    ins.bind_text(2, package)?;
+    ins.bind_text(3, source_sha256)?;
+    ins.bind_text(4, checked_toolchain)?;
+    let _ = ins.step()?;
+    let mut sel = db.prepare(
+        "SELECT id FROM module_build WHERE module=? AND package=? AND source_sha256=? AND import_closure_digest='' AND checked_toolchain=? AND evidence_version=1 ORDER BY attempt_seq DESC LIMIT 1",
+    )?;
+    sel.bind_text(1, module)?;
+    sel.bind_text(2, package)?;
+    sel.bind_text(3, source_sha256)?;
+    sel.bind_text(4, checked_toolchain)?;
+    if sel.step()? {
+        Ok(sel.col_i64(0))
+    } else {
+        Err(EngineError::new("sqlite-error", "failed to fetch module_build id"))
+    }
+}
+
+fn persist_interned_subtree<'a>(
+    ins_stmt: &mut Stmt<'a>,
+    sel_stmt: &mut Stmt<'a>,
+    interner: &ExprInterner,
+    root_local: usize,
+    row_cache: &mut std::collections::HashMap<usize, i64>,
+) -> Result<i64, RefusalOrError> {
+    if let Some(&id) = row_cache.get(&root_local) {
+        return Ok(id);
+    }
+    let mut stack: Vec<(usize, bool)> = vec![(root_local, false)];
+    while let Some((nid, ready)) = stack.pop() {
+        if row_cache.contains_key(&nid) {
+            continue;
+        }
+        let Some(children) = interner.node_children(nid) else {
+            return Err(RefusalOrError::Err(EngineError::new(
+                "missing-node",
+                format!("local node {nid} missing"),
+            )));
+        };
+        if !ready {
+            stack.push((nid, true));
+            for &cid in children.iter().rev() {
+                if !row_cache.contains_key(&cid) {
+                    stack.push((cid, false));
+                }
+            }
+            continue;
+        }
+        let key = interner.node_key(nid).ok_or_else(|| {
+            RefusalOrError::Err(EngineError::new("missing-node", format!("key missing for {nid}")))
+        })?;
+        let Some((tag, scalars, child_pos, child_keys)) = interner.node_wire_parts(nid) else {
+            return Err(RefusalOrError::Err(EngineError::new(
+                "missing-node",
+                format!("wire parts missing for {nid}"),
+            )));
+        };
+        let mut child_ids = Vec::with_capacity(children.len());
+        for &cid in children {
+            child_ids.push(*row_cache.get(&cid).ok_or_else(|| {
+                RefusalOrError::Err(EngineError::new(
+                    "corrupt-dag",
+                    format!("child {cid} not persisted before parent {nid}"),
+                ))
+            })?);
+        }
+        let scalars_json = canonical_json(&json!(scalars));
+        let child_ids_json = canonical_json(&json!(child_ids));
+        let child_keys_json = canonical_json(&json!(child_keys));
+        let child_pos_json = canonical_json(&json!(child_pos));
+        ins_stmt.reset().map_err(RefusalOrError::Err)?;
+        ins_stmt.bind_text(1, key).map_err(RefusalOrError::Err)?;
+        ins_stmt.bind_text(2, tag).map_err(RefusalOrError::Err)?;
+        ins_stmt.bind_text(3, &scalars_json).map_err(RefusalOrError::Err)?;
+        ins_stmt.bind_text(4, &child_ids_json).map_err(RefusalOrError::Err)?;
+        ins_stmt.bind_text(5, &child_keys_json).map_err(RefusalOrError::Err)?;
+        ins_stmt.bind_text(6, &child_pos_json).map_err(RefusalOrError::Err)?;
+        let _ = ins_stmt.step().map_err(RefusalOrError::Err)?;
+
+        sel_stmt.reset().map_err(RefusalOrError::Err)?;
+        sel_stmt.bind_text(1, key).map_err(RefusalOrError::Err)?;
+        if !sel_stmt.step().map_err(RefusalOrError::Err)? {
+            return Err(RefusalOrError::Err(EngineError::new(
+                "sqlite-error",
+                format!("expr_node {key} disappeared after insert"),
+            )));
+        }
+        let row_id = sel_stmt.col_i64(0);
+        if sel_stmt.col_text(1) != tag
+            || sel_stmt.col_text(2) != scalars_json
+            || sel_stmt.col_text(3) != child_ids_json
+            || sel_stmt.col_text(4) != child_keys_json
+            || sel_stmt.col_text(5) != child_pos_json
+        {
+            let _ = sel_stmt.reset();
+            return Err(RefusalOrError::Refused(RefusalReason {
+                code: "node-key-collision".to_owned(),
+                detail: format!("expr_node key {key} matched differing stored structure"),
+            }));
+        }
+        let _ = sel_stmt.reset();
+        row_cache.insert(nid, row_id);
+    }
+    Ok(row_cache[&root_local])
+}
+
+/// Stream ExportIR JSONL into SQLite with batched transactions, duplicate handling,
+/// prepared-statement reuse, schema compatibility checks, and safe interruption/restart support.
+pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResult<IngestReport> {
+    let started = Instant::now();
+    let db = SqliteDb::open(&cfg.db_path)?;
+    if let Err(stop) = db.init_schema() {
+        return match stop {
+            RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
+            RefusalOrError::Err(e) => Err(e),
+        };
+    }
+
+    let mut ins_node_stmt = db.prepare(
+        "INSERT OR IGNORE INTO expr_node(node_key,tag,scalars_json,child_ids_json,child_keys_json,child_pos_json) VALUES(?,?,?,?,?,?)",
+    )?;
+    let mut sel_node_stmt = db.prepare(
+        "SELECT id,tag,scalars_json,child_ids_json,child_keys_json,child_pos_json FROM expr_node WHERE node_key=?",
+    )?;
+    let mut ins_decl_stmt = db.prepare(
+        "INSERT OR IGNORE INTO declaration(module,name,kind,owner,universe_count,level_params_json,exact_key,type_key,skeleton_key,head_constant,type_root,body_root,record_json,module_build_id,evidence_version,stale) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0)",
+    )?;
+
+    let mut interner = ExprInterner::new();
+    let mut row_cache: std::collections::HashMap<usize, i64> = std::collections::HashMap::new();
+    let mut module_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
+    let mut line_buf: Vec<u8> = Vec::new();
+    let mut hasher = Sha256::new();
+    let mut input_bytes_read: usize = 0;
+    let mut seen: usize = 0;
+    let mut inserted: usize = 0;
+    let mut duplicates: usize = 0;
+    let mut tx: Option<TxGuard<'_>> = None;
+    let mut tx_count: usize = 0;
+    let mut transactions_committed: usize = 0;
+    let batch_size = cfg.batch_size.max(1);
+    let mut line_idx: usize = 0;
+
+    loop {
+        if let Some(limit_ms) = cfg.budget.max_time_ms {
+            let elapsed_ms = started.elapsed().as_millis() as u64;
+            if elapsed_ms >= limit_ms {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_time_ms".to_owned(),
+                    limit: limit_ms,
+                    counted_as: "completed".to_owned(),
+                    declarations_processed: inserted + duplicates,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms,
+                }));
+            }
+        }
+        let read_res =
+            read_bounded_line(&mut reader, &mut line_buf, cfg.budget.max_record_bytes)
+                .map_err(|e| EngineError::new("io-error", format!("line {}: {e}", line_idx + 1)))?;
+        line_idx += 1;
+        match read_res {
+            LineRead::Eof => break,
+            LineRead::TooLong(n) => {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_record_bytes".to_owned(),
+                    limit: cfg.budget.max_record_bytes.unwrap_or(0) as u64,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: inserted + duplicates,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read: input_bytes_read.saturating_add(n),
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+            LineRead::Line(()) => {}
+        }
+        input_bytes_read = input_bytes_read.saturating_add(line_buf.len());
+        hasher.update(&line_buf);
+        if let Some(limit) = cfg.budget.max_input_bytes {
+            if input_bytes_read > limit {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_input_bytes".to_owned(),
+                    limit: limit as u64,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: inserted + duplicates,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+        }
+        let line = std::str::from_utf8(&line_buf)
+            .map_err(|e| EngineError::new("invalid-utf8", format!("line {line_idx}: {e}")))?;
+        let trimmed = line.trim();
+        if trimmed.is_empty() {
+            continue;
+        }
+        if let Some(limit) = cfg.budget.max_decls {
+            if seen >= limit {
+                if let Some(guard) = tx.take() {
+                    guard.commit()?;
+                }
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_decls".to_owned(),
+                    limit: limit as u64,
+                    counted_as: "completed".to_owned(),
+                    declarations_processed: seen,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+        }
+        let json_limit = cfg.budget.max_expr_depth.map(|d| d.saturating_add(16)).unwrap_or(2048);
+        let row: Value = crate::expr::parse_json_bounded(trimmed, json_limit)
+            .map_err(|e| EngineError::new("malformed-json", format!("line {line_idx}: {e}")))?;
+        let obj = row.as_object().ok_or_else(|| {
+            EngineError::new("malformed-record", format!("line {line_idx}: expected JSON object"))
+        })?;
+        let name = obj.get("name").and_then(Value::as_str).ok_or_else(|| {
+            EngineError::new("malformed-record", format!("line {line_idx}: missing string 'name'"))
+        })?;
+        let module = obj.get("module").and_then(Value::as_str).unwrap_or("");
+        let kind = obj.get("kind").and_then(Value::as_str).unwrap_or("unknown");
+        let level_params: Vec<String> = obj
+            .get("level_params")
+            .and_then(Value::as_array)
+            .map(|a| a.iter().filter_map(Value::as_str).map(str::to_owned).collect())
+            .unwrap_or_default();
+        let universe_count = obj
+            .get("universe_count")
+            .and_then(Value::as_i64)
+            .unwrap_or(level_params.len() as i64);
+        let type_tree = obj.get("type_tree").ok_or_else(|| {
+            EngineError::new("malformed-record", format!("line {line_idx}: missing 'type_tree'"))
+        })?;
+        let body_tree = obj.get("body_tree").filter(|v| !v.is_null());
+
+        if tx.is_none() {
+            tx = Some(db.begin_immediate()?);
+            tx_count = 0;
+        }
+
+        let tid = match interner.intern_with_budget(type_tree, &cfg.budget, Some(started), 0) {
+            Ok(id) => id,
+            Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+            Err(InternStop::BudgetHit(bk, lim)) => {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: bk.to_owned(),
+                    limit: lim,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: seen,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+        };
+        let bid = if let Some(bt) = body_tree {
+            match interner.intern_with_budget(bt, &cfg.budget, Some(started), 0) {
+                Ok(id) => Some(id),
+                Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+                Err(InternStop::BudgetHit(bk, lim)) => {
+                    return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                        budget_kind: bk.to_owned(),
+                        limit: lim,
+                        counted_as: "attempted".to_owned(),
+                        declarations_processed: seen,
+                        total_expr_nodes: interner.total_visits(),
+                        unique_dag_nodes: interner.unique_nodes(),
+                        input_bytes_read,
+                        elapsed_ms: started.elapsed().as_millis() as u64,
+                    }));
+                }
+            }
+        } else {
+            None
+        };
+
+        let type_root = match persist_interned_subtree(
+            &mut ins_node_stmt,
+            &mut sel_node_stmt,
+            &interner,
+            tid,
+            &mut row_cache,
+        ) {
+            Ok(id) => id,
+            Err(RefusalOrError::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+            Err(RefusalOrError::Err(e)) => return Err(e),
+        };
+        let body_root = match bid {
+            Some(b) => match persist_interned_subtree(
+                &mut ins_node_stmt,
+                &mut sel_node_stmt,
+                &interner,
+                b,
+                &mut row_cache,
+            ) {
+                Ok(id) => Some(id),
+                Err(RefusalOrError::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+                Err(RefusalOrError::Err(e)) => return Err(e),
+            },
+            None => None,
+        };
+
+        let mod_build_id = if let Some(&mid) = module_cache.get(module) {
+            mid
+        } else {
+            let mid = ensure_module_build(
+                &db,
+                module,
+                &cfg.package,
+                &cfg.source_sha256,
+                &cfg.compiler_identity,
+            )?;
+            module_cache.insert(module.to_owned(), mid);
+            mid
+        };
+
+        let ek = exact_key(universe_count, type_tree, body_tree);
+        let tk = type_key(universe_count, type_tree);
+        let sk = skeleton_key(universe_count, type_tree);
+        let hc = head_constant(type_tree);
+        let lp_json = canonical_json(&json!(level_params));
+        let rec_json = canonical_json(&row);
+
+        ins_decl_stmt.reset()?;
+        ins_decl_stmt.bind_text(1, module)?;
+        ins_decl_stmt.bind_text(2, name)?;
+        ins_decl_stmt.bind_text(3, kind)?;
+        ins_decl_stmt.bind_text(4, &cfg.owner)?;
+        ins_decl_stmt.bind_i64(5, universe_count)?;
+        ins_decl_stmt.bind_text(6, &lp_json)?;
+        ins_decl_stmt.bind_text(7, &ek)?;
+        ins_decl_stmt.bind_text(8, &tk)?;
+        ins_decl_stmt.bind_text(9, &sk)?;
+        ins_decl_stmt.bind_opt_text(10, hc.as_deref())?;
+        ins_decl_stmt.bind_i64(11, type_root)?;
+        ins_decl_stmt.bind_opt_i64(12, body_root)?;
+        ins_decl_stmt.bind_text(13, &rec_json)?;
+        ins_decl_stmt.bind_i64(14, mod_build_id)?;
+        let _ = ins_decl_stmt.step()?;
+        if db.changes() > 0 {
+            inserted += 1;
+        } else {
+            duplicates += 1;
+            let _ = cfg.resume;
+        }
+        seen += 1;
+        tx_count += 1;
+        if tx_count >= batch_size {
+            if let Some(guard) = tx.take() {
+                guard.commit()?;
+                transactions_committed += 1;
+            }
+            tx_count = 0;
+        }
+    }
+
+    if let Some(guard) = tx.take() {
+        guard.commit()?;
+        transactions_committed += 1;
+    }
+
+    if seen == 0 {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "empty-corpus".to_owned(),
+            detail: "input JSONL contained zero declaration records".to_owned(),
+        }));
+    }
+
+    let snapshot_digest = format!("sha256:{}", sha256_hex(&hasher.finalize()));
+    {
+        let mut snap = db.prepare(
+            "INSERT INTO corpus_snapshot(snapshot_digest,compiler_identity,exporter_identity,representation_version,corpus_contract_version,proof_body_policy,source_manifest_json,records_seen,records_inserted,status) VALUES(?,?,?,?,?,?, '{}', ?, ?, 'complete') ON CONFLICT(snapshot_digest,compiler_identity,exporter_identity) DO UPDATE SET representation_version=excluded.representation_version, corpus_contract_version=excluded.corpus_contract_version, records_seen=excluded.records_seen, records_inserted=excluded.records_inserted, status='complete'",
+        )?;
+        snap.bind_text(1, &snapshot_digest)?;
+        snap.bind_text(2, &cfg.compiler_identity)?;
+        snap.bind_text(3, &cfg.exporter_identity)?;
+        snap.bind_text(4, crate::expr::REPRESENTATION_VERSION)?;
+        snap.bind_text(5, CORPUS_CONTRACT_VERSION)?;
+        snap.bind_text(6, &cfg.proof_body_policy)?;
+        snap.bind_i64(7, seen as i64)?;
+        snap.bind_i64(8, inserted as i64)?;
+        let _ = snap.step()?;
+    }
+
+    Ok(MathematicalOutcome::Accepted(IngestReport {
+        db_path: cfg.db_path.to_string_lossy().into_owned(),
+        schema_version: SCHEMA_VERSION,
+        representation_version: crate::expr::REPRESENTATION_VERSION.to_owned(),
+        corpus_contract_version: CORPUS_CONTRACT_VERSION.to_owned(),
+        snapshot_digest,
+        compiler_identity: cfg.compiler_identity.clone(),
+        exporter_identity: cfg.exporter_identity.clone(),
+        declarations_seen: seen,
+        declarations_inserted: inserted,
+        declarations_duplicate: duplicates,
+        transactions_committed,
+        unique_dag_nodes_in_run: interner.unique_nodes(),
+        total_expr_visits_in_run: interner.total_visits(),
+        elapsed_us: started.elapsed().as_micros(),
+    }))
+}
+
+fn resolve_expr_from_db(db: &SqliteDb, root_id: i64) -> Result<Value, EngineError> {
+    let mut stack = std::collections::BTreeSet::new();
+    resolve_expr_inner(db, root_id, &mut stack)
+}
+
+fn resolve_expr_inner(
+    db: &SqliteDb,
+    nid: i64,
+    stack: &mut std::collections::BTreeSet<i64>,
+) -> Result<Value, EngineError> {
+    if !stack.insert(nid) {
+        return Err(EngineError::new("dag-cycle", format!("cycle at expr_node id {nid}")));
+    }
+    let (node_key, tag, scalars_json, child_ids_json, child_keys_json, child_pos_json) = {
+        let mut sel = db.prepare(
+            "SELECT node_key,tag,scalars_json,child_ids_json,child_keys_json,child_pos_json FROM expr_node WHERE id=?",
+        )?;
+        sel.bind_i64(1, nid)?;
+        if !sel.step()? {
+            return Err(EngineError::new("missing-node", format!("expr_node id {nid} missing")));
+        }
+        (
+            sel.col_text(0),
+            sel.col_text(1),
+            sel.col_text(2),
+            sel.col_text(3),
+            sel.col_text(4),
+            sel.col_text(5),
+        )
+    };
+    let scalars: Vec<String> = serde_json::from_str(&scalars_json)
+        .map_err(|e| EngineError::new("corrupt-dag", format!("scalars_json at {nid}: {e}")))?;
+    let child_ids: Vec<i64> = serde_json::from_str(&child_ids_json)
+        .map_err(|e| EngineError::new("corrupt-dag", format!("child_ids_json at {nid}: {e}")))?;
+    let child_keys: Vec<String> = serde_json::from_str(&child_keys_json)
+        .map_err(|e| EngineError::new("corrupt-dag", format!("child_keys_json at {nid}: {e}")))?;
+    let child_pos: Vec<usize> = serde_json::from_str(&child_pos_json)
+        .map_err(|e| EngineError::new("corrupt-dag", format!("child_pos_json at {nid}: {e}")))?;
+
+    if child_ids.len() != child_keys.len() || child_ids.len() != child_pos.len() {
+        return Err(EngineError::new("corrupt-dag", format!("child array mismatch at {nid}")));
+    }
+    let recomputed = crate::expr::node_content_key(&tag, &scalars, &child_pos, &child_keys);
+    if recomputed != node_key {
+        return Err(EngineError::new(
+            "node-key-collision",
+            format!("expr_node {nid} stored key {node_key} != recomputed {recomputed}"),
+        ));
+    }
+    let total_len = 1 + scalars.len() + child_ids.len();
+    let mut out = Vec::with_capacity(total_len);
+    out.push(Value::String(tag));
+    let mut si = scalars.iter();
+    let mut ci = child_ids.iter().zip(child_keys.iter());
+    for i in 1..total_len {
+        if child_pos.contains(&i) {
+            let (&cid, expected_ck) = ci
+                .next()
+                .ok_or_else(|| EngineError::new("corrupt-dag", format!("missing child slot at {nid}")))?;
+            let mut ck_sel = db.prepare("SELECT node_key FROM expr_node WHERE id=?")?;
+            ck_sel.bind_i64(1, cid)?;
+            if !ck_sel.step()? {
+                return Err(EngineError::new("missing-node", format!("child expr_node {cid} missing")));
+            }
+            let actual_ck = ck_sel.col_text(0);
+            if &actual_ck != expected_ck {
+                return Err(EngineError::new(
+                    "node-key-collision",
+                    format!("child {cid} key {actual_ck} != parent expected {expected_ck}"),
+                ));
+            }
+            out.push(resolve_expr_inner(db, cid, stack)?);
+        } else {
+            let raw = si
+                .next()
+                .ok_or_else(|| EngineError::new("corrupt-dag", format!("missing scalar slot at {nid}")))?;
+            let val: Value = serde_json::from_str(raw)
+                .map_err(|e| EngineError::new("corrupt-dag", format!("scalar JSON at {nid}: {e}")))?;
+            out.push(val);
+        }
+    }
+    stack.remove(&nid);
+    Ok(Value::Array(out))
+}
+
+/// Exact bounded retrieval over active declarations with full provenance.
+pub fn query_declarations(db_path: &Path, filter: &QueryFilter) -> EngineResult<Vec<DeclarationSummary>> {
+    let db = SqliteDb::open(db_path)?;
+    let mut clauses = vec!["d.stale=0", "d.superseded_by IS NULL"];
+    let mut binds: Vec<String> = Vec::new();
+    if let Some(ref v) = filter.name {
+        clauses.push("d.name = ?");
+        binds.push(v.clone());
+    }
+    if let Some(ref v) = filter.module {
+        clauses.push("d.module = ?");
+        binds.push(v.clone());
+    }
+    if let Some(ref v) = filter.contains {
+        clauses.push("d.name LIKE ?");
+        binds.push(format!("%{v}%"));
+    }
+    if let Some(ref v) = filter.exact_key {
+        clauses.push("d.exact_key = ?");
+        binds.push(v.clone());
+    }
+    if let Some(ref v) = filter.type_key {
+        clauses.push("d.type_key = ?");
+        binds.push(v.clone());
+    }
+    if let Some(ref v) = filter.kind {
+        clauses.push("d.kind = ?");
+        binds.push(v.clone());
+    }
+    let limit = filter.limit.clamp(1, 1000) as i64;
+    let sql = format!(
+        "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC LIMIT ?",
+        clauses.join(" AND ")
+    );
+    let mut st = db.prepare(&sql)?;
+    for (idx, val) in binds.iter().enumerate() {
+        st.bind_text((idx + 1) as c_int, val)?;
+    }
+    st.bind_i64((binds.len() + 1) as c_int, limit)?;
+    let mut out = Vec::new();
+    while st.step()? {
+        out.push(DeclarationSummary {
+            id: st.col_i64(0),
+            module: st.col_text(1),
+            name: st.col_text(2),
+            kind: st.col_text(3),
+            owner: st.col_text(4),
+            universe_count: st.col_i64(5),
+            exact_key: st.col_text(6),
+            type_key: st.col_text(7),
+            skeleton_key: st.col_text(8),
+            head_constant: st.col_opt_text(9),
+            checked_toolchain: st.col_text(10),
+            package: st.col_text(11),
+            source_sha256: st.col_text(12),
+        });
+    }
+    Ok(MathematicalOutcome::Accepted(out))
+}
+
+/// Inspect one declaration by ID or qualified name (optionally scoped by module),
+/// verifying exact DAG round-trip reconstruction against stored content keys.
+pub fn inspect_declaration(
+    db_path: &Path,
+    id: Option<i64>,
+    name: Option<&str>,
+    module: Option<&str>,
+) -> EngineResult<DeclarationDetail> {
+    let db = SqliteDb::open(db_path)?;
+    let mut st = if let Some(target_id) = id {
+        let mut s = db.prepare(
+            "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.id=? LIMIT 1",
+        )?;
+        s.bind_i64(1, target_id)?;
+        s
+    } else if let Some(target_name) = name {
+        if let Some(target_mod) = module {
+            let mut s = db.prepare(
+                "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? AND d.module=? ORDER BY d.id ASC LIMIT 1",
+            )?;
+            s.bind_text(1, target_name)?;
+            s.bind_text(2, target_mod)?;
+            s
+        } else {
+            let mut s = db.prepare(
+                "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? ORDER BY d.id ASC LIMIT 1",
+            )?;
+            s.bind_text(1, target_name)?;
+            s
+        }
+    } else {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "missing-selector".to_owned(),
+            detail: "supply --id or --name to inspect".to_owned(),
+        }));
+    };
+
+    if !st.step()? {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "not-found".to_owned(),
+            detail: "no matching declaration found".to_owned(),
+        }));
+    }
+    let summary = DeclarationSummary {
+        id: st.col_i64(0),
+        module: st.col_text(1),
+        name: st.col_text(2),
+        kind: st.col_text(3),
+        owner: st.col_text(4),
+        universe_count: st.col_i64(5),
+        exact_key: st.col_text(6),
+        type_key: st.col_text(7),
+        skeleton_key: st.col_text(8),
+        head_constant: st.col_opt_text(9),
+        checked_toolchain: st.col_text(10),
+        package: st.col_text(11),
+        source_sha256: st.col_text(12),
+    };
+    let level_params: Vec<String> = serde_json::from_str(&st.col_text(13)).unwrap_or_default();
+    let type_root = st.col_opt_i64(14);
+    let body_root = st.col_opt_i64(15);
+    let record_json = st.col_text(16);
+    drop(st);
+
+    let type_tree = match type_root {
+        Some(tid) => resolve_expr_from_db(&db, tid)?,
+        None => Value::Null,
+    };
+    let body_tree = match body_root {
+        Some(bid) => Some(resolve_expr_from_db(&db, bid)?),
+        None => None,
+    };
+    let recomputed_exact = exact_key(summary.universe_count, &type_tree, body_tree.as_ref());
+    let verified_round_trip = recomputed_exact == summary.exact_key;
+
+    Ok(MathematicalOutcome::Accepted(DeclarationDetail {
+        summary,
+        level_params,
+        type_tree,
+        body_tree,
+        record_json,
+        verified_round_trip,
+    }))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::io::Cursor;
+
+    #[test]
+    fn ingest_query_inspect_and_restart_idempotence() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_store_test_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("corpus.sqlite");
+
+        let corpus = concat!(
+            r#"{"module":"Aleph.A","name":"Aleph.A.id","kind":"def","level_params":["u"],"type_tree":["pi",0,["sort",["u",0]],["v",0]],"body_tree":["lam",0,["sort",["u",0]],["v",0]]}"#,
+            "\n",
+            r#"{"module":"Aleph.B","name":"Aleph.B.const","kind":"theorem","level_params":[],"type_tree":["c",[null,"True"],[]],"body_tree":null}"#,
+            "\n",
+            r#"{"module":"Aleph.B","name":"Aleph.B.pair","kind":"def","level_params":[],"type_tree":["c",[null,"Nat"],[]],"body_tree":["nat",42]}"#,
+            "\n"
+        );
+
+        // Interrupted run: stop after 1 declaration
+        let interrupted = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "Lean 4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "aleph".to_owned(),
+                source_sha256: "abc".to_owned(),
+                owner: String::new(),
+                batch_size: 1,
+                resume: true,
+                budget: Budget {
+                    max_decls: Some(1),
+                    ..Budget::unbounded()
+                },
+            },
+        )
+        .expect("no engine error");
+        assert!(matches!(
+            interrupted,
+            MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                declarations_processed: 1,
+                ..
+            })
+        ));
+
+        // Restart run: completes remaining 2 declarations without duplicating first
+        let resumed = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "Lean 4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "aleph".to_owned(),
+                source_sha256: "abc".to_owned(),
+                owner: String::new(),
+                batch_size: 2,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("no engine error");
+        match resumed {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.declarations_seen, 3);
+                assert_eq!(r.declarations_inserted, 2);
+                assert_eq!(r.declarations_duplicate, 1);
+            }
+            other => panic!("expected accepted, got {other:?}"),
+        }
+
+        // Exact query by module, fragment, kind
+        let q = query_declarations(
+            &db_path,
+            &QueryFilter {
+                name: None,
+                module: Some("Aleph.B".to_owned()),
+                contains: Some("pair".to_owned()),
+                exact_key: None,
+                type_key: None,
+                kind: Some("def".to_owned()),
+                limit: 10,
+            },
+        )
+        .expect("no engine error");
+        let hits = match q {
+            MathematicalOutcome::Accepted(h) => h,
+            other => panic!("expected hits, got {other:?}"),
+        };
+        assert_eq!(hits.len(), 1);
+        assert_eq!(hits[0].name, "Aleph.B.pair");
+
+        // Inspect verifies DAG round-trip reconstruction
+        let detail = inspect_declaration(&db_path, None, Some("Aleph.A.id"), Some("Aleph.A"))
+            .expect("no engine error");
+        match detail {
+            MathematicalOutcome::Accepted(d) => {
+                assert!(d.verified_round_trip);
+                assert_eq!(d.summary.module, "Aleph.A");
+                assert!(d.body_tree.is_some());
+            }
+            other => panic!("expected detail, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn incompatible_schema_version_is_refused() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_bad_schema_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("old.sqlite");
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec("CREATE TABLE declaration(id INTEGER PRIMARY KEY); PRAGMA user_version=2;")
+                .unwrap();
+        }
+        let line = r#"{"module":"M","name":"x","kind":"def","type_tree":["sort",["0"]],"body_tree":null}"#;
+        let out = ingest_jsonl(
+            Cursor::new(line),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "Lean 4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "p".to_owned(),
+                source_sha256: "s".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: false,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("refusal, not engine error");
+        assert!(matches!(
+            out,
+            MathematicalOutcome::Refused(r) if r.code == "incompatible-schema-version"
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+}

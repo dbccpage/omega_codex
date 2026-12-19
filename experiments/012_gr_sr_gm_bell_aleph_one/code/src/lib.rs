@@ -276,3 +276,260 @@ pub fn j_delta_predict_k2(p_at_1: Rat) -> Rat {
 pub fn j_delta_consistent_k012(p0: Rat, p1: Rat, p2: Rat) -> bool {
     p0 == Rat::ONE && p2 == j_delta_predict_k2(p1)
 }
+
+/// PR-box conditional probability `p(a, b | x, y) = 1/2` if `(a ^ b) == (x & y)` else `0`.
+pub fn pr_box_prob(a: u8, b: u8, x: u8, y: u8) -> Rat {
+    assert!(a <= 1 && b <= 1 && x <= 1 && y <= 1, "binary inputs/outputs required");
+    if (a ^ b) == (x & y) {
+        Rat::new(1, 2).expect("nonzero denominator")
+    } else {
+        Rat::ZERO
+    }
+}
+
+/// Verify nonnegativity, normalization, and Alice/Bob no-signaling equations
+/// for any binary bipartite behavior `p(a, b | x, y)`.
+pub fn verify_no_signaling<F>(prob_fn: F) -> bool
+where
+    F: Fn(u8, u8, u8, u8) -> Rat,
+{
+    for x in 0..=1 {
+        for y in 0..=1 {
+            let mut sum = Rat::ZERO;
+            for a in 0..=1 {
+                for b in 0..=1 {
+                    let p = prob_fn(a, b, x, y);
+                    if p < Rat::ZERO {
+                        return false;
+                    }
+                    sum = sum + p;
+                }
+            }
+            if sum != Rat::ONE {
+                return false;
+            }
+        }
+    }
+    for x in 0..=1 {
+        for a in 0..=1 {
+            let m0 = prob_fn(a, 0, x, 0) + prob_fn(a, 1, x, 0);
+            let m1 = prob_fn(a, 0, x, 1) + prob_fn(a, 1, x, 1);
+            if m0 != m1 {
+                return false;
+            }
+        }
+    }
+    for y in 0..=1 {
+        for b in 0..=1 {
+            let m0 = prob_fn(0, b, 0, y) + prob_fn(1, b, 0, y);
+            let m1 = prob_fn(0, b, 1, y) + prob_fn(1, b, 1, y);
+            if m0 != m1 {
+                return false;
+            }
+        }
+    }
+    true
+}
+
+/// Exact signed global weight for the PR box (`paper.md` line 1407, Stage 6 Countermodel #2):
+/// `q(a0, a1, b0, b1) = (1 + a0*b0 + a0*b1 + a1*b0 - a1*b1) / 16` for inputs in `{-1, +1}`.
+pub fn pr_signed_weight(a0: i128, a1: i128, b0: i128, b1: i128) -> Rat {
+    assert!(
+        (a0 == -1 || a0 == 1) && (a1 == -1 || a1 == 1) && (b0 == -1 || b0 == 1) && (b1 == -1 || b1 == 1),
+        "PR signed weight expects values in {{-1, +1}}"
+    );
+    Rat::new(1 + a0 * b0 + a0 * b1 + a1 * b0 - a1 * b1, 16).expect("nonzero denominator")
+}
+
+/// Symmetric triangle relay bound `min(S12+S23-S13, S12+S13-S23, S23+S13-S12)` (`EXP-04`).
+pub fn exp04_triangle_relay_bound(s12: Rat, s13: Rat, s23: Rat) -> Rat {
+    let e1 = s12 + s23 - s13;
+    let e2 = s12 + s13 - s23;
+    let e3 = s23 + s13 - s12;
+    e1.min(e2).min(e3)
+}
+
+/// Exact `CM-P-03` 5-ship hidden-null derivation outcome.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct CmP03Result {
+    pub b24: Rat,
+    pub b34: Rat,
+    pub b25: Rat,
+    pub b35: Rat,
+    pub rho4: Rat,
+    pub rho5: Rat,
+    pub b45_pred: Rat,
+    pub d45_sq_pred: Rat,
+    pub b45_obs: Rat,
+    pub delta45: Rat,
+    pub residual_block_det: Rat,
+}
+
+/// Compute the full `CM-P-03` hidden-null derivation from base `(D12^2, D13^2, D23^2) = (9, 16, 25)`,
+/// Ship 4 `(25, 16, 9)`, Ship 5 `(25, 16, 73)`, and observed `D45^2 = 62`.
+pub fn cm_p03_predicted_d45_sq() -> CmP03Result {
+    let d12_sq = Rat::from_int(9);
+    let d13_sq = Rat::from_int(16);
+    let d14_sq = Rat::from_int(25);
+    let d24_sq = Rat::from_int(16);
+    let d34_sq = Rat::from_int(9);
+    let d15_sq = Rat::from_int(25);
+    let d25_sq = Rat::from_int(16);
+    let d35_sq = Rat::from_int(73);
+    let d45_sq_obs = Rat::from_int(62);
+
+    let b22 = d12_sq;
+    let b33 = d13_sq;
+    let b24 = bilinear_lift(d12_sq, d14_sq, d24_sq);
+    let b34 = bilinear_lift(d13_sq, d14_sq, d34_sq);
+    let b25 = bilinear_lift(d12_sq, d15_sq, d25_sq);
+    let b35 = bilinear_lift(d13_sq, d15_sq, d35_sq);
+
+    let rho4 = d14_sq - (b24 * b24 / b22 + b34 * b34 / b33);
+    let rho5 = d15_sq - (b25 * b25 / b22 + b35 * b35 / b33);
+
+    let b45_pred = b24 * b25 / b22 + b34 * b35 / b33;
+    let d45_sq_pred = d14_sq + d15_sq - Rat::from_int(2) * b45_pred;
+    let b45_obs = bilinear_lift(d14_sq, d15_sq, d45_sq_obs);
+    let delta45 = b45_obs - b45_pred;
+    let residual_block_det = det2(rho4, delta45, delta45, rho5);
+
+    CmP03Result {
+        b24,
+        b34,
+        b25,
+        b35,
+        rho4,
+        rho5,
+        b45_pred,
+        d45_sq_pred,
+        b45_obs,
+        delta45,
+        residual_block_det,
+    }
+}
+
+/// Exact squared centered round-trip delay `L(m)^2 = 4 * (v^2 m^2 + b^2)` (`T-SR-03`).
+pub fn centered_roundtrip_delay_sq(v: Rat, b: Rat, m: Rat) -> Rat {
+    Rat::from_int(4) * (v * v * m * m + b * b)
+}
+
+/// Inertial bearing at closest approach `t = t_*`: `(0, 1, 0)` (`OP-07`).
+pub fn bearing_inertial_closest() -> [Rat; 3] {
+    [Rat::ZERO, Rat::ONE, Rat::ZERO]
+}
+
+/// Twirled bearing at closest approach `t = t_*` (`s = 0`): `(sin_theta, 0, cos_theta)` (`OP-07`).
+pub fn bearing_twirled_closest(sin_theta: Rat, cos_theta: Rat) -> [Rat; 3] {
+    [sin_theta, Rat::ZERO, cos_theta]
+}
+
+/// Exact 2x2 Kronecker product `a ⊗ b` returning a 4x4 `Rat` matrix.
+pub fn kron2(a: &[[Rat; 2]; 2], b: &[[Rat; 2]; 2]) -> [[Rat; 4]; 4] {
+    let mut out = [[Rat::ZERO; 4]; 4];
+    for i in 0..2 {
+        for j in 0..2 {
+            for k in 0..2 {
+                for l in 0..2 {
+                    out[2 * i + k][2 * j + l] = a[i][j] * b[k][l];
+                }
+            }
+        }
+    }
+    out
+}
+
+/// Exact trace `Tr(a * b)` for 4x4 `Rat` matrices.
+pub fn trace_prod4(a: &[[Rat; 4]; 4], b: &[[Rat; 4]; 4]) -> Rat {
+    let mut sum = Rat::ZERO;
+    for i in 0..4 {
+        for k in 0..4 {
+            sum = sum + a[i][k] * b[k][i];
+        }
+    }
+    sum
+}
+
+/// Exact trace `Tr(a)` for a 4x4 `Rat` matrix.
+pub fn trace4(a: &[[Rat; 4]; 4]) -> Rat {
+    a[0][0] + a[1][1] + a[2][2] + a[3][3]
+}
+
+/// Real symmetric `Y ⊗ Y` matrix over `Rat`: entries `(0,3)=-1, (1,2)=1, (2,1)=1, (3,0)=-1`.
+pub fn y_kron_y() -> [[Rat; 4]; 4] {
+    let z = Rat::ZERO;
+    let p = Rat::ONE;
+    let m = -Rat::ONE;
+    [
+        [z, z, z, m],
+        [z, z, p, z],
+        [z, p, z, z],
+        [m, z, z, z],
+    ]
+}
+
+/// Three-point linear-phase second difference `p1 + p3 - 2*p2` (`OP-09`).
+pub fn phase_second_diff(p1: Rat, p2: Rat, p3: Rat) -> Rat {
+    p1 + p3 - Rat::from_int(2) * p2
+}
+
+/// Return true if `|residual| > 2 * max_step_drift`, rejecting the bounded-drift class (`OP-09`).
+pub fn rejects_bounded_drift(residual: Rat, max_step_drift: Rat) -> bool {
+    residual.abs() > Rat::from_int(2) * max_step_drift
+}
+
+/// Unrestricted drift value reproducing any observed value from a given baseline (`OP-09`).
+pub fn unbounded_drift_fit(target_obs: Rat, baseline: Rat) -> Rat {
+    target_obs - baseline
+}
+
+/// Exact 2x2 integer matrix representing a planar transport holonomy (`OP-10`).
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct Mat2(pub [[i128; 2]; 2]);
+
+impl Mat2 {
+    pub const ID2: Mat2 = Mat2([[1, 0], [0, 1]]);
+    pub const ROT90: Mat2 = Mat2([[0, -1], [1, 0]]);
+
+    pub fn apply(self, v: [i128; 2]) -> [i128; 2] {
+        [
+            self.0[0][0] * v[0] + self.0[0][1] * v[1],
+            self.0[1][0] * v[0] + self.0[1][1] * v[1],
+        ]
+    }
+}
+
+/// Joint one-loop record: transported-direction holonomy and phase in units of `pi / 4` (`OP-10`).
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct OneLoopRecord {
+    pub holonomy: Mat2,
+    pub phase_quarter_pi: i128,
+}
+
+pub fn op10_metric_record() -> OneLoopRecord {
+    OneLoopRecord {
+        holonomy: Mat2::ROT90,
+        phase_quarter_pi: 1,
+    }
+}
+
+pub fn op10_fixed_flat_record() -> OneLoopRecord {
+    OneLoopRecord {
+        holonomy: Mat2::ID2,
+        phase_quarter_pi: 0,
+    }
+}
+
+pub fn op10_flat_with_drift_record(drift_quarter_pi: i128) -> OneLoopRecord {
+    OneLoopRecord {
+        holonomy: Mat2::ID2,
+        phase_quarter_pi: drift_quarter_pi,
+    }
+}
+
+pub fn op10_adjustable_flat_record(q_holonomy: Mat2, q_phase: i128) -> OneLoopRecord {
+    OneLoopRecord {
+        holonomy: q_holonomy,
+        phase_quarter_pi: q_phase,
+    }
+}

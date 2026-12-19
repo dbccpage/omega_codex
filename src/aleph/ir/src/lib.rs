@@ -8,10 +8,11 @@
 //! `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/ComponentBoundary.lean`.
 //! This crate does not score an MDL proxy and does not read Mathlib.
 
-#![forbid(unsafe_code)]
+#![deny(unsafe_code)]
 
 pub mod expr;
 pub mod outcome;
+pub mod store;
 
 #[derive(Clone, PartialEq, Eq, Debug)]
 pub enum Component {

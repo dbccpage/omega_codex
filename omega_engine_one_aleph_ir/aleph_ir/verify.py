@@ -161,6 +161,7 @@ _KIND_TO_CLASS = {
 NAMESPACE = "AlephIRCheck"
 DEFAULT_LEAN = os.path.expanduser(
     "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean")
+PILOT_TOOLCHAIN_VERSION = "4.33.0"
 TOOLCHAIN_LABEL = "toolchain-upgraded"
 
 # Lean keywords that may not appear as an unquoted name component.
@@ -1300,12 +1301,24 @@ def _run_lean(env, args, cwd):
                           timeout=env.timeout)
 
 
+def _toolchain_relation_label(version_line):
+    match = re.search(r"version\s+(\d+\.\d+\.\d+)", version_line)
+    if not match:
+        return "toolchain-unknown"
+    found = match.group(1)
+    if found == PILOT_TOOLCHAIN_VERSION:
+        return "toolchain-matched"
+    def _parse(v):
+        return tuple(int(p) for p in v.split("."))
+    return TOOLCHAIN_LABEL if _parse(found) > _parse(PILOT_TOOLCHAIN_VERSION) else "toolchain-older"
+
+
 def toolchain_string(env):
     proc = _run_lean(env, ["--version"], cwd=None)
     if proc.returncode != 0:
         raise RuntimeError(f"lean --version failed: {proc.stdout[:500]}")
     version = proc.stdout.strip().splitlines()[0]
-    return f"{version} [{TOOLCHAIN_LABEL}]"
+    return f"{version} [{_toolchain_relation_label(version)}]"
 
 
 def _sha256_file(path):
@@ -1465,6 +1478,16 @@ def compute_env_digest(env, toolchain):
                     for i, entry in enumerate(lean_path_entries)]
     libdir = Path(lean_real).parent.parent / "lib" / "lean"
     libdir_exists = libdir.is_dir()
+    if not libdir_exists:
+        try:
+            proc = _run_lean(env, ["--print-libdir"], cwd=None)
+            if proc.returncode == 0:
+                candidate = Path(proc.stdout.strip().splitlines()[0])
+                if candidate.is_dir():
+                    libdir = candidate
+                    libdir_exists = True
+        except (OSError, subprocess.SubprocessError, IndexError):
+            pass
     if libdir_exists:
         search_roots.append({"origin": "compiler-libdir", "entry": None,
                              "resolved": str(libdir)})
@@ -1472,7 +1495,7 @@ def compute_env_digest(env, toolchain):
 
     src_entries = [e for e in os.environ.get("LEAN_SRC_PATH", "").split(os.pathsep)
                    if e]
-    prefix = Path(lean_real).parent.parent
+    prefix = libdir.parent.parent if libdir_exists else Path(lean_real).parent.parent
     source_roots = [resolve_entry(e) for e in src_entries]
     for candidate in (prefix / "src" / "lean", prefix / "src" / "lean" / "lake"):
         if candidate.is_dir():

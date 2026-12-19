@@ -94,10 +94,21 @@ struct StoredNode {
     report_id: Option<usize>,
 }
 
+pub const REPRESENTATION_VERSION: &str = "expr-node-v2";
+pub const OBSERVATION_CONTRACT: &str = "One.AbsorbedExpr/6-ctor";
+pub const DEFAULT_DEMAND: &str = "absorbed-expr-injectivity";
+
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub struct Budget {
     pub max_nodes: Option<usize>,
     pub max_decls: Option<usize>,
+    pub max_input_bytes: Option<usize>,
+    pub max_record_bytes: Option<usize>,
+    pub max_expr_visits: Option<usize>,
+    pub max_expr_depth: Option<usize>,
+    pub max_scalar_bytes: Option<usize>,
+    pub max_output_bytes: Option<usize>,
+    pub max_time_ms: Option<u64>,
 }
 
 impl Budget {
@@ -105,6 +116,105 @@ impl Budget {
         Self {
             max_nodes: None,
             max_decls: None,
+            max_input_bytes: None,
+            max_record_bytes: None,
+            max_expr_visits: None,
+            max_expr_depth: None,
+            max_scalar_bytes: None,
+            max_output_bytes: None,
+            max_time_ms: None,
+        }
+    }
+}
+
+pub(crate) fn parse_json_bounded(s: &str, max_depth: usize) -> Result<Value, String> {
+    let mut depth: usize = 0;
+    let mut in_str = false;
+    let mut esc = false;
+    for b in s.bytes() {
+        if in_str {
+            if esc {
+                esc = false;
+            } else if b == b'\\' {
+                esc = true;
+            } else if b == b'"' {
+                in_str = false;
+            }
+            continue;
+        }
+        match b {
+            b'"' => in_str = true,
+            b'[' | b'{' => {
+                depth += 1;
+                if depth > max_depth {
+                    return Err(format!("JSON nesting depth exceeded limit {max_depth}"));
+                }
+            }
+            b']' | b'}' => depth = depth.saturating_sub(1),
+            _ => {}
+        }
+    }
+    let mut de = serde_json::Deserializer::from_str(s);
+    de.disable_recursion_limit();
+    let val = Value::deserialize(&mut de).map_err(|e| e.to_string())?;
+    de.end().map_err(|e| e.to_string())?;
+    Ok(val)
+}
+
+/// Pre-allocation bounded line read result.
+pub(crate) enum LineRead {
+    Eof,
+    Line(()),
+    TooLong(usize),
+}
+
+/// Read up to one LF-terminated line without allocating beyond `max_record_bytes`.
+pub(crate) fn read_bounded_line<R: BufRead>(
+    reader: &mut R,
+    buf: &mut Vec<u8>,
+    max_record_bytes: Option<usize>,
+) -> std::io::Result<LineRead> {
+    buf.clear();
+    loop {
+        let avail = reader.fill_buf()?;
+        if avail.is_empty() {
+            return if buf.is_empty() {
+                Ok(LineRead::Eof)
+            } else {
+                Ok(LineRead::Line(()))
+            };
+        }
+        if let Some(pos) = avail.iter().position(|&b| b == b'\n') {
+            let chunk = &avail[..=pos];
+            let new_len = buf.len().saturating_add(chunk.len());
+            if let Some(limit) = max_record_bytes {
+                // Exclude trailing \n / \r\n from logical record length.
+                let mut content_len = new_len.saturating_sub(1);
+                if pos > 0 && avail[pos - 1] == b'\r' {
+                    content_len = content_len.saturating_sub(1);
+                } else if pos == 0 && buf.last() == Some(&b'\r') {
+                    content_len = content_len.saturating_sub(1);
+                }
+                if content_len > limit {
+                    reader.consume(pos + 1);
+                    return Ok(LineRead::TooLong(content_len));
+                }
+            }
+            buf.extend_from_slice(chunk);
+            reader.consume(pos + 1);
+            return Ok(LineRead::Line(()));
+        } else {
+            let n = avail.len();
+            let new_len = buf.len().saturating_add(n);
+            if let Some(limit) = max_record_bytes {
+                // Wait for trailing newline only if within limit + 1 (for \r).
+                if new_len > limit.saturating_add(1) {
+                    reader.consume(n);
+                    return Ok(LineRead::TooLong(new_len));
+                }
+            }
+            buf.extend_from_slice(avail);
+            reader.consume(n);
         }
     }
 }
@@ -222,21 +332,71 @@ impl ExprInterner {
         self.nodes.get(nid).and_then(|n| n.report_id)
     }
 
+    pub fn node_id_by_key(&self, key: &str) -> Option<usize> {
+        self.by_key.get(key).copied()
+    }
+
+    pub fn node_children(&self, nid: usize) -> Option<&[usize]> {
+        self.nodes.get(nid).map(|n| n.shape.children.as_slice())
+    }
+
+    pub fn node_wire_parts(&self, nid: usize) -> Option<(&str, &[String], &[usize], Vec<String>)> {
+        let node = self.nodes.get(nid)?;
+        let child_keys = node
+            .shape
+            .children
+            .iter()
+            .map(|&cid| self.nodes[cid].key.clone())
+            .collect();
+        Some((
+            node.shape.tag.as_str(),
+            node.shape.scalars.as_slice(),
+            node.shape.child_pos.as_slice(),
+            child_keys,
+        ))
+    }
+
+    pub fn node_shapes_equal(&self, left: usize, right: usize) -> bool {
+        match (self.nodes.get(left), self.nodes.get(right)) {
+            (Some(l), Some(r)) => l.shape == r.shape,
+            _ => false,
+        }
+    }
+
+    pub fn node_view_wire(&self, nid: usize) -> Option<String> {
+        let node = self.nodes.get(nid)?;
+        let child_reports: Vec<Option<usize>> = node
+            .shape
+            .children
+            .iter()
+            .map(|&cid| self.nodes[cid].report_id)
+            .collect();
+        observe_view(&node.shape, &child_reports)
+    }
+
     pub fn obstructed_report_count(&self) -> usize {
         self.fibers.values().filter(|ids| ids.len() > 1).count()
     }
 
-    /// Deterministic first `One.AbsorbedExpr` fiber collision witness.
-    pub fn first_obstruction(&self) -> Option<ObstructionWitness> {
+    /// Deterministic first `One.AbsorbedExpr` fiber collision witness, bound
+    /// to stable content keys and the supplied corpus digest.
+    pub fn first_obstruction(&self, input_digest: &str) -> Option<ObstructionWitness> {
         for (&report_id, ids) in &self.fibers {
             if ids.len() > 1 {
                 let left = ids[0];
                 let right = ids[ids.len() - 1];
                 return Some(ObstructionWitness {
                     kind: "absorbed-expr-fiber-collision".to_owned(),
+                    obstruction_class: "structural-fiber-collision".to_owned(),
+                    input_digest: input_digest.to_owned(),
+                    representation_version: REPRESENTATION_VERSION.to_owned(),
+                    observation_contract: OBSERVATION_CONTRACT.to_owned(),
+                    demand: DEFAULT_DEMAND.to_owned(),
                     report_id,
                     left_node_id: left,
                     right_node_id: right,
+                    left_node_key: self.nodes[left].key.clone(),
+                    right_node_key: self.nodes[right].key.clone(),
                     fiber_size: ids.len(),
                     detail: format!(
                         "One.AbsorbedExpr report {report_id} collides across {} exact expression nodes",
@@ -248,9 +408,52 @@ impl ExprInterner {
         None
     }
 
-    /// Intern one exported expression tree. Returns `Err(RefusalReason)` on
-    /// malformed shape, content-key collision, or node budget exhaustion.
+    /// Intern one exported expression tree with explicit node, visit, and depth bounds.
     pub fn intern(&mut self, tree: &Value, max_nodes: Option<usize>) -> Result<usize, InternStop> {
+        self.intern_bounded(tree, max_nodes, None, None, 0)
+    }
+
+    /// Intern one exported expression tree with full traversal and depth bounds.
+    pub fn intern_bounded(
+        &mut self,
+        tree: &Value,
+        max_nodes: Option<usize>,
+        max_expr_visits: Option<usize>,
+        max_expr_depth: Option<usize>,
+        depth: usize,
+    ) -> Result<usize, InternStop> {
+        self.intern_with_budget(tree, &Budget {
+            max_nodes,
+            max_expr_visits,
+            max_expr_depth,
+            ..Budget::unbounded()
+        }, None, depth)
+    }
+
+    /// Intern one exported expression tree enforcing cooperative node, visit,
+    /// depth, scalar-byte, and elapsed-time bounds inside single-record recursion.
+    pub fn intern_with_budget(
+        &mut self,
+        tree: &Value,
+        budget: &Budget,
+        started: Option<Instant>,
+        depth: usize,
+    ) -> Result<usize, InternStop> {
+        if let (Some(limit_ms), Some(t0)) = (budget.max_time_ms, started) {
+            if t0.elapsed().as_millis() as u64 >= limit_ms {
+                return Err(InternStop::BudgetHit("max_time_ms", limit_ms));
+            }
+        }
+        if let Some(limit) = budget.max_expr_depth {
+            if depth > limit {
+                return Err(InternStop::BudgetHit("max_expr_depth", limit as u64));
+            }
+        }
+        if let Some(limit) = budget.max_expr_visits {
+            if self.total_visits >= limit {
+                return Err(InternStop::BudgetHit("max_expr_visits", limit as u64));
+            }
+        }
         self.total_visits += 1;
         let arr = match tree.as_array() {
             Some(a) if !a.is_empty() => a,
@@ -290,7 +493,13 @@ impl ExprInterner {
         let mut scalars = Vec::with_capacity(arr.len().saturating_sub(1 + child_pos.len()));
         for (i, part) in arr.iter().enumerate().skip(1) {
             if !child_pos.contains(&i) {
-                scalars.push(canonical_json(part));
+                let s = canonical_json(part);
+                if let Some(limit) = budget.max_scalar_bytes {
+                    if s.len() > limit {
+                        return Err(InternStop::BudgetHit("max_scalar_bytes", limit as u64));
+                    }
+                }
+                scalars.push(s);
             }
         }
         let mut children = Vec::with_capacity(child_pos.len());
@@ -301,7 +510,12 @@ impl ExprInterner {
                     detail: format!("tag {tag:?} missing child at position {pos}"),
                 }));
             }
-            children.push(self.intern(&arr[pos], max_nodes)?);
+            children.push(self.intern_with_budget(
+                &arr[pos],
+                budget,
+                started,
+                depth + 1,
+            )?);
         }
 
         let shape = NodeShape {
@@ -313,9 +527,9 @@ impl ExprInterner {
         if let Some(&existing) = self.by_shape.get(&shape) {
             return Ok(existing);
         }
-        if let Some(limit) = max_nodes {
+        if let Some(limit) = budget.max_nodes {
             if self.nodes.len() >= limit {
-                return Err(InternStop::BudgetHit(limit));
+                return Err(InternStop::BudgetHit("max_nodes", limit as u64));
             }
         }
 
@@ -426,7 +640,7 @@ impl ExprInterner {
 #[derive(Debug)]
 pub enum InternStop {
     Refused(RefusalReason),
-    BudgetHit(usize),
+    BudgetHit(&'static str, u64),
 }
 
 /// Summary report emitted by `analyze_jsonl`.
@@ -452,7 +666,7 @@ pub struct DagStatsReport {
 /// Stream ExportIR JSONL, hash-cons all type/body trees, verify exact
 /// reconstruction of every root, and compute partial `One.AbsorbedExpr` fiber stats.
 pub fn analyze_jsonl<R: BufRead>(
-    reader: R,
+    mut reader: R,
     budget: Budget,
     check_view_injective: bool,
     emit_node_keys: bool,
@@ -466,10 +680,67 @@ pub fn analyze_jsonl<R: BufRead>(
     let mut duplicate_identities: Vec<String> = Vec::new();
     let mut root_keys: Vec<Option<String>> = Vec::new();
     let mut reconstruction_failures: usize = 0;
+    let mut input_bytes_read: usize = 0;
+    let mut input_hasher = Sha256::new();
+    let mut line_buf: Vec<u8> = Vec::new();
+    let mut line_idx: usize = 0;
 
-    for (line_idx, line_res) in reader.lines().enumerate() {
-        let line = line_res
+    loop {
+        if let Some(limit_ms) = budget.max_time_ms {
+            let elapsed_ms = started.elapsed().as_millis() as u64;
+            if elapsed_ms >= limit_ms {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_time_ms".to_owned(),
+                    limit: limit_ms,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: declarations,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms,
+                }));
+            }
+        }
+        let read_res = read_bounded_line(&mut reader, &mut line_buf, budget.max_record_bytes)
             .map_err(|e| EngineError::new("io-error", format!("line {}: {e}", line_idx + 1)))?;
+        line_idx += 1;
+        match read_res {
+            LineRead::Eof => break,
+            LineRead::TooLong(seen_len) => {
+                input_bytes_read = input_bytes_read.saturating_add(seen_len);
+                let limit = budget.max_record_bytes.unwrap_or(0) as u64;
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_record_bytes".to_owned(),
+                    limit,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: declarations,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+            LineRead::Line(()) => {}
+        }
+        input_bytes_read = input_bytes_read.saturating_add(line_buf.len());
+        input_hasher.update(&line_buf);
+        if let Some(limit) = budget.max_input_bytes {
+            if input_bytes_read > limit {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_input_bytes".to_owned(),
+                    limit: limit as u64,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: declarations,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+        }
+        let line = std::str::from_utf8(&line_buf).map_err(|e| {
+            EngineError::new("invalid-utf8", format!("line {}: {e}", line_idx))
+        })?;
         let trimmed = line.trim();
         if trimmed.is_empty() {
             continue;
@@ -478,15 +749,19 @@ pub fn analyze_jsonl<R: BufRead>(
             if declarations >= limit {
                 return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
                     budget_kind: "max_decls".to_owned(),
-                    limit,
+                    limit: limit as u64,
+                    counted_as: "completed".to_owned(),
                     declarations_processed: declarations,
                     total_expr_nodes: interner.total_visits(),
                     unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms: started.elapsed().as_millis() as u64,
                 }));
             }
         }
-        let row: Value = serde_json::from_str(trimmed).map_err(|e| {
-            EngineError::new("malformed-json", format!("line {}: {e}", line_idx + 1))
+        let json_limit = budget.max_expr_depth.map(|d| d.saturating_add(16)).unwrap_or(2048);
+        let row: Value = parse_json_bounded(trimmed, json_limit).map_err(|e| {
+            EngineError::new("malformed-json", format!("line {}: {e}", line_idx))
         })?;
         let obj = row.as_object().ok_or_else(|| {
             EngineError::new(
@@ -526,16 +801,19 @@ pub fn analyze_jsonl<R: BufRead>(
             duplicate_identities.push(format!("{module}::{name}"));
         }
 
-        let tid = match interner.intern(type_tree, budget.max_nodes) {
+        let tid = match interner.intern_with_budget(type_tree, &budget, Some(started), 0) {
             Ok(id) => id,
             Err(InternStop::Refused(reason)) => return Ok(MathematicalOutcome::Refused(reason)),
-            Err(InternStop::BudgetHit(limit)) => {
+            Err(InternStop::BudgetHit(kind, limit)) => {
                 return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                    budget_kind: "max_nodes".to_owned(),
+                    budget_kind: kind.to_owned(),
                     limit,
+                    counted_as: "attempted".to_owned(),
                     declarations_processed: declarations,
                     total_expr_nodes: interner.total_visits(),
                     unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read,
+                    elapsed_ms: started.elapsed().as_millis() as u64,
                 }));
             }
         };
@@ -546,16 +824,19 @@ pub fn analyze_jsonl<R: BufRead>(
         let type_key = interner.node_key(tid).map(str::to_owned);
 
         let body_key = if let Some(bt) = body_tree {
-            let bid = match interner.intern(bt, budget.max_nodes) {
+            let bid = match interner.intern_with_budget(bt, &budget, Some(started), 0) {
                 Ok(id) => id,
                 Err(InternStop::Refused(reason)) => return Ok(MathematicalOutcome::Refused(reason)),
-                Err(InternStop::BudgetHit(limit)) => {
+                Err(InternStop::BudgetHit(kind, limit)) => {
                     return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                        budget_kind: "max_nodes".to_owned(),
+                        budget_kind: kind.to_owned(),
                         limit,
+                        counted_as: "attempted".to_owned(),
                         declarations_processed: declarations,
                         total_expr_nodes: interner.total_visits(),
                         unique_dag_nodes: interner.unique_nodes(),
+                        input_bytes_read,
+                        elapsed_ms: started.elapsed().as_millis() as u64,
                     }));
                 }
             };
@@ -598,7 +879,14 @@ pub fn analyze_jsonl<R: BufRead>(
         }));
     }
 
-    let witness = interner.first_obstruction();
+    let input_digest_bytes = input_hasher.finalize();
+    let mut input_digest = String::with_capacity(7 + 64);
+    input_digest.push_str("sha256:");
+    for byte in input_digest_bytes {
+        use std::fmt::Write;
+        let _ = write!(&mut input_digest, "{byte:02x}");
+    }
+    let witness = interner.first_obstruction(&input_digest);
     if check_view_injective {
         if let Some(w) = witness {
             return Ok(MathematicalOutcome::Obstructed(w));
@@ -613,7 +901,7 @@ pub fn analyze_jsonl<R: BufRead>(
         None
     };
 
-    Ok(MathematicalOutcome::Accepted(DagStatsReport {
+    let report = DagStatsReport {
         declarations,
         with_body,
         kinds,
@@ -628,6 +916,218 @@ pub fn analyze_jsonl<R: BufRead>(
         root_keys_sha256,
         elapsed_us: started.elapsed().as_micros(),
         node_keys,
+    };
+    if let Some(limit) = budget.max_output_bytes {
+        let encoded_len = serde_json::to_vec(&report).map(|v| v.len()).unwrap_or(usize::MAX);
+        if encoded_len > limit {
+            return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                budget_kind: "max_output_bytes".to_owned(),
+                limit: limit as u64,
+                counted_as: "completed".to_owned(),
+                declarations_processed: declarations,
+                total_expr_nodes: interner.total_visits(),
+                unique_dag_nodes: interner.unique_nodes(),
+                input_bytes_read,
+                elapsed_ms: started.elapsed().as_millis() as u64,
+            }));
+        }
+    }
+    Ok(MathematicalOutcome::Accepted(report))
+}
+
+/// Receipt emitted by independent replay of a structural fiber-collision witness.
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct WitnessVerificationReceipt {
+    pub status: String,
+    pub establishes: String,
+    pub proves_mathematical_inequivalence: bool,
+    pub input_digest: String,
+    pub representation_version: String,
+    pub observation_contract: String,
+    pub demand: String,
+    pub left_node_key: String,
+    pub right_node_key: String,
+    pub shared_observation_wire: String,
+    pub checked_declarations: usize,
+}
+
+/// Independently replay and verify an `ObstructionWitness` against a raw JSONL corpus.
+///
+/// Establishes only: `input_digest` matches, contracts match, both content-keyed
+/// expressions exist in the corpus with distinct shapes, and both map to the same
+/// `One.AbsorbedExpr` observation report. Does NOT establish mathematical inequivalence.
+pub fn verify_witness<R: BufRead>(
+    mut reader: R,
+    witness: &ObstructionWitness,
+    budget: Budget,
+) -> EngineResult<WitnessVerificationReceipt> {
+    if witness.representation_version != REPRESENTATION_VERSION {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "representation-mismatch".to_owned(),
+            detail: format!(
+                "expected {REPRESENTATION_VERSION}, got {}",
+                witness.representation_version
+            ),
+        }));
+    }
+    if witness.observation_contract != OBSERVATION_CONTRACT {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "contract-mismatch".to_owned(),
+            detail: format!(
+                "expected {OBSERVATION_CONTRACT}, got {}",
+                witness.observation_contract
+            ),
+        }));
+    }
+    if witness.demand != DEFAULT_DEMAND {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "demand-mismatch".to_owned(),
+            detail: format!("expected {DEFAULT_DEMAND}, got {}", witness.demand),
+        }));
+    }
+    if witness.left_node_key == witness.right_node_key {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "identical-expression-keys".to_owned(),
+            detail: format!(
+                "left and right node keys are identical: {}",
+                witness.left_node_key
+            ),
+        }));
+    }
+
+    let started = Instant::now();
+    let mut interner = ExprInterner::new();
+    let mut hasher = Sha256::new();
+    let mut buf: Vec<u8> = Vec::new();
+    let mut input_bytes_read: usize = 0;
+    let mut declarations: usize = 0;
+
+    loop {
+        match read_bounded_line(&mut reader, &mut buf, budget.max_record_bytes)
+            .map_err(|e| EngineError::new("io-error", e.to_string()))?
+        {
+            LineRead::Eof => break,
+            LineRead::TooLong(seen_len) => {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_record_bytes".to_owned(),
+                    limit: budget.max_record_bytes.unwrap_or(0) as u64,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: declarations,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read: input_bytes_read.saturating_add(seen_len),
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+            LineRead::Line(()) => {}
+        }
+        input_bytes_read = input_bytes_read.saturating_add(buf.len());
+        hasher.update(&buf);
+        let line = std::str::from_utf8(&buf)
+            .map_err(|e| EngineError::new("invalid-utf8", e.to_string()))?;
+        let trimmed = line.trim();
+        if trimmed.is_empty() {
+            continue;
+        }
+        let row: Value = serde_json::from_str(trimmed)
+            .map_err(|e| EngineError::new("malformed-json", e.to_string()))?;
+        let obj = row
+            .as_object()
+            .ok_or_else(|| EngineError::new("malformed-record", "expected JSON object"))?;
+        let type_tree = obj
+            .get("type_tree")
+            .ok_or_else(|| EngineError::new("malformed-record", "missing type_tree"))?;
+        if let Err(InternStop::Refused(r)) =
+            interner.intern_with_budget(type_tree, &budget, Some(started), 0)
+        {
+            return Ok(MathematicalOutcome::Refused(r));
+        }
+        if let Some(bt) = obj.get("body_tree").filter(|v| !v.is_null()) {
+            if let Err(InternStop::Refused(r)) =
+                interner.intern_with_budget(bt, &budget, Some(started), 0)
+            {
+                return Ok(MathematicalOutcome::Refused(r));
+            }
+        }
+        declarations += 1;
+    }
+
+    let mut actual_digest = String::with_capacity(7 + 64);
+    actual_digest.push_str("sha256:");
+    for b in hasher.finalize() {
+        use std::fmt::Write;
+        let _ = write!(&mut actual_digest, "{b:02x}");
+    }
+    if actual_digest != witness.input_digest {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "input-digest-mismatch".to_owned(),
+            detail: format!("witness expected {}, got {actual_digest}", witness.input_digest),
+        }));
+    }
+    let left_id = match interner.node_id_by_key(&witness.left_node_key) {
+        Some(id) => id,
+        None => {
+            return Ok(MathematicalOutcome::Refused(RefusalReason {
+                code: "missing-node-key".to_owned(),
+                detail: format!("left_node_key not found in corpus: {}", witness.left_node_key),
+            }));
+        }
+    };
+    let right_id = match interner.node_id_by_key(&witness.right_node_key) {
+        Some(id) => id,
+        None => {
+            return Ok(MathematicalOutcome::Refused(RefusalReason {
+                code: "missing-node-key".to_owned(),
+                detail: format!("right_node_key not found in corpus: {}", witness.right_node_key),
+            }));
+        }
+    };
+    if interner.node_shapes_equal(left_id, right_id) {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "identical-expression-structure".to_owned(),
+            detail: "left and right expressions have identical structure".to_owned(),
+        }));
+    }
+    let left_view = match interner.node_view_wire(left_id) {
+        Some(v) => v,
+        None => {
+            return Ok(MathematicalOutcome::Refused(RefusalReason {
+                code: "missing-observation-report".to_owned(),
+                detail: "left expression has no One.AbsorbedExpr report".to_owned(),
+            }));
+        }
+    };
+    let right_view = match interner.node_view_wire(right_id) {
+        Some(v) => v,
+        None => {
+            return Ok(MathematicalOutcome::Refused(RefusalReason {
+                code: "missing-observation-report".to_owned(),
+                detail: "right expression has no One.AbsorbedExpr report".to_owned(),
+            }));
+        }
+    };
+    if left_view != right_view {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "distinct-observation-reports".to_owned(),
+            detail: format!("left report {left_view} != right report {right_view}"),
+        }));
+    }
+    // Verify round-trip reconstruction of both witnessed expressions.
+    let _ = interner.reconstruct(left_id)?;
+    let _ = interner.reconstruct(right_id)?;
+
+    Ok(MathematicalOutcome::Accepted(WitnessVerificationReceipt {
+        status: "verified".to_owned(),
+        establishes: "structural-fiber-collision-only".to_owned(),
+        proves_mathematical_inequivalence: false,
+        input_digest: actual_digest,
+        representation_version: witness.representation_version.clone(),
+        observation_contract: witness.observation_contract.clone(),
+        demand: witness.demand.clone(),
+        left_node_key: witness.left_node_key.clone(),
+        right_node_key: witness.right_node_key.clone(),
+        shared_observation_wire: left_view,
+        checked_declarations: declarations,
     }))
 }
 
@@ -706,7 +1206,7 @@ mod tests {
             Cursor::new(line),
             Budget {
                 max_nodes: Some(2),
-                max_decls: None,
+                ..Budget::unbounded()
             },
             false,
             false,
@@ -719,6 +1219,48 @@ mod tests {
                 unique_dag_nodes: 2,
                 ..
             })
+        ));
+    }
+
+    #[test]
+    fn repeated_identical_subterms_hit_max_expr_visits_and_deep_nesting_hits_depth() {
+        let line = r#"{"module":"M","name":"r","kind":"def","type_tree":["@",["@",["sort",["0"]],["sort",["0"]]],["@",["sort",["0"]],["sort",["0"]]]],"body_tree":null}"#;
+        let visits_out = analyze_jsonl(
+            Cursor::new(line),
+            Budget {
+                max_expr_visits: Some(3),
+                ..Budget::unbounded()
+            },
+            false,
+            false,
+        )
+        .expect("no engine error");
+        assert!(matches!(
+            visits_out,
+            MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                ref budget_kind,
+                limit: 3,
+                ..
+            }) if budget_kind == "max_expr_visits"
+        ));
+
+        let depth_out = analyze_jsonl(
+            Cursor::new(line),
+            Budget {
+                max_expr_depth: Some(1),
+                ..Budget::unbounded()
+            },
+            false,
+            false,
+        )
+        .expect("no engine error");
+        assert!(matches!(
+            depth_out,
+            MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                ref budget_kind,
+                limit: 1,
+                ..
+            }) if budget_kind == "max_expr_depth"
         ));
     }
 
@@ -741,5 +1283,150 @@ mod tests {
         let out = analyze_jsonl(Cursor::new(bool_bvar), Budget::unbounded(), false, false)
             .expect("no engine error");
         assert!(matches!(out, MathematicalOutcome::Refused(r) if r.code == "malformed-expr"));
+    }
+
+    #[test]
+    fn witness_verification_accepts_valid_and_rejects_tampered_inputs() {
+        let corpus = concat!(
+            r#"{"module":"M","name":"a","kind":"def","level_params":["u"],"type_tree":["c",[null,"Eq"],[["u",0]]],"body_tree":null}"#,
+            "\n",
+            r#"{"module":"M","name":"b","kind":"def","level_params":["u"],"type_tree":["c",[null,"Eq"],[["s",["u",0]]]],"body_tree":null}"#,
+            "\n"
+        );
+        let witness = match analyze_jsonl(Cursor::new(corpus), Budget::unbounded(), true, false)
+            .expect("no engine error")
+        {
+            MathematicalOutcome::Obstructed(w) => w,
+            other => panic!("expected obstructed, got {other:?}"),
+        };
+
+        // Valid replay
+        match verify_witness(Cursor::new(corpus), &witness, Budget::unbounded())
+            .expect("no engine error")
+        {
+            MathematicalOutcome::Accepted(receipt) => {
+                assert_eq!(receipt.status, "verified");
+                assert_eq!(receipt.establishes, "structural-fiber-collision-only");
+                assert!(!receipt.proves_mathematical_inequivalence);
+                assert_eq!(receipt.checked_declarations, 2);
+            }
+            other => panic!("expected accepted witness verification, got {other:?}"),
+        }
+
+        // Altered corpus digest
+        let altered = format!("{corpus}\n");
+        let out = verify_witness(Cursor::new(altered), &witness, Budget::unbounded())
+            .expect("no engine error");
+        assert!(matches!(out, MathematicalOutcome::Refused(r) if r.code == "input-digest-mismatch"));
+
+        // Altered contract
+        let mut bad_contract = witness.clone();
+        bad_contract.observation_contract = "wrong".to_owned();
+        let out = verify_witness(Cursor::new(corpus), &bad_contract, Budget::unbounded())
+            .expect("no engine error");
+        assert!(matches!(out, MathematicalOutcome::Refused(r) if r.code == "contract-mismatch"));
+
+        // Identical expression keys
+        let mut same_keys = witness.clone();
+        same_keys.right_node_key = same_keys.left_node_key.clone();
+        let out = verify_witness(Cursor::new(corpus), &same_keys, Budget::unbounded())
+            .expect("no engine error");
+        assert!(
+            matches!(out, MathematicalOutcome::Refused(r) if r.code == "identical-expression-keys")
+        );
+
+        // Missing expression key
+        let mut missing_key = witness.clone();
+        missing_key.right_node_key = "deadbeef".to_owned();
+        let out = verify_witness(Cursor::new(corpus), &missing_key, Budget::unbounded())
+            .expect("no engine error");
+        assert!(matches!(out, MathematicalOutcome::Refused(r) if r.code == "missing-node-key"));
+    }
+
+    #[test]
+    fn oversized_record_large_scalar_output_budget_and_single_record_timeout() {
+        let big_str = "x".repeat(200);
+        let line = format!(
+            r#"{{"module":"M","name":"s","kind":"def","type_tree":["str","{big_str}"],"body_tree":null}}"#
+        );
+        // Oversized record caught before allocating the whole line
+        let out_rec = analyze_jsonl(
+            Cursor::new(&line),
+            Budget {
+                max_record_bytes: Some(32),
+                ..Budget::unbounded()
+            },
+            false,
+            false,
+        )
+        .expect("no engine error");
+        assert!(matches!(
+            out_rec,
+            MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                ref budget_kind,
+                limit: 32,
+                ..
+            }) if budget_kind == "max_record_bytes"
+        ));
+
+        // Large scalar payload rejected during interning
+        let out_scalar = analyze_jsonl(
+            Cursor::new(&line),
+            Budget {
+                max_scalar_bytes: Some(16),
+                ..Budget::unbounded()
+            },
+            false,
+            false,
+        )
+        .expect("no engine error");
+        assert!(matches!(
+            out_scalar,
+            MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                ref budget_kind,
+                limit: 16,
+                ..
+            }) if budget_kind == "max_scalar_bytes"
+        ));
+
+        // Output budget exceeded
+        let out_bytes = analyze_jsonl(
+            Cursor::new(&line),
+            Budget {
+                max_output_bytes: Some(16),
+                ..Budget::unbounded()
+            },
+            false,
+            true,
+        )
+        .expect("no engine error");
+        assert!(matches!(
+            out_bytes,
+            MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                ref budget_kind,
+                limit: 16,
+                ..
+            }) if budget_kind == "max_output_bytes"
+        ));
+
+        // Time exhaustion on single record (0ms cooperative bound)
+        let out_time = analyze_jsonl(
+            Cursor::new(&line),
+            Budget {
+                max_time_ms: Some(0),
+                ..Budget::unbounded()
+            },
+            false,
+            false,
+        )
+        .expect("no engine error");
+        assert!(matches!(
+            out_time,
+            MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                ref budget_kind,
+                limit: 0,
+                ..
+            }) if budget_kind == "max_time_ms"
+        ));
     }
 }
