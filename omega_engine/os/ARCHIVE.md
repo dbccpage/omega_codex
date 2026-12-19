@@ -6,8 +6,12 @@ decision worth recovering. Line references are to
 `omega_engine/os/mergedpython.py` at main
 `d3e0726a8d1c272a0f560a0513f7f22af3bb5121` unless marked (md) for
 `mergedmarkdown.md`. The merged files themselves are untouched and remain
-the primary source; this archive is an index into them, not a copy.
-Nothing here is implemented in `OS.lean` unless stated.
+the primary source; this archive is an index into them, not a copy and
+not a demonstrated replacement for them. Do not delete the merged
+sources on the strength of this archive or of `OS.lean`; retirement
+requires the displaced contracts below to be migrated and verified in
+their destination subsystems first. Nothing here is implemented in
+`OS.lean` unless stated.
 
 ## Ownership rule (the decision everything else follows)
 

@@ -262,10 +262,15 @@ obstruction cannot merge); five independent capability facets with
 availability = all observed-true; bounded FIFO with no eviction;
 cancellation distinct from failure and monotonic once requested;
 status-unknown distinct from failure and recoverable; executor success
-entering `verifying` only; completion only via an independent verifier
-distinct from the executor, bound to the exact execution record;
-receipts that carry `AuthorityEffect.none` and verify only when bound
-to the exact task record. Everything else above was displaced,
+entering `verifying` only; completion only via a verifier numerically
+distinct from the executor, naming the exact execution attempt
+(modeled seat separation, not established independence or content
+binding); receipts that carry `AuthorityEffect.none` and pass an
+internal-consistency check only when bound to the modeled task record
+(not independent verification). Repair pass R01–R04 added the
+`Task.WellFormed` invariant with preservation proofs, attempt
+identity, snapshot-consistency refusal, and duplicate-refusing queue
+well-formedness; see STATUS.md. Everything else above was displaced,
 deferred, externalized, or forgotten — with its knowledge in
 `ARCHIVE.md`, and the original merged files untouched.
 
