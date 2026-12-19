@@ -5,7 +5,10 @@ merge, no deletions. Every change in this repair is a downgrade or a fence;
 no status was upgraded anywhere.
 
 Scripted audit: `check_crosswalk_reconciliation.py` in this directory
-(fail-closed; negative control below). Input TSV:
+(fail-closed; negative controls in §6). The authoritative definition of
+`PROMOTED` is `PROMOTION_POLICY.md` in this directory (**PROMOTED = 26
+rows**, neither 0 nor 28); the checker parses its machine-readable
+identity block rather than hard-coding the count. Input TSV:
 `fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv`, 1175 rows,
 14 columns. Relation/verification are separate fields throughout; a
 correspondence claim is never promoted by the shape of its row.
@@ -40,6 +43,11 @@ COUNTERMODEL 13. Verified: PROVED 439 · BLOCKED 360 · CHECKED 171 ·
 ASSUMED 109 · CONJECTURE 89 · REFUTED 7.
 
 ## 2. PROMOTED: 26, neither 0 nor 28; C09 included
+
+Authoritative definition, criteria, excluded near-misses, and the
+enumerated 26 identities: `PROMOTION_POLICY.md`. This section is the
+recomputation record; if the two ever disagree, the policy and the TSV
+rows it enumerates govern and this text is corrected.
 
 The PR body says "PROMOTED 0 deliberate"; the inherited crosswalk said 28.
 Both are wrong against the staged tree. Recomputed: **26 PROMOTED rows**,
@@ -112,13 +120,22 @@ WitnessExtraction → FiberDescentClassifier (110); head pin
 (44 occurrences; pin update only, no TSV status changed — the BLOCKED /
 unverified fences those rows carry remain true at `a209d5c4`).
 
-Not staged here, still stale on the PR and owed by whoever owns the census
-surface: `FINAL_CENSUS_C.md` still reports PROMOTED 28, PROVED 444,
+Repair 2 additionally stages the 020 and 080 snippets (absent from the
+Repair A stage copy; brought in byte-identical to the
+`po_aleph_complete/stage` copies, then header-only edits): all eight
+snippet headers now cite audited head `a209d5c4` and base main
+`3deaf5d7118b78a2363fbbbf427c6af3741238d1`, carry the authoritative
+PROMOTED=26 policy line with the snippet's own promoted-row count
+(020: 0 · 030: 0 · 040: 0 · 050: 3 · 060: 19 · 070: 0 · 080: 0 · 110: 4;
+sum 26), and contain no stale `81b193e2` pin. No snippet table row was
+changed by Repair 2.
+
+Still not in this stage, stale on the PR and owed by whoever owns the
+census surface: `FINAL_CENSUS_C.md` still reports PROMOTED 28, PROVED 444,
 EXISTING_OWNER 65, CONDITIONAL 278, INVALID 232, BLOCKED 129/355 and head
 `81b193e2`; `CROSSWALK_AUDIT_COMPLETE.md` / `ABSORPTION_AUDIT.md` carry the
-`81b193e2` pin. The corrected counts are §1–2 above. The 020 and 080
-snippets needed no status fix and were not staged (their `81b193e2` header
-pin is likewise stale).
+`81b193e2` pin. Per `PROMOTION_POLICY.md` those texts are superseded on
+PROMOTED and are to be corrected to §1–2 above, not cited against them.
 
 ## 5. Remaining obligations
 
@@ -128,5 +145,43 @@ pin is likewise stale).
 2. Confirm owners for the candidate/TBD mass and name destination
    declarations before any transfer/retirement; 301 DISCHARGED fragments
    still live in Discovery (transfer pending, deletion is Jeremy's call).
-3. Correct the PR body headline (§1) and "PROMOTED 0" → 26 (§2).
+3. Correct the PR body headline (§1) and "PROMOTED 0" → 26 (§2, policy in
+   `PROMOTION_POLICY.md`); a replacement draft is staged for the parent as
+   `PR_DESCRIPTION_REPAIR2.md` (not a repo file).
 4. Aggregate build + `pr-fast` repair: see `BUILD_RECEIPT_REPAIR.md`.
+
+## 6. Repair 2: checker uniqueness (duplicate/missing identities)
+
+The Repair A checker keyed snippet expectations in a dict (a duplicate
+key silently overwrote) and accepted a bare snippet row count of 255.
+That combination is unsound: duplicating snippet row 110 `C01` over
+`C02` preserves the count, and the old checker exits 0 on that fixture
+(verified). The Repair 2 checker therefore performs, in addition to all
+Repair A checks:
+
+- explicit duplicate-key detection on TSV identities
+  `(source_path, claim_id)` over all 1175 rows (duplicates named with
+  counts, never overwritten);
+- set equality, both directions, between the policy block's 26 promoted
+  identities and the TSV's `PROMOTED` identities, with duplicate
+  detection on each side separately;
+- set equality, both directions, between the 255 expected snippet claim
+  identities (217 atlas `(family, claim_id)` + 38 owner `claim_id`,
+  derived from the TSV) and the observed snippet table identities;
+- snippet-family set equality (exactly 020/030/040/050/060/070/080/110)
+  and per-header pin/policy/count checks (§4).
+
+Negative controls (each a mutated copy of the staged tree; all exit 1
+with the offending identity named): duplicate-plus-missing snippet row
+with count preserved; missing snippet row; duplicate TSV row appended;
+duplicate TSV row replacing another row (count preserved); policy
+identity removed; extra `PROMOTED` row in the TSV; stale `81b193e2`
+header pin; wrong per-snippet PROMOTED header count; missing 080
+snippet file. Positive control on the staged tree: exit 0, 255/255
+snippet identities, 26/26 promoted identities, 42 promoted declarations
+named and present, 0 verified-owner claims on unfetched destinations.
+
+Hashes for the files this slice changed are regenerated in
+`HASH_RECEIPT_REPAIR2.md`. That receipt hashes staged file bytes only;
+it is not a build or axiom receipt, and hashes of Lean modules must be
+regenerated after any parallel Lean slice is integrated.

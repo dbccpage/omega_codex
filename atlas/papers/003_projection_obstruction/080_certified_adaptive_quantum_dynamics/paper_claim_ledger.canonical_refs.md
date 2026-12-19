@@ -1,6 +1,8 @@
-# Canonical Aleph references — 080_certified_adaptive_quantum_dynamics (Slice C, PR #1531 head `81b193e2` supplied pin; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
+# Canonical Aleph references — 080_certified_adaptive_quantum_dynamics (Slice C, audited PR #1531 head `a209d5c4`; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
 
 AuthorityEffect: None. GenesisEffect: None. Append-ready snippet for `paper_claim_ledger.md`; manuscript/ledger not overwritten. Full rows: `fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv` (1175 rows).
+
+**Promotion policy (authoritative):** PROMOTED=26 crosswalk rows total (not 0, not 28; see `fm/lean/Aleph/Discovery/ProjectionObstruction/PROMOTION_POLICY.md`); PROMOTED rows in this snippet: 0.
 
 **Correspondence kinds.** `exact`: verified Lean/check ref states the paper claim as stated (no missing hypotheses, not CONDITIONAL). `specialization`: verified ref proves a finite/restricted/diagonal/scalar fragment or the claim under extra hypotheses — the broader paper statement is NOT thereby proved. `conditional`: ASSUMED paper claim with a candidate ref; correspondence holds only modulo the listed missing hypotheses/Terms — candidate is NOT a verified ref. `thematic`: CONJECTURE/BLOCKED/REFUTED-without-countermodel or no candidate; any candidate shown is thematic only. A verified ref is integrated **only** in the `verified_ref` column of exact/specialization rows (incl. REFUTED rows with a kernel-checked countermodel). Status words: PROVED = kernel-checked Lean statement as scoped; CHECKED = finite/executable exact check; ASSUMED = imported/analytic Term, not Lean-proved; CONJECTURE = open, no proof claimed; REFUTED = countermodel/withdrawn as stated; BLOCKED = verification could not be completed (fence/fetch/aggregate), not a mathematical verdict.
 
