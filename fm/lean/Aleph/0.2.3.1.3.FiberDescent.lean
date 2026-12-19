@@ -55,6 +55,12 @@ this piece -- see the campaign ledger fence):
 4. The stop-bit pigeonhole: a report `Fin (n+1) → Fin n` collides, so any
    injective demand is obstructed; sharpness at `Fin n → Fin n` by the
    identity report.
+5. The smallest joint Schur-residual obstruction (Track D CM-P-03):
+   zero diagonal residuals with a nonzero cross-residual `δ` give
+   determinant `-δ * δ < 0` and an indefinite scalar form
+   `2 * δ * x * y`, so separate (diagonal) redundancy does not imply
+   joint redundancy. Scalar `Int` entries only; no matrix, Gram,
+   Schur-congruence, Sylvester, or signature theorem is stated here.
 
 Terms: carrier, report, and demand are supplied. No analytic, quantum,
 stochastic, or continuum claim is made. This module does not establish
@@ -571,9 +577,60 @@ theorem sufficient_not_constant_within_answer_classes :
     cases this
 
 
+
+/-! ## 5. Joint Schur residual: separate redundancy is not joint
+
+Finite scalar-entry form of the Track D CM-P-03 hidden-null example
+(`experiments/012_gr_sr_gm_bell_aleph_one/paper.md`): retained table
+`diag(9, 16)`, cross-vectors `(9, 16)` and `(9, -16)`, diagonal entries
+`25`, recorded cross-entry `-6` against the joint-redundancy prediction
+`-7`. The quotients in `uᵀ diag(9,16)⁻¹ u = 81/9 + 256/16` are entered
+through the exact integer identities `81 = 9 * 9` and `256 = 16 * 16`,
+so the diagonal residuals are `25 - (9 + 16) = 0` and the cross-residual
+is `-6 - (9 - 16) = 1`. No rational division, matrix type, Gram
+realization, Schur-complement congruence, or signature claim is
+formalized; those stay Terms of the paper statement. The boundary case
+is the predicted cross-entry `-7`, whose cross-residual is `0`.
+-/
+
+/-- A `2 × 2` residual block with zero diagonal entries and nonzero
+cross-residual `δ` (scalar entries `0, δ, δ, 0`) has negative
+determinant `0 * 0 - δ * δ`, and its scalar form `2 * δ * x * y` is
+indefinite: neither everywhere nonnegative nor everywhere
+nonpositive. Zero diagonal residuals therefore do not certify joint
+redundancy when the cross-residual is nonzero. -/
+theorem joint_schur_residual_zero_diag_obstruction (δ : Int) (hδ : δ ≠ 0) :
+    (0 * 0 - δ * δ : Int) < 0 ∧
+    ¬ (∀ x y : Int, 0 ≤ 2 * δ * x * y) ∧
+    ¬ (∀ x y : Int, 2 * δ * x * y ≤ 0) := by
+  have hpos : 0 < δ * δ := by
+    rcases Int.lt_or_gt_of_ne hδ with h | h
+    · exact Int.mul_pos_of_neg_of_neg h h
+    · exact Int.mul_pos h h
+  refine ⟨by omega, ?_, ?_⟩ <;> intro h
+  · have h1 := h 1 1
+    have h2 := h 1 (-1)
+    omega
+  · have h1 := h 1 1
+    have h2 := h 1 (-1)
+    omega
+
+/-- CM-P-03 concrete entries: both diagonal Schur residuals vanish,
+the cross-residual is `1`, the joint residual determinant is `-1`,
+the form takes values `2` and `-2`, and the boundary cross-entry `-7`
+(predicted by joint redundancy) would give cross-residual `0`. -/
+theorem cm_p_03_joint_schur_residual :
+    (81 : Int) = 9 * 9 ∧ (256 : Int) = 16 * 16 ∧
+    25 - (9 + 16) = 0 ∧
+    -6 - (9 - 16) = 1 ∧
+    (0 * 0 - 1 * 1 : Int) = -1 ∧
+    2 * 1 * 1 * 1 = 2 ∧ 2 * 1 * 1 * (-1) = -2 ∧
+    -7 - (9 - 16) = 0 := by
+  decide
+
 /-! ## Axiom audit (complete)
 
-`#print axioms` for every theorem in this file (36 theorems).
+`#print axioms` for every theorem in this file (38 theorems).
 Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 -/
 
@@ -620,5 +677,8 @@ Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 #print axioms minimally_sufficient_iff_kernel_eq
 
 #print axioms sufficient_not_constant_within_answer_classes
+
+#print axioms joint_schur_residual_zero_diag_obstruction
+#print axioms cm_p_03_joint_schur_residual
 
 end Aleph.Discovery.FiberDescent

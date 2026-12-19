@@ -16,13 +16,21 @@ Discipline:
     constructed through F(), which rejects float/bool/str, and this
     file AST-scans itself for float/complex literals, `assert`
     statements (strippable under -O), and non-allowlisted imports.
+    Every helper boundary re-validates the exact-rational domain
+    (int/Fraction entries only, normalized to Fraction; float, bool,
+    str, and nested/non-sequence entries raise) and the shape domain
+    (non-empty, rectangular, dimension-compatible; quad/det/inverse
+    additionally square). No helper truncates, broadcasts, or indexes
+    past a mismatched operand.
   * Fail-closed: every check raises CheckFailure on mismatch; main()
     exits 1 on any failure, 2 on bad usage. Singular matrices, zero
     affine slopes, non-square radicands, and out-of-domain parameters
     raise instead of returning a default.
   * Mutation / negative controls run on every invocation: each mutated
-    claim must be detected (predicate False or exception). A mutation
-    that passes is itself a failure of this checker.
+    claim must be detected (predicate exactly False or CheckFailure).
+    A predicate returning True -- or any other value, truthy or not --
+    is itself a failure of this checker, so an admission control such
+    as "singular matrix inverts" cannot pass by returning an object.
 """
 
 import ast
@@ -44,25 +52,105 @@ _section = None
 _section_start = 0
 
 
+def _exact(v, label):
+    """One exact rational: int/Fraction only, normalized to Fraction.
+
+    bool is rejected before the int test (bool subclasses int); float,
+    complex, str, None, and containers all raise CheckFailure.
+    """
+    if isinstance(v, bool) or not isinstance(v, (int, Fraction)):
+        raise CheckFailure(f"{label}: non-exact input rejected: {v!r}")
+    return Fraction(v)
+
+
+def _index(v, label, size):
+    """One exact in-range index: plain int only (bool/float/str raise)."""
+    if isinstance(v, bool) or not isinstance(v, int):
+        raise CheckFailure(f"{label}: non-integer index rejected: {v!r}")
+    if not 0 <= v < size:
+        raise CheckFailure(f"{label}: index {v} out of range for size {size}")
+    return v
+
+
+def _vec(v, label, size=None):
+    """Non-empty exact vector (tuple/list of int/Fraction) -> Fractions."""
+    if isinstance(v, (str, bytes)) or not isinstance(v, (tuple, list)):
+        raise CheckFailure(f"{label}: vector must be a tuple/list: {v!r}")
+    if len(v) == 0:
+        raise CheckFailure(f"{label}: empty vector rejected")
+    if size is not None and len(v) != size:
+        raise CheckFailure(
+            f"{label}: vector length {len(v)} != required {size}")
+    return tuple(_exact(x, f"{label}[{i}]") for i, x in enumerate(v))
+
+
+def _mat(A, label, square=False):
+    """Non-empty rectangular exact matrix -> tuple of tuples of Fraction.
+
+    Empty matrices, empty rows, ragged rows, string/bytes rows, and
+    non-exact entries raise; square=True also requires rows == cols.
+    """
+    if isinstance(A, (str, bytes)) or not isinstance(A, (tuple, list)):
+        raise CheckFailure(f"{label}: matrix must be a tuple/list: {A!r}")
+    if len(A) == 0:
+        raise CheckFailure(f"{label}: empty matrix rejected")
+    rows = []
+    width = None
+    for i, row in enumerate(A):
+        if isinstance(row, (str, bytes)) or not isinstance(
+                row, (tuple, list)):
+            raise CheckFailure(
+                f"{label}[{i}]: row must be a tuple/list: {row!r}")
+        if len(row) == 0:
+            raise CheckFailure(f"{label}[{i}]: empty row rejected")
+        if width is None:
+            width = len(row)
+        elif len(row) != width:
+            raise CheckFailure(
+                f"{label}: ragged matrix, row 0 has {width} entries "
+                f"but row {i} has {len(row)}")
+        rows.append(tuple(_exact(x, f"{label}[{i}][{j}]")
+                          for j, x in enumerate(row)))
+    if square and len(rows) != width:
+        raise CheckFailure(
+            f"{label}: non-square matrix {len(rows)}x{width} rejected")
+    return tuple(rows)
+
+
 def F(a, b=1):
     """Exact rational constructor; rejects float/bool/str inputs."""
-    for v in (a, b):
-        if isinstance(v, bool) or not isinstance(v, (int, Fraction)):
-            raise CheckFailure(f"non-exact input rejected: {v!r}")
-    if b == 0:
+    num = _exact(a, "F numerator")
+    den = _exact(b, "F denominator")
+    if den == 0:
         raise CheckFailure("zero denominator")
-    return Fraction(a) / Fraction(b)
+    return num / den
 
 
 def check(cond, label):
     global CHECKS
-    CHECKS += 1
     if cond is not True:
         raise CheckFailure(f"FAILED: {label}")
+    CHECKS += 1
     return True
 
 
+def _reject_inexact(value, label):
+    """eq() operands: exact scalars or tuples/lists thereof, nothing else.
+
+    Without this, eq() would accept a float that happens to equal the
+    wanted Fraction (float equality crosses the exact domain), and a
+    bool equal to 0/1.
+    """
+    if isinstance(value, (tuple, list)):
+        for i, item in enumerate(value):
+            _reject_inexact(item, f"{label}[{i}]")
+        return
+    _exact(value, label)
+
+
 def eq(got, want, label):
+    _reject_inexact(got, f"{label} (got)")
+    _reject_inexact(want, f"{label} (want)")
     return check(got == want, f"{label}: got {got!r}, want {want!r}")
 
 
@@ -77,13 +165,17 @@ def section(name):
 
 # ---------------------------------------------------------------- matrices
 def mat(rows):
-    return tuple(tuple(F(x) if not isinstance(x, Fraction) else x
-                       for x in row) for row in rows)
+    """Exact matrix constructor: non-empty, rectangular, exact entries."""
+    return _mat(rows, "mat")
 
 
 def mmul(A, B):
+    A = _mat(A, "mmul left")
+    B = _mat(B, "mmul right")
     if len(A[0]) != len(B):
-        raise CheckFailure("matrix shape mismatch in product")
+        raise CheckFailure(
+            f"mmul: inner dimension mismatch {len(A)}x{len(A[0])} "
+            f"times {len(B)}x{len(B[0])}")
     return tuple(
         tuple(sum((A[i][k] * B[k][j] for k in range(len(B))), F(0))
               for j in range(len(B[0])))
@@ -91,22 +183,26 @@ def mmul(A, B):
 
 
 def mvec(A, v):
+    A = _mat(A, "mvec matrix")
+    v = _vec(v, "mvec vector")
     if len(A[0]) != len(v):
-        raise CheckFailure("matrix/vector shape mismatch")
+        raise CheckFailure(
+            f"mvec: matrix/vector shape mismatch {len(A)}x{len(A[0])} "
+            f"times length {len(v)}")
     return tuple(sum((A[i][k] * v[k] for k in range(len(v))), F(0))
                  for i in range(len(A)))
 
 
 def transpose(A):
+    A = _mat(A, "transpose")
     return tuple(tuple(A[i][j] for i in range(len(A)))
                  for j in range(len(A[0])))
 
 
 def det(A):
     """Exact determinant by fraction Gaussian elimination; fail-closed."""
+    A = _mat(A, "det", square=True)
     n = len(A)
-    if any(len(row) != n for row in A):
-        raise CheckFailure("det of non-square matrix")
     M = [list(row) for row in A]
     out = F(1)
     for c in range(n):
@@ -130,9 +226,8 @@ def det(A):
 
 def inverse(A):
     """Exact inverse by Gauss-Jordan; singular input raises."""
+    A = _mat(A, "inverse", square=True)
     n = len(A)
-    if any(len(row) != n for row in A):
-        raise CheckFailure("inverse of non-square matrix")
     M = [list(A[i]) + [F(1) if i == j else F(0) for j in range(n)]
          for i in range(n)]
     for c in range(n):
@@ -154,17 +249,26 @@ def inverse(A):
 
 
 def quad(A, v):
+    """v^T A v; A must be square and match len(v) exactly."""
+    A = _mat(A, "quad matrix", square=True)
+    v = _vec(v, "quad vector", size=len(A))
     w = mvec(A, v)
     return sum((v[i] * w[i] for i in range(len(v))), F(0))
 
 
 def dot(u, v):
+    u = _vec(u, "dot left")
+    v = _vec(v, "dot right")
+    if len(u) != len(v):
+        raise CheckFailure(
+            f"dot: length mismatch {len(u)} vs {len(v)}")
     return sum((u[i] * v[i] for i in range(len(u))), F(0))
 
 
 def sqrt_exact(q):
     """Exact rational square root; non-square radicand raises."""
-    if not isinstance(q, Fraction) or q < 0:
+    q = _exact(q, "sqrt_exact radicand")
+    if q < 0:
         raise CheckFailure(f"sqrt_exact domain: {q!r}")
     rn, rd = isqrt(q.numerator), isqrt(q.denominator)
     if rn * rn != q.numerator or rd * rd != q.denominator:
@@ -175,6 +279,7 @@ def sqrt_exact(q):
 # ------------------------------------------------- 1. hidden null (CM-P-03)
 def hidden_null(b45):
     """Joint Schur residual block for the CM-P-03 data, given B45."""
+    b45 = _exact(b45, "hidden_null B45")
     B_A = mat([[9, 0], [0, 16]])
     u4 = (F(9), F(16))
     u5 = (F(9), F(-16))
@@ -217,6 +322,10 @@ def check_hidden_null():
 # ------------------------------------------- 2. Gram reference congruence
 def gram_from_sq(sq, o):
     """B^(o) over indices != o from a squared-distance table sq[i][j]."""
+    sq = _mat(sq, "gram_from_sq table", square=True)
+    if len(sq) < 2:
+        raise CheckFailure("gram_from_sq: table needs at least 2 indices")
+    o = _index(o, "gram_from_sq reference", len(sq))
     idx = [i for i in range(len(sq)) if i != o]
     return tuple(tuple((sq[o][i] + sq[o][j] - sq[i][j]) / F(2)
                        for j in idx) for i in idx)
@@ -224,7 +333,14 @@ def gram_from_sq(sq, o):
 
 def recovered_sq(B, pos):
     """D^2 between the two non-reference ships, B_ii + B_jj - 2 B_ij."""
-    i, j = pos
+    B = _mat(B, "recovered_sq Gram matrix", square=True)
+    if isinstance(pos, (str, bytes)) or not isinstance(pos, (tuple, list)):
+        raise CheckFailure(f"recovered_sq position must be a pair: {pos!r}")
+    if len(pos) != 2:
+        raise CheckFailure(
+            f"recovered_sq position must have length 2, got {len(pos)}")
+    i = _index(pos[0], "recovered_sq i", len(B))
+    j = _index(pos[1], "recovered_sq j", len(B))
     return B[i][i] + B[j][j] - F(2) * B[i][j]
 
 
@@ -270,6 +386,9 @@ def check_gram_congruence():
 
 # --------------------------------------------- 3. Schur residual signs
 def schur_residual(B_A, u, bkk):
+    B_A = _mat(B_A, "schur_residual retained table", square=True)
+    u = _vec(u, "schur_residual u", size=len(B_A))
+    bkk = _exact(bkk, "schur_residual B_kk")
     return bkk - quad(inverse(B_A), u)
 
 
@@ -327,6 +446,8 @@ def signal_maps(v, b):
     gamma is supplied rationally and verified against gamma^2(1-v^2)=1
     by the caller; no square root of (1-v^2) is ever taken.
     """
+    v = _exact(v, "signal_maps v")
+    b = _exact(b, "signal_maps b")
     gamma = F(5, 4)
     if gamma * gamma * (F(1) - v * v) != 1:
         raise CheckFailure("gamma inconsistent with v")
@@ -334,12 +455,22 @@ def signal_maps(v, b):
         raise CheckFailure("b>0 required (b=0 is the excluded cusp case)")
 
     def root(x):
+        x = _exact(x, "signal map argument")
         return sqrt_exact((gamma * gamma - F(1)) * x * x + b * b)
 
-    return (lambda e: gamma * e + root(e),
-            lambda t: gamma * t + root(t),
-            lambda y: gamma * y - root(y),
-            gamma)
+    def f_ab(e):
+        e = _exact(e, "F_AB argument")
+        return gamma * e + root(e)
+
+    def f_ba(t):
+        t = _exact(t, "F_BA argument")
+        return gamma * t + root(t)
+
+    def f_ab_inv(y):
+        y = _exact(y, "F_AB^-1 argument")
+        return gamma * y - root(y)
+
+    return f_ab, f_ba, f_ab_inv, gamma
 
 
 def check_signal_maps():
@@ -395,6 +526,7 @@ def bell_signed_table(eta):
     Domain: eta in (1/2, 1]; outside it the negativity formula
     N*=eta-1/2 does not apply and this raises (fail-closed).
     """
+    eta = _exact(eta, "bell_signed_table eta")
     if not (F(1, 2) < eta <= F(1)):
         raise CheckFailure(f"eta outside (1/2,1]: {eta}")
     S = F(4) * eta
@@ -462,20 +594,30 @@ def check_bell():
 
 
 # ------------------------------------------ 7. affine / Farkas certificates
+def _aff(f, label):
+    """One affine pair (slope, offset), exact and of length exactly 2."""
+    return _vec(f, label, size=2)
+
+
 def aff_compose(g, f):
     """(a2,b2) o (a1,b1) = (a2 a1, a2 b1 + b2); zero slope raises."""
+    g = _aff(g, "aff_compose outer")
+    f = _aff(f, "aff_compose inner")
     if g[0] == 0 or f[0] == 0:
         raise CheckFailure("zero-slope affine map is not invertible")
     return (g[0] * f[0], g[0] * f[1] + g[1])
 
 
 def aff_inverse(f):
+    f = _aff(f, "aff_inverse")
     if f[0] == 0:
         raise CheckFailure("zero-slope affine map is not invertible")
     return (F(1) / f[0], -f[1] / f[0])
 
 
 def aff_apply(f, x):
+    f = _aff(f, "aff_apply map")
+    x = _exact(x, "aff_apply argument")
     return f[0] * x + f[1]
 
 
@@ -547,8 +689,7 @@ def check_affine_farkas():
     d = (F(-1, 4), F(-1, 3), F(2, 3), F(0))
     lam = (F(3, 2), F(1), F(1), F(1))
     check(all(x >= 0 for x in lam), "Farkas lambda >= 0")
-    lamC = tuple(sum((lam[r] * C[r][j] for r in range(4)), F(0))
-                 for j in range(3))
+    lamC = mvec(transpose(C), lam)
     eq(lamC, (F(0), F(0), F(0)), "lambda^T C = 0")
     lamd = dot(lam, d)
     eq(lamd, F(-1, 24), "lambda^T d = -1/24")
@@ -559,9 +700,60 @@ def check_affine_farkas():
           "feasible side: z=3/4 satisfies containment (margin 1/24)")
 
 
+# ------------------------------------------- 8. helper boundary positives
+def _is_detected(result):
+    """Detection means exactly False; True/None/0/objects do not count."""
+    return result is False
+
+
+def check_helper_boundaries():
+    section("helper boundaries: rectangular shapes, int normalization")
+    # Rectangular (non-square) shapes are legitimate where defined.
+    rect = mat([[1, 2, 3], [4, 5, 6]])
+    eq(transpose(rect), mat([[1, 4], [2, 5], [3, 6]]),
+       "transpose of 2x3 is 3x2")
+    eq(transpose(transpose(rect)), rect, "transpose is an involution")
+    eq(mmul(rect, mat([[1], [0], [F(-1)]])), mat([[-2], [-2]]),
+       "2x3 times 3x1 product")
+    eq(mvec(rect, (F(1), F(0), F(-1))), (F(-2), F(-2)),
+       "2x3 matrix times length-3 vector")
+    eq(dot((1, 2, 3), (F(1, 2), F(1), F(-1))), F(-1, 2),
+       "dot accepts int entries, exact result")
+    eq(quad(mat([[2, 1], [1, 2]]), (1, F(-1))), F(2),
+       "quad of square matrix, int vector entry")
+    eq(det(mat([[F(3, 2)]])), F(3, 2), "det of 1x1")
+    eq(inverse(mat([[2]])), mat([[F(1, 2)]]), "inverse of 1x1")
+    eq(sqrt_exact(4), F(2), "sqrt_exact accepts exact int radicand")
+    eq(sqrt_exact(F(0)), F(0), "sqrt_exact(0) = 0")
+    eq(F(F(3, 2), F(1, 2)), F(3), "F accepts Fraction numerator/denominator")
+    eq(1, F(1), "eq accepts exact int against Fraction")
+    # Int entries are normalized to Fraction at every boundary.
+    check(type(mat([[1]])[0][0]) is Fraction, "mat normalizes int entry")
+    check(type(dot((1,), (2,))) is Fraction, "dot returns Fraction")
+    check(type(mmul([[1]], [[2]])[0][0]) is Fraction,
+          "mmul normalizes int entries")
+    check(type(transpose([[1]])[0][0]) is Fraction,
+          "transpose normalizes int entry")
+    check(type(det([[2]])) is Fraction, "det returns Fraction")
+    check(type(quad([[2]], (3,))) is Fraction, "quad returns Fraction")
+    # The mutation harness itself: only exactly False is detection.
+    check(_is_detected(False) is True, "harness: False is detected")
+    check(_is_detected(True) is False, "harness: True is not detected")
+    check(_is_detected(None) is False, "harness: None is not detected")
+    check(_is_detected(0) is False, "harness: 0 is not detected")
+    check(_is_detected((F(1),)) is False,
+          "harness: returned object is not detected")
+
+
 # ------------------------------------------------------ mutation controls
 def expect_detected(label, predicate):
-    """A mutated claim must come out False or raise; else checker fails."""
+    """A mutated claim must come out exactly False or raise CheckFailure.
+
+    Any other return value (True, None, 0, a matrix, a table) means the
+    mutated/admitted claim went through and this checker itself fails.
+    A non-CheckFailure exception (IndexError, TypeError, ...) is also a
+    checker failure: boundaries must reject cleanly, not crash.
+    """
     global MUTATIONS
     MUTATIONS += 1
     try:
@@ -569,8 +761,14 @@ def expect_detected(label, predicate):
     except CheckFailure:
         print(f"  mutation detected (raised): {label}")
         return
-    if result is True:
-        raise CheckFailure(f"MUTATION NOT DETECTED: {label}")
+    except Exception as exc:
+        raise CheckFailure(
+            f"MUTATION RAISED {type(exc).__name__}, not CheckFailure: "
+            f"{label}: {exc}")
+    if not _is_detected(result):
+        raise CheckFailure(
+            f"MUTATION NOT DETECTED: {label} (predicate returned "
+            f"{result!r}, not False)")
     print(f"  mutation detected (false):  {label}")
 
 
@@ -596,7 +794,8 @@ def check_mutations():
     # Schur sign flips.
     B_A = mat([[9, 0], [0, 16]])
     expect_detected("B_kk=24 gives rho=+1",
-                    lambda: schur_residual(B_A, (F(9), F(16)), F(24)) == 1)
+                    lambda: schur_residual(B_A, (F(9), F(16)), F(24))
+                    == F(1))
     expect_detected("singular retained table inverts",
                     lambda: inverse(mat([[1, 2], [2, 4]])) is not None)
     # Rotations: passive (transpose) convention flips the outcomes.
@@ -607,16 +806,20 @@ def check_mutations():
     expect_detected("PyPx = PxPy (commuting rotations)",
                     lambda: mmul(PY, PX) == mmul(PX, PY))
     # Signal maps: reciprocal identified with inverse; wrong v; b=0.
-    F_AB, F_BA, F_AB_inv, _ = signal_maps(F(3, 5), F(3))
+    F_AB, F_BA, F_AB_inv, gamma = signal_maps(F(3, 5), F(3))
     expect_detected("F_BA(0) = F_AB^-1(0)",
                     lambda: F_BA(F(0)) == F_AB_inv(F(0)))
     expect_detected("relay equals inverse composition at e=0",
                     lambda: F_BA(F_AB(F(0))) == F_AB_inv(F_AB(F(0))))
+    # LL'' recomputed from the paired data, gamma from signal_maps:
+    # the unpaired (midpoint-derivative) reading must not reproduce it.
     expect_detected("LL'' = 4(1-gamma^2) (unpaired derivative)",
-                    lambda: F(36, 25) == F(4) * (F(1) - F(25, 16)))
-    expect_detected("b=0 admitted", lambda: signal_maps(F(3, 5), F(0)))
+                    lambda: (F(2) * F(3)) * (F(2) * F(9, 25) / F(3))
+                    == F(4) * (F(1) - gamma * gamma))
+    expect_detected("b=0 admitted",
+                    lambda: signal_maps(F(3, 5), F(0)) is not None)
     expect_detected("v=4/5 with gamma=5/4 admitted",
-                    lambda: signal_maps(F(4, 5), F(3)))
+                    lambda: signal_maps(F(4, 5), F(3)) is not None)
     expect_detected("sqrt of non-square 2 taken exactly",
                     lambda: sqrt_exact(F(2)) is not None)
     # Bell: wrong negativity, out-of-domain eta, sign-flipped weights.
@@ -637,28 +840,286 @@ def check_mutations():
     d = (F(-1, 4), F(-1, 3), F(2, 3), F(0))
     bad_lam = (F(1), F(1), F(1), F(1))
     expect_detected("lambda=(1,1,1,1) is a Farkas certificate",
-                    lambda: tuple(sum((bad_lam[r] * C[r][j]
-                                       for r in range(4)), F(0))
-                                  for j in range(3)) == (F(0),) * 3
+                    lambda: mvec(transpose(C), bad_lam) == (F(0),) * 3
                     and dot(bad_lam, d) < 0)
-    expect_detected("negative Farkas multiplier admitted",
-                    lambda: all(x >= 0 for x in (F(-3, 2), F(1), F(1),
-                                                 F(1))))
+    # Full Farkas predicate (lambda>=0, lambda^T C=0, lambda^T d<0)
+    # with the sign of the first multiplier flipped.
+    neg_lam = (F(-3, 2), F(1), F(1), F(1))
+    expect_detected("negative Farkas multiplier is a certificate",
+                    lambda: all(x >= 0 for x in neg_lam)
+                    and mvec(transpose(C), neg_lam) == (F(0),) * 3
+                    and dot(neg_lam, d) < 0)
     expect_detected("zero-slope affine map inverts",
                     lambda: aff_inverse((F(0), F(1))) is not None)
+    # Holonomy recomputed through the actual frame maps, not literals:
+    frames = [(F(1), F(0)), (F(2), F(1)), (F(3), F(-1)),
+              (F(1, 2), F(2))]
+    chain = aff_compose(
+        aff_compose(frames[3], aff_inverse(frames[2])),
+        aff_compose(aff_compose(frames[2], aff_inverse(frames[1])),
+                    aff_compose(frames[1], aff_inverse(frames[0]))))
     expect_detected("inconsistent cycle holonomy = id",
-                    lambda: aff_compose(
-                        aff_inverse((F(1, 2), F(5, 2))),
-                        (F(1, 2), F(2))) == (F(1), F(0)))
+                    lambda: aff_compose(aff_inverse((F(1, 2), F(5, 2))),
+                                        chain) == (F(1), F(0)))
+    # Relay width recomputed from the actual f23 slope and tube widths.
+    f23_slope = aff_compose(frames[2], aff_inverse(frames[1]))[0]
+    relay = abs(f23_slope) * F(1, 4) + F(1, 3)
     expect_detected("z=3/4 violates containment",
-                    lambda: F(3, 4) < F(17, 24))
+                    lambda: F(3, 4) < relay)
     # Type discipline: floats / bools / strings never enter a check.
+    # (Float values are built by true division: this file contains no
+    # float literal, per the self-scan.)
+    half_float = (1).__truediv__(2)
     expect_detected("float input accepted by F()",
-                    lambda: F((1).__truediv__(2)) is not None)
+                    lambda: F(half_float) is not None)
     expect_detected("bool input accepted by F()",
                     lambda: F(True) is not None)
     expect_detected("str input accepted by F()",
                     lambda: F("1/2") is not None)
+    expect_detected("zero denominator accepted by F()",
+                    lambda: F(1, 0) is not None)
+    expect_detected("float denominator accepted by F()",
+                    lambda: F(1, half_float) is not None)
+
+    # Exact-domain rejection at every helper boundary. Each template is
+    # otherwise valid, so only the bad entry can trigger rejection;
+    # the predicate is True exactly if the helper admits the value.
+    domain_templates = [
+        ("dot left entry", lambda bad: dot((bad,), (F(1),))),
+        ("dot right entry", lambda bad: dot((F(1),), (bad,))),
+        ("mmul left entry", lambda bad: mmul([[bad]], [[1]])),
+        ("mmul right entry", lambda bad: mmul([[1]], [[bad]])),
+        ("mvec matrix entry", lambda bad: mvec([[bad]], (F(1),))),
+        ("mvec vector entry", lambda bad: mvec([[1]], (bad,))),
+        ("transpose entry", lambda bad: transpose([[bad]])),
+        ("quad matrix entry", lambda bad: quad([[bad]], (F(1),))),
+        ("quad vector entry", lambda bad: quad([[1]], (bad,))),
+        ("det entry", lambda bad: det([[bad]])),
+        ("inverse entry", lambda bad: inverse([[bad]])),
+        ("mat entry", lambda bad: mat([[bad]])),
+        ("hidden_null B45", lambda bad: hidden_null(bad)),
+        ("schur_residual B_kk",
+         lambda bad: schur_residual(B_A, (F(9), F(16)), bad)),
+        ("schur_residual u entry",
+         lambda bad: schur_residual(B_A, (bad, F(16)), F(25))),
+        ("gram_from_sq entry",
+         lambda bad: gram_from_sq([[0, bad], [bad, 0]], 0)),
+        ("recovered_sq entry",
+         lambda bad: recovered_sq([[bad, 0], [0, 1]], (0, 1))),
+        ("aff_inverse slope", lambda bad: aff_inverse((bad, F(0)))),
+        ("aff_inverse offset", lambda bad: aff_inverse((F(1), bad))),
+        ("aff_compose entry",
+         lambda bad: aff_compose((bad, F(0)), (F(1), F(0)))),
+        ("aff_apply map entry",
+         lambda bad: aff_apply((bad, F(0)), F(1))),
+        ("aff_apply argument",
+         lambda bad: aff_apply((F(1), F(0)), bad)),
+    ]
+    for bad_name, bad in [("float", half_float), ("bool", True),
+                          ("str", "1/2"), ("None", None),
+                          ("nested tuple", (F(1),))]:
+        for where, fn in domain_templates:
+            expect_detected(
+                f"{bad_name} accepted at {where}",
+                lambda fn=fn, bad=bad: fn(bad) is not None)
+
+    # In-domain float/bool values at scalar-parameter boundaries, where
+    # a generic bad value might be rejected for a domain reason instead
+    # of the type reason (eta=True is eta=1; v=float 3/5 is consistent
+    # with gamma=5/4; b=float 3 is positive; argument 0.0 has an exact
+    # square radicand).
+    expect_detected("float eta=3/4 accepted by bell_signed_table",
+                    lambda: bell_signed_table((3).__truediv__(4))
+                    is not None)
+    expect_detected("bool eta=True accepted by bell_signed_table",
+                    lambda: bell_signed_table(True) is not None)
+    expect_detected("str eta accepted by bell_signed_table",
+                    lambda: bell_signed_table("3/4") is not None)
+    expect_detected("eta=5/4 > 1 admitted",
+                    lambda: bell_signed_table(F(5, 4)) is not None)
+    expect_detected("float v=3/5 accepted by signal_maps",
+                    lambda: signal_maps((3).__truediv__(5), F(3))
+                    is not None)
+    expect_detected("float b=3 accepted by signal_maps",
+                    lambda: signal_maps(F(3, 5), (3).__truediv__(1))
+                    is not None)
+    expect_detected("bool b=True accepted by signal_maps",
+                    lambda: signal_maps(F(3, 5), True) is not None)
+    expect_detected("str b accepted by signal_maps",
+                    lambda: signal_maps(F(3, 5), "3") is not None)
+    expect_detected("negative b admitted by signal_maps",
+                    lambda: signal_maps(F(3, 5), F(-3)) is not None)
+    expect_detected("float argument accepted by F_AB",
+                    lambda: F_AB((0).__truediv__(1)) is not None)
+    expect_detected("bool argument accepted by F_BA",
+                    lambda: F_BA(True) is not None)
+    expect_detected("str argument accepted by F_AB^-1",
+                    lambda: F_AB_inv("0") is not None)
+    expect_detected("non-square radicand via F_AB(1) taken exactly",
+                    lambda: F_AB(F(1)) is not None)
+
+    # Invalid exact square roots: negative, non-square, and non-exact
+    # radicands (float 4.0 / bool True would have exact roots if the
+    # type boundary leaked).
+    for label, radicand in [
+            ("sqrt_exact(-1) admitted", F(-1)),
+            ("sqrt_exact(-4) admitted", F(-4)),
+            ("sqrt_exact(1/2) admitted", F(1, 2)),
+            ("sqrt_exact(4/2=2) admitted", F(4, 2)),
+            ("sqrt_exact(float 4) admitted", (4).__truediv__(1)),
+            ("sqrt_exact(True) admitted", True),
+            ("sqrt_exact(str) admitted", "4"),
+            ("sqrt_exact(None) admitted", None),
+            ("sqrt_exact(nested) admitted", (F(4),))]:
+        expect_detected(label,
+                        lambda radicand=radicand:
+                        sqrt_exact(radicand) is not None)
+
+    # Malformed shapes: empty, ragged, non-sequence, dimension and
+    # squareness mismatches. Both truncation directions are covered
+    # (longer left and longer right operand).
+    ident2 = mat([[1, 0], [0, 1]])
+    malformed = [
+        ("mat([]) admitted", lambda: mat([])),
+        ("mat([[]]) admitted", lambda: mat([[]])),
+        ("mat ragged admitted", lambda: mat([[1], [1, 2]])),
+        ("mat ragged (long first row) admitted",
+         lambda: mat([[1, 2], [3]])),
+        ("mat(str) admitted", lambda: mat("12")),
+        ("mat str row admitted", lambda: mat(["12"])),
+        ("mat scalar row admitted", lambda: mat([[1], 2])),
+        ("mat(None) admitted", lambda: mat(None)),
+        ("dot empty admitted", lambda: dot((), ())),
+        ("dot length mismatch 2 vs 1 admitted",
+         lambda: dot((F(1), F(2)), (F(1),))),
+        ("dot length mismatch 1 vs 2 admitted",
+         lambda: dot((F(1),), (F(1), F(2)))),
+        ("dot str admitted", lambda: dot("12", (F(1), F(2)))),
+        ("mmul empty left admitted", lambda: mmul([], [[1]])),
+        ("mmul empty right admitted", lambda: mmul([[1]], [])),
+        ("mmul empty row admitted", lambda: mmul([[]], [[1]])),
+        ("mmul ragged left admitted",
+         lambda: mmul([[1, 2], [3]], [[1], [1]])),
+        ("mmul ragged right admitted",
+         lambda: mmul([[1]], [[1, 2], [3]])),
+        ("mmul inner mismatch 1x2 by 1x2 admitted",
+         lambda: mmul([[1, 2]], [[1, 2]])),
+        ("mmul inner mismatch 1x1 by 2x1 admitted",
+         lambda: mmul([[1]], [[1], [2]])),
+        ("mvec empty matrix admitted", lambda: mvec([], (F(1),))),
+        ("mvec empty row/vector admitted", lambda: mvec([[]], ())),
+        ("mvec mismatch 1x2 by len 1 admitted",
+         lambda: mvec([[1, 2]], (F(1),))),
+        ("mvec mismatch 1x1 by len 2 admitted",
+         lambda: mvec([[1]], (F(1), F(2)))),
+        ("mvec ragged admitted",
+         lambda: mvec([[1, 2], [3]], (F(1), F(1)))),
+        ("mvec str vector admitted", lambda: mvec([[1]], "1")),
+        ("transpose empty admitted", lambda: transpose([])),
+        ("transpose empty row admitted", lambda: transpose([[]])),
+        ("transpose ragged admitted",
+         lambda: transpose([[1], [1, 2]])),
+        ("transpose str admitted", lambda: transpose("12")),
+        ("quad empty admitted", lambda: quad([], ())),
+        ("quad non-square 1x2 admitted",
+         lambda: quad([[1, 2]], (F(1), F(2)))),
+        ("quad non-square 2x1 admitted",
+         lambda: quad([[1], [2]], (F(1),))),
+        ("quad vector too short admitted",
+         lambda: quad(ident2, (F(1),))),
+        ("quad vector too long admitted",
+         lambda: quad(ident2, (F(1), F(2), F(3)))),
+        ("quad ragged admitted",
+         lambda: quad([[1, 2], [3]], (F(1), F(1)))),
+        ("det empty admitted", lambda: det([])),
+        ("det empty row admitted", lambda: det([[]])),
+        ("det non-square 1x2 admitted", lambda: det([[1, 2]])),
+        ("det non-square 2x1 admitted", lambda: det([[1], [2]])),
+        ("det ragged admitted", lambda: det([[1, 2], [3]])),
+        ("inverse empty admitted", lambda: inverse([])),
+        ("inverse empty row admitted", lambda: inverse([[]])),
+        ("inverse non-square 1x2 admitted",
+         lambda: inverse([[1, 2]])),
+        ("inverse non-square 2x1 admitted",
+         lambda: inverse([[1], [2]])),
+        ("inverse ragged admitted", lambda: inverse([[1, 2], [3]])),
+        ("inverse singular 1x1 zero admitted",
+         lambda: inverse([[0]])),
+        ("inverse singular 3x3 admitted",
+         lambda: inverse([[1, 2, 3], [4, 5, 6], [7, 8, 9]])),
+        ("schur_residual singular retained table admitted",
+         lambda: schur_residual(mat([[1, 2], [2, 4]]),
+                                (F(1), F(1)), F(1))),
+        ("schur_residual non-square table admitted",
+         lambda: schur_residual([[1, 2]], (F(1), F(2)), F(1))),
+        ("schur_residual u wrong length admitted",
+         lambda: schur_residual(B_A, (F(9),), F(25))),
+        ("schur_residual u empty admitted",
+         lambda: schur_residual(B_A, (), F(25))),
+        ("gram_from_sq reference out of range admitted",
+         lambda: gram_from_sq(sq, 3)),
+        ("gram_from_sq negative reference admitted",
+         lambda: gram_from_sq(sq, -1)),
+        ("gram_from_sq bool reference admitted",
+         lambda: gram_from_sq(sq, True)),
+        ("gram_from_sq float reference admitted",
+         lambda: gram_from_sq(sq, half_float)),
+        ("gram_from_sq str reference admitted",
+         lambda: gram_from_sq(sq, "0")),
+        ("gram_from_sq ragged table admitted",
+         lambda: gram_from_sq([[0, 1], [1]], 0)),
+        ("gram_from_sq non-square table admitted",
+         lambda: gram_from_sq([[0, 1]], 0)),
+        ("gram_from_sq 1x1 table admitted",
+         lambda: gram_from_sq([[0]], 0)),
+        ("recovered_sq index out of range admitted",
+         lambda: recovered_sq(ident2, (0, 2))),
+        ("recovered_sq negative index admitted",
+         lambda: recovered_sq(ident2, (-1, 0))),
+        ("recovered_sq bool index admitted",
+         lambda: recovered_sq(ident2, (True, 0))),
+        ("recovered_sq short position admitted",
+         lambda: recovered_sq(ident2, (0,))),
+        ("recovered_sq long position admitted",
+         lambda: recovered_sq(ident2, (0, 1, 0))),
+        ("recovered_sq str position admitted",
+         lambda: recovered_sq(ident2, "01")),
+        ("recovered_sq non-square Gram admitted",
+         lambda: recovered_sq([[1, 2]], (0, 1))),
+        ("aff_inverse length-1 pair admitted",
+         lambda: aff_inverse((F(1),))),
+        ("aff_inverse length-3 pair admitted",
+         lambda: aff_inverse((F(1), F(0), F(0)))),
+        ("aff_inverse str pair admitted",
+         lambda: aff_inverse("12")),
+        ("aff_compose zero outer slope admitted",
+         lambda: aff_compose((F(0), F(1)), (F(1), F(0)))),
+        ("aff_compose zero inner slope admitted",
+         lambda: aff_compose((F(1), F(0)), (F(0), F(1)))),
+        ("aff_apply length-3 pair admitted",
+         lambda: aff_apply((F(1), F(0), F(0)), F(1))),
+    ]
+    for label, fn in malformed:
+        expect_detected(label, lambda fn=fn: fn() is not None)
+
+    # The check predicates themselves reject cross-domain equality:
+    # a float/bool/str that compares equal must not pass eq(), and
+    # check() accepts exactly True, not truthy values.
+    expect_detected("eq(float, Fraction) passes",
+                    lambda: eq(half_float, F(1, 2), "mutation") is True)
+    expect_detected("eq(bool, Fraction) passes",
+                    lambda: eq(True, F(1), "mutation") is True)
+    expect_detected("eq(str, Fraction) passes",
+                    lambda: eq("1", F(1), "mutation") is True)
+    expect_detected("eq nested float passes",
+                    lambda: eq((half_float,), (F(1, 2),), "mutation")
+                    is True)
+    expect_detected("check(1) passes",
+                    lambda: check(1, "mutation") is True)
+    expect_detected("check(Fraction(1)) passes",
+                    lambda: check(F(1), "mutation") is True)
+    expect_detected("check(None) passes",
+                    lambda: check(None, "mutation") is True)
 
 
 # ------------------------------------------------------------ self-scan
@@ -680,7 +1141,8 @@ def self_scan():
         elif isinstance(node, ast.ImportFrom):
             if (node.module or "").split(".")[0] not in ALLOWED_IMPORTS:
                 bad.append(f"from {node.module} line {node.lineno}")
-    eq(bad, [], "no float literals, asserts, or non-allowlisted imports")
+    check(bad == [],
+          f"no float literals, asserts, or non-allowlisted imports: {bad}")
 
 
 def main(argv):
@@ -696,6 +1158,7 @@ def main(argv):
         check_signal_maps()
         check_bell()
         check_affine_farkas()
+        check_helper_boundaries()
         check_mutations()
     except CheckFailure as exc:
         print(str(exc), file=sys.stderr)

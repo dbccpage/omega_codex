@@ -352,7 +352,7 @@ with sums, differences, and scalings used to test additivity. A separate scalar 
 
 **Information unavailable.** Exact zero initial velocity, exact zero acceleration, a unique tidal interpretation, or the full curvature tensor.
 
-**Admitted assumptions.** A stated simultaneity/comparison protocol for $q$, common fixed calibration, and linear response only after sums and scalings have tested it. Three independent preparations determine a linear vector response; six are required for a general symmetric scalar quadratic response.
+**Admitted assumptions.** A stated simultaneity/comparison protocol for $q$, common fixed calibration, and linear response only after sums and scalings have tested it. Three preparations determine a linear vector response only if their direction vectors have rank $3$ (are linearly independent), and six scalar evaluations determine a general symmetric quadratic response (a $6$-dimensional space) only if their evaluation functionals have rank $6$; mere counts of preparations do not suffice.
 
 **Alternative explanations.** Residual initial velocity, hidden force, noninertial timing, calibration drift, optical warping, or curvature. The displayed $q$ record has second difference $-3$ and rejects the stipulated flat inertial model, not every flat force/clock representation.
 
@@ -686,6 +686,27 @@ Classifications:
 
 No claim is described as machine-checked. `CHECKED` refers only to arithmetic or finite enumeration displayed here.
 
+**Paper/checker correspondence** (`code/check_track_d_exact.py`, Fraction-only,
+299 checks + 28 mutation controls at the base inspected for this pass). The
+checker verifies displayed rational instances, never the general or continuum
+theorem named beside them:
+
+| Checker section | Paper IDs | Scope actually checked |
+|---|---|---|
+| hidden null cross-residual; Schur signs | CM-P-03; T-P-05/T-P-06 (instance) | $B_A=\operatorname{diag}(9,16)$, residuals $0,0$, joint block $[[0,1],[1,0]]$, dets; $\rho=1,0,-1$ signs |
+| Gram reference congruence | T-P-05 (instances) | two squared tables, $M^TB^{(0)}M=B^{(1)}$, recovered squares, Heron sign cases $(3,4,5),(1,2,3),(1,1,3),(0,4,4)$ |
+| EXP-11 rotations | EXP-11 | $P_x,P_y$ orthogonal, det $+1$, both compositions, scalar collision/separation |
+| reciprocal vs inverse signal maps | T-SR-03; II.2/EXP-10 (partial) | $v=3/5,b=3$: paired identity $36/25$, $F_{BA}(0)\ne F_{AB}^{-1}(0)$, relay vs inverse; $k=2,4$, $\beta_{AC}=15/17$ |
+| Bell negativity | T-Q-02; T-Q-01/EXP-12 (partial) | 16 assignments, $S=\pm2$; $\eta=1,3/4,3/5$ signed tables, marginals, $N=1/2,1/4,1/10$ |
+| affine/Farkas certificates | OP-01 Examples A--D only | displayed frames, widths, holonomies, Farkas vector; not OP-01's general theorem or algorithm |
+| mutation controls; source scan | no paper ID | mutated claims detected; no floats/`assert`/stray imports in checker |
+
+**Uncovered by the checker:** EXP-01--09, EXP-13--16 (EXP-10/EXP-12 only as
+above); T-P-01--04, T-P-07, CM-P-01, CM-P-02; T-SR-01, T-SR-02, T-SR-04,
+T-SR-05, CM-SR-01; T-GR-01--06 (incl. EPS/Weyl); T-Q-03--05, CM-Q-01;
+T-C-01; T-J-01; OP-02--OP-05 and the open OP-06--OP-10 targets. Their status
+rests on the proofs, imports, or fences in the text, not on exact checking.
+
 ### Unified notation
 
 - $T_i$: ordered local mark set on ship $i$.
@@ -813,6 +834,15 @@ and completeness conditions are separate: the image $c(G)$ may be
 $\mathbb Z$, $\mathbb Q$, or a dense proper subgroup of $\mathbb R$, so no
 continuum of marks is derived. Scalar arithmetic up to one unit choice is
 therefore a lift, not an observation of the continuum.
+
+**Hypothesis audit (T-P-02).** Hölder is invoked only after (i) $G$ is a
+*group* of order-preserving bijections (a mere repetition semigroup has no
+inverses, positive cone, or bi-order to embed), (ii) uniform displacement,
+which is what makes the pointwise order total and conjugation-invariant
+(a compatible bi-order; free action alone does not, per the countermodel
+above), and (iii) the Archimedean bound quantified over *all* positive
+pairs $g,h>e$ (CM-P-01 shows it is independent of (i)--(ii)). Dropping any
+one voids the embedding conclusion; finite brackets certify none of them.
 
 ## I.3 Calibration and comparator disagreement
 
@@ -1033,6 +1063,17 @@ At most one of the last three factors can be negative when $a,b,c\ge0$
   dimension, and a difference-of-squares realization in
   $\mathbb R^{1,1}$ exists.
 
+**Hypothesis audit (T-P-05).** Symmetry $D_{ij}=D_{ji}$ and zero diagonal
+$D_{ii}=0$ are load-bearing, not cosmetic: the formula reads only the
+squares $D_{ij}^2$, so any sign or antisymmetric part of a raw comparison
+table is discarded before $B$ is formed, and $D_{ii}\ne0$ would break both
+$B_{ii}=D_{oi}^2$ and the inverse display. If the record is already squared
+comparisons $Q_{ij}=D_{ij}^2\ge0$, they must be substituted as $Q$, not
+squared again. Inertia $(p,q,r)$ is over $\mathbb R$ and is a congruence
+invariant (Sylvester), not a similarity invariant: reference change and
+common rescaling preserve $(p,q,r)$ and $\operatorname{sgn}\det B$, not
+eigenvalues or $|\det B|$.
+
 The determinant alone is lossy: it does not recover scale or
 configuration. The signature is a property of this flat quadratic
 representation, not a physical spacetime signature or curvature
@@ -1040,22 +1081,48 @@ certificate.
 
 ### Incremental admission and degeneracy
 
-For a nonsingular symmetric retained table $B_A$, the residual for a new
-ship, with cross-vector $u_k$ and diagonal entry $B_{kk}$, is
+**Joint Schur residual (classical).** Let $B_A$ be a nonsingular symmetric
+retained table, $C$ a symmetric $k\times k$ deferred block, and $U$ the
+cross-block, so the extended table and its joint Schur residual are
 
 $$
-\rho_k=B_{kk}-u_k^TB_A^{-1}u_k.
+M=\begin{pmatrix}B_A&U\\U^T&C\end{pmatrix},
+\qquad
+S=C-U^TB_A^{-1}U\quad(S^T=S).
 $$
 
-By Schur-complement congruence the extended table is congruent to
-$\operatorname{diag}(B_A,\rho_k)$, so the sign of $\rho_k$ determines
-whether the signature gains a positive component ($\rho_k>0$), is
-unchanged with a singular extension ($\rho_k=0$), or gains a negative
-component ($\rho_k<0$). A zero diagonal residual certifies redundancy
-only against the retained table, not joint redundancy with other deferred
-ships (CM-P-03). Example: for $B_A=\operatorname{diag}(9,16)$ and
-$u=(9,16)^T$, $u^TB_A^{-1}u=25$, so $B_{kk}=25,26,24$ give
-$\rho_k=0,1,-1$ respectively.
+Block congruence with
+$P=\begin{pmatrix}I&-B_A^{-1}U\\0&I\end{pmatrix}$ ($\det P=1$) gives
+$P^TMP=\operatorname{diag}(B_A,S)$. Hence, writing
+$\operatorname{In}(\cdot)=(p,q,r)$ for inertia (positive, negative, zero
+eigenvalue counts), Sylvester's law gives inertia additivity
+
+$$
+\operatorname{In}(M)=\operatorname{In}(B_A)+\operatorname{In}(S)
+\ \text{componentwise},\qquad
+\det M=\det B_A\cdot\det S,\qquad
+\operatorname{rank}M=\operatorname{rank}B_A+\operatorname{rank}S.
+$$
+
+This is the classical Schur-complement/Sylvester theory; no novelty is
+claimed for the algebra, only for its use as an admission test on these
+records. Nonsingularity of $B_A$ is essential as stated: for singular
+$B_A$ a pseudoinverse residual needs separate range/compatibility
+conditions and is not asserted here. The one-ship case $k=1$ is
+$\rho_k=B_{kk}-u_k^TB_A^{-1}u_k$, whose sign is the signature gain
+(positive component if $\rho_k>0$, singular extension if $\rho_k=0$,
+negative component if $\rho_k<0$); e.g. $B_A=\operatorname{diag}(9,16)$,
+$u=(9,16)^T$ gives $u^TB_A^{-1}u=25$, so $B_{kk}=25,26,24$ give
+$\rho_k=0,1,-1$.
+
+For two deferred ships the residual can be purely off-diagonal,
+$S=\begin{pmatrix}0&r\\r&0\end{pmatrix}$ with cross-residual $r$. Then
+$\det S=-r^2$; if $r\ne0$ the spectrum is $\{r,-r\}$ and
+$\operatorname{In}(S)=(1,1,0)$ (quadratic form $2rxy$ takes both signs),
+while $r=0$ gives $S=0$, $\operatorname{In}(S)=(0,0,2)$. In particular
+zero individual residuals $\rho_4=\rho_5=0$ do **not** imply $S=0$, positive
+semidefiniteness, or joint redundancy: the cross-residual, invisible to
+either diagonal test, decides the joint gain (CM-P-03, the case $r=1$).
 
 **CM-P-03 — Hidden null obstruction. [CHECKED]**
 
@@ -1193,7 +1260,14 @@ Q(m):=\frac{L(m)^2}{4}
 =Am^2+Bm+C.
 $$
 
-Three noiseless samples determine $A,B,C$. Additional samples must have zero third divided differences. Realizability by this $L$-record requires
+Three noiseless samples **at distinct abscissae** determine $A,B,C$:
+a polynomial of degree $\le2$ is fixed by its values at $3$ distinct points
+(in general degree $\le d$ needs $d+1$ distinct nodes; repeated nodes add
+no rank). The degree bound itself comes from the flat inertial model, not
+from the samples---any three points fit some quadratic, so three samples
+cannot certify quadraticity. Additional samples at distinct nodes must have
+zero third divided differences; finitely many such passes test the model
+but do not prove $Q$ is quadratic between or beyond the nodes. Realizability by this $L$-record requires
 
 $$
 0\le A<1,
@@ -1254,6 +1328,20 @@ $F_{AB}^{-1}(y)=\gamma y-\sqrt{(\gamma^2-1)y^2+b^2}$ while
 $F_{BA}(y)=\gamma y+\sqrt{(\gamma^2-1)y^2+b^2}$, so at $y=0$ they give
 $-b$ and $+b$ respectively. The immediate-relay round trip is
 $F_{BA}\circ F_{AB}$, not $F_{AB}^{-1}\circ F_{AB}$.
+
+**Domain/inverse/exchange audit.** $F_{AB}$ maps $A$-clock emission readings
+$e$ to $B$-clock reception readings; $F_{BA}$ maps $B$-clock emissions
+$\tau$ to $A$-clock receptions. In centered coordinates the two formulas
+have the same functional form, but their arguments live on different clocks
+and their centers $(t_*,c_2)$ are exchanged; identifying the formulas as one
+function of one variable is exactly the error above. $F_{AB}^{-1}$ is a
+third map, $B$-readings $\to$ the $A$-emission that produced them (the
+minus branch), not a reciprocal experiment. Exchanging the ship labels
+$A\leftrightarrow B$ swaps $F_{AB}\leftrightarrow F_{BA}$,
+$t_*\leftrightarrow c_2$, and the $A$-initiated/$B$-initiated round trips;
+it does not turn either directed map into the other's inverse. Both maps
+are defined on all of $\mathbb R$ in this model ($b>0$); $b=0$ is the
+excluded kink case below.
 
 **T-SR-03 — Correctly paired identity. [PROVED within the centered model]**
 
@@ -1493,7 +1581,17 @@ M=
 \end{pmatrix}.
 $$
 
-The table supports additivity and scaling only on tested preparations. Three independent directions determine a linear vector response after linearity is checked. Six determine a general symmetric scalar quadratic response. A nonlinear term $(\varepsilon xy,0,0)$ is invisible on the axes but visible on mixed preparations.
+The table supports additivity and scaling only on tested preparations.
+**Rank audit:** after linearity is assumed/checked, a linear map
+$\mathbb R^3\to\mathbb R^3$ (9 parameters, no symmetry assumed) is
+determined by three vector responses iff the three preparation directions
+form a rank-$3$ (invertible) direction matrix; three collinear or coplanar
+preparations leave a nontrivial kernel undetermined. A symmetric scalar
+quadratic form has $6$ parameters and is determined by six evaluations iff
+the evaluation functionals have rank $6$ (e.g. three axes plus three mixed
+diagonals); the three axes alone have rank $3$ and leave all cross terms
+free. A nonlinear term $(\varepsilon xy,0,0)$ is likewise invisible on the
+axes but visible on mixed preparations.
 
 **T-GR-02 — One-sided finite flat-inertial obstruction. [PROVED]**
 
@@ -1503,7 +1601,8 @@ $$
 \mathbf r(t)=\mathbf a+\mathbf vt,\qquad q(t)=|\mathbf a+\mathbf vt|^2.
 $$
 
-For three equally spaced readings,
+For three equally spaced readings with spacing $h\ne0$ (distinct nodes;
+$h=0$ is one reading repeated),
 
 $$
 q_2-2q_1+q_0=2h^2|\mathbf v|^2\ge0.
@@ -1596,6 +1695,22 @@ $$
 
 the Weyl connection is unchanged: the pair $(g,A)$ is a representative,
 and only its gauge class is geometric.
+
+**Hypothesis audit (EPS).** (i) *Dimension:* $\ge3$; the dimension-$2$
+conformal/projective degeneracy is outside the imported theorem and no
+uniqueness is claimed there. (ii) *Regularity:* smooth $M$, $[g]$,
+$[\nabla]$, and $A$; finite-differentiability variants are not asserted,
+and no finite record supplies this regularity. (iii) *Torsion:* the
+projective class is that of a torsion-free connection---unparametrized
+geodesics see only symmetric coefficients (III.6), so torsion, if present,
+is extra data the EPS conclusion does not determine. (iv) *Compatibility:*
+both clauses are needed---null geodesics coincide with null curves *and*
+timelike free fall stays inside the cones with rich non-null directions;
+null compatibility alone leaves $A$ free (below). (v) *Gauge:* only the
+class of $(g,A)$ under $g\mapsto e^{2\phi}g$, $A\mapsto A-d\phi$
+($\phi$ smooth) is geometric; $A$ and $g$ separately, and any period
+$\oint A$ quoted without its loop, are representative-dependent, while
+$dA$ is gauge-invariant.
 
 **Compatibility on the null sector alone does not determine the Weyl
 1-form $A$.** For
