@@ -1846,4 +1846,54 @@ mod tests {
         assert_ne!(s_mul.stripped_type_key, s_add.stripped_type_key);
         assert_eq!(s_mul.coercion_stripped_key, s_add.coercion_stripped_key);
     }
+
+    #[test]
+    fn coercion_stripped_debruijn_capture_and_dropped_inst_slot() {
+        // pi(0, A, pi(3, Group #0, pi(0, #1, lam(0, #2, app(app(#3, #2), #0)))))
+        // Dropping bi=3 binder shifts outer kept `A` consistently and replaces any ref to the bi=3 binder with ["tc_slot"].
+        let tree: Value = serde_json::from_str(
+            r#"["pi",0,["c",[null,"A"],[]],["pi",3,["@",["c",[null,"Group"],[]],["v",0]],["pi",0,["v",1],["lam",0,["v",2],["@",["@",["v",3],["v",2]],["v",0]]]]]]"#,
+        )
+        .unwrap();
+        let expected: Value = serde_json::from_str(
+            r#"["pi",["c","A"],["pi",["v",0],["lam",["v",1],["@",["@",["v",2],["tc_slot"]],["v",0]]]]]"#,
+        )
+        .unwrap();
+        assert_eq!(coercion_stripped_type(&tree), expected);
+    }
+
+    #[test]
+    fn coercion_stripped_false_collision_and_underapplied_op_are_explicit() {
+        // Distinct algebraic strength (Group vs CommGroup) intentionally collide under coercion_stripped_type
+        // while remaining distinct under stripped_type — proving coercion_stripped_key is a lead only.
+        let g_tree: Value = serde_json::from_str(
+            r#"["pi",1,["sort",["0"]],["pi",3,["@",["c",[null,"Group"],[]],["v",0]],["pi",0,["v",1],["v",2]]]]"#,
+        )
+        .unwrap();
+        let cg_tree: Value = serde_json::from_str(
+            r#"["pi",1,["sort",["0"]],["pi",3,["@",["c",[null,"CommGroup"],[]],["v",0]],["pi",0,["v",1],["v",2]]]]"#,
+        )
+        .unwrap();
+        let sg = compute_structural_sig(&g_tree);
+        let scg = compute_structural_sig(&cg_tree);
+        assert_ne!(sg.stripped_type_key, scg.stripped_type_key);
+        assert_eq!(sg.coercion_stripped_key, scg.coercion_stripped_key);
+
+        // Under-applied binary op (`HMul.hMul` with 1 arg < arity 2) must not drop its argument.
+        let under: Value = serde_json::from_str(
+            r#"["@",["c",[[null,"HMul"],"hMul"],[]],["v",0]]"#,
+        )
+        .unwrap();
+        assert_eq!(coercion_stripped_type(&under), json!(["@", ["op_bin"], ["v", 0]]));
+    }
+
+    #[test]
+    fn coercion_depth_handles_curried_spine_and_mdata() {
+        let tree: Value = serde_json::from_str(
+            r#"["mdata",["@",["@",["c",[[null,"Group"],"toDivInvMonoid"],[]],["v",0]],["@",["c",[null,"instHMul"],[]],["v",1]]]]"#,
+        )
+        .unwrap();
+        // Outer toDivInvMonoid (+1) + inner instHMul (+1) = 2
+        assert_eq!(coercion_depth(&tree), 2);
+    }
 }

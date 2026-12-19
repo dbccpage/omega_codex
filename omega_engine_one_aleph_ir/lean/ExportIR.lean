@@ -236,18 +236,32 @@ def emitReceipt (o : Opts) (requested : String) (emitted filtered : Nat)
   IO.eprintln receipt.compress
 
 def scan (o : Opts) (file : String) : IO (Nat × Nat × Bool) := do
-  let (md, _) ← readModuleData file
-  let privPath := file ++ ".private"
+  let basePath := System.FilePath.mk file
+  let serverPath := System.FilePath.mk (file ++ ".server")
+  let privPath := System.FilePath.mk (file ++ ".private")
+  let hasServer ← serverPath.pathExists
+  let hasPriv ← privPath.pathExists
   let mut privMap : Std.HashMap Name ConstantInfo := {}
   let mut modulePrivateChecked : Bool := false
-  if ← (System.FilePath.mk privPath).pathExists then
-    try
-      let (pmd, _) ← readModuleData privPath
-      for pci in pmd.constants do
-        privMap := privMap.insert pci.name pci
-      modulePrivateChecked := true
-    catch _ =>
-      modulePrivateChecked := false
+  let md ←
+    if hasPriv then
+      let parts :=
+        if hasServer then #[basePath, serverPath, privPath]
+        else #[basePath, privPath]
+      let loaded ← readModuleDataParts parts
+      if h0 : 0 < loaded.size then
+        let (baseMd, _) := loaded[0]
+        if hLast : loaded.size - 1 < loaded.size then
+          let (privMd, _) := loaded[loaded.size - 1]
+          for pci in privMd.constants do
+            privMap := privMap.insert pci.name pci
+          modulePrivateChecked := true
+        pure baseMd
+      else
+        throw <| IO.userError s!"readModuleDataParts returned empty array for {file}"
+    else
+      let (baseMd, _) ← readModuleData file
+      pure baseMd
   let mut emitted : Nat := 0
   let mut filtered : Nat := 0
   let mut truncated : Bool := false

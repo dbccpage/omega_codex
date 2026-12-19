@@ -278,3 +278,41 @@ Grounded in live disk census (`1,108` `.lean` files under `fm/lean/Aleph/`: `807
 2. **What this report does not support:** It does not establish full 201k-file elaboration, general foundational minimality, equivalence of clustered Mathlib pairs without Lean proof replay, elimination of `IR-2` coboundary structure, or derivation of `PreMark.Read` / infinite Hilbert spaces from `MinusOne`.
 3. **Narrowest defensible claim:** Combining live-filtered multi-toolchain ingestion, `pi`-peeled / coercion-stripped structural signatures, and kernel-checked `MinusOne`-rooted reconstructions yields measurable structural compression leads and bounded-memory dependency indexing across `Aleph`, `One`, and a `154`-module Mathlib shard.
 4. **Next test needed:** Make `ExportIR.lean` iterative to eliminate the `3` Mathlib `0xC0000005` stack overflows, run `M01-Mathlib` to `275/275` modules, and test automated Lean proof-replay promotion on a sampled `coercion_stripped_key` `Group`/`AddGroup` cluster.
+
+---
+
+## 6. PR #1559 Review Repairs & DV-03 External Family Compression Metrics (2026-12-19)
+
+**Architecture note:** `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean` is retained strictly as a **reconstruction benchmark artifact** (`20/20` constructions, `45` audited theorems), not as a permanent foundational layer in the Aleph DAG.
+
+### 6.1 A01–A07 Repair Summary
+
+| ID | Fix | Verification |
+|---|---|---|
+| **A01 / A02** | Reproduced `0xC0000005` on `Mathlib/Logic/Equiv/Multiset.olean` (68 KB): cross-region compacted-pointer access from calling `readModuleData` separately on `.olean` and `.olean.private` (NOT a stack overflow). Replaced with `Lean.readModuleDataParts` in `lean/ExportIR.lean` (works identically on `v4.33.0` and `v4.36.0`). | `M01-Mathlib-fixed`: **`272/272`** receipts, **`0`** failed batches, **`16,199`** decls (`0` misclassified `axiom`s), `export_complete=true` |
+| **A03** | Added explicit `completeness` block to `aleph_ir/corpus_pipeline.py` (`modules_requested`, `receipts_seen`, `modules_missing_receipt`, `records_emitted_valid`, `malformed_lines_dropped`, `records_unaccounted_from_failed_batches`, `export_complete`). | Verified `0` missing / `0` dropped / `export_complete=true` on `M01-Mathlib-fixed` |
+| **A04** | Added idempotent `backfill_deps_and_sigs` in `src/aleph/ir/src/store.rs` for legacy `user_version=4` DBs missing `decl_dep`/`decl_structural_sig`. | `store::tests::legacy_v4_db_migration_and_backfill_is_idempotent` (`OK`) |
+| **A05** | Added `node_statuses` (`resolved`, `stale`, `external_or_missing`) and `status_counts` to `DepQueryReport` in `store.rs`. | `store::tests::query_deps_distinguishes_resolved_stale_and_external_missing` (`OK`) |
+| **A06** | Added adversarial tests for de Bruijn capture/shifting under dropped `BinderInfo=3` binders, `Group` vs `CommGroup` intentional collision (`structural-lead-only-not-equivalence`), under-applied ops, and `mdata`/curried `coercion_depth`. | `cargo test --offline`: **`24/24` OK** |
+| **A07** | Split RSS reporting into `rust_ingest_peak_rss_mb` (`77.38 MB`), `export_max_batch_peak_rss_mb` (`12.1 MB`, `elan` shim), and `python_orchestrator_peak_rss_mb` (`null` via Win32 pseudo-handle) with explicit `pipeline_peak_rss_scope`. | Verified in `m01_mathlib_v436_fixed_summary.json` |
+
+### 6.2 DV-03 — Mechanical Anti-Unification on External `Mathlib.Algebra.Group.*` Theorems
+
+| Metric | Value | Note |
+|---|---:|---|
+| `N` (original declarations examined) | `4,026` | Active `theorem`s in `Mathlib.Algebra.Group.*` (`M01-Mathlib-fixed`) |
+| `K` (retained cluster templates) | `340` | Multi-member `coercion_stripped_key` clusters (`276` cross-`stripped_type_key`) |
+| `P` (parameter slots / bytes) | `5,372` slots (`618,998 B` template + `188,754 B` params) | Full parameter + template cost counted |
+| `R` (structurally reconstructed) | `742` | `0` round-trip failures (`instantiate(template, sub) == type_tree`) |
+| `U` (unresolved / singleton) | `3,284` | Not clustered at `coercion_stripped_key` |
+| `E` (eliminated structural candidates / Lean-verified) | `402` / **`0`** | `E_eliminated_lean_verified = 0` pending proof replay |
+| `C_R = R / N` (reconstruction coverage) | `0.1843` (`18.43%`) | Structural template coverage over `N=4,026` |
+| `C_F = R / K` (family reduction) | `2.1824×` | Mean members per retained template |
+| Net byte ratio (clustered only) | **`1.911×`** | `1,543,837 B` original vs `807,752 B` (`template + params`) |
+
+Top mechanically discovered cross-`stripped_type_key` families (zero hardcoded names):
+- `52bff63e6aee95af` (`n=6`, `holes=8`, `2.201×`): `AddMonoid.zero_add`, `AddZeroClass.zero_add`, `Monoid.one_mul`, `MulOneClass.one_mul`, ...
+- `7d86d21def7f8e8f` (`n=6`, `holes=8`, `2.303×`): `DivInvOneMonoid.inv_one`, `InvOneClass.inv_one`, `NegZeroClass.neg_zero`, `SubNegZeroMonoid.neg_zero`, ...
+- `92d25940b1d5332a` (`n=6`, `holes=4`, `2.693×`): `DivisionMonoid.inv_inv`, `InvolutiveInv.inv_inv`, `InvolutiveNeg.neg_neg`, `SubtractionMonoid.neg_neg`, ...
+- `fb3eee2d874373bb` (`n=6`, `holes=6`, `2.763×`): `AddCommGroup.add_comm`, `AddCommMonoid.add_comm`, `CommGroup.mul_comm`, `CommMonoid.mul_comm`, ...
+- `fd2c85e40514fe41` (`n=6`, `holes=8`, `2.201×`): `AddMonoid.add_zero`, `AddZeroClass.add_zero`, `Monoid.mul_one`, `MulOneClass.mul_one`, ...

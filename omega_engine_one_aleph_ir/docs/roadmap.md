@@ -233,3 +233,9 @@ Completed slices (details in [reconstruction_experiment_001.md](../research/reco
 2. **Lean proof-replay promotion for `coercion_stripped_key` clusters (`OPEN`):** Promote sampled `Group`/`AddGroup` dual clusters from `structural-lead-only-not-equivalence` to replayable Lean transport proofs.
 3. **Human sign-off on B6 cleanup & `O1` (`OPEN`):** Authorize removal of `158` stale orphan `.olean` build artifacts, consolidation of duplicate `D2`/`S2` and `Report`/`Demand` definitions, and final sign-off on `retrieval_query_set_v1.jsonl`.
 4. **Foundational boundaries (`OPEN`):** Constructive derivation of `PreMark.Read` host-type quantification from bare `MinusOne.Confrontation` (`R02`); non-eliminable `IR-2` additive/coboundary structure (`r18_same_kernel_diff_image`); infinite/Hilbert-space terms outside finite `CoordVec`.
+
+### PR #1559 Review Repairs Completed (2026-12-19)
+- **DV-01 (`CHECKED`):** `readModuleDataParts` fix in `ExportIR.lean` resolves `0xC0000005`; `M01-Mathlib-fixed` completed `272/272` modules (`export_complete=true`, `0` failed batches, `0` dropped lines, `0` misclassified `axiom`s).
+- **DV-02 (`CHECKED`):** Added A03 completeness receipts, A04 idempotent `backfill_deps_and_sigs`, A05 `resolved`/`stale`/`external_or_missing` dep status counts, A06 adversarial capture/collision tests (`cargo test` `24/24`), and A07 per-process RSS reporting.
+- **DV-03 (`CHECKED`, structural only):** Mechanical anti-unification across `4,026` external `Mathlib.Algebra.Group.*` theorems produced `K=340` templates, `R=742` (`C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio counting `template+params`, `E_eliminated_lean_verified=0`).
+- **DV-04 / DV-05 (`OPEN`):** Replay Lean proofs for sampled `DV-03` dual clusters to move `E_eliminated_lean_verified > 0`, and migrate surviving constructions out of benchmark `0.0.0.0.8.GenerativeReconstruction.lean` into their earliest justified Aleph DAG positions.

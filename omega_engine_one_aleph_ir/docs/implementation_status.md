@@ -185,3 +185,10 @@ Full experimental report: [reconstruction_experiment_001.md](../research/reconst
   - `I04-Math-10k` (`v4.34.1`, read-only source inventory): `11,582` `.lean` files across `8` roots, `25,188` resolved / `8,397` unresolved (`8,362` external, `35` missing), `0` ambiguous / `0` duplicate module identities, `121` complete closures, `49,841.89 ms` (`232.4 files/s`).
 - **Vertical B flat Lean modules (`PROVED`, bounded models):** `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` (`9/11` zero-axiom, `2/11` `[propext]`), `0.0.0.0.0.PreMark.lean` (`4/4` zero-axiom), and `0.0.0.0.8.GenerativeReconstruction.lean` (`R01`–`R20`, `36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]`, `0` `sorry`, `0` `Classical.choice`, `0` custom axioms).
 - **Zero destructive deletions:** No tracked files under `fm/lean/Aleph/`, `fm/lean/Math/`, or `ANA-666-ONE-AND-ALEPH/` were modified or deleted; live PostgreSQL was not touched.
+
+## PR #1559 Review Repairs (2026-12-19)
+
+- **A01/A02 (`CHECKED`):** Fixed `0xC0000005` cross-region compacted-pointer access violation in `lean/ExportIR.lean` by switching to `Lean.readModuleDataParts`. `M01-Mathlib-fixed` completed `272/272` modules (`16,199` decls, `0` failed batches, `0` dropped lines, `0` misclassified `axiom`s, `export_complete=true`, `77.38 MB` Rust RSS).
+- **A03–A07 (`CHECKED`):** Added explicit `completeness` block & per-process RSS fields in `corpus_pipeline.py`; added idempotent `backfill_deps_and_sigs` (`A04`) and `node_statuses`/`status_counts` (`A05`) in `src/aleph/ir/src/store.rs`; added adversarial capture/collision/under-application/`mdata` tests (`A06`) in `src/aleph/ir/src/expr.rs`. `cargo test --offline` `24/24 OK`; Python suite `11/11 OK`.
+- **DV-03 (`CHECKED`, structural only):** Mechanical anti-unification on `4,026` `Mathlib.Algebra.Group.*` theorems yielded `K=340`, `R=742` (`0` round-trip failures), `C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio (counting `template + params`), `E_eliminated_lean_verified=0`.
+- **Benchmark classification:** `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean` is retained as a benchmark artifact only, not a permanent foundational layer.
