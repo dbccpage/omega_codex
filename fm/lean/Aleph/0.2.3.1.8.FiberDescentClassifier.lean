@@ -36,7 +36,11 @@ owner stated:
    is equivalent to refining that joint report. This is minimality
    inside the refinement order over `p`, not absolute minimality over
    all reports, and the joint report adjoins the demand itself: it is
-   an existence statement, not a discovery algorithm.
+   an existence statement, not a discovery algorithm. It is also not
+   minimality of storage, description length, alphabet size, or any
+   other cost: those are priced Terms that must be supplied with a
+   monotonicity law before order-minimality says anything about them
+   (the §7 cost fence below).
 
 It also promotes the all-inner selected-composition converse
 (paper 110 C09, previously only in the non-aggregate
@@ -771,6 +775,132 @@ theorem joint_static_not_dyn_countermodel :
   refine ⟨fun h => Bool.noConfusion (h (true, false) (true, true) rfl),
     (joint_admissible _ _).2⟩
 
+/-! ### Cost fence: coarsest is order-minimality, not cost-minimality
+
+`joint_coarsest_admissible` / `joint_least_informative_admissible`
+say the joint report makes no distinction an admissible repair can
+avoid. They say nothing about storage, description length, alphabet
+size, runtime, or any other cost of representing or computing the
+report: no cost function occurs in `AdmissibleRefinement`, and the
+refinement order does not price its own elements. A cost claim
+needs two extra supplied Terms — a cost function and its
+monotonicity under refinement — and then, and only then,
+order-minimality transfers to cost-minimality
+(`joint_coarsest_cost_minimal_of_monotone_cost`). Without
+monotonicity the transfer fails already on `Bool × Bool`: two
+reports with the same (discrete) kernel, each coarsest admissible,
+carry different supplied costs
+(`joint_coarsest_not_cost_minimal_countermodel`), and the coarsest
+repair's realized alphabet can strictly exceed the original
+report's (`joint_coarsest_realized_alphabet_exceeds_report`): the
+repair adjoins the demand, so "least informative admissible" must
+never be read as "cheaper to store than `p`". -/
+
+/-- The exact extra hypothesis that turns coarsest into cheapest:
+if the supplied `cost` is monotone under refinement (a finer
+report costs at least as much as any report it refines), then the
+joint report minimizes `cost` among admissible refinements. The
+monotonicity is a hypothesis on the cost Term, not a consequence
+of the refinement order. -/
+theorem joint_coarsest_cost_minimal_of_monotone_cost
+    {X R Q : Type} (p : X → R) (d : X → Q)
+    (cost : ∀ {S : Type}, (X → S) → Nat)
+    (hmono : ∀ {S T : Type} (s : X → S) (t : X → T),
+      Refines s t → cost t ≤ cost s)
+    {S : Type} (s : X → S) (hs : AdmissibleRefinement p d s) :
+    cost (Aleph.Refinement.Joint p d) ≤ cost s :=
+  hmono s (Aleph.Refinement.Joint p d) (joint_coarsest_admissible hs)
+
+/-- Without cost monotonicity, coarsest does not select a cheapest
+representative: `Joint fst snd` and `Joint snd fst` are both
+coarsest admissible for `fst`/`snd` (same kernel, each refines the
+other), yet the supplied cost below prices the first at `1` and
+the second at `0`. The cost is deliberately arbitrary — that is
+the point: nothing in order-minimality constrains it. Any real
+storage/description/alphabet cost must be supplied and proved
+monotone (previous theorem) before "coarsest" may be read as
+"cheapest". -/
+theorem joint_coarsest_not_cost_minimal_countermodel :
+    ∃ cost : (Bool × Bool → Bool × Bool) → Nat,
+      AdmissibleRefinement (Prod.fst : Bool × Bool → Bool)
+          (Prod.snd : Bool × Bool → Bool)
+          (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool)) ∧
+        AdmissibleRefinement (Prod.fst : Bool × Bool → Bool)
+          (Prod.snd : Bool × Bool → Bool)
+          (Aleph.Refinement.Joint (Prod.snd : Bool × Bool → Bool)
+            (Prod.fst : Bool × Bool → Bool)) ∧
+        Refines (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool))
+          (Aleph.Refinement.Joint (Prod.snd : Bool × Bool → Bool)
+            (Prod.fst : Bool × Bool → Bool)) ∧
+        Refines (Aleph.Refinement.Joint (Prod.snd : Bool × Bool → Bool)
+            (Prod.fst : Bool × Bool → Bool))
+          (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool)) ∧
+        cost (Aleph.Refinement.Joint (Prod.snd : Bool × Bool → Bool)
+            (Prod.fst : Bool × Bool → Bool)) <
+          cost (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool)) := by
+  refine ⟨fun f => if (f (true, false)).1 then 1 else 0,
+    joint_admissible _ _, ⟨fun a b h => ((joint_eq_iff _ _ a b).mp h).2,
+      fun a b h => ((joint_eq_iff _ _ a b).mp h).1⟩,
+    fun a b h => (joint_eq_iff _ _ a b).mpr
+      ⟨((joint_eq_iff _ _ a b).mp h).2, ((joint_eq_iff _ _ a b).mp h).1⟩,
+    fun a b h => (joint_eq_iff _ _ a b).mpr
+      ⟨((joint_eq_iff _ _ a b).mp h).2, ((joint_eq_iff _ _ a b).mp h).1⟩,
+    by decide⟩
+
+/-- Alphabet fence: the coarsest admissible repair can have a
+strictly larger realized alphabet than the report it repairs.
+`fst` takes two values; its coarsest admissible repair for demand
+`snd`, namely `Joint fst snd`, takes four pairwise distinct
+values. Least-informative among admissible refinements is
+compatible with strictly more storage than the original report;
+alphabet/storage minimality is a separate, priced claim. -/
+theorem joint_coarsest_realized_alphabet_exceeds_report :
+    AdmissibleRefinement (Prod.fst : Bool × Bool → Bool)
+        (Prod.snd : Bool × Bool → Bool)
+        (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+          (Prod.snd : Bool × Bool → Bool)) ∧
+      (∀ {S : Type} (s : Bool × Bool → S),
+        AdmissibleRefinement (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) s →
+          Refines s (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool))) ∧
+      (∀ x : Bool × Bool, Prod.fst x = false ∨ Prod.fst x = true) ∧
+      ∃ a b c e : Bool × Bool,
+        Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) a ≠
+          Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) b ∧
+        Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) a ≠
+          Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) c ∧
+        Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) a ≠
+          Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) e ∧
+        Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) b ≠
+          Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) c ∧
+        Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) b ≠
+          Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) e ∧
+        Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) c ≠
+          Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool)
+            (Prod.snd : Bool × Bool → Bool) e := by
+  refine ⟨joint_admissible _ _, fun _ hs => joint_coarsest_admissible hs,
+    fun x => match x with
+      | (false, _) => Or.inl rfl
+      | (true, _) => Or.inr rfl,
+    (false, false), (false, true), (true, false), (true, true),
+    by decide, by decide, by decide, by decide, by decide, by decide⟩
+
 /-! ## 8. Restricted search: the exact coverage condition
 
 A negative finite search (`findObstruction r d l = none`) yields
@@ -941,6 +1071,9 @@ theorem restricted_search_not_universal_int :
 #print axioms joint_not_globally_least_countermodel
 #print axioms dyn_joint_coarsest
 #print axioms joint_static_not_dyn_countermodel
+#print axioms joint_coarsest_cost_minimal_of_monotone_cost
+#print axioms joint_coarsest_not_cost_minimal_countermodel
+#print axioms joint_coarsest_realized_alphabet_exceeds_report
 #print axioms kernelLe_of_findObstruction_none_representatives
 #print axioms representatives_of_cover
 #print axioms representatives_strictly_weaker

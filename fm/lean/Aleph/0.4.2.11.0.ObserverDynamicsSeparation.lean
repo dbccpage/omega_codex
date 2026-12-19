@@ -1,3 +1,5 @@
+import Aleph.«0.2.3.1.8.FiberDescentClassifier»
+
 /-!
 # Observer-structure and static/dynamical separations (Wave 4, papers 050/080)
 
@@ -22,6 +24,14 @@ authority* separations, stated against an independently specified demand.
 AuthorityEffect: None.  GenesisEffect: None.
 Terms: every carrier, report, demand, evolution and budget below is a
 declared finite fixture; no external observer is introduced.
+
+PR #1531 repair: this module now imports the canonical classifier
+`0.2.3.1.8.FiberDescentClassifier` and its closing bridge section
+restates the static/dynamical separations in that owner's
+`KernelLe p d` vs `KernelLe p (d ∘ T)` vocabulary, by applying the
+classifier's theorems. No parallel adequacy framework is defined
+here; where a bridge statement duplicates a fixture above in
+decoder form, the duplication is marked as such.
 -/
 
 set_option autoImplicit false
@@ -305,14 +315,16 @@ theorem checked_certificate_accepts_valid :
 /-! ## Dynamical adequacy in general (Slice B generalization)
 
 The fixtures above are instances of one criterion, stated here in
-plain form (this module imports no fiber-descent owner, and no
-parallel adequacy definition is introduced): a report `P` is
-dynamically adequate for demand `D` under dynamics `T` iff
-`D ∘ T` is constant on `P`-fibers, iff no colliding pair is
-separated by the evolved demand. The canonical kernel-inclusion
-packaging is `Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T)` in
-`0.2.3.1.8.FiberDescentClassifier`; the statements below are its
-decoder/fiber form for this module's fixtures. -/
+plain form (no parallel adequacy definition is introduced): a
+report `P` is dynamically adequate for demand `D` under dynamics
+`T` iff `D ∘ T` is constant on `P`-fibers, iff no colliding pair
+is separated by the evolved demand. The canonical
+kernel-inclusion packaging is
+`Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T)` in
+`0.2.3.1.8.FiberDescentClassifier`, now imported by this module;
+the statements below are its decoder/fiber form for this module's
+fixtures, and the closing bridge section identifies the two forms
+by applying the classifier, not by reproving it. -/
 
 /-- Dynamical adequacy criterion: fiber constancy of the evolved
 demand is exactly absence of a dynamical obstruction pair.
@@ -448,6 +460,168 @@ theorem restricted_decoder_not_universal :
   simp at ha'
   rw [ha'] at hD
   exact Bool.noConfusion hD
+
+/-! ## Bridge to the canonical classifier (PR #1531 repair)
+
+Static adequacy is `KernelLe p d`; dynamical adequacy under `T`
+is `KernelLe p (d ∘ T)`. Both are the classifier owner's
+predicate (`0.2.3.1.8.FiberDescentClassifier`,
+`Aleph.Discovery.FiberDescent.KernelLe`); this section defines no
+adequacy notion of its own and proves nothing the classifier has
+not already proved — each statement is an application of a named
+classifier theorem, translating this module's decoder/fiber
+fixtures into kernel-inclusion form. Duplicates are marked:
+several fixtures above (`static_adequate_dynamically_inadequate`,
+`dyn_not_static`, `dyn_adequate_iff_no_collision`, …) are the
+decoder-form shadows of classifier countermodels, retained as
+finite fixtures; the kernel-form originals live in the
+classifier and are cited, not reproved, below. -/
+
+/-- Static adequacy, fiber form, is the classifier's
+`KernelLe p d`. Definitional (`KernelLe` unfolds to fiber
+constancy); the classifier's `kernelLe_iff_fiberConstant` is the
+same identification under the owner's `FiberConstant` name. -/
+theorem static_adequate_iff_kernelLe {X R Q : Type}
+    (p : X → R) (d : X → Q) :
+    (∀ a b, p a = p b → d a = d b) ↔
+      Aleph.Discovery.FiberDescent.KernelLe p d :=
+  Iff.rfl
+
+/-- Dynamical adequacy, fiber form, is the classifier's
+`KernelLe p (d ∘ T)`: the evolved demand, not the static demand,
+must be constant on report fibers. Application of the
+classifier's `dyn_kernelLe_iff_fiberConstant`; duplicate in
+content of the fiber half of `dyn_adequate_iff_no_collision`
+above, which is its no-collision-pair form. -/
+theorem dyn_adequate_iff_kernelLe_comp {X R Q : Type}
+    (p : X → R) (d : X → Q) (T : X → X) :
+    (∀ a b, p a = p b → d (T a) = d (T b)) ↔
+      Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T) :=
+  (Aleph.Discovery.FiberDescent.dyn_kernelLe_iff_fiberConstant p d T).symm
+
+/-- Static ambient decoder, exact boundary: a total decoder
+exists iff `KernelLe p d` and a demand value exists whenever a
+report value does. Application of the classifier's
+`ambient_factors_iff_kernelLe_and_nonempty`; this is the general
+form behind the decoder existences in the fixtures above. -/
+theorem static_decoder_iff_kernelLe_and_nonempty {X R Q : Type}
+    (p : X → R) (d : X → Q) :
+    (∃ g : R → Q, ∀ a, g (p a) = d a) ↔
+      Aleph.Discovery.FiberDescent.KernelLe p d ∧
+        (Nonempty R → Nonempty Q) :=
+  Aleph.Discovery.FiberDescent.ambient_factors_iff_kernelLe_and_nonempty p d
+
+/-- Dynamical ambient decoder, exact boundary: a total decoder
+for the evolved demand exists iff `KernelLe p (d ∘ T)` and the
+same inhabitedness boundary. Application of the classifier's
+`dyn_ambient_factors_iff`. The forward half duplicates
+`dyn_fiberConstant_of_decoder` above; the reverse half is what
+that fixture could not state without the classifier, and
+`dyn_empty_no_ambient_decoder` is its empty-boundary failure. -/
+theorem dyn_decoder_iff_kernelLe_comp_and_nonempty {X R Q : Type}
+    (p : X → R) (d : X → Q) (T : X → X) :
+    (∃ g : R → Q, ∀ a, g (p a) = d (T a)) ↔
+      Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T) ∧
+        (Nonempty R → Nonempty Q) :=
+  Aleph.Discovery.FiberDescent.dyn_ambient_factors_iff p d T
+
+/-- No dynamical obstruction pair is exactly
+`KernelLe p (d ∘ T)`. Application of the classifier's
+`dyn_no_obstruction_iff`; duplicate in content of
+`dyn_adequate_iff_no_collision` above, which states the same
+criterion with an explicit colliding pair and a `DecidableEq Q`
+hypothesis instead of the owner's obstruction predicate `O`. -/
+theorem dyn_adequate_iff_no_obstruction {X R Q : Type}
+    (p : X → R) (d : X → Q) (T : X → X) :
+    (∀ a b, ¬ Aleph.Obstruction.O p (d ∘ T) a b) ↔
+      Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T) :=
+  Aleph.Discovery.FiberDescent.dyn_no_obstruction_iff p d T
+
+/-- Static adequacy does not imply dynamical adequacy, kernel
+form: `KernelLe fst fst` holds, `KernelLe fst (fst ∘ swap)`
+fails. This is the classifier's `static_not_dyn_countermodel`
+cited verbatim; it duplicates, in kernel form, the decoder-form
+fixtures `static_adequate_dynamically_inadequate` and
+`static_not_dyn_int` above. -/
+theorem static_kernelLe_not_dyn_kernelLe :
+    Aleph.Discovery.FiberDescent.KernelLe
+        (Prod.fst : Bool × Bool → Bool) (Prod.fst : Bool × Bool → Bool) ∧
+      ¬ Aleph.Discovery.FiberDescent.KernelLe
+        (Prod.fst : Bool × Bool → Bool)
+        ((Prod.fst : Bool × Bool → Bool) ∘
+          (Prod.swap : Bool × Bool → Bool × Bool)) :=
+  Aleph.Discovery.FiberDescent.static_not_dyn_countermodel
+
+/-- Dynamical adequacy does not imply static adequacy, kernel
+form: collapsing dynamics. The classifier's
+`dyn_not_static_countermodel` cited verbatim; duplicate in
+kernel form of `dyn_not_static` above. Together with the
+previous theorem: `KernelLe p d` and `KernelLe p (d ∘ T)` are
+independent in general; neither may be substituted for the
+other. -/
+theorem dyn_kernelLe_not_static_kernelLe :
+    ¬ Aleph.Discovery.FiberDescent.KernelLe
+        (Prod.fst : Bool × Bool → Bool) (Prod.snd : Bool × Bool → Bool) ∧
+      Aleph.Discovery.FiberDescent.KernelLe
+        (Prod.fst : Bool × Bool → Bool)
+        (Prod.snd ∘ fun _ : Bool × Bool => (false, false)) :=
+  Aleph.Discovery.FiberDescent.dyn_not_static_countermodel
+
+/-- The sufficient repair, kernel form: static adequacy plus the
+fiber law for `T` gives dynamical adequacy. Application of the
+classifier's `dyn_kernelLe_of_static_of_fiberLaw`; this
+generalizes `dynamical_adequate_of_report_preserving` and
+`dyn_decoder_of_static_of_report_preserving` above, whose
+pointwise preservation hypothesis is strictly stronger than the
+fiber law (cf. `report_preserving_not_necessary` and the
+classifier's `dyn_fiberLaw_not_necessary`). -/
+theorem dyn_kernelLe_of_static_kernelLe_of_fiberLaw {X R Q : Type}
+    {p : X → R} {d : X → Q} {T : X → X}
+    (hstatic : Aleph.Discovery.FiberDescent.KernelLe p d)
+    (hlaw : ∀ a b, p a = p b → p (T a) = p (T b)) :
+    Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T) :=
+  Aleph.Discovery.FiberDescent.dyn_kernelLe_of_static_of_fiberLaw
+    hstatic hlaw
+
+/-- Pointwise report preservation as a corollary of the fiber-law
+repair: `p (T a) = p a` for all `a` implies the fiber law, so
+static adequacy then gives `KernelLe p (d ∘ T)`. This is the
+kernel form of `dyn_decoder_of_static_of_report_preserving`
+above, derived through the classifier rather than reproved. -/
+theorem dyn_kernelLe_of_static_kernelLe_of_report_preserving
+    {X R Q : Type} {p : X → R} {d : X → Q} {T : X → X}
+    (hstatic : Aleph.Discovery.FiberDescent.KernelLe p d)
+    (hpres : ∀ a, p (T a) = p a) :
+    Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T) :=
+  dyn_kernelLe_of_static_kernelLe_of_fiberLaw hstatic
+    (fun a b hab => by rw [hpres a, hpres b]; exact hab)
+
+/-- The coarsest admissible repair for dynamical adequacy adjoins
+the evolved demand: `Joint p (d ∘ T)` is admissible for
+`KernelLe · (d ∘ T)` and every admissible refinement refines it.
+Application of the classifier's `dyn_joint_coarsest`. Note the
+classifier's cost fence: coarsest is refinement-order
+minimality only, not storage/description/alphabet minimality. -/
+theorem dyn_coarsest_admissible_repair {X R Q : Type}
+    (p : X → R) (d : X → Q) (T : X → X) :
+    Aleph.Discovery.FiberDescent.AdmissibleRefinement p (d ∘ T)
+        (Aleph.Refinement.Joint p (d ∘ T)) ∧
+      ∀ {S : Type} (s : X → S),
+        Aleph.Discovery.FiberDescent.AdmissibleRefinement p (d ∘ T) s →
+          Aleph.Discovery.FiberDescent.Refines s
+            (Aleph.Refinement.Joint p (d ∘ T)) :=
+  Aleph.Discovery.FiberDescent.dyn_joint_coarsest p d T
+
+#print axioms static_adequate_iff_kernelLe
+#print axioms dyn_adequate_iff_kernelLe_comp
+#print axioms static_decoder_iff_kernelLe_and_nonempty
+#print axioms dyn_decoder_iff_kernelLe_comp_and_nonempty
+#print axioms dyn_adequate_iff_no_obstruction
+#print axioms static_kernelLe_not_dyn_kernelLe
+#print axioms dyn_kernelLe_not_static_kernelLe
+#print axioms dyn_kernelLe_of_static_kernelLe_of_fiberLaw
+#print axioms dyn_kernelLe_of_static_kernelLe_of_report_preserving
+#print axioms dyn_coarsest_admissible_repair
 
 #print axioms dyn_adequate_iff_no_collision
 #print axioms dyn_fiberConstant_of_decoder

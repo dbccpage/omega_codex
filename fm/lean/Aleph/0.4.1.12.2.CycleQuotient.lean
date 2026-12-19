@@ -237,16 +237,39 @@ cycle.  Both hypotheses are load-bearing, by the countermodels
 below.  Circulation itself remains the complete invariant of the
 anchored coset (`0.4.1.12.5.AnchoredCycle`). -/
 
-/-- Zero minimum weight collapses the quotient cost: a nonzero
-circulation is attained at cost `0`, so the quotient gauge is not
-faithful without positivity of the weights (040 Lemma 5.1 /
-weighted refinement hypotheses). -/
+/-- Strengthened zero-weight collapse (PR #1531 repair): the
+weights need not all vanish. For arbitrary nonnegative weights
+`w : Fin n → Nat` (nonnegativity is the type) with a single zero
+edge `w e0 = 0`, every circulation value `S` is attained at
+weighted cost `0`, by concentrating the whole circulation on
+`e0`. Hence the weighted quotient value is `0` for every `S`,
+not merely unfaithful at one nonzero `S`: one zero edge, however
+expensive the remaining edges are, collapses the quotient gauge.
+Positivity of every weight (equivalently, of the minimum weight
+in `weighted_cycle_quotient`) is therefore load-bearing, not a
+normalization. -/
+theorem weighted_cycle_zero_edge_collapses_quotient {n : Nat}
+    (w : Fin n → Nat) (e0 : Fin n) (hw : w e0 = 0) :
+    ∀ S : Int, ∃ η : Fin n → Int,
+      finSum η = S ∧ weightedCost w η = 0 ∧ η = singleEdge e0 S := by
+  intro S
+  refine ⟨singleEdge e0 S, finSum_singleEdge e0 S, ?_, rfl⟩
+  rw [weightedCost_singleEdge, hw]; simp
+
+/-- Corollary, the original all-zero-weights statement: zero
+minimum weight collapses the quotient cost, a nonzero
+circulation is attained at cost `0`, so the quotient gauge is
+not faithful without positivity of the weights (040 Lemma 5.1 /
+weighted refinement hypotheses). This is the specialization of
+`weighted_cycle_zero_edge_collapses_quotient` to `w = fun _ => 0`,
+retained under its original name and statement. -/
 theorem weighted_cycle_zero_weight_not_faithful {n : Nat} (e0 : Fin n)
     (S : Int) (hS : S ≠ 0) :
     finSum (singleEdge e0 S) = S ∧
     weightedCost (fun _ => 0) (singleEdge e0 S) = 0 ∧ S ≠ 0 := by
-  refine ⟨finSum_singleEdge e0 S, ?_, hS⟩
-  rw [weightedCost_singleEdge]; simp
+  obtain ⟨η, hη, hcost, rfl⟩ :=
+    weighted_cycle_zero_edge_collapses_quotient (fun _ => 0) e0 rfl S
+  exact ⟨hη, hcost, hS⟩
 
 /-- Empty cycle: the only circulation is `0`; a nonzero circulation
 class is unattainable, so `normalized_cycle_quotient` needs its
@@ -265,6 +288,7 @@ theorem weighted_quotient_faithful_needs_positive {n : Nat}
   | zero => simp [hw] at hpos
   | succ k => exact Nat.succ_pos k
 
+#print axioms weighted_cycle_zero_edge_collapses_quotient
 #print axioms weighted_cycle_zero_weight_not_faithful
 #print axioms empty_cycle_circulation_zero
 #print axioms weighted_quotient_faithful_needs_positive

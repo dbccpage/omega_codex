@@ -1,4 +1,4 @@
-# Canonical Aleph references — 060_covering_edge_descent_to_functorial_presheaves (Slice C, PR #1531 head `81b193e2` supplied pin; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
+# Canonical Aleph references — 060_covering_edge_descent_to_functorial_presheaves (Slice C, PR #1531 head `a209d5c4`; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
 
 AuthorityEffect: None. GenesisEffect: None. Append-ready snippet for `paper_claim_ledger.md`; manuscript/ledger not overwritten. Full rows: `fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv` (1175 rows).
 
@@ -40,18 +40,18 @@ Counts (27 paper claims): correspondence exact 1, specialization 21, conditional
 
 | row_id | summary | verified | disposition | correspondence | verified_ref | remaining_obligation |
 |---|---|---|---|---|---|---|
-| OWNER-13.0.CoveringDescent | scalar curvature flatness delta2 cokernel[2] | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.0.CoveringDescent.lean | weighted_* are trivial arithmetic fixtures not solver theorems |
-| OWNER-13.1.HigherCellOnset | triangle exactness Hodge Mat2 projectors retraction onset | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.1.HigherCellOnset.lean | cokernel_two_same_as_060 duplicate restatement |
-| OWNER-13.2.CertifiedHolonomy | D4 product projector circulation holonomy sign witness | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.2.CertifiedHolonomy.lean |  |
-| OWNER-13.3.Gluing | pairwise glue cycle/Bell countermodels payload curvature | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.3.Gluing.lean | delta2_delta1_residual_six weaker duplicate of 13.0 |
-| OWNER-13.4.FiniteObstruction | Phi certificate triangle exactness gauge parity | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.4.FiniteObstruction.lean |  |
-| OWNER-13.5.ResidualDistance | residual distance projection fixedness repair | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.5.ResidualDistance.lean |  |
-| OWNER-13.6.FiniteSupportGluing | defect pairwise assembly solver minimum support | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.6.FiniteSupportGluing.lean |  |
-| OWNER-13.7.CapBoundedElimination | cap search over permutations exactness | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.7.CapBoundedElimination.lean | family-exact only |
-| OWNER-13.8.ContextGraphBoundary | boundary syndrome parity archived graph | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.8.ContextGraphBoundary.lean | private archivedVertices leaks into public statements; restate via List.ofFn id or make public |
-| OWNER-13.9.PairwiseGlobalObstruction | pairwise satisfiable no global assignment | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.9.PairwiseGlobalObstruction.lean |  |
-| OWNER-13.10.CochainBoundary | cochain/walk fixtures | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.10.CochainBoundary.lean | consistent_global/join_certificate/chain_global trivial numeral theorems; 31s compile; not used as evidence in synthesis |
-| OWNER-13.11.CoveringHigherSynthesis | Wave3 separation synthesis (new staged) | PROVED | PROMOTED | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.13.11.CoveringHigherSynthesis.lean | register import in Aleph.lean after 13.10 |
+| OWNER-13.0.CoveringDescent | scalar curvature flatness delta2 cokernel[2] | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.0.CoveringDescent.lean | weighted_* are trivial arithmetic fixtures not solver theorems |
+| OWNER-13.1.HigherCellOnset | triangle exactness Hodge Mat2 projectors retraction onset | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.1.HigherCellOnset.lean | cokernel_two_same_as_060 duplicate restatement |
+| OWNER-13.2.CertifiedHolonomy | D4 product projector circulation holonomy sign witness | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.2.CertifiedHolonomy.lean |  |
+| OWNER-13.3.Gluing | pairwise glue cycle/Bell countermodels payload curvature | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.3.Gluing.lean | delta2_delta1_residual_six weaker duplicate of 13.0 |
+| OWNER-13.4.FiniteObstruction | Phi certificate triangle exactness gauge parity | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean |  |
+| OWNER-13.5.ResidualDistance | residual distance projection fixedness repair | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.5.ResidualDistance.lean |  |
+| OWNER-13.6.FiniteSupportGluing | defect pairwise assembly solver minimum support | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.6.FiniteSupportGluing.lean |  |
+| OWNER-13.7.CapBoundedElimination | cap search over permutations exactness | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.7.CapBoundedElimination.lean | family-exact only |
+| OWNER-13.8.ContextGraphBoundary | boundary syndrome parity archived graph | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.8.ContextGraphBoundary.lean | private archivedVertices leaks into public statements; restate via List.ofFn id or make public |
+| OWNER-13.9.PairwiseGlobalObstruction | pairwise satisfiable no global assignment | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.9.PairwiseGlobalObstruction.lean |  |
+| OWNER-13.10.CochainBoundary | cochain/walk fixtures | PROVED | EXISTING_OWNER | thematic (module-level owner) | fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean | consistent_global/join_certificate/chain_global trivial numeral theorems; 31s compile; not used as evidence in synthesis |
+| OWNER-13.11.CoveringHigherSynthesis | Wave3 separation synthesis (new staged) | BLOCKED | INVALID | thematic (module-level owner) | — (module-registration row, no declaration; content is the W3-* PROMOTED rows; Repair A downgrade to crosswalk TSV) | aggregate `lake build Aleph` at exact head a209d5c4 BLOCKED (no exact-head mirror) |
 | W3-pairwise_agree_glues | Wave3 bridge/separation theorem | PROVED | PROMOTED | exact (new theorem) | fm/lean/Aleph/0.4.1.13.11.CoveringHigherSynthesis.lean :: Aleph.CoveringHigher.pairwise_agree_glues | Aleph.lean import registration |
 | W3-finite_support_defect_criterion | Wave3 bridge/separation theorem | PROVED | PROMOTED | exact (new theorem) | fm/lean/Aleph/0.4.1.13.11.CoveringHigherSynthesis.lean :: Aleph.CoveringHigher.finite_support_defect_criterion | Aleph.lean import registration |
 | W3-pairwise_satisfiable_not_joint | Wave3 bridge/separation theorem | PROVED | PROMOTED | exact (new theorem) | fm/lean/Aleph/0.4.1.13.11.CoveringHigherSynthesis.lean :: Aleph.CoveringHigher.pairwise_satisfiable_not_joint | Aleph.lean import registration |

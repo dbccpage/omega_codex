@@ -1,16 +1,16 @@
-# Canonical Aleph references — 040_so_k_invariant_gauge_classification (Slice C, PR #1531 head `81b193e2` supplied pin; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
+# Canonical Aleph references — 040_so_k_invariant_gauge_classification (Slice C, PR #1531 head `a209d5c4`; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
 
 AuthorityEffect: None. GenesisEffect: None. Append-ready snippet for `paper_claim_ledger.md`; manuscript/ledger not overwritten. Full rows: `fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv` (1175 rows).
 
 **Correspondence kinds.** `exact`: verified Lean/check ref states the paper claim as stated (no missing hypotheses, not CONDITIONAL). `specialization`: verified ref proves a finite/restricted/diagonal/scalar fragment or the claim under extra hypotheses — the broader paper statement is NOT thereby proved. `conditional`: ASSUMED paper claim with a candidate ref; correspondence holds only modulo the listed missing hypotheses/Terms — candidate is NOT a verified ref. `thematic`: CONJECTURE/BLOCKED/REFUTED-without-countermodel or no candidate; any candidate shown is thematic only. A verified ref is integrated **only** in the `verified_ref` column of exact/specialization rows (incl. REFUTED rows with a kernel-checked countermodel). Status words: PROVED = kernel-checked Lean statement as scoped; CHECKED = finite/executable exact check; ASSUMED = imported/analytic Term, not Lean-proved; CONJECTURE = open, no proof claimed; REFUTED = countermodel/withdrawn as stated; BLOCKED = verification could not be completed (fence/fetch/aggregate), not a mathematical verdict.
 
-Counts (42 paper claims): correspondence exact 0, specialization 2, conditional 18, thematic 22; verified_status PROVED 2, ASSUMED 32, CONJECTURE 1, REFUTED 1, BLOCKED 6.
+Counts (42 paper claims): correspondence exact 0, specialization 2, conditional 18, thematic 22; verified_status PROVED 1, CHECKED 1, ASSUMED 32, CONJECTURE 1, REFUTED 1, BLOCKED 6. (Repair A: C3 downgraded to the crosswalk TSV — order_reversal is a predecessor name, 11.4 body unfetched.)
 
 | claim_id | claim (ledger summary, verbatim) | verified | disposition | correspondence | verified_ref (module :: declaration) | candidate_ref_NOT_verified | missing_hypotheses | remaining_obligation |
 |---|---|---|---|---|---|---|---|---|
 | C1 | Local SO(k) rigidity; outer sum conditional on strong aggregation | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.12.1.PlanarRotationGauge;0.4.1.12.3.EdgeDecomposition :: so2_circle_const;gauge_of_unit_transitive;separable_of_prefix_split;quarterTurn_invariance_not_select (W2) [canonical Lean] | Euclidean stalks, full rotations, faithful homogeneous gauge, declared edge sum | general-k group-to-Euclidean bridge Mathlib-side |
 | C2 | M-compatible gauge / unit-body correspondence | ASSUMED | CONDITIONAL | thematic |  |  | finite-dim, closed convex balanced absorbing bounded body | inherited from 030 |
-| C3 | Order reversal admissible gauge classes | PROVED | EXISTING_OWNER | specialization | 0.4.1.11.0.MaximalGaugeEndpoint :: greatest_monoid_least_gauge_class (W2);order_reversal predecessor [canonical Lean] |  | finite form | verify 11.4 |
+| C3 | Order reversal admissible gauge classes | CHECKED | CONDITIONAL | specialization | 0.4.1.11.0.MaximalGaugeEndpoint :: greatest_monoid_least_gauge_class (W2);order_reversal predecessor [canonical Lean] |  | finite form | verify 11.4 |
 | C4 | Maximal-symmetry native-norm endpoint | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.0.MaximalGaugeEndpoint :: direction_independence;gauge_proportional_of_split [canonical Lean] | all bounded endomorphisms, Hahn-Banach | Mathlib-side |
 | C5 | Sphere-transitive action forces native norm up to scale | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.12.1.PlanarRotationGauge :: sphere_const_of_unit_transitive;gauge_of_unit_transitive [canonical Lean] | transitive action, invariance, faithfulness, homogeneity, unit split | instantiation |
 | C6 | Compact-group Haar-average norm | ASSUMED | CONDITIONAL | thematic |  |  | compact group Haar | imported |
@@ -95,5 +95,5 @@ Statement = ledger claim summary verbatim; a specialization row is unresolved on
 38. **P003-N1** [ASSUMED/DUPLICATE/conditional] Exact edge-normalization dependence Missing: same as C10. Owed: duplicate supplementary ID.
 39. **P003-T1** [ASSUMED/DUPLICATE/conditional] Finite triangle-anomaly separation Missing: same as C16. Owed: duplicate supplementary ID.
 40. **C13** [PROVED/EXISTING_OWNER/specialization] Equal single-cycle circulation iff exact repair difference Missing: single cycle, identity transports; graph incidence instantiation prose. Owed: general graph incidence.
-41. **C3** [PROVED/EXISTING_OWNER/specialization] Order reversal admissible gauge classes Missing: finite form. Owed: verify 11.4.
+41. **C3** [CHECKED/CONDITIONAL/specialization] Order reversal admissible gauge classes Missing: finite form. Owed: verify 11.4.
 42. **C25** [REFUTED/INVALID/thematic] Non-Abelian holonomy obstruction inequality Owed: remains withdrawn; do not formalize. Countermodel: counterexample per ledger; excised v2.0.0.

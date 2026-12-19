@@ -1,10 +1,10 @@
-# Canonical Aleph references — 110_fiber_descent_and_observational_obstruction (Slice C, PR #1531 head `81b193e2` supplied pin; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
+# Canonical Aleph references — 110_fiber_descent_and_observational_obstruction (Slice C, PR #1531 head `a209d5c4`; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
 
 AuthorityEffect: None. GenesisEffect: None. Append-ready snippet for `paper_claim_ledger.md`; manuscript/ledger not overwritten. Full rows: `fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv` (1175 rows).
 
 **Correspondence kinds.** `exact`: verified Lean/check ref states the paper claim as stated (no missing hypotheses, not CONDITIONAL). `specialization`: verified ref proves a finite/restricted/diagonal/scalar fragment or the claim under extra hypotheses — the broader paper statement is NOT thereby proved. `conditional`: ASSUMED paper claim with a candidate ref; correspondence holds only modulo the listed missing hypotheses/Terms — candidate is NOT a verified ref. `thematic`: CONJECTURE/BLOCKED/REFUTED-without-countermodel or no candidate; any candidate shown is thematic only. A verified ref is integrated **only** in the `verified_ref` column of exact/specialization rows (incl. REFUTED rows with a kernel-checked countermodel). Status words: PROVED = kernel-checked Lean statement as scoped; CHECKED = finite/executable exact check; ASSUMED = imported/analytic Term, not Lean-proved; CONJECTURE = open, no proof claimed; REFUTED = countermodel/withdrawn as stated; BLOCKED = verification could not be completed (fence/fetch/aggregate), not a mathematical verdict.
 
-Counts (39 paper claims): correspondence exact 14, specialization 12, conditional 0, thematic 13; verified_status PROVED 22, CHECKED 2, CONJECTURE 4, REFUTED 4, BLOCKED 7.
+Counts (39 paper claims): correspondence exact 14, specialization 12, conditional 0, thematic 13; verified_status PROVED 22, CHECKED 1, CONJECTURE 4, REFUTED 4, BLOCKED 8. (Repair A: C25 downgraded to the crosswalk TSV — historical provenance not re-derived.)
 
 | claim_id | claim (ledger summary, verbatim) | verified | disposition | correspondence | verified_ref (module :: declaration) | candidate_ref_NOT_verified | missing_hypotheses | remaining_obligation |
 |---|---|---|---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Counts (39 paper claims): correspondence exact 14, specialization 12, conditiona
 | C22 | Null line self-orthogonal, no split, no orthogonal section; non-null splits | PROVED | CONDITIONAL | specialization | atlas/papers/003_projection_obstruction/110_fiber_descent_and_observational_obstruction/lean4/FiberDescentExamples.lean :: FiberDescentExamples.no_orthogonal_null_section [paper-local Lean (not canonical)] |  | Lean form is Int specialization; rational form paper-only | rational-carrier Lean form not built; Wave4 geometry |
 | C23 | Integer/rational box -8..8 identities | BLOCKED | BLOCKED | thematic |  |  |  | rerun metric_controls(8) |
 | C24 | DeWitt/superspace/gauge-fixing follows | CONJECTURE | OPEN | thematic |  |  | geometric/analytic Terms | open; no claim |
-| C25 | regge script absent; 090 cosine row different | CHECKED | BLOCKED | thematic |  |  |  | historical provenance not re-derived |
+| C25 | regge script absent; 090 cosine row different | BLOCKED | BLOCKED | thematic |  |  |  | historical provenance not re-derived |
 | C26 | Four machines stop-bit collisions depth 64 traces | BLOCKED | BLOCKED | thematic |  |  |  | rerun test_stop_bit_machines.py |
 | C27 | Stop bit does not factor four dispositions | PROVED | EXISTING_OWNER | specialization | atlas/papers/003_projection_obstruction/110_fiber_descent_and_observational_obstruction/lean4/FiberDescentExamples.lean :: FiberDescentExamples.stopBit_blocked [paper-local Lean (not canonical)] |  |  | machine dynamics themselves Python-only (C26) |
 | C28 | Sufficient report constant on answer classes (old sentence) | REFUTED | COUNTERMODEL | exact | fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean :: Aleph.Discovery.FiberDescent.sufficient_not_constant_within_answer_classes [canonical Lean] |  |  |  |
@@ -55,7 +55,7 @@ Counts (39 paper claims): correspondence exact 14, specialization 12, conditiona
 | W1-01 | KernelLe iff realized/subtype/recoverable; ambient exact boundary; obstruction iff not KernelLe | PROVED | PROMOTED | exact (new theorem) | fm/lean/Aleph/0.2.3.1.8.FiberDescentClassifier.lean :: Aleph.Discovery.FiberDescent.descent_classifier |  |
 | W1-02 | Computable findObstruction extraction sound/complete; iff obstructionIn; cover+none => KernelLe | PROVED | PROMOTED | exact (new theorem) | fm/lean/Aleph/0.2.3.1.8.FiberDescentClassifier.lean :: Aleph.Discovery.FiberDescent.findObstruction_some |  |
 | W1-03 | Coarsest admissible refinement of p for d is Joint p d; admissible iff refines Joint | PROVED | PROMOTED | exact (new theorem) | fm/lean/Aleph/0.2.3.1.8.FiberDescentClassifier.lean :: Aleph.Discovery.FiberDescent.admissible_iff_refines_joint |  |
-| W1-04 | WitnessExtraction Mistake iff O at sheet report | PROVED | EXISTING_OWNER | exact (new theorem) | fm/lean/Aleph/0.3.0.2.0.WitnessExtraction.lean :: Aleph.Discovery.FiberDescent.mistake_iff_O |  |
+| W1-04 | WitnessExtraction Mistake iff O at sheet report | PROVED | EXISTING_OWNER | exact (new theorem) | fm/lean/Aleph/0.2.3.1.8.FiberDescentClassifier.lean :: Aleph.Discovery.FiberDescent.mistake_iff_O (Repair A: declaration lives in the classifier, not WitnessExtraction) |  |
 
 ## Unresolved obligations — top list, exact statements (25 non-exact rows, priority order)
 
@@ -84,5 +84,5 @@ Statement = ledger claim summary verbatim; a specialization row is unresolved on
 21. **C29** [PROVED/DISCHARGED/specialization] Sufficiency is refinement; minimal sufficiency kernel equality Owed: minimally_sufficient_iff_kernel_eq owner in FiberDescent.
 22. **C33** [PROVED/CONDITIONAL/specialization] Horizon-relative h_n; delayed h2=0 h4=1 Owed: Python horizon_stop_bit not rerun.
 23. **C35** [PROVED/EXISTING_OWNER/specialization] Silent cycle state trace matches, tape differs; state report fails Missing: n<>0.
-24. **C25** [CHECKED/BLOCKED/thematic] regge script absent; 090 cosine row different Owed: historical provenance not re-derived.
+24. **C25** [BLOCKED/BLOCKED/thematic] regge script absent; 090 cosine row different Owed: historical provenance not re-derived.
 25. **C39** [REFUTED/INVALID/thematic] QuotientDescent/JointReportStopping/StoppingDisclosure are these theorems Countermodel: statement mismatch read in ledger/paper.
