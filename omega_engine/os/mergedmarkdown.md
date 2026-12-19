@@ -1,4 +1,4 @@
-# Omega Engine Operating System
+﻿# Omega Engine Operating System
 
 OEOS is the host substrate under the Woland stage. The stage
 (`omega_engine_woland.stage`, formerly the city) is where a swarm run occurs.
@@ -142,3 +142,5 @@ The OEWAS adapter predates the neutral OEOS raw-byte and semantic-ID domains.
 Its identifiers and receipts are not silently reinterpreted. Its estate reader
 now verifies the tracked capability catalog, while compatibility translation
 continues to preserve the original domain labels.
+
+
