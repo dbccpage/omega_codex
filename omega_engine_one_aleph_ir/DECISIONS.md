@@ -94,3 +94,11 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D017 — Single-pass bottom-up `detect.py` normalization & C03 memory finding
 - **Decision:** Keep `_normalized_subterms_fast` (single-pass `(norm, size)`) and cached head `type_key` lookups in `detect.py` (exact key/pair parity verified on C00/C01; `3.15×` faster / `4.32×` less RAM on C00).
 - **C03 finding:** Full 802-shard Aleph ingest (`55,060` decls, `1.09M` unique nodes) succeeded in `129.25 s` but reached **`1.26 GB` Peak RSS** because `ExprInterner` retains every `NodeShape` in memory for the full run. Bounded LRU shape cache + `last_insert_rowid()` optimization is the top engineering target before `C04/C05`.
+
+## D018 — Bounded per-declaration interner & `KEY_CACHE_LIMIT` in `src/aleph/ir/src/store.rs` (O2)
+- **Decision:** Replace the unbounded cross-declaration `ExprInterner` with a per-declaration `ExprInterner` + `local_row_cache`, plus a bounded `key_row_cache: HashMap<String, i64>` capped at `KEY_CACHE_LIMIT = 32_768`, and use `SqliteDb::last_insert_rowid()` when `db.changes() > 0` to skip redundant `SELECT` verification on newly inserted `expr_node` rows.
+- **Evidence:** On C03 (`55,060` decls, `1,093,269` unique `expr_node`s, `6,830,123` visits), Peak RSS fell from **`1,262.66 MB` → `77.36 MB` (`16.32×`)** and wall time improved from **`129.25 s` → `115.31 s` (`1.12×`)** with exact count parity, byte-identical DB size (`600,715,264 B`), `PRAGMA quick_check = ok`, and `0` FK violations. Rust tests (`15/15`) and cross-language compat + crash-recovery tests (`8/8`) pass.
+
+## D019 — Deduplicated retrieval metrics, Q08 false-friend reclassification, & `RET05_hybrid` (O1)
+- **Finding:** Elaborated `type_tree` inspection of C02 showed zero true Lawvere diagonal fixed-point theorems (`Anomalon.Ground.DiagonalZero` and `Aleph.GeneratedCounting.cmFixedPoint` are false friends). Additionally, `retrieval_eval.py` previously allowed duplicate `decl_name` rows in top-10, inflating `r@10 > 1.0`.
+- **Decision:** Reclassify `Q08` to `relevant_declarations: []` (`type-checked-no-match-in-C02-pending-human-signoff`), deduplicate `top()` and `_metrics()` by `decl_name`, and evaluate `RET05_hybrid` (`bm25 + 1.25 * mech_overlap`). All labels remain `pending-human-signoff` — never treated as independent human ground truth.

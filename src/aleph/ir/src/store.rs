@@ -377,6 +377,10 @@ impl SqliteDb {
     fn changes(&self) -> i32 {
         unsafe { ffi::sqlite3_changes(self.raw) }
     }
+
+    fn last_insert_rowid(&self) -> i64 {
+        unsafe { ffi::sqlite3_last_insert_rowid(self.raw) }
+    }
 }
 
 struct TxGuard<'a> {
@@ -640,19 +644,24 @@ fn ensure_module_build(
     }
 }
 
+const KEY_CACHE_LIMIT: usize = 32_768;
+
 fn persist_interned_subtree<'a>(
+    db: &SqliteDb,
     ins_stmt: &mut Stmt<'a>,
     sel_stmt: &mut Stmt<'a>,
     interner: &ExprInterner,
     root_local: usize,
-    row_cache: &mut std::collections::HashMap<usize, i64>,
+    local_row_cache: &mut std::collections::HashMap<usize, i64>,
+    key_row_cache: &mut std::collections::HashMap<String, i64>,
+    nodes_inserted: &mut usize,
 ) -> Result<i64, RefusalOrError> {
-    if let Some(&id) = row_cache.get(&root_local) {
+    if let Some(&id) = local_row_cache.get(&root_local) {
         return Ok(id);
     }
     let mut stack: Vec<(usize, bool)> = vec![(root_local, false)];
     while let Some((nid, ready)) = stack.pop() {
-        if row_cache.contains_key(&nid) {
+        if local_row_cache.contains_key(&nid) {
             continue;
         }
         let Some(children) = interner.node_children(nid) else {
@@ -664,7 +673,7 @@ fn persist_interned_subtree<'a>(
         if !ready {
             stack.push((nid, true));
             for &cid in children.iter().rev() {
-                if !row_cache.contains_key(&cid) {
+                if !local_row_cache.contains_key(&cid) {
                     stack.push((cid, false));
                 }
             }
@@ -673,6 +682,10 @@ fn persist_interned_subtree<'a>(
         let key = interner.node_key(nid).ok_or_else(|| {
             RefusalOrError::Err(EngineError::new("missing-node", format!("key missing for {nid}")))
         })?;
+        if let Some(&cached_id) = key_row_cache.get(key) {
+            local_row_cache.insert(nid, cached_id);
+            continue;
+        }
         let Some((tag, scalars, child_pos, child_keys)) = interner.node_wire_parts(nid) else {
             return Err(RefusalOrError::Err(EngineError::new(
                 "missing-node",
@@ -681,7 +694,7 @@ fn persist_interned_subtree<'a>(
         };
         let mut child_ids = Vec::with_capacity(children.len());
         for &cid in children {
-            child_ids.push(*row_cache.get(&cid).ok_or_else(|| {
+            child_ids.push(*local_row_cache.get(&cid).ok_or_else(|| {
                 RefusalOrError::Err(EngineError::new(
                     "corrupt-dag",
                     format!("child {cid} not persisted before parent {nid}"),
@@ -701,35 +714,47 @@ fn persist_interned_subtree<'a>(
         ins_stmt.bind_text(6, &child_pos_json).map_err(RefusalOrError::Err)?;
         let _ = ins_stmt.step().map_err(RefusalOrError::Err)?;
 
-        sel_stmt.reset().map_err(RefusalOrError::Err)?;
-        sel_stmt.bind_text(1, key).map_err(RefusalOrError::Err)?;
-        if !sel_stmt.step().map_err(RefusalOrError::Err)? {
-            return Err(RefusalOrError::Err(EngineError::new(
-                "sqlite-error",
-                format!("expr_node {key} disappeared after insert"),
-            )));
-        }
-        let row_id = sel_stmt.col_i64(0);
-        if sel_stmt.col_text(1) != tag
-            || sel_stmt.col_text(2) != scalars_json
-            || sel_stmt.col_text(3) != child_ids_json
-            || sel_stmt.col_text(4) != child_keys_json
-            || sel_stmt.col_text(5) != child_pos_json
-        {
+        let row_id = if db.changes() > 0 {
+            // Fast path: newly inserted exact row; skip redundant SELECT.
+            *nodes_inserted += 1;
+            db.last_insert_rowid()
+        } else {
+            sel_stmt.reset().map_err(RefusalOrError::Err)?;
+            sel_stmt.bind_text(1, key).map_err(RefusalOrError::Err)?;
+            if !sel_stmt.step().map_err(RefusalOrError::Err)? {
+                return Err(RefusalOrError::Err(EngineError::new(
+                    "sqlite-error",
+                    format!("expr_node {key} disappeared after insert"),
+                )));
+            }
+            let existing_id = sel_stmt.col_i64(0);
+            if sel_stmt.col_text(1) != tag
+                || sel_stmt.col_text(2) != scalars_json
+                || sel_stmt.col_text(3) != child_ids_json
+                || sel_stmt.col_text(4) != child_keys_json
+                || sel_stmt.col_text(5) != child_pos_json
+            {
+                let _ = sel_stmt.reset();
+                return Err(RefusalOrError::Refused(RefusalReason {
+                    code: "node-key-collision".to_owned(),
+                    detail: format!("expr_node key {key} matched differing stored structure"),
+                }));
+            }
             let _ = sel_stmt.reset();
-            return Err(RefusalOrError::Refused(RefusalReason {
-                code: "node-key-collision".to_owned(),
-                detail: format!("expr_node key {key} matched differing stored structure"),
-            }));
+            existing_id
+        };
+        if key_row_cache.len() >= KEY_CACHE_LIMIT {
+            key_row_cache.clear();
         }
-        let _ = sel_stmt.reset();
-        row_cache.insert(nid, row_id);
+        key_row_cache.insert(key.to_owned(), row_id);
+        local_row_cache.insert(nid, row_id);
     }
-    Ok(row_cache[&root_local])
+    Ok(local_row_cache[&root_local])
 }
 
 /// Stream ExportIR JSONL into SQLite with batched transactions, duplicate handling,
-/// prepared-statement reuse, schema compatibility checks, and safe interruption/restart support.
+/// bounded per-declaration interning + bounded key cache, prepared-statement reuse,
+/// schema compatibility checks, and safe interruption/restart support.
 pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResult<IngestReport> {
     let started = Instant::now();
     let db = SqliteDb::open(&cfg.db_path)?;
@@ -750,8 +775,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         "INSERT OR IGNORE INTO declaration(module,name,kind,owner,universe_count,level_params_json,exact_key,type_key,skeleton_key,head_constant,type_root,body_root,record_json,module_build_id,evidence_version,stale) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0)",
     )?;
 
-    let mut interner = ExprInterner::new();
-    let mut row_cache: std::collections::HashMap<usize, i64> = std::collections::HashMap::new();
+    let mut key_row_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
     let mut module_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
     let mut line_buf: Vec<u8> = Vec::new();
     let mut hasher = Sha256::new();
@@ -759,6 +783,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut seen: usize = 0;
     let mut inserted: usize = 0;
     let mut duplicates: usize = 0;
+    let mut total_expr_visits: usize = 0;
+    let mut unique_nodes_inserted: usize = 0;
     let mut tx: Option<TxGuard<'_>> = None;
     let mut tx_count: usize = 0;
     let mut transactions_committed: usize = 0;
@@ -774,8 +800,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                     limit: limit_ms,
                     counted_as: "completed".to_owned(),
                     declarations_processed: inserted + duplicates,
-                    total_expr_nodes: interner.total_visits(),
-                    unique_dag_nodes: interner.unique_nodes(),
+                    total_expr_nodes: total_expr_visits,
+                    unique_dag_nodes: unique_nodes_inserted,
                     input_bytes_read,
                     elapsed_ms,
                 }));
@@ -793,8 +819,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                     limit: cfg.budget.max_record_bytes.unwrap_or(0) as u64,
                     counted_as: "attempted".to_owned(),
                     declarations_processed: inserted + duplicates,
-                    total_expr_nodes: interner.total_visits(),
-                    unique_dag_nodes: interner.unique_nodes(),
+                    total_expr_nodes: total_expr_visits,
+                    unique_dag_nodes: unique_nodes_inserted,
                     input_bytes_read: input_bytes_read.saturating_add(n),
                     elapsed_ms: started.elapsed().as_millis() as u64,
                 }));
@@ -810,8 +836,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                     limit: limit as u64,
                     counted_as: "attempted".to_owned(),
                     declarations_processed: inserted + duplicates,
-                    total_expr_nodes: interner.total_visits(),
-                    unique_dag_nodes: interner.unique_nodes(),
+                    total_expr_nodes: total_expr_visits,
+                    unique_dag_nodes: unique_nodes_inserted,
                     input_bytes_read,
                     elapsed_ms: started.elapsed().as_millis() as u64,
                 }));
@@ -833,8 +859,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                     limit: limit as u64,
                     counted_as: "completed".to_owned(),
                     declarations_processed: seen,
-                    total_expr_nodes: interner.total_visits(),
-                    unique_dag_nodes: interner.unique_nodes(),
+                    total_expr_nodes: total_expr_visits,
+                    unique_dag_nodes: unique_nodes_inserted,
                     input_bytes_read,
                     elapsed_ms: started.elapsed().as_millis() as u64,
                 }));
@@ -870,7 +896,11 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             tx_count = 0;
         }
 
-        let tid = match interner.intern_with_budget(type_tree, &cfg.budget, Some(started), 0) {
+        // Per-declaration interner keeps in-memory NodeShape storage bounded to one declaration.
+        let mut decl_interner = ExprInterner::new();
+        let mut local_row_cache: std::collections::HashMap<usize, i64> = std::collections::HashMap::new();
+
+        let tid = match decl_interner.intern_with_budget(type_tree, &cfg.budget, Some(started), 0) {
             Ok(id) => id,
             Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
             Err(InternStop::BudgetHit(bk, lim)) => {
@@ -879,15 +909,15 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                     limit: lim,
                     counted_as: "attempted".to_owned(),
                     declarations_processed: seen,
-                    total_expr_nodes: interner.total_visits(),
-                    unique_dag_nodes: interner.unique_nodes(),
+                    total_expr_nodes: total_expr_visits + decl_interner.total_visits(),
+                    unique_dag_nodes: unique_nodes_inserted,
                     input_bytes_read,
                     elapsed_ms: started.elapsed().as_millis() as u64,
                 }));
             }
         };
         let bid = if let Some(bt) = body_tree {
-            match interner.intern_with_budget(bt, &cfg.budget, Some(started), 0) {
+            match decl_interner.intern_with_budget(bt, &cfg.budget, Some(started), 0) {
                 Ok(id) => Some(id),
                 Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
                 Err(InternStop::BudgetHit(bk, lim)) => {
@@ -896,8 +926,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                         limit: lim,
                         counted_as: "attempted".to_owned(),
                         declarations_processed: seen,
-                        total_expr_nodes: interner.total_visits(),
-                        unique_dag_nodes: interner.unique_nodes(),
+                        total_expr_nodes: total_expr_visits + decl_interner.total_visits(),
+                        unique_dag_nodes: unique_nodes_inserted,
                         input_bytes_read,
                         elapsed_ms: started.elapsed().as_millis() as u64,
                     }));
@@ -906,13 +936,17 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         } else {
             None
         };
+        total_expr_visits += decl_interner.total_visits();
 
         let type_root = match persist_interned_subtree(
+            &db,
             &mut ins_node_stmt,
             &mut sel_node_stmt,
-            &interner,
+            &decl_interner,
             tid,
-            &mut row_cache,
+            &mut local_row_cache,
+            &mut key_row_cache,
+            &mut unique_nodes_inserted,
         ) {
             Ok(id) => id,
             Err(RefusalOrError::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
@@ -920,11 +954,14 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         };
         let body_root = match bid {
             Some(b) => match persist_interned_subtree(
+                &db,
                 &mut ins_node_stmt,
                 &mut sel_node_stmt,
-                &interner,
+                &decl_interner,
                 b,
-                &mut row_cache,
+                &mut local_row_cache,
+                &mut key_row_cache,
+                &mut unique_nodes_inserted,
             ) {
                 Ok(id) => Some(id),
                 Err(RefusalOrError::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
@@ -1027,8 +1064,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         declarations_inserted: inserted,
         declarations_duplicate: duplicates,
         transactions_committed,
-        unique_dag_nodes_in_run: interner.unique_nodes(),
-        total_expr_visits_in_run: interner.total_visits(),
+        unique_dag_nodes_in_run: unique_nodes_inserted,
+        total_expr_visits_in_run: total_expr_visits,
         elapsed_us: started.elapsed().as_micros(),
     }))
 }

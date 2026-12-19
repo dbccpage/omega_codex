@@ -246,7 +246,18 @@ def _rank_strategies(docs: list[dict[str, Any]], query: dict[str, Any], top_k: i
 
     def top(scored: list[tuple[float, str]]) -> list[str]:
         scored.sort(key=lambda x: (-x[0], x[1]))
-        return [name for s, name in scored[:top_k] if s > 0.0]
+        seen: set[str] = set()
+        out: list[str] = []
+        for s, name in scored:
+            if s <= 0.0:
+                break
+            if name in seen:
+                continue
+            seen.add(name)
+            out.append(name)
+            if len(out) >= top_k:
+                break
+        return out
 
     # RET00: declaration-name token/substring overlap only
     ret00 = []
@@ -285,11 +296,16 @@ def _rank_strategies(docs: list[dict[str, Any]], query: dict[str, Any], top_k: i
 
     # RET04: typed mathematical mechanism signature + light lexical tie-break
     ret04 = []
+    # RET05: hybrid BM25 (RET01) + mechanism boost (RET04)
+    ret05 = []
     for d in docs:
+        bm25 = _bm25_score(q_tokens, d["lex_tokens"], idf_lex, avgdl_lex)
         mech_overlap = len(target_mechs & d["mechanisms"])
-        lex_tie = 0.05 * _bm25_score(q_tokens, d["lex_tokens"], idf_lex, avgdl_lex)
-        score = (float(mech_overlap) + lex_tie) if mech_overlap > 0 else 0.0
-        ret04.append((score, d["name"]))
+        lex_tie = 0.05 * bm25
+        score4 = (float(mech_overlap) + lex_tie) if mech_overlap > 0 else 0.0
+        ret04.append((score4, d["name"]))
+        score5 = bm25 + (1.25 * float(mech_overlap) if mech_overlap > 0 else 0.0)
+        ret05.append((score5, d["name"]))
 
     return {
         "RET00_name": top(ret00),
@@ -297,20 +313,23 @@ def _rank_strategies(docs: list[dict[str, Any]], query: dict[str, Any], top_k: i
         "RET02_exact_keys": top(ret02),
         "RET03_skeleton_const": top(ret03),
         "RET04_mechanism": top(ret04),
+        "RET05_hybrid": top(ret05),
     }
 
 
 def _metrics(ranked: list[str], relevant: set[str], misleading: set[str]) -> dict[str, float]:
     if not relevant:
         return {"p@10": 0.0, "r@10": 0.0, "hits@10": 0.0, "mrr": 0.0, "misleading@10": 0.0}
-    hits = [i + 1 for i, name in enumerate(ranked[:10]) if name in relevant]
-    bad = sum(1 for name in ranked[:10] if name in misleading)
+    top10 = ranked[:10]
+    hit_ranks = [i + 1 for i, name in enumerate(top10) if name in relevant]
+    unique_hits = {name for name in top10 if name in relevant}
+    unique_bad = {name for name in top10 if name in misleading}
     return {
-        "p@10": round(len(hits) / 10.0, 4),
-        "r@10": round(len(hits) / len(relevant), 4),
-        "hits@10": 1.0 if hits else 0.0,
-        "mrr": round(1.0 / hits[0], 4) if hits else 0.0,
-        "misleading@10": float(bad),
+        "p@10": round(len(unique_hits) / 10.0, 4),
+        "r@10": round(len(unique_hits) / len(relevant), 4),
+        "hits@10": 1.0 if hit_ranks else 0.0,
+        "mrr": round(1.0 / hit_ranks[0], 4) if hit_ranks else 0.0,
+        "misleading@10": float(len(unique_bad)),
     }
 
 
@@ -322,7 +341,7 @@ def run_eval(db_path: Path, query_path: Path) -> dict[str, Any]:
     per_strategy: dict[str, list[dict[str, float]]] = {
         k: [] for k in (
             "RET00_name", "RET01_lexical_bm25", "RET02_exact_keys",
-            "RET03_skeleton_const", "RET04_mechanism",
+            "RET03_skeleton_const", "RET04_mechanism", "RET05_hybrid",
         )
     }
     per_query: list[dict[str, Any]] = []

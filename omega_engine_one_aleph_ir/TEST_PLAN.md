@@ -105,3 +105,13 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | Pilot regression pack | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
 | Full `fm/lean/Aleph` inventory + 20-file incremental test | `Inventory.scan` (`batch=300`) | `1,152` discovered (`1,106` `.lean`, `802` `.olean`, `613` complete), `10` stale / `10` untouched | `CHECKED` |
 | C03 full Aleph export + Rust SQLite ingest | `ExportIR.lean --pairs` (`9` batches) + `aleph-ir.exe ingest --batch-size 100` | `55,060` decls, `1,093,269` nodes, `129.25 s`, `1,262.66 MB` Peak RSS, `quick_check=ok`, `0` FK errors | `CHECKED` |
+
+## O2 / O1 / O4 Verification Results (2026-12-19, base `5d71f11968`, Lean `4.33.0` / `Math` `4.34.1`, Rust `1.99.0`, Python `3.12.10`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| O2 Rust `aleph-ir` unit tests (bounded cache + `last_insert_rowid`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (`0.03s`); release build OK (`3.16s`) | `CHECKED` |
+| O2 Parity, cross-language compat & real `proc.kill()` recovery | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_rust_engine_parity tests.test_store_compat_and_recovery -v` | `8 passed, 0 failed` (`0.831s`) | `CHECKED` |
+| O2 C03 bounded-cache ingest (`55,060` decls, `1,093,269` unique nodes) | `aleph-ir.exe ingest --batch-size 100` (`task-838`) | **`77.36 MB` Peak RSS** (`16.32×` reduction from `1,262.66 MB`), **`115.31 s`** (`477.5 decls/s`), `parity_vs_prev_c03=true`, `quick_check=ok`, `0` FK violations | `CHECKED` |
+| O1 Deduplicated `RET00`–`RET05` eval on C02 (`9` scored queries, `Q08` excluded) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m aleph_ir.retrieval_eval --db c02_bench.sqlite --queries tests/fixtures/retrieval_query_set_v1.jsonl` | `RET05_hybrid`: `P@10=0.1667`, `R@10=0.5556`, `Hits@10=0.7778`, `MRR=0.5926`; `RET04_mechanism`: `Hits@10=0.8889`, `misleading@10=0.0` | `CHECKED` (pending human sign-off) |
+| O4 Read-only `fm/lean/Math/Algebra` (`4.34.1`) inventory shard | `Inventory.scan` (`batch=500`, `6` passes) | `2,135` `.lean` files (`ok=2135`), `4,823.4 ms` (`442.6 files/s`), `3,977,216 B` DB, `4,383` resolved / `1,213` external edges, `0` ambiguous/dup, `8` complete closures | `CHECKED` |
