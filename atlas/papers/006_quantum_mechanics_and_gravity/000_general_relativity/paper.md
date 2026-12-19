@@ -920,11 +920,11 @@ Ledger §11 records holds-on terms and non-conclusions per mechanism
 group, and §12.4.1 below fixes the exact scope of each mechanism so
 that no finite instance is read as the general theorem it instances.
 
-Lean declarations (61 theorems, exact names; axiom audit covers all 61 plus `gaugeSetoid`/`curvatureBar`/`gaugeSetoidCycle`/`curvatureBarCycle`):
+Lean declarations (68 theorems, exact names; finite carriers are typed `Fin 3 → Rat` for the triangle and `Fin 4 → Rat` for the unfilled cycle — `C0`/`C1`/`C0Cycle`/`C1Cycle` — not `Nat → Rat`; axiom audit covers all 101 declarations: 68 theorems + 32 defs/abbrevs + 1 structure):
 
 | Namespace | Theorems |
 |---|---|
-| `GR090.CochainHolonomy` | `d1_d0_zero`, `holonomy_gauge_invariant`, `exact_holonomy_zero`, `zero_holonomy_exact`, `ker_d0T_triangle`, `dual_witness_bound`, `dual_bound_zero_on_exact`, `triangle_stickiness_witness`, `repair_cost_lower_bound`, `repair_cost_attained`, `triangle_repair_cost_exact`, `triangle_ones_repair_cost_three`, `gaugeEquiv_refl`, `gaugeEquiv_symm`, `gaugeEquiv_trans`, `holonomy_eq_of_gaugeEquiv`, `curvatureBar_mk`, `isFlat_iff_of_gaugeEquiv`, `isFlat_iff_exact`, `isFlat_iff_gaugeEquiv_zero`, `gaugeEquiv_of_holonomy_eq`, `curvatureBar_injective`, `curvatureBar_surjective`, `curvatureBar_bijective`, `repair_cost_gauge_invariant`, `curvatureBar_eq_zero_iff`, `d0Cycle_cycleSum_zero`, `gaugeEquivCycle_refl`, `gaugeEquivCycle_symm`, `gaugeEquivCycle_trans`, `cycleSum_eq_of_gaugeEquivCycle`, `curvatureBarCycle_mk`, `curvatureBarCycle_eq_zero`, `exact_isFlatCycle`, `cycleWitness_flat`, `cycleWitness_not_exact`, `cycleWitness_class_ne_zero`, `flat_not_exact_unfilled_cycle` |
+| `GR090.CochainHolonomy` | `d1_d0_zero`, `holonomy_gauge_invariant`, `exact_holonomy_zero`, `zero_holonomy_exact`, `ker_d0T_triangle`, `dual_witness_bound`, `dual_bound_zero_on_exact`, `triangle_stickiness_witness`, `repair_cost_lower_bound`, `repair_cost_attained`, `triangle_repair_cost_exact`, `triangle_ones_repair_cost_three`, `gaugeEquiv_refl`, `gaugeEquiv_symm`, `gaugeEquiv_trans`, `holonomy_eq_of_gaugeEquiv`, `curvatureBar_mk`, `isFlat_iff_of_gaugeEquiv`, `isFlat_iff_exact`, `isFlat_iff_gaugeEquiv_zero`, `gaugeEquiv_of_holonomy_eq`, `curvatureBar_injective`, `curvatureBar_surjective`, `curvatureBar_bijective`, `repair_cost_gauge_invariant`, `curvatureBar_eq_zero_iff`, `d0Cycle_cycleSum_zero`, `gaugeEquivCycle_refl`, `gaugeEquivCycle_symm`, `gaugeEquivCycle_trans`, `cycleSum_eq_of_gaugeEquivCycle`, `curvatureBarCycle_mk`, `curvatureBarCycle_eq_zero`, `exact_isFlatCycle`, `cycleWitness_flat`, `cycleWitness_not_exact`, `cycleWitness_class_ne_zero`, `flat_not_exact_unfilled_cycle`, `exact_sequence_pointed`, `triangle_exact_sequence`, `cycle_exact_sequence`, `fin3_cases`, `fin4_cases`, `legacy_holonomy_zero_not_exact`, `legacy_restriction_not_injective` |
 | `GR090.ReggeGaussBonnet` | `flat_vertex_deficit_zero`, `six_equilateral_flat`, `total_deficit_eq`, `gauss_bonnet_counting`, `tetrahedron_total`, `octahedron_total`, `icosahedron_total`, `curvature_deficit_decoupled` |
 | `GR090.L1CausalLattice` | `causal_refl`, `causal_antisymm`, `causal_trans`, `dilate_preserves`, `diamondCount_succ`, `diamond_ratio_bounds` |
 | `GR090.ConstraintClosure` | `self_bracket_zero_of_antisymm`, `closure_under_combination`, `dirac_1x1_singular`, `dirac_3x3_det_zero`, `dirac_pair_invertible`, `antisymm_not_jacobi_witness` |
@@ -1132,6 +1132,110 @@ equivalents were not verified from a local mirror in this repair;
 no cross-estate identification, import, or compatibility is asserted
 here — that census remains a fence, recorded in the crosswalk.
 
+
+#### 12.4.2 Distinctions that must not be collapsed
+
+The six distinctions below are consolidated here so that no finite
+mechanism in §12.4 is read across them. Labels are honest per
+existing evidence: **PROVED** = manuscript proof at stated scope,
+**CHECKED** = kernel-checked Lean instance and/or exact Python
+check at stated finite scope, **OPEN** = bridge not established.
+No new physics is added; R01–R04 remain `REQUIRES_CORRECTION`.
+
+**(a) Quotient obstruction vs cohomological obstruction.**
+The quotient obstruction is the number
+\(\Phi_K(\omega)=\inf_\alpha\|\omega-d_0\alpha\|_1\): the
+\(\ell^1\) distance from \(\omega\) to \(\operatorname{im}(d_0)\),
+positive iff \([\omega]\ne0\) in \(C^1/\operatorname{im}(d_0)\).
+The cohomological obstruction is the class
+\([\omega]\in H^1=\ker(d_1)/\operatorname{im}(d_0)\), which is
+only defined for closed data (\(d_1\omega=0\)); flat-but-not-exact
+is its nonzero case. By P05 (\(0\to H^1\to C^1/\operatorname{im}(d_0)
+\xrightarrow{\overline{d_1}}\operatorname{im}(d_1)\to0\), PROVED
+in manuscript), a positive \(\Phi_K\) can come from a nonzero
+\(H^1\) class **or** from nonclosure (\(d_1\omega\ne0\)); neither
+summand is canonically split off, and \(\Phi_K>0\) alone is not a
+cohomology class. CHECKED instances: filled triangle
+(\(H^1\) trivial, `curvatureBar_eq_zero_iff`) and unfilled 4-cycle
+(flat, not exact, `flat_not_exact_unfilled_cycle`).
+
+**(b) Extension vs repair.**
+Repair changes the datum inside a fixed complex
+(\(\omega\mapsto\omega-d_0\alpha\)); extension changes the
+complex (attaching cells, \(i:K\hookrightarrow K'\)). For a
+faithful cellular inclusion with **unchanged positive weights** on
+old cells and full cellular coboundaries,
+\(\Phi_K(i^*\omega')\le\Phi_{K'}(\omega')\) for every extended
+datum \(\omega'\) — so if \(i^*\omega'=\omega\), extension
+cannot lower the old quotient obstruction (P06, PROVED in
+manuscript; **not** a kernel-checked Lean theorem in GR090, and no
+Python check of the general inequality is claimed). Extension
+**can** change cohomology and the successor test without
+eliminating the quotient obstruction: attaching the triangle face
+takes \(H^1\cong\mathbb R\) to \(H^1=0\) and exposes
+\(d_1\omega\), while \(\Phi\) is unchanged (P07, PROVED example;
+adding only cells of dimension \(\ge2\) leaves
+\(C^0,C^1,d_0\), hence the degree-one \(\Phi\), exactly
+unchanged). Killing a cohomology class by attachment is therefore
+not repairing the datum, and a changed \(H^1\) is not evidence
+that \(\Phi_K\) fell. Weighted variants with changed weights,
+non-cellular extensions, and any continuum reading are OPEN /
+outside P06's terms.
+
+**(c) Additive curvature vs nonabelian holonomy.**
+Additive curvature here is \(d_1\delta\in C^2\) (and its descent
+\(\overline{d_1}[\delta]\)) for rational cochains: commutative
+addition, gauge shifts by \(\operatorname{im}(d_0)\), CHECKED on
+the triangle/cycle instances. Nonabelian holonomy is an ordered
+product of transports around a loop, gauge-covariant by
+conjugation, order-sensitive. The only GR090 evidence is a finite
+Python instance (one seeded triple of permutation transports in
+\(S_4\), CHECKED as an instance, not a universal theorem); the
+general Lean owner is
+`WitnessedDifference.NonabelianCurvatureShadow`, beside which GR090
+is a regression instance. No identification of \(d_1\delta\) with
+a nonabelian loop product is made or implied (cross-fiber transport
+OBL-R02-02 OPEN).
+
+**(d) Holonomy vs metric Regge deficit.**
+Additive holonomy/curvature is computed from cochain data alone;
+the Regge deficit \(\epsilon_h=2\pi-\sum\theta\) is computed
+from declared metric angles. They are different data: the CHECKED
+decoupling witness has additive curvature \(1\) with declared-angle
+deficit \(0\) (`curvature_deficit_decoupled`, a trivial existential
+— it refutes no coupling theorem and supplies no bridge).
+Identifying deficit with quotient holonomy is R03, still
+`REQUIRES_CORRECTION` (OBL-R03-01/03 OPEN; the original quotient
+display was ill-typed, §12.4.1). \(d_1\circ d_0=0\) identifies
+nothing metric. No Regge-from-holonomy claim is made.
+
+**(e) Finite causal order vs Lorentz invariance.**
+`GR090.L1CausalLattice` CHECKS that the \(\ell^1\) relation on
+\(\mathbb Z^2\) is a partial order and that positive dilation
+preserves it (preservation only; reflection is not proved), plus
+diamond recurrence arithmetic (enumeration equality Python-checked
+for \(n\le8\) only). A finite partial order with a dilation
+symmetry is not Lorentz invariance: no boost group, no invariant
+cone in a continuum, no velocity scaling or current conservation
+is established (R01 `REQUIRES_CORRECTION`, OBL-R01-01…04 and O04
+OPEN; P26/P27 finite propagation/anisotropy unchanged). Dilation
+preserving a lattice order must not be quoted as scale or Lorentz
+symmetry of a physical spacetime.
+
+**(f) Static dual certificates vs dynamical termination/halting.**
+A dual witness \(y\in\ker((d_0)^T)\), \(\|y\|_\infty\le1\),
+with a primal repair \(\alpha\) attaining the same value,
+statically certifies \(\Phi_K(\omega)\) exactly (triangle optimum
+\(|\delta_0+\delta_1+\delta_2|\), CHECKED; validity checking of
+supplied data only — discovery/existence at generality is P03 /
+`GR002.StrongLPDuality`). A positive certified residual is a number
+about a fixed datum and fixed repair image; it is not a dynamics,
+a friction force, a termination proof, or a halting behaviour of
+any process (certificate vs descent: P15/§5). Operational
+stickiness/halting is R04, still `REQUIRES_CORRECTION`
+(OBL-R04-02/03 OPEN). No halting claim follows from any certificate
+in §12.4.
+
 ### 12.5 Crosswalk, deletion disposition, and provenance
 
 Every fetched source file (225) is classified integrated / docs /
@@ -1168,7 +1272,19 @@ the archive (the 11 unported code/tests/scripts/config rows, plus a
 `.gitignore` with no crosswalk row). The manifest is retained as
 historical provenance only;
 regenerating it, or deleting originals on its basis, is not done
-here.
+here. Separately, `docs/gr090_relocated_archival_sha256sums.txt` is a
+new manifest over the relocated archival package as staged
+(paths relative to `docs/historical/`; verify with
+`sha256sum -c ../gr090_relocated_archival_sha256sums.txt` from
+`docs/historical/`): it certifies the current staged bytes only —
+not PO-035 deposit custody, not the originals, and not deletion
+safety. The original `090_po035/SHA256SUMS` is preserved
+byte-identical (3 valid / 3 mismatch / 12 absent against the
+archive, as above); the 22/22 claim covers exactly the 22 archival
+copies' byte-identity with their crosswalk rows. All 197 unported
+source files are retained; deletion status is RED (nothing deleted,
+nothing authorized here), and manifest eligibility
+A15+B7+C6+D1 is unchanged, execution Jeremy's alone.
 
 ## References
 

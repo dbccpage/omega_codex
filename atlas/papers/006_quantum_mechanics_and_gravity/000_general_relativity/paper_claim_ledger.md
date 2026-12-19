@@ -731,13 +731,42 @@ identification or compatibility is asserted (crosswalk fence).
 | GR090-M5 | Finite constraint-algebra closure: antisymmetry ⇒ self-bracket \(0\); closure under linear combinations given bilinearity and a subspace-closed target; Dirac parity **instances only**: Lean dimension 1 (`dirac_1x1_singular`: antisymmetric entry \(=0\)) and dimension 3 (`dirac_3x3_det_zero`: written-out determinant expression \(=0\)); no general odd-dimensional antisymmetric-singularity theorem is proved in Lean. Python checks seeded exact determinant-\(0\) instances in dimensions \(1,3,5\) — finite checking, not the general theorem. Antisymmetric non-Jacobi witness. | Lean `GR090.ConstraintClosure.self_bracket_zero_of_antisymm`, `GR090.ConstraintClosure.closure_under_combination`, `GR090.ConstraintClosure.dirac_1x1_singular`, `GR090.ConstraintClosure.dirac_3x3_det_zero`, `GR090.ConstraintClosure.dirac_pair_invertible`, `GR090.ConstraintClosure.antisymm_not_jacobi_witness`; Python `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`. | Class-A salvage content only. No ℓ¹ structure of physical law, no ADM/Wheeler–DeWitt algebra claim, no SM/SUSY inference (quarantined material stays quarantined). |
 | GR090-M6 | Graded vs unsigned tensor sign, **specific coefficient only**: in the two-step tensor square, the \(e_1\otimes e_1\) coefficient of \(D^2(e_0\otimes e_0)\) for \(D=d\otimes I+s\,I\otimes d\) is \(1+s\): \(0\) graded (\(s=-1\)), \(2\ne0\) unsigned (\(s=+1\)), characteristic zero. No general tensor-product nilpotency \(D^2=0\) is mechanized here (manuscript P29 scope). | Lean `GR090.TensorSign.graded_d_squared_zero`, `GR090.TensorSign.unsigned_d_squared_two`, `GR090.TensorSign.unsigned_not_nilpotent`; Python `test_tensor_sign_graded_vs_unsigned`. | Finite sign control beside P29 only; no spectral-sequence convergence beyond IMPORTED P09, no monoidal/SUSY claim. |
 
-Lean total: **61 theorems** (38 + 8 + 6 + 6 + 3 by namespace;
-`GR090.AxiomAudit` prints axioms for all 61 theorems plus
-`gaugeSetoid`/`curvatureBar`/`gaugeSetoidCycle`/`curvatureBarCycle`/`FlatClass`/`flatClassIncl`/`CurvatureImage`/`curvatureToImage` (72 `#print axioms` entries total); standard
-axioms only (`propext`, `Classical.choice`, `Quot.sound`), no `sorryAx`; `lake build GR090 GR090.AxiomAudit` exits `0` under pinned Lean `4.33.0`). Python total: **30 exact tests** (29 prior + `test_d1_triangle_orientation_invariance_gauge_and_nilpotency`; `d1_triangle` repaired to use signed incidence matching `cycle_holonomy` and `simplicial_edge_value`, including `edges=[(0,1),(1,2),(0,2)]`, `delta=[1,2,3]` → `0`, all 8 orientation flips, gauge invariance, and `d1 ∘ d0 = 0`; passes under both normal and `python -O` pytest runs) (`test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`, `test_flat_not_exact_unfilled_four_cycle`, `test_d1_triangle_orientation_invariance_gauge_and_nilpotency`).
+Lean total: **68 theorems** (45 + 8 + 6 + 6 + 3 by namespace;
+finite carriers typed `Fin 3 → Rat` / `Fin 4 → Rat`, with the legacy
+`Nat → Rat` encoding retained only as a labelled regression
+(`legacy_holonomy_zero_not_exact`,
+`legacy_restriction_not_injective`: zero declared holonomy does not
+imply exactness on `Nat → Rat`, restriction to `Fin 3` is not
+injective). `GR090.AxiomAudit` prints axioms for all **101
+declarations** (68 theorems + 32 defs/abbrevs + 1 structure) and
+proves nothing itself; standard axioms only, no `sorryAx`.
+Census reconciliation: the earlier 61 was 64 − 3 exact-sequence
+theorems (`exact_sequence_pointed`, `triangle_exact_sequence`,
+`cycle_exact_sequence`); 64 was the pre-repair theorem total; the
+earlier 72 audit prints were 64 theorems + 8 defs, not 72 theorems. Python total: **29 exact tests** (23 prior + simplicial-vs-directed, orientation reversal, two-edge cycle, compound vertex aliasing, primal-dual headline delta=y=(1,1,1) alpha=0 cost 3, explicit-check guard; runner exits nonzero under python -O on failure) (`test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`, `test_flat_not_exact_unfilled_four_cycle`).
 `lean4/GR090.lean` is an aggregate root importing the five mechanism
 modules; it is not a forwarding shim for a moved module, and no
 existing module is rewired or renamed by this integration.
+
+### 11.1 Distinctions (consolidated in paper §12.4.2)
+
+Paper §12.4.2 is the single consolidated statement of six
+distinctions governing every §11 row; no §11 status crosses them:
+(a) quotient obstruction \(\Phi_K(\omega)=\inf_\alpha\|\omega-d_0\alpha\|_1\)
+vs cohomological obstruction (\(H^1\) class, flat-not-exact;
+P05 PROVED, triangle/cycle instances CHECKED); (b) extension vs
+repair — faithful cellular inclusion, unchanged positive weights,
+\(\Phi_K(i^*\omega')\le\Phi_{K'}(\omega')\) (P06/P07 PROVED in
+manuscript, not Lean-checked; extension can change \(H^1\) without
+eliminating \(\Phi_K\)); (c) additive curvature vs nonabelian
+holonomy (Python finite instance only; general owner
+`WitnessedDifference.NonabelianCurvatureShadow`); (d) holonomy vs
+metric Regge deficit (decoupling witness CHECKED; identification
+R03 `REQUIRES_CORRECTION`, OPEN); (e) finite \(\ell^1\) causal
+partial order/dilation vs Lorentz invariance (order CHECKED;
+Lorentz R01 `REQUIRES_CORRECTION`, OPEN); (f) static dual
+certificates vs dynamical termination/halting (validity CHECKED;
+halting R04 `REQUIRES_CORRECTION`, OPEN).
 
 ## 12. GR090 source crosswalk (summary)
 
@@ -760,6 +789,13 @@ archived tree: it mismatches the archived `README.md`,
 the archive (the 11 unported code/tests/scripts/config rows, plus a
 `.gitignore` with no crosswalk row); it is stale/incomplete
 historical provenance, not a deposit-custody receipt, and no deletion rests on it.
+The separate new manifest
+`docs/gr090_relocated_archival_sha256sums.txt` (paths relative to
+`docs/historical/`) certifies only the current staged archival
+bytes; it does not repair the original manifest (3 valid /
+3 mismatch / 12 absent), does not certify deposit custody, and
+changes no deletion eligibility (A15+B7+C6+D1 unchanged, execution
+Jeremy's; 197 unported retained; deletion RED, nothing deleted).
 
 ## 13. Deletion disposition (Jeremy's later decision; nothing deleted here)
 

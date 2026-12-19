@@ -53,6 +53,33 @@ historical provenance; do not regenerate it silently and do not
 delete originals or claim release custody on its basis.
 Regeneration/reconciliation is a separate Jeremy decision.
 
+
+## Relocated archival manifest (new, separate) and deletion status
+
+`docs/gr090_relocated_archival_sha256sums.txt` is a **new, separate**
+SHA-256 manifest for the relocated archival package: every file
+currently under `docs/historical/` (including `090_po035/` and the
+archive's own `README.md` index), paths relative to
+`docs/historical/`. Verify from `docs/historical/` with
+`sha256sum -c ../gr090_relocated_archival_sha256sums.txt`. It
+certifies **current staged bytes only** — not PO-035 deposit
+custody, not the root originals, and not deletion safety. The
+original `docs/historical/090_po035/SHA256SUMS` is preserved
+byte-identical and remains stale against the archive: **3 valid /
+3 mismatch / 12 absent** (custody fence above); the new manifest
+does not regenerate, repair, or supersede it. The **22/22
+byte-identical** claim has exactly this scope: the 22 archival
+copies (categories A15 + B7) match their crosswalk rows' byte
+counts and git blob SHA-1s; `docs/historical/README.md` is the one
+additional staged file and is not an archival copy. All **197
+unported** source files are retained in place. **Deletion status:
+RED — nothing deleted, nothing staged for deletion, nothing
+authorized by this manifest.** Eligibility is unchanged:
+**A15 + B7 + C6 + D1** (with E11 + F185 retain), each category
+still requiring its stated precondition (inbound-link check,
+folder-only custody decision, importer rewiring, regeneration
+decision) and Jeremy's explicit word; execution is Jeremy's alone.
+
 ## Category A — copied historical: original deletable after inbound-link check (15)
 
 Byte-identical archival copy verified (SHA-256 below); retained

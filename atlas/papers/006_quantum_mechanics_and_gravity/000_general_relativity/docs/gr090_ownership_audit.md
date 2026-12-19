@@ -6,7 +6,7 @@ Owners searched in local mirrors (statement-level, not name match): `gr090_integ
 
 Dispositions: REUSE = import owner as-is; SPECIALIZE = GR090 decl is an instance of a general owner statement (explicit Rat/coordinate certificate retained); GENERALIZE_EXISTING = fold into owner as generalization; UNIQUE_KEEP = no owner statement found in searched mirrors; DUPLICATE_RETIRE = delete in favour of verified owner; BLOCKED = duplicate/weak statement that cannot be eliminated/strengthened in this copy (owner absent from stage tree, encoding bridge missing, or inbound references unknown) - retained with fence, no parallel library created. REUSE/GENERALIZE_EXISTING/DUPLICATE_RETIRE count 0 for that reason: every owner above lives outside the stage copy, so literal reuse would break the standalone compile; elimination is for the parent integration once owners+bridges are in-tree.
 
-Total declarations: 90 (64 theorems). Counts: BLOCKED=6, SPECIALIZE=36, UNIQUE_KEEP=48.
+Total declarations: 90, of which 64 are theorems (25 defs + 1 structure make up the rest; see "Count scopes" below). Disposition counts over all 90 declarations: BLOCKED=6, SPECIALIZE=36, UNIQUE_KEEP=48 (36+48+6=90).
 
 | file:line | declaration | kind | disposition | owner / statement comparison |
 |---|---|---|---|---|
@@ -104,8 +104,97 @@ Total declarations: 90 (64 theorems). Counts: BLOCKED=6, SPECIALIZE=36, UNIQUE_K
 `GR090.lean` and `GR090/AxiomAudit.lean` contain no declarations (imports / #print axioms only). Structure `Pt` counted; its projections/constructors are generated, not separate source declarations.
 
 
+
+## Canonical destinations for SPECIALIZE (36) and BLOCKED (6) — summary
+
+Every SPECIALIZE/BLOCKED declaration in the census above appears
+exactly once below (36 + 6 = 42 rows), with either an explicit
+canonical destination owner supported by the census comparison or
+the precise missing bridge. Destinations are **not** present in the
+stage tree (package dependency absent) unless stated internal, so
+SPECIALIZE here means "instance of the named owner statement,
+explicit Rat/coordinate certificate retained", not literal reuse:
+duplicates eliminated remain **0**, nothing is deleted, and no shim
+is created. Consolidation, when owners and bridges are in-tree,
+rewires importers to the canonical owner and deletes the duplicate
+instance (Jeremy's deletion call). No SPECIALIZE/BLOCKED declaration
+maps to `WitnessedDifference.NonabelianCurvatureShadow`: that owner
+(additive-vs-nonabelian distinction, paper §12.4.2(c)) is a fence for
+`IsFlat`, not a destination for any row below. Likewise
+`CechContextCohomology.Z2Cohomologous` (Bool) is a secondary analogue
+only. Unverified destinations are marked BLOCKED in-line
+(`ExactRat.l1Norm` namespace/path; `antisymm_not_jacobi_witness`
+has no verified destination at all).
+
+| declaration | disposition | canonical destination | missing bridge / reuse condition |
+|---|---|---|---|
+| `GR090.CochainHolonomy.d0` | BLOCKED | `GR002.HodgeDiracSUSY` (`d0_eval`); general `GR002.SimplicialComplex.delta_edge`; fm/lean Aleph `Discovery/CertifiedHolonomy` (`d0`) | Owner files absent from stage tree (package dependency absent); Rat³/Q vs Int vs Nat→Rat encoding bridge and 3rd-edge sign convention owed. Retain; do not retire on name match. |
+| `GR090.CochainHolonomy.holonomy` | BLOCKED | `GR002.HodgeDiracSUSY` (`d1_eval`); fm/lean Aleph `Discovery/CertifiedHolonomy` (`circ`); general `GR002.SimplicialComplex.delta_edge` | As `d0`: owner absent from stage tree; Rat³/Q/Int encoding bridge + 3rd-edge sign convention owed. (Audit census row repeats the `d0` comparison text; destination here is the curvature/circ side of that same comparison.) |
+| `GR090.CochainHolonomy.d1_d0_zero` | BLOCKED | `GR002.HodgeDiracSUSY.d1_d0_nilpotent`; general `GR002.SimplicialComplex.delta_sq`; fm/lean `Discovery/CertifiedHolonomy.d1_d0_zero` (Int triangle) | Owner + Rat³ vs Nat→Rat (and Int) encoding bridge in-tree owed before retirement. |
+| `GR090.CochainHolonomy.holonomy_gauge_invariant` | SPECIALIZE | `GR002.QuotientL1Duality.gauge_pairing_invariant` / `weighted_gauge_pairing_invariant`; Int form fm/lean `Discovery/CertifiedHolonomy.circ_gauge_invariant` | Reuse condition: owner in-tree + Q/Mat ↔ Rat³ bridge instantiating annihilator y=(1,1,1) (Int form also needs Int↔Rat cast). Explicit Rat instance retained until then. |
+| `GR090.CochainHolonomy.exact_holonomy_zero` | SPECIALIZE | `GR002.SimplicialComplex` (`cob`/`delta_sq`, Int, general FC); fm/lean `Discovery/CertifiedHolonomy.circ_zero_iff_coboundary.2` (Int) | Int↔Rat cast + triangle incidence identification owed; owner absent from stage tree. |
+| `GR090.CochainHolonomy.zero_holonomy_exact` | SPECIALIZE | `GR002.SimplicialComplex.tri3_h1_trivial` (Int); fm/lean `Discovery/CertifiedHolonomy.circ_zero_iff_coboundary.1` (Int, explicit potentials) | Int↔Rat cast owed; explicit Rat potential retained as instance certificate. |
+| `GR090.CochainHolonomy.l1` | SPECIALIZE | fm/lean `Math/Imported/L1ObstructionFramework/LpCochains.l13` (Int); audit also names `ExactRat.l1Norm` (Q, Fin m) — namespace/path not recorded in audit, destination **unverified/BLOCKED** until re-anchored | Int↔Rat + Fin 3 coordinate bridge owed for `LpCochains`; do not cite `ExactRat.l1Norm` as destination until its owner path is verified in-tree. |
+| `GR090.CochainHolonomy.dual_witness_bound` | SPECIALIZE | `GR002.QuotientL1Duality.weak_lp_duality` / `weighted_weak_lp_duality` (general Mat over Q) | Q/Mat ↔ Rat³ bridge discharging linfBound + transpose-kernel hypotheses at y=(1,1,1) owed. |
+| `GR090.CochainHolonomy.dual_bound_zero_on_exact` | SPECIALIZE | `GR002.QuotientL1Duality.gauge_pairing_invariant` | Q/Mat ↔ Rat³ bridge (dotVec y (D a)=0 instantiation) owed. |
+| `GR090.CochainHolonomy.triangle_stickiness_witness` | BLOCKED | Internal: superseded by `repair_cost_lower_bound`/`triangle_ones_repair_cost_three` (bound 3, not 1); general `GR002.QuotientL1Duality.weak_lp_duality` | Retire candidate only: inbound-reference search in full tree owed before any deletion (Jeremy's); retained flagged, weaker bound must not be quoted as optimum. |
+| `GR090.CochainHolonomy.repair_cost_lower_bound` | SPECIALIZE | `GR002.StrongLPDuality.unit_l1_strong_duality_exists` (Q/Mat, non-explicit α,y); Int form fm/lean `Discovery/CertifiedHolonomy.stickiness_value` (sign-flipped 3rd edge) | Existence form does not replace the explicit Rat α/y certificate; Q/Mat↔Rat³ and Int sign/cast bridges owed. Certificate retained. |
+| `GR090.CochainHolonomy.repair_cost_attained` | SPECIALIZE | `GR002.StrongLPDuality.unit_l1_strong_duality_exists`; Int form fm/lean `Discovery/CertifiedHolonomy.stickiness_value` | As `repair_cost_lower_bound`: explicit attainment certificate retained; encoding/sign bridges owed. |
+| `GR090.CochainHolonomy.triangle_repair_cost_exact` | SPECIALIZE | `GR002.StrongLPDuality.unit_l1_strong_duality_exists`; Int form fm/lean `Discovery/CertifiedHolonomy.stickiness_value` | As above; exact Rat equality is the instance certificate, not discharged by non-explicit existence. |
+| `GR090.CochainHolonomy.triangle_ones_repair_cost_three` | SPECIALIZE | Internal instance of `triangle_repair_cost_exact` at δ=(1,1,1); **not** `GR002.StrongLPDuality.cyc_strong_duality_check` (δ=(1,0,0), cost 1) — no external owner for this exact instance in audit | No reuse condition: retained explicit certificate (cost 3). Do not merge with the δ=(1,0,0) check. |
+| `GR090.CochainHolonomy.GaugeEquiv` | SPECIALIZE | fm/lean `Math/WitnessedDifference/GraphTallyCohomology.Cohomologous` (Int graph); `GR002.SimplicialComplex.modB` (closed cochains only); fm/lean `Math/WitnessedDifference/CechContextCohomology.Z2Cohomologous` (Bool — encoding-incompatible secondary analogue only) | Int↔Rat graph/triangle bridge owed; `modB` domain restriction (closed only) and Bool coefficients do not match Rat C¹ — neither is a drop-in destination. |
+| `GR090.CochainHolonomy.gaugeEquiv_refl` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomologous_refl`; `GR002.SimplicialComplex.coEq` setoid proof | Int↔Rat coordinate bridge owed; owner absent from stage tree. |
+| `GR090.CochainHolonomy.gaugeEquiv_symm` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomologous_symm`; `GR002.SimplicialComplex.coEq` setoid proof | Int↔Rat coordinate bridge owed. |
+| `GR090.CochainHolonomy.gaugeEquiv_trans` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomologous_trans`; `GR002.SimplicialComplex.coEq` setoid proof | Int↔Rat coordinate bridge owed. |
+| `GR090.CochainHolonomy.gaugeSetoid` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomSetoid`; `GR002.SimplicialComplex.coEq` | Domain bridge owed: GR090 quotient is all C¹/im(d0), Simplicial H¹ domain is closed cochains only — destinations are not statement-identical. |
+| `GR090.CochainHolonomy.holonomy_eq_of_gaugeEquiv` | SPECIALIZE | `GR002.QuotientL1Duality.gauge_pairing_invariant` / `weighted_gauge_pairing_invariant`; Int form fm/lean `Discovery/CertifiedHolonomy.circ_gauge_invariant` | Q/Mat↔Rat³ (y=(1,1,1)) and Int↔Rat bridges owed. |
+| `GR090.CochainHolonomy.IsFlat` | SPECIALIZE | `GR002.SimplicialComplex.Coc` (∀ faces, delta x=0, Int). Explicitly **not** `WitnessedDifference.NonabelianCurvatureShadow.FlatFrameGraph` (Bij transport — different statement) | Int↔Rat + face-incidence bridge owed; nonabelian owner is a distinction fence, not a destination. |
+| `GR090.CochainHolonomy.isFlat_iff_exact` | SPECIALIZE | `GR002.SimplicialComplex.tri3_h1_trivial` (Int); fm/lean `Discovery/CertifiedHolonomy.circ_zero_iff_coboundary.1` | Int↔Rat cast owed; Rat explicit potential retained. |
+| `GR090.CochainHolonomy.isFlat_iff_gaugeEquiv_zero` | SPECIALIZE | `GR002.SimplicialComplex.tri3_h1_trivial` (cls x=cls y, Int); fm/lean `GraphTallyCohomology.exact_iff_class_zero` (graph, no d1) | Int↔Rat bridge owed; GraphTally form has no successor map, so flatness hypothesis must be supplied separately. |
+| `GR090.CochainHolonomy.repair_cost_gauge_invariant` | SPECIALIZE | `GR002.QuotientL1Duality.repairCost_gauge_shift` / `isRepairInf_gauge_invariant` / `isRepairMin_gauge_invariant` (Q) | Q/Mat↔Rat³ bridge identifying GR090 \|holonomy\| cost form with owner repairCost owed. |
+| `GR090.CochainHolonomy.d0Cycle` | SPECIALIZE | fm/lean `GraphTallyCohomology.coboundary0` (Int graph); `GR002.SimplicialComplex` delta on ring3 (Int 3-ring) | Int↔Rat + 4-cycle vs 3-ring incidence bridge owed (different cycle length). |
+| `GR090.CochainHolonomy.cycleSum` | SPECIALIZE | fm/lean `GraphTallyCohomology.tallyWith` (+ `tallyWith_coboundary0`) | Int↔Rat closed-walk tally bridge owed; tally is not a curvature (no 2-cell) — destination must not be read as d1. |
+| `GR090.CochainHolonomy.d0Cycle_cycleSum_zero` | SPECIALIZE | fm/lean `GraphTallyCohomology.tallyWith_coboundary0` | Int↔Rat tally bridge owed. |
+| `GR090.CochainHolonomy.GaugeEquivCycle` | SPECIALIZE | fm/lean `GraphTallyCohomology.Cohomologous` (Int graph); `GR002.SimplicialComplex.modB` (closed only); fm/lean `CechContextCohomology.Z2Cohomologous` (Bool, secondary only) | As `GaugeEquiv`: Int↔Rat bridge owed; domain/coefficient mismatches fenced. |
+| `GR090.CochainHolonomy.gaugeEquivCycle_refl` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomologous_refl`; `GR002.SimplicialComplex.coEq` | Int↔Rat coordinate bridge owed. |
+| `GR090.CochainHolonomy.gaugeEquivCycle_symm` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomologous_symm`; `GR002.SimplicialComplex.coEq` | Int↔Rat coordinate bridge owed. |
+| `GR090.CochainHolonomy.gaugeEquivCycle_trans` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomologous_trans`; `GR002.SimplicialComplex.coEq` | Int↔Rat coordinate bridge owed. |
+| `GR090.CochainHolonomy.gaugeSetoidCycle` | SPECIALIZE | fm/lean `GraphTallyCohomology.cohomSetoid`; `GR002.SimplicialComplex.coEq` | Domain bridge owed (all C¹/im(d0) vs closed-only H¹). |
+| `GR090.CochainHolonomy.cycleSum_eq_of_gaugeEquivCycle` | SPECIALIZE | fm/lean `GraphTallyCohomology.tallyWith` / `tallyWith_coboundary0` | Int↔Rat tally bridge owed. |
+| `GR090.CochainHolonomy.exact_isFlatCycle` | SPECIALIZE | `GR002.SimplicialComplex.delta_sq` (exact⇒flat form) | Vacuous instance (hypothesis unused, d1=0 on unfilled cycle): reuse would need the absent-2-cell model identified with owner complex; retained as control, not evidence of general flatness content. |
+| `GR090.CochainHolonomy.cycleWitness` | SPECIALIZE | `GR002.SimplicialComplex.ring3_h1_nontrivial` (Int hollow 3-ring) vs `tri3_h1_trivial` | Int↔Rat + 4-cycle vs 3-ring bridge owed; retained unfilled control. |
+| `GR090.CochainHolonomy.cycleWitness_not_exact` | SPECIALIZE | `GR002.SimplicialComplex.ring3_h1_nontrivial` | Int↔Rat / cycle-length bridge owed. |
+| `GR090.CochainHolonomy.cycleWitness_class_ne_zero` | SPECIALIZE | `GR002.SimplicialComplex.ring3_h1_nontrivial` (cls ω ≠ cls 0) | Int↔Rat / cycle-length + quotient-domain bridge owed. |
+| `GR090.CochainHolonomy.flat_not_exact_unfilled_cycle` | SPECIALIZE | `GR002.SimplicialComplex.ring3_h1_nontrivial` vs `tri3_h1_trivial` | Int↔Rat / cycle-length bridge owed; flatness here is vacuous (C²=0). |
+| `GR090.ReggeGaussBonnet.deficit` | SPECIALIZE | `GR002.ReggeDeficit.interior_deficit` (π-coefficient form: interior_deficit π k = 2π − k(π/3); GR090 at π=1, angleSum=k/3). Not `ReggeFiniteAction.action` (different sum) | π-coefficient specialization bridge (π=1 normalization) owed; owner absent from stage tree. |
+| `GR090.ReggeGaussBonnet.flat_vertex_deficit_zero` | SPECIALIZE | `GR002.ReggeDeficit.interior_deficit` at k=6, π=1 | π=1 normalization bridge owed. |
+| `GR090.ReggeGaussBonnet.six_equilateral_flat` | BLOCKED | `GR002.ReggeDeficit.interior_equilateral_deficit_zero` at π=1, up to unfolding `deficit` | Owner absent from stage copy; retire only with owner + π=1 unfolding bridge in-tree. Retained. |
+| `GR090.ConstraintClosure.antisymm_not_jacobi_witness` | BLOCKED | **None verified** — no owner statement found in searched mirrors, and the GR090 statement itself is vacuous (∃ defect=1, defect≠0; no bracket/Jacobi sum computed) | Missing bridge is a real Jacobi-defect statement (compute the Jacobi sum for a named bracket) or retirement after inbound search; retained flagged, establishes no non-Jacobi claim. Destination BLOCKED, not invented. |
+
+### Count scopes (declarations vs theorems vs axiom prints)
+
+Scopes, reconciled. Pre-repair: **90 declarations** (64 theorems +
+25 defs + 1 structure `Pt`) with dispositions 36 SPECIALIZE +
+48 UNIQUE_KEEP + 6 BLOCKED over all declarations, not theorems
+alone. The **61** in the earlier paper/ledger lists was
+64 − 3 exact-sequence theorems (`exact_sequence_pointed`,
+`triangle_exact_sequence`, `cycle_exact_sequence`); the earlier
+**72** `#print axioms` lines were 64 theorems + 8 defs, not
+72 theorems. After this repair (Fin 3 / Fin 4 carriers, legacy
+`Nat → Rat` regression): **101 declarations** = 68 theorems +
+32 defs/abbrevs + 1 structure; the 11 repair-added declarations
+(`C0`, `C1`, `C0Cycle`, `C1Cycle`, `fin3_cases`, `fin4_cases`,
+`legacyD0`, `legacyHolonomy`, `legacyWitness`,
+`legacy_holonomy_zero_not_exact`,
+`legacy_restriction_not_injective`) are UNIQUE_KEEP regression/
+carrier declarations, so dispositions read 36 SPECIALIZE +
+59 UNIQUE_KEEP + 6 BLOCKED = 101, duplicates eliminated still 0.
+`AxiomAudit.lean` now prints axioms for all 101 declarations.
+Paper §12.4 and ledger §11 lists are updated to the 68-theorem
+scope.
+
 ## Python ownership (code/python/domain/cochain)
 Direct REUSE BLOCKED: fetched cochain modules import gr_l1.domain.* with no gr_l1 package in fetched tree, several numpy/sympy. d0/d1/holonomy, dual/primal-dual, spanning, repair, coboundary, tensor/diamond/propagation = SPECIALIZE (owner float/numpy, forward-first antiparallel lookup, missing->0.0, or matrix/sympy interface); L1 cost, permutation holonomy, Regge/constraint/causal = UNIQUE_KEEP in audited scope. No DUPLICATE_RETIRE justified; GR090 keeps exact edge-list certificates only.
 
 ## Final receipt (PR1529 head b3f44ad2 base 3deaf5d7)
-AuthorityEffect: None. GenesisEffect: None. R01-R04 REQUIRES_CORRECTION. Exact sequence pointed-set exactness, not abelian-group, fenced vs GR002 H1. Census 90 decls: SPECIALIZE 36 UNIQUE_KEEP 48 BLOCKED 6, duplicates eliminated 0 (owners outside stage, bridges owed). Archival 225 rows, 22/22 SHA verified, deletion manifest categories A15 B7 C6 D1 E11 F185, no deletions. Python 29/29 normal and -O. Lean lake build GR090 exit 0 pinned 4.33.0, axiom audit 72 prints sorryAx 0. Canonical aggregate build BLOCKED (no exact-tree mirror), not claimed.
+AuthorityEffect: None. GenesisEffect: None. R01-R04 REQUIRES_CORRECTION. Exact sequence pointed-set exactness, not abelian-group, fenced vs GR002 H1. Census 90 decls: SPECIALIZE 36 UNIQUE_KEEP 48 BLOCKED 6, duplicates eliminated 0 (owners outside stage, bridges owed). Archival 225 rows, 22/22 SHA verified, deletion manifest categories A15 B7 C6 D1 E11 F185, no deletions. Python 29/29 normal and -O. Lean lake build GR090 exit 0 pinned 4.33.0, axiom audit 101 prints sorryAx 0 (repair head; pre-repair 72). Canonical aggregate build BLOCKED (no exact-tree mirror), not claimed.

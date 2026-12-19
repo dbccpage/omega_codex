@@ -28,6 +28,8 @@ Staged additions (new files, not source rows): `code/python/gr090_mechanisms.py`
 `code/tests/test_gr090_mechanisms.py`, `lean4/GR090.lean`,
 `lean4/GR090/{AxiomAudit,CochainHolonomy,ConstraintClosure,L1CausalLattice,ReggeGaussBonnet,TensorSign}.lean`,
 `docs/gr090_source_crosswalk.md` (this file),
+`docs/gr090_ownership_audit.md`, `docs/gr090_deletion_manifest.md`,
+`docs/gr090_relocated_archival_sha256sums.txt`,
 `docs/gr090_historical_process_disposition.md`,
 `docs/historical/README.md`, and the archival copies named below.
 `lean4/lakefile.toml` is staged with only the `GR090` library
@@ -75,6 +77,25 @@ itself is unlisted, as usual. Retain it as historical provenance;
 do not regenerate it silently, and do not delete originals or claim
 release custody on its basis. Regeneration/reconciliation is a
 separate Jeremy decision alongside the PO-035 folder disposition.
+
+
+Relocated archival manifest (PR1529 repair, docs slice): the new
+separate file `docs/gr090_relocated_archival_sha256sums.txt` lists
+SHA-256 for every file currently under `docs/historical/`
+(including `090_po035/` and the archive `README.md` index), paths
+relative to `docs/historical/`; verify from `docs/historical/`
+with `sha256sum -c ../gr090_relocated_archival_sha256sums.txt`.
+Scope fence: it certifies current staged bytes only. It does not
+repair or supersede the original `090_po035/SHA256SUMS`, which is
+preserved byte-identical and remains **3 valid / 3 mismatch /
+12 absent** against the archive; it certifies no deposit custody
+and no deletion safety. The 22/22 claim covers exactly the 22
+archival copies' byte-identity with their crosswalk rows (blob
+SHA-1 + byte count); the historical `README.md` is staged new, not
+an archival copy. All 197 unported files are retained; deletion
+status is RED (nothing deleted or authorized here); deletion
+manifest eligibility A15+B7+C6+D1 is unchanged and execution is
+Jeremy's alone (`docs/gr090_deletion_manifest.md`).
 
 ## Per-file crosswalk (225)
 

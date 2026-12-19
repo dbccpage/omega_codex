@@ -21,5 +21,11 @@ Lorentz, and halting bridges OPEN. Archive receipt: all 22 archival
 copies match their crosswalk git blob SHA-1s and byte counts
 (22/22). The archived `090_po035/SHA256SUMS` does **not** verify
 this archive (mismatches on `README.md`, `claim_ledger.md`, and the
-manuscript; 11 listed unported files absent) — stale/incomplete
-provenance only, not a custody receipt.
+manuscript; 12 listed paths absent — the 11 unported code/test/
+script/config files plus a `.gitignore` with no crosswalk row) —
+stale/incomplete
+provenance only, not a custody receipt. A separate new manifest,
+`../gr090_relocated_archival_sha256sums.txt` (paths relative to
+this directory), certifies the current staged bytes of this
+archive only; it does not repair the original manifest or certify
+deposit custody.
