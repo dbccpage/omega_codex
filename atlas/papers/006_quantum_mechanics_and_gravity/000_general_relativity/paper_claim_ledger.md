@@ -734,7 +734,7 @@ identification or compatibility is asserted (crosswalk fence).
 Lean total: **61 theorems** (38 + 8 + 6 + 6 + 3 by namespace;
 `GR090.AxiomAudit` prints axioms for all 61 theorems plus
 `gaugeSetoid`/`curvatureBar`/`gaugeSetoidCycle`/`curvatureBarCycle` and proves nothing itself; standard
-axioms only, no `sorryAx`). Python total: **23 exact tests** (10 original + adversarial validation/triangle-exact tests + 1 unfilled-cycle negative control) (`test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`, `test_flat_not_exact_unfilled_four_cycle`).
+axioms only, no `sorryAx`). Python total: **29 exact tests** (23 prior + simplicial-vs-directed, orientation reversal, two-edge cycle, compound vertex aliasing, primal-dual headline delta=y=(1,1,1) alpha=0 cost 3, explicit-check guard; runner exits nonzero under python -O on failure) (`test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`, `test_flat_not_exact_unfilled_four_cycle`).
 `lean4/GR090.lean` is an aggregate root importing the five mechanism
 modules; it is not a forwarding shim for a moved module, and no
 existing module is rewired or renamed by this integration.
@@ -756,16 +756,17 @@ blob SHA-1s and byte counts (22/22 match, none missing;
 `docs/historical/README.md` is not itself an archival copy). The
 archived PO-035 `SHA256SUMS` manifest does **not** verify the
 archived tree: it mismatches the archived `README.md`,
-`claim_ledger.md`, and manuscript, and lists 11 files absent from
-the archive (unported code/tests/scripts, `pyproject.toml`,
-`.gitignore`); it is stale/incomplete historical provenance, not a
-deposit-custody receipt, and no deletion rests on it.
+`claim_ledger.md`, and manuscript, and lists 12 files absent from
+the archive (the 11 unported code/tests/scripts/config rows, plus a
+`.gitignore` with no crosswalk row); it is stale/incomplete
+historical provenance, not a deposit-custody receipt, and no deletion rests on it.
 
 ## 13. Deletion disposition (Jeremy's later decision; nothing deleted here)
 
 No deletion is staged by this integration, and no shim is created.
 Candidates below require Jeremy's explicit word, in this order of
-safety:
+safety (exact per-file manifest, categories A–F with archival
+SHA-256s: `docs/gr090_deletion_manifest.md`):
 
 1. **Original paths of the twelve papers** (§12.3 of the paper) and
    **the three earlier claim ledgers**

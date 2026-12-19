@@ -83,3 +83,12 @@ Quotient API introduces them. -/
 #print axioms GR090.TensorSign.graded_d_squared_zero
 #print axioms GR090.TensorSign.unsigned_d_squared_two
 #print axioms GR090.TensorSign.unsigned_not_nilpotent
+
+-- GR090.CochainHolonomy exact sequence (slice B): 3 theorems + 4 defs
+#print axioms GR090.CochainHolonomy.exact_sequence_pointed
+#print axioms GR090.CochainHolonomy.triangle_exact_sequence
+#print axioms GR090.CochainHolonomy.cycle_exact_sequence
+#print axioms GR090.CochainHolonomy.FlatClass
+#print axioms GR090.CochainHolonomy.flatClassIncl
+#print axioms GR090.CochainHolonomy.CurvatureImage
+#print axioms GR090.CochainHolonomy.curvatureToImage

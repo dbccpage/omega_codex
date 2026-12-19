@@ -40,12 +40,9 @@ unchanged.
 Executed from the staged tree for this integration: `lake build
 GR090` with the pinned Lean v4.33.0 toolchain completed successfully
 (9 jobs: five mechanism modules, aggregate, `GR090.AxiomAudit`);
-the 14 `#print axioms` lines report only standard Lean axioms
+the 72 `#print axioms` lines report only standard Lean axioms
 (`propext`, `Classical.choice`, `Quot.sound`, subsets thereof), no
-`sorry`/`admit`/declared `axiom` in `lean4/GR090*`. Python: all 10
-exact `Fraction` tests in `code/tests/test_gr090_mechanisms.py`
-passed via direct harness (pytest not installed in the staging
-environment; tests are pytest-style). Canonical preservation check:
+`sorry`/`admit`/declared `axiom` in `lean4/GR090*`. Python: 29/29 exact `Fraction` tests in `code/tests/test_gr090_mechanisms.py` passed via its explicit-check runner under both `python3` and `python3 -O` (mutation control exits 1 under both). Canonical preservation check:
 staged `paper.md` differs from source only by the addendum line and
 §12 insertion; staged ledger is purely additive (§§11–13 plus the
 `REQUIRES_CORRECTION` vocabulary row); P01–P29 (29 rows), O01–O08
@@ -69,10 +66,11 @@ archived tree — SHA-256 mismatches on the archived `README.md`,
 `claim_ledger.md`, and
 `zero_container_relational_spacetime_and_witness_holonomy.md`
 (3 of the 6 archived files it lists match: `LICENSE`,
-`claim_ledger.yaml`, `release_identity.json`), and 11 listed paths
-are absent from the archive (`.gitignore`, `pyproject.toml`,
-`verify_deposit.py`, the two `code/*.py`, four `code/tests/*.py`,
-three `scripts/*.py` — the unported code estate). `SHA256SUMS`
+`claim_ledger.yaml`, `release_identity.json`), and 12 listed paths
+are absent from the archive (the 11 unported code-estate rows —
+`pyproject.toml`, `verify_deposit.py`, the two `code/*.py`, four
+`code/tests/*.py`, three `scripts/*.py` — plus a `.gitignore` with
+no crosswalk row, not fetched). `SHA256SUMS`
 itself is unlisted, as usual. Retain it as historical provenance;
 do not regenerate it silently, and do not delete originals or claim
 release custody on its basis. Regeneration/reconciliation is a

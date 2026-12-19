@@ -23,9 +23,26 @@ validates dimensions *before* combining sequences, so no ``zip`` can
 silently truncate a mismatched edge/cochain/certificate input (all
 remaining ``zip`` calls use ``strict=True`` as a second line of defence).
 Duplicate oriented edges and duplicate vertices are rejected rather than
-collapsed by a dict; vertex references must resolve (and bool/float/
-complex/``Decimal`` labels, which alias int vertices, are refused);
-a spanning-tree root must reach every vertex; permutation transports
+collapsed by a dict; vertex references must resolve.  Vertex labels are
+exact-type identifiers only (``int``/``str``/``bytes``, or ``tuple``/
+``frozenset`` compounds thereof, recursively): bool/float/complex/
+``Decimal``/``Fraction`` labels, subclasses, and custom ``__eq__``/
+``__hash__`` objects are refused, because they can alias an int vertex
+(``True == 1``, ``1.0 == 1``, ``(True,) == (1,)``) and silently collapse
+in dicts/sets before any checker sees both labels.
+
+Two edge regimes are kept separate.  *Directed* edges are independent
+positional entries: ``(u, v)`` and ``(v, u)`` may coexist with unrelated
+cochain values (``d0``, gauge transform, spanning-tree residuals, dual
+witnesses, L1 certificates, and ``edge_cycle_holonomy``, whose steps name
+an edge index and an explicit traversal sign).  *Oriented simplicial*
+edges are one unordered pair ``{u, v}`` (``u != v``) with a chosen
+orientation: the reverse pair is the same edge traversed backwards and
+its value negates, so an antiparallel pair or a self-loop in a simplicial
+edge set is rejected (``d1_triangle``, ``cycle_holonomy``,
+``simplicial_edge_value``).  A vertex cycle therefore never has to guess
+which of two antiparallel directed edges a step meant.  A spanning-tree
+root must reach every vertex; permutation transports
 must be genuine permutations of one common nonempty ``range(n)`` and a
 loop gauge must close (``gauges[-1] == gauges[0]``); lattice radii, step
 counts and other counts must be nonnegative ints (dilation/ratio
@@ -37,7 +54,6 @@ are rejected, never coerced.  Violations raise ``InvalidExactInput``
 from __future__ import annotations
 
 from collections.abc import Mapping
-from decimal import Decimal
 from fractions import Fraction
 from itertools import product
 
@@ -84,18 +100,33 @@ def _int(value, name, minimum=None):
     return value
 
 
-def _vertex(value, name):
-    # bool/float/complex/Decimal labels alias int vertices (True == 1,
-    # 1.0 == 1, 1+0j == 1, Decimal(1) == 1) and would silently collapse
-    # into them in dicts/sets; exact labels are int/Fraction or any other
-    # hashable non-numeric label (str, tuple, ...).
-    if isinstance(value, (bool, float, complex, Decimal)):
-        raise InvalidExactInput(f"{name} is not a valid vertex reference: {value!r}")
-    try:
-        hash(value)
-    except TypeError:
-        raise InvalidExactInput(f"{name} is not a hashable vertex: {value!r}") from None
-    return value
+def _vertex(value, name, _depth=0):
+    # Exact-type whitelist, checked without invoking the label's own
+    # __eq__/__hash__: bool/float/complex/Decimal/Fraction labels alias
+    # int vertices (True == 1, 1.0 == 1, 1+0j == 1, Decimal(1) == 1,
+    # Fraction(1) == 1), int/str/tuple subclasses can override equality,
+    # and a custom __eq__/__hash__ can alias any label at all.  Compound
+    # labels alias componentwise ((True,) == (1,), frozenset({1.0}) ==
+    # frozenset({1})), so tuple/frozenset compounds are validated
+    # recursively.  Anything else is refused rather than probed: probing
+    # equality against candidate vertices cannot prove a custom label
+    # aliases nothing, and the probe itself may raise or lie.  (A caller
+    # dict that already collapsed {1: a, True: b} into one entry cannot
+    # be detected from inside; refusing the alias types wherever they
+    # are presented is the enforceable fence.)
+    kind = type(value)
+    if kind is int or kind is str or kind is bytes:
+        return value
+    if kind is tuple or kind is frozenset:
+        if _depth >= 64:
+            raise InvalidExactInput(f"{name} vertex label nested too deeply")
+        for i, item in enumerate(value):
+            _vertex(item, f"{name}[{i}]", _depth + 1)
+        return value
+    # No repr(value): a hostile label's __repr__ must not mask the refusal.
+    raise InvalidExactInput(
+        f"{name} is not a valid vertex label (exact int/str/bytes or "
+        f"tuple/frozenset compound thereof required), got {kind.__name__}")
 
 
 def _vertices(vertices, name="vertices", nonempty=False):
@@ -109,11 +140,14 @@ def _vertices(vertices, name="vertices", nonempty=False):
 
 
 def _edges(edges, vertices=None):
-    """Validated oriented edges: each a (tail, head) pair, no duplicates.
+    """Validated directed edges: each a (tail, head) pair, no duplicates.
 
-    Duplicate oriented edges are rejected outright: an index dict built
+    Duplicate directed edges are rejected outright: an index dict built
     from them would silently collapse two cochain entries into one.
-    The reverse edge (head, tail) is a distinct oriented edge.
+    The reverse edge (head, tail) is a distinct *independent directed*
+    edge with its own positional cochain entry; it is not the same
+    simplicial edge with reversed orientation (see _simplicial_edges).
+    Self-loops are admitted in this directed regime only.
     If ``vertices`` is given, every endpoint must reference it.
     """
     allowed = None if vertices is None else set(vertices)
@@ -146,7 +180,10 @@ def _alpha(alpha, required=(), exact_keys=None):
         raise InvalidExactInput("alpha must be a mapping vertex -> exact value")
     out = {}
     for k, v in alpha.items():
-        out[_vertex(k, "alpha key")] = _exact(v, f"alpha[{k!r}]")
+        # Validate the key before repr(k) anywhere: an unvalidated
+        # label's __repr__/__eq__/__hash__ must not run first.
+        key = _vertex(k, "alpha key")
+        out[key] = _exact(v, f"alpha[{key!r}]")
     for v in required:
         if v not in out:
             raise InvalidExactInput(f"alpha has no value for vertex {v!r}")
@@ -162,10 +199,95 @@ def _edge_index(edges):
     return {e: i for i, e in enumerate(edges)}
 
 
+def _simplicial_edges(edges, vertices=None):
+    """Validated oriented simplicial edges.
+
+    One unordered pair {u, v}, u != v, appears at most once, in one
+    chosen orientation.  An antiparallel pair (u, v) + (v, u) is two
+    independent directed edges, not one simplicial edge, and a
+    self-loop has no simplicial orientation; both are rejected here
+    rather than silently reinterpreted.  Use directed_edges /
+    edge_cycle_holonomy for the independent-directed regime.
+    """
+    edges = _edges(edges, vertices=vertices)
+    seen = set()
+    for tail, head in edges:
+        if tail == head:
+            raise InvalidExactInput(
+                f"self-loop {(tail, head)!r} is not a simplicial edge")
+        if (head, tail) in seen:
+            raise InvalidExactInput(
+                f"antiparallel edges {(tail, head)!r} and {(head, tail)!r} "
+                f"are independent directed edges, not one oriented "
+                f"simplicial edge; use edge_cycle_holonomy with explicit "
+                f"edge indices for directed traversal")
+        seen.add((tail, head))
+    return edges
+
+
+def directed_edges(edges):
+    """Validated independent directed edges (antiparallel pair allowed,
+    each with its own positional cochain entry; self-loops allowed)."""
+    return _edges(edges)
+
+
+def simplicial_edges(edges):
+    """Validated oriented simplicial edges (no antiparallel pair, no
+    self-loop; reversing an orientation negates its cochain value)."""
+    return _simplicial_edges(edges)
+
+
+def reverse_edge(edge):
+    """Explicit orientation reversal of one oriented simplicial edge.
+
+    Returns (head, tail) for (tail, head), tail != head.  Reversal is
+    an operation on orientation, not a second edge: a cochain value
+    read along the reversed orientation is the negation (see
+    simplicial_edge_value).  A self-loop is rejected: its reverse pair
+    is itself, so the pair alone cannot record a sign flip.
+    """
+    pair = _materialize(edge, "edge")
+    if len(pair) != 2:
+        raise InvalidExactInput(
+            f"edge must be a (tail, head) pair, got length {len(pair)}")
+    tail = _vertex(pair[0], "edge[0]")
+    head = _vertex(pair[1], "edge[1]")
+    if tail == head:
+        raise InvalidExactInput(
+            f"self-loop {(tail, head)!r} has no simplicial orientation "
+            f"to reverse")
+    return (head, tail)
+
+
+def simplicial_edge_value(edges, delta, edge):
+    """Cochain value along an explicitly oriented simplicial edge.
+
+    If `edge` is present in its stated orientation, returns its delta
+    entry; if only the reverse orientation is present, returns the
+    negation.  Antiparallel pairs are rejected by _simplicial_edges,
+    so this lookup can never ambiguously select between two
+    independent directed edges.
+    """
+    edges = _simplicial_edges(edges)
+    delta = _exact_seq(delta, "delta", len(edges))
+    reversed_edge = reverse_edge(edge)
+    edge = (reversed_edge[1], reversed_edge[0])
+    idx = _edge_index(edges)
+    if edge in idx:
+        return delta[idx[edge]]
+    if reversed_edge in idx:
+        return -delta[idx[reversed_edge]]
+    raise InvalidExactInput(
+        f"simplicial edge {edge!r} (in either orientation) not in edges")
+
+
 # ---------------------------------------------------------------- cochains
-# Oriented graph: edges are (tail, head).  A 0-cochain alpha assigns a
-# Fraction to each vertex; a 1-cochain delta assigns one to each edge.
-# d0(alpha)[tail->head] = alpha[head] - alpha[tail].
+# Edges are (tail, head).  A 0-cochain alpha assigns a Fraction to each
+# vertex; a 1-cochain delta assigns one to each edge entry, positionally.
+# d0(alpha)[tail->head] = alpha[head] - alpha[tail].  d0, gauge_transform,
+# spanning_tree_potentials and the L1 certificate checkers below are in
+# the directed regime (antiparallel entries independent); d1_triangle and
+# cycle_holonomy are simplicial (antiparallel pair / self-loop rejected).
 
 def d0(edges, alpha):
     edges = _edges(edges)
@@ -176,10 +298,13 @@ def d0(edges, alpha):
 def d1_triangle(edges, delta, tri):
     """Curvature on oriented triangle (a,b,c): sum over boundary cycle.
 
-    Requires edges (a,b), (b,c), (c,a) present in that orientation, three
-    distinct triangle vertices, and len(delta) == len(edges).
+    Simplicial regime: requires edges (a,b), (b,c), (c,a) present in
+    that orientation (a reversed boundary edge is a different stated
+    orientation, not silently flipped), three distinct triangle
+    vertices, len(delta) == len(edges), and no antiparallel pair or
+    self-loop anywhere in `edges`.
     """
-    edges = _edges(edges)
+    edges = _simplicial_edges(edges)
     delta = _exact_seq(delta, "delta", len(edges))
     tri = _vertices(tri, "tri")
     if len(tri) != 3:
@@ -195,8 +320,18 @@ def d1_triangle(edges, delta, tri):
 
 
 def cycle_holonomy(edges, delta, cycle):
-    """Abelian (additive) holonomy: signed sum of delta around a vertex cycle."""
-    edges = _edges(edges)
+    """Abelian holonomy: signed sum of delta around a vertex cycle.
+
+    Simplicial regime: `edges` must contain no antiparallel pair and no
+    self-loop, so each vertex step u -> v selects at most one edge --
+    (u, v) traversed forwards (+delta) or (v, u) traversed backwards
+    (-delta), never an ambiguous choice between two independent
+    directed edges.  For antiparallel directed edges use
+    edge_cycle_holonomy, whose steps name the edge explicitly.
+    A two-vertex cycle (u, v) over one simplicial edge backtracks and
+    sums to 0; it is not a two-edge directed cycle.
+    """
+    edges = _simplicial_edges(edges)
     delta = _exact_seq(delta, "delta", len(edges))
     cycle = tuple(_vertex(v, f"cycle[{i}]")
                   for i, v in enumerate(_materialize(cycle, "cycle")))
@@ -214,6 +349,55 @@ def cycle_holonomy(edges, delta, cycle):
         else:
             raise InvalidExactInput(f"cycle references missing edge {u!r}-{v!r}")
     return total
+
+
+def edge_cycle_holonomy(edges, delta, steps):
+    """Abelian holonomy around an explicitly identified directed cycle.
+
+    Directed regime: antiparallel edges and self-loops are independent
+    positional entries.  Each step is (edge_index, sign) with sign the
+    exact int +1 (traverse tail -> head, contribute +delta[index]) or
+    -1 (traverse head -> tail, contribute -delta[index]); bool/float
+    indices or signs are rejected, never coerced.  Steps must be
+    nonempty, in range, continuous (each step's end vertex is the next
+    step's start vertex), and closed (last end == first start).
+    E.g. edges [(0,1), (1,0)], delta (a, b): steps [(0,+1), (1,+1)]
+    sum to a + b (the two-edge directed cycle), while [(0,+1), (0,-1)]
+    backtracks on one edge and sums to 0 -- the distinction a bare
+    vertex cycle (0, 1) cannot express, which is why cycle_holonomy
+    rejects the antiparallel edge set instead of guessing.
+    """
+    edges = _edges(edges)
+    delta = _exact_seq(delta, "delta", len(edges))
+    raw_steps = _materialize(steps, "steps")
+    if not raw_steps:
+        raise InvalidExactInput("steps must be nonempty")
+    parsed = []
+    for i, step in enumerate(raw_steps):
+        pair = _materialize(step, f"steps[{i}]")
+        if len(pair) != 2:
+            raise InvalidExactInput(
+                f"steps[{i}] must be an (edge_index, sign) pair, "
+                f"got length {len(pair)}")
+        index = _int(pair[0], f"steps[{i}][0]")
+        if not 0 <= index < len(edges):
+            raise InvalidExactInput(
+                f"steps[{i}] edge_index {index} out of range for "
+                f"{len(edges)} edges")
+        sign = _int(pair[1], f"steps[{i}][1]")
+        if sign not in (1, -1):
+            raise InvalidExactInput(
+                f"steps[{i}] sign must be +1 or -1, got {sign}")
+        tail, head = edges[index]
+        start, end = (tail, head) if sign == 1 else (head, tail)
+        parsed.append((index, sign, start, end))
+    for i, (_, _, _, end) in enumerate(parsed):
+        next_start = parsed[(i + 1) % len(parsed)][2]
+        if end != next_start:
+            raise InvalidExactInput(
+                f"steps are not a continuous closed cycle: step {i} "
+                f"ends at {end!r}, next step starts at {next_start!r}")
+    return sum((sign * delta[index] for index, sign, _, _ in parsed), F(0))
 
 
 def gauge_transform(edges, delta, alpha):

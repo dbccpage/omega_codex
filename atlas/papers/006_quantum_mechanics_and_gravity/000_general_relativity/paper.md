@@ -1000,7 +1000,7 @@ prove nilpotency \(D^2=0\) of a general tensor-product differential
 (that is the manuscript statement P29, at manuscript scope), nor any
 spectral-sequence or monoidal claim.
 
-Python exact tests (11 named mechanism tests; 23 total with adversarial validation, triangle-exact and unfilled-cycle tests): `test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`, `test_flat_not_exact_unfilled_four_cycle`. They check, with `Fraction` only:
+Python exact tests (11 named mechanism tests; 29 total with adversarial validation, triangle-exact, unfilled-cycle, simplicial-vs-directed, orientation-reversal, two-edge-cycle, compound-vertex-aliasing, primal-dual headline and explicit-check tests): `test_d1_d0_zero_exhaustive_small`, `test_cycle_holonomy_gauge_invariant_random`, `test_exact_iff_residuals_vanish`, `test_dual_witness_certifies_l1_lower_bound`, `test_nonabelian_holonomy_conjugates_under_gauge`, `test_regge_deficit_decoupled_from_cochain_curvature`, `test_l1_causal_lattice_scaling_and_propagation`, `test_constraint_closure_examples_and_counterexample`, `test_dirac_matrix_parity`, `test_tensor_sign_graded_vs_unsigned`, `test_flat_not_exact_unfilled_four_cycle`. They check, with `Fraction` only:
 exhaustive small \(d^1d^0=0\), gauge invariance on random rational
 data, exactness iff spanning-tree residuals vanish, flat-but-not-exact \(\delta=(1,0,0,0)\) on the unfilled 4-edge cycle (cycle sum \(1\), nonzero residual), dual-witness
 certification against integer brute force (invalid certificates
@@ -1163,9 +1163,10 @@ historical file that is not itself an archival copy). This does
 **not** verify PO-035 deposit custody: the archived
 `090_po035/SHA256SUMS` manifest is stale/incomplete against the
 archived tree — it does not match the archived `README.md`,
-`claim_ledger.md`, or manuscript, and it lists 11 files (the unported
-code/tests/scripts, `pyproject.toml`, `.gitignore`) that are not in
-the archive. The manifest is retained as historical provenance only;
+`claim_ledger.md`, or manuscript, and it lists 12 files absent from
+the archive (the 11 unported code/tests/scripts/config rows, plus a
+`.gitignore` with no crosswalk row). The manifest is retained as
+historical provenance only;
 regenerating it, or deleting originals on its basis, is not done
 here.
 

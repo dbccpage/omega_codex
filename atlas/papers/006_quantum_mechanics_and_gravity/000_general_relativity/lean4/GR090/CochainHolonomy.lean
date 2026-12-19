@@ -477,4 +477,104 @@ theorem flat_not_exact_unfilled_cycle :
     ¬ ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2, 3], cycleWitness e = d0Cycle α e :=
   ⟨cycleWitness_flat, cycleWitness_not_exact⟩
 
+/-! ### Exact sequence `0 → H¹ → C¹/im(d0) → im(d1) → 0`
+
+Pointed-set exactness for a descended curvature map
+`dbar : C¹/im(d0) → C²`, where `H¹` is presented as `ker dbar`
+(flat classes: `ker d1 / im d0`, since `dbar` is `d1` descended
+along the quotient, well-defined exactly because `d1 ∘ d0 = 0`).
+Exactness here is: the inclusion `H¹ ↪ C¹/im(d0)` is injective,
+its image is `ker dbar`, the corestriction `C¹/im(d0) → im(dbar)`
+is surjective, and the composite `H¹ → im(dbar)` is the zero
+element.  No group structure on `C¹/im(d0)` is defined in GR090,
+so this is **not** exactness in abelian groups and does not
+replace the group-valued owners `GR002.SimplicialComplex.H1`
+(`Int`, closed cochains modulo exact) or
+`WitnessedDifference.GraphTallyCohomology.H1Class` (`Int`, graph
+`C¹/im(d0)`, no `d1`); it is the kernel presentation that relates
+the two GR090 instances below.  The five notions separated:
+gauge (`GaugeEquiv`, quotient), exact (`δ = d0 α` on the
+coordinates, the zero class), closed/flat (`IsFlat`, `d1 δ = 0`),
+curvature (`dbar q ≠ 0`, outside `H¹`), and global (`H¹ ≠ 0`,
+only on the unfilled cycle). -/
+
+/-- `H¹` as flat classes: the kernel of descended curvature. -/
+def FlatClass {Q : Type} (dbar : Q → Rat) : Type := {q : Q // dbar q = 0}
+
+/-- Inclusion `H¹ ↪ C¹/im(d0)`. -/
+def flatClassIncl {Q : Type} (dbar : Q → Rat) : FlatClass dbar → Q :=
+  Subtype.val
+
+/-- `im(d1)`, as the image of descended curvature in `C² = Rat`. -/
+def CurvatureImage {Q : Type} (dbar : Q → Rat) : Type :=
+  {c : Rat // ∃ q : Q, dbar q = c}
+
+/-- Corestriction `C¹/im(d0) → im(d1)`. -/
+def curvatureToImage {Q : Type} (dbar : Q → Rat) (q : Q) :
+    CurvatureImage dbar :=
+  ⟨dbar q, q, rfl⟩
+
+/-- Pointed-set exactness of `0 → H¹ → C¹/im(d0) → im(d1) → 0`
+for any descended curvature `dbar` with a chosen zero class
+`q0` (`dbar q0 = 0`; in both instances `q0` is the zero class,
+which is where `d1 ∘ d0 = 0` enters). -/
+theorem exact_sequence_pointed {Q : Type} (dbar : Q → Rat)
+    (q0 : Q) (h0 : dbar q0 = 0) :
+    Function.Injective (flatClassIncl dbar) ∧
+    (∀ q : Q, dbar q = 0 ↔
+      ∃ h : FlatClass dbar, flatClassIncl dbar h = q) ∧
+    Function.Surjective (curvatureToImage dbar) ∧
+    (∀ h : FlatClass dbar,
+      curvatureToImage dbar (flatClassIncl dbar h) = ⟨0, q0, h0⟩) := by
+  refine ⟨fun a b h => Subtype.ext h, fun q => ⟨fun hq => ⟨⟨q, hq⟩, rfl⟩,
+    fun ⟨h, hh⟩ => hh ▸ h.2⟩, fun ⟨c, q, hq⟩ => ⟨q, Subtype.ext hq⟩,
+    fun h => Subtype.ext h.2⟩
+
+/-- Filled triangle instance: `d1 ∘ d0 = 0` (`d1_d0_zero`), the
+sequence is exact, `H¹` is trivial (every flat class is the zero
+class: closed = exact), and `im(d1) = Rat` (`curvatureBar`
+surjective, indeed bijective): curvature separates all gauge
+classes and there is no global class. -/
+theorem triangle_exact_sequence :
+    (∀ α : Nat → Rat, holonomy (d0 α) = 0) ∧
+    Function.Injective (flatClassIncl curvatureBar) ∧
+    (∀ q : Quotient gaugeSetoid, curvatureBar q = 0 ↔
+      ∃ h : FlatClass curvatureBar, flatClassIncl curvatureBar h = q) ∧
+    Function.Surjective (curvatureToImage curvatureBar) ∧
+    (∀ h : FlatClass curvatureBar,
+      flatClassIncl curvatureBar h =
+        Quotient.mk gaugeSetoid (fun _ => 0)) ∧
+    Function.Surjective curvatureBar := by
+  obtain ⟨hinj, hker, hsurj, -⟩ := exact_sequence_pointed curvatureBar
+    (Quotient.mk gaugeSetoid (fun _ => 0)) (by
+      rw [curvatureBar_mk]; dsimp [holonomy]; grind)
+  exact ⟨d1_d0_zero, hinj, hker, hsurj,
+    fun h => (curvatureBar_eq_zero_iff h.1).mp h.2,
+    curvatureBar_surjective⟩
+
+/-- Unfilled-cycle instance, retained as the negative control:
+the sequence is exact, but now `dbar = 0` (no 2-cell, so
+`im(d1) = {0}` and closed is vacuous) while `H¹` is nontrivial —
+the witness class is flat, not exact, and nonzero in
+`C¹/im(d0)`.  Its detector `cycleSum` descends to the quotient
+(`cycleSum_eq_of_gaugeEquivCycle`) but is an exactness
+obstruction, not a curvature. -/
+theorem cycle_exact_sequence :
+    Function.Injective (flatClassIncl curvatureBarCycle) ∧
+    (∀ q : Quotient gaugeSetoidCycle, curvatureBarCycle q = 0 ↔
+      ∃ h : FlatClass curvatureBarCycle,
+        flatClassIncl curvatureBarCycle h = q) ∧
+    Function.Surjective (curvatureToImage curvatureBarCycle) ∧
+    (∀ q : Quotient gaugeSetoidCycle, curvatureBarCycle q = 0) ∧
+    (∃ h : FlatClass curvatureBarCycle,
+      flatClassIncl curvatureBarCycle h ≠
+        Quotient.mk gaugeSetoidCycle (fun _ => 0)) ∧
+    ¬ ∃ α : Nat → Rat, ∀ e ∈ [0, 1, 2, 3], cycleWitness e = d0Cycle α e := by
+  obtain ⟨hinj, hker, hsurj, -⟩ := exact_sequence_pointed curvatureBarCycle
+    (Quotient.mk gaugeSetoidCycle (fun _ => 0)) (curvatureBarCycle_eq_zero _)
+  exact ⟨hinj, hker, hsurj, curvatureBarCycle_eq_zero,
+    ⟨⟨Quotient.mk gaugeSetoidCycle cycleWitness,
+      curvatureBarCycle_eq_zero _⟩, cycleWitness_class_ne_zero⟩,
+    cycleWitness_not_exact⟩
+
 end GR090.CochainHolonomy
