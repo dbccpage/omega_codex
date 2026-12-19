@@ -2,11 +2,11 @@
 
 **AuthorityEffect:** None.
 **Primary source:** [paper.md](paper.md)
-**Rust verifier crate:** [code/src/lib.rs](code/src/lib.rs), [code/tests/paper_claims.rs](code/tests/paper_claims.rs) (`cargo test --offline`: `7` passed, `0` failed)
-**Lean 4 module:** [lean/Paper012Claims.lean](lean/Paper012Claims.lean) (`lean` 4.33.0, `import Init` only, zero `sorry`/`admit`/custom axioms, exit `0`)
-**External LLM receipt integrated:** [docs/nemotron_ultra_op35_op10_receipt.md](docs/nemotron_ultra_op35_op10_receipt.md) (`nvidia/nemotron-3-ultra-550b-a55b`, response `chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`)
+**Rust verifier crate:** [code/src/lib.rs](code/src/lib.rs), [code/tests/paper_claims.rs](code/tests/paper_claims.rs) (`cargo test --offline`: `14` passed, `0` failed, `std` only)
+**Lean 4 module:** [lean/Paper012Claims.lean](lean/Paper012Claims.lean) (`lean` `4.33.0`, `import Init` only, `28` theorems, zero `sorry`/`admit`/custom axioms, exit `0`)
+**Integrated receipts:** [docs/nemotron_ultra_op35_op10_receipt.md](docs/nemotron_ultra_op35_op10_receipt.md) (`chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`), [docs/stage6_audit_20261218.md](docs/stage6_audit_20261218.md) (`gen-1797645086-PQKJB9EDCRyLuGLrghjn`)
 
-Status labels follow `paper.md` §0: `PROVED`, `CHECKED`, `CONDITIONAL`, `ASSUMED`, `CONJECTURE`, `REFUTED`, `NOT DERIVED`. The `Rust / Lean` column records only what is actually executed in this directory; blank cells mean prose-only in `paper.md`.
+Status labels follow `paper.md` §0: `PROVED`, `CHECKED`, `CONDITIONAL`, `ASSUMED`, `CONJECTURE`, `REFUTED`, `NOT DERIVED`. The `Rust / Lean` column lists only executed checks in this directory; `—` means prose-only in `paper.md`.
 
 ## 1. Established Core Claims (`A-01`–`A-30` from `paper.md`)
 
@@ -15,12 +15,12 @@ Status labels follow `paper.md` §0: `PROVED`, `CHECKED`, `CONDITIONAL`, `ASSUME
 | `A-01` | Echo bounds `a ≺ b ≺ a'` and non-privileged local record structure | PROVED as record algebra | — |
 | `A-02` | Archimedean/no-crossing repetition group embeds in `(R, +)` up to unit | CONDITIONAL | — |
 | `A-03` | Unit invariance of echo product `K` and multiplicativity on relays | PROVED | — |
-| `A-04` | Lossless stationary `(R,S,W)` presentation, origin-gauge cycle sums, relay coupling | PROVED within affine model | Rust `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_slope_holonomy_and_relay_dominance_obstructions`; Lean `cycleSum3_gauge_invariant`, `op06_relay_dominance_gap` |
-| `A-05` | Exact bilinear lift `B^(o)` and three-ship determinant factorization | PROVED | Rust `op06_hidden_null_residual_block_determinant` |
-| `A-06` | Degeneracy-safe quadratic signature and hidden-null countermodel (`CM-P-03`) | CHECKED/CONDITIONAL | Rust `op06_hidden_null_residual_block_determinant`; Lean `cm_p03_cross_residual_det_neg_one` |
+| `A-04` | Lossless stationary `(R,S,W)` presentation, origin-gauge cycle sums, relay coupling | PROVED within affine model | Rust `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`, `op06_slope_holonomy_and_relay_dominance_obstructions`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`; Lean `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant`, `exp04_relay_bound_witness`, `op06_relay_dominance_gap` |
+| `A-05` | Exact bilinear lift `B^(o)` and three-ship determinant factorization | PROVED | Rust `op06_hidden_null_residual_block_determinant`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`; Lean `cm_p03_five_ship_prediction` |
+| `A-06` | Degeneracy-safe quadratic signature and hidden-null countermodel (`CM-P-03`) | CHECKED/CONDITIONAL | Rust `op06_hidden_null_residual_block_determinant`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`; Lean `cm_p03_cross_residual_det_neg_one`, `cm_p03_five_ship_prediction` |
 | `A-07` | Recoverability criterion by reconstruction maps and fiber collisions | PROVED | — |
-| `A-08` | Nonaffine unforced transverse comparison and scalar information loss | CHECKED | — |
-| `A-09` | Flat inertial quadratic delay law and finite algebraic feasibility test | CONDITIONAL | — |
+| `A-08` | Nonaffine unforced transverse comparison and scalar information loss | CHECKED | Rust `op07_bearing_separation_and_stage6_cm4_symmetry_check` |
+| `A-09` | Flat inertial quadratic delay law and finite algebraic feasibility test | CONDITIONAL | Rust `op07_bearing_separation_and_stage6_cm4_symmetry_check`; Lean `stage6_cm4_asymmetry_witness` |
 | `A-10` | Correctly paired stationary-point identity | PROVED within model | — |
 | `A-11` | Conditional `kappa`-transformation family and normalized Lorentz branch | CONDITIONAL | — |
 | `A-12` | Indefinite invariant `Q` and invariant-only collision | PROVED/CHECKED | — |
@@ -31,32 +31,43 @@ Status labels follow `paper.md` §0: `PROVED`, `CHECKED`, `CONDITIONAL`, `ASSUME
 | `A-17` | Route/loop equivalence exactly for invertible comparisons | PROVED | — |
 | `A-18` | Causal → conformal, free fall → projective, EPS → Weyl | CONDITIONAL | — |
 | `A-19` | Clock integrability requires exactness, not merely closedness | CONDITIONAL | — |
-| `A-20` | CHSH bound `|S| <= 2` and positive-joint obstruction | PROVED | Rust `op08_chsh_deterministic_bound_and_isotropic_signed_mass`; Lean `chsh_det_bound` |
-| `A-21` | Exact PR/isotropic signed residuals (`N*(4)=1/2`, `N*(12/5)=1/10`) | PROVED/CHECKED | Rust `op08_chsh_deterministic_bound_and_isotropic_signed_mass` |
+| `A-20` | CHSH bound `|S| <= 2` and positive-joint obstruction | PROVED | Rust `op08_chsh_deterministic_bound_and_isotropic_signed_mass`, `op35_pr_box_no_signaling_and_signed_weights`; Lean `chsh_det_bound`, `prBox_norm`, `prBox_no_signaling_alice`, `prBox_no_signaling_bob` |
+| `A-21` | Exact PR/isotropic signed residuals (`N*(4)=1/2`, `N*(12/5)=1/10`, weights `3/16`, `-1/16`) | PROVED/CHECKED | Rust `op08_chsh_deterministic_bound_and_isotropic_signed_mass`, `op35_pr_box_no_signaling_and_signed_weights`; Lean `prSignedWeight16_values`, `prSignedWeight16_sum_and_neg_mass` |
 | `A-22` | Finite and measure-theoretic square-root identities | PROVED | — |
 | `A-23` | Layer-cake `sqrt(d_1)` embedding and failure of ordinary `L^1` Hilbert isometry | PROVED | — |
 | `A-24` | Nonnegative squared-amplitude forgetting cannot repair CHSH | PROVED | — |
 | `A-25` | Signed-real and real-plane interference representations | CHECKED within additive model | — |
-| `A-26` | Conditional polarization and tensor-product closure | CONDITIONAL | — |
+| `A-26` | Conditional polarization and tensor-product closure (real local-tomography failure) | CONDITIONAL | Rust `op08_real_local_tomography_failure_witness`; Lean `op08_real_local_tomography_indistinguishable`, `op08_nonlocal_yy_distinguishes` |
 | `A-27` | Independence of unequal histories and Bell infeasibility | CHECKED | — |
-| `A-28` | Microcausal local-algebra model gives no-signaling with Bell compatibility | CONDITIONAL | — |
+| `A-28` | Microcausal local-algebra model gives no-signaling with Bell compatibility | CONDITIONAL | Rust `op35_pr_box_no_signaling_and_signed_weights` (no-signaling check) |
 | `A-29` | Explicit joint relativistic/quantum realization | CHECKED as model | — |
 | `A-30` | Einstein dynamics, unique QM, and joint backreaction | NOT DERIVED | — |
 
-## 2. Integrated Open-Problem Claims (`OP-3.5`, `OP-06`–`OP-10`)
+## 2. Integrated Open-Problem Claims (`OP-3.5`, `OP-06`–`OP-10`, `paper.md` §4)
 
-Source: [docs/nemotron_ultra_op35_op10_receipt.md](docs/nemotron_ultra_op35_op10_receipt.md) (audited; LLM prose alone is not treated as proof).
+Source: [docs/nemotron_ultra_op35_op10_receipt.md](docs/nemotron_ultra_op35_op10_receipt.md) and [paper.md](paper.md) §4 (audited; LLM prose alone is not treated as proof).
 
-| ID | Claim | Status after Audit | Evidence / Audit Note |
+| ID | Claim | Status after Audit | Evidence / Rust & Lean Checks |
 |---|---|---|---|
-| `OP-3.5` | Bounded `J_Q` and `J_NS` compatibility; PR box separates `J_NS` from `J_Q`; `J_0` and `J_delta` finite tidal-phase exclusions; unrestricted drift blocks backreaction attribution | CHECKED (finite witnesses) / NOT DERIVED (general joint obstruction) | Rust `op35_and_op09_tidal_phase_j0_and_j_delta_obstructions`; Lean `op35_j0_witness_nonzero`, `op35_j_delta_k2_contradiction` |
-| `OP-06` | Original stationary `(R,S,W)` realization, gauge group, cycle holonomy, relay-order gap `-1/24`, hidden-null `det = -1` | CHECKED (finite witnesses) | **Corrected gauge shift:** normalized `u_i = h_i/a_i` with `b_{ij}' = b_{ij} + a_j(u_j - u_i)` (Nemotron wrote `a_j h_j - a_i h_i`, which fails `S_ij` invariance for `a_i != a_j`). Checked in Rust and Lean. |
-| `OP-07` | Single bearing at `t = t_*` distinguishes inertial `(0,1,0)` from twirled `(sin θ, 0, cos θ)` sharing identical `(r, tau, F_12, F_21)`; corrected acceleration formula nonzero | CHECKED (numerical witness) | Rust `op07_twirled_acceleration_nonzero_at_closest_approach` |
-| `OP-08` | Local 3-MUB certificate vs bipartite local-tomography certificate (`rho_0 = I/4`, `rho_1 = (I + Y⊗Y)/4`); local tomography alone does not force complex QM | CONDITIONAL (counts are protocol upper bounds) | Minimality over arbitrary POVMs/preparations is not proved in the Nemotron output. CHSH bound and `N*` checked in Rust and Lean. |
-| `OP-09` | Calibration-invariant tidal-phase residual (`Delta_{kk'}` algebraic and `arccos` 3-point) with bounded-drift identifiability and unbounded-drift countermodel | CHECKED (`J_0` algebraic) / CONDITIONAL (`arccos` branch) | `arccos` difference formula requires `V = 1` and principal branch `[0, pi]` (no phase wrap). |
-| `OP-10` | One-loop transport commutator `K_{ab} = P_b^{-1} P_a` distinguishes metric `M` from fixed flat `F_0`, not from adjustable flat `F_adj`; no backreaction derived | CONDITIONAL (prose only) | Not yet implemented in Rust or Lean. |
+| `OP-3.5` | Bounded `J_Q` and `J_NS` compatibility; PR box separates `J_NS` from `J_Q`; `J_0` and `J_delta` finite tidal-phase exclusions; unrestricted drift blocks backreaction attribution | CLOSED ON BOUNDED / FINITE MODELS; general joint obstruction NOT DERIVED | Rust `op35_pr_box_no_signaling_and_signed_weights`, `op35_and_op09_tidal_phase_j0_and_j_delta_obstructions`; Lean `prBox_norm`, `prBox_no_signaling_alice`, `prBox_no_signaling_bob`, `prSignedWeight16_values`, `prSignedWeight16_sum_and_neg_mass`, `op35_j0_witness_nonzero`, `op35_j_delta_k2_contradiction` |
+| `OP-06` | Original stationary `(R,S,W)` realization, normalized gauge group, 3- and 4-cycle holonomy, `EXP-04` relay bound (`2`), relay-order gap (`-1/24`), full `CM-P-03` derivation (`d45^2_pred = 64`, `delta45 = 1`, `det = -1`) | CLOSED ON FINITE WITNESSES; general graph solver open | **Audit correction (`S6-04`):** normalized `u_i = h_i/a_i`, `b_{ij}' = b_{ij} + a_j(u_j - u_i)`. Rust `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`, `op06_slope_holonomy_and_relay_dominance_obstructions`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`, `op06_hidden_null_residual_block_determinant`; Lean `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant`, `exp04_relay_bound_witness`, `op06_relay_dominance_gap`, `cm_p03_five_ship_prediction`, `cm_p03_cross_residual_det_neg_one` |
+| `OP-07` | Single bearing at `t = t_*` distinguishes inertial `(0,1,0)` from twirled `(sin θ, 0, cos θ)` sharing identical `(r, tau, F_12, F_21)`; corrected acceleration formula nonzero (`769/15625` on `(3/5, 4/5)`) | CLOSED ON FINITE WITNESS | Rust `op07_twirled_acceleration_nonzero_at_closest_approach`, `op07_bearing_separation_and_stage6_cm4_symmetry_check`; Lean `op07_bearing_distinction_scaled`, `stage6_cm4_asymmetry_witness` |
+| `OP-08` | Local 3-MUB certificate vs bipartite local-tomography certificate (`rho_0 = I/4`, `rho_1 = (I + Y⊗Y)/4`); local tomography alone does not force complex QM | PARTIALLY CLOSED (counts `6`/`11` are upper bounds; minimality lower bounds open) | Rust `op08_chsh_deterministic_bound_and_isotropic_signed_mass`, `op08_real_local_tomography_failure_witness`; Lean `chsh_det_bound`, `op08_real_local_tomography_indistinguishable`, `op08_nonlocal_yy_distinguishes` |
+| `OP-09` | Calibration-invariant tidal-phase residual (`Delta_{kk'}` algebraic and linear-phase second difference `p1+p3-2*p2`); bounded-drift rejection `|R| > 2*eps` and unbounded-drift countermodel | PARTIALLY CLOSED (`arccos` formula limited to principal branch `[0, pi]`, `V = 1`) | Rust `op35_and_op09_tidal_phase_j0_and_j_delta_obstructions`, `op09_shift_invariance_and_drift_bounds`; Lean `op35_j0_witness_nonzero`, `op35_j_delta_k2_contradiction`, `phaseSecondDiff_shift_invariant`, `phaseSecondDiff_linear_zero`, `op09_unbounded_drift_reproduces` |
+| `OP-10` | One-loop joint record `(K_{ab}, Δφ)` separates metric `(Rot90, π/4)` from fixed flat `(I, 0)` and flat+drift `(I, π/4)`, not from adjustable flat transport; no backreaction identified | CLOSED ON DISCRETE KINEMATIC MODEL (differential-geometric phase integral open) | Rust `op10_one_loop_joint_discriminator`; Lean `op10_metric_ne_fixed_flat`, `op10_metric_ne_flat_drift`, `op10_metric_eq_adjustable_flat` |
 
-## 3. Compact Correction Receipts (`CR-01`–`CR-20`)
+## 3. Stage 6 Audit & Reconciliation Claims (`S6-01`–`S6-05`, `paper.md` §5)
+
+Source: [docs/stage6_audit_20261218.md](docs/stage6_audit_20261218.md) and [paper.md](paper.md) §5.
+
+| ID | Disposition | Summary | Rust / Lean Check |
+|---|---|---|---|
+| `S6-01` | CONFIRMED | Agreement across `A-20`/`A-21`/`CM-P-03`/`A-28`–`A-30`, including exact PR signed weights `3/16` (`8x`), `-1/16` (`8x`), sum `1`, `N* = 1/2` | Rust `op35_pr_box_no_signaling_and_signed_weights`; Lean `prSignedWeight16_values`, `prSignedWeight16_sum_and_neg_mass` |
+| `S6-02` | REJECTED (formula) | Stage 6 Countermodel #4 `L(s) = 9/8 s + 15/8 sqrt(s^2+16)` gives `102/8 != 48/8` at `s = ±3` (asymmetric conflation with directed `F(e)` vs symmetric centered `L(m) = 2 sqrt(v^2 m^2 + b^2)`) | Rust `op07_bearing_separation_and_stage6_cm4_symmetry_check`; Lean `stage6_cm4_asymmetry_witness` |
+| `S6-03` | HELD | Unverified Rindler `H^2` / Schwarzschild `(2,1)` `B^(1)` signature extensions lie outside `paper.md` `EXP-06`/`A-15` | — |
+| `S6-04` | CORRECTED | Normalized origin-gauge shift `u_i = h_i/a_i` (`b_{ij}' = b_{ij} + a_j(u_j - u_i)`) preserves `R_{ij}`, `S_{ij}`, and cycle sums of `W_{ij}` | Rust `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`; Lean `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant` |
+| `S6-05` | DOWNGRADED | `{O_1, O_2, O_3}` retained as an organizing taxonomy, not a proved minimal/independent theorem | — |
+
+## 4. Compact Correction Receipts (`CR-01`–`CR-20`)
 
 All twenty correction receipts from `paper.md` §P.3 remain active without weakening: `CR-01` (`K=1` stationarity scope), `CR-02` (reciprocity experimental), `CR-03` (conformal-only null coords), `CR-04` (Rindler delay residual), `CR-05` (unforced nonaffinity), `CR-06` (paired stationary-point identity), `CR-07` (cell vs angle), `CR-08` (tidal non-uniqueness), `CR-09` (no empirical GR dynamics core), `CR-10` (projective line preservation), `CR-11` (Lorentz non-uniqueness), `CR-12` (route/loop invertibility), `CR-13` (PR signed residual `N*=1/2`), `CR-14` (`L^1 -> L^2` reparameterization), `CR-15` (real-plane vs complex phase), `CR-16` (polarization vs `x^4`), `CR-17` (tensor composition conditions), `CR-18` (clock holonomy not stipulated), `CR-19` (free-fall nonaffinity), `CR-20` (missing-context caution vs supplied arithmetic).
-

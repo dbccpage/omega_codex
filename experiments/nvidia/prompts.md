@@ -3,6 +3,7 @@
 ## Prompts
 
 ### Prompt 1 — OP-3.5 & OP-06: Close OP-05 and Original Stationary (R,S,W) Problem
+
 Context: experiments/012_gr_sr_gm_bell_aleph_one/paper.md
 Models: OR-NEMOTRON-ULTRA, NEMOTRON-ULTRA, OR-FLINT
 Chain: false
@@ -25,6 +26,7 @@ Solve:
 ---
 
 ### Prompt 2 — OP-07: Minimal Directional Record Separating Inertial and Twirled Trajectories
+
 Context: experiments/012_gr_sr_gm_bell_aleph_one/paper.md
 Models: OR-NEMOTRON-ULTRA, NEMOTRON-ULTRA, OR-FLINT
 Chain: false
@@ -40,6 +42,7 @@ Solve **OP-07 — Minimal directional record separating inertial and twirled tra
 ---
 
 ### Prompt 3 — OP-08: Minimum-Cardinality Real / Complex / GPT Discrimination
+
 Context: experiments/012_gr_sr_gm_bell_aleph_one/paper.md
 Models: OR-NEMOTRON-ULTRA, NEMOTRON-ULTRA, OR-FLINT
 Chain: false
@@ -55,6 +58,7 @@ Solve **OP-08 — Minimum-cardinality real/complex/GPT discrimination experiment
 ---
 
 ### Prompt 4 — OP-09: Calibration-Invariant Residual for Tidal-Tagged Coherent Trials
+
 Context: experiments/012_gr_sr_gm_bell_aleph_one/paper.md
 Models: OR-NEMOTRON-ULTRA, NEMOTRON-ULTRA, OR-FLINT
 Chain: false
@@ -70,6 +74,7 @@ Solve **OP-09 — Calibration-invariant residual for tidal-tagged coherent trial
 ---
 
 ### Prompt 5 — OP-10: One-Loop Transport / Phase Joint Discriminator
+
 Context: experiments/012_gr_sr_gm_bell_aleph_one/paper.md
 Models: OR-NEMOTRON-ULTRA, NEMOTRON-ULTRA, OR-FLINT
 Chain: false
@@ -85,13 +90,15 @@ Solve **OP-10 — One-loop transport/phase joint discriminator**:
 ---
 
 ### Prompt 6 — Cross-Document Audit & Obstruction Synthesis
-Context: experiments/012_gr_sr_gm_bell_aleph_one/docs/projection_obstruction_research_v003.md, experiments/012_gr_sr_gm_bell_aleph_one/docs/two_ships_one_comparison_v000.md
+
+Context: experiments/012_gr_sr_gm_bell_aleph_one/docs/historical_archive_KEEP/projection_obstruction_research_v003.md, experiments/012_gr_sr_gm_bell_aleph_one/docs/historical_archive_KEEP/two_ships_one_comparison_v000.md
 Models: OR-NEMOTRON-ULTRA, OR-FLINT
 Chain: true
 
 **AuthorityEffect:** None. Compare the prior stage outputs (Prompts 1–5) against `projection_obstruction_research_v003.md` (SR/GR audited closure, $L^1 \to L^2$ lifts) and `two_ships_one_comparison_v000.md` (unequal histories, CHSH, nonnegative weights & square roots, order-dependent operations).
 
 Deliver:
+
 1. A reconciliation table identifying every claim that agrees, conflicts, or remains unproved across the documents and prior stage outputs.
 2. The smallest set of independent mathematical obstructions shared by: (a) SR/GR metric reconstruction, (b) non-splitting / holonomy transport, (c) Bell/CHSH contextuality and $L^1 \to L^2$ lifts, and (d) order-dependent construction histories.
 3. Exact countermodels for every conflation found (e.g., curvature vs adjustable flat transport, local tomography vs $\mathbb C$-QM, kinematic compatibility vs backreaction).
@@ -99,10 +106,11 @@ Deliver:
 ---
 
 ### Prompt 7 — Candidate Unified Framework ("TOE") Stress-Test & Missing Bridges
-Models: OR-DEEPSEEK-1214, OR-DEEPSEEK-1017, OR-HY4-FLASH
+
+Models: KIMI-PRO, OR-DEEPSEEK-1214, OR-DEEPSEEK-1017, OR-HY4-FLASH
 Chain: true
 
-**AuthorityEffect:** None. Use all prior stage outputs (Prompts 1–6). Do **not** produce a philosophical essay or hype.
+**AuthorityEffect:** None. Use all prior stage outputs (Prompts 1–6). Do **not** produce a philosophical essay or hype. Note: if Stage 6 cites `L(s) = 9/8 s + 15/8 sqrt(s^2+16)`, reject it — the centered round-trip delay in `paper.md` is symmetric `L(m) = 2 sqrt(v^2 m^2 + b^2)` (conflation with directed `F(e)`). Also use normalized origin gauge `u_i = h_i / a_i` (`b_{ij}' = b_{ij} + a_j (u_j - u_i)`).
 
 Attempt to construct the tightest defensible mathematical unification linking the Two Ships / Projection Obstruction results into a candidate framework for physics, AND attack it relentlessly:
 

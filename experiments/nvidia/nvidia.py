@@ -237,12 +237,14 @@ def parse_prompts(src: str) -> tuple[list[dict], str]:
 
 
 def load_completed_sections(output_path: Path) -> dict[str, str]:
-    """Return {title: response_text} for sections whose receipt has Finish reason: stop."""
+    """Return {title: response_text} for runner sections whose receipt has Finish reason: stop."""
     completed: dict[str, str] = {}
     if not output_path.is_file():
         return completed
     text = output_path.read_text(encoding="utf-8", errors="replace")
-    parts = re.split(r"^##[ \t]+", text, flags=re.M)
+    # Split only on runner-written section headers (followed by `- Model key:` or `- Model:`),
+    # never on `## ` headings inside a model's response body.
+    parts = re.split(r"(?m)^##[ \t]+(?=[^\n]+\r?\n\r?\n- Model(?: key)?: )", text)
     for part in parts[1:]:
         nl = part.find("\n")
         if nl == -1:
