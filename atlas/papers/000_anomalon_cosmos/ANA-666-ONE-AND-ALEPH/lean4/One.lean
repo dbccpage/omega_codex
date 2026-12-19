@@ -7,6 +7,8 @@ import One.«1.5.FaithfulNormalization»
 import One.«3.0.RepairBoundaries»
 import One.«3.1.NormalFormCountermodels»
 import One.«3.2.RegressionControls»
+import One.«3.3.IrLedgerCore»
+import One.«3.4.IrLedgerCounterexamples»
 
 set_option autoImplicit false
 
@@ -158,6 +160,64 @@ set_option autoImplicit false
 #print axioms One.DifferentialAudit.spanW_rowEquivalent
 #print axioms One.DifferentialAudit.rref_uniqueness_of_obligation
 #print axioms One.DifferentialAudit.rref_sep_uniqueness
+
+-- IR Ledger & Counterexamples (2026-12-19, review.md integration).
+#print axioms One.IrLedger.Foundation.local_records_do_not_determine_incidence
+#print axioms One.IrLedger.Foundation.gluing_represents_finite_chain
+#print axioms One.IrLedger.Foundation.orientation_forget_obstruction
+#print axioms One.IrLedger.Foundation.forget_orientation_equal
+#print axioms One.IrLedger.Foundation.contraction_terminates_of_measure
+#print axioms One.IrLedger.Foundation.newman_confluent
+#print axioms One.IrLedger.Foundation.unique_normal_form_of_confluent
+#print axioms One.IrLedger.Exhaustion.isMin_minkowski
+#print axioms One.IrLedger.Exhaustion.isMax_minkowski
+#print axioms One.IrLedger.Exhaustion.minkowski_assoc
+#print axioms One.IrLedger.Exhaustion.Istar_add_closed
+#print axioms One.IrLedger.Exhaustion.Istar_indecomposable
+#print axioms One.IrLedger.Exhaustion.extremal_monoid_not_finitely_generated
+#print axioms One.IrLedger.Comparison.global_section_implies_closed_walk_survival
+#print axioms One.IrLedger.Comparison.bijective_holonomy_fixed_point_equiv
+#print axioms One.IrLedger.Comparison.spanning_tree_unique_descent
+#print axioms One.IrLedger.Comparison.natural_join_assoc
+#print axioms One.IrLedger.Comparison.W_concat
+#print axioms One.IrLedger.Comparison.naive_does_not_enforce_binding_equality
+#print axioms One.IrLedger.Comparison.endpoint_projection_exact_iff
+#print axioms One.IrLedger.Comparison.endpoint_projection_shared_overlap_exact_iff
+#print axioms One.IrLedger.IR.equivD_equivalence
+#print axioms One.IrLedger.IR.equivD_congr
+#print axioms One.IrLedger.IR.equivD_maximal
+#print axioms One.IrLedger.IR.equivD_union
+#print axioms One.IrLedger.IR.quotient_sound
+#print axioms One.IrLedger.IR.unsound_iff_obstruction
+#print axioms One.IrLedger.IR.sound_surjective_factorization
+#print axioms One.IrLedger.IR.profile_complete_invariant
+#print axioms One.IrLedger.IR.subset_sat
+#print axioms One.IrLedger.IR.profile_sat
+#print axioms One.IrLedger.IR.sat_idem
+#print axioms One.IrLedger.IR.sat_unique_maximal
+#print axioms One.IrLedger.IR.equivL_unrestricted
+#print axioms One.IrLedger.IR.full_recovery_iff
+#print axioms One.IrLedger.IR.lift_exists_iff_receipt_sufficient
+#print axioms One.IrLedger.IR.obstruction_does_not_imply_repair
+#print axioms One.IrLedger.IR.receipt_coarsening_can_destroy_lift
+#print axioms One.IrLedger.IR.lift_requires_larger_carrier
+#print axioms One.IrLedger.IR.pigeonhole
+#print axioms One.IrLedger.IR.no_fixed_finite_receipt_budget
+#print axioms One.IrLedger.IR.internal_reducedness_not_external_adequacy
+#print axioms One.IrLedger.IR.receipt_equiv_characterizes_sufficiency
+#print axioms One.IrLedgerCounterexamples.c01_local_records_not_composition
+#print axioms One.IrLedgerCounterexamples.c03_orientation_obstruction
+#print axioms One.IrLedgerCounterexamples.c04_boolean_blocking_quotient
+#print axioms One.IrLedgerCounterexamples.c05_single_role_reversing_gluing_irreducible
+#print axioms One.IrLedgerCounterexamples.c07_non_unique_exhaustion_depth
+#print axioms One.IrLedgerCounterexamples.c08_zero_one_not_in_Istar
+#print axioms One.IrLedgerCounterexamples.c09_four_vertex_tree_no_global_section
+#print axioms One.IrLedgerCounterexamples.c10_k4_three_color_closed_walk_no_global
+#print axioms One.IrLedgerCounterexamples.c11_ambiguous_transport_globally_realizable
+#print axioms One.IrLedgerCounterexamples.c15_incomplete_observable_region
+#print axioms One.IrLedgerCounterexamples.c16_non_unique_minimal_generators
+#print axioms One.IrLedgerCounterexamples.c17_same_receipt_noniso_refinements
+#print axioms One.IrLedgerCounterexamples.p4_three_history_clock_spin_underdetermination
 
 def main : IO Unit := do
   IO.println "=== OneAleph Unified Verification (AuthorityEffect: none) ==="

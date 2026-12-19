@@ -8,7 +8,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## Test Matrix (T01–T15)
 
 | ID | Family | Existing Owners / Tests | Rust Tests | Lean Specification | Adversarial / Degenerate Cases | Current Status |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | T01 | Inventory completeness | `tests/test_inventory_ir_index.py`, `tests/test_ir003_inventory.py`, `tests/test_component_boundary.py` | `src/aleph/ir/src/lib.rs` (3 tests) | `ComponentBoundary.lean` | Empty path, quoted dotted `A.«B.C»`, duplicate `canon_module`, missing/deleted files, interrupted walk | `CHECKED` (Python 70/70 batch 2 + 15/15 batch 1; Rust 3/3) |
 | T02 | Extraction & receipt validation | `lean/ExportIR.lean`, `aleph_ir/export_receipt.py`, `tests/test_corpus.py`, `tests/test_production_defects.py`, `tests/run_regression.py` | `expr::tests::empty_corpus_and_duplicate_identity_refuse` | `ExportIR.lean` | Truncated stream, wrong toolchain, missing receipt, duplicate `(module, name)`, FNV-1a-64 vs SHA-256 mismatch | `CHECKED` (partial: 58-decl `Obstruction` exported OK under `4.33.0`; `run_regression.py` 3 CRLF FAIL + 5 SKIP) |
 | T03 | Serialization & reconstruction | `aleph_ir/ir.py`, `production.py`, `one.py`, `one_codec.py`, `tests/test_ball_production.py`, `tests/test_remediation_slice_a.py` | `expr::tests::shared_subterms_hash_cons_and_reconstruct_arbitrarily_large_nat` | `One/AlephIR.lean` (`AbsorbedExpr`) | Corrupted archive, cycle/forward edge, `nat > u64::MAX`, escaped Unicode strings, `bool` vs `int`, bad arity | `CHECKED` (58-decl `Obstruction` 0 failures across `ir.Interner`, `ball`, `one_codec`, Rust `expr.rs`) |
@@ -28,7 +28,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## Specification -> Rust -> Executable Test Mapping
 
 | Mathematical Spec (Lean) | Rust Implementation (`src/aleph/ir`) | Reference Python | Executable Tests |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `ComponentBoundary.lean` (`flatten`, `parent`, `stableBit_iff_eq`) | `src/lib.rs` (`Component`, `ModulePath`, `display`, `parent`, `stable`, `stable_class_count`, `witness_paths`) | `aleph_ir/component_boundary.py` | `cargo test` (3), `test_component_boundary.py`, `test_rust_engine_parity.py` |
 | `One/AlephIR.lean` (`AbsorbedExpr`, `IR1Packet` fiber collisions) | `src/expr.rs` (`observe_view`, `ExprInterner::first_obstruction`) | `aleph_ir/one.py` (`observe`, `Archive.address`) | `expr::tests::absorbed_expr_*`, `test_one.py`, `test_rust_engine_parity.py` |
 | `expr-node-v2` DAG contract (`ir.py` / `index.py`) | `src/expr.rs` (`node_content_key`, `ExprInterner::intern`, `reconstruct`) | `aleph_ir/ir.py` (`Interner`) | `expr::tests::shared_subterms_*`, `test_rust_engine_parity.py`, 58-decl differential run |
@@ -40,7 +40,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## Baseline Test Suite Results (2026-12-18, `b6cd3b49c1`, Lean `4.33.0`, Python `3.14.2`, Rust `1.99.0`)
 
 | Command / Batch | Result | Notes |
-|---|---|---|
+| --- | --- | --- |
 | `cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` (baseline) | 3 passed, 0 failed | Before bounded slice |
 | `cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` (post-slice) | 10 passed, 0 failed | Debug + release built offline |
 | `python omega_engine_one_aleph_ir/tests/run_regression.py` | 13 PASS, 3 FAIL, 5 SKIP | CRLF checkout on `pilot/evidence/*.tsv`; LF hashes match manifest 100%; `~/workspace/aleph_ir/work/baseline/run` absent |
@@ -59,11 +59,10 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | `code/rust/checks/normal_forms` | `NOT_RUN` | Outside M00 edit scope; `dag/derivations/10_snf_retirement/contracts_json` verified present |
 | `One` Lake build / replay | `NOT_RUN` | Precompiled `One.olean`, `One/{Core,Aleph,AlephIR}.olean` present; `Future`/`DifferentialAudit` not rebuilt |
 
-
 ## Iteration 003 Verification Results (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
 
 | Check | Command | Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Rust `aleph-ir` unit tests (with bundled SQLite + R07/R08 tests) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (0 warnings, 0.04s) | `CHECKED` |
 | Rust release build (`aleph-ir.exe` w/ bundled SQLite) | `CARGO_HOME=$HOME/.cargo cargo build --offline --release --manifest-path src/aleph/ir/Cargo.toml` | exit `0` (18.81s) | `CHECKED` |
 | Pilot regression pack (LF `.gitattributes`) | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
@@ -79,7 +78,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## Iteration 004 Verification Results (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
 
 | Check | Command | Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Rust `aleph-ir` unit tests (R12 + `parse_json_bounded`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (0 warnings) | `CHECKED` |
 | R13/R15 compat & crash recovery | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_store_compat_and_recovery -v` | `4 passed, 0 failed` (0 warnings) | `CHECKED` |
 | R14 `normal_forms` checker | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | exit `0` (`contracts_catalog` `8/8`) | `CHECKED` |
@@ -95,7 +94,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## Aleph IR V0 Verification Results (2026-12-19, base `9d7f1dc59d`, Lean `4.33.0`, Rust `1.99.0`, Python `3.12.10`)
 
 | Check | Command | Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `FiniteLiftObstruction` consolidated into Aleph | `lean fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` | exit `0` (`[propext, Quot.sound]`, `0` `sorry`) | `PROVED` |
 | Native Lean `aleph-demand-check.exe` build | `lake build aleph-demand-check` (`omega_engine_one_aleph_ir/lean`) | `4/4` jobs, exit `0`, `[propext]` max | `PROVED` / `CHECKED` |
 | V0 integrated suite (native Lean diff, LLR, Omega, 8 adversarial, PG bridge) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_aleph_ir_v0 -v` | `6 passed, 0 failed` (`1.035s`) | `CHECKED` |
@@ -109,7 +108,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## O2 / O1 / O4 Verification Results (2026-12-19, base `5d71f11968`, Lean `4.33.0` / `Math` `4.34.1`, Rust `1.99.0`, Python `3.12.10`)
 
 | Check | Command | Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | O2 Rust `aleph-ir` unit tests (bounded cache + `last_insert_rowid`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (`0.03s`); release build OK (`3.16s`) | `CHECKED` |
 | O2 Parity, cross-language compat & real `proc.kill()` recovery | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_rust_engine_parity tests.test_store_compat_and_recovery -v` | `8 passed, 0 failed` (`0.831s`) | `CHECKED` |
 | O2 C03 bounded-cache ingest (`55,060` decls, `1,093,269` unique nodes) | `aleph-ir.exe ingest --batch-size 100` (`task-838`) | **`77.36 MB` Peak RSS** (`16.32×` reduction from `1,262.66 MB`), **`115.31 s`** (`477.5 decls/s`), `parity_vs_prev_c03=true`, `quick_check=ok`, `0` FK violations | `CHECKED` |
@@ -119,7 +118,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## Dual-Vertical Convergence Verification Results (2026-12-19, base `507f8c641d`, Lean `4.33.0` / `Math` `4.34.1` / `MUB` `4.36.0`, Rust `1.99.0`, Python `3.12.10`)
 
 | Check | Command | Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Rust `aleph-ir` unit tests (`expr.rs` structural sigs + `store.rs` `decl_dep`/`decl_structural_sig` + CLI) | `CARGO_HOME=$env:USERPROFILE\.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `19 passed, 0 failed` (`0.06s`); release build OK (`7.30s`) | `CHECKED` |
 | Python/Rust parity, schema compat & crash recovery | `tests.test_rust_engine_parity` + `tests.test_store_compat_and_recovery` | `8 passed, 0 failed` | `CHECKED` |
 | Dual-vertical unit & integration suite | `tests.test_dual_vertical_v1` | `3 passed, 0 failed` (`4.227s`) | `CHECKED` |
@@ -134,7 +133,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## PR #1559 Review Repair Verification Results (2026-12-19)
 
 | Check | Command | Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Rust `aleph-ir` unit tests (incl. A04 backfill, A05 dep status, A06 capture/collision/under-app/mdata) | `CARGO_HOME=$env:USERPROFILE\.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `24 passed, 0 failed` (`0.06s`); release build OK (`4.79s`) | `CHECKED` |
 | Python dual-vertical + parity + compat/crash recovery | `tests.test_dual_vertical_v1`, `tests.test_rust_engine_parity`, `tests.test_store_compat_and_recovery` | `11 passed, 0 failed` (`5.182s`) | `CHECKED` |
 | A02 regression (`Multiset.olean`, `v4.36.0`) | `elan run leanprover/lean4:v4.36.0 lean --run ExportIR.lean .../Multiset.olean` | `EXIT=0`, `records_emitted=17`, `records_omitted=14`, `module_private_checked=true` | `CHECKED` |
@@ -145,7 +144,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 ## DV-03 Lean Replay & `PairQuotient` Migration Checks (2026-12-19)
 
 | Check | Command | Result | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | DV-03 Lean `v4.36.0` replay (`5` clusters, `N=30`, `K=5`) | `lake env lean scratch/dv03_replay.lean` (`fm/lean/Math/MUB`, read-only) | `DV03_EXIT=0`, `R=30/30`, `E_eliminated_lean_verified=25`, `16/16` audited symbols zero-axiom (5 `def`→`theorem` linter warnings) | `PROVED` (sampled one-law templates) |
 | `fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean` (`R14`/`R16` migration) | `lake env lean "Aleph/0.1.1.0.1.PairQuotient.lean" -o ...` (`fm/lean`, Lean `4.33.0`) | `PQ_EXIT=0`, `0` errors, `0` warnings, `0` `sorry`, `0` `Classical.choice`, `[propext, Quot.sound]` max | `PROVED` |
 | DV-03 multi-law derived Lean `v4.36.0` replay (`5` clusters, `N=10`, `K=5`) | `lake env lean scratch/dv03_multilaw_replay.lean` (`fm/lean/Math/MUB`, read-only) | `ML_EXIT=0`, `0` errors, `0` warnings, `R=10/10`, `E_eliminated_lean_verified=5`, `16/16` audited symbols zero-axiom | `PROVED` (primitive axioms only) |
