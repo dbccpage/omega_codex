@@ -34,7 +34,8 @@
 //! - Safe interruption/restart: batched commits + idempotent active declaration uniqueness.
 
 use crate::expr::{
-    canonical_json, read_bounded_line, Budget, ExprInterner, InternStop, LineRead,
+    canonical_json, compute_structural_sig, extract_dep_names, read_bounded_line, Budget,
+    ExprInterner, InternStop, LineRead,
 };
 use crate::outcome::{
     EngineError, EngineResult, MathematicalOutcome, PartialReceipt, RefusalReason,
@@ -138,6 +139,24 @@ CREATE TABLE IF NOT EXISTS corpus_snapshot(
   records_inserted INTEGER NOT NULL DEFAULT 0,
   status TEXT NOT NULL DEFAULT 'complete',
   UNIQUE(snapshot_digest, compiler_identity, exporter_identity));
+CREATE TABLE IF NOT EXISTS decl_dep(
+  decl_id INTEGER NOT NULL REFERENCES declaration(id),
+  target_name TEXT NOT NULL,
+  slot TEXT NOT NULL,
+  UNIQUE(decl_id, target_name, slot));
+CREATE INDEX IF NOT EXISTS decl_dep_target ON decl_dep(target_name, decl_id);
+CREATE INDEX IF NOT EXISTS decl_dep_decl ON decl_dep(decl_id, slot);
+CREATE TABLE IF NOT EXISTS decl_structural_sig(
+  decl_id INTEGER PRIMARY KEY REFERENCES declaration(id),
+  conclusion_head TEXT,
+  pi_depth INTEGER NOT NULL DEFAULT 0,
+  coercion_depth INTEGER NOT NULL DEFAULT 0,
+  stripped_type_key TEXT NOT NULL,
+  coercion_stripped_key TEXT NOT NULL,
+  basis_hint TEXT NOT NULL DEFAULT 'tier3_corpus');
+CREATE INDEX IF NOT EXISTS decl_sig_coercion ON decl_structural_sig(coercion_stripped_key, decl_id);
+CREATE INDEX IF NOT EXISTS decl_sig_stripped ON decl_structural_sig(stripped_type_key, decl_id);
+CREATE INDEX IF NOT EXISTS decl_sig_head ON decl_structural_sig(conclusion_head, decl_id);
 "#;
 
 fn sha256_hex(bytes: &[u8]) -> String {
@@ -562,7 +581,61 @@ pub struct IngestReport {
     pub transactions_committed: usize,
     pub unique_dag_nodes_in_run: usize,
     pub total_expr_visits_in_run: usize,
+    pub deps_inserted: usize,
+    pub sigs_inserted: usize,
     pub elapsed_us: u128,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct FamilyCluster {
+    pub key: String,
+    pub count: usize,
+    pub distinct_modules: usize,
+    pub sample_names: Vec<String>,
+    pub classification: String,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DepHub {
+    pub target_name: String,
+    pub incoming_edges: usize,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct FamilyAnalysisReport {
+    pub db_path: String,
+    pub total_active_decls: usize,
+    pub thm_def_count: usize,
+    pub old_head_constant_non_null: usize,
+    pub conclusion_head_non_null: usize,
+    pub with_body_count: usize,
+    pub thm_with_body_count: usize,
+    pub total_dep_edges: usize,
+    pub max_coercion_depth: usize,
+    pub basis_hint_counts: std::collections::BTreeMap<String, usize>,
+    pub coercion_depth_histogram: std::collections::BTreeMap<String, usize>,
+    pub exact_type_clusters: Vec<FamilyCluster>,
+    pub stripped_type_clusters: Vec<FamilyCluster>,
+    pub coercion_stripped_clusters: Vec<FamilyCluster>,
+    pub top_dep_hubs: Vec<DepHub>,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DepEdge {
+    pub from_name: String,
+    pub to_name: String,
+    pub slot: String,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DepQueryReport {
+    pub db_path: String,
+    pub root: String,
+    pub direction: String,
+    pub max_depth: usize,
+    pub nodes: Vec<String>,
+    pub edges: Vec<DepEdge>,
+    pub truncated: bool,
 }
 
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
@@ -774,6 +847,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut ins_decl_stmt = db.prepare(
         "INSERT OR IGNORE INTO declaration(module,name,kind,owner,universe_count,level_params_json,exact_key,type_key,skeleton_key,head_constant,type_root,body_root,record_json,module_build_id,evidence_version,stale) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0)",
     )?;
+    let mut ins_sig_stmt = db.prepare(
+        "INSERT OR IGNORE INTO decl_structural_sig(decl_id,conclusion_head,pi_depth,coercion_depth,stripped_type_key,coercion_stripped_key,basis_hint) VALUES(?,?,?,?,?,?,?)",
+    )?;
+    let mut ins_dep_stmt = db.prepare(
+        "INSERT OR IGNORE INTO decl_dep(decl_id,target_name,slot) VALUES(?,?,?)",
+    )?;
 
     let mut key_row_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
     let mut module_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
@@ -783,6 +862,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut seen: usize = 0;
     let mut inserted: usize = 0;
     let mut duplicates: usize = 0;
+    let mut deps_inserted: usize = 0;
+    let mut sigs_inserted: usize = 0;
     let mut total_expr_visits: usize = 0;
     let mut unique_nodes_inserted: usize = 0;
     let mut tx: Option<TxGuard<'_>> = None;
@@ -1009,6 +1090,40 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         let _ = ins_decl_stmt.step()?;
         if db.changes() > 0 {
             inserted += 1;
+            let decl_id = db.last_insert_rowid();
+            let sig = compute_structural_sig(type_tree);
+            ins_sig_stmt.reset()?;
+            ins_sig_stmt.bind_i64(1, decl_id)?;
+            ins_sig_stmt.bind_opt_text(2, sig.conclusion_head.as_deref())?;
+            ins_sig_stmt.bind_i64(3, sig.pi_depth as i64)?;
+            ins_sig_stmt.bind_i64(4, sig.coercion_depth as i64)?;
+            ins_sig_stmt.bind_text(5, &sig.stripped_type_key)?;
+            ins_sig_stmt.bind_text(6, &sig.coercion_stripped_key)?;
+            ins_sig_stmt.bind_text(7, &sig.basis_hint)?;
+            let _ = ins_sig_stmt.step()?;
+            if db.changes() > 0 {
+                sigs_inserted += 1;
+            }
+            for dep in extract_dep_names(obj.get("deps_type")) {
+                ins_dep_stmt.reset()?;
+                ins_dep_stmt.bind_i64(1, decl_id)?;
+                ins_dep_stmt.bind_text(2, &dep)?;
+                ins_dep_stmt.bind_text(3, "type")?;
+                let _ = ins_dep_stmt.step()?;
+                if db.changes() > 0 {
+                    deps_inserted += 1;
+                }
+            }
+            for dep in extract_dep_names(obj.get("deps_body")) {
+                ins_dep_stmt.reset()?;
+                ins_dep_stmt.bind_i64(1, decl_id)?;
+                ins_dep_stmt.bind_text(2, &dep)?;
+                ins_dep_stmt.bind_text(3, "body")?;
+                let _ = ins_dep_stmt.step()?;
+                if db.changes() > 0 {
+                    deps_inserted += 1;
+                }
+            }
         } else {
             duplicates += 1;
             let _ = cfg.resume;
@@ -1066,6 +1181,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         transactions_committed,
         unique_dag_nodes_in_run: unique_nodes_inserted,
         total_expr_visits_in_run: total_expr_visits,
+        deps_inserted,
+        sigs_inserted,
         elapsed_us: started.elapsed().as_micros(),
     }))
 }
@@ -1300,6 +1417,274 @@ pub fn inspect_declaration(
     }))
 }
 
+fn check_existing_schema(db: &SqliteDb) -> Result<(), RefusalOrError> {
+    let mut st = db.prepare("PRAGMA user_version").map_err(RefusalOrError::Err)?;
+    let ver = if st.step().map_err(RefusalOrError::Err)? {
+        st.col_i64(0) as i32
+    } else {
+        0
+    };
+    if ver != SCHEMA_VERSION {
+        return Err(RefusalOrError::Refused(RefusalReason {
+            code: "incompatible-schema-version".to_owned(),
+            detail: format!("expected PRAGMA user_version={SCHEMA_VERSION}, found {ver}"),
+        }));
+    }
+    Ok(())
+}
+
+fn collect_clusters(
+    db: &SqliteDb,
+    sql: &str,
+    sample_sql: &str,
+    min_cluster: usize,
+    limit: usize,
+    classification: &str,
+) -> Result<Vec<FamilyCluster>, EngineError> {
+    let mut out = Vec::new();
+    let mut st = db.prepare(sql)?;
+    st.bind_i64(1, min_cluster.max(1) as i64)?;
+    st.bind_i64(2, limit.clamp(1, 500) as i64)?;
+    let mut rows: Vec<(String, usize, usize)> = Vec::new();
+    while st.step()? {
+        rows.push((
+            st.col_text(0),
+            st.col_i64(1).max(0) as usize,
+            st.col_i64(2).max(0) as usize,
+        ));
+    }
+    drop(st);
+    let mut s_stmt = db.prepare(sample_sql)?;
+    for (key, count, distinct_modules) in rows {
+        s_stmt.reset()?;
+        s_stmt.bind_text(1, &key)?;
+        let mut samples = Vec::new();
+        while s_stmt.step()? {
+            samples.push(s_stmt.col_text(0));
+        }
+        out.push(FamilyCluster {
+            key,
+            count,
+            distinct_modules,
+            sample_names: samples,
+            classification: classification.to_owned(),
+        });
+    }
+    Ok(out)
+}
+
+/// Analyze structural clusters, `pi`-peeled head coverage, coercion depth, and dependency hubs.
+pub fn analyze_families(
+    db_path: &Path,
+    min_cluster: usize,
+    limit: usize,
+) -> EngineResult<FamilyAnalysisReport> {
+    let db = SqliteDb::open(db_path)?;
+    if let Err(stop) = check_existing_schema(&db) {
+        return match stop {
+            RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
+            RefusalOrError::Err(e) => Err(e),
+        };
+    }
+
+    let scalar_count = |sql: &str| -> Result<usize, EngineError> {
+        let mut st = db.prepare(sql)?;
+        if st.step()? {
+            Ok(st.col_i64(0).max(0) as usize)
+        } else {
+            Ok(0)
+        }
+    };
+
+    let total_active_decls = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL",
+    )?;
+    let thm_def_count = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def')",
+    )?;
+    let old_head_constant_non_null = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def') AND head_constant IS NOT NULL AND head_constant != ''",
+    )?;
+    let conclusion_head_non_null = scalar_count(
+        "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.conclusion_head IS NOT NULL AND s.conclusion_head != ''",
+    )?;
+    let with_body_count = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND body_root IS NOT NULL",
+    )?;
+    let thm_with_body_count = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind='theorem' AND body_root IS NOT NULL",
+    )?;
+    let total_dep_edges = scalar_count(
+        "SELECT COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+    )?;
+    let max_coercion_depth = scalar_count(
+        "SELECT COALESCE(MAX(s.coercion_depth),0) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+    )?;
+
+    let mut basis_hint_counts = std::collections::BTreeMap::new();
+    {
+        let mut st = db.prepare(
+            "SELECT s.basis_hint, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.basis_hint",
+        )?;
+        while st.step()? {
+            basis_hint_counts.insert(st.col_text(0), st.col_i64(1).max(0) as usize);
+        }
+    }
+
+    let mut coercion_depth_histogram = std::collections::BTreeMap::new();
+    {
+        let mut st = db.prepare(
+            "SELECT s.coercion_depth, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.coercion_depth ORDER BY s.coercion_depth ASC",
+        )?;
+        while st.step()? {
+            coercion_depth_histogram
+                .insert(st.col_i64(0).to_string(), st.col_i64(1).max(0) as usize);
+        }
+    }
+
+    let exact_type_clusters = collect_clusters(
+        &db,
+        "SELECT d.type_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY d.type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.type_key ASC LIMIT ?",
+        "SELECT d.name FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name ASC LIMIT 5",
+        min_cluster,
+        limit,
+        "exact-type-key-lead",
+    )?;
+
+    let stripped_type_clusters = collect_clusters(
+        &db,
+        "SELECT s.stripped_type_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.stripped_type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.stripped_type_key ASC LIMIT ?",
+        "SELECT d.name FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name ASC LIMIT 5",
+        min_cluster,
+        limit,
+        "stripped-type-lead",
+    )?;
+
+    let coercion_stripped_clusters = collect_clusters(
+        &db,
+        "SELECT s.coercion_stripped_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.coercion_stripped_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.coercion_stripped_key ASC LIMIT ?",
+        "SELECT d.name FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name ASC LIMIT 5",
+        min_cluster,
+        limit,
+        "structural-lead-only-not-equivalence",
+    )?;
+
+    let mut top_dep_hubs = Vec::new();
+    {
+        let mut st = db.prepare(
+            "SELECT dd.target_name, COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY dd.target_name ORDER BY COUNT(*) DESC, dd.target_name ASC LIMIT ?",
+        )?;
+        st.bind_i64(1, limit.clamp(1, 500) as i64)?;
+        while st.step()? {
+            top_dep_hubs.push(DepHub {
+                target_name: st.col_text(0),
+                incoming_edges: st.col_i64(1).max(0) as usize,
+            });
+        }
+    }
+
+    Ok(MathematicalOutcome::Accepted(FamilyAnalysisReport {
+        db_path: db_path.to_string_lossy().into_owned(),
+        total_active_decls,
+        thm_def_count,
+        old_head_constant_non_null,
+        conclusion_head_non_null,
+        with_body_count,
+        thm_with_body_count,
+        total_dep_edges,
+        max_coercion_depth,
+        basis_hint_counts,
+        coercion_depth_histogram,
+        exact_type_clusters,
+        stripped_type_clusters,
+        coercion_stripped_clusters,
+        top_dep_hubs,
+    }))
+}
+
+/// Bounded forward or reverse dependency traversal over `decl_dep`.
+pub fn query_deps(
+    db_path: &Path,
+    name: &str,
+    direction: &str,
+    max_depth: usize,
+    max_nodes: usize,
+) -> EngineResult<DepQueryReport> {
+    if direction != "forward" && direction != "reverse" {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "invalid-direction".to_owned(),
+            detail: format!("direction must be 'forward' or 'reverse', got '{direction}'"),
+        }));
+    }
+    let db = SqliteDb::open(db_path)?;
+    if let Err(stop) = check_existing_schema(&db) {
+        return match stop {
+            RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
+            RefusalOrError::Err(e) => Err(e),
+        };
+    }
+
+    let bound_nodes = max_nodes.clamp(1, 50_000);
+    let mut visited: std::collections::BTreeSet<String> = std::collections::BTreeSet::new();
+    let mut frontier: std::collections::VecDeque<(String, usize)> =
+        std::collections::VecDeque::new();
+    let mut edges: Vec<DepEdge> = Vec::new();
+    let mut truncated = false;
+
+    visited.insert(name.to_owned());
+    frontier.push_back((name.to_owned(), 0));
+
+    let sql = if direction == "forward" {
+        "SELECT DISTINCT dd.target_name, dd.slot FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? ORDER BY dd.target_name ASC, dd.slot ASC"
+    } else {
+        "SELECT DISTINCT d.name, dd.slot FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND dd.target_name=? ORDER BY d.name ASC, dd.slot ASC"
+    };
+    let mut st = db.prepare(sql)?;
+
+    while let Some((cur, depth)) = frontier.pop_front() {
+        if depth >= max_depth {
+            continue;
+        }
+        st.reset()?;
+        st.bind_text(1, &cur)?;
+        while st.step()? {
+            let neighbor = st.col_text(0);
+            let slot = st.col_text(1);
+            let (from_name, to_name) = if direction == "forward" {
+                (cur.clone(), neighbor.clone())
+            } else {
+                (neighbor.clone(), cur.clone())
+            };
+            edges.push(DepEdge {
+                from_name,
+                to_name,
+                slot,
+            });
+            if !visited.contains(&neighbor) {
+                if visited.len() >= bound_nodes {
+                    truncated = true;
+                    break;
+                }
+                visited.insert(neighbor.clone());
+                frontier.push_back((neighbor, depth + 1));
+            }
+        }
+        if truncated {
+            break;
+        }
+    }
+
+    Ok(MathematicalOutcome::Accepted(DepQueryReport {
+        db_path: db_path.to_string_lossy().into_owned(),
+        root: name.to_owned(),
+        direction: direction.to_owned(),
+        max_depth,
+        nodes: visited.into_iter().collect(),
+        edges,
+        truncated,
+    }))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1449,6 +1834,90 @@ mod tests {
             out,
             MathematicalOutcome::Refused(r) if r.code == "incompatible-schema-version"
         ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn decl_dep_structural_sig_analyze_families_and_query_deps() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_families_test_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("fam.sqlite");
+
+        let corpus = concat!(
+            r#"{"module":"M.Mul","name":"M.Mul.op_eq","kind":"theorem","level_params":["u"],"type_tree":["pi",1,["sort",["s",["u",0]]],["pi",3,["@",["c",[null,"Group"],[["u",0]]],["v",0]],["pi",0,["v",1],["pi",0,["v",2],["@",["@",["@",["c",[null,"Eq"],[["s",["u",0]]]],["v",3]],["@",["@",["c",[[null,"HMul"],"hMul"],[]],["v",1]],["v",0]]],["v",1]]]]]],"body_tree":null,"deps_type":["Eq","Group","HMul.hMul"],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M.Add","name":"M.Add.op_eq","kind":"theorem","level_params":["u"],"type_tree":["pi",1,["sort",["s",["u",0]]],["pi",3,["@",["c",[null,"AddGroup"],[["u",0]]],["v",0]],["pi",0,["v",1],["pi",0,["v",2],["@",["@",["@",["c",[null,"Eq"],[["s",["u",0]]]],["v",3]],["@",["@",["c",[[null,"HAdd"],"hAdd"],[]],["v",1]],["v",0]]],["v",1]]]]]],"body_tree":null,"deps_type":["Eq","AddGroup","HAdd.hAdd"],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M.Use","name":"M.Use.caller","kind":"def","level_params":[],"type_tree":["c",[null,"Nat"],[]],"body_tree":["c",[[null,"M"],"Mul"],"op_eq"],"deps_type":["Nat"],"deps_body":["M.Mul.op_eq"]}"#,
+            "\n"
+        );
+
+        let res = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "Lean 4.36.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "mathlib".to_owned(),
+                source_sha256: "xyz".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("no engine error");
+        match res {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.declarations_inserted, 3);
+                assert_eq!(r.sigs_inserted, 3);
+                assert_eq!(r.deps_inserted, 8);
+            }
+            other => panic!("expected accepted, got {other:?}"),
+        }
+
+        let fam = analyze_families(&db_path, 2, 10).expect("no engine error");
+        match fam {
+            MathematicalOutcome::Accepted(f) => {
+                assert_eq!(f.total_active_decls, 3);
+                assert_eq!(f.old_head_constant_non_null, 1);
+                assert_eq!(f.conclusion_head_non_null, 3);
+                assert_eq!(f.total_dep_edges, 8);
+                assert_eq!(f.exact_type_clusters.len(), 0);
+                assert_eq!(f.coercion_stripped_clusters.len(), 1);
+                assert_eq!(f.coercion_stripped_clusters[0].count, 2);
+                assert_eq!(
+                    f.coercion_stripped_clusters[0].classification,
+                    "structural-lead-only-not-equivalence"
+                );
+            }
+            other => panic!("expected accepted family analysis, got {other:?}"),
+        }
+
+        let fwd = query_deps(&db_path, "M.Use.caller", "forward", 2, 10).expect("no engine error");
+        match fwd {
+            MathematicalOutcome::Accepted(d) => {
+                assert!(!d.truncated);
+                assert!(d.nodes.contains(&"M.Mul.op_eq".to_owned()));
+                assert!(d.nodes.contains(&"Eq".to_owned()));
+            }
+            other => panic!("expected forward deps, got {other:?}"),
+        }
+
+        let rev = query_deps(&db_path, "Eq", "reverse", 2, 2).expect("no engine error");
+        match rev {
+            MathematicalOutcome::Accepted(d) => {
+                assert!(d.truncated);
+                assert!(d.nodes.len() <= 2);
+            }
+            other => panic!("expected reverse deps, got {other:?}"),
+        }
+
         let _ = std::fs::remove_dir_all(&dir);
     }
 }

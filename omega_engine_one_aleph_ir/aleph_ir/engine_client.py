@@ -273,6 +273,39 @@ def inspect_declaration(db_path: Path | str, *,
     return _invoke(args, binary=binary, timeout_s=timeout_s)
 
 
+def analyze_families(db_path: Path | str, *,
+                     min_cluster: int = 2,
+                     limit: int = 50,
+                     binary: Path | str | None = None,
+                     timeout_s: float = 60.0) -> EngineResponse:
+    """Analyze structural clusters, conclusion-head coverage, coercion depth, and dep hubs."""
+    args = [
+        "analyze-families",
+        "--db", str(db_path),
+        "--min-cluster", str(min_cluster),
+        "--limit", str(limit),
+    ]
+    return _invoke(args, binary=binary, timeout_s=timeout_s)
+
+
+def query_deps(db_path: Path | str, name: str, *,
+               direction: str = "forward",
+               depth: int = 2,
+               max_nodes: int = 500,
+               binary: Path | str | None = None,
+               timeout_s: float = 30.0) -> EngineResponse:
+    """Bounded forward or reverse dependency traversal over `decl_dep`."""
+    args = [
+        "deps",
+        "--db", str(db_path),
+        "--name", name,
+        "--direction", direction,
+        "--depth", str(depth),
+        "--max-nodes", str(max_nodes),
+    ]
+    return _invoke(args, binary=binary, timeout_s=timeout_s)
+
+
 def component_witness(*, binary: Path | str | None = None,
                       timeout_s: float = 30.0) -> EngineResponse:
     """Run Rust `aleph-ir component-witness`."""

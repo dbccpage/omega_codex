@@ -212,3 +212,24 @@ Completed in V0:
 | **O4: C04/C05 scaling (`Math` 201k files)** | `2,135`-file `Math/Algebra` (`4.34.1`) read-only inventory **DONE** (`4.82 s`, `442.6 files/s`, `0` ambiguous/dup) | `aleph_ir/inventory.py` + `ExportIR.lean --pairs` | Per-package toolchain dispatch & 10k→50k shard runner | O2 (done) | Scale read-only inventory to `10,000`-file `Math` shard | Complete status distribution without cross-toolchain `.olean` mixing |
 | **O5: Live PG/DAG sync adapter** | Staging bridge is read-only JSON only | `aleph_ir/pg_dag_bridge.py` + `05_postgresql_architecture_and_sync.md` | Transactional staging loader gated by human approval | O1 + explicit user auth | Dry-run COPY validator against a scratch PG schema | Zero-NULL ingest + `vector_similarity_is_lead_only=True` verified |
 | **O6: `One/` + `Aleph` proof-body extraction** | C03 omitted proof bodies (`proof_body_policy=omitted`) | `ExportIR.lean --include-proofs` | Budgeted proof-body export & replay harness for promoted edges | O2 | Export proof bodies on C00/C01 subset and verify witness replay | Zero false promotions on `checked_edge` replay |
+
+---
+
+## Dual-Vertical Convergence Update (2026-12-19, base `507f8c641d`)
+
+Completed slices (details in [reconstruction_experiment_001.md](../research/reconstruction_experiment_001.md)):
+- **Vertical A (Ingestion, dependencies, & structural signatures — `CHECKED`):**
+  - `.olean.private` merge + `--max-body-nodes` in `lean/ExportIR.lean` verified on `v4.36.0` (`M01-Mathlib`: `16,962` decls, `12,750` `theorem`, `0` misclassified `axiom`s) and `v4.33.0` (`C01-proofs`: `737` theorem bodies, `5/5` round-trips).
+  - Additive `decl_dep` + `decl_structural_sig` tables (`user_version=4`), `analyze-families`, and `deps` queries in `src/aleph/ir` + `engine_client.py` (`cargo test` `19/19`, `test_dual_vertical_v1` `3/3`).
+  - `C03-clean` (`698` live `.olean`s, `158` orphans excluded): `63,619` decls, `597,437` dep edges, `77.91 MB` Peak RSS, `pi`-peeling head coverage `4.17×` (`9,642 → 40,190`).
+  - `I04-Math-10k` (`v4.34.1`, read-only source inventory): `11,582` `.lean` files across `8` roots (`232.4 files/s`, `0` ambiguous/dup, `121` complete closures).
+- **Vertical B (Flat Lean reconstructions & non-destructive B6 ledger — `PROVED` on bounded models):**
+  - `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` (`9/11` zero-axiom, `2/11` `[propext]`) and `0.0.0.0.0.PreMark.lean` (`4/4` zero-axiom).
+  - `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean`: `20/20` constructions (`R01`–`R20`) across 14 subjects (`36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]`, `0` `sorry`, `0` `Classical.choice`).
+  - Non-destructive Section B6 elimination/absorption audit ledger grounded in disk census (`1,108` `.lean` files in `fm/lean/Aleph/`, `141` Aleph + `17` One stale orphan `.olean`s).
+
+### Remaining Open Items
+1. **Iterative `ExportIR.lean` traversal (`OPEN`):** Eliminate Windows stack overflow `0xC0000005` on `3/6` `M01-Mathlib` batches (`154/275` emitted) and re-run `M01-Mathlib` to `275/275` modules.
+2. **Lean proof-replay promotion for `coercion_stripped_key` clusters (`OPEN`):** Promote sampled `Group`/`AddGroup` dual clusters from `structural-lead-only-not-equivalence` to replayable Lean transport proofs.
+3. **Human sign-off on B6 cleanup & `O1` (`OPEN`):** Authorize removal of `158` stale orphan `.olean` build artifacts, consolidation of duplicate `D2`/`S2` and `Report`/`Demand` definitions, and final sign-off on `retrieval_query_set_v1.jsonl`.
+4. **Foundational boundaries (`OPEN`):** Constructive derivation of `PreMark.Read` host-type quantification from bare `MinusOne.Confrontation` (`R02`); non-eliminable `IR-2` additive/coboundary structure (`r18_same_kernel_diff_image`); infinite/Hilbert-space terms outside finite `CoordVec`.
